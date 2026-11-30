@@ -131,8 +131,11 @@ def _http_post(
 ) -> dict:
     """POST JSON to an OpenAI-compatible /chat/completions endpoint."""
     data = json.dumps(payload).encode("utf-8")
+    url = endpoint.rstrip("/")
+    if not url.endswith("/chat/completions"):
+        url += "/chat/completions"
     req = urllib.request.Request(
-        endpoint,
+        url,
         data=data,
         headers={
             "Content-Type": "application/json",
