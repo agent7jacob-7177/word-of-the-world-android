@@ -36,6 +36,7 @@ private object MapStyle {
     const val ASPECT_RATIO = 2.5f
 }
 
+private val BorderWidth = 0.5.dp
 private val PinRadius = 5.dp
 private val PinRingWidth = 1.5.dp
 
@@ -64,7 +65,7 @@ fun WorldMap(
 
     val names = data?.let { countryNames(highlight, it) }.orEmpty().joinToString()
     val description = stringResource(R.string.map_content_description, names)
-    val landColor = MaterialTheme.colorScheme.surfaceVariant
+    val landColor = MaterialTheme.colorScheme.outlineVariant
     val highlightColor = MaterialTheme.colorScheme.primary
     val ringColor = MaterialTheme.colorScheme.surface
 
@@ -79,6 +80,7 @@ fun WorldMap(
         clipRect {
             paths.forEach { (code, path) ->
                 drawPath(path, color = if (code in highlight) highlightColor else landColor)
+                drawPath(path, color = ringColor, style = Stroke(width = BorderWidth.toPx()))
             }
             pins.forEach { (lat, lon) ->
                 val center =
