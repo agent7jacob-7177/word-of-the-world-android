@@ -18,6 +18,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -27,6 +28,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.code7.wordoftheworld.R
+import com.code7.wordoftheworld.ui.settings.SettingsScreen
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -66,11 +68,6 @@ private fun ExploreDestination() {
 @Composable
 private fun FavoritesDestination() {
     Text(text = "Favorites screen")
-}
-
-@Composable
-private fun SettingsDestination() {
-    Text(text = "Settings screen")
 }
 
 @Composable
@@ -116,6 +113,12 @@ fun WotwNavHost(
                                 restoreState = true
                             }
                         },
+                        modifier =
+                            if (item.index == 3) {
+                                Modifier.testTag("settings_nav")
+                            } else {
+                                Modifier
+                            },
                     )
                 }
             }
@@ -129,7 +132,7 @@ fun WotwNavHost(
             composable<TodayRoute> { TodayDestination() }
             composable<ExploreRoute> { ExploreDestination() }
             composable<FavoritesRoute> { FavoritesDestination() }
-            composable<SettingsRoute> { SettingsDestination() }
+            composable<SettingsRoute> { SettingsScreen(onNavigateUp = {}) }
             composable("word/{id}") { backStackEntry ->
                 val id = backStackEntry.arguments?.getString("id") ?: ""
                 WordDestination(id)
