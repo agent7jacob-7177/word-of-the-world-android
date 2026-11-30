@@ -123,7 +123,7 @@ class SmokeTest {
         tap(add)
         waitFor(remove)
 
-        tab(R.string.tab_favorites).performClick()
+        tab(R.string.tab_passport).performClick()
         waitFor(openWord)
 
         tab(R.string.tab_today).performClick()
@@ -131,7 +131,7 @@ class SmokeTest {
         tap(remove)
         waitFor(add)
 
-        tab(R.string.tab_favorites).performClick()
+        tab(R.string.tab_passport).performClick()
         waitGone(openWord)
     }
 

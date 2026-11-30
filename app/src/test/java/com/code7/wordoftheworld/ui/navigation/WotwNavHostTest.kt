@@ -77,13 +77,13 @@ class WotwNavHostTest {
     }
 
     @Test
-    fun clickingFavoritesTabShowsFavoritesScreen() {
+    fun clickingPassportTabShowsFavorites() {
         composeTestRule.setContent {
             WordOfTheWorldTheme {
                 WotwNavHost(todayUiState = testUiState)
             }
         }
-        composeTestRule.onNodeWithText("Favorites").performClick()
+        composeTestRule.onNodeWithText("Passport").performClick()
         composeTestRule.waitUntil(5_000) {
             composeTestRule.onAllNodesWithText("No favorites yet", substring = true).fetchSemanticsNodes().isNotEmpty()
         }
