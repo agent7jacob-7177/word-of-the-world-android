@@ -117,7 +117,7 @@ class PackRepositoryTest {
             repo.load()
             val pack = repo.pack.value
             assertNotNull(pack)
-            assertEquals(1, pack!!.pack_version)
+            assertEquals(1, pack!!.packVersion)
             assertEquals("bundled", pack!!.attribution)
             assertTrue(cacheFile().exists())
         }
@@ -130,7 +130,7 @@ class PackRepositoryTest {
             repo.load()
             val pack = repo.pack.value
             assertNotNull(pack)
-            assertEquals(2, pack!!.pack_version)
+            assertEquals(2, pack!!.packVersion)
             assertEquals("newer", pack!!.attribution)
         }
 
@@ -142,7 +142,7 @@ class PackRepositoryTest {
             repo.load()
             val pack = repo.pack.value
             assertNotNull(pack)
-            assertEquals(1, pack!!.pack_version)
+            assertEquals(1, pack!!.packVersion)
             assertEquals("bundled", pack!!.attribution)
         }
 
@@ -154,7 +154,7 @@ class PackRepositoryTest {
             repo.load()
             val pack = repo.pack.value
             assertNotNull(pack)
-            assertEquals(1, pack!!.pack_version)
+            assertEquals(1, pack!!.packVersion)
             assertEquals("bundled", pack!!.attribution)
         }
 
@@ -167,12 +167,12 @@ class PackRepositoryTest {
             assertTrue(result)
             val pack = repo.pack.value
             assertNotNull(pack)
-            assertEquals(2, pack!!.pack_version)
+            assertEquals(2, pack!!.packVersion)
             assertEquals("newer", pack!!.attribution)
             assertTrue(cacheFile().exists())
             val written = cacheFile().readText()
             val parsed = json.decodeFromString(Pack.serializer(), written)
-            assertEquals(2, parsed.pack_version)
+            assertEquals(2, parsed.packVersion)
         }
 
     @Test
@@ -184,7 +184,7 @@ class PackRepositoryTest {
             assertFalse(result)
             val pack = repo.pack.value
             assertNotNull(pack)
-            assertEquals(1, pack!!.pack_version)
+            assertEquals(1, pack!!.packVersion)
         }
 
     @Test
@@ -207,6 +207,6 @@ class PackRepositoryTest {
             assertFalse(result)
             val pack = repo.pack.value
             assertNotNull(pack)
-            assertEquals(1, pack!!.pack_version)
+            assertEquals(1, pack!!.packVersion)
         }
 }

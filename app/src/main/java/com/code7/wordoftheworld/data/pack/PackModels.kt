@@ -104,13 +104,15 @@ enum class ReviewStatus {
 
 // ── Data classes ─────────────────────────────────────────────────────────────
 
-@Suppress("ConstructorParameterNaming")
 @Serializable
 data class Review(
     val status: ReviewStatus,
-    val drafted_by: String? = null,
-    val checked_by: String? = null,
-    val approved_by: String? = null,
+    @SerialName("drafted_by")
+    val draftedBy: String? = null,
+    @SerialName("checked_by")
+    val checkedBy: String? = null,
+    @SerialName("approved_by")
+    val approvedBy: String? = null,
     val flags: List<String> = emptyList(),
 )
 
@@ -120,21 +122,24 @@ data class Example(
     val translation: String,
 )
 
-@Suppress("ConstructorParameterNaming")
 @Serializable
 data class Language(
     val name: String,
-    val native_name: String,
-    val iso639_3: String,
-    val family_path: List<String>,
+    @SerialName("native_name")
+    val nativeName: String,
+    @SerialName("iso639_3")
+    val iso6393: String,
+    @SerialName("family_path")
+    val familyPath: List<String>,
     val script: String,
-    val speakers_approx: String,
+    @SerialName("speakers_approx")
+    val speakersApprox: String,
 )
 
-@Suppress("ConstructorParameterNaming")
 @Serializable
 data class Region(
-    val country_iso2: String,
+    @SerialName("country_iso2")
+    val countryIso2: String,
     val name: String,
     val lat: Double,
     val lon: Double,
@@ -149,11 +154,11 @@ data class EtymologyStage(
     val note: String,
 )
 
-@Suppress("ConstructorParameterNaming")
 @Serializable
 data class Fact(
     val text: String,
-    val source_url: String,
+    @SerialName("source_url")
+    val sourceUrl: String,
 )
 
 @Serializable
@@ -164,16 +169,17 @@ data class Source(
     val revid: Int,
 )
 
-@Suppress("ConstructorParameterNaming")
 @Serializable
 data class Word(
     val id: String,
     val word: String,
     val transliteration: String,
     val ipa: String? = null,
-    val part_of_speech: PartOfSpeech,
+    @SerialName("part_of_speech")
+    val partOfSpeech: PartOfSpeech,
     val meaning: String,
-    val literal_meaning: String? = null,
+    @SerialName("literal_meaning")
+    val literalMeaning: String? = null,
     val example: Example? = null,
     val language: Language,
     val regions: List<Region>,
@@ -182,17 +188,20 @@ data class Word(
     val etymology: List<EtymologyStage>,
     val culture: String,
     val facts: List<Fact>,
-    val related_english: List<String>,
+    @SerialName("related_english")
+    val relatedEnglish: List<String>,
     val sources: List<Source>,
     val review: Review,
 )
 
-@Suppress("ConstructorParameterNaming")
 @Serializable
 data class Pack(
-    val pack_version: Int,
-    val generated_at: String,
-    val launch_date: String,
+    @SerialName("pack_version")
+    val packVersion: Int,
+    @SerialName("generated_at")
+    val generatedAt: String,
+    @SerialName("launch_date")
+    val launchDate: String,
     val license: String,
     val attribution: String,
     val schedule: List<String>,
@@ -202,4 +211,4 @@ data class Pack(
 // ── Extensions ───────────────────────────────────────────────────────────────
 
 val Pack.launchLocalDate: LocalDate
-    get() = LocalDate.parse(launch_date)
+    get() = LocalDate.parse(launchDate)

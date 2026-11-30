@@ -31,9 +31,9 @@ class PackModelsTest {
     @Test
     fun `pack top-level fields`() {
         val pack = json.decodeFromString(Pack.serializer(), fixture)
-        assertEquals(1, pack.pack_version)
-        assertEquals("2026-11-30T12:00:00Z", pack.generated_at)
-        assertEquals("2027-01-01", pack.launch_date)
+        assertEquals(1, pack.packVersion)
+        assertEquals("2026-11-30T12:00:00Z", pack.generatedAt)
+        assertEquals("2027-01-01", pack.launchDate)
         assertEquals("CC BY-SA 4.0", pack.license)
         assertNotNull(pack.attribution)
     }
@@ -48,32 +48,32 @@ class PackModelsTest {
         assertEquals("木漏れ日", komorebi.word)
         assertEquals("komorebi", komorebi.transliteration)
         assertEquals("[ko.mo.ɾe.bi]", komorebi.ipa)
-        assertEquals(PartOfSpeech.NOUN, komorebi.part_of_speech)
+        assertEquals(PartOfSpeech.NOUN, komorebi.partOfSpeech)
         assertEquals("Sunlight filtering through the leaves of trees on a summer day", komorebi.meaning)
-        assertEquals("leaking sunlight", komorebi.literal_meaning)
+        assertEquals("leaking sunlight", komorebi.literalMeaning)
         assertNotNull(komorebi.example)
         assertEquals("木漏れ日の道を歩くのが好きです。", komorebi.example!!.text)
         assertEquals("I like walking along the path in the dappled sunlight.", komorebi.example!!.translation)
 
         assertEquals("Japanese", komorebi.language.name)
-        assertEquals("日本語", komorebi.language.native_name)
-        assertEquals("jpn", komorebi.language.iso639_3)
-        assertEquals(listOf("Japonic", "Altaic", "Indo-European"), komorebi.language.family_path)
+        assertEquals("日本語", komorebi.language.nativeName)
+        assertEquals("jpn", komorebi.language.iso6393)
+        assertEquals(listOf("Japonic", "Altaic", "Indo-European"), komorebi.language.familyPath)
         assertEquals("Hiragana, Kanji", komorebi.language.script)
-        assertEquals("about 125 million", komorebi.language.speakers_approx)
+        assertEquals("about 125 million", komorebi.language.speakersApprox)
 
         assertEquals(1, komorebi.regions.size)
-        assertEquals("JP", komorebi.regions[0].country_iso2)
+        assertEquals("JP", komorebi.regions[0].countryIso2)
 
         assertEquals(Continent.ASIA, komorebi.continent)
         assertEquals(Category.NATURE, komorebi.category)
         assertEquals(1, komorebi.etymology.size)
         assertEquals("木 + 漏れ + 日", komorebi.etymology[0].form)
         assertEquals(2, komorebi.facts.size)
-        assertEquals(3, komorebi.related_english.size)
+        assertEquals(3, komorebi.relatedEnglish.size)
         assertEquals(2, komorebi.sources.size)
         assertEquals(ReviewStatus.APPROVED, komorebi.review.status)
-        assertEquals("agent07", komorebi.review.drafted_by)
+        assertEquals("agent07", komorebi.review.draftedBy)
     }
 
     @Test
@@ -117,9 +117,9 @@ class PackModelsTest {
             """.trimIndent()
         val pack = json.decodeFromString(Pack.serializer(), minimal)
         assertNull(pack.words[0].ipa)
-        assertNull(pack.words[0].literal_meaning)
+        assertNull(pack.words[0].literalMeaning)
         assertNull(pack.words[0].example)
-        assertNull(pack.words[0].review.drafted_by)
+        assertNull(pack.words[0].review.draftedBy)
     }
 
     @Test

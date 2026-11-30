@@ -34,7 +34,7 @@ class PackRepository(
                     } catch (_: Exception) {
                         null
                     }
-                if (cacheJson != null && cacheJson.pack_version >= bundledJson.pack_version) {
+                if (cacheJson != null && cacheJson.packVersion >= bundledJson.packVersion) {
                     _pack.value = cacheJson
                     return@withContext true
                 }
@@ -55,7 +55,7 @@ class PackRepository(
                 }
 
             val current = _pack.value ?: return@withContext false
-            if (incoming.pack_version <= current.pack_version) return@withContext false
+            if (incoming.packVersion <= current.packVersion) return@withContext false
             if (incoming.schedule.isEmpty()) return@withContext false
 
             _pack.value = incoming
