@@ -1,0 +1,214 @@
+package com.code7.wordoftheworld.data.pack
+
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+import java.time.LocalDate
+
+// ── Enums ────────────────────────────────────────────────────────────────────
+
+@Serializable
+enum class PartOfSpeech {
+    @SerialName("noun")
+    NOUN,
+
+    @SerialName("verb")
+    VERB,
+
+    @SerialName("adjective")
+    ADJECTIVE,
+
+    @SerialName("adverb")
+    ADVERB,
+
+    @SerialName("interjection")
+    INTERJECTION,
+
+    @SerialName("phrase")
+    PHRASE,
+
+    @SerialName("other")
+    OTHER,
+}
+
+@Serializable
+enum class Continent {
+    @SerialName("Africa")
+    AFRICA,
+
+    @SerialName("Europe")
+    EUROPE,
+
+    @SerialName("Asia")
+    ASIA,
+
+    @SerialName("Oceania")
+    OCEANIA,
+
+    @SerialName("North America")
+    NORTH_AMERICA,
+
+    @SerialName("South America")
+    SOUTH_AMERICA,
+}
+
+@Serializable
+enum class Category {
+    @SerialName("nature")
+    NATURE,
+
+    @SerialName("food")
+    FOOD,
+
+    @SerialName("emotion")
+    EMOTION,
+
+    @SerialName("social")
+    SOCIAL,
+
+    @SerialName("philosophy")
+    PHILOSOPHY,
+
+    @SerialName("craft")
+    CRAFT,
+
+    @SerialName("weather")
+    WEATHER,
+
+    @SerialName("family")
+    FAMILY,
+
+    @SerialName("music")
+    MUSIC,
+
+    @SerialName("everyday")
+    EVERYDAY,
+
+    @SerialName("time")
+    TIME,
+
+    @SerialName("travel")
+    TRAVEL,
+}
+
+@Serializable
+enum class ReviewStatus {
+    @SerialName("draft")
+    DRAFT,
+
+    @SerialName("checked")
+    CHECKED,
+
+    @SerialName("approved")
+    APPROVED,
+}
+
+// ── Data classes ─────────────────────────────────────────────────────────────
+
+@Serializable
+data class Review(
+    val status: ReviewStatus,
+    @SerialName("drafted_by")
+    val draftedBy: String? = null,
+    @SerialName("checked_by")
+    val checkedBy: String? = null,
+    @SerialName("approved_by")
+    val approvedBy: String? = null,
+    val flags: List<String> = emptyList(),
+)
+
+@Serializable
+data class Example(
+    val text: String,
+    val translation: String,
+)
+
+@Serializable
+data class Language(
+    val name: String,
+    @SerialName("native_name")
+    val nativeName: String,
+    @SerialName("iso639_3")
+    val iso6393: String,
+    @SerialName("family_path")
+    val familyPath: List<String>,
+    val script: String,
+    @SerialName("speakers_approx")
+    val speakersApprox: String,
+)
+
+@Serializable
+data class Region(
+    @SerialName("country_iso2")
+    val countryIso2: String,
+    val name: String,
+    val lat: Double,
+    val lon: Double,
+)
+
+@Serializable
+data class EtymologyStage(
+    val stage: Int,
+    val form: String,
+    val language: String,
+    val era: String,
+    val note: String,
+)
+
+@Serializable
+data class Fact(
+    val text: String,
+    @SerialName("source_url")
+    val sourceUrl: String,
+)
+
+@Serializable
+data class Source(
+    val title: String,
+    val url: String,
+    val license: String,
+    val revid: Int,
+)
+
+@Serializable
+data class Word(
+    val id: String,
+    val word: String,
+    val transliteration: String,
+    val ipa: String? = null,
+    @SerialName("part_of_speech")
+    val partOfSpeech: PartOfSpeech,
+    val meaning: String,
+    @SerialName("literal_meaning")
+    val literalMeaning: String? = null,
+    val example: Example? = null,
+    val language: Language,
+    val regions: List<Region>,
+    val continent: Continent,
+    val category: Category,
+    val etymology: List<EtymologyStage>,
+    val culture: String,
+    val facts: List<Fact>,
+    @SerialName("related_english")
+    val relatedEnglish: List<String>,
+    val sources: List<Source>,
+    val review: Review,
+)
+
+@Serializable
+data class Pack(
+    @SerialName("pack_version")
+    val packVersion: Int,
+    @SerialName("generated_at")
+    val generatedAt: String,
+    @SerialName("launch_date")
+    val launchDate: String,
+    val license: String,
+    val attribution: String,
+    val schedule: List<String>,
+    val words: List<Word>,
+)
+
+// ── Extensions ───────────────────────────────────────────────────────────────
+
+val Pack.launchLocalDate: LocalDate
+    get() = LocalDate.parse(launchDate)
