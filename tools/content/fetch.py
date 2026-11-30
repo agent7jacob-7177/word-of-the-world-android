@@ -36,7 +36,7 @@ MAX_TEXT_LEN = 4000
 # ---------------------------------------------------------------------------
 
 class _HTMLToText(HTMLParser):
-    """Strip HTML tags, keep text, drop style/script/reference elements."""
+    """Strip HTML tags, keep text, drop unwanted elements."""
 
     def __init__(self) -> None:
         super().__init__()
@@ -44,31 +44,75 @@ class _HTMLToText(HTMLParser):
         self._skip: int = 0
         self._skip_stack: list[tuple[str, dict]] = []
 
+    def _is_skip_tag(self, tag: str, attrs: dict) -> bool:
+        """Return True if this tag should be skipped entirely."""
+        cls = attrs.get("class", "") or ""
+        # Style and script
+        if tag in ("style", "script"):
+            return True
+        # Reference superscripts
+        if tag == "sup" and "reference" in cls:
+            return True
+        # Reference list (ol.references)
+        if tag == "ol" and "references" in cls:
+            return True
+        # Lua error text
+        if tag in ("strong", "span") and "error" in cls:
+            return True
+        if tag == "span" and "scribunto-error" in cls:
+            return True
+        # mw-editsection span (edit links next to headings)
+        if tag == "span" and "mw-editsection" in cls:
+            return True
+        # mw-heading div — start skipping heading content
+        if tag == "div" and "mw-heading" in cls:
+            return True
+        # Table (inflection tables, etc.)
+        if tag == "table":
+            return True
+        # NavFrame
+        if tag == "div" and "NavFrame" in cls:
+            return True
+        # Etymology tree
+        if tag == "div" and "etytree" in cls:
+            return True
+        return False
+
     def handle_starttag(
         self, tag: str, attrs: list[tuple[str, str | None]]
     ) -> None:
-        if tag in ("style", "script"):
+        attr_dict = dict(attrs)
+        if self._is_skip_tag(tag, attr_dict):
             self._skip += 1
-            self._skip_stack.append((tag, dict(attrs)))
-        elif tag == "sup":
-            cls_attr = dict(attrs).get("class", "") or ""
-            if "reference" in cls_attr:
-                self._skip += 1
-                self._skip_stack.append((tag, dict(attrs)))
-        elif tag == "br":
+            self._skip_stack.append((tag, attr_dict))
+            return
+        if tag == "br":
             self._parts.append("\n")
 
     def handle_endtag(self, tag: str) -> None:
-        if self._skip_stack and self._skip_stack[-1][0] == tag:
-            self._skip -= 1
-            self._skip_stack.pop()
+        # Check if this closing tag matches the top of the skip stack
+        while self._skip_stack:
+            top_tag, _ = self._skip_stack[-1]
+            if top_tag == tag:
+                self._skip -= 1
+                self._skip_stack.pop()
+                break
+            else:
+                break
 
     def handle_data(self, data: str) -> None:
         if self._skip <= 0:
             self._parts.append(data)
 
     def get_text(self) -> str:
-        return "".join(self._parts).strip()
+        text = "".join(self._parts)
+        # Collapse excessive whitespace but preserve newlines from <br>
+        # Use a sentinel to protect <br> newlines
+        text = text.replace("\n", "\x00BR\x00")
+        text = re.sub(r'\s+', ' ', text)
+        # Restore <br> newlines from sentinel
+        text = text.replace("\x00BR\x00", "\n")
+        return text.strip()
 
 
 def html_to_text(html: str) -> str:
@@ -128,6 +172,50 @@ def sleep_and_maybe_die() -> None:
 # Wiktionary fetch
 # ---------------------------------------------------------------------------
 
+def _get_language_section_indices(sections: list[dict],
+                                  wiktionary_language: str) -> tuple[int, int]:
+    """Return (start_list_index, end_list_index) for the language section's descendants.
+
+    The start is the list position of the level-2 heading matching
+    *wiktionary_language*.  The end is the next level-2 heading's list
+    position (or len(sections) if none).  Only sections whose ``index``
+    field value is >= the language section's ``index`` are considered
+    descendants.
+    """
+    lang_start = None
+    lang_end = len(sections)
+    lang_index = 0
+    for i, s in enumerate(sections):
+        if int(s["level"]) == 2 and s["line"].strip() == wiktionary_language:
+            lang_start = i
+            lang_index = int(s["index"])
+            break
+    if lang_start is None:
+        return (-1, len(sections))
+
+    # Find the end: next level-2 heading
+    for i in range(lang_start + 1, len(sections)):
+        if int(sections[i]["level"]) == 2:
+            lang_end = i
+            break
+
+    return (lang_start, lang_end, lang_index)
+
+
+def _fetch_section_text(page_title: str, section_index: int) -> str:
+    """Fetch a single section by index and return plain text."""
+    sec_data = _get(API, {
+        "action": "parse",
+        "page": page_title,
+        "section": section_index,
+        "prop": "text",
+        "format": "json",
+    })
+    if sec_data is None:
+        return ""
+    return html_to_text(sec_data["parse"].get("text", {}).get("*", ""))
+
+
 def fetch_wiktionary(wiktionary_title: str, wiktionary_language: str) -> dict | None:
     """Return the parsed Wiktionary entry for *title* under *language*."""
     # Step 1: get sections
@@ -146,20 +234,24 @@ def fetch_wiktionary(wiktionary_title: str, wiktionary_language: str) -> dict | 
     if not sections:
         return None
 
-    # Find the level-2 section for the language
-    lang_section = None
-    for s in sections:
-        if int(s["level"]) == 2 and s["line"].strip() == wiktionary_language:
-            lang_section = s
-            break
-
-    if lang_section is None:
+    # Find the level-2 section for the language and its descendant range
+    lang_pos, lang_end, lang_index = _get_language_section_indices(
+        sections, wiktionary_language)
+    if lang_pos < 0:
         return None
 
-    lang_index = lang_section["index"]
+    page_title = parse.get("title", wiktionary_title)
+
+    # Build set of valid indices for this language section's descendants
+    valid_indices: set[int] = set()
+    for s in sections[lang_pos:lang_end]:
+        sidx = int(s["index"])
+        if sidx >= lang_index:
+            valid_indices.add(sidx)
+
     url = f"https://en.wiktionary.org/wiki/{wiktionary_title}#{wiktionary_language}"
 
-    # Step 2: fetch each relevant section
+    # Step 2: fetch each relevant section within the language scope
     etymology_parts: list[str] = []
     pronunciation_text = ""
     ipa_list: list[str] = []
@@ -167,55 +259,55 @@ def fetch_wiktionary(wiktionary_title: str, wiktionary_language: str) -> dict | 
     usage_notes_parts: list[str] = []
 
     # Sections to fetch: Etymology*, Pronunciation, PoS sections, Usage notes
-    target_prefixes = ("Etymology", "Pronunciation", "Usage notes")
     pos_tags = ("Noun", "Verb", "Adjective", "Adverb", "Interjection", "Phrase")
 
-    for prefix in target_prefixes:
-        for s in sections:
-            line = s["line"].strip()
-            if line.startswith(prefix) and int(s["level"]) > 2:
-                idx = s["index"]
-                sec_data = _get(API, {
-                    "action": "parse",
-                    "page": wiktionary_title,
-                    "section": idx,
-                    "prop": "text",
-                    "format": "json",
-                })
-                if sec_data is None:
-                    continue
+    for s in sections[lang_pos:lang_end]:
+        line = s["line"].strip()
+        sidx = int(s["index"])
+        level = int(s["level"])
+
+        # Etymology sections (level > 2, starts with "Etymology")
+        if line.startswith("Etymology") and level > 2 and sidx in valid_indices:
+            plain = _fetch_section_text(page_title, sidx)
+            if plain:
+                etymology_parts.append(plain)
+
+        # Pronunciation sections
+        elif line.startswith("Pronunciation") and level > 2 and sidx in valid_indices:
+            sec_data = _get(API, {
+                "action": "parse",
+                "page": wiktionary_title,
+                "section": sidx,
+                "prop": "text",
+                "format": "json",
+            })
+            if sec_data is not None:
                 sec_text = sec_data["parse"].get("text", {}).get("*", "")
                 plain = html_to_text(sec_text)
-                if prefix == "Etymology":
-                    etymology_parts.append(plain)
-                elif prefix == "Pronunciation":
-                    if plain:  # Only keep non-empty pronunciation
-                        pronunciation_text = plain
-                    # Extract IPA from <span class="IPA">
-                    # Re-parse just the pronunciation section for IPA spans
-                    _extract_ipa(sec_text, ipa_list)
-                elif prefix == "Usage notes":
-                    usage_notes_parts.append(plain)
+                if plain:
+                    pronunciation_text = plain
+                _extract_ipa(sec_text, ipa_list)
 
-    # Part-of-speech sections
-    for pos in pos_tags:
-        for s in sections:
-            line = s["line"].strip()
-            if line == pos and int(s["level"]) > 2:
-                idx = s["index"]
-                sec_data = _get(API, {
-                    "action": "parse",
-                    "page": wiktionary_title,
-                    "section": idx,
-                    "prop": "text",
-                    "format": "json",
-                })
-                if sec_data is None:
-                    continue
-                sec_text = sec_data["parse"].get("text", {}).get("*", "")
-                # Definitions are the <li> items of the first <ol> in the section
-                defs = _extract_definitions(sec_text)
-                definitions.extend(defs)
+        # Usage notes sections
+        elif line.startswith("Usage notes") and level > 2 and sidx in valid_indices:
+            plain = _fetch_section_text(page_title, sidx)
+            if plain:
+                usage_notes_parts.append(plain)
+
+        # Part-of-speech sections (exact match, level > 2)
+        elif line in pos_tags and level > 2 and sidx in valid_indices:
+            sec_data = _get(API, {
+                "action": "parse",
+                "page": wiktionary_title,
+                "section": sidx,
+                "prop": "text",
+                "format": "json",
+            })
+            if sec_data is None:
+                continue
+            sec_text = sec_data["parse"].get("text", {}).get("*", "")
+            defs = _extract_definitions(sec_text)
+            definitions.extend(defs)
 
     result: dict = {
         "title": wiktionary_title,
@@ -245,7 +337,11 @@ def _extract_ipa(html: str, out: list[str]) -> None:
 
 
 def _extract_definitions(html: str) -> list[str]:
-    """Extract <li> items from the first <ol> in the HTML."""
+    """Extract <li> items from the first <ol> in the HTML.
+
+    Only the li's OWN text is returned — nested <ul>, <dl>, <ol> children
+    (quotes, examples, synonyms) are excluded.
+    """
     # Find first <ol> and collect <li> contents
     m = re.search(r'<ol[^>]*>', html, re.IGNORECASE)
     if not m:
@@ -283,12 +379,59 @@ def _extract_definitions(html: str) -> list[str]:
             pos = nxt_close + 2
     ol_content = html[ol_start:nxt_close] if depth == 0 else html[ol_start:]
 
+    # Helper: strip nested <ul>/<dl>/<ol>/<div> blocks from a string
+    def strip_nested(block: str) -> str:
+        """Remove nested list/definition blocks, keeping top-level text."""
+        changed = True
+        while changed:
+            changed = False
+            for tag in ('ul', 'dl', 'ol', 'div'):
+                pattern = re.compile(
+                    r'<' + tag + r'(?:\s[^>]*)?>.*?</(?:' + tag + r')>',
+                    re.DOTALL | re.IGNORECASE)
+                if pattern.search(block):
+                    block = pattern.sub('', block)
+                    changed = True
+                    break
+        return block
+
+    # Use HTML-aware parsing to find top-level <li> elements
+    # We need to handle nested <li> inside <ul>/<ol> correctly
     defs: list[str] = []
-    for li_m in re.finditer(r'<li[^>]*>(.*?)</li>', ol_content, re.DOTALL | re.IGNORECASE):
-        li_text = html_to_text(li_m.group(1))
-        li_text = li_text.strip()
-        if li_text:
-            defs.append(truncate(li_text))
+    # Find all top-level <li> tags (not nested inside other <li>)
+    li_depth = 0
+    li_start = None
+    li_end = None
+    pos = 0
+    while pos < len(ol_content):
+        # Find next <li or </li>
+        li_open = ol_content.find('<li', pos)
+        li_close = ol_content.find('</li', pos)
+        if li_close == -1 and li_open == -1:
+            break
+        if li_open != -1 and (li_close == -1 or li_open < li_close):
+            # Found <li
+            if li_depth == 0:
+                li_start = li_open
+            li_depth += 1
+            pos = li_open + 4
+        elif li_close != -1 and (li_open == -1 or li_close < li_open):
+            # Found </li
+            li_depth -= 1
+            if li_depth == 0 and li_start is not None:
+                li_end = li_close + 6
+                li_content = ol_content[li_start + 4:li_end - 6]
+                # Strip nested blocks
+                li_content = strip_nested(li_content)
+                li_text = html_to_text(li_content)
+                li_text = li_text.strip()
+                if li_text:
+                    defs.append(truncate(li_text))
+                li_start = None
+            pos = li_close + 6
+        else:
+            pos += 1
+
     return defs
 
 
@@ -335,41 +478,81 @@ def fetch_wikipedia_language(language: str) -> dict | None:
 def fetch_wikipedia_word(transliteration: str, word: str) -> dict | None:
     """Fetch the Wikipedia article about the word/concept.
 
-    Returns null if the article doesn't mention the word or transliteration.
+    Returns null if no article is found.
+    Queries titles in order and takes the first hit whose extract contains
+    the word or transliteration (case-insensitive).
+    Follows redirects. Skips disambiguation pages.
     """
-    # Capitalise the transliteration for the title
-    title = transliteration.capitalize() if transliteration else None
-    if not title:
+    if not transliteration:
         return None
 
-    page = _get_page(WIKI_API, title, {
-        "action": "query",
-        "prop": "extracts|revisions",
-        "exintro": "1",
-        "explaintext": "1",
-        "rvprop": "ids",
-        "redirects": "1",
-        "format": "json",
-    })
-    if page is None:
+    # Build title candidates in strict priority order
+    titles: list[str] = []
+    # 1. Transliteration capitalised
+    titles.append(transliteration.capitalize())
+    # 2. Word (capitalised)
+    if word:
+        titles.append(word.capitalize())
+    # 3. "<Transliteration> (philosophy)"
+    titles.append(f"{transliteration.capitalize()} (philosophy)")
+    # 4. "<Transliteration> (concept)"
+    titles.append(f"{transliteration.capitalize()} (concept)")
+
+    # Deduplicate while preserving order
+    seen: set[str] = set()
+    unique_titles: list[str] = []
+    for t in titles:
+        if t and t not in seen:
+            seen.add(t)
+            unique_titles.append(t)
+
+    # Search terms to check in extract
+    search_terms = [t for t in [transliteration, word] if t]
+    if not search_terms:
         return None
 
-    extract = page.get("extract", "")
-    # Check if the extract mentions the word or transliteration (case-insensitive)
-    search_terms = [t for t in [word, transliteration] if t]
-    if search_terms:
-        combined = f"{word} {transliteration}".lower()
-        if combined not in extract.lower():
-            return None
+    for title in unique_titles:
+        page = _get_page(WIKI_API, title, {
+            "action": "query",
+            "prop": "extracts|revisions",
+            "exintro": "1",
+            "explaintext": "1",
+            "rvprop": "ids",
+            "redirects": "1",
+            "format": "json",
+        })
+        if page is None:
+            continue
 
-    result = {
-        "title": page["title"],
-        "url": f"https://en.wikipedia.org/wiki/{page['title']}",
-        "extract": truncate(html_to_text(page.get("extract", ""))),
-    }
-    rev = page.get("revisions", [{}])[0]
-    result["revid"] = rev.get("revid", 0)
-    return result
+        # Check for disambiguation
+        extract = page.get("extract", "") or ""
+        if extract and "may refer to" in extract.lower():
+            continue
+
+        # Check if extract contains the word or transliteration (case-insensitive),
+        # OR if the page title itself is the transliteration/word (handles
+        # non-Latin scripts where the extract may not contain the Romanised form)
+        extract_lower = extract.lower()
+        title_lower = page.get("title", "").lower()
+        title_matches = any(
+            term.lower() == title_lower or
+            term.lower() in title_lower or
+            title_lower in term.lower()
+            for term in search_terms)
+        extract_matches = any(term.lower() in extract_lower for term in search_terms)
+        if not (extract_matches or title_matches):
+            continue
+
+        result = {
+            "title": page["title"],
+            "url": f"https://en.wikipedia.org/wiki/{page['title']}",
+            "extract": truncate(html_to_text(extract)),
+        }
+        rev = page.get("revisions", [{}])[0]
+        result["revid"] = rev.get("revid", 0)
+        return result
+
+    return None
 
 
 # ---------------------------------------------------------------------------
