@@ -6,6 +6,7 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
+import com.code7.wordoftheworld.ui.today.TodayViewModel
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -17,21 +18,54 @@ class WotwNavHostTest {
     @get:Rule
     val composeTestRule = createComposeRule()
 
+    private val testUiState =
+        TodayViewModel.TodayUiState.Ready(
+            com.code7.wordoftheworld.data.pack.Word(
+                id = "test",
+                word = "test",
+                transliteration = "",
+                partOfSpeech = com.code7.wordoftheworld.data.pack.PartOfSpeech.NOUN,
+                meaning = "test",
+                language =
+                    com.code7.wordoftheworld.data.pack.Language(
+                        name = "Test",
+                        nativeName = "Test",
+                        iso6393 = "test",
+                        familyPath = emptyList(),
+                        script = "Latn",
+                        speakersApprox = "0",
+                    ),
+                regions = emptyList(),
+                continent = com.code7.wordoftheworld.data.pack.Continent.NORTH_AMERICA,
+                category = com.code7.wordoftheworld.data.pack.Category.EVERYDAY,
+                etymology = emptyList(),
+                culture = "",
+                facts = emptyList(),
+                relatedEnglish = emptyList(),
+                sources = emptyList(),
+                review =
+                    com.code7.wordoftheworld.data.pack.Review(
+                        status = com.code7.wordoftheworld.data.pack.ReviewStatus.DRAFT,
+                    ),
+            ),
+            false,
+        )
+
     @Test
     fun startsOnToday() {
         composeTestRule.setContent {
             WordOfTheWorldTheme {
-                WotwNavHost()
+                WotwNavHost(todayUiState = testUiState)
             }
         }
-        composeTestRule.onNodeWithText("Today screen").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Word of the World").assertIsDisplayed()
     }
 
     @Test
     fun clickingExploreTabShowsExploreScreen() {
         composeTestRule.setContent {
             WordOfTheWorldTheme {
-                WotwNavHost()
+                WotwNavHost(todayUiState = testUiState)
             }
         }
         composeTestRule.onNodeWithText("Explore").performClick()
@@ -42,7 +76,7 @@ class WotwNavHostTest {
     fun clickingFavoritesTabShowsFavoritesScreen() {
         composeTestRule.setContent {
             WordOfTheWorldTheme {
-                WotwNavHost()
+                WotwNavHost(todayUiState = testUiState)
             }
         }
         composeTestRule.onNodeWithText("Favorites").performClick()
@@ -53,7 +87,7 @@ class WotwNavHostTest {
     fun clickingSettingsTabShowsSettingsScreen() {
         composeTestRule.setContent {
             WordOfTheWorldTheme {
-                WotwNavHost()
+                WotwNavHost(todayUiState = testUiState)
             }
         }
         composeTestRule.onNodeWithText("Settings").performClick()

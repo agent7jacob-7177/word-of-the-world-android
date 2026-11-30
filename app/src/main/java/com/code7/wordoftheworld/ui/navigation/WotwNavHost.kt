@@ -13,11 +13,13 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -27,6 +29,10 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.code7.wordoftheworld.R
+import com.code7.wordoftheworld.WotwApp
+import com.code7.wordoftheworld.ui.today.TodayScreen
+import com.code7.wordoftheworld.ui.today.TodayViewModel
+import com.code7.wordoftheworld.ui.todayViewModel
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -54,8 +60,29 @@ private data class NavItem(
 )
 
 @Composable
-private fun TodayDestination() {
-    Text(text = "Today screen")
+private fun TodayDestination(
+    viewModel: TodayViewModel? = null,
+    uiState: TodayViewModel.TodayUiState? = null,
+) {
+    val state =
+        uiState ?: run {
+            val vm =
+                viewModel ?: run {
+                    val context = LocalContext.current
+                    val app = context.applicationContext as WotwApp
+                    app.todayViewModel()
+                }
+            val s by vm.uiState.collectAsState(TodayViewModel.TodayUiState.Loading)
+            s
+        }
+    TodayScreen(
+        uiState = state,
+        onToggleFavorite = {
+            if (viewModel != null) {
+                viewModel.toggleFavorite()
+            }
+        },
+    )
 }
 
 @Composable
@@ -82,6 +109,8 @@ private fun WordDestination(id: String) {
 fun WotwNavHost(
     navController: NavHostController = rememberNavController(),
     modifier: Modifier = Modifier,
+    todayViewModel: TodayViewModel? = null,
+    todayUiState: TodayViewModel.TodayUiState? = null,
 ) {
     var selectedItem by rememberSaveable { mutableIntStateOf(0) }
     val items = listOf(TodayRoute, ExploreRoute, FavoritesRoute, SettingsRoute)
@@ -126,7 +155,7 @@ fun WotwNavHost(
             startDestination = TodayRoute,
             modifier = Modifier.padding(innerPadding),
         ) {
-            composable<TodayRoute> { TodayDestination() }
+            composable<TodayRoute> { TodayDestination(todayViewModel, todayUiState) }
             composable<ExploreRoute> { ExploreDestination() }
             composable<FavoritesRoute> { FavoritesDestination() }
             composable<SettingsRoute> { SettingsDestination() }
