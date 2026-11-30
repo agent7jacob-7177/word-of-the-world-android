@@ -55,6 +55,8 @@ def _fake_urlopen(req: object, timeout: int = 20) -> _FakeResponse:
     if "wiktionary.org" in url:
         if "prop=sections" in url or "prop=tocdata" in url:
             return _FakeResponse(_load_fixture("hygge_wiktionary_sections.json"))
+        if "prop=text" in url and "section=" not in url:
+            return _FakeResponse(_load_fixture("hygge_wiktionary_page.json"))
         if "section=9" in url:
             return _FakeResponse(_load_fixture("hygge_wiktionary_etymology.json"))
         if "section=10" in url:
@@ -407,3 +409,18 @@ class TestDefinitionExtractionDirect(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestFullPageScoping(unittest.TestCase):
+    """Regression: render the full page so etymology templates resolve (no Lua errors), scope to Danish."""
+
+    @patch("fetch.urllib.request.urlopen", _fake_urlopen)
+    @patch("fetch.time.sleep", lambda s: None)
+    def test_danish_etymology_resolved_and_clean(self) -> None:
+        w = fetch.fetch_wiktionary("hygge", "Danish")
+        ety = w["etymology"]
+        self.assertIn("Old Norse", ety)
+        self.assertFalse(ety.startswith("edit"))
+        self.assertNotIn("Lua error", ety)
+        self.assertNotIn("Borrowed from Danish", ety)
+        self.assertFalse(any("Swedish" in d for d in w["definitions"]))

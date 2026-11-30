@@ -35,6 +35,10 @@ MAX_TEXT_LEN = 4000
 # HTML -> plain text
 # ---------------------------------------------------------------------------
 
+_VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source",
+              "track", "wbr"}
+
+
 class _HTMLToText(HTMLParser):
     """Strip HTML tags, keep text, drop unwanted elements."""
 
@@ -82,23 +86,22 @@ class _HTMLToText(HTMLParser):
         self, tag: str, attrs: list[tuple[str, str | None]]
     ) -> None:
         attr_dict = dict(attrs)
-        if self._is_skip_tag(tag, attr_dict):
-            self._skip += 1
-            self._skip_stack.append((tag, attr_dict))
+        if tag in _VOID_TAGS:
+            if tag == "br" and self._skip <= 0:
+                self._parts.append("\n")
             return
-        if tag == "br":
-            self._parts.append("\n")
+        if self._skip > 0:
+            # inside a skipped element: track nesting so the matching close tag ends the skip
+            self._skip += 1
+            return
+        if self._is_skip_tag(tag, attr_dict):
+            self._skip = 1
 
     def handle_endtag(self, tag: str) -> None:
-        # Check if this closing tag matches the top of the skip stack
-        while self._skip_stack:
-            top_tag, _ = self._skip_stack[-1]
-            if top_tag == tag:
-                self._skip -= 1
-                self._skip_stack.pop()
-                break
-            else:
-                break
+        if tag in _VOID_TAGS:
+            return
+        if self._skip > 0:
+            self._skip -= 1
 
     def handle_data(self, data: str) -> None:
         if self._skip <= 0:
@@ -216,6 +219,29 @@ def _fetch_section_text(page_title: str, section_index: int) -> str:
     return html_to_text(sec_data["parse"].get("text", {}).get("*", ""))
 
 
+_HEADING_RE = re.compile(
+    r'<div class="mw-heading mw-heading(\d)"[^>]*>\s*<h\d[^>]*>(.*?)</h\d>', re.DOTALL)
+
+
+def _split_sections(html: str) -> list[tuple[str, int, str]]:
+    """Split rendered section HTML into (heading, level, body_html) chunks.
+
+    Each body runs to the next heading of ANY level, so a part-of-speech chunk never
+    contains its Declension/Descendants/Translations subsections.
+    """
+    out: list[tuple[str, int, str]] = []
+    matches = list(_HEADING_RE.finditer(html))
+    for i, m in enumerate(matches):
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(html)
+        title = html_to_text(m.group(2))
+        body = html[m.end():end]
+        # drop the "[edit]" link that follows the <hN> inside the heading div
+        body = re.sub(r'^\s*<span class="mw-editsection">.*?</span>\s*</span>\s*</div>', "", body, count=1,
+                      flags=re.DOTALL)
+        out.append((title, int(m.group(1)), body))
+    return out
+
+
 def fetch_wiktionary(wiktionary_title: str, wiktionary_language: str) -> dict | None:
     """Return the parsed Wiktionary entry for *title* under *language*."""
     # Step 1: get sections
@@ -258,56 +284,52 @@ def fetch_wiktionary(wiktionary_title: str, wiktionary_language: str) -> dict | 
     definitions: list[str] = []
     usage_notes_parts: list[str] = []
 
-    # Sections to fetch: Etymology*, Pronunciation, PoS sections, Usage notes
+    # Sections to use: Etymology*, Pronunciation, PoS sections, Usage notes
     pos_tags = ("Noun", "Verb", "Adjective", "Adverb", "Interjection", "Phrase")
 
-    for s in sections[lang_pos:lang_end]:
-        line = s["line"].strip()
-        sidx = int(s["index"])
-        level = int(s["level"])
+    # Render the whole language (L2) section in ONE request. Rendering a subsection on its
+    # own loses the L2 context and Wiktionary's etymology templates then emit Lua errors
+    # instead of the language/term names ("From <error>, from <error>").
+    # Even rendering just the L2 section loses context, so render the full page once and
+    # slice out the language block (from its level-2 heading to the next level-2 heading).
+    page_data = _get(API, {
+        "action": "parse",
+        "page": page_title,
+        "prop": "text",
+        "format": "json",
+    })
+    if page_data is None:
+        return None
+    page_html = page_data["parse"].get("text", {}).get("*", "")
+    chunks = _split_sections(page_html)
+    in_lang = False
+    lang_chunks: list[tuple[str, int, str]] = []
+    for line, level, sec_text in chunks:
+        if level == 2:
+            in_lang = line.strip() == wiktionary_language
+            continue
+        if in_lang:
+            lang_chunks.append((line, level, sec_text))
 
-        # Etymology sections (level > 2, starts with "Etymology")
-        if line.startswith("Etymology") and level > 2 and sidx in valid_indices:
-            plain = _fetch_section_text(page_title, sidx)
+    for line, level, sec_text in lang_chunks:
+        line = line.strip()
+        if level <= 2:
+            continue
+        if line.startswith("Etymology"):
+            plain = html_to_text(sec_text)
             if plain:
                 etymology_parts.append(plain)
-
-        # Pronunciation sections
-        elif line.startswith("Pronunciation") and level > 2 and sidx in valid_indices:
-            sec_data = _get(API, {
-                "action": "parse",
-                "page": wiktionary_title,
-                "section": sidx,
-                "prop": "text",
-                "format": "json",
-            })
-            if sec_data is not None:
-                sec_text = sec_data["parse"].get("text", {}).get("*", "")
-                plain = html_to_text(sec_text)
-                if plain:
-                    pronunciation_text = plain
-                _extract_ipa(sec_text, ipa_list)
-
-        # Usage notes sections
-        elif line.startswith("Usage notes") and level > 2 and sidx in valid_indices:
-            plain = _fetch_section_text(page_title, sidx)
+        elif line.startswith("Pronunciation"):
+            plain = html_to_text(sec_text)
+            if plain:
+                pronunciation_text = plain
+            _extract_ipa(sec_text, ipa_list)
+        elif line.startswith("Usage notes"):
+            plain = html_to_text(sec_text)
             if plain:
                 usage_notes_parts.append(plain)
-
-        # Part-of-speech sections (exact match, level > 2)
-        elif line in pos_tags and level > 2 and sidx in valid_indices:
-            sec_data = _get(API, {
-                "action": "parse",
-                "page": wiktionary_title,
-                "section": sidx,
-                "prop": "text",
-                "format": "json",
-            })
-            if sec_data is None:
-                continue
-            sec_text = sec_data["parse"].get("text", {}).get("*", "")
-            defs = _extract_definitions(sec_text)
-            definitions.extend(defs)
+        elif line in pos_tags:
+            definitions.extend(_extract_definitions(sec_text))
 
     result: dict = {
         "title": wiktionary_title,
