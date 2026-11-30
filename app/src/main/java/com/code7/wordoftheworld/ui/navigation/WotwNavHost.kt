@@ -31,10 +31,10 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.WotwApp
+import com.code7.wordoftheworld.ui.appViewModelFactory
 import com.code7.wordoftheworld.ui.settings.SettingsScreen
 import com.code7.wordoftheworld.ui.today.TodayScreen
 import com.code7.wordoftheworld.ui.today.TodayViewModel
-import com.code7.wordoftheworld.ui.todayViewModel
 import kotlinx.serialization.Serializable
 
 @Serializable
@@ -66,24 +66,17 @@ private fun TodayDestination(
     viewModel: TodayViewModel? = null,
     uiState: TodayViewModel.TodayUiState? = null,
 ) {
-    val state =
-        uiState ?: run {
-            val vm =
-                viewModel ?: run {
-                    val context = LocalContext.current
-                    val app = context.applicationContext as WotwApp
-                    app.todayViewModel()
-                }
-            val s by vm.uiState.collectAsState(TodayViewModel.TodayUiState.Loading)
-            s
-        }
+    if (uiState != null) {
+        TodayScreen(uiState = uiState, onToggleFavorite = { viewModel?.toggleFavorite() })
+        return
+    }
+    val vm =
+        viewModel ?: androidx.lifecycle.viewmodel.compose
+            .viewModel<TodayViewModel>(factory = appViewModelFactory())
+    val state by vm.uiState.collectAsState(TodayViewModel.TodayUiState.Loading)
     TodayScreen(
         uiState = state,
-        onToggleFavorite = {
-            if (viewModel != null) {
-                viewModel.toggleFavorite()
-            }
-        },
+        onToggleFavorite = vm::toggleFavorite,
     )
 }
 
