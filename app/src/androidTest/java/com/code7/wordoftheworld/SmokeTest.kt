@@ -88,7 +88,7 @@ class SmokeTest {
 
     @Test
     fun bottomBarShowsAllTabs() {
-        listOf(R.string.tab_today, R.string.tab_explore, R.string.tab_favorites, R.string.tab_settings)
+        listOf(R.string.tab_today, R.string.tab_explore, R.string.tab_passport, R.string.tab_settings)
             .forEach { waitFor(hasText(str(it))) }
     }
 
@@ -123,7 +123,7 @@ class SmokeTest {
         tap(add)
         waitFor(remove)
 
-        tab(R.string.tab_favorites).performClick()
+        tab(R.string.tab_passport).performClick()
         waitFor(openWord)
 
         tab(R.string.tab_today).performClick()
@@ -131,7 +131,7 @@ class SmokeTest {
         tap(remove)
         waitFor(add)
 
-        tab(R.string.tab_favorites).performClick()
+        tab(R.string.tab_passport).performClick()
         waitGone(openWord)
     }
 

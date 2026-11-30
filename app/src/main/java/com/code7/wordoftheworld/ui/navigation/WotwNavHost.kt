@@ -4,7 +4,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Explore
-import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Public
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Today
 import androidx.compose.material3.Icon
@@ -32,12 +32,13 @@ import androidx.navigation.navArgument
 import androidx.navigation.toRoute
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.WotwApp
+import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.ui.appViewModelFactory
 import com.code7.wordoftheworld.ui.detail.DetailScreen
 import com.code7.wordoftheworld.ui.explore.ExploreScreen
 import com.code7.wordoftheworld.ui.exploreViewModel
-import com.code7.wordoftheworld.ui.favorites.FavoritesScreen
-import com.code7.wordoftheworld.ui.favoritesViewModel
+import com.code7.wordoftheworld.ui.passport.PassportScreen
+import com.code7.wordoftheworld.ui.quiz.QuizScreen
 import com.code7.wordoftheworld.ui.settings.SettingsScreen
 import com.code7.wordoftheworld.ui.today.TodayScreen
 import com.code7.wordoftheworld.ui.today.TodayViewModel
@@ -50,7 +51,14 @@ object TodayRoute
 object ExploreRoute
 
 @Serializable
-object FavoritesRoute
+object PassportRoute
+
+/** Full-screen quiz flow; [mode] is a [QuizMode] name. */
+@Serializable
+data class QuizRoute(
+    val wordId: String,
+    val mode: String,
+)
 
 @Serializable
 object SettingsRoute
@@ -101,15 +109,15 @@ fun WotwNavHost(
     todayUiState: TodayViewModel.TodayUiState? = null,
 ) {
     var selectedItem by rememberSaveable { mutableIntStateOf(0) }
-    val items = listOf(TodayRoute, ExploreRoute, FavoritesRoute, SettingsRoute)
+    val items = listOf(TodayRoute, ExploreRoute, PassportRoute, SettingsRoute)
     val labels =
         listOf(
             R.string.tab_today,
             R.string.tab_explore,
-            R.string.tab_favorites,
+            R.string.tab_passport,
             R.string.tab_settings,
         )
-    val icons = listOf(Icons.Default.Today, Icons.Default.Explore, Icons.Default.Favorite, Icons.Default.Settings)
+    val icons = listOf(Icons.Default.Today, Icons.Default.Explore, Icons.Default.Public, Icons.Default.Settings)
 
     val navBarItems =
         items.mapIndexed { index: Int, route: Any ->
@@ -175,10 +183,21 @@ private fun WotwNavGraph(
                 viewModel = exploreViewModel(),
             )
         }
-        composable<FavoritesRoute> {
-            FavoritesScreen(
-                onOpenWord = { navController.navigate(DetailRoute(it)) },
-                viewModel = favoritesViewModel(),
+        composable<PassportRoute> {
+            PassportScreen(onOpenWord = { navController.navigate(DetailRoute(it)) })
+        }
+        composable<QuizRoute> { entry ->
+            val route = entry.toRoute<QuizRoute>()
+            QuizScreen(
+                wordId = route.wordId,
+                mode = QuizMode.valueOf(route.mode),
+                onClose = { navController.popBackStack() },
+                onOpenPassport = {
+                    navController.navigate(PassportRoute) {
+                        popUpTo(navController.graph.startDestinationId) { saveState = true }
+                        launchSingleTop = true
+                    }
+                },
             )
         }
         composable<SettingsRoute> { SettingsScreen() }
