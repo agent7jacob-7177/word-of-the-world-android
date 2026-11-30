@@ -92,6 +92,43 @@ def parse_llm_json(text: str) -> dict | None:
         return None
 
 
+_MAP_PATH = os.path.join(os.path.dirname(__file__), "../../app/src/main/assets/map/countries.json")
+# Countries too small for the 1:110m map: (lon, lat, name)
+_SMALL_COUNTRIES = {
+    "CW": (-68.99, 12.17, "Curaçao"), "HK": (114.17, 22.32, "Hong Kong"), "MT": (14.38, 35.94, "Malta"),
+    "MU": (57.55, -20.28, "Mauritius"), "MV": (73.22, 3.20, "Maldives"), "SC": (55.49, -4.68, "Seychelles"),
+    "TO": (-175.20, -21.18, "Tonga"), "WS": (-172.10, -13.76, "Samoa"), "SG": (103.82, 1.35, "Singapore"),
+}
+_MAP_CACHE: dict | None = None
+
+
+def _map() -> dict:
+    global _MAP_CACHE
+    if _MAP_CACHE is None:
+        try:
+            with open(_MAP_PATH, encoding="utf-8") as f:
+                _MAP_CACHE = json.load(f).get("countries", {})
+        except OSError:
+            _MAP_CACHE = {}
+    return _MAP_CACHE
+
+
+def _centroid(iso2: str) -> tuple[float, float] | None:
+    c = _map().get(iso2)
+    if c and c.get("centroid"):
+        return float(c["centroid"][0]), float(c["centroid"][1])
+    if iso2 in _SMALL_COUNTRIES:
+        return _SMALL_COUNTRIES[iso2][0], _SMALL_COUNTRIES[iso2][1]
+    return None
+
+
+def _country_name(iso2: str) -> str | None:
+    c = _map().get(iso2)
+    if c:
+        return c.get("name")
+    return _SMALL_COUNTRIES.get(iso2, (0, 0, None))[2]
+
+
 def build_sources(raw: dict, row: dict) -> list[dict]:
     """Sources come from the raw file only (Wiktionary entry + Wikipedia language and word articles)."""
     sources, seen = [], set()
@@ -134,6 +171,27 @@ def force_fields(word_data: dict, raw: dict, row: dict, model: str = "unknown") 
     urls = {s["url"] for s in sources}
     facts = word_data.get("facts") if isinstance(word_data.get("facts"), list) else []
     word_data["facts"] = [f for f in facts if isinstance(f, dict) and f.get("source_url") in urls]
+
+    # Regions: coordinates come from the bundled map (country centroid), never the model.
+    regions = word_data.get("regions") if isinstance(word_data.get("regions"), list) else []
+    if not regions:
+        regions = [{"country_iso2": row["country_iso2"], "name": row["country_iso2"]}]
+    for reg in regions:
+        if not isinstance(reg, dict):
+            continue
+        iso2 = str(reg.get("country_iso2") or row["country_iso2"]).upper()
+        reg["country_iso2"] = iso2
+        lonlat = _centroid(iso2)
+        if lonlat:
+            reg["lon"], reg["lat"] = lonlat
+        if not reg.get("name"):
+            reg["name"] = _country_name(iso2) or iso2
+    word_data["regions"] = [r for r in regions if isinstance(r, dict) and _centroid(r["country_iso2"])]
+
+    # speakers_approx is optional in practice: say so plainly instead of guessing.
+    lang = word_data["language"]
+    if not isinstance(lang.get("speakers_approx"), str) or not lang["speakers_approx"].strip():
+        lang["speakers_approx"] = "unknown"
 
     # Review
     word_data["review"] = {
@@ -209,6 +267,7 @@ def main(argv: list[str]) -> int:
     parser.add_argument("--force", action="store_true", help="Overwrite existing output files")
     parser.add_argument("--endpoint", default="http://localhost:8336/v1", help="LLM API endpoint base URL")
     parser.add_argument("--model", default="qwen3.6-35b-a3b", help="Model name for the request")
+    parser.add_argument("--attempts", type=int, default=2, help="Model attempts per word (retries see the errors)")
     args = parser.parse_args(argv)
 
     # Load wordlist
@@ -257,7 +316,7 @@ def main(argv: list[str]) -> int:
         }
 
         attempt = 0
-        while attempt < 2:
+        while attempt < args.attempts:
             try:
                 resp = post_json(endpoint_url, payload)
                 # Extract content from response
@@ -283,11 +342,15 @@ def main(argv: list[str]) -> int:
                     print(f"DRAFT {wid}")
                     break
 
-                if attempt == 0:
+                if attempt < args.attempts - 1:
                     # Retry with error appended
                     err_str = "; ".join(errs)
                     payload["messages"].append({"role": "assistant", "content": content})
-                    payload["messages"].append({"role": "user", "content": f"Validation errors: {err_str}. Output the corrected complete JSON object only."})
+                    hint = ""
+                    if "facts" in err_str:
+                        hint = (" You need 2-4 facts, each with source_url exactly one of the allowed source URLs;"
+                                " the Wikipedia language article is an allowed source for facts about the language.")
+                    payload["messages"].append({"role": "user", "content": f"Validation errors: {err_str}.{hint} Output the corrected complete JSON object only."})
                     attempt += 1
                     continue
 
