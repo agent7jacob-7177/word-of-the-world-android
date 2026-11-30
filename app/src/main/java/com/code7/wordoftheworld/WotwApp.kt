@@ -14,6 +14,7 @@ class WotwApp : Application() {
     override fun onCreate() {
         super.onCreate()
         container = AppContainer(this)
+        container.notificationSync.start(applicationScope)
         applicationScope.launch {
             container.packRepository.load()
             container.packUpdater.checkForUpdate()

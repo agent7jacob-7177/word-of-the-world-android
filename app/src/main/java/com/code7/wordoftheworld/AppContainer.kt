@@ -3,10 +3,13 @@ package com.code7.wordoftheworld
 import android.content.Context
 import com.code7.wordoftheworld.data.pack.AssetPackSource
 import com.code7.wordoftheworld.data.pack.PackRepository
+import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.settings.SettingsRepository
 import com.code7.wordoftheworld.data.update.PackUpdater
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
+import com.code7.wordoftheworld.notify.NotificationScheduler
+import com.code7.wordoftheworld.notify.NotificationSync
 import com.code7.wordoftheworld.speech.AndroidPronouncer
 import com.code7.wordoftheworld.speech.Pronouncer
 import io.ktor.client.HttpClient
@@ -15,7 +18,8 @@ import kotlinx.serialization.json.Json
 import java.io.File
 
 class AppContainer(
-    @Suppress("UnusedPrivateProperty") context: Context,
+    context: Context,
+    bundledPack: PackSource = AssetPackSource(context, "content/pack.json"),
 ) {
     val json: Json =
         Json {
@@ -23,7 +27,7 @@ class AppContainer(
         }
 
     val packRepository by lazy {
-        PackRepository(AssetPackSource(context, "content/pack.json"), File(context.filesDir, "pack-cache.json"), json)
+        PackRepository(bundledPack, File(context.filesDir, "pack-cache.json"), json)
     }
     val database by lazy { WotwDatabase.create(context) }
     val userRepository by lazy { UserRepository(database.userDao()) }
@@ -36,6 +40,15 @@ class AppContainer(
             packRepository,
             settingsRepository,
             lastCheckFile = File(context.cacheDir, "pack-last-check"),
+        )
+    }
+    val notificationScheduler by lazy { NotificationScheduler(context) }
+    val notificationSync by lazy {
+        NotificationSync(
+            settingsRepository.notificationsEnabled,
+            settingsRepository.notificationTime,
+            schedule = { notificationScheduler.schedule(it) },
+            cancel = { notificationScheduler.cancel() },
         )
     }
 }
