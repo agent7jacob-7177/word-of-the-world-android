@@ -21,9 +21,16 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -69,9 +76,16 @@ fun HeroCard(
 
 @Composable
 private fun WordHeader(word: Word) {
+    val heroDescription =
+        if (word.transliteration.isNotEmpty()) {
+            "${word.word}, ${word.transliteration}"
+        } else {
+            word.word
+        }
     Text(
         text = word.word,
         style = MaterialTheme.typography.displayMedium,
+        modifier = Modifier.semantics { contentDescription = heroDescription },
     )
     if (word.transliteration.isNotEmpty() && word.transliteration != word.word) {
         Text(
@@ -158,27 +172,35 @@ private fun FavoriteButton(
     isFavorite: Boolean,
     onToggleFavorite: () -> Unit,
 ) {
+    var currentFavorite by remember { mutableStateOf(isFavorite) }
+    val stateDesc =
+        stringResource(
+            if (currentFavorite) R.string.a11y_favorite_on else R.string.a11y_favorite_off,
+        )
     IconButton(
-        onClick = onToggleFavorite,
-        modifier = Modifier.size(48.dp),
+        onClick = {
+            currentFavorite = !currentFavorite
+            onToggleFavorite()
+        },
+        modifier = Modifier.size(48.dp).semantics { stateDescription = stateDesc },
     ) {
         Icon(
             imageVector =
-                if (isFavorite) {
+                if (currentFavorite) {
                     Icons.Filled.Favorite
                 } else {
                     Icons.Outlined.FavoriteBorder
                 },
             contentDescription =
                 stringResource(
-                    if (isFavorite) {
+                    if (currentFavorite) {
                         R.string.remove_favorite
                     } else {
                         R.string.add_favorite
                     },
                 ),
             tint =
-                if (isFavorite) {
+                if (currentFavorite) {
                     MaterialTheme.colorScheme.error
                 } else {
                     MaterialTheme.colorScheme.onSurface

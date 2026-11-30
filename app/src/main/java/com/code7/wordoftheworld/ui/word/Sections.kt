@@ -14,6 +14,8 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.data.pack.Fact
@@ -38,6 +40,7 @@ fun LanguageSection(
             Text(
                 text = stringResource(R.string.language_section_title),
                 style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.semantics { heading() },
             )
             Text(
                 text = language.name,
@@ -86,6 +89,7 @@ fun CultureSection(
             Text(
                 text = stringResource(R.string.culture_section_title),
                 style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.semantics { heading() },
             )
             Text(
                 text = text,
@@ -110,6 +114,7 @@ fun FactsSection(
             Text(
                 text = stringResource(R.string.facts_section_title),
                 style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.semantics { heading() },
             )
             if (facts.isNotEmpty()) {
                 LazyColumn(
@@ -158,6 +163,7 @@ fun SourcesFooter(
             Text(
                 text = stringResource(R.string.sources_section_title),
                 style = MaterialTheme.typography.titleMedium,
+                modifier = Modifier.semantics { heading() },
             )
             sources.forEach { source ->
                 Text(
