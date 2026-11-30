@@ -13,6 +13,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
+import com.code7.wordoftheworld.share.rememberShareAction
 import com.code7.wordoftheworld.ui.word.WordContent
 
 @Composable
@@ -21,6 +22,7 @@ fun TodayScreen(
     onToggleFavorite: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
+    val share = rememberShareAction()
     Column(
         modifier = modifier.fillMaxSize(),
         horizontalAlignment = Alignment.CenterHorizontally,
@@ -64,7 +66,7 @@ fun TodayScreen(
                     isFavorite = uiState.isFavorite,
                     onToggleFavorite = { onToggleFavorite?.invoke() },
                     onPronounce = null,
-                    onShare = {},
+                    onShare = { share(uiState.word) },
                 )
             }
         }
