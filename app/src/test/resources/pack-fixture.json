@@ -1,0 +1,229 @@
+{
+  "pack_version": 1,
+  "generated_at": "2026-11-30T12:00:00Z",
+  "launch_date": "2027-01-01",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Word content adapted from Wiktionary and Wikipedia contributors, CC BY-SA 4.0.",
+  "schedule": ["komorebi-jpn", "ubuntu-zul", "saudade-por"],
+  "words": [
+    {
+      "id": "komorebi-jpn",
+      "word": "木漏れ日",
+      "transliteration": "komorebi",
+      "ipa": "[ko.mo.ɾe.bi]",
+      "part_of_speech": "noun",
+      "meaning": "Sunlight filtering through the leaves of trees on a summer day",
+      "literal_meaning": "leaking sunlight",
+      "example": {
+        "text": "木漏れ日の道を歩くのが好きです。",
+        "translation": "I like walking along the path in the dappled sunlight."
+      },
+      "language": {
+        "name": "Japanese",
+        "native_name": "日本語",
+        "iso639_3": "jpn",
+        "family_path": ["Japonic", "Altaic", "Indo-European"],
+        "script": "Hiragana, Kanji",
+        "speakers_approx": "about 125 million"
+      },
+      "regions": [
+        {
+          "country_iso2": "JP",
+          "name": "Japan",
+          "lat": 36.2,
+          "lon": 138.3
+        }
+      ],
+      "continent": "Asia",
+      "category": "nature",
+      "etymology": [
+        {
+          "stage": 1,
+          "form": "木 + 漏れ + 日",
+          "language": "Japanese",
+          "era": "Edo period",
+          "note": "A compound of tree (木), leak/leak out (漏れ), and sun/day (日), describing sunlight seeping through foliage."
+        }
+      ],
+      "culture": "Komorebi is one of those Japanese words that has no direct English equivalent. It captures a very specific quality of light that is deeply appreciated in Japanese aesthetics, especially during the summer months when the canopy of deciduous trees creates a shimmering pattern of light and shadow on the ground. The word evokes a sense of tranquility and is often associated with walking through a forest or a traditional Japanese garden. It appears frequently in haiku and tanka poetry, where the interplay of light and nature is a central theme. In modern Japan, komorebi is also used metaphorically to describe moments of clarity or insight that filter through the noise of daily life, much like sunlight filters through a dense canopy of leaves.",
+      "facts": [
+        {
+          "text": "Komorebi is considered one of the most beautiful words in the Japanese language by native speakers who have no direct English equivalent.",
+          "source_url": "https://en.wiktionary.org/wiki/木漏れ日"
+        },
+        {
+          "text": "The concept of komorebi is closely related to the Japanese aesthetic principle of 'yūgen', which refers to a profound sense of beauty that is suggested rather than explicitly stated.",
+          "source_url": "https://en.wikipedia.org/wiki/Y%C5%ABgen"
+        }
+      ],
+      "related_english": ["dappled sunlight", "sunbeams", "filtering light"],
+      "sources": [
+        {
+          "title": "Wiktionary — 木漏れ日",
+          "url": "https://en.wiktionary.org/wiki/木漏れ日",
+          "license": "CC BY-SA 4.0",
+          "revid": 12345678
+        },
+        {
+          "title": "Wikipedia — Yūgen",
+          "url": "https://en.wikipedia.org/wiki/Y%C5%ABgen",
+          "license": "CC BY-SA 4.0",
+          "revid": 98765432
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "drafted_by": "agent07",
+        "checked_by": "jacob",
+        "approved_by": "jacob",
+        "flags": []
+      }
+    },
+    {
+      "id": "ubuntu-zul",
+      "word": "ubuntu",
+      "transliteration": "ubuntu",
+      "ipa": "[ú.βú.βù]",
+      "part_of_speech": "noun",
+      "meaning": "A quality of being compassionate, generous, and hospitable toward others",
+      "literal_meaning": "humanity toward others",
+      "example": {
+        "text": "Umuntu ngumuntu ngabantu.",
+        "translation": "A person is a person through other people."
+      },
+      "language": {
+        "name": "Zulu",
+        "native_name": "isiZulu",
+        "iso639_3": "zul",
+        "family_path": ["Niger-Congo", "Bantu", "Nguni"],
+        "script": "Latin",
+        "speakers_approx": "about 12 million"
+      },
+      "regions": [
+        {
+          "country_iso2": "ZA",
+          "name": "South Africa",
+          "lat": -29.86,
+          "lon": 31.02
+        }
+      ],
+      "continent": "Africa",
+      "category": "philosophy",
+      "etymology": [
+        {
+          "stage": 1,
+          "form": "umuntu + ubuntu",
+          "language": "Zulu",
+          "era": "Traditional",
+          "note": "Derived from the Bantu noun class prefix umu- (person) and the abstract noun class ubuntu, expressing the concept of personhood through community."
+        }
+      ],
+      "culture": "Ubuntu is a Nguni Bantu philosophical concept that emphasizes the interconnectedness of humanity. It expresses the idea that a person's humanity is affirmed through their relationships with others. The concept was central to the struggle against apartheid in South Africa, where it was invoked as a unifying philosophy. Archbishop Desmond Tutu used ubuntu as a guiding principle for the Truth and Reconciliation Commission, emphasizing restorative justice over retribution. The term gained global recognition when the open-source operating system was named Ubuntu, reflecting the philosophy of shared knowledge and community collaboration.",
+      "facts": [
+        {
+          "text": "The word ubuntu was chosen as the name for the popular Linux distribution, reflecting the philosophy of open-source community collaboration.",
+          "source_url": "https://en.wiktionary.org/wiki/ubuntu"
+        },
+        {
+          "text": "Archbishop Desmond Tutu coined the term 'ubuntuism' to describe the philosophy that underpinned South Africa's Truth and Reconciliation Commission.",
+          "source_url": "https://en.wikipedia.org/wiki/Ubuntu_philosophy"
+        }
+      ],
+      "related_english": ["communal kindness", "humanity", "compassion"],
+      "sources": [
+        {
+          "title": "Wiktionary — ubuntu",
+          "url": "https://en.wiktionary.org/wiki/ubuntu",
+          "license": "CC BY-SA 4.0",
+          "revid": 23456789
+        },
+        {
+          "title": "Wikipedia — Ubuntu philosophy",
+          "url": "https://en.wikipedia.org/wiki/Ubuntu_philosophy",
+          "license": "CC BY-SA 4.0",
+          "revid": 87654321
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "drafted_by": "agent07",
+        "checked_by": "jacob",
+        "approved_by": "jacob",
+        "flags": []
+      }
+    },
+    {
+      "id": "saudade-por",
+      "word": "saudade",
+      "transliteration": "saudade",
+      "ipa": "[sɐu̯.ˈda.dʒi]",
+      "part_of_speech": "noun",
+      "meaning": "A deep emotional state of longing or nostalgia for something or someone absent",
+      "literal_meaning": "longing, yearning",
+      "example": {
+        "text": "Tenho uma saudade enorme de casa.",
+        "translation": "I have a huge longing for home."
+      },
+      "language": {
+        "name": "Portuguese",
+        "native_name": "Português",
+        "iso639_3": "por",
+        "family_path": ["Indo-European", "Romance"],
+        "script": "Latin",
+        "speakers_approx": "about 260 million"
+      },
+      "regions": [
+        {
+          "country_iso2": "PT",
+          "name": "Portugal",
+          "lat": 39.39,
+          "lon": -8.22
+        }
+      ],
+      "continent": "Europe",
+      "category": "emotion",
+      "etymology": [
+        {
+          "stage": 1,
+          "form": "saudade ← Latin sedere",
+          "language": "Portuguese",
+          "era": "Medieval",
+          "note": "From Latin sedere (to sit), via Vulgar Latin *saditas, evolving from 'sitting alone' to 'longing for absence'."
+        }
+      ],
+      "culture": "Saudade is a central concept in Portuguese culture and literature, often described as one of the most difficult words to translate into other languages. It was famously named by the Portuguese writer Fernando Pessoa as the fundamental emotion of the Portuguese soul. The concept is deeply embedded in fado music, a traditional genre of melancholic song that expresses the hardships and longing of Portuguese life. Saudade also plays a significant role in Brazilian culture, where it takes on additional meanings related to homesickness and the longing for what is lost or never fully possessed. The Real Academia Española included saudade in its dictionary in 2011, recognizing its unique cultural significance.",
+      "facts": [
+        {
+          "text": "The Real Academia Española officially included saudade in its dictionary in 2011, acknowledging its cultural significance beyond Portuguese.",
+          "source_url": "https://en.wiktionary.org/wiki/saudade"
+        },
+        {
+          "text": "Fernando Pessoa described saudade as 'the fundamental emotion of the Portuguese soul' in his philosophical writings.",
+          "source_url": "https://en.wikipedia.org/wiki/Saudade"
+        }
+      ],
+      "related_english": ["longing", "nostalgia", "yearning"],
+      "sources": [
+        {
+          "title": "Wiktionary — saudade",
+          "url": "https://en.wiktionary.org/wiki/saudade",
+          "license": "CC BY-SA 4.0",
+          "revid": 34567890
+        },
+        {
+          "title": "Wikipedia — Saudade",
+          "url": "https://en.wikipedia.org/wiki/Saudade",
+          "license": "CC BY-SA 4.0",
+          "revid": 76543210
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "drafted_by": "agent07",
+        "checked_by": "jacob",
+        "approved_by": "jacob",
+        "flags": []
+      }
+    }
+  ]
+}
