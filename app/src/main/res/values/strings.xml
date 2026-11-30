@@ -4,4 +4,5 @@
     <string name="tagline">A new word from somewhere in the world, every day</string>
     <string name="favorites_empty">No favorites yet</string>
     <string name="mark_learned">Mark as learned</string>
+    <string name="origin_title">Origin</string>
 </resources>
