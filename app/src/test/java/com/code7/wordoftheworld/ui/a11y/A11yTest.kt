@@ -6,6 +6,8 @@ import androidx.compose.material3.Text
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.isHeading
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -19,7 +21,7 @@ import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import com.code7.wordoftheworld.ui.word.CultureSection
 import com.code7.wordoftheworld.ui.word.FactsSection
 import com.code7.wordoftheworld.ui.word.HeroCard
-import com.code7.wordoftheworld.ui.word.LanguageSection
+import com.code7.wordoftheworld.ui.word.MapSection
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -133,7 +135,7 @@ class A11yTest {
     }
 
     /**
-     * (b) Heading semantics exist for "Origin".
+     * (b) Heading semantics exist for the origin section.
      */
     @Test
     fun originHasHeadingSemantics() {
@@ -154,8 +156,7 @@ class A11yTest {
             }
         }
 
-        // Verify "Origin" text exists (which has heading semantics)
-        composeTestRule.onNodeWithText("Origin").assertIsDisplayed()
+        composeTestRule.onNode(hasText("ORIGIN STORY") and isHeading()).assertIsDisplayed()
     }
 
     /**
@@ -239,7 +240,7 @@ class A11yTest {
         composeTestRule.setContent {
             WordOfTheWorldTheme {
                 Column {
-                    LanguageSection(
+                    MapSection(
                         language =
                             Language(
                                 name = "Japanese",
@@ -275,7 +276,8 @@ class A11yTest {
         }
 
         // Verify section title texts exist
-        composeTestRule.onNodeWithText("Language").assertIsDisplayed()
-        composeTestRule.onNodeWithText("Culture").assertIsDisplayed()
+        composeTestRule.onNode(hasText("WHERE IT'S SPOKEN") and isHeading()).assertExists()
+        composeTestRule.onNode(hasText("CULTURE") and isHeading()).assertExists()
+        composeTestRule.onNode(hasText("Did you know?") and isHeading()).assertExists()
     }
 }

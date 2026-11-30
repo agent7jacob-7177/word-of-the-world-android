@@ -1,12 +1,13 @@
 package com.code7.wordoftheworld.ui.detail
 
-import androidx.compose.ui.test.SemanticsMatcher
-import androidx.compose.ui.test.assertHasClickAction
 import androidx.compose.ui.test.assertIsDisplayed
-import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import androidx.room.Room
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -15,16 +16,22 @@ import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
+import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.speech.Pronouncer
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
+import com.code7.wordoftheworld.ui.word.WordPageKeys
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.setMain
+import kotlinx.coroutines.withTimeout
 import kotlinx.serialization.json.Json
 import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -126,9 +133,63 @@ class DetailScreenTest {
             }
         }
         composeTestRule
-            .onNode(hasScrollAction())
-            .performScrollToNode(hasText("Origin"))
-        composeTestRule.onNodeWithText("Origin").assertIsDisplayed()
+            .onNodeWithTag(WordPageKeys.PAGE_TAG)
+            .performScrollToNode(hasText("ORIGIN STORY"))
+        composeTestRule.onNodeWithText("ORIGIN STORY").assertIsDisplayed()
+    }
+
+    @Test
+    fun `practice quiz starts a replay of this word`() {
+        val vm = createViewModel()
+        val played = mutableListOf<Pair<String, QuizMode>>()
+        composeTestRule.setContent {
+            WordOfTheWorldTheme {
+                DetailScreen(
+                    wordId = "komorebi-jpn",
+                    onBack = {},
+                    viewModel = vm,
+                    onPlayQuiz = { id, mode -> played += id to mode },
+                )
+            }
+        }
+        composeTestRule
+            .onNodeWithContentDescription("Play the practice quiz again")
+            .performScrollTo()
+            .performClick()
+        assertEquals(listOf("komorebi-jpn" to QuizMode.REPLAY), played)
+    }
+
+    @Test
+    fun `shows learned chip for a learned word and goes back`() {
+        val vm = createViewModel()
+        // Room reports changes from its own thread, so wait for the state before composing the page.
+        kotlinx.coroutines.runBlocking {
+            userRepository.markLearned("komorebi-jpn")
+            withTimeout(5_000) { vm.isLearned.first { it } }
+        }
+        var wentBack = false
+        composeTestRule.setContent {
+            WordOfTheWorldTheme {
+                DetailScreen(wordId = "komorebi-jpn", onBack = { wentBack = true }, viewModel = vm)
+            }
+        }
+        composeTestRule.onNodeWithText("✓ learned").assertExists()
+        composeTestRule.onNodeWithText("125 M speakers").assertExists()
+        composeTestRule.onNodeWithContentDescription("Back").performClick()
+        assertTrue(wentBack)
+    }
+
+    @Test
+    fun `pronounce button follows the speech engine`() {
+        val vm = createViewModel()
+        composeTestRule.setContent {
+            WordOfTheWorldTheme {
+                DetailScreen(wordId = "komorebi-jpn", onBack = {}, viewModel = vm)
+            }
+        }
+        composeTestRule.onNodeWithContentDescription("Pronounce").assertDoesNotExist()
+        pronouncer.readyFlow.value = true
+        composeTestRule.onNodeWithContentDescription("Pronounce").assertExists()
     }
 
     @Suppress("EmptyFunctionBlock")

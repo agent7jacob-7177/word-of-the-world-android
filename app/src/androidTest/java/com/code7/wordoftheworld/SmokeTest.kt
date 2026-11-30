@@ -105,7 +105,8 @@ class SmokeTest {
         waitFor(openWord)
         composeRule.onAllNodes(openWord).onFirst().performClick()
 
-        val origin = hasText(str(R.string.origin_title))
+        // The section heading is shown in capitals; the "Origin" tab above it must not match.
+        val origin = hasText(str(R.string.section_origin_story), ignoreCase = true)
         scrollTo(origin)
         composeRule.onAllNodes(origin).onFirst().assertIsDisplayed()
 

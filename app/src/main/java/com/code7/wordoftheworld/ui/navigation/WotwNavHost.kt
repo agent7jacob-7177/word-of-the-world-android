@@ -1,5 +1,7 @@
 package com.code7.wordoftheworld.ui.navigation
 
+import androidx.compose.animation.ExperimentalSharedTransitionApi
+import androidx.compose.animation.SharedTransitionLayout
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
@@ -13,17 +15,22 @@ import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.offset
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -32,6 +39,7 @@ import androidx.navigation.navArgument
 import androidx.navigation.toRoute
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.WotwApp
+import com.code7.wordoftheworld.domain.quiz.Progress
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.ui.appViewModelFactory
 import com.code7.wordoftheworld.ui.detail.DetailScreen
@@ -42,7 +50,10 @@ import com.code7.wordoftheworld.ui.quiz.QuizScreen
 import com.code7.wordoftheworld.ui.settings.SettingsScreen
 import com.code7.wordoftheworld.ui.today.TodayScreen
 import com.code7.wordoftheworld.ui.today.TodayViewModel
+import com.code7.wordoftheworld.ui.word.LocalSharedTransitionScope
+import com.code7.wordoftheworld.ui.word.ProvideWordTransitionScope
 import kotlinx.serialization.Serializable
+import java.time.LocalDate
 
 @Serializable
 object TodayRoute
@@ -79,20 +90,32 @@ private data class NavItem(
 private fun TodayDestination(
     viewModel: TodayViewModel? = null,
     uiState: TodayViewModel.TodayUiState? = null,
+    onPlayQuiz: (String, QuizMode) -> Unit,
 ) {
-    val pronouncer = (LocalContext.current.applicationContext as WotwApp).container.pronouncer
+    val container = (LocalContext.current.applicationContext as WotwApp).container
     if (uiState != null) {
-        TodayScreen(uiState = uiState, onToggleFavorite = { viewModel?.toggleFavorite() })
+        TodayScreen(
+            uiState = uiState,
+            onToggleFavorite = { viewModel?.toggleFavorite() },
+            onPlayQuiz = onPlayQuiz,
+        )
         return
     }
     val vm =
         viewModel ?: androidx.lifecycle.viewmodel.compose
             .viewModel<TodayViewModel>(factory = appViewModelFactory())
     val state by vm.uiState.collectAsState(TodayViewModel.TodayUiState.Loading)
+    // Streak, XP and "done" are judged against the day of the word on screen.
+    val date = (state as? TodayViewModel.TodayUiState.Ready)?.date ?: LocalDate.now()
+    val progress by remember(date) { container.progressRepository.progress(date) }.collectAsState(Progress())
+    val dailyDone by remember(date) { container.progressRepository.dailyDone(date) }.collectAsState(false)
     TodayScreen(
         uiState = state,
         onToggleFavorite = vm::toggleFavorite,
-        pronouncer = pronouncer,
+        pronouncer = container.pronouncer,
+        progress = progress,
+        dailyDone = dailyDone,
+        onPlayQuiz = onPlayQuiz,
     )
 }
 
@@ -101,6 +124,7 @@ data class DetailRoute(
     val wordId: String,
 )
 
+@OptIn(ExperimentalSharedTransitionApi::class)
 @Composable
 fun WotwNavHost(
     navController: NavHostController = rememberNavController(),
@@ -152,7 +176,18 @@ fun WotwNavHost(
             }
         },
     ) { innerPadding ->
-        WotwNavGraph(navController, todayViewModel, todayUiState, Modifier.padding(innerPadding))
+        // The word page transition needs one shared layout around all destinations.
+        SharedTransitionLayout {
+            CompositionLocalProvider(LocalSharedTransitionScope provides this) {
+                WotwNavGraph(
+                    navController,
+                    todayViewModel,
+                    todayUiState,
+                    topInset = innerPadding.calculateTopPadding(),
+                    modifier = Modifier.padding(innerPadding),
+                )
+            }
+        }
     }
 }
 
@@ -169,6 +204,7 @@ private fun WotwNavGraph(
     navController: NavHostController,
     todayViewModel: TodayViewModel?,
     todayUiState: TodayViewModel.TodayUiState?,
+    topInset: Dp,
     modifier: Modifier = Modifier,
 ) {
     NavHost(
@@ -176,12 +212,18 @@ private fun WotwNavGraph(
         startDestination = TodayRoute,
         modifier = modifier,
     ) {
-        composable<TodayRoute> { TodayDestination(todayViewModel, todayUiState) }
+        composable<TodayRoute> {
+            TodayDestination(todayViewModel, todayUiState) { id, mode ->
+                navController.navigate(QuizRoute(id, mode.name))
+            }
+        }
         composable<ExploreRoute> {
-            ExploreScreen(
-                onOpen = { navController.navigate(DetailRoute(it)) },
-                viewModel = exploreViewModel(),
-            )
+            ProvideWordTransitionScope(this) {
+                ExploreScreen(
+                    onOpen = { navController.navigate(DetailRoute(it)) },
+                    viewModel = exploreViewModel(),
+                )
+            }
         }
         composable<PassportRoute> {
             PassportScreen(onOpenWord = { navController.navigate(DetailRoute(it)) })
@@ -202,10 +244,26 @@ private fun WotwNavGraph(
         }
         composable<SettingsRoute> { SettingsScreen() }
         composable<DetailRoute> { entry ->
-            DetailScreen(
-                wordId = entry.toRoute<DetailRoute>().wordId,
-                onBack = { navController.popBackStack() },
-            )
+            ProvideWordTransitionScope(this) {
+                DetailScreen(
+                    wordId = entry.toRoute<DetailRoute>().wordId,
+                    onBack = { navController.popBackStack() },
+                    // Its hero is full-bleed, so this page alone also covers the status bar.
+                    modifier = Modifier.extendUnderStatusBar(topInset),
+                    topInset = topInset,
+                    onPlayQuiz = { id, mode -> navController.navigate(QuizRoute(id, mode.name)) },
+                )
+            }
         }
     }
 }
+
+/** Draws the content [inset] higher and taller than its slot, to reach under the status bar. */
+internal fun Modifier.extendUnderStatusBar(inset: Dp): Modifier =
+    layout { measurable, constraints ->
+        val insetPx = inset.roundToPx()
+        val placeable = measurable.measure(constraints.offset(vertical = insetPx))
+        layout(placeable.width, (placeable.height - insetPx).coerceAtLeast(0)) {
+            placeable.place(0, -insetPx)
+        }
+    }

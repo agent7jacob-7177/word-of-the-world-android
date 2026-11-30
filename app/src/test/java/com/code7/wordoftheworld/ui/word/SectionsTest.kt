@@ -2,9 +2,12 @@ package com.code7.wordoftheworld.ui.word
 
 import android.content.Context
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.hasScrollToIndexAction
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToIndex
 import androidx.test.core.app.ApplicationProvider
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.data.pack.Fact
@@ -78,9 +81,9 @@ class SectionsTest {
         )
 
     @Test
-    fun languageSectionShowsFamilyPath() {
+    fun mapSectionShowsFamilyPath() {
         composeRule.setContent {
-            LanguageSection(
+            MapSection(
                 language = testLanguage,
                 regions = testRegions,
             )
@@ -88,6 +91,17 @@ class SectionsTest {
 
         val familyText = "Japonic › Altaic › Indo-European"
         composeRule.onNodeWithText(familyText).assertIsDisplayed()
+    }
+
+    @Test
+    fun mapSectionShowsStatTiles() {
+        composeRule.setContent {
+            MapSection(language = testLanguage, regions = testRegions)
+        }
+
+        composeRule.onNodeWithText("125 M", substring = true).assertExists()
+        composeRule.onNodeWithText("Japonic", useUnmergedTree = true).assertExists()
+        composeRule.onNodeWithText("scripts", substring = true).assertExists()
     }
 
     @Test
@@ -99,14 +113,15 @@ class SectionsTest {
             )
         }
 
+        composeRule.onNodeWithText("1").assertIsDisplayed()
         composeRule
-            .onNodeWithText(
-                "1. The word originated as a polite form of greeting in the Edo period.",
-            ).assertIsDisplayed()
-        composeRule
-            .onNodeWithText(
-                "2. It is traditionally used during daytime hours only.",
-            ).assertIsDisplayed()
+            .onNodeWithText("The word originated as a polite form of greeting in the Edo period.")
+            .assertIsDisplayed()
+        composeRule.onNodeWithContentDescription("Fact 1 of 2").assertExists()
+        composeRule.onNode(hasScrollToIndexAction()).performScrollToIndex(1)
+        composeRule.onNodeWithText("2").assertIsDisplayed()
+        composeRule.onNodeWithText("It is traditionally used during daytime hours only.").assertIsDisplayed()
+        composeRule.onNodeWithContentDescription("Fact 2 of 2").assertExists()
     }
 
     @Test
@@ -130,7 +145,7 @@ class SectionsTest {
             )
         }
 
-        composeRule.onNodeWithText("Source").performClick()
+        composeRule.onNodeWithContentDescription("Open source of fact 1").performClick()
         assertEquals("https://example.com/fact1", capturedUrl)
     }
 

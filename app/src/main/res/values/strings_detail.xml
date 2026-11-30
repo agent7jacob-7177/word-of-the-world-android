@@ -1,8 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="detail_title">Word details</string>
     <string name="detail_back">Back</string>
     <string name="detail_not_found">Word not found</string>
     <string name="favorites_title">Favorites</string>
     <string name="favorites_empty_state">No favorites yet. Tap the heart icon on any word to save it here.</string>
+
+    <string name="word_kicker">%1$s %2$s · %3$s</string>
+    <string name="word_say_it">Say it</string>
+
+    <string name="section_tab_origin">Origin</string>
+    <string name="section_tab_map">Map</string>
+    <string name="section_tab_culture">Culture</string>
+    <string name="section_tab_facts">Facts</string>
+    <string name="section_tab_sources">Sources</string>
+    <string name="section_tab_description">%1$s section</string>
+
+    <string name="section_origin_story">Origin story</string>
+    <string name="origin_parts_description">Word forms: %1$s</string>
+    <string name="map_stat_speakers">speakers</string>
+    <string name="map_stat_family">family</string>
+    <string name="map_stat_scripts">scripts</string>
+    <string name="speakers_billion_short">%1$s B</string>
+    <string name="speakers_million_short">%1$s M</string>
+    <string name="speakers_thousand_short">%1$s K</string>
+    <string name="culture_example_label">In a sentence</string>
+
+    <string name="facts_heading">Did you know?</string>
+    <string name="fact_number">%1$d</string>
+    <string name="fact_source_chip">%1$s ↗</string>
+    <string name="fact_source_description">Open source of fact %1$d</string>
+    <string name="fact_page_description">Fact %1$d of %2$d</string>
+    <string name="source_wiktionary" translatable="false">Wiktionary</string>
+    <string name="source_wikipedia" translatable="false">Wikipedia</string>
+
+    <string name="source_open_label">Open source</string>
+    <string name="sources_license_fmt">Text available under %1$s</string>
+
+    <string name="chip_learned">✓ learned</string>
+    <string name="chip_speakers">%1$s speakers</string>
+    <string name="practice_title">Practice quiz</string>
+    <string name="practice_subtitle">Replay for XP · no stamp</string>
+    <string name="practice_play">Play again ↻</string>
+    <string name="practice_play_description">Play the practice quiz again</string>
 </resources>

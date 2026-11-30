@@ -2,6 +2,7 @@ package com.code7.wordoftheworld.ui.origin
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createComposeRule
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.code7.wordoftheworld.data.pack.EtymologyStage
@@ -51,7 +52,7 @@ class OriginTimelineTest {
                 OriginTimeline(stages = listOf(stage1))
             }
         }
-        composeTestRule.onNodeWithText("Origin").assertIsDisplayed()
+        composeTestRule.onNodeWithText("ORIGIN STORY").assertIsDisplayed()
     }
 
     @Test
@@ -62,9 +63,19 @@ class OriginTimelineTest {
             }
         }
         // Stages sorted by ascending stage: stage1 (1), stage2 (2), stage3 (3)
-        composeTestRule.onNodeWithText("*dʰéǵʰ-", ignoreCase = true).assertIsDisplayed()
-        composeTestRule.onNodeWithText("set", ignoreCase = true).assertIsDisplayed()
-        composeTestRule.onNodeWithText("settle", ignoreCase = true).assertIsDisplayed()
+        composeTestRule.onNodeWithText("*dʰéǵʰ-", ignoreCase = true).assertExists()
+        composeTestRule.onNodeWithText("set", ignoreCase = true).assertExists()
+        composeTestRule.onNodeWithText("settle", ignoreCase = true).assertExists()
+    }
+
+    @Test
+    fun originTimeline_summarisesCompoundPartsAsTiles() {
+        composeTestRule.setContent {
+            WordOfTheWorldTheme {
+                OriginTimeline(stages = listOf(stage1.copy(form = "木 + 漏れ + 日")))
+            }
+        }
+        composeTestRule.onNodeWithContentDescription("Word forms: 木, 漏れ, 日").assertIsDisplayed()
     }
 
     @Test
@@ -86,6 +97,6 @@ class OriginTimelineTest {
             }
         }
         // Only the title should appear with an empty list
-        composeTestRule.onNodeWithText("Origin").assertIsDisplayed()
+        composeTestRule.onNodeWithText("ORIGIN STORY").assertIsDisplayed()
     }
 }

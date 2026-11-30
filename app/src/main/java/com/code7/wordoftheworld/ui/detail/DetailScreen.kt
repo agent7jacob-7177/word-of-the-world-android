@@ -1,58 +1,49 @@
 package com.code7.wordoftheworld.ui.detail
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.LargeTopAppBar
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
-import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
+import com.code7.wordoftheworld.domain.quiz.QuizMode
+import com.code7.wordoftheworld.share.rememberShareAction
 import com.code7.wordoftheworld.ui.detailViewModel
 import com.code7.wordoftheworld.ui.word.WordContent
-import com.code7.wordoftheworld.ui.word.fullWordSections
+import com.code7.wordoftheworld.ui.word.WordPageActions
+import com.code7.wordoftheworld.ui.word.WordPageHero
+import com.code7.wordoftheworld.ui.word.WordPageLayout
 
-@OptIn(ExperimentalMaterial3Api::class)
+/** The word page. [topInset] is the height of the status bar when the page is drawn under it. */
 @Composable
 fun DetailScreen(
     wordId: String,
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
     viewModel: DetailViewModel = detailViewModel(wordId),
-) {
-    DetailContent(
-        viewModel = viewModel,
-        onBack = onBack,
-        modifier = modifier,
-    )
-}
-
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-private fun DetailContent(
-    viewModel: DetailViewModel,
-    onBack: () -> Unit,
-    modifier: Modifier = Modifier,
+    topInset: Dp = 0.dp,
+    onPlayQuiz: (String, QuizMode) -> Unit = { _, _ -> },
 ) {
     val uiState by viewModel.uiState.collectAsState()
-    val isFavorite by viewModel.isFavorite.collectAsState()
-    val pronouncerReady by viewModel.pronouncerReady.collectAsState(false)
 
     LaunchedEffect(viewModel) {
         viewModel.markLearned()
@@ -62,96 +53,80 @@ private fun DetailContent(
         viewModel.pronouncer.warmUp()
     }
 
-    Scaffold(
-        modifier = modifier,
-        topBar = {
-            LargeTopAppBar(
-                title = { Text(stringResource(R.string.detail_title)) },
-                navigationIcon = {
-                    IconButton(onClick = onBack) {
-                        Icon(
-                            imageVector = Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = stringResource(R.string.detail_back),
-                        )
-                    }
-                },
-                colors =
-                    TopAppBarDefaults.largeTopAppBarColors(
-                        containerColor = MaterialTheme.colorScheme.surface,
-                    ),
+    val surface = modifier.fillMaxSize().background(MaterialTheme.colorScheme.surface)
+    when (val state = uiState) {
+        is DetailUiState.Loading -> {
+            MessageBox(onBack, surface, topInset) { CircularProgressIndicator() }
+        }
+
+        DetailUiState.NotFound -> {
+            MessageBox(onBack, surface, topInset) { Text(stringResource(R.string.detail_not_found)) }
+        }
+
+        is DetailUiState.Ready -> {
+            ReadyContent(
+                state = state,
+                viewModel = viewModel,
+                onBack = onBack,
+                onPractice = { onPlayQuiz(state.word.id, QuizMode.REPLAY) },
+                topInset = topInset,
+                modifier = surface,
             )
-        },
-    ) { innerPadding ->
-        when (val state = uiState) {
-            is DetailUiState.Loading -> {
-                LoadingBox()
-            }
-
-            DetailUiState.NotFound -> {
-                NotFoundBox()
-            }
-
-            is DetailUiState.Ready -> {
-                ReadyContent(
-                    state,
-                    isFavorite,
-                    viewModel,
-                    pronouncerReady,
-                    modifier,
-                    innerPadding,
-                )
-            }
         }
     }
 }
 
 @Composable
-private fun LoadingBox() {
-    Box(
-        modifier = Modifier.fillMaxSize(),
-        contentAlignment = Alignment.Center,
-    ) {
-        CircularProgressIndicator()
-    }
-}
-
-@Composable
-private fun NotFoundBox() {
-    Box(
-        modifier = Modifier.fillMaxSize(),
-        contentAlignment = Alignment.Center,
-    ) {
-        Text(stringResource(R.string.detail_not_found))
+private fun MessageBox(
+    onBack: () -> Unit,
+    modifier: Modifier,
+    topInset: Dp,
+    content: @Composable () -> Unit,
+) {
+    Box(modifier.padding(top = topInset)) {
+        IconButton(onClick = onBack, modifier = Modifier.padding(8.dp)) {
+            Icon(Icons.AutoMirrored.Filled.ArrowBack, stringResource(R.string.detail_back))
+        }
+        Box(Modifier.align(Alignment.Center)) { content() }
     }
 }
 
 @Composable
 private fun ReadyContent(
     state: DetailUiState.Ready,
-    isFavorite: Boolean,
     viewModel: DetailViewModel,
-    pronouncerReady: Boolean,
+    onBack: () -> Unit,
+    onPractice: () -> Unit,
+    topInset: Dp,
     modifier: Modifier,
-    innerPadding: androidx.compose.foundation.layout.PaddingValues,
 ) {
+    val isFavorite by viewModel.isFavorite.collectAsState()
+    val isLearned by viewModel.isLearned.collectAsState()
+    val pronouncerReady by viewModel.pronouncerReady.collectAsState()
     val uriHandler = LocalUriHandler.current
-    val share =
-        com.code7.wordoftheworld.share
-            .rememberShareAction()
-    val iso = state.word.language.iso6393
-    val onPronounce =
-        if (pronouncerReady) {
-            { viewModel.pronouncer.speak(state.word.word, iso) }
-        } else {
-            null
-        }
+    val share = rememberShareAction()
+    val word = state.word
+    val iso = word.language.iso6393
+    val canSpeak =
+        remember(viewModel, pronouncerReady, iso) { pronouncerReady && viewModel.pronouncer.isAvailable(iso) }
+    val actions =
+        WordPageActions(
+            onBack = onBack,
+            onToggleFavorite = viewModel::toggleFavorite,
+            onPronounce = if (canSpeak) ({ viewModel.pronouncer.speak(word.word, iso) }) else null,
+            onShare = { share(word) },
+            onPractice = onPractice,
+        )
+    val listState = rememberLazyListState()
+    val heroOnTop by remember(listState) { derivedStateOf { listState.firstVisibleItemIndex == 0 } }
+    // White status bar icons while the gradient is behind them.
+    if (topInset > 0.dp && heroOnTop) LightStatusBarIcons()
     WordContent(
-        word = state.word,
-        isFavorite = isFavorite,
-        onToggleFavorite = { viewModel.toggleFavorite() },
-        onPronounce = onPronounce,
-        onShare = { share(state.word) },
-        modifier = modifier.padding(innerPadding),
-        sections = { word -> fullWordSections(word, uriHandler::openUri) },
+        word = word,
+        listState = listState,
+        onOpenSource = uriHandler::openUri,
+        hero = { WordPageHero(word, isFavorite, isLearned, actions, topInset = topInset) },
+        modifier = modifier,
+        layout = WordPageLayout(fullBleedHero = true, topInset = topInset),
     )
 }
