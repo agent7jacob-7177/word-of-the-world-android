@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explore_search">Search</string>
+    <string name="explore_search_hint">Search words, meanings, languages</string>
+    <string name="explore_clear">Clear search</string>
+    <string name="explore_continent">Continent</string>
+    <string name="explore_category">Category</string>
+    <string name="explore_empty">No words found</string>
+</resources>

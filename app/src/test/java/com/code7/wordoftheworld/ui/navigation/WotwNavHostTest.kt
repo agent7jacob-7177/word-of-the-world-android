@@ -71,7 +71,9 @@ class WotwNavHostTest {
             }
         }
         composeTestRule.onNodeWithText("Explore").performClick()
-        composeTestRule.onNodeWithText("Explore screen").assertIsDisplayed()
+        composeTestRule.waitUntil(5_000) {
+            composeTestRule.onAllNodesWithText("Continent").fetchSemanticsNodes().isNotEmpty()
+        }
     }
 
     @Test

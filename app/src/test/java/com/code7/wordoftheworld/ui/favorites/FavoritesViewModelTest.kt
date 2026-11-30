@@ -120,8 +120,7 @@ class FavoritesViewModelTest {
             val favIds = userRepository.favorites.first()
             assertEquals(1, favIds.size)
             assertTrue(favIds.contains("komorebi-jpn"))
-            testScheduler.advanceUntilIdle()
-            assertEquals(1, vm.favorites.value.size)
+            awaitTrue { vm.favorites.value.size == 1 }
             assertEquals(
                 "komorebi-jpn",
                 vm.favorites.value[0]
@@ -138,9 +137,8 @@ class FavoritesViewModelTest {
             userRepository.toggleFavorite("saudade-por")
             val favIds = userRepository.favorites.first()
             assertEquals(3, favIds.size)
-            testScheduler.advanceUntilIdle()
+            awaitTrue { vm.favorites.value.size == 3 }
             val list = vm.favorites.value
-            assertEquals(3, list.size)
             assertEquals("ubuntu-zul", list[0].word.id)
             assertEquals("saudade-por", list[1].word.id)
             assertEquals("komorebi-jpn", list[2].word.id)
@@ -151,10 +149,8 @@ class FavoritesViewModelTest {
         runTest {
             val vm = createViewModel()
             userRepository.toggleFavorite("komorebi-jpn")
-            userRepository.favorites.first()
-            testScheduler.advanceUntilIdle()
+            awaitTrue { vm.favorites.value.size == 1 }
             val list = vm.favorites.value
-            assertEquals(1, list.size)
             val entry = list[0]
             assertEquals("木漏れ日", entry.word.word)
             assertEquals("Japanese", entry.word.language.name)
