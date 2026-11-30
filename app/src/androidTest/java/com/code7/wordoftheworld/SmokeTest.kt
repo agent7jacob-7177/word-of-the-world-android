@@ -88,7 +88,7 @@ class SmokeTest {
 
     @Test
     fun bottomBarShowsAllTabs() {
-        listOf(R.string.tab_today, R.string.tab_explore, R.string.tab_favorites, R.string.tab_settings)
+        listOf(R.string.tab_today, R.string.tab_explore, R.string.tab_passport, R.string.tab_settings)
             .forEach { waitFor(hasText(str(it))) }
     }
 
