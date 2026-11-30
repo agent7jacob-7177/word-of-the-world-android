@@ -11,4 +11,14 @@
     <string name="tab_settings">Settings</string>
     <string name="map_title">Where it\'s spoken</string>
     <string name="map_content_description">Map highlighting %1$s</string>
+    <string name="language_section_title">Language</string>
+    <string name="culture_section_title">Culture</string>
+    <string name="facts_section_title">Facts</string>
+    <string name="sources_section_title">Sources</string>
+    <string name="source">Source</string>
+    <string name="spoken_in">Spoken in: %s</string>
+    <string name="language_family">%s</string>
+    <string name="script">Script</string>
+    <string name="speakers">Speakers</string>
+    <string name="text_under_license">Text available under CC BY-SA 4.0</string>
 </resources>
