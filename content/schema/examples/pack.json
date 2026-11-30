@@ -1,0 +1,83 @@
+{
+  "pack_version": 1,
+  "generated_at": "2026-11-30T12:00:00Z",
+  "launch_date": "2027-01-01",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Word content adapted from Wiktionary and Wikipedia contributors, CC BY-SA 4.0.",
+  "schedule": ["komorebi-jpn"],
+  "words": [
+    {
+      "id": "komorebi-jpn",
+      "word": "木漏れ日",
+      "transliteration": "komorebi",
+      "ipa": "[ko.mo.ɾe.bi]",
+      "part_of_speech": "noun",
+      "meaning": "Sunlight filtering through the leaves of trees on a summer day",
+      "literal_meaning": "leaking sunlight",
+      "example": {
+        "text": "木漏れ日の道を歩くのが好きです。",
+        "translation": "I like walking along the path in the dappled sunlight."
+      },
+      "language": {
+        "name": "Japanese",
+        "native_name": "日本語",
+        "iso639_3": "jpn",
+        "family_path": ["Japonic", "Altaic", "Indo-European"],
+        "script": "Hiragana, Kanji",
+        "speakers_approx": "about 125 million"
+      },
+      "regions": [
+        {
+          "country_iso2": "JP",
+          "name": "Japan",
+          "lat": 36.2,
+          "lon": 138.3
+        }
+      ],
+      "continent": "Asia",
+      "category": "nature",
+      "etymology": [
+        {
+          "stage": 1,
+          "form": "木 + 漏れ + 日",
+          "language": "Japanese",
+          "era": "Edo period",
+          "note": "A compound of tree (木), leak/leak out (漏れ), and sun/day (日), describing sunlight seeping through foliage."
+        }
+      ],
+      "culture": "Komorebi is one of those Japanese words that has no direct English equivalent. It captures a very specific quality of light that is deeply appreciated in Japanese aesthetics, especially during the summer months when the canopy of deciduous trees creates a shimmering pattern of light and shadow on the ground. The word evokes a sense of tranquility and is often associated with walking through a forest or a traditional Japanese garden. It appears frequently in haiku and tanka poetry, where the interplay of light and nature is a central theme. In modern Japan, komorebi is also used metaphorically to describe moments of clarity or insight that filter through the noise of daily life, much like sunlight filters through a dense canopy of leaves.",
+      "facts": [
+        {
+          "text": "Komorebi is considered one of the most beautiful words in the Japanese language by native speakers who have no direct English equivalent.",
+          "source_url": "https://en.wiktionary.org/wiki/木漏れ日"
+        },
+        {
+          "text": "The concept of komorebi is closely related to the Japanese aesthetic principle of 'yūgen', which refers to a profound sense of beauty that is suggested rather than explicitly stated.",
+          "source_url": "https://en.wikipedia.org/wiki/Y%C5%ABgen"
+        }
+      ],
+      "related_english": ["dappled sunlight", "sunbeams", "filtering light"],
+      "sources": [
+        {
+          "title": "Wiktionary — 木漏れ日",
+          "url": "https://en.wiktionary.org/wiki/木漏れ日",
+          "license": "CC BY-SA 4.0",
+          "revid": 12345678
+        },
+        {
+          "title": "Wikipedia — Yūgen",
+          "url": "https://en.wikipedia.org/wiki/Y%C5%ABgen",
+          "license": "CC BY-SA 4.0",
+          "revid": 98765432
+        }
+      ],
+      "review": {
+        "status": "approved",
+        "drafted_by": "agent07",
+        "checked_by": "jacob",
+        "approved_by": "jacob",
+        "flags": []
+      }
+    }
+  ]
+}
