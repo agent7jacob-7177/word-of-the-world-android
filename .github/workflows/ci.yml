@@ -68,3 +68,30 @@ jobs:
           name: test-reports
           path: app/build/reports/
           if-no-files-found: warn
+
+  content:
+    name: content
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install jsonschema pytest shapely
+
+      - name: Run pytest
+        run: python -m pytest tools -q
+
+      - name: Validate content/words
+        run: if [ -d content/words ]; then python tools/content/validate.py content/words; fi
+
+      - name: Validate pack.json
+        run: if [ -f app/src/main/assets/content/pack.json ]; then python tools/content/validate.py --require-approved app/src/main/assets/content/pack.json; fi
