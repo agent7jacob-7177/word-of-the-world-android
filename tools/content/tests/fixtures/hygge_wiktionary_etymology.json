@@ -1,0 +1,9 @@
+{
+  "parse": {
+    "title": "hygge",
+    "pageid": 4111848,
+    "text": {
+      "*": "<div class=\"mw-content-ltr mw-parser-output\" lang=\"da\" dir=\"ltr\"><div class=\"mw-heading mw-heading3\"><h3 id=\"Etymology\">Etymology</h3><span class=\"mw-editsection\">\n<a role=\"button\"\n    href=\"/w/index.php?title=hygge&amp;action=edit&amp;section=2\"\ntitle=\"Edit section: Etymology\"\n    class=\"cdx-button cdx-button--size-large cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet \">\n    <span class=\"minerva-icon minerva-icon--edit\"></span>\n<span>edit</span>\n</a>\n\n</span>\n\n</div>\n<p>Borrowed from English <a href=\"/wiki/hygge#English\" title=\"hygge\">hygge</a>, from Old Norse <a href=\"/wiki/hugr#Old_Norse\" title=\"hugr\">hugr</a> &quot;mind, thought&quot;.\n</p>\n<!-- \nNewPP limit report\nParsed by mw-api-ext.eqiad.main-5568b69db8-bmcw9\nCached time: 20261130040114\nCache expiry: 2592000\nReduced expiry: false\nComplications: [vary-revision-sha1]\nCPU time usage: 0.256 seconds\nReal time usage: 0.369 seconds\nPreprocessor visited node count: 41/1000000\nRevision size: 228/2097152 bytes\nPost-expand include size: 1536/2097152 bytes\nTemplate argument size: 0/5000000 bytes\nLua time usage: 0.106/10.000 seconds\nLua memory usage: 6874033/104857600 bytes\nNumber of Wikibase entities loaded: 0/500\n-->\n<!--\nTransclusion expansion time report (%,ms,calls,template)\n100.00%  179.619      1 Template:C\n100.00%  179.619      1 -total\n-->\n\n<!-- Render ID e655ca41-ec72-11f1-a46a-d91ad6fd4ba4 -->\n</div>"
+    }
+  }
+}

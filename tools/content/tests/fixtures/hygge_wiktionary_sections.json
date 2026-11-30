@@ -1,0 +1,547 @@
+{
+  "warnings": {
+    "main": {
+      "*": "Subscribe to the mediawiki-api-announce mailing list at <https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/> for notice of API deprecations and breaking changes. Use [[Special:ApiFeatureUsage]] to see usage of deprecated features by your application."
+    },
+    "parse": {
+      "*": "\"prop=sections\" has been deprecated. Please use \"prop=tocdata\" instead."
+    }
+  },
+  "parse": {
+    "title": "hygge",
+    "pageid": 4111848,
+    "revid": 94558524,
+    "redirects": [],
+    "sections": [
+      {
+        "toclevel": 1,
+        "level": "2",
+        "line": "English",
+        "number": "1",
+        "index": "1",
+        "fromtitle": "hygge",
+        "byteoffset": 0,
+        "anchor": "English",
+        "linkAnchor": "English"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Etymology",
+        "number": "1.1",
+        "index": "2",
+        "fromtitle": "hygge",
+        "byteoffset": 13,
+        "anchor": "Etymology",
+        "linkAnchor": "Etymology"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Pronunciation",
+        "number": "1.2",
+        "index": "3",
+        "fromtitle": "hygge",
+        "byteoffset": 96,
+        "anchor": "Pronunciation",
+        "linkAnchor": "Pronunciation"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Noun",
+        "number": "1.3",
+        "index": "4",
+        "fromtitle": "hygge",
+        "byteoffset": 230,
+        "anchor": "Noun",
+        "linkAnchor": "Noun"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Translations",
+        "number": "1.3.1",
+        "index": "5",
+        "fromtitle": "hygge",
+        "byteoffset": 889,
+        "anchor": "Translations",
+        "linkAnchor": "Translations"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Adjective",
+        "number": "1.4",
+        "index": "6",
+        "fromtitle": "hygge",
+        "byteoffset": 1474,
+        "anchor": "Adjective",
+        "linkAnchor": "Adjective"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Usage notes",
+        "number": "1.4.1",
+        "index": "7",
+        "fromtitle": "hygge",
+        "byteoffset": 2684,
+        "anchor": "Usage_notes",
+        "linkAnchor": "Usage_notes"
+      },
+      {
+        "toclevel": 1,
+        "level": "2",
+        "line": "Danish",
+        "number": "2",
+        "index": "8",
+        "fromtitle": "hygge",
+        "byteoffset": 2772,
+        "anchor": "Danish",
+        "linkAnchor": "Danish"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Etymology",
+        "number": "2.1",
+        "index": "9",
+        "fromtitle": "hygge",
+        "byteoffset": 2784,
+        "anchor": "Etymology_2",
+        "linkAnchor": "Etymology_2"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Pronunciation",
+        "number": "2.2",
+        "index": "10",
+        "fromtitle": "hygge",
+        "byteoffset": 3012,
+        "anchor": "Pronunciation_2",
+        "linkAnchor": "Pronunciation_2"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Noun",
+        "number": "2.3",
+        "index": "11",
+        "fromtitle": "hygge",
+        "byteoffset": 3074,
+        "anchor": "Noun_2",
+        "linkAnchor": "Noun_2"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Declension",
+        "number": "2.3.1",
+        "index": "12",
+        "fromtitle": "hygge",
+        "byteoffset": 3118,
+        "anchor": "Declension",
+        "linkAnchor": "Declension"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Descendants",
+        "number": "2.3.2",
+        "index": "13",
+        "fromtitle": "hygge",
+        "byteoffset": 3157,
+        "anchor": "Descendants",
+        "linkAnchor": "Descendants"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Verb",
+        "number": "2.4",
+        "index": "14",
+        "fromtitle": "hygge",
+        "byteoffset": 3308,
+        "anchor": "Verb",
+        "linkAnchor": "Verb"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Conjugation",
+        "number": "2.4.1",
+        "index": "15",
+        "fromtitle": "hygge",
+        "byteoffset": 3569,
+        "anchor": "Conjugation",
+        "linkAnchor": "Conjugation"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Derived terms",
+        "number": "2.4.2",
+        "index": "16",
+        "fromtitle": "hygge",
+        "byteoffset": 3620,
+        "anchor": "Derived_terms",
+        "linkAnchor": "Derived_terms"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "References",
+        "number": "2.5",
+        "index": "17",
+        "fromtitle": "hygge",
+        "byteoffset": 3811,
+        "anchor": "References",
+        "linkAnchor": "References"
+      },
+      {
+        "toclevel": 1,
+        "level": "2",
+        "line": "Dutch",
+        "number": "3",
+        "index": "18",
+        "fromtitle": "hygge",
+        "byteoffset": 3933,
+        "anchor": "Dutch",
+        "linkAnchor": "Dutch"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Etymology",
+        "number": "3.1",
+        "index": "19",
+        "fromtitle": "hygge",
+        "byteoffset": 3944,
+        "anchor": "Etymology_3",
+        "linkAnchor": "Etymology_3"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Noun",
+        "number": "3.2",
+        "index": "20",
+        "fromtitle": "hygge",
+        "byteoffset": 3983,
+        "anchor": "Noun_3",
+        "linkAnchor": "Noun_3"
+      },
+      {
+        "toclevel": 1,
+        "level": "2",
+        "line": "French",
+        "number": "4",
+        "index": "21",
+        "fromtitle": "hygge",
+        "byteoffset": 4033,
+        "anchor": "French",
+        "linkAnchor": "French"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Etymology",
+        "number": "4.1",
+        "index": "22",
+        "fromtitle": "hygge",
+        "byteoffset": 4045,
+        "anchor": "Etymology_4",
+        "linkAnchor": "Etymology_4"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Pronunciation",
+        "number": "4.2",
+        "index": "23",
+        "fromtitle": "hygge",
+        "byteoffset": 4084,
+        "anchor": "Pronunciation_3",
+        "linkAnchor": "Pronunciation_3"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Noun",
+        "number": "4.3",
+        "index": "24",
+        "fromtitle": "hygge",
+        "byteoffset": 4189,
+        "anchor": "Noun_4",
+        "linkAnchor": "Noun_4"
+      },
+      {
+        "toclevel": 1,
+        "level": "2",
+        "line": "Norwegian Bokmål",
+        "number": "5",
+        "index": "25",
+        "fromtitle": "hygge",
+        "byteoffset": 4235,
+        "anchor": "Norwegian_Bokmål",
+        "linkAnchor": "Norwegian_Bokmål"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Pronunciation",
+        "number": "5.1",
+        "index": "26",
+        "fromtitle": "hygge",
+        "byteoffset": 4282,
+        "anchor": "Pronunciation_4",
+        "linkAnchor": "Pronunciation_4"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Etymology 1",
+        "number": "5.2",
+        "index": "27",
+        "fromtitle": "hygge",
+        "byteoffset": 4367,
+        "anchor": "Etymology_1",
+        "linkAnchor": "Etymology_1"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Noun",
+        "number": "5.2.1",
+        "index": "28",
+        "fromtitle": "hygge",
+        "byteoffset": 4585,
+        "anchor": "Noun_5",
+        "linkAnchor": "Noun_5"
+      },
+      {
+        "toclevel": 4,
+        "level": "5",
+        "line": "Synonyms",
+        "number": "5.2.1.1",
+        "index": "29",
+        "fromtitle": "hygge",
+        "byteoffset": 6838,
+        "anchor": "Synonyms",
+        "linkAnchor": "Synonyms"
+      },
+      {
+        "toclevel": 4,
+        "level": "5",
+        "line": "Derived terms",
+        "number": "5.2.1.2",
+        "index": "30",
+        "fromtitle": "hygge",
+        "byteoffset": 6923,
+        "anchor": "Derived_terms_2",
+        "linkAnchor": "Derived_terms_2"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Etymology 2",
+        "number": "5.3",
+        "index": "31",
+        "fromtitle": "hygge",
+        "byteoffset": 7031,
+        "anchor": "Etymology_2_2",
+        "linkAnchor": "Etymology_2_2"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Verb",
+        "number": "5.3.1",
+        "index": "32",
+        "fromtitle": "hygge",
+        "byteoffset": 7301,
+        "anchor": "Verb_2",
+        "linkAnchor": "Verb_2"
+      },
+      {
+        "toclevel": 4,
+        "level": "5",
+        "line": "Usage notes",
+        "number": "5.3.1.1",
+        "index": "33",
+        "fromtitle": "hygge",
+        "byteoffset": 9181,
+        "anchor": "Usage_notes_2",
+        "linkAnchor": "Usage_notes_2"
+      },
+      {
+        "toclevel": 4,
+        "level": "5",
+        "line": "See also",
+        "number": "5.3.1.2",
+        "index": "34",
+        "fromtitle": "hygge",
+        "byteoffset": 9387,
+        "anchor": "See_also",
+        "linkAnchor": "See_also"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "References",
+        "number": "5.3.2",
+        "index": "35",
+        "fromtitle": "hygge",
+        "byteoffset": 9515,
+        "anchor": "References_2",
+        "linkAnchor": "References_2"
+      },
+      {
+        "toclevel": 1,
+        "level": "2",
+        "line": "Norwegian Nynorsk",
+        "number": "6",
+        "index": "36",
+        "fromtitle": "hygge",
+        "byteoffset": 9627,
+        "anchor": "Norwegian_Nynorsk",
+        "linkAnchor": "Norwegian_Nynorsk"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Pronunciation",
+        "number": "6.1",
+        "index": "37",
+        "fromtitle": "hygge",
+        "byteoffset": 9650,
+        "anchor": "Pronunciation_5",
+        "linkAnchor": "Pronunciation_5"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Etymology 1",
+        "number": "6.2",
+        "index": "38",
+        "fromtitle": "hygge",
+        "byteoffset": 9724,
+        "anchor": "Etymology_1_2",
+        "linkAnchor": "Etymology_1_2"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Alternative forms",
+        "number": "6.2.1",
+        "index": "39",
+        "fromtitle": "hygge",
+        "byteoffset": 9775,
+        "anchor": "Alternative_forms",
+        "linkAnchor": "Alternative_forms"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Noun",
+        "number": "6.2.2",
+        "index": "40",
+        "fromtitle": "hygge",
+        "byteoffset": 9831,
+        "anchor": "Noun_6",
+        "linkAnchor": "Noun_6"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Noun",
+        "number": "6.2.3",
+        "index": "41",
+        "fromtitle": "hygge",
+        "byteoffset": 9892,
+        "anchor": "Noun_7",
+        "linkAnchor": "Noun_7"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Etymology 2",
+        "number": "6.3",
+        "index": "42",
+        "fromtitle": "hygge",
+        "byteoffset": 9978,
+        "anchor": "Etymology_2_3",
+        "linkAnchor": "Etymology_2_3"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Verb",
+        "number": "6.3.1",
+        "index": "43",
+        "fromtitle": "hygge",
+        "byteoffset": 10042,
+        "anchor": "Verb_3",
+        "linkAnchor": "Verb_3"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "References",
+        "number": "6.4",
+        "index": "44",
+        "fromtitle": "hygge",
+        "byteoffset": 10320,
+        "anchor": "References_3",
+        "linkAnchor": "References_3"
+      },
+      {
+        "toclevel": 1,
+        "level": "2",
+        "line": "Swedish",
+        "number": "7",
+        "index": "45",
+        "fromtitle": "hygge",
+        "byteoffset": 10352,
+        "anchor": "Swedish",
+        "linkAnchor": "Swedish"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Etymology",
+        "number": "7.1",
+        "index": "46",
+        "fromtitle": "hygge",
+        "byteoffset": 10365,
+        "anchor": "Etymology_5",
+        "linkAnchor": "Etymology_5"
+      },
+      {
+        "toclevel": 2,
+        "level": "3",
+        "line": "Noun",
+        "number": "7.2",
+        "index": "47",
+        "fromtitle": "hygge",
+        "byteoffset": 10403,
+        "anchor": "Noun_8",
+        "linkAnchor": "Noun_8"
+      },
+      {
+        "toclevel": 3,
+        "level": "4",
+        "line": "Declension",
+        "number": "7.2.1",
+        "index": "48",
+        "fromtitle": "hygge",
+        "byteoffset": 10447,
+        "anchor": "Declension_2",
+        "linkAnchor": "Declension_2"
+      }
+    ],
+    "showtoc": ""
+  }
+}

@@ -1,0 +1,60 @@
+id,word,wiktionary_title,wiktionary_language,transliteration,language,iso639_3,country_iso2,continent,script,category,why_interesting
+ubuntu-xho,ubuntu,ubuntu,Xhosa,Ubuntu,Xhosa,xho,ZA,Africa,Latin,social,Philosophy meaning I am because we are
+ubuntu-zul,ubuntu,ubuntu,Zulu,Ubuntu,Zulu,zul,ZA,Africa,Latin,social,Philosophy meaning I am because we are
+ubuntu-eng,ubuntu,ubuntu,English,Ubuntu,English,eng,ZA,Africa,Latin,philosophy,Humanity towards others — African philosophy
+harambee-swah,harambee,harambee,Swahili,Harambee,Swahili,swa,KE,Africa,Latin,social,Let us all pull together — Kenyan national motto
+harambee-eng,harambee,harambee,English,Harambee,English,eng,KE,Africa,Latin,social,Let us all pull together — Kenyan national motto
+safari-swah,safari,safari,Swahili,Safari,Swahili,swa,KE,Africa,Latin,travel,Journey — borrowed into English from Swahili
+safari-eng,safari,safari,English,Safari,English,eng,KE,Africa,Latin,travel,Journey — borrowed into English from Swahili
+habari-swah,habari,habari,Swahili,Habari,Swahili,swa,KE,Africa,Latin,social,News or how are you — standard greeting
+ndoto-swah,ndoto,ndoto,Swahili,Ndoto,Swahili,swa,KE,Africa,Latin,everyday,Dream — common everyday word
+maisha-swah,maisha,maisha,Swahili,Maisha,Swahili,swa,KE,Africa,Latin,everyday,Life or lives — used in everyday greetings
+jambo-swah,jambo,jambo,Swahili,Jambo,Swahili,swa,KE,Africa,Latin,social,Hello — common Swahili greeting
+karibu-swah,karibu,karibu,Swahili,Karibu,Swahili,swa,KE,Africa,Latin,social,Welcome — also used to say you are welcome
+shikamoo-swah,shikamoo,shikamoo,Swahili,Shikamoo,Swahili,swa,KE,Africa,Latin,social,Respect — greeting from young to elder
+pole-swah,pole,pole,Swahili,Pole,Swahili,swa,KE,Africa,Latin,social,Excuse me — polite expression
+chakula-swah,chakula,chakula,Swahili,Chakula,Swahili,swa,KE,Africa,Latin,food,Food — general term for food or meal
+afya-swah,afya,afya,Swahili,Afya,Swahili,swa,KE,Africa,Latin,everyday,Health — key concept in everyday speech
+ngoma-swah,ngoma,ngoma,Swahili,Ngoma,Swahili,swa,KE,Africa,Latin,music,Drum — traditional drum and cultural symbol
+maji-swah,maji,maji,Swahili,Maji,Swahili,swa,KE,Africa,Latin,nature,Water — essential everyday word
+jua-swah,jua,jua,Swahili,Jua,Swahili,swa,KE,Africa,Latin,weather,Sun — also means to heat in the sun
+asante-swah,asante,asante,Swahili,Asante,Swahili,swa,KE,Africa,Latin,social,Thank you — common expression of gratitude
+sawa-swah,sawa,sawa,Swahili,Sawa,Swahili,swa,KE,Africa,Latin,everyday,Okay or equal — ubiquitous everyday word
+nyumba-swah,nyumba,nyumba,Swahili,Nyumba,Swahili,swa,KE,Africa,Latin,everyday,House or home — dwelling concept
+mwanafunzi-swah,mwanafunzi,mwanafunzi,Swahili,Mwanafunzi,Swahili,swa,KE,Africa,Latin,everyday,Student — compound of mwan + funzi
+baraza-swah,baraza,baraza,Swahili,Baraza,Swahili,swa,KE,Africa,Latin,social,Council or meeting place — governance term
+haki-swah,haki,haki,Swahili,Haki,Swahili,swa,KE,Africa,Latin,philosophy,Right or justice — fundamental concept
+sasa-swah,sasa,sasa,Swahili,Sasa,Swahili,swa,KE,Africa,Latin,time,Now or present — temporal marker
+haya-swah,haya,haya,Swahili,Haya,Swahili,swa,KE,Africa,Latin,social,Okay or yes — affirmative response
+ndio-swah,ndio,ndio,Swahili,Ndio,Swahili,swa,KE,Africa,Latin,social,Yes — affirmative response
+nyota-swah,nyota,nyota,Swahili,Nyota,Swahili,swa,KE,Africa,Latin,nature,Star — celestial reference
+tela-swah,tela,tela,Swahili,Tela,Swahili,swa,KE,Africa,Latin,everyday,Cloth or fabric — textile term
+dawa-swah,dawa,dawa,Swahili,Dawa,Swahili,swa,KE,Africa,Latin,everyday,Medicine or drug — health term
+sana-swah,sana,sana,Swahili,Sana,Swahili,swa,KE,Africa,Latin,everyday,Very or much — intensifier
+veld-eng,veld,veld,English,Veld,English,eng,ZA,Africa,Latin,nature,Open countryside — Afrikaans loanword into English
+indaba-eng,indaba,indaba,English,Indaba,English,eng,ZA,Africa,Latin,social,Discussion or matter — Zulu loanword into English
+indaba-zul,indaba,indaba,Zulu,Indaba,Zulu,zul,ZA,Africa,Latin,social,Gathering or discussion — Zulu council concept
+kente-eng,kente,kente,English,Kente,English,eng,GH,Africa,Latin,craft,Patterned cloth — Ghanaian woven textile
+baobab-eng,baobab,baobab,English,Baobab,English,eng,SN,Africa,Latin,nature,Giant African tree — symbol of resilience
+baobab-fre,baobab,baobab,French,Baobab,French,fre,SN,Africa,Latin,nature,Giant African tree — symbol of resilience
+marula-eng,marula,marula,English,Marula,English,eng,ZA,Africa,Latin,nature,Sour African fruit — used in traditional beer
+teff-eng,teff,teff,English,Teff,English,eng,ET,Africa,Latin,food,Tiny grain — staple of Ethiopian cuisine
+injera-eng,injera,injera,English,Injera,English,eng,ET,Africa,Latin,food,Spongy flatbread — staple food of Ethiopia
+fufu-eng,fufu,fufu,English,Fufu,English,eng,GH,Africa,Latin,food,Pounded starch — West African staple
+egusi-eng,egusi,egusi,English,Egusi,English,eng,NG,Africa,Latin,food,Melon seed — used in Nigerian stews
+adire-eng,adire,adire,English,Adire,English,eng,NG,Africa,Latin,craft,Indigo-dyed cloth — Yoruba resist-dye textile
+bogolan-eng,bogolan,bogolan,English,Bogolan,English,eng,ML,Africa,Latin,craft,Mud-cloth — traditional Malian dyed fabric
+biyo-som,biyo,biyo,Somali,Biyo,Somali,som,SO,Africa,Latin,nature,Water — essential life resource
+magac-som,magac,magac,Somali,Magac,Somali,som,SO,Africa,Latin,everyday,Name or identity — personal naming
+naange-ful,naange,naange,Fula,Naange,Fula,ful,SN,Africa,Latin,nature,Sun — celestial body in Fula
+yimre-ful,yimre,yimre,Fula,Yimre,Fula,ful,SN,Africa,Latin,everyday,Light or brightness — illumination
+lesdi-ful,lesdi,lesdi,Fula,Lesdi,Fula,ful,SN,Africa,Latin,everyday,Land or country — homeland concept
+hoore-ful,hoore,hoore,Fula,Hoore,Fula,ful,SN,Africa,Latin,everyday,Self or head — identity concept
+yeeso-ful,yeeso,yeeso,Fula,Yeeso,Fula,ful,SN,Africa,Latin,everyday,Face or appearance — personal identity
+nna-igb,nna,nna,Igbo,Nna,Igbo,ibo,NG,Africa,Latin,family,Mother — Igbo maternal term
+inkosi-xho,inkosi,inkosi,Xhosa,Inkosi,Xhosa,xho,ZA,Africa,Latin,family,Chief or king — leadership term
+inkosi-zul,inkosi,inkosi,Zulu,Inkosi,Zulu,zul,ZA,Africa,Latin,family,Chief or leader — traditional leadership
+inkosazana-xho,inkosazana,inkosazana,Xhosa,Inkosazana,Xhosa,xho,ZA,Africa,Latin,family,Princess or queen — royal female title
+inkosazana-zul,inkosazana,inkosazana,Zulu,Inkosazana,Zulu,zul,ZA,Africa,Latin,family,Princess — royal female title
+umuntu-zul,umuntu,umuntu,Zulu,Umuntu,Zulu,zul,ZA,Africa,Latin,philosophy,Person — fundamental Zulu concept
+suya-yor,suya,suya,Yoruba,Suya,Yoruba,yor,NG,Africa,Latin,food,Grilled meat snack — popular Nigerian street food
