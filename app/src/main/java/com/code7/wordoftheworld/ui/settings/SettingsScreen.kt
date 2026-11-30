@@ -68,13 +68,10 @@ fun SettingsScreen(
     viewModel: SettingsViewModel =
         viewModel(
             factory =
-                object : androidx.lifecycle.ViewModelProvider.Factory {
-                    private val app = LocalContext.current.applicationContext as android.app.Application
-
-                    @Suppress("UNCHECKED_CAST")
-                    override fun <T : androidx.lifecycle.ViewModel> create(owner: Class<T>) =
-                        SettingsViewModel(app) as T
-                },
+                settingsViewModelFactory(
+                    (LocalContext.current.applicationContext as com.code7.wordoftheworld.WotwApp)
+                        .container.settingsRepository,
+                ),
         ),
 ) {
     val themeMode by viewModel.themeMode.collectAsStateWithLifecycle()
@@ -126,7 +123,7 @@ fun SettingsScreen(
             onDismiss = { showTimePicker = 0 },
             onTimeSelected = { time ->
                 showTimePicker = 0
-                coroutineScope.launch { viewModel.setNotificationTime(time) }
+                viewModel.setNotificationTime(time)
             },
         )
     }
@@ -154,7 +151,7 @@ private fun SettingsScreenContent(
             ThemeModeRow(
                 selected = themeMode,
                 onSelect = { mode ->
-                    coroutineScope.launch { viewModel.setThemeMode(mode) }
+                    viewModel.setThemeMode(mode)
                 },
             )
         }
@@ -224,17 +221,6 @@ private fun SettingsScreenContent(
                 onClick = {
                     uriHandler.openUri(
                         "https://github.com/agent7jacob-7177/word-of-the-world-android/issues",
-                    )
-                },
-            )
-        }
-        item {
-            ActionPreferenceRow(
-                icon = Icons.Default.Star,
-                label = stringResource(R.string.settings_feedback),
-                onClick = {
-                    uriHandler.openUri(
-                        "mailto:support@code7.com?subject=Word of the World Feedback",
                     )
                 },
             )

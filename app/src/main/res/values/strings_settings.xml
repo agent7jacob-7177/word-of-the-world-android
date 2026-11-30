@@ -18,5 +18,4 @@
     <string name="settings_license_code">Code License</string>
     <string name="settings_license_code_desc">Code: MIT</string>
     <string name="settings_report_problem">Report a problem</string>
-    <string name="settings_feedback">Send feedback</string>
 </resources>

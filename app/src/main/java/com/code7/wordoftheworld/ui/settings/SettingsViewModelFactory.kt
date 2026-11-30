@@ -1,13 +1,9 @@
 package com.code7.wordoftheworld.ui.settings
 
-import android.app.Application
-import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
-import kotlinx.coroutines.Dispatchers
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
+import com.code7.wordoftheworld.data.settings.SettingsRepository
 
-class SettingsViewModelFactory(
-    private val application: Application,
-) : ViewModelProvider.Factory {
-    @Suppress("UNCHECKED_CAST")
-    override fun <T : ViewModel> create(owner: Class<T>): T = SettingsViewModel(application) as T
-}
+fun settingsViewModelFactory(repository: SettingsRepository): ViewModelProvider.Factory =
+    viewModelFactory { initializer { SettingsViewModel(repository) } }
