@@ -6,6 +6,12 @@ import java.util.Locale
 
 /** Speaks words aloud. Languages are identified by their ISO 639-3 code. */
 interface Pronouncer {
+    /** Becomes true once the speech engine has initialised; UI should re-check [isAvailable] when it flips. */
+    val ready: kotlinx.coroutines.flow.StateFlow<Boolean>
+
+    /** Starts engine initialisation early (e.g. when a word screen opens). */
+    fun warmUp() {}
+
     fun isAvailable(iso6393: String): Boolean
 
     fun speak(
@@ -110,7 +116,7 @@ class AndroidPronouncer(
     private var engine: TextToSpeech? = null
 
     @Volatile
-    private var ready = false
+    private var engineReady = false
 
     override fun isAvailable(iso6393: String): Boolean {
         val locale = localeFor(iso6393)
@@ -131,9 +137,17 @@ class AndroidPronouncer(
 
     private fun localeFor(iso6393: String): Locale? = LanguageTags.bcp47For(iso6393)?.let(Locale::forLanguageTag)
 
+    private val readyState = kotlinx.coroutines.flow.MutableStateFlow(false)
+    override val ready: kotlinx.coroutines.flow.StateFlow<Boolean> = readyState
+
+    override fun warmUp() {
+        readyEngine()
+    }
+
     @Synchronized
     override fun shutdown() {
-        ready = false
+        engineReady = false
+        readyState.value = false
         engine?.shutdown()
         engine = null
     }
@@ -141,9 +155,13 @@ class AndroidPronouncer(
     @Synchronized
     private fun readyEngine(): TextToSpeech? {
         if (engine == null) {
-            engine = TextToSpeech(appContext) { status -> ready = status == TextToSpeech.SUCCESS }
+            engine =
+                TextToSpeech(appContext) { status ->
+                    engineReady = status == TextToSpeech.SUCCESS
+                    readyState.value = engineReady
+                }
         }
-        return engine.takeIf { ready }
+        return engine.takeIf { engineReady }
     }
 
     private companion object {
