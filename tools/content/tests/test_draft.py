@@ -185,7 +185,7 @@ def test_forced_fields_overwrite_model_output(tmp_path):
     assert data["continent"] == "Asia"
     assert data["category"] == "nature"
     assert data["review"]["status"] == "draft"
-    assert data["review"]["drafted_by"] == "draft:<model>"
+    assert data["review"]["drafted_by"] .startswith("draft:") and data["review"]["drafted_by"] != "draft:<model>"
 
 
 def test_fenced_json_parsed(tmp_path):

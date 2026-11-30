@@ -52,6 +52,9 @@ RULES:
 - The culture section must be 200–900 characters, respectful, no stereotypes or exoticising.
 - Each fact must be 2–4 facts total, copied in substance from a source, with its source_url.
 - Write in plain English for a curious general reader.
+- culture: only claims the sources make (about the word, the concept, or the language and where it is spoken). No generalisations such as "deeply rooted", "often used in poetry" unless a source says so.
+- example: only a short usage example shown in the Wiktionary entry that is NOT a dated quotation from a book, song or article (those are copyrighted); otherwise null.
+- etymology: one stage per step the Wiktionary etymology actually describes; era is "unknown" unless the source names a period.
 
 Output ONLY a valid JSON object matching the schema. No markdown fences, no explanation."""
 
@@ -72,7 +75,7 @@ def post_json(url: str, payload: dict) -> dict:
         },
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=60) as resp:
+    with urllib.request.urlopen(req, timeout=300) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
 
@@ -89,41 +92,53 @@ def parse_llm_json(text: str) -> dict | None:
         return None
 
 
-def force_fields(word_data: dict, raw: dict, row: dict) -> dict:
+def build_sources(raw: dict, row: dict) -> list[dict]:
+    """Sources come from the raw file only (Wiktionary entry + Wikipedia language and word articles)."""
+    sources, seen = [], set()
+    candidates = [
+        (raw.get("wiktionary") or {}, f"Wiktionary — {row['word']}"),
+        (raw.get("wikipedia_language") or {}, None),
+        (raw.get("wikipedia_word") or {}, None),
+    ]
+    for src, title in candidates:
+        url = src.get("url")
+        if not url or url in seen:
+            continue
+        seen.add(url)
+        sources.append({
+            "title": title or f"Wikipedia — {src.get('title', '')}",
+            "url": url,
+            "license": "CC BY-SA 4.0",
+            "revid": int(src.get("revid") or 0),
+        })
+    return sources
+
+
+def force_fields(word_data: dict, raw: dict, row: dict, model: str = "unknown") -> dict:
     """Force-correct fields that must come from data, not the model."""
     # Top-level forced fields
     word_data["id"] = row["id"]
     word_data["word"] = row["word"]
     word_data["transliteration"] = row["transliteration"]
     word_data["ipa"] = None
+    if not isinstance(word_data.get("language"), dict):
+        word_data["language"] = {}
     word_data["language"]["iso639_3"] = row["iso639_3"]
     word_data["continent"] = row["continent"]
     word_data["category"] = row["category"]
 
-    # Build sources from raw data
-    sources = []
-    wik = raw.get("wiktionary")
-    if wik:
-        sources.append({
-            "title": f"Wiktionary — {row['word']}",
-            "url": wik.get("url", ""),
-            "license": "CC BY-SA 4.0",
-            "revid": wik.get("revid", 0),
-        })
-    wiki_word = raw.get("wikipedia_word")
-    if wiki_word and wiki_word.get("url"):
-        sources.append({
-            "title": f"Wikipedia — {wiki_word.get('title', '')}",
-            "url": wiki_word["url"],
-            "license": "CC BY-SA 4.0",
-            "revid": wiki_word.get("revid", 0),
-        })
+    sources = build_sources(raw, row)
     word_data["sources"] = sources
+    # Facts may only cite these sources; drop facts that cite anything else (validation then
+    # enforces the 2-4 count, so a draft with too few grounded facts is retried or skipped).
+    urls = {s["url"] for s in sources}
+    facts = word_data.get("facts") if isinstance(word_data.get("facts"), list) else []
+    word_data["facts"] = [f for f in facts if isinstance(f, dict) and f.get("source_url") in urls]
 
     # Review
     word_data["review"] = {
         "status": "draft",
-        "drafted_by": f"draft:<model>",
+        "drafted_by": f"draft:{model}",
         "checked_by": None,
         "approved_by": None,
         "flags": [],
@@ -144,7 +159,7 @@ def validate_word(data: dict, schema: dict) -> list[str]:
     # Schema validation
     validator = jsonschema.Draft202012Validator(schema)
     for err in validator.iter_errors(data):
-        errors.append(err.message)
+        errors.append(f"{err.json_path}: {err.message}")
 
     # Custom: every fact source_url must be in sources[].url
     sources_urls = {s.get("url", "") for s in data.get("sources", [])}
@@ -171,6 +186,9 @@ RAW JSON:
 
 CSV ROW:
 {csv_str}
+
+Allowed source URLs (every fact's source_url must be exactly one of these):
+{chr(10).join(s["url"] for s in build_sources(raw, row))}
 
 Format sample (do NOT copy this content; use only the raw data above):
 {example_json}
@@ -254,7 +272,7 @@ def main(argv: list[str]) -> int:
                     continue
 
                 # Force-correct fields
-                data = force_fields(data, raw, row)
+                data = force_fields(data, raw, row, model_name)
 
                 # Validate
                 errs = validate_word(data, SCHEMA)
@@ -268,7 +286,8 @@ def main(argv: list[str]) -> int:
                 if attempt == 0:
                     # Retry with error appended
                     err_str = "; ".join(errs)
-                    payload["messages"].append({"role": "user", "content": f"Validation errors: {err_str}. Fix and retry."})
+                    payload["messages"].append({"role": "assistant", "content": content})
+                    payload["messages"].append({"role": "user", "content": f"Validation errors: {err_str}. Output the corrected complete JSON object only."})
                     attempt += 1
                     continue
 
