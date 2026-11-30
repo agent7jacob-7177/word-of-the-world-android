@@ -2,6 +2,7 @@ package com.code7.wordoftheworld.ui.navigation
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createComposeRule
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -56,7 +57,8 @@ class WotwNavHostTest {
                 WotwNavHost()
             }
         }
-        composeTestRule.onNodeWithText("Settings").performClick()
-        composeTestRule.onNodeWithText("Settings screen").assertIsDisplayed()
+        composeTestRule.onNodeWithTag("settings_nav").performClick()
+        composeTestRule.waitForIdle()
+        composeTestRule.onNodeWithText("APPEARANCE", ignoreCase = false).assertIsDisplayed()
     }
 }

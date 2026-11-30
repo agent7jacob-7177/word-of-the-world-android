@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="settings_back">Back</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_daily_notification">Daily notification</string>
+    <string name="settings_notification_time">Notification time</string>
+    <string name="settings_select_time">Select time</string>
+    <string name="settings_done">Done</string>
+    <string name="settings_about">About</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_license_content">Content License</string>
+    <string name="settings_license_content_desc">Content: Wiktionary &amp; Wikipedia contributors, CC BY-SA 4.0</string>
+    <string name="settings_license_code">Code License</string>
+    <string name="settings_license_code_desc">Code: MIT</string>
+    <string name="settings_report_problem">Report a problem</string>
+</resources>
