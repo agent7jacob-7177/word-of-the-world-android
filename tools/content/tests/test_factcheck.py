@@ -364,3 +364,13 @@ class TestNonDraftSkipped:
         assert updated["review"]["status"] == "checked"
         # Ensure no new checked_by was added by factcheck
         assert updated["review"].get("checked_by") == "jacob"
+
+def test_sentences_keep_decimals_together():
+    from factcheck import _sentences
+
+    text = "There are approximately 2.8 million speakers. It is official in Lithuania.\nA third line"
+    assert _sentences(text) == [
+        "There are approximately 2.8 million speakers",
+        "It is official in Lithuania",
+        "A third line",
+    ]
