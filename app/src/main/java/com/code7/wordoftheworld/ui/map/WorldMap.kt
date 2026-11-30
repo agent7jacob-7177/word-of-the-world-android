@@ -33,7 +33,7 @@ import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.data.pack.Region
 
 private object MapStyle {
-    const val ASPECT_RATIO = 2f
+    const val ASPECT_RATIO = 2.5f
 }
 
 private val PinRadius = 5.dp
