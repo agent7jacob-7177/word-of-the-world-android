@@ -20,6 +20,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -30,6 +31,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.WotwApp
+import com.code7.wordoftheworld.ui.settings.SettingsScreen
 import com.code7.wordoftheworld.ui.today.TodayScreen
 import com.code7.wordoftheworld.ui.today.TodayViewModel
 import com.code7.wordoftheworld.ui.todayViewModel
@@ -96,11 +98,6 @@ private fun FavoritesDestination() {
 }
 
 @Composable
-private fun SettingsDestination() {
-    Text(text = "Settings screen")
-}
-
-@Composable
 private fun WordDestination(id: String) {
     Text(text = "Word detail: $id")
 }
@@ -145,6 +142,12 @@ fun WotwNavHost(
                                 restoreState = true
                             }
                         },
+                        modifier =
+                            if (item.index == 3) {
+                                Modifier.testTag("settings_nav")
+                            } else {
+                                Modifier
+                            },
                     )
                 }
             }
@@ -158,7 +161,7 @@ fun WotwNavHost(
             composable<TodayRoute> { TodayDestination(todayViewModel, todayUiState) }
             composable<ExploreRoute> { ExploreDestination() }
             composable<FavoritesRoute> { FavoritesDestination() }
-            composable<SettingsRoute> { SettingsDestination() }
+            composable<SettingsRoute> { SettingsScreen(onNavigateUp = {}) }
             composable("word/{id}") { backStackEntry ->
                 val id = backStackEntry.arguments?.getString("id") ?: ""
                 WordDestination(id)
