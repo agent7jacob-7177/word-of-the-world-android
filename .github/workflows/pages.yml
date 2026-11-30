@@ -21,9 +21,15 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v6
+
+      - name: Install validator deps
+        run: pip install jsonschema
 
       - name: Validate pack
         run: python3 tools/content/validate.py --require-approved app/src/main/assets/content/pack.json
@@ -44,9 +50,5 @@ jobs:
           path: site
 
       - name: Deploy to GitHub Pages
+        id: deploy
         uses: actions/deploy-pages@v5
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          environment: github-pages
-          url: ${{ steps.deploy.outputs.page_url }}
