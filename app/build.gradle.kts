@@ -8,6 +8,7 @@ plugins {
     alias(libs.plugins.ktlint)
     alias(libs.plugins.detekt)
     alias(libs.plugins.room)
+    alias(libs.plugins.kover)
 }
 
 android {
@@ -150,4 +151,20 @@ dependencies {
 
     androidTestImplementation(libs.androidx.test.ext.junit)
     androidTestImplementation(libs.androidx.test.runner)
+}
+
+kover {
+    currentProject { createVariant("app") { add("debug") } }
+    reports {
+        filters {
+            includes { packages("com.code7.wordoftheworld.data", "com.code7.wordoftheworld.domain") }
+            excludes {
+                classes("*_Impl", "*_Impl\$*", "*\$\$serializer", "*.BuildConfig", "*Dao_Impl*")
+                annotatedBy("androidx.room.Database")
+            }
+        }
+        variant("app") {
+            verify { rule("data+domain line coverage") { minBound(70) } }
+        }
+    }
 }
