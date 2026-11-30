@@ -34,6 +34,8 @@ import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.WotwApp
 import com.code7.wordoftheworld.ui.appViewModelFactory
 import com.code7.wordoftheworld.ui.detail.DetailScreen
+import com.code7.wordoftheworld.ui.explore.ExploreScreen
+import com.code7.wordoftheworld.ui.exploreViewModel
 import com.code7.wordoftheworld.ui.favorites.FavoritesScreen
 import com.code7.wordoftheworld.ui.favoritesViewModel
 import com.code7.wordoftheworld.ui.settings.SettingsScreen
@@ -82,11 +84,6 @@ private fun TodayDestination(
         uiState = state,
         onToggleFavorite = vm::toggleFavorite,
     )
-}
-
-@Composable
-private fun ExploreDestination() {
-    Text(text = "Explore screen")
 }
 
 @Serializable
@@ -170,7 +167,12 @@ private fun WotwNavGraph(
         modifier = modifier,
     ) {
         composable<TodayRoute> { TodayDestination(todayViewModel, todayUiState) }
-        composable<ExploreRoute> { ExploreDestination() }
+        composable<ExploreRoute> {
+            ExploreScreen(
+                onOpen = { navController.navigate(DetailRoute(it)) },
+                viewModel = exploreViewModel(),
+            )
+        }
         composable<FavoritesRoute> {
             FavoritesScreen(
                 onOpenWord = { navController.navigate(DetailRoute(it)) },
