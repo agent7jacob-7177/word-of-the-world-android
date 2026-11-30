@@ -1,6 +1,8 @@
 package com.code7.wordoftheworld.ui.settings
 
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.ViewModelStore
 import com.code7.wordoftheworld.data.settings.SettingsRepository
 import com.code7.wordoftheworld.data.settings.ThemeMode
 import kotlinx.coroutines.Dispatchers
@@ -26,6 +28,10 @@ class SettingsViewModelTest {
     val tmp = TemporaryFolder()
 
     private lateinit var repository: SettingsRepository
+    private val store = ViewModelStore()
+
+    private fun newViewModel(): SettingsViewModel =
+        ViewModelProvider.create(store, settingsViewModelFactory(repository))[SettingsViewModel::class]
 
     @Before
     fun setUp() {
@@ -36,13 +42,15 @@ class SettingsViewModelTest {
 
     @After
     fun tearDown() {
+        // Cancel viewModelScope collectors before restoring Main, or they resume on a reset dispatcher.
+        store.clear()
         Dispatchers.resetMain()
     }
 
     @Test
     fun setters_persist_through_repository() =
         runBlocking {
-            val vm = SettingsViewModel(repository)
+            val vm = newViewModel()
             vm.setThemeMode(ThemeMode.DARK)
             vm.setNotificationsEnabled(true)
             vm.setNotificationTime(LocalTime.of(7, 30))
@@ -54,7 +62,7 @@ class SettingsViewModelTest {
     @Test
     fun defaults_before_any_change() =
         runBlocking {
-            val vm = SettingsViewModel(repository)
+            val vm = newViewModel()
             assertEquals(ThemeMode.SYSTEM, vm.themeMode.value)
             assertEquals(false, vm.notificationsEnabled.value)
         }
