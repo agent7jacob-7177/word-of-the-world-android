@@ -238,10 +238,10 @@ class RoomProgressRepositoryTest {
             assertEquals(0, dao.dailyCountForDate("2026-01-02").first())
         }
 
-    // ── Migration test ───────────────────────────────────────────────
+    // ── DAO -> progress ──
 
     @Test
-    fun migrationFromV1AddsQuizResultsTable() =
+    fun daoRowFeedsProgress() =
         runTest {
             val dao = database.progressDao()
             dao.insert(

@@ -20,13 +20,13 @@ abstract class WotwDatabase : RoomDatabase() {
     abstract fun progressDao(): ProgressDao
 
     companion object {
-        private val MIGRATION_1_2 =
+        internal val MIGRATION_1_2 =
             object : Migration(1, 2) {
                 override fun migrate(database: SupportSQLiteDatabase) {
                     database.execSQL(
                         """
                         CREATE TABLE quiz_results (
-                            id INTEGER PRIMARY KEY AUTOINCREMENT,
+                            id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
                             word_id TEXT NOT NULL,
                             country_iso2 TEXT NOT NULL,
                             date TEXT NOT NULL,
