@@ -50,7 +50,7 @@ jobs:
           fi
 
       - name: Build, lint and test
-        run: ./gradlew assembleDebug lintDebug ktlintCheck detekt testDebugUnitTest koverVerifyApp --stacktrace
+        run: ./gradlew assembleDebug lintDebug ktlintCheck detekt testDebugUnitTest koverVerifyApp verifyRoborazziDebug --stacktrace
 
       - name: Upload debug APK
         if: always()
@@ -66,7 +66,9 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: test-reports
-          path: app/build/reports/
+          path: |
+            app/build/reports/
+            app/build/outputs/roborazzi/
           if-no-files-found: warn
 
   content:

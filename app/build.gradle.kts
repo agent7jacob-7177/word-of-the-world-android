@@ -8,6 +8,7 @@ plugins {
     alias(libs.plugins.ktlint)
     alias(libs.plugins.detekt)
     alias(libs.plugins.room)
+    alias(libs.plugins.roborazzi)
     alias(libs.plugins.kover)
 }
 
@@ -80,6 +81,10 @@ detekt {
     source.setFrom("src/main/java", "src/test/java")
 }
 
+roborazzi {
+    outputDir.set(file("src/test/screenshots"))
+}
+
 room {
     schemaDirectory("$projectDir/schemas")
 }
@@ -146,6 +151,11 @@ dependencies {
 
     // Test Ext JUnit
     testImplementation(libs.androidx.test.ext.junit)
+
+    // Screenshot goldens
+    testImplementation(libs.roborazzi)
+    testImplementation(libs.roborazzi.compose)
+    testImplementation(libs.roborazzi.junit.rule)
 
     debugImplementation(libs.androidx.compose.ui.test.manifest)
 

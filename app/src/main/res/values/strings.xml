@@ -18,8 +18,8 @@
     <string name="source">Source</string>
     <string name="spoken_in">Spoken in: %s</string>
     <string name="language_family">%s</string>
-    <string name="script">Script</string>
-    <string name="speakers">Speakers</string>
+    <string name="script">Script: %1$s</string>
+    <string name="speakers">Speakers: %1$s</string>
     <string name="text_under_license">Text available under CC BY-SA 4.0</string>
     <string name="add_favorite">Add to favorites</string>
     <string name="remove_favorite">Remove from favorites</string>

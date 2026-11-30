@@ -1,19 +1,16 @@
 package com.code7.wordoftheworld.ui.origin
 
-import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
@@ -21,10 +18,14 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.data.pack.EtymologyStage
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
+
+private val DotSize = 12.dp
+private val StageSpacing = 12.dp
 
 @Composable
 fun OriginTimeline(
@@ -45,7 +46,6 @@ fun OriginTimeline(
         sortedStages.forEachIndexed { index, stage ->
             val isLast = index == sortedStages.size - 1
             TimelineRow(stage = stage, isLast = isLast)
-            Spacer(modifier = Modifier.height(12.dp))
         }
     }
 }
@@ -55,44 +55,43 @@ private fun TimelineRow(
     stage: EtymologyStage,
     isLast: Boolean,
 ) {
+    val dotColor = MaterialTheme.colorScheme.primary
+    val titleLineHeight = MaterialTheme.typography.titleMedium.lineHeight
     Box(
-        modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp),
-        contentAlignment = Alignment.CenterStart,
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 16.dp)
+                .drawBehind {
+                    val radius = DotSize.toPx() / 2
+                    val x = if (layoutDirection == LayoutDirection.Ltr) radius else size.width - radius
+                    // The dot sits on the middle of the stage title's first line.
+                    val dot = Offset(x, titleLineHeight.toPx() / 2)
+                    if (!isLast) {
+                        // Runs past the bottom of this row to the next row's dot.
+                        drawLine(
+                            color = Color.Gray.copy(alpha = 0.4f),
+                            start = dot,
+                            end = Offset(x, size.height + dot.y),
+                            strokeWidth = 2.dp.toPx(),
+                        )
+                    }
+                    drawCircle(color = dotColor, radius = radius, center = dot)
+                },
     ) {
-        TimelineVisual(isLast = isLast)
-        TimelineContent(stage = stage)
+        TimelineContent(stage = stage, isLast = isLast)
     }
 }
 
 @Composable
-private fun TimelineVisual(isLast: Boolean) {
-    val primaryColor = MaterialTheme.colorScheme.primary
-    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-        Canvas(
-            modifier = Modifier.width(2.dp).height(if (isLast) 32.dp else 56.dp),
-        ) {
-            drawLine(
-                color = Color.Gray.copy(alpha = 0.4f),
-                start = Offset(0f, 0f),
-                end = Offset(0f, size.height),
-                strokeWidth = 2.dp.toPx(),
-            )
-        }
-        Canvas(modifier = Modifier.size(12.dp)) {
-            drawCircle(
-                color = primaryColor,
-                radius = 6.dp.toPx(),
-            )
-        }
-    }
-}
-
-@Composable
-private fun TimelineContent(stage: EtymologyStage) {
+private fun TimelineContent(
+    stage: EtymologyStage,
+    isLast: Boolean,
+) {
     Column(
         modifier =
             Modifier
-                .padding(start = 16.dp)
+                .padding(start = DotSize + 16.dp, bottom = if (isLast) 0.dp else StageSpacing)
                 .semantics(mergeDescendants = true, properties = {}),
     ) {
         Text(

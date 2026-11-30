@@ -32,7 +32,7 @@ fun LanguageSection(
     val regionNames = regions.joinToString(", ") { it.name }
 
     OutlinedCard(
-        modifier = modifier.padding(16.dp),
+        modifier = modifier.fillMaxWidth(),
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(
@@ -81,7 +81,7 @@ fun CultureSection(
     modifier: Modifier = Modifier,
 ) {
     OutlinedCard(
-        modifier = modifier.padding(16.dp),
+        modifier = modifier.fillMaxWidth(),
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(
@@ -106,7 +106,7 @@ fun FactsSection(
     modifier: Modifier = Modifier,
 ) {
     OutlinedCard(
-        modifier = modifier.padding(16.dp),
+        modifier = modifier.fillMaxWidth(),
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(
@@ -152,7 +152,7 @@ fun SourcesFooter(
     modifier: Modifier = Modifier,
 ) {
     OutlinedCard(
-        modifier = modifier.padding(16.dp),
+        modifier = modifier.fillMaxWidth(),
     ) {
         Column(
             modifier =
