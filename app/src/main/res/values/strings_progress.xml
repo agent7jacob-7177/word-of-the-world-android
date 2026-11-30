@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Progress / Passport feature strings -->
+    <string name="progress_streak_flame">🔥</string>
+    <string name="progress_xp_label">XP</string>
+    <string name="progress_level_label">Level</string>
+    <string name="progress_stamps_label">Stamps</string>
+    <string name="progress_daily_quiz">Daily Quiz</string>
+    <string name="progress_replay_quiz">Practice Quiz</string>
+</resources>
