@@ -7,6 +7,7 @@ plugins {
     alias(libs.plugins.ksp)
     alias(libs.plugins.ktlint)
     alias(libs.plugins.detekt)
+    id("androidx.room") version "2.8.5"
 }
 
 android {
@@ -76,6 +77,10 @@ detekt {
     buildUponDefaultConfig = true
     config.setFrom(rootProject.files("config/detekt/detekt.yml"))
     source.setFrom("src/main/java", "src/test/java")
+}
+
+room {
+    schemaDirectory("$projectDir/schemas")
 }
 
 dependencies {
