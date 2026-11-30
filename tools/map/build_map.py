@@ -113,13 +113,13 @@ def process_geojson(path: str) -> dict:
             rings = extract_rings(geo)
             if not rings:
                 continue
-            # sort by size descending, take the largest as the primary polygon
+            # keep every landmass (Alaska, Hawaii, archipelagos), largest first
             rings.sort(key=len, reverse=True)
             centroid = geo.centroid
             countries[iso] = {
                 "name": feat.get("properties", {}).get("NAME", iso),
                 "centroid": [round(centroid.x, 1), round(centroid.y, 1)],
-                "polygons": [rings[0]],
+                "polygons": [r for r in rings if len(r) >= 4],
             }
         # LineString/Point — skip
 
