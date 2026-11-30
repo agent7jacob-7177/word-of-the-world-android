@@ -19,6 +19,10 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.filled.BugReport
+import androidx.compose.material.icons.filled.Code
+import androidx.compose.material.icons.filled.Description
+import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.NotificationsPaused
 import androidx.compose.material.icons.filled.Palette
@@ -68,7 +72,7 @@ import java.util.Locale
 @Composable
 @Suppress("LongMethod")
 fun SettingsScreen(
-    onNavigateUp: () -> Unit,
+    onNavigateUp: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
     viewModel: SettingsViewModel =
         viewModel(
@@ -94,11 +98,13 @@ fun SettingsScreen(
             TopAppBar(
                 title = { Text(stringResource(R.string.settings_title)) },
                 navigationIcon = {
-                    IconButton(onClick = onNavigateUp) {
-                        Icon(
-                            Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = stringResource(R.string.a11y_settings_back),
-                        )
+                    if (onNavigateUp != null) {
+                        IconButton(onClick = onNavigateUp) {
+                            Icon(
+                                Icons.AutoMirrored.Filled.ArrowBack,
+                                contentDescription = stringResource(R.string.a11y_settings_back),
+                            )
+                        }
                     }
                 },
                 colors =
@@ -203,7 +209,7 @@ private fun SettingsScreenContent(
         item { VersionPreferenceRow() }
         item {
             UriPreferenceRow(
-                icon = Icons.Default.Palette,
+                icon = Icons.Default.Description,
                 title = R.string.settings_license_content,
                 subtitle = R.string.settings_license_content_desc,
                 uriHandler = uriHandler,
@@ -212,7 +218,7 @@ private fun SettingsScreenContent(
         }
         item {
             UriPreferenceRow(
-                icon = Icons.Default.Palette,
+                icon = Icons.Default.Code,
                 title = R.string.settings_license_code,
                 subtitle = R.string.settings_license_code_desc,
                 uriHandler = uriHandler,
@@ -221,7 +227,7 @@ private fun SettingsScreenContent(
         }
         item {
             ActionPreferenceRow(
-                icon = Icons.Default.Star,
+                icon = Icons.Default.BugReport,
                 label = stringResource(R.string.settings_report_problem),
                 onClick = {
                     uriHandler.openUri(
@@ -354,7 +360,7 @@ private fun VersionPreferenceRow() {
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Icon(
-            imageVector = Icons.Default.Star,
+            imageVector = Icons.Default.Info,
             contentDescription = null,
             modifier = Modifier.padding(end = 16.dp),
         )

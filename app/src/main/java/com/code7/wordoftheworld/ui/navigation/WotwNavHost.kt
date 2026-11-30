@@ -181,7 +181,7 @@ private fun WotwNavGraph(
                 viewModel = favoritesViewModel(),
             )
         }
-        composable<SettingsRoute> { SettingsScreen(onNavigateUp = {}) }
+        composable<SettingsRoute> { SettingsScreen() }
         composable<DetailRoute> { entry ->
             DetailScreen(
                 wordId = entry.toRoute<DetailRoute>().wordId,

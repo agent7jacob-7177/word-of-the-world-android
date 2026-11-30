@@ -13,6 +13,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -21,6 +22,8 @@ import androidx.compose.material3.OutlinedCard
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -33,6 +36,7 @@ import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.ui.exploreViewModel
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun ExploreScreen(
     onOpen: (String) -> Unit,
@@ -48,44 +52,79 @@ fun ExploreScreen(
     Scaffold(
         modifier = Modifier.fillMaxSize(),
         topBar = {
-            ExploreTopBar(
-                query = query,
-                onQueryChange = viewModel::setQuery,
-                continents = continents,
-                selectedContinent = selectedContinent,
-                onContinentClick = { c ->
-                    if (c == selectedContinent) {
-                        viewModel.setContinent(null)
-                    } else {
-                        viewModel.setContinent(c)
-                    }
-                },
-                categories = categories,
-                selectedCategory = selectedCategory,
-                onCategoryClick = { c ->
-                    if (c == selectedCategory) {
-                        viewModel.setCategory(null)
-                    } else {
-                        viewModel.setCategory(c)
-                    }
-                },
+            TopAppBar(
+                title = { Text(stringResource(R.string.tab_explore)) },
+                colors =
+                    TopAppBarDefaults.topAppBarColors(
+                        containerColor = MaterialTheme.colorScheme.surface,
+                    ),
             )
         },
     ) { innerPadding ->
-        ExploreContent(words, onOpen, innerPadding)
+        ExploreScreenContent(
+            words = words,
+            onOpen = onOpen,
+            innerPadding = innerPadding,
+            query = query,
+            onQueryChange = viewModel::setQuery,
+            continents = continents,
+            selectedContinent = selectedContinent,
+            onContinentClick = { c ->
+                if (c == selectedContinent) {
+                    viewModel.setContinent(null)
+                } else {
+                    viewModel.setContinent(c)
+                }
+            },
+            categories = categories,
+            selectedCategory = selectedCategory,
+            onCategoryClick = { c ->
+                if (c == selectedCategory) {
+                    viewModel.setCategory(null)
+                } else {
+                    viewModel.setCategory(c)
+                }
+            },
+        )
     }
 }
 
 @Composable
-private fun ExploreContent(
+@OptIn(ExperimentalMaterial3Api::class)
+private fun ExploreScreenContent(
     words: List<WordEntry>,
     onOpen: (String) -> Unit,
     innerPadding: PaddingValues,
+    query: String,
+    onQueryChange: (String) -> Unit,
+    continents: List<String>,
+    selectedContinent: String?,
+    onContinentClick: (String) -> Unit,
+    categories: List<String>,
+    selectedCategory: String?,
+    onCategoryClick: (String) -> Unit,
 ) {
-    if (words.isEmpty()) {
-        ExploreEmptyState(innerPadding)
-    } else {
-        ExploreWordList(words, onOpen, innerPadding)
+    Column(
+        modifier =
+            Modifier
+                .fillMaxSize()
+                .padding(innerPadding),
+    ) {
+        ExploreTopBar(
+            query = query,
+            onQueryChange = onQueryChange,
+            continents = continents,
+            selectedContinent = selectedContinent,
+            onContinentClick = onContinentClick,
+            categories = categories,
+            selectedCategory = selectedCategory,
+            onCategoryClick = onCategoryClick,
+        )
+        if (words.isEmpty()) {
+            ExploreEmptyState(innerPadding)
+        } else {
+            ExploreWordList(words, onOpen, innerPadding)
+        }
     }
 }
 
@@ -157,6 +196,7 @@ private fun WordListItem(
 }
 
 @Composable
+@OptIn(ExperimentalMaterial3Api::class)
 private fun ExploreTopBar(
     query: String,
     onQueryChange: (String) -> Unit,
