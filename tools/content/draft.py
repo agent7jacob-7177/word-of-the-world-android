@@ -1,0 +1,288 @@
+#!/usr/bin/env python3
+"""Draft word content from raw Wiktionary/Wikipedia data.
+
+For each wordlist row that has a raw JSON file and no existing output word file
+(or --force is given), build a prompt, POST to an LLM endpoint, parse the JSON
+response, force-correct certain fields, validate against the schema, and write
+the result to the output directory.
+
+Usage:
+    python3 tools/content/draft.py --wordlist FILE --raw DIR --out DIR
+    python3 tools/content/draft.py --wordlist FILE --raw DIR --out DIR --ids A B C
+    python3 tools/content/draft.py --wordlist FILE --raw DIR --out DIR --force
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import os
+import re
+import sys
+import urllib.parse
+import urllib.request
+
+import jsonschema
+
+# ---------------------------------------------------------------------------
+# Constants
+# ---------------------------------------------------------------------------
+
+SCHEMA = json.loads(
+    open(os.path.join(os.path.dirname(__file__), "../../content/schema/word.schema.json"), encoding="utf-8").read()
+)
+EXAMPLE = json.loads(
+    open(os.path.join(os.path.dirname(__file__), "../../content/schema/examples/komorebi-jpn.json"), encoding="utf-8").read()
+)
+
+COLUMNS = [
+    "id", "word", "wiktionary_title", "wiktionary_language", "transliteration",
+    "language", "iso639_3", "country_iso2", "continent", "script", "category",
+    "why_interesting",
+]
+
+UA = "WordOfTheWorldContentBot/0.1 (https://github.com/agent7jacob-7177/word-of-the-world-android)"
+
+SYSTEM_PROMPT = """You are a careful researcher writing word entries for a language-learning app.
+
+RULES:
+- Use ONLY facts stated in the provided sources (raw JSON and CSV row).
+- Never invent dates, numbers, people, or etymologies.
+- If the sources don't support something, leave it out (use null or shorter text).
+- The culture section must be 200–900 characters, respectful, no stereotypes or exoticising.
+- Each fact must be 2–4 facts total, copied in substance from a source, with its source_url.
+- Write in plain English for a curious general reader.
+
+Output ONLY a valid JSON object matching the schema. No markdown fences, no explanation."""
+
+
+# ---------------------------------------------------------------------------
+# Helpers
+# ---------------------------------------------------------------------------
+
+def post_json(url: str, payload: dict) -> dict:
+    """POST JSON payload and return the parsed response body."""
+    data = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=data,
+        headers={
+            "Content-Type": "application/json",
+            "User-Agent": UA,
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=60) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def parse_llm_json(text: str) -> dict | None:
+    """Strip markdown fences and parse JSON from LLM output."""
+    text = text.strip()
+    # Strip ```json ... ``` or ``` ... ```
+    m = re.search(r"```(?:json)?\s*\n(.*?)```", text, re.DOTALL)
+    if m:
+        text = m.group(1).strip()
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        return None
+
+
+def force_fields(word_data: dict, raw: dict, row: dict) -> dict:
+    """Force-correct fields that must come from data, not the model."""
+    # Top-level forced fields
+    word_data["id"] = row["id"]
+    word_data["word"] = row["word"]
+    word_data["transliteration"] = row["transliteration"]
+    word_data["ipa"] = None
+    word_data["language"]["iso639_3"] = row["iso639_3"]
+    word_data["continent"] = row["continent"]
+    word_data["category"] = row["category"]
+
+    # Build sources from raw data
+    sources = []
+    wik = raw.get("wiktionary")
+    if wik:
+        sources.append({
+            "title": f"Wiktionary — {row['word']}",
+            "url": wik.get("url", ""),
+            "license": "CC BY-SA 4.0",
+            "revid": wik.get("revid", 0),
+        })
+    wiki_word = raw.get("wikipedia_word")
+    if wiki_word and wiki_word.get("url"):
+        sources.append({
+            "title": f"Wikipedia — {wiki_word.get('title', '')}",
+            "url": wiki_word["url"],
+            "license": "CC BY-SA 4.0",
+            "revid": wiki_word.get("revid", 0),
+        })
+    word_data["sources"] = sources
+
+    # Review
+    word_data["review"] = {
+        "status": "draft",
+        "drafted_by": f"draft:<model>",
+        "checked_by": None,
+        "approved_by": None,
+        "flags": [],
+    }
+
+    # IPA: first raw IPA or null
+    if not word_data.get("ipa"):
+        ipa_list = raw.get("wiktionary", {}).get("ipa", [])
+        if ipa_list and isinstance(ipa_list, list) and len(ipa_list) > 0:
+            word_data["ipa"] = ipa_list[0]
+
+    return word_data
+
+
+def validate_word(data: dict, schema: dict) -> list[str]:
+    """Validate against schema plus custom rule: fact source_url in sources."""
+    errors = []
+    # Schema validation
+    validator = jsonschema.Draft202012Validator(schema)
+    for err in validator.iter_errors(data):
+        errors.append(err.message)
+
+    # Custom: every fact source_url must be in sources[].url
+    sources_urls = {s.get("url", "") for s in data.get("sources", [])}
+    for i, fact in enumerate(data.get("facts", [])):
+        fu = fact.get("source_url", "")
+        if fu and fu not in sources_urls:
+            errors.append(f"fact[{i}].source_url {fu!r} not in sources URLs")
+
+    return errors
+
+
+def build_prompt(row: dict, raw: dict, example: dict) -> str:
+    """Build the LLM prompt."""
+    raw_json = json.dumps(raw, indent=2, ensure_ascii=False)
+    csv_str = ", ".join(f"{k}={row[k]}" for k in COLUMNS if k in row)
+    example_json = json.dumps(example, indent=2, ensure_ascii=False)
+
+    return f"""{SYSTEM_PROMPT}
+
+Here is the raw data for the word:
+
+RAW JSON:
+{raw_json}
+
+CSV ROW:
+{csv_str}
+
+Format sample (do NOT copy this content; use only the raw data above):
+{example_json}
+
+Output the JSON object for this word."""
+
+
+# ---------------------------------------------------------------------------
+# Main
+# ---------------------------------------------------------------------------
+
+def main(argv: list[str]) -> int:
+    parser = argparse.ArgumentParser(description="Draft word content from raw data.")
+    parser.add_argument("--wordlist", required=True, help="Path to wordlist CSV")
+    parser.add_argument("--raw", required=True, help="Directory containing raw JSON files")
+    parser.add_argument("--out", required=True, help="Output directory for word JSON files")
+    parser.add_argument("--ids", nargs="+", help="Only process these IDs")
+    parser.add_argument("--force", action="store_true", help="Overwrite existing output files")
+    parser.add_argument("--endpoint", default="http://localhost:8336/v1", help="LLM API endpoint base URL")
+    parser.add_argument("--model", default="qwen3.6-35b-a3b", help="Model name for the request")
+    args = parser.parse_args(argv)
+
+    # Load wordlist
+    with open(args.wordlist, newline="", encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        rows = list(reader)
+
+    # Filter by --ids if given
+    if args.ids:
+        id_set = set(args.ids)
+        rows = [r for r in rows if r["id"] in id_set]
+
+    os.makedirs(args.out, exist_ok=True)
+
+    model_name = args.model
+    endpoint_url = f"{args.endpoint}/chat/completions"
+
+    for row in rows:
+        wid = row["id"]
+        raw_path = os.path.join(args.raw, f"{wid}.json")
+        out_path = os.path.join(args.out, f"{wid}.json")
+
+        # Skip if no raw file
+        if not os.path.isfile(raw_path):
+            continue
+
+        # Skip if output exists and --force not given
+        if os.path.isfile(out_path) and not args.force:
+            continue
+
+        # Load raw
+        with open(raw_path, encoding="utf-8") as f:
+            raw = json.load(f)
+
+        # Build prompt and POST
+        prompt = build_prompt(row, raw, EXAMPLE)
+        payload = {
+            "model": model_name,
+            "messages": [
+                {"role": "system", "content": SYSTEM_PROMPT},
+                {"role": "user", "content": prompt},
+            ],
+            "temperature": 0.3,
+            "max_tokens": 4000,
+            "chat_template_kwargs": {"enable_thinking": False},
+        }
+
+        attempt = 0
+        while attempt < 2:
+            try:
+                resp = post_json(endpoint_url, payload)
+                # Extract content from response
+                try:
+                    content = resp["choices"][0]["message"]["content"]
+                except (KeyError, IndexError, TypeError):
+                    content = json.dumps(resp)
+
+                data = parse_llm_json(content)
+                if data is None:
+                    attempt += 1
+                    continue
+
+                # Force-correct fields
+                data = force_fields(data, raw, row)
+
+                # Validate
+                errs = validate_word(data, SCHEMA)
+                if not errs:
+                    # Write
+                    with open(out_path, "w", encoding="utf-8") as f:
+                        json.dump(data, f, indent=2, ensure_ascii=False)
+                    print(f"DRAFT {wid}")
+                    break
+
+                if attempt == 0:
+                    # Retry with error appended
+                    err_str = "; ".join(errs)
+                    payload["messages"].append({"role": "user", "content": f"Validation errors: {err_str}. Fix and retry."})
+                    attempt += 1
+                    continue
+
+                # Second attempt also failed
+                err_str = "; ".join(errs)
+                print(f"SKIP {wid}: {err_str}")
+                break
+
+            except Exception as e:
+                print(f"SKIP {wid}: network error: {e}")
+                break
+
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
