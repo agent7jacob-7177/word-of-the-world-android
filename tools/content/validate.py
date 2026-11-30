@@ -51,7 +51,16 @@ def _is_word_file(path: pathlib.Path) -> bool:
 
 
 def _is_pack_file(path: pathlib.Path) -> bool:
-    return path.is_file() and path.name == "pack.json"
+    """A pack is any JSON file whose top level has a `schedule` key (e.g. pack.json, pack-fixture.json)."""
+    if not (path.is_file() and path.suffix == ".json"):
+        return False
+    if path.name == "pack.json":
+        return True
+    try:
+        data = _load_json(path)
+    except (OSError, ValueError):
+        return False
+    return isinstance(data, dict) and "schedule" in data
 
 
 def collect_files(paths: List[pathlib.Path]) -> Tuple[List[pathlib.Path], List[pathlib.Path], List[str]]:
