@@ -1,187 +1,152 @@
 package com.code7.wordoftheworld
 
-import android.view.KeyEvent
+import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.semantics.getOrNull
+import androidx.compose.ui.test.ComposeTimeoutException
+import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.assertIsDisplayed
-import androidx.compose.ui.test.hasScrollAction
+import androidx.compose.ui.test.hasContentDescription
+import androidx.compose.ui.test.hasScrollToNodeAction
+import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
-import androidx.compose.ui.test.onAllNodesWithText
-import androidx.compose.ui.test.onNodeWithContentDescription
-import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
-import com.code7.wordoftheworld.R
-import org.junit.Assert.assertTrue
+import androidx.compose.ui.test.printToString
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import org.junit.Assert.fail
 import org.junit.Rule
 import org.junit.Test
+import org.junit.runner.RunWith
 
 /**
- * End-to-end smoke tests that exercise the full app via the real
- * WotwApp container (bundled pack, real Room, real DataStore).
- *
- * No sleeps; all waits use [waitUntil].
+ * End-to-end smoke tests on a real device/emulator against the bundled pack (no network).
+ * Waits poll the semantics tree (never assert inside waitUntil, which throws on the first
+ * poll) and scroll lazy lists, so they hold on slow CI emulators and small screens.
+ * Content is not hard-coded: the word of the day changes daily.
  */
+@RunWith(AndroidJUnit4::class)
 class SmokeTest {
     @get:Rule
     val composeRule = createAndroidComposeRule<MainActivity>()
 
-    private val ctx get() = composeRule.activity
+    private fun str(id: Int) = composeRule.activity.getString(id)
 
-    private fun pressBack() {
-        val instrumentation = androidx.test.InstrumentationRegistry.getInstrumentation()
-        val backEvent = KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_BACK)
-        instrumentation.sendKeySync(backEvent)
+    private fun waitFor(matcher: SemanticsMatcher) {
+        try {
+            composeRule.waitUntil(TIMEOUT) {
+                composeRule.onAllNodes(matcher).fetchSemanticsNodes().isNotEmpty()
+            }
+        } catch (e: ComposeTimeoutException) {
+            throw AssertionError(
+                "Timed out waiting for ${matcher.description}\n" + composeRule.onRoot().printToString(),
+                e,
+            )
+        }
     }
 
-    // ── (a) App launches and bottom bar shows Today, Explore, Favorites, Settings ──
+    private fun waitGone(matcher: SemanticsMatcher) =
+        composeRule.waitUntil(TIMEOUT) {
+            composeRule.onAllNodes(matcher).fetchSemanticsNodes().isEmpty()
+        }
+
+    /** Scrolls whichever scrollable container holds [matcher] until it is composed. */
+    private fun scrollTo(matcher: SemanticsMatcher) {
+        waitFor(hasScrollToNodeAction())
+        val containers = composeRule.onAllNodes(hasScrollToNodeAction())
+        repeat(containers.fetchSemanticsNodes().size) { i ->
+            if (runCatching { containers[i].performScrollToNode(matcher) }.isSuccess) return
+        }
+        fail("No scrollable container contains $matcher")
+    }
+
+    /** Scrolls [matcher] into view first: on small screens the hero's buttons are below the fold. */
+    private fun tap(matcher: SemanticsMatcher) {
+        scrollTo(matcher)
+        composeRule.onAllNodes(matcher).onFirst().performClick()
+    }
+
+    private fun tab(id: Int) = composeRule.onAllNodes(hasText(str(id))).onFirst()
+
+    private fun pressBack() {
+        composeRule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
+    }
+
+    private val openWord: SemanticsMatcher
+        get() {
+            val label = str(R.string.a11y_open_word)
+            return SemanticsMatcher("click label '$label'") {
+                it.config.getOrNull(SemanticsActions.OnClick)?.label == label
+            }
+        }
+
+    private val add get() = hasContentDescription(str(R.string.add_favorite))
+    private val remove get() = hasContentDescription(str(R.string.remove_favorite))
 
     @Test
     fun bottomBarShowsAllTabs() {
-        val today = ctx.getString(R.string.tab_today)
-        val explore = ctx.getString(R.string.tab_explore)
-        val favorites = ctx.getString(R.string.tab_favorites)
-        val settings = ctx.getString(R.string.tab_settings)
-
-        composeRule.waitUntil(timeoutMillis = 10_000) {
-            val todayNodes = composeRule.onAllNodesWithText(today, ignoreCase = true).fetchSemanticsNodes()
-            val exploreNodes = composeRule.onAllNodesWithText(explore, ignoreCase = true).fetchSemanticsNodes()
-            val favNodes = composeRule.onAllNodesWithText(favorites, ignoreCase = true).fetchSemanticsNodes()
-            val settingsNodes = composeRule.onAllNodesWithText(settings, ignoreCase = true).fetchSemanticsNodes()
-            todayNodes.isNotEmpty() && exploreNodes.isNotEmpty() &&
-                favNodes.isNotEmpty() && settingsNodes.isNotEmpty()
-        }
+        listOf(R.string.tab_today, R.string.tab_explore, R.string.tab_favorites, R.string.tab_settings)
+            .forEach { waitFor(hasText(str(it))) }
     }
-
-    // ── (b) Today shows a word (wait for favourite button) ──
 
     @Test
     fun todayShowsWordWithFavouriteButton() {
-        val addFav = ctx.getString(R.string.add_favorite)
-        composeRule.waitUntil(timeoutMillis = 10_000) {
-            composeRule.onNodeWithContentDescription(addFav).assertExists()
-            true
-        }
+        waitFor(add or remove)
     }
-
-    // ── (c) Tap Explore, type "a", tap first result, verify Origin heading, press back ──
 
     @Test
     fun exploreSearchAndDetailShowsOrigin() {
-        val exploreLabel = ctx.getString(R.string.tab_explore)
-        val searchDesc = ctx.getString(R.string.a11y_search)
+        tab(R.string.tab_explore).performClick()
+        waitFor(hasSetTextAction())
+        composeRule.onNode(hasSetTextAction()).performTextInput("a")
+        waitFor(openWord)
+        composeRule.onAllNodes(openWord).onFirst().performClick()
 
-        // Tap Explore
-        composeRule.onNodeWithText(exploreLabel, ignoreCase = true).performClick()
+        val origin = hasText(str(R.string.origin_title))
+        scrollTo(origin)
+        composeRule.onAllNodes(origin).onFirst().assertIsDisplayed()
 
-        // Wait for the search field to appear
-        composeRule.waitUntil(timeoutMillis = 10_000) {
-            composeRule.onNodeWithContentDescription(searchDesc).assertExists()
-            true
-        }
-
-        // Type "a" in the search field
-        composeRule.onNodeWithContentDescription(searchDesc).performTextInput("a")
-
-        // Wait for search results to appear
-        composeRule.waitUntil(timeoutMillis = 10_000) {
-            composeRule.onAllNodesWithText("ubuntu", ignoreCase = true).fetchSemanticsNodes().isNotEmpty()
-        }
-
-        // Tap the first result (the card with "ubuntu" text)
-        composeRule.onNodeWithText("ubuntu", ignoreCase = true).performClick()
-
-        // Wait for the Detail screen to show the Origin heading
-        composeRule.waitUntil(timeoutMillis = 10_000) {
-            composeRule.onNodeWithText("Origin", ignoreCase = true).assertExists()
-            true
-        }
-
-        // Press back
         pressBack()
-
-        // Verify we're back on Explore
-        composeRule.waitUntil(timeoutMillis = 5_000) {
-            composeRule.onNodeWithText(exploreLabel, ignoreCase = true).assertExists()
-            true
-        }
+        waitFor(hasSetTextAction())
     }
-
-    // ── (d) Toggle favourite on Today, open Favorites, list not empty, toggle off ──
 
     @Test
     fun toggleFavoriteAndCheckFavoritesList() {
-        val todayLabel = ctx.getString(R.string.tab_today)
-        val addFav = ctx.getString(R.string.add_favorite)
-        val removeFav = ctx.getString(R.string.remove_favorite)
-        val favLabel = ctx.getString(R.string.tab_favorites)
-
-        // Ensure we're on Today
-        composeRule.onNodeWithText(todayLabel, ignoreCase = true).performClick()
-
-        // Wait for the word to appear
-        composeRule.waitUntil(timeoutMillis = 10_000) {
-            composeRule.onNodeWithContentDescription(addFav).assertExists()
-            true
+        waitFor(add or remove)
+        if (composeRule.onAllNodes(remove).fetchSemanticsNodes().isNotEmpty()) {
+            tap(remove)
         }
+        waitFor(add)
+        tap(add)
+        waitFor(remove)
 
-        // Toggle favourite on (tap the favourite button)
-        composeRule.onNodeWithContentDescription(addFav).performClick()
+        tab(R.string.tab_favorites).performClick()
+        waitFor(openWord)
 
-        // Verify the button changed to "remove"
-        composeRule.waitUntil(timeoutMillis = 5_000) {
-            composeRule.onNodeWithContentDescription(removeFav).assertExists()
-            true
-        }
+        tab(R.string.tab_today).performClick()
+        waitFor(remove)
+        tap(remove)
+        waitFor(add)
 
-        // Open Favorites tab
-        composeRule.onNodeWithText(favLabel, ignoreCase = true).performClick()
-
-        // Verify the favorites list is not empty (should see the word)
-        composeRule.waitUntil(timeoutMillis = 10_000) {
-            composeRule.onAllNodesWithText("ubuntu", ignoreCase = true).fetchSemanticsNodes().isNotEmpty()
-        }
-
-        // Toggle favourite off
-        composeRule.onNodeWithContentDescription(removeFav).performClick()
-
-        // Verify it's gone
-        composeRule.waitUntil(timeoutMillis = 5_000) {
-            composeRule.onAllNodesWithText("ubuntu", ignoreCase = true).fetchSemanticsNodes().isEmpty()
-        }
+        tab(R.string.tab_favorites).performClick()
+        waitGone(openWord)
     }
-
-    // ── (e) Open Settings, verify About / licence text present ──
 
     @Test
     fun settingsShowsAboutAndLicences() {
-        val settingsLabel = ctx.getString(R.string.tab_settings)
+        tab(R.string.tab_settings).performClick()
+        listOf(R.string.settings_about, R.string.settings_license_content, R.string.settings_report_problem)
+            .forEach {
+                val row = hasText(str(it), ignoreCase = true)
+                scrollTo(row)
+                composeRule.onAllNodes(row).onFirst().assertIsDisplayed()
+            }
+    }
 
-        // Tap Settings
-        composeRule.onNodeWithText(settingsLabel, ignoreCase = true).performClick()
-
-        // Wait for the About section header to appear.
-        composeRule.waitUntil(timeoutMillis = 10_000) {
-            val aboutNodes = composeRule.onAllNodesWithText("About", ignoreCase = true).fetchSemanticsNodes()
-            aboutNodes.isNotEmpty()
-        }
-
-        // The About section is near the bottom of the Settings screen.
-        // The licence rows (Content License, Code License) are below the About header.
-        // Check for "Version" which is the first item in the About section
-        // (rendered by VersionPreferenceRow).
-        val versionNodes =
-            composeRule
-                .onAllNodesWithText("Version", ignoreCase = true)
-                .fetchSemanticsNodes()
-        assertTrue("Settings should show Version row", versionNodes.isNotEmpty())
-
-        // Rows below the fold are not composed until the LazyColumn scrolls to them.
-        val res = composeRule.activity
-        for (id in listOf(R.string.settings_license_content, R.string.settings_report_problem)) {
-            val text = res.getString(id)
-            composeRule.onNode(hasScrollAction()).performScrollToNode(hasText(text))
-            composeRule.onNodeWithText(text).assertIsDisplayed()
-        }
+    private companion object {
+        const val TIMEOUT = 20_000L
     }
 }
