@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import pathlib
 import sys
 import urllib.error
@@ -68,6 +69,20 @@ WORD_VALIDATOR = jsonschema.Draft202012Validator(WORD_SCHEMA, registry=REGISTRY)
 # ── Claim splitting ─────────────────────────────────────────────────────
 
 
+_SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[\"'“(]?[A-Z0-9\u00C0-\uFFFF])")
+
+
+def _sentences(text: str) -> list[str]:
+    """Split prose into sentences without breaking decimals ("2.8 million") or abbreviations ("c. 1900")."""
+    out: list[str] = []
+    for para in text.split("\n"):
+        for s in _SENTENCE_END.split(para.strip()):
+            s = s.strip().rstrip(".").strip()
+            if s:
+                out.append(s)
+    return out
+
+
 def _split_claims(data: dict) -> list[tuple[int, str, str]]:
     """Split a word dict into numbered (index, field, text) claims.
 
@@ -92,7 +107,7 @@ def _split_claims(data: dict) -> list[tuple[int, str, str]]:
     # 4. culture split into sentences
     culture = data.get("culture", "")
     if culture:
-        sentences = [s.strip() for s in culture.replace("\n", ". ").split(".") if s.strip()]
+        sentences = _sentences(culture)
         for s in sentences:
             claims.append((len(claims) + 1, "culture", s))
 
