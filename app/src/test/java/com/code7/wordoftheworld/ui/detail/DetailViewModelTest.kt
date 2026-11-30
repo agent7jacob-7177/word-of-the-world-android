@@ -14,6 +14,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
@@ -165,7 +166,7 @@ class DetailViewModelTest {
         runTest {
             val vm = createViewModel("komorebi-jpn")
             vm.markLearned()
-            assertTrue(userRepository.learned.first().contains("komorebi-jpn"))
+            awaitTrue { runBlocking { userRepository.learned.first() }.contains("komorebi-jpn") }
         }
 
     @Test
