@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Accessibility strings for the accessibility pass (#78) -->
+    <string name="a11y_favorite_on">Favorited</string>
+    <string name="a11y_favorite_off">Not favorited</string>
+    <string name="a11y_open_word">Open word</string>
+    <string name="a11y_settings_back">Back</string>
+    <string name="a11y_detail_back">Back</string>
+    <string name="a11y_notification_toggle">Notification toggle</string>
+    <string name="a11y_notification_enabled">Notifications enabled</string>
+    <string name="a11y_notification_disabled">Notifications disabled</string>
+    <string name="a11y_theme_mode">Theme mode</string>
+    <string name="a11y_time_picker">Time picker</string>
+    <string name="a11y_settings_appearance">Appearance</string>
+    <string name="a11y_settings_notifications">Notifications</string>
+    <string name="a11y_settings_about">About</string>
+    <string name="a11y_search">Search</string>
+    <string name="a11y_clear_search">Clear search</string>
+    <string name="a11y_filter_chip">Filter</string>
+    <string name="a11y_origin">Origin</string>
+    <string name="a11y_language">Language</string>
+    <string name="a11y_culture">Culture</string>
+    <string name="a11y_facts">Facts</string>
+    <string name="a11y_sources">Sources</string>
+    <string name="a11y_map">Map</string>
+</resources>

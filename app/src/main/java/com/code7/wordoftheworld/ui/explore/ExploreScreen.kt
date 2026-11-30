@@ -27,6 +27,8 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.ui.exploreViewModel
@@ -128,7 +130,10 @@ private fun WordListItem(
         modifier =
             Modifier
                 .fillMaxWidth()
-                .clickable(onClick = { onOpen(entry.id) }),
+                .clickable(
+                    onClick = { onOpen(entry.id) },
+                    onClickLabel = stringResource(R.string.a11y_open_word),
+                ),
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(
@@ -203,7 +208,7 @@ private fun ExploreSearchBar(
         leadingIcon = {
             Icon(
                 Icons.Default.Search,
-                stringResource(R.string.explore_search),
+                stringResource(R.string.a11y_search),
             )
         },
         trailingIcon = {
@@ -211,7 +216,7 @@ private fun ExploreSearchBar(
                 IconButton(onClick = { onQueryChange("") }) {
                     Icon(
                         Icons.Default.Clear,
-                        stringResource(R.string.explore_clear),
+                        stringResource(R.string.a11y_clear_search),
                     )
                 }
             }
@@ -231,7 +236,7 @@ private fun FilterChipRow(
         Text(
             text = label,
             style = MaterialTheme.typography.labelSmall,
-            modifier = Modifier.padding(start = 4.dp, bottom = 4.dp),
+            modifier = Modifier.padding(start = 4.dp, bottom = 4.dp).semantics { heading() },
         )
         Column(modifier = Modifier.horizontalScroll(rememberScrollState())) {
             chips.forEach { chip ->

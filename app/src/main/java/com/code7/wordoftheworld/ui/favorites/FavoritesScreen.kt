@@ -106,7 +106,10 @@ private fun FavoriteListItem(
         modifier =
             Modifier
                 .fillMaxWidth()
-                .clickable(onClick = onOpen),
+                .clickable(
+                    onClick = onOpen,
+                    onClickLabel = stringResource(R.string.a11y_open_word),
+                ),
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Row(
