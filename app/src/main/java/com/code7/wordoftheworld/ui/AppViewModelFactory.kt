@@ -1,25 +1,20 @@
 package com.code7.wordoftheworld.ui
 
-import androidx.lifecycle.ViewModel
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.ViewModelProvider
-import androidx.lifecycle.ViewModelStoreOwner
-import androidx.lifecycle.viewmodel.CreationExtras
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
+import com.code7.wordoftheworld.AppContainer
 import com.code7.wordoftheworld.WotwApp
 import com.code7.wordoftheworld.ui.today.TodayViewModel
 
-fun WotwApp.todayViewModel(): TodayViewModel {
-    val container = container
-    val factory =
-        object : ViewModelProvider.Factory {
-            override fun <T : ViewModel> create(clazz: Class<T>): T {
-                val viewModel =
-                    TodayViewModel(
-                        container.packRepository,
-                        container.userRepository,
-                    )
-                @Suppress("UNCHECKED_CAST")
-                return viewModel as T
-            }
-        }
-    return ViewModelProvider(this as ViewModelStoreOwner, factory)[TodayViewModel::class.java]
-}
+/** One factory for all screen ViewModels; screens call `viewModel(factory = appViewModelFactory())`. */
+fun appViewModelFactory(container: AppContainer): ViewModelProvider.Factory =
+    viewModelFactory {
+        initializer { TodayViewModel(container.packRepository, container.userRepository) }
+    }
+
+@Composable
+fun appViewModelFactory(): ViewModelProvider.Factory =
+    appViewModelFactory((LocalContext.current.applicationContext as WotwApp).container)

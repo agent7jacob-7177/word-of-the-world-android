@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="share_card_language_country_fmt">%1$s · %2$s</string>
+  <string name="share_card_from_fmt">From %1$s</string>
+  <string name="share_card_sources">Sources: Wiktionary, Wikipedia (CC BY-SA 4.0)</string>
+  <string name="share_text_fmt">%1$s — %2$s (%3$s) #WordOfTheWorld</string>
+</resources>
