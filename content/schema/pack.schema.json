@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "content/schema/pack.schema.json",
+  "title": "Pack file",
+  "description": "A complete content pack for the Word of the World app.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "pack_version": {
+      "type": "integer"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "launch_date": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string",
+      "minLength": 1
+    },
+    "attribution": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schedule": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    },
+    "words": {
+      "type": "array",
+      "items": {
+        "$ref": "word.schema.json"
+      }
+    }
+  },
+  "required": [
+    "pack_version", "generated_at", "launch_date", "license",
+    "attribution", "schedule", "words"
+  ]
+}
