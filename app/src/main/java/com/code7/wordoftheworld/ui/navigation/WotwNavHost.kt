@@ -29,9 +29,13 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
+import androidx.navigation.toRoute
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.WotwApp
 import com.code7.wordoftheworld.ui.appViewModelFactory
+import com.code7.wordoftheworld.ui.detail.DetailScreen
+import com.code7.wordoftheworld.ui.favorites.FavoritesScreen
+import com.code7.wordoftheworld.ui.favoritesViewModel
 import com.code7.wordoftheworld.ui.settings.SettingsScreen
 import com.code7.wordoftheworld.ui.today.TodayScreen
 import com.code7.wordoftheworld.ui.today.TodayViewModel
@@ -85,15 +89,10 @@ private fun ExploreDestination() {
     Text(text = "Explore screen")
 }
 
-@Composable
-private fun FavoritesDestination() {
-    Text(text = "Favorites screen")
-}
-
-@Composable
-private fun WordDestination(id: String) {
-    Text(text = "Word detail: $id")
-}
+@Serializable
+data class DetailRoute(
+    val wordId: String,
+)
 
 @Composable
 fun WotwNavHost(
@@ -146,20 +145,7 @@ fun WotwNavHost(
             }
         },
     ) { innerPadding ->
-        NavHost(
-            navController = navController,
-            startDestination = TodayRoute,
-            modifier = Modifier.padding(innerPadding),
-        ) {
-            composable<TodayRoute> { TodayDestination(todayViewModel, todayUiState) }
-            composable<ExploreRoute> { ExploreDestination() }
-            composable<FavoritesRoute> { FavoritesDestination() }
-            composable<SettingsRoute> { SettingsScreen(onNavigateUp = {}) }
-            composable("word/{id}") { backStackEntry ->
-                val id = backStackEntry.arguments?.getString("id") ?: ""
-                WordDestination(id)
-            }
-        }
+        WotwNavGraph(navController, todayViewModel, todayUiState, Modifier.padding(innerPadding))
     }
 }
 
@@ -168,5 +154,35 @@ fun WotwNavHost(
 fun WotwNavHostPreview() {
     androidx.compose.material3.MaterialTheme {
         WotwNavHost()
+    }
+}
+
+@Composable
+private fun WotwNavGraph(
+    navController: NavHostController,
+    todayViewModel: TodayViewModel?,
+    todayUiState: TodayViewModel.TodayUiState?,
+    modifier: Modifier = Modifier,
+) {
+    NavHost(
+        navController = navController,
+        startDestination = TodayRoute,
+        modifier = modifier,
+    ) {
+        composable<TodayRoute> { TodayDestination(todayViewModel, todayUiState) }
+        composable<ExploreRoute> { ExploreDestination() }
+        composable<FavoritesRoute> {
+            FavoritesScreen(
+                onOpenWord = { navController.navigate(DetailRoute(it)) },
+                viewModel = favoritesViewModel(),
+            )
+        }
+        composable<SettingsRoute> { SettingsScreen(onNavigateUp = {}) }
+        composable<DetailRoute> { entry ->
+            DetailScreen(
+                wordId = entry.toRoute<DetailRoute>().wordId,
+                onBack = { navController.popBackStack() },
+            )
+        }
     }
 }

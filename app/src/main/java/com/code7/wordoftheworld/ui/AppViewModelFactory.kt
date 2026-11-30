@@ -7,6 +7,10 @@ import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import com.code7.wordoftheworld.AppContainer
 import com.code7.wordoftheworld.WotwApp
+import com.code7.wordoftheworld.ui.detail.DetailViewModel
+import com.code7.wordoftheworld.ui.detail.DetailViewModelFactory
+import com.code7.wordoftheworld.ui.favorites.FavoritesViewModel
+import com.code7.wordoftheworld.ui.favorites.FavoritesViewModelFactory
 import com.code7.wordoftheworld.ui.today.TodayViewModel
 
 /** One factory for all screen ViewModels; screens call `viewModel(factory = appViewModelFactory())`. */
@@ -18,3 +22,16 @@ fun appViewModelFactory(container: AppContainer): ViewModelProvider.Factory =
 @Composable
 fun appViewModelFactory(): ViewModelProvider.Factory =
     appViewModelFactory((LocalContext.current.applicationContext as WotwApp).container)
+
+@Composable
+fun detailViewModel(wordId: String): DetailViewModel =
+    androidx.lifecycle.viewmodel.compose.viewModel(
+        key = "detail-$wordId",
+        factory = DetailViewModelFactory(wordId, (LocalContext.current.applicationContext as WotwApp).container),
+    )
+
+@Composable
+fun favoritesViewModel(): FavoritesViewModel =
+    androidx.lifecycle.viewmodel.compose.viewModel(
+        factory = FavoritesViewModelFactory((LocalContext.current.applicationContext as WotwApp).container),
+    )
