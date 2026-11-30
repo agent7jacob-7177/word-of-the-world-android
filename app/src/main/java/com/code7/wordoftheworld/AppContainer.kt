@@ -1,10 +1,18 @@
 package com.code7.wordoftheworld
 
 import android.content.Context
+import com.code7.wordoftheworld.data.pack.AssetPackSource
+import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.settings.SettingsRepository
+import com.code7.wordoftheworld.data.update.PackUpdater
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
+import com.code7.wordoftheworld.speech.AndroidPronouncer
+import com.code7.wordoftheworld.speech.Pronouncer
+import io.ktor.client.HttpClient
+import io.ktor.client.engine.okhttp.OkHttp
 import kotlinx.serialization.json.Json
+import java.io.File
 
 class AppContainer(
     @Suppress("UnusedPrivateProperty") context: Context,
@@ -14,7 +22,20 @@ class AppContainer(
             ignoreUnknownKeys = true
         }
 
+    val packRepository by lazy {
+        PackRepository(AssetPackSource(context, "content/pack.json"), File(context.filesDir, "pack-cache.json"), json)
+    }
     val database by lazy { WotwDatabase.create(context) }
     val userRepository by lazy { UserRepository(database.userDao()) }
     val settingsRepository by lazy { SettingsRepository.create(context) }
+    val pronouncer: Pronouncer by lazy { AndroidPronouncer(context) }
+    val httpClient by lazy { HttpClient(OkHttp) }
+    val packUpdater by lazy {
+        PackUpdater(
+            httpClient,
+            packRepository,
+            settingsRepository,
+            lastCheckFile = File(context.cacheDir, "pack-last-check"),
+        )
+    }
 }
