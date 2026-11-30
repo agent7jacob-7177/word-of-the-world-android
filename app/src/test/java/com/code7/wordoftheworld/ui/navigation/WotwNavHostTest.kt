@@ -77,6 +77,20 @@ class WotwNavHostTest {
     }
 
     @Test
+    fun bottomBarHidesDuringTheQuiz() {
+        composeTestRule.setContent {
+            WordOfTheWorldTheme {
+                WotwNavHost(todayUiState = testUiState)
+            }
+        }
+        composeTestRule.onNodeWithTag("settings_nav").assertIsDisplayed()
+        composeTestRule.mainClock.advanceTimeBy(21_000)
+        composeTestRule.onNodeWithContentDescription("Play today's quiz").performClick()
+        composeTestRule.waitForIdle()
+        composeTestRule.onNodeWithTag("settings_nav").assertDoesNotExist()
+    }
+
+    @Test
     fun clickingExploreTabShowsExploreScreen() {
         composeTestRule.setContent {
             WordOfTheWorldTheme {

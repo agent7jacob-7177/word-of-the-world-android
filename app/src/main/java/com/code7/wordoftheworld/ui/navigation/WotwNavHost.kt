@@ -1,7 +1,10 @@
 package com.code7.wordoftheworld.ui.navigation
 
+import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.ExperimentalSharedTransitionApi
 import androidx.compose.animation.SharedTransitionLayout
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
@@ -31,9 +34,11 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.offset
+import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import androidx.navigation.toRoute
@@ -151,27 +156,20 @@ fun WotwNavHost(
     Scaffold(
         modifier = modifier.fillMaxSize(),
         bottomBar = {
-            NavigationBar {
-                navBarItems.forEachIndexed { index: Int, item: NavItem ->
-                    NavigationBarItem(
-                        icon = { Icon(item.icon, stringResource(item.label)) },
-                        label = { Text(stringResource(item.label)) },
-                        selected = selectedItem == index,
-                        onClick = {
-                            selectedItem = index
-                            navController.navigate(item.route) {
-                                popUpTo(navController.graph.startDestinationId) { saveState = true }
-                                launchSingleTop = true
-                                restoreState = true
-                            }
-                        },
-                        modifier =
-                            if (item.index == 3) {
-                                Modifier.testTag("settings_nav")
-                            } else {
-                                Modifier
-                            },
-                    )
+            val backStackEntry by navController.currentBackStackEntryAsState()
+            val inQuiz = backStackEntry?.destination?.hasRoute<QuizRoute>() == true
+            AnimatedVisibility(
+                visible = !inQuiz,
+                enter = slideInVertically { it },
+                exit = slideOutVertically { it },
+            ) {
+                BottomBar(navBarItems, selectedItem) { index, item ->
+                    selectedItem = index
+                    navController.navigate(item.route) {
+                        popUpTo(navController.graph.startDestinationId) { saveState = true }
+                        launchSingleTop = true
+                        restoreState = true
+                    }
                 }
             }
         },
@@ -267,3 +265,22 @@ internal fun Modifier.extendUnderStatusBar(inset: Dp): Modifier =
             placeable.place(0, -insetPx)
         }
     }
+
+@Composable
+private fun BottomBar(
+    items: List<NavItem>,
+    selectedItem: Int,
+    onSelect: (Int, NavItem) -> Unit,
+) {
+    NavigationBar {
+        items.forEachIndexed { index, item ->
+            NavigationBarItem(
+                icon = { Icon(item.icon, stringResource(item.label)) },
+                label = { Text(stringResource(item.label)) },
+                selected = selectedItem == index,
+                onClick = { onSelect(index, item) },
+                modifier = if (item.index == 3) Modifier.testTag("settings_nav") else Modifier,
+            )
+        }
+    }
+}
