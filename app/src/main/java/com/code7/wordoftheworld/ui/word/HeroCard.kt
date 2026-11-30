@@ -21,10 +21,6 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -172,35 +168,31 @@ private fun FavoriteButton(
     isFavorite: Boolean,
     onToggleFavorite: () -> Unit,
 ) {
-    var currentFavorite by remember { mutableStateOf(isFavorite) }
     val stateDesc =
         stringResource(
-            if (currentFavorite) R.string.a11y_favorite_on else R.string.a11y_favorite_off,
+            if (isFavorite) R.string.a11y_favorite_on else R.string.a11y_favorite_off,
         )
     IconButton(
-        onClick = {
-            currentFavorite = !currentFavorite
-            onToggleFavorite()
-        },
+        onClick = onToggleFavorite,
         modifier = Modifier.size(48.dp).semantics { stateDescription = stateDesc },
     ) {
         Icon(
             imageVector =
-                if (currentFavorite) {
+                if (isFavorite) {
                     Icons.Filled.Favorite
                 } else {
                     Icons.Outlined.FavoriteBorder
                 },
             contentDescription =
                 stringResource(
-                    if (currentFavorite) {
+                    if (isFavorite) {
                         R.string.remove_favorite
                     } else {
                         R.string.add_favorite
                     },
                 ),
             tint =
-                if (currentFavorite) {
+                if (isFavorite) {
                     MaterialTheme.colorScheme.error
                 } else {
                     MaterialTheme.colorScheme.onSurface
