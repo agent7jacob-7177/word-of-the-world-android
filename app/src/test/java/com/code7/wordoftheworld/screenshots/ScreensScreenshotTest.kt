@@ -78,7 +78,7 @@ class ScreensScreenshotTest {
                 settingsViewModelFactory(repository),
             )[SettingsViewModel::class]
         composeRule.setScreenshotContent {
-            SettingsScreen(onNavigateUp = {}, viewModel = viewModel)
+            SettingsScreen(viewModel = viewModel)
         }
         composeRule.capture("settings_phone")
     }

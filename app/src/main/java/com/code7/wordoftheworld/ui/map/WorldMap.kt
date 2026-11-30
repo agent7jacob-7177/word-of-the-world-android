@@ -65,7 +65,7 @@ fun WorldMap(
 
     val names = data?.let { countryNames(highlight, it) }.orEmpty().joinToString()
     val description = stringResource(R.string.map_content_description, names)
-    val landColor = MaterialTheme.colorScheme.outlineVariant
+    val landColor = MaterialTheme.colorScheme.outline.copy(alpha = 0.55f)
     val highlightColor = MaterialTheme.colorScheme.primary
     val ringColor = MaterialTheme.colorScheme.surface
 

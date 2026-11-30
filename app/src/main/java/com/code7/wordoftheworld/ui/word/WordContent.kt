@@ -24,6 +24,7 @@ fun WordContent(
     onPronounce: (() -> Unit)?,
     onShare: () -> Unit,
     modifier: Modifier = Modifier,
+    header: LazyListScope.() -> Unit = {},
     sections: LazyListScope.(Word) -> Unit = {},
 ) {
     LazyColumn(
@@ -37,6 +38,7 @@ fun WordContent(
         verticalArrangement = Arrangement.spacedBy(16.dp),
         contentPadding = PaddingValues(16.dp),
     ) {
+        header()
         item {
             HeroCard(
                 word = word,

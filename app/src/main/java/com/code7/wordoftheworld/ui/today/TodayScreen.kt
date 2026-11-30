@@ -28,64 +28,86 @@ fun TodayScreen(
     modifier: Modifier = Modifier,
     pronouncer: Pronouncer? = null,
 ) {
+    when (uiState) {
+        is TodayViewModel.TodayUiState.Loading -> LoadingState(modifier)
+        is TodayViewModel.TodayUiState.Error -> ErrorState(uiState.message, modifier)
+        is TodayViewModel.TodayUiState.Ready -> ReadyState(uiState, onToggleFavorite, modifier, pronouncer)
+    }
+}
+
+@Composable
+private fun LoadingState(modifier: Modifier) {
+    Column(
+        modifier = modifier.fillMaxSize(),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center,
+    ) {
+        CircularProgressIndicator()
+    }
+}
+
+@Composable
+private fun ErrorState(
+    message: String,
+    modifier: Modifier,
+) {
+    Column(
+        modifier = modifier.fillMaxSize(),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.Center,
+    ) {
+        Text(
+            text = message,
+            style = MaterialTheme.typography.bodyMedium,
+            color = MaterialTheme.colorScheme.error,
+            modifier = Modifier.padding(16.dp),
+        )
+    }
+}
+
+@Composable
+private fun ReadyState(
+    uiState: TodayViewModel.TodayUiState.Ready,
+    onToggleFavorite: (() -> Unit)?,
+    modifier: Modifier,
+    pronouncer: Pronouncer?,
+) {
     val share = rememberShareAction()
     val uriHandler = LocalUriHandler.current
     val pronouncerReady = pronouncer?.ready?.collectAsState()?.value == true
     LaunchedEffect(pronouncer) {
         pronouncer?.warmUp()
     }
-    Column(
-        modifier = modifier.fillMaxSize(),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.Top,
-    ) {
-        Text(
-            text = stringResource(R.string.app_name),
-            style = MaterialTheme.typography.headlineMedium,
-            modifier = Modifier.padding(16.dp),
-        )
-        Text(
-            text = stringResource(R.string.tagline),
-            style = MaterialTheme.typography.bodyMedium,
-            color = MaterialTheme.colorScheme.onSurfaceVariant,
-            modifier = Modifier.padding(horizontal = 16.dp),
-        )
-
-        when (uiState) {
-            is TodayViewModel.TodayUiState.Loading -> {
-                Column(
-                    modifier = Modifier.fillMaxSize(),
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.Center,
-                ) {
-                    CircularProgressIndicator()
+    WordContent(
+        word = uiState.word,
+        isFavorite = uiState.isFavorite,
+        onToggleFavorite = { onToggleFavorite?.invoke() },
+        onPronounce =
+            if (pronouncer != null && pronouncerReady) {
+                { pronouncer.speak(uiState.word.word, uiState.word.language.iso6393) }
+            } else {
+                null
+            },
+        onShare = { share(uiState.word) },
+        modifier = modifier,
+        // Title and tagline scroll away with the word instead of staying pinned.
+        header = {
+            item {
+                Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text(
+                        text = stringResource(R.string.app_name),
+                        style = MaterialTheme.typography.headlineMedium,
+                    )
+                    Text(
+                        text = stringResource(R.string.tagline),
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
                 }
             }
-
-            is TodayViewModel.TodayUiState.Error -> {
-                Text(
-                    text = uiState.message,
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = MaterialTheme.colorScheme.error,
-                    modifier = Modifier.padding(16.dp),
-                )
-            }
-
-            is TodayViewModel.TodayUiState.Ready -> {
-                WordContent(
-                    word = uiState.word,
-                    isFavorite = uiState.isFavorite,
-                    onToggleFavorite = { onToggleFavorite?.invoke() },
-                    onPronounce =
-                        if (pronouncer != null && pronouncerReady) {
-                            { pronouncer.speak(uiState.word.word, uiState.word.language.iso6393) }
-                        } else {
-                            null
-                        },
-                    onShare = { share(uiState.word) },
-                    sections = { word -> fullWordSections(word, uriHandler::openUri) },
-                )
-            }
-        }
-    }
+        },
+        sections = { word ->
+            fullWordSections(word, uriHandler::openUri)
+        },
+    )
 }
