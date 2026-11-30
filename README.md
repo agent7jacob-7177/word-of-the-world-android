@@ -1,2 +1,40 @@
-# word-of-the-world-android
-Word of the World — a daily word from a world language: origin, region, culture, facts (Kotlin/Compose)
+# Word of the World
+
+A native Android app that introduces one new word from a world language each day — its meaning, origin, where it comes from, and interesting facts.
+
+## Features
+
+- **Today screen** — word in native script, transliteration, IPA, part of speech, meaning, example sentence
+- **Pronunciation** — Text-to-Speech when the device has the language's voice; IPA always shown
+- **Origin timeline** — etymology stages with eras (e.g. Proto-Indo-European → Sanskrit → Hindi → English)
+- **World map** — offline map highlighting where the word is spoken
+- **Explore** — archive of past words, filter by continent or language family, search
+- **Favorites & learned marks** — saved locally via Room
+- **Share** — export a word as an image card
+- **Daily notification** — opt-in, user-chosen time
+- **Material 3** — light, dark, and dynamic colour theming
+- **Fully offline** — seed content bundled in the APK; no backend required
+
+## Build
+
+```bash
+./gradlew assembleDebug
+```
+
+## Acceptance gate
+
+```bash
+./gradlew assembleDebug lintDebug ktlintCheck detekt testDebugUnitTest
+```
+
+All checks must pass before merging.
+
+## Documentation
+
+- [Plan](docs/PLAN.md) — full product and technical plan
+- [Architecture](docs/ARCHITECTURE.md) — package layout and content flow
+
+## License
+
+- Code: MIT
+- Word content: CC BY-SA 4.0 (derived from Wiktionary / Wikipedia)
