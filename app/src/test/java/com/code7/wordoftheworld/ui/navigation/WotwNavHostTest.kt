@@ -2,6 +2,7 @@ package com.code7.wordoftheworld.ui.navigation
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -81,7 +82,9 @@ class WotwNavHostTest {
             }
         }
         composeTestRule.onNodeWithText("Favorites").performClick()
-        composeTestRule.onNodeWithText("Favorites screen").assertIsDisplayed()
+        composeTestRule.waitUntil(5_000) {
+            composeTestRule.onAllNodesWithText("No favorites yet", substring = true).fetchSemanticsNodes().isNotEmpty()
+        }
     }
 
     @Test

@@ -1,0 +1,94 @@
+package com.code7.wordoftheworld.ui.detail
+
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.viewModelScope
+import com.code7.wordoftheworld.AppContainer
+import com.code7.wordoftheworld.data.pack.PackRepository
+import com.code7.wordoftheworld.data.pack.Word
+import com.code7.wordoftheworld.data.user.UserRepository
+import com.code7.wordoftheworld.speech.Pronouncer
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.launch
+
+sealed interface DetailUiState {
+    object Loading : DetailUiState
+
+    object NotFound : DetailUiState
+
+    data class Ready(
+        val word: Word,
+        val isFavorite: Boolean,
+    ) : DetailUiState
+}
+
+class DetailViewModel(
+    wordId: String,
+    private val packRepository: PackRepository,
+    private val userRepository: UserRepository,
+    val pronouncer: Pronouncer,
+) : ViewModel() {
+    private val targetWordId = wordId
+
+    val word: StateFlow<Word?> =
+        packRepository.pack
+            .map { pack ->
+                pack?.words?.find { it.id == targetWordId }
+            }.stateIn(
+                scope = viewModelScope,
+                started = SharingStarted.Eagerly,
+                initialValue = null,
+            )
+
+    val isFavorite: StateFlow<Boolean> =
+        combine(word, userRepository.favorites) { w, favs ->
+            w != null && favs.contains(targetWordId)
+        }.stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.Eagerly,
+            initialValue = false,
+        )
+
+    val uiState: StateFlow<DetailUiState> =
+        combine(word, isFavorite) { w, isFav ->
+            when {
+                w == null -> DetailUiState.NotFound
+                else -> DetailUiState.Ready(w, isFav)
+            }
+        }.stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.Eagerly,
+            initialValue = DetailUiState.Loading,
+        )
+
+    val pronouncerReady: StateFlow<Boolean> = pronouncer.ready
+
+    fun toggleFavorite() {
+        viewModelScope.launch {
+            userRepository.toggleFavorite(targetWordId)
+        }
+    }
+
+    fun markLearned() {
+        viewModelScope.launch {
+            userRepository.markLearned(targetWordId)
+        }
+    }
+}
+
+class DetailViewModelFactory(
+    private val wordId: String,
+    private val container: AppContainer,
+) : ViewModelProvider.Factory {
+    override fun <T : ViewModel> create(modelClass: Class<T>): T =
+        DetailViewModel(
+            wordId = wordId,
+            packRepository = container.packRepository,
+            userRepository = container.userRepository,
+            pronouncer = container.pronouncer,
+        ) as T
+}
