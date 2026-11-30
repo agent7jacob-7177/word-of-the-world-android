@@ -73,7 +73,7 @@ class WotwNavHostTest {
         }
         composeTestRule.mainClock.advanceTimeBy(21_000)
         composeTestRule.onNodeWithContentDescription("Play today's quiz").performClick()
-        composeTestRule.onNodeWithText("test DAILY").assertIsDisplayed()
+        composeTestRule.onNodeWithContentDescription("Close quiz").assertIsDisplayed()
     }
 
     @Test
