@@ -72,7 +72,6 @@ class WordScreenshotTest {
     @Config(qualifiers = TALL)
     fun wordContentThai() = wordContent(ThaiWord, "Thailand", "word_thai")
 
-    // On its own, outside a lazy list, the facts card can be measured.
     @Test
     fun factsSection() {
         composeRule.setScreenshotContent {
@@ -111,10 +110,7 @@ class WordScreenshotTest {
         composeRule.setScreenshotContent {
             CompositionLocalProvider(LocalLayoutDirection provides direction) {
                 WordContent(
-                    // App bug: FactsSection nests a LazyColumn inside WordContent's LazyColumn, which
-                    // throws "measured with an infinity maximum height constraints". With no facts the
-                    // inner list is not composed. Drop this copy once the app is fixed.
-                    word = word.copy(facts = emptyList()),
+                    word = word,
                     isFavorite = true,
                     onToggleFavorite = {},
                     onPronounce = {},

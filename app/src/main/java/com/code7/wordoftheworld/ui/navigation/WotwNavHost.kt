@@ -72,6 +72,7 @@ private fun TodayDestination(
     viewModel: TodayViewModel? = null,
     uiState: TodayViewModel.TodayUiState? = null,
 ) {
+    val pronouncer = (LocalContext.current.applicationContext as WotwApp).container.pronouncer
     if (uiState != null) {
         TodayScreen(uiState = uiState, onToggleFavorite = { viewModel?.toggleFavorite() })
         return
@@ -83,6 +84,7 @@ private fun TodayDestination(
     TodayScreen(
         uiState = state,
         onToggleFavorite = vm::toggleFavorite,
+        pronouncer = pronouncer,
     )
 }
 

@@ -8,12 +8,14 @@ import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.ViewModelStore
 import com.code7.wordoftheworld.data.settings.SettingsRepository
+import com.code7.wordoftheworld.speech.Pronouncer
 import com.code7.wordoftheworld.ui.map.WorldMap
 import com.code7.wordoftheworld.ui.settings.SettingsScreen
 import com.code7.wordoftheworld.ui.settings.SettingsViewModel
 import com.code7.wordoftheworld.ui.settings.settingsViewModelFactory
 import com.code7.wordoftheworld.ui.today.TodayScreen
 import com.code7.wordoftheworld.ui.today.TodayViewModel
+import kotlinx.coroutines.flow.MutableStateFlow
 import org.junit.After
 import org.junit.Rule
 import org.junit.Test
@@ -26,6 +28,20 @@ import java.io.File
 
 private const val PHONE = "w411dp-h891dp-xxhdpi"
 private const val TABLET = "w1280dp-h800dp-xhdpi"
+
+/** A speech engine that has finished initialising, so the pronounce button is shown. */
+private class ReadyPronouncer : Pronouncer {
+    override val ready = MutableStateFlow(true)
+
+    override fun isAvailable(iso6393: String): Boolean = true
+
+    override fun speak(
+        text: String,
+        iso6393: String,
+    ) = Unit
+
+    override fun shutdown() = Unit
+}
 
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
@@ -84,8 +100,9 @@ class ScreensScreenshotTest {
     private fun today(name: String) {
         val state = TodayViewModel.TodayUiState.Ready(fixtureWord("komorebi-jpn"), isFavorite = false)
         composeRule.setScreenshotContent {
-            TodayScreen(uiState = state)
+            TodayScreen(uiState = state, pronouncer = ReadyPronouncer())
         }
+        composeRule.waitForMap("Japan")
         composeRule.capture(name)
     }
 }
