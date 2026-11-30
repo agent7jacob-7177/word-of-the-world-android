@@ -6,6 +6,7 @@ import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.user.UserRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.test.StandardTestDispatcher
+import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
 import kotlinx.coroutines.test.setMain
 import org.junit.After
@@ -27,6 +28,10 @@ class TodayViewModelTest {
     private val json = kotlinx.serialization.json.Json { ignoreUnknownKeys = true }
     private lateinit var packRepository: PackRepository
     private lateinit var fakeUserDao: FakeUserDao
+
+    @get:org.junit.Rule
+    val tmp = org.junit.rules.TemporaryFolder()
+
     private val testDispatcher = StandardTestDispatcher()
 
     @Before
@@ -34,12 +39,12 @@ class TodayViewModelTest {
         Dispatchers.setMain(testDispatcher)
         fakeUserDao = FakeUserDao()
         packRepository =
-            PackRepository(fixtureSource, java.io.File(""), json, testDispatcher)
+            PackRepository(fixtureSource, java.io.File(tmp.root, "pack.json"), json, testDispatcher)
     }
 
     @After
     fun tearDown() {
-        Dispatchers.setMain(Dispatchers.Unconfined)
+        Dispatchers.resetMain()
     }
 
     @Test
