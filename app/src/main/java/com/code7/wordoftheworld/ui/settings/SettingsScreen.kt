@@ -33,6 +33,7 @@ import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
@@ -49,6 +50,10 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.UriHandler
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -92,7 +97,7 @@ fun SettingsScreen(
                     IconButton(onClick = onNavigateUp) {
                         Icon(
                             Icons.AutoMirrored.Filled.ArrowBack,
-                            contentDescription = stringResource(R.string.settings_back),
+                            contentDescription = stringResource(R.string.a11y_settings_back),
                         )
                     }
                 },
@@ -283,9 +288,16 @@ private fun NotificationPreferenceRow(
                 style = MaterialTheme.typography.bodyMedium,
             )
         }
-        androidx.compose.material3.Switch(
+        val stateDesc =
+            if (enabled) {
+                stringResource(R.string.a11y_notification_enabled)
+            } else {
+                stringResource(R.string.a11y_notification_disabled)
+            }
+        Switch(
             checked = enabled,
             onCheckedChange = null,
+            modifier = Modifier.semantics { stateDescription = stateDesc },
         )
     }
 }
@@ -461,7 +473,7 @@ private fun ThemeModeRow(
 private fun SectionHeader(text: String) {
     Text(
         text = text.uppercase(),
-        modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
+        modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp).semantics { heading() },
         style = MaterialTheme.typography.labelMedium,
         color = MaterialTheme.colorScheme.primary,
         fontWeight = FontWeight.Bold,

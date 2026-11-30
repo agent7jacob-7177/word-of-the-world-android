@@ -24,6 +24,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
@@ -69,9 +72,16 @@ fun HeroCard(
 
 @Composable
 private fun WordHeader(word: Word) {
+    val heroDescription =
+        if (word.transliteration.isNotEmpty()) {
+            "${word.word}, ${word.transliteration}"
+        } else {
+            word.word
+        }
     Text(
         text = word.word,
         style = MaterialTheme.typography.displayMedium,
+        modifier = Modifier.semantics { contentDescription = heroDescription },
     )
     if (word.transliteration.isNotEmpty() && word.transliteration != word.word) {
         Text(
@@ -158,9 +168,13 @@ private fun FavoriteButton(
     isFavorite: Boolean,
     onToggleFavorite: () -> Unit,
 ) {
+    val stateDesc =
+        stringResource(
+            if (isFavorite) R.string.a11y_favorite_on else R.string.a11y_favorite_off,
+        )
     IconButton(
         onClick = onToggleFavorite,
-        modifier = Modifier.size(48.dp),
+        modifier = Modifier.size(48.dp).semantics { stateDescription = stateDesc },
     ) {
         Icon(
             imageVector =
