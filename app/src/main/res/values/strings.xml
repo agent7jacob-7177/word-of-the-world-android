@@ -21,4 +21,9 @@
     <string name="script">Script</string>
     <string name="speakers">Speakers</string>
     <string name="text_under_license">Text available under CC BY-SA 4.0</string>
+    <string name="add_favorite">Add to favorites</string>
+    <string name="remove_favorite">Remove from favorites</string>
+    <string name="pronounce">Pronounce</string>
+    <string name="share">Share</string>
+    <string name="literally_fmt">literally: %s</string>
 </resources>
