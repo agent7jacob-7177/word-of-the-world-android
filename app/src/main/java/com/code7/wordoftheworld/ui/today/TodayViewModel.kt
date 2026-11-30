@@ -3,6 +3,7 @@ package com.code7.wordoftheworld.ui.today
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.code7.wordoftheworld.data.pack.PackRepository
+import com.code7.wordoftheworld.data.pack.launchLocalDate
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.domain.DailyWordSelector
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -10,6 +11,7 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import java.time.LocalDate
+import java.time.temporal.ChronoUnit
 
 class TodayViewModel(
     private val packRepository: PackRepository,
@@ -26,6 +28,9 @@ class TodayViewModel(
         data class Ready(
             val word: com.code7.wordoftheworld.data.pack.Word,
             val isFavorite: Boolean,
+            val date: LocalDate = LocalDate.now(),
+            /** 1 on the pack's launch day, then one more every day. */
+            val wordNumber: Int = 1,
         ) : TodayUiState
     }
 
@@ -42,8 +47,11 @@ class TodayViewModel(
 
             val pack = packRepository.pack.value
             if (pack != null) {
-                val word = DailyWordSelector.wordFor(pack, clock())
-                _uiState.value = TodayUiState.Ready(word, false)
+                val today = clock()
+                val word = DailyWordSelector.wordFor(pack, today)
+                val daysSinceLaunch = ChronoUnit.DAYS.between(pack.launchLocalDate, today).toInt()
+                _uiState.value =
+                    TodayUiState.Ready(word, false, today, daysSinceLaunch.coerceAtLeast(0) + 1)
             }
         }
 
@@ -52,7 +60,7 @@ class TodayViewModel(
             userRepository.favorites.collect { favs ->
                 val current = _uiState.value
                 if (current is TodayUiState.Ready) {
-                    _uiState.value = TodayUiState.Ready(current.word, favs.contains(current.word.id))
+                    _uiState.value = current.copy(isFavorite = favs.contains(current.word.id))
                 }
             }
         }

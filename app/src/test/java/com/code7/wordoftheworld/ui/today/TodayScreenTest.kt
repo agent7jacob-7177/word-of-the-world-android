@@ -58,6 +58,6 @@ class TodayScreenTest {
                 WotwNavHost(todayUiState = testUiState)
             }
         }
-        composeTestRule.onNodeWithText("Word of the World").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Word #1").assertIsDisplayed()
     }
 }

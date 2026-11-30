@@ -18,8 +18,8 @@ class WotwNavHostAppTest {
     fun today_tab_builds_its_viewmodel_from_the_app_container() {
         compose.setContent { WotwNavHost() }
         compose.waitUntil(timeoutMillis = 5_000) {
-            compose.onAllNodesWithText("Word of the World").fetchSemanticsNodes().isNotEmpty()
+            compose.onAllNodesWithText("Word #", substring = true).fetchSemanticsNodes().isNotEmpty()
         }
-        assertTrue(compose.onAllNodesWithText("Word of the World").fetchSemanticsNodes().isNotEmpty())
+        assertTrue(compose.onAllNodesWithText("Word #", substring = true).fetchSemanticsNodes().isNotEmpty())
     }
 }

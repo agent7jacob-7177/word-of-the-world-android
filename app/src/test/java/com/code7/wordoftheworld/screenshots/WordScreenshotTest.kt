@@ -1,17 +1,21 @@
 package com.code7.wordoftheworld.screenshots
 
 import androidx.compose.foundation.layout.padding
+import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.test.junit4.v2.createComposeRule
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.data.pack.Word
 import com.code7.wordoftheworld.ui.word.FactsSection
 import com.code7.wordoftheworld.ui.word.HeroCard
 import com.code7.wordoftheworld.ui.word.WordContent
-import com.code7.wordoftheworld.ui.word.fullWordSections
+import com.code7.wordoftheworld.ui.word.WordPageActions
+import com.code7.wordoftheworld.ui.word.WordPageHero
+import com.code7.wordoftheworld.ui.word.WordPageLayout
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -73,11 +77,43 @@ class WordScreenshotTest {
     fun wordContentThai() = wordContent(ThaiWord, "Thailand", "word_thai")
 
     @Test
+    fun wordPagePhone() {
+        composeRule.setScreenshotContent { WordPage(fixtureWord("komorebi-jpn"), topInset = 28.dp) }
+        composeRule.capture("word_phone")
+    }
+
+    @Test
+    @Config(qualifiers = TALL)
+    fun wordContentJapaneseDark() =
+        wordContent(fixtureWord("komorebi-jpn"), "Japan", "word_japanese_dark", darkTheme = true)
+
+    @Test
     fun factsSection() {
         composeRule.setScreenshotContent {
             FactsSection(facts = fixtureWord("komorebi-jpn").facts, onOpenSource = {})
         }
         composeRule.capture("facts_section_japanese")
+    }
+
+    @Composable
+    private fun WordPage(
+        word: Word,
+        topInset: Dp = 0.dp,
+    ) {
+        WordContent(
+            word = word,
+            onOpenSource = {},
+            hero = {
+                WordPageHero(
+                    word = word,
+                    isFavorite = true,
+                    isLearned = true,
+                    actions = WordPageActions({}, {}, {}, {}, {}),
+                    topInset = topInset,
+                )
+            },
+            layout = WordPageLayout(fullBleedHero = true, topInset = topInset),
+        )
     }
 
     private fun heroCard(
@@ -106,17 +142,11 @@ class WordScreenshotTest {
         country: String,
         name: String,
         direction: LayoutDirection = LayoutDirection.Ltr,
+        darkTheme: Boolean = false,
     ) {
-        composeRule.setScreenshotContent {
+        composeRule.setScreenshotContent(darkTheme) {
             CompositionLocalProvider(LocalLayoutDirection provides direction) {
-                WordContent(
-                    word = word,
-                    isFavorite = true,
-                    onToggleFavorite = {},
-                    onPronounce = {},
-                    onShare = {},
-                    sections = { fullWordSections(it, onOpenSource = {}) },
-                )
+                WordPage(word)
             }
         }
         composeRule.waitForMap(country)

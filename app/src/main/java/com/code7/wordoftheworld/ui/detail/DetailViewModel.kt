@@ -53,6 +53,15 @@ class DetailViewModel(
             initialValue = false,
         )
 
+    val isLearned: StateFlow<Boolean> =
+        userRepository.learned
+            .map { targetWordId in it }
+            .stateIn(
+                scope = viewModelScope,
+                started = SharingStarted.Eagerly,
+                initialValue = false,
+            )
+
     val uiState: StateFlow<DetailUiState> =
         combine(word, isFavorite) { w, isFav ->
             when {

@@ -6,6 +6,8 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Spa
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -14,7 +16,6 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.tooling.preview.Preview
@@ -22,7 +23,9 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.data.pack.EtymologyStage
+import com.code7.wordoftheworld.ui.components.SectionCard
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
+import com.code7.wordoftheworld.ui.word.formParts
 
 private val DotSize = 12.dp
 private val StageSpacing = 12.dp
@@ -32,20 +35,15 @@ fun OriginTimeline(
     stages: List<EtymologyStage>,
     modifier: Modifier = Modifier,
 ) {
-    val title = stringResource(R.string.origin_title)
-
-    Column(modifier = modifier) {
-        Text(
-            text = title,
-            style = MaterialTheme.typography.headlineSmall,
-            modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp).semantics { heading() },
-        )
-
-        val sortedStages = stages.sortedBy { it.stage }
-
-        sortedStages.forEachIndexed { index, stage ->
-            val isLast = index == sortedStages.size - 1
-            TimelineRow(stage = stage, isLast = isLast)
+    val sortedStages = stages.sortedBy { it.stage }
+    SectionCard(stringResource(R.string.section_origin_story), Icons.Outlined.Spa, modifier) {
+        val tiles =
+            sortedStages.flatMap { stage -> formParts(stage.form).map { FormTile(it, stage.language) } }
+        if (tiles.isNotEmpty()) OriginTiles(tiles)
+        Column {
+            sortedStages.forEachIndexed { index, stage ->
+                TimelineRow(stage = stage, isLast = index == sortedStages.size - 1)
+            }
         }
     }
 }
@@ -61,7 +59,6 @@ private fun TimelineRow(
         modifier =
             Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 16.dp)
                 .drawBehind {
                     val radius = DotSize.toPx() / 2
                     val x = if (layoutDirection == LayoutDirection.Ltr) radius else size.width - radius

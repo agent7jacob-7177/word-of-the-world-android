@@ -3,6 +3,7 @@ package com.code7.wordoftheworld.ui.navigation
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -60,7 +61,19 @@ class WotwNavHostTest {
                 WotwNavHost(todayUiState = testUiState)
             }
         }
-        composeTestRule.onNodeWithText("Word of the World").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Word #1").assertIsDisplayed()
+    }
+
+    @Test
+    fun playingTheUnlockedQuizOpensTheDailyQuizRoute() {
+        composeTestRule.setContent {
+            WordOfTheWorldTheme {
+                WotwNavHost(todayUiState = testUiState)
+            }
+        }
+        composeTestRule.mainClock.advanceTimeBy(21_000)
+        composeTestRule.onNodeWithContentDescription("Play today's quiz").performClick()
+        composeTestRule.onNodeWithText("test DAILY").assertIsDisplayed()
     }
 
     @Test
