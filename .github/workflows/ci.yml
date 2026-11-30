@@ -85,7 +85,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install dependencies
-        run: pip install jsonschema pytest
+        run: pip install jsonschema pytest shapely
 
       - name: Run pytest
         run: python -m pytest tools -q
