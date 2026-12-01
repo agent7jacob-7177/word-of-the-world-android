@@ -107,6 +107,15 @@ class SettingsRepositoryTest {
         }
 
     @Test
+    fun welcomeSeen_defaultsToFalseThenTrueAfterSet() =
+        runTest {
+            val repository = SettingsRepository(createDataStore("settings10"))
+            assertEquals(false, repository.welcomeSeen.first())
+            repository.setWelcomeSeen()
+            assertEquals(true, repository.welcomeSeen.first())
+        }
+
+    @Test
     fun timeRoundtrip_23_59() =
         runTest {
             val repository = SettingsRepository(createDataStore("settings9"))
