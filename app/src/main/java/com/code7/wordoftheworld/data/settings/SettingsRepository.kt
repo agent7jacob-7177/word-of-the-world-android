@@ -122,4 +122,13 @@ enum class ThemeMode {
     SYSTEM,
     LIGHT,
     DARK,
+    ;
+
+    /** Whether the app draws dark, given what the system currently asks for. */
+    fun isDark(systemDark: Boolean): Boolean =
+        when (this) {
+            SYSTEM -> systemDark
+            LIGHT -> false
+            DARK -> true
+        }
 }

@@ -143,7 +143,7 @@ private fun TileFace(
     val colors = MaterialTheme.colorScheme
     val description =
         if (state.slot == null) {
-            stringResource(R.string.quiz_tile_pool_description, piece.form, piece.language, piece.era)
+            stringResource(R.string.quiz_tile_pool_description, piece.form, piece.origin)
         } else {
             stringResource(R.string.quiz_tile_placed_description, piece.form, piece.language, state.slot + 1)
         }
