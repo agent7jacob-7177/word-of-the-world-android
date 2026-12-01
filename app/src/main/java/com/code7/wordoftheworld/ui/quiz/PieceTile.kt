@@ -39,10 +39,12 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.domain.quiz.WordPiece
+import com.code7.wordoftheworld.ui.components.fitScale
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 
 private object PieceTileSpec {
+    const val FIT_CHARS = 10
     const val FORM_LINES = 3
 }
 
@@ -169,6 +171,12 @@ private fun TileFace(
             Text(
                 text = piece.form,
                 style = MaterialTheme.typography.titleMedium,
+                fontSize =
+                    MaterialTheme.typography.titleMedium.fontSize *
+                        fitScale(
+                            piece.form,
+                            PieceTileSpec.FIT_CHARS,
+                        ),
                 fontWeight = FontWeight.ExtraBold,
                 textAlign = TextAlign.Center,
                 maxLines = PieceTileSpec.FORM_LINES,

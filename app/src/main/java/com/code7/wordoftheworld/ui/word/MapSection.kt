@@ -32,6 +32,7 @@ import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -142,7 +143,8 @@ private fun StatTiles(language: Language) {
         language.familyPath.firstOrNull()?.let {
             StatTile(it, stringResource(R.string.map_stat_family))
         }
-        StatTile(scriptCount(language.script).toString(), stringResource(R.string.map_stat_scripts))
+        val scripts = scriptCount(language.script)
+        StatTile(scripts.toString(), pluralStringResource(R.plurals.map_stat_scripts, scripts))
     }
 }
 

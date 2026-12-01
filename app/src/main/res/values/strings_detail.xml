@@ -19,7 +19,10 @@
     <string name="origin_parts_description">Word forms: %1$s</string>
     <string name="map_stat_speakers">speakers</string>
     <string name="map_stat_family">family</string>
-    <string name="map_stat_scripts">scripts</string>
+    <plurals name="map_stat_scripts">
+        <item quantity="one">script</item>
+        <item quantity="other">scripts</item>
+    </plurals>
     <string name="speakers_billion_short">%1$s B</string>
     <string name="speakers_million_short">%1$s M</string>
     <string name="speakers_thousand_short">%1$s K</string>
@@ -39,7 +42,7 @@
     <string name="chip_learned">✓ learned</string>
     <string name="chip_speakers">%1$s speakers</string>
     <string name="practice_title">Practice quiz</string>
-    <string name="practice_subtitle">Replay for XP · no stamp</string>
-    <string name="practice_play">Play again ↻</string>
-    <string name="practice_play_description">Play the practice quiz again</string>
+    <string name="practice_subtitle">Earn XP · no stamp</string>
+    <string name="practice_play">Play →</string>
+    <string name="practice_play_description">Play the practice quiz</string>
 </resources>
