@@ -50,6 +50,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -227,7 +228,7 @@ private fun WorldMapSection(
                 .fillMaxWidth()
                 .height(120.dp)
                 .clip(RoundedCornerShape(22.dp)),
-        color = MaterialTheme.colorScheme.inverseSurface,
+        color = mapCardColor(),
         shape = RoundedCornerShape(22.dp),
     ) {
         Box(modifier = Modifier.fillMaxSize()) {
@@ -254,7 +255,7 @@ private fun WorldMapSection(
             Text(
                 text = stringResource(R.string.explore_map_your_words),
                 style = MaterialTheme.typography.labelSmall,
-                color = MaterialTheme.colorScheme.inverseOnSurface,
+                color = mapCardLabelColor(),
                 fontWeight = FontWeight.Bold,
                 modifier =
                     Modifier
@@ -570,4 +571,27 @@ fun exploreViewModel(): ExploreViewModel {
 
 private object CardWord {
     const val FIT_CHARS = 11
+}
+
+/** The map sits on a dark card in both themes; inverseSurface would turn it into a bright tile in dark mode. */
+@Composable
+private fun mapCardColor(): Color {
+    val scheme = MaterialTheme.colorScheme
+    return if (scheme.surface.luminance() <
+        MapCard.DARK_LUMINANCE
+    ) {
+        scheme.surfaceContainerHigh
+    } else {
+        scheme.inverseSurface
+    }
+}
+
+@Composable
+private fun mapCardLabelColor(): Color {
+    val scheme = MaterialTheme.colorScheme
+    return if (scheme.surface.luminance() < MapCard.DARK_LUMINANCE) scheme.onSurface else scheme.inverseOnSurface
+}
+
+private object MapCard {
+    const val DARK_LUMINANCE = 0.5f
 }
