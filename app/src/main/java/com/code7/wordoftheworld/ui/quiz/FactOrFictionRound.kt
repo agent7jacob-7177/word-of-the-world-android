@@ -118,7 +118,7 @@ private fun RoundButton(
         onClick = onClick,
         enabled = enabled,
         shape = CircleShape,
-        color = MaterialTheme.colorScheme.surface,
+        color = raisedSurface(),
         shadowElevation = 6.dp,
     ) {
         Icon(

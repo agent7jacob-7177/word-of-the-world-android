@@ -8,20 +8,28 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.printToString
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.code7.wordoftheworld.ui.passport.StampsPageKeys
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.runBlocking
 import org.junit.Assert.fail
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import java.time.LocalDate
 
 /**
  * End-to-end smoke tests on a real device/emulator against the bundled pack (no network).
@@ -89,13 +97,14 @@ class SmokeTest {
         composeRule.activityRule.scenario.onActivity { it.onBackPressedDispatcher.onBackPressed() }
     }
 
-    private val openWord: SemanticsMatcher
-        get() {
-            val label = str(R.string.a11y_open_word)
-            return SemanticsMatcher("click label '$label'") {
-                it.config.getOrNull(SemanticsActions.OnClick)?.label == label
-            }
+    private fun hasClickLabel(id: Int): SemanticsMatcher {
+        val label = str(id)
+        return SemanticsMatcher("click label '$label'") {
+            it.config.getOrNull(SemanticsActions.OnClick)?.label == label
         }
+    }
+
+    private val openWord get() = hasClickLabel(R.string.a11y_open_word)
 
     private val add get() = hasContentDescription(str(R.string.add_favorite))
     private val remove get() = hasContentDescription(str(R.string.remove_favorite))
@@ -163,7 +172,85 @@ class SmokeTest {
             }
     }
 
+    /**
+     * Plays today's quiz with taps alone, whatever word and rounds today brings. Any answer will do: finishing
+     * is what earns the stamp. Earlier results on this device are cleared first, as the quiz can be played
+     * for a stamp only once a day.
+     */
+    @Test
+    fun dailyQuizEarnsAStampInThePassport() {
+        val container = (composeRule.activity.application as WotwApp).container
+        runBlocking(Dispatchers.IO) { container.database.clearAllTables() }
+        // The end of the page unlocks the quiz.
+        scrollTo(hasText(str(R.string.sources_license_fmt).substringBefore("%"), substring = true))
+        val play = hasContentDescription(str(R.string.today_quiz_play_description))
+        waitFor(play)
+        composeRule.onNode(play).performClick()
+
+        val firstOption = hasDescription(R.string.quiz_option_description, "A", "")
+        answer(firstOption)
+        answer(hasDescription(R.string.quiz_country_description, 1, ""))
+        answer(hasContentDescription(str(R.string.quiz_answer_fact)))
+        answerLastRound(firstOption)
+
+        waitFor(hasText(str(R.string.results_kicker_daily), ignoreCase = true))
+        waitFor(hasContentDescription(str(R.string.results_stamp_description).substringBefore("%"), substring = true))
+        composeRule.onNode(hasText(str(R.string.results_see_passport))).performClick()
+
+        val stamped =
+            runBlocking { container.progressRepository.progress(LocalDate.now()).first() }.stamps.single()
+        val word = checkNotNull(container.packRepository.pack.value).words.first { it.id == stamped.wordId }
+        val title = word.transliteration.ifBlank { word.word }
+        val stamp = hasContentDescription("$title, ", substring = true) and hasClickLabel(R.string.passport_open_word)
+        waitFor(hasTestTag(StampsPageKeys.GRID_TAG))
+        composeRule.onNodeWithTag(StampsPageKeys.GRID_TAG).performScrollToNode(stamp)
+        composeRule.onNode(stamp).assertIsDisplayed()
+    }
+
+    /** Build the word or, for a word with a short history, Language family. */
+    private fun answerLastRound(firstOption: SemanticsMatcher) {
+        val tile = endsWithDescription(R.string.quiz_tile_pool_description)
+        waitFor(firstOption or tile)
+        if (composeRule.onAllNodes(firstOption).fetchSemanticsNodes().isNotEmpty()) {
+            answer(firstOption)
+            return
+        }
+        // A placed tile changes its description, so the first one left is always the next one to place.
+        repeat(composeRule.onAllNodes(tile).fetchSemanticsNodes().size) {
+            composeRule
+                .onAllNodes(tile)
+                .onFirst()
+                .performScrollTo()
+                .performClick()
+        }
+        continueQuiz()
+    }
+
+    private fun answer(choice: SemanticsMatcher) {
+        waitFor(choice)
+        composeRule.onNode(choice).performScrollTo().performClick()
+        continueQuiz()
+    }
+
+    /** Leaves the round; the sheet must be gone before the next one is looked at. */
+    private fun continueQuiz() {
+        val next = hasText(str(R.string.quiz_continue))
+        waitFor(next)
+        composeRule.onNode(next).performClick()
+        waitGone(next)
+    }
+
+    private fun hasDescription(
+        id: Int,
+        vararg args: Any,
+    ): SemanticsMatcher = hasContentDescription(composeRule.activity.getString(id, *args), substring = true)
+
+    /** Matches what comes after the last argument of the description [id], which takes two. */
+    private fun endsWithDescription(id: Int): SemanticsMatcher =
+        hasContentDescription(composeRule.activity.getString(id, MARK, MARK).substringAfterLast(MARK), substring = true)
+
     private companion object {
+        const val MARK = "|"
         const val TIMEOUT = 20_000L
         const val WELCOME_TIMEOUT = 10_000L
     }

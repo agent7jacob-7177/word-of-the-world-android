@@ -1,5 +1,8 @@
 package com.code7.wordoftheworld.ui.quiz
 
+import android.content.Context
+import android.provider.Settings
+import androidx.test.core.app.ApplicationProvider
 import com.code7.wordoftheworld.data.pack.Pack
 import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.PackSource
@@ -15,6 +18,8 @@ import com.code7.wordoftheworld.domain.quiz.QuizRound
 import com.code7.wordoftheworld.domain.quiz.RecordResult
 import com.code7.wordoftheworld.domain.quiz.Statement
 import com.code7.wordoftheworld.domain.quiz.WordPiece
+import com.code7.wordoftheworld.domain.quiz.XpRules
+import com.code7.wordoftheworld.ui.word.SampleKomorebi
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.serialization.json.Json
 import java.io.File
@@ -26,7 +31,8 @@ internal object FixtureIds {
 
 internal val Today: LocalDate = LocalDate.parse("2027-01-01")
 
-internal val MeaningFixture = QuizRound.Meaning(listOf("Dusk sadness", "Light through leaves", "Rain smell"), 1)
+internal val MeaningFixture =
+    QuizRound.Meaning(listOf("Dusk sadness", "Light through leaves", "Rain smell", "Forest walk"), 1)
 internal val WhereFixture =
     QuizRound.WhereInWorld(
         listOf(
@@ -47,14 +53,45 @@ internal val BuildFixture =
         ),
         listOf(2, 0, 1),
     )
-internal val FamilyFixture = QuizRound.LanguageFamily(listOf("Japonic", "Bantu", "Uralic"), 0)
+internal val FamilyFixture = QuizRound.LanguageFamily(listOf("Japonic", "Bantu", "Uralic", "Romance"), 0)
+
+/** The four rounds of the goldens and the semantics tests; [FamilyFixture] can stand in for the last one. */
+internal val DefaultRounds = listOf(MeaningFixture, WhereFixture, FactFixture, BuildFixture)
+
+/** The quiz for [SampleKomorebi] at [round], which must be one of [rounds], after [answer] (if any). */
+internal fun playing(
+    round: QuizRound,
+    answer: Answer? = null,
+    rounds: List<QuizRound> = if (round == FamilyFixture) DefaultRounds.dropLast(1) + round else DefaultRounds,
+): QuizUiState.Playing {
+    val index = rounds.indexOf(round)
+    require(index >= 0) { "$round is not one of the rounds" }
+    val correct = answer?.let { checkNotNull(round.grade(it)) }
+    val solved = index + if (correct == true) 1 else 0
+    return QuizUiState.Playing(
+        quiz = Quiz(SampleKomorebi, Today, QuizMode.DAILY, rounds),
+        roundIndex = index,
+        answered = correct?.let { AnswerState(answer, it) },
+        xpSoFar = solved * XpRules.PER_CORRECT,
+        correctSoFar = solved,
+    )
+}
+
+/** What "Remove animations" does on a device; Robolectric resets it after every test. */
+internal fun turnAnimationsOff() {
+    Settings.Global.putFloat(
+        ApplicationProvider.getApplicationContext<Context>().contentResolver,
+        Settings.Global.ANIMATOR_DURATION_SCALE,
+        0f,
+    )
+}
 
 /** One right answer per round of [FakeQuizGenerator]'s default quiz. */
 internal val RightAnswers =
     listOf(Answer.Option(1), Answer.Option(1), Answer.Fact(true), Answer.Order(listOf(0, 1, 2)))
 
 internal class FakeQuizGenerator(
-    private val rounds: List<QuizRound> = listOf(MeaningFixture, WhereFixture, FactFixture, BuildFixture),
+    private val rounds: List<QuizRound> = DefaultRounds,
 ) : QuizGenerator {
     override fun generate(
         word: Word,

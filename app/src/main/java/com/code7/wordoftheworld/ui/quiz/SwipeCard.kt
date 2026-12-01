@@ -28,6 +28,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.testTag
@@ -89,6 +90,21 @@ internal fun SwipeCard(
     }
 }
 
+/**
+ * Surface for cards and round buttons that sit on the page background. In dark theme `surface` equals
+ * `background` and shadows do not show, so the card takes a lighter container tone.
+ */
+@Composable
+internal fun raisedSurface(): Color {
+    val colors = MaterialTheme.colorScheme
+    val dark = colors.surface.luminance() < RaisedSurfaceSpec.DARK_LUMINANCE
+    return if (dark) colors.surfaceContainerHigh else colors.surfaceContainerLowest
+}
+
+private object RaisedSurfaceSpec {
+    const val DARK_LUMINANCE = 0.5f
+}
+
 @Composable
 private fun resultColor(correct: Boolean): Color = if (correct) QuizSuccess else MaterialTheme.colorScheme.error
 
@@ -144,7 +160,7 @@ private fun StatementFace(
     Surface(
         modifier = Modifier.fillMaxWidth().heightIn(min = 320.dp),
         shape = RoundedCornerShape(28.dp),
-        color = MaterialTheme.colorScheme.surface,
+        color = raisedSurface(),
         border = resultBorder?.let { BorderStroke(4.dp, it) },
         shadowElevation = 10.dp,
     ) {
