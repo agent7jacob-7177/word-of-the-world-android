@@ -17,6 +17,5 @@
     <string name="explore_empty">No words found</string>
     <string name="explore_map_your_words">Your words on the map</string>
     <string name="explore_learned_badge">learned</string>
-    <string name="explore_card_open">Open %s</string>
     <string name="explore_map_pin">Word on the map</string>
 </resources>

@@ -478,7 +478,7 @@ private fun WordCard(
             .firstOrNull()
             ?.countryIso2 ?: ""
     val flag = flagEmoji(countryIso)
-    val contentDesc = stringResource(R.string.explore_card_open, entry.wordText)
+    val openLabel = stringResource(R.string.a11y_open_word)
 
     Column(
         modifier =
@@ -489,7 +489,7 @@ private fun WordCard(
                 .background(colors.brush)
                 .clickable(
                     onClick = { onOpen(entry.id) },
-                    onClickLabel = contentDesc,
+                    onClickLabel = openLabel,
                 ).padding(14.dp),
     ) {
         // Flag badge inline
