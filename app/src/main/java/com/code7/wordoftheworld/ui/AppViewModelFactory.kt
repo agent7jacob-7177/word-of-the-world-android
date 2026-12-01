@@ -10,7 +10,6 @@ import com.code7.wordoftheworld.WotwApp
 import com.code7.wordoftheworld.ui.detail.DetailViewModel
 import com.code7.wordoftheworld.ui.detail.DetailViewModelFactory
 import com.code7.wordoftheworld.ui.explore.ExploreViewModel
-import com.code7.wordoftheworld.ui.explore.ExploreViewModelFactory
 import com.code7.wordoftheworld.ui.favorites.FavoritesViewModel
 import com.code7.wordoftheworld.ui.favorites.FavoritesViewModelFactory
 import com.code7.wordoftheworld.ui.today.TodayViewModel
@@ -19,6 +18,7 @@ import com.code7.wordoftheworld.ui.today.TodayViewModel
 fun appViewModelFactory(container: AppContainer): ViewModelProvider.Factory =
     viewModelFactory {
         initializer { TodayViewModel(container.packRepository, container.userRepository) }
+        initializer { ExploreViewModel(container.packRepository, container.userRepository) }
     }
 
 @Composable
@@ -41,5 +41,8 @@ fun favoritesViewModel(): FavoritesViewModel =
 @Composable
 fun exploreViewModel(): ExploreViewModel =
     androidx.lifecycle.viewmodel.compose.viewModel(
-        factory = ExploreViewModelFactory((LocalContext.current.applicationContext as WotwApp).container),
+        factory =
+            com.code7.wordoftheworld.ui.explore.ExploreViewModelFactory(
+                (LocalContext.current.applicationContext as WotwApp).container,
+            ),
     )
