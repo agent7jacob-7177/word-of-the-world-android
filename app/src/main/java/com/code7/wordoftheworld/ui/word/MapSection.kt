@@ -139,7 +139,9 @@ private fun rememberPulse(reduceMotion: Boolean): State<Float> =
 @Composable
 private fun StatTiles(language: Language) {
     Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-        StatTile(shortSpeakers(language.speakersApprox), stringResource(R.string.map_stat_speakers))
+        shortSpeakers(language.speakersApprox)?.let {
+            StatTile(it, stringResource(R.string.map_stat_speakers))
+        }
         language.familyPath.firstOrNull()?.let {
             StatTile(it, stringResource(R.string.map_stat_family))
         }
