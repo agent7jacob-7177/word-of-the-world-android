@@ -33,6 +33,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.TransformOrigin
@@ -61,6 +62,9 @@ private object QuizMapSpec {
     const val STILL_RIPPLE = 0.5f
     const val WINNER_SCALE = 1.35f
     const val PINS_DELAY_STEPS = 3
+
+    /** Turns the square corner of the teardrop down. */
+    const val PIN_DEGREES = 45f
 }
 
 private val MapHeight = 240.dp
@@ -210,7 +214,7 @@ private fun MapPin(
         contentAlignment = Alignment.Center,
     ) {
         Surface(
-            modifier = Modifier.size(PinSize),
+            modifier = Modifier.size(PinSize).rotate(QuizMapSpec.PIN_DEGREES),
             shape = RoundedCornerShape(topStartPercent = 50, topEndPercent = 50, bottomStartPercent = 50),
             color = if (fate == PinFate.WINNER) QuizSuccess else colors.secondary,
             shadowElevation = 3.dp,
