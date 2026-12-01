@@ -78,6 +78,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.UriHandler
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -317,9 +318,7 @@ private fun ExplorerProfileCard(
                 level = progress.level,
             )
             Spacer(modifier = Modifier.height(Profile.PROFILE_SPACER_DP.dp))
-            ExplorerStreakRow(
-                stamps = progress.stamps.size,
-            )
+            ExplorerStreakRow(stamps = progress.stamps.size, streak = progress.streak)
             Spacer(modifier = Modifier.height(Profile.PROFILE_SPACER_DP.dp))
             ExplorerProgressBar(currentProgress)
         }
@@ -352,16 +351,19 @@ private fun ExplorerHeader(level: Int) {
 }
 
 @Composable
-private fun ExplorerStreakRow(stamps: Int) {
+private fun ExplorerStreakRow(
+    stamps: Int,
+    streak: Int,
+) {
     Row(verticalAlignment = Alignment.CenterVertically) {
         Text(
-            text = stringResource(R.string.settings_stamps_fmt, stamps),
+            text = pluralStringResource(R.plurals.settings_stamps, stamps, stamps),
             style = MaterialTheme.typography.bodyMedium,
             color = Color.White.copy(alpha = 0.85f),
         )
         Spacer(modifier = Modifier.width(Profile.SPACER_MEDIUM_DP.dp))
         Text(
-            text = stringResource(R.string.settings_streak_day),
+            text = stringResource(R.string.settings_streak_day, streak),
             style = MaterialTheme.typography.bodyMedium,
             color = Color.White.copy(alpha = 0.85f),
         )
