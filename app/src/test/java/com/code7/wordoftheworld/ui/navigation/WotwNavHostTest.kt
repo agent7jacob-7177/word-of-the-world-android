@@ -125,6 +125,6 @@ class WotwNavHostTest {
         }
         composeTestRule.onNodeWithTag("settings_nav").performClick()
         composeTestRule.waitForIdle()
-        composeTestRule.onNodeWithText("APPEARANCE", ignoreCase = false).assertIsDisplayed()
+        composeTestRule.onNodeWithText("Explorer", ignoreCase = false).assertIsDisplayed()
     }
 }

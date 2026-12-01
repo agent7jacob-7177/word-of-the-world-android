@@ -7,16 +7,33 @@ import android.content.Context
 import android.content.pm.PackageManager
 import android.os.Build
 import androidx.annotation.ChecksSdkIntAtLeast
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.FocusInteraction
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsFocusedAsState
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.BugReport
@@ -26,14 +43,16 @@ import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.NotificationsPaused
 import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.Public
 import androidx.compose.material.icons.filled.Schedule
-import androidx.compose.material.icons.filled.Star
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Divider
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
@@ -43,6 +62,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
@@ -50,11 +70,16 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.UriHandler
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
@@ -63,11 +88,33 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.code7.wordoftheworld.R
+import com.code7.wordoftheworld.WotwApp
+import com.code7.wordoftheworld.data.pack.Continent
 import com.code7.wordoftheworld.data.settings.ThemeMode
+import com.code7.wordoftheworld.domain.quiz.Progress
 import com.code7.wordoftheworld.notify.NotificationPermission
+import com.code7.wordoftheworld.ui.components.GradientHero
+import com.code7.wordoftheworld.ui.components.SectionCard
+import com.code7.wordoftheworld.ui.components.flagEmoji
+import com.code7.wordoftheworld.ui.components.staggeredEntrance
+import com.code7.wordoftheworld.ui.quiz.rememberReduceMotion
+import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import kotlinx.coroutines.launch
 import java.time.LocalTime
 import java.util.Locale
+
+private object Profile {
+    const val LEVEL_BAR_ANIM_MS = 800
+    const val PROFILE_SPACER_DP = 8
+    const val ICON_SIZE_DP = 28
+    const val SPACER_SMALL_DP = 8
+    const val SPACER_MEDIUM_DP = 16
+    const val PROGRESS_BAR_HEIGHT_DP = 6
+    const val PROGRESS_BAR_RADIUS_DP = 3
+    const val ABOUT_STAGGER_INDEX = 3
+    const val REPORT_STAGGER_INDEX = 4
+    const val BOTTOM_PAD_DP = 16
+}
 
 @Composable
 @Suppress("LongMethod")
@@ -78,14 +125,15 @@ fun SettingsScreen(
         viewModel(
             factory =
                 settingsViewModelFactory(
-                    (LocalContext.current.applicationContext as com.code7.wordoftheworld.WotwApp)
-                        .container.settingsRepository,
+                    (LocalContext.current.applicationContext as WotwApp).container,
                 ),
         ),
 ) {
     val themeMode by viewModel.themeMode.collectAsStateWithLifecycle()
     val notificationsEnabled by viewModel.notificationsEnabled.collectAsStateWithLifecycle()
     val notificationTime by viewModel.notificationTime.collectAsStateWithLifecycle()
+    val progress by viewModel.progress.collectAsStateWithLifecycle()
+    val todayWord by viewModel.todayWord.collectAsStateWithLifecycle()
     val snackbarHostState = remember { SnackbarHostState() }
     val context = LocalContext.current
     val coroutineScope = rememberCoroutineScope()
@@ -118,12 +166,14 @@ fun SettingsScreen(
         SettingsScreenContent(
             themeMode = themeMode,
             notificationsEnabled = notificationsEnabled,
-            notificationTime = notificationTime,
+            progress = progress,
+            todayWord = todayWord,
             context = context,
             coroutineScope = coroutineScope,
             viewModel = viewModel,
             innerPadding = innerPadding,
             uriHandler = uriHandler,
+            notificationTime = notificationTime,
             onShowTimePicker = { showTimePicker = 1 },
         )
     }
@@ -145,34 +195,36 @@ fun SettingsScreen(
 private fun SettingsScreenContent(
     themeMode: ThemeMode,
     notificationsEnabled: Boolean,
-    notificationTime: LocalTime,
-    context: android.content.Context,
+    progress: Progress,
+    todayWord: com.code7.wordoftheworld.data.pack.Word?,
+    context: Context,
     coroutineScope: kotlinx.coroutines.CoroutineScope,
     viewModel: SettingsViewModel,
     innerPadding: PaddingValues,
     uriHandler: UriHandler,
+    notificationTime: LocalTime,
     onShowTimePicker: () -> Unit,
 ) {
+    val reduceMotion = rememberReduceMotion()
     LazyColumn(
         modifier = Modifier.padding(innerPadding),
         verticalArrangement = Arrangement.spacedBy(16.dp),
     ) {
-        item { SectionHeader(stringResource(R.string.settings_appearance)) }
+        // Explorer profile card
         item {
-            ThemeModeRow(
-                selected = themeMode,
-                onSelect = { mode ->
-                    viewModel.setThemeMode(mode)
-                },
+            ExplorerProfileCard(
+                progress = progress,
+                modifier = Modifier.staggeredEntrance(0),
             )
         }
 
-        item { Divider() }
-        item { SectionHeader(stringResource(R.string.settings_notifications)) }
-
+        // Daily word section
         item {
-            NotificationPreferenceRow(
-                enabled = notificationsEnabled,
+            DailyWordSection(
+                notificationsEnabled = notificationsEnabled,
+                todayWord = todayWord,
+                notificationTime = notificationTime,
+                onOpenPicker = onShowTimePicker,
                 onToggle = {
                     if (NotificationPermission.isRequired(context)) {
                         if (!NotificationPermission.isGranted(context)) {
@@ -193,38 +245,33 @@ private fun SettingsScreenContent(
                         }
                     }
                 },
+                modifier = Modifier.staggeredEntrance(1),
             )
         }
 
+        // Theme section
         item {
-            TimePreferenceRow(
-                time = notificationTime,
-                onOpenPicker = onShowTimePicker,
+            ThemeSection(
+                selected = themeMode,
+                onSelect = { mode ->
+                    viewModel.setThemeMode(mode)
+                },
+                modifier = Modifier.staggeredEntrance(2),
             )
         }
 
-        item { Divider() }
-        item { SectionHeader(stringResource(R.string.settings_about)) }
+        // Divider before About
+        item { HorizontalDivider() }
 
-        item { VersionPreferenceRow() }
+        // About section
         item {
-            UriPreferenceRow(
-                icon = Icons.Default.Description,
-                title = R.string.settings_license_content,
-                subtitle = R.string.settings_license_content_desc,
+            AboutSection(
                 uriHandler = uriHandler,
-                uri = "https://creativecommons.org/licenses/by-sa/4.0/",
+                modifier = Modifier.staggeredEntrance(Profile.ABOUT_STAGGER_INDEX),
             )
         }
-        item {
-            UriPreferenceRow(
-                icon = Icons.Default.Code,
-                title = R.string.settings_license_code,
-                subtitle = R.string.settings_license_code_desc,
-                uriHandler = uriHandler,
-                uri = "https://github.com/agent7jacob-7177/word-of-the-world-android",
-            )
-        }
+
+        // Report a problem
         item {
             ActionPreferenceRow(
                 icon = Icons.Default.BugReport,
@@ -234,10 +281,324 @@ private fun SettingsScreenContent(
                         "https://github.com/agent7jacob-7177/word-of-the-world-android/issues",
                     )
                 },
+                modifier = Modifier.staggeredEntrance(Profile.REPORT_STAGGER_INDEX),
             )
         }
 
-        item { Column(modifier = Modifier.padding(16.dp)) { } }
+        // Bottom spacer
+        item { Column(modifier = Modifier.padding(Profile.BOTTOM_PAD_DP.dp)) { } }
+    }
+}
+
+@Composable
+@Suppress("LongMethod")
+private fun ExplorerProfileCard(
+    progress: Progress,
+    modifier: Modifier = Modifier,
+) {
+    val reduceMotion = rememberReduceMotion()
+    val levelProgress = progress.levelProgress
+    val animatedProgress = remember { Animatable(if (reduceMotion) 1f else 0f) }
+
+    LaunchedEffect(levelProgress) {
+        if (!reduceMotion) {
+            animatedProgress.animateTo(1f, tween(Profile.LEVEL_BAR_ANIM_MS))
+        }
+    }
+
+    val colorScale = animatedProgress.value.coerceIn(0f, 1f)
+    val currentProgress = levelProgress * colorScale
+
+    GradientHero(
+        colors = ContinentPalette.of(Continent.ASIA),
+        modifier = modifier,
+    ) {
+        Column {
+            ExplorerHeader(
+                level = progress.level,
+            )
+            Spacer(modifier = Modifier.height(Profile.PROFILE_SPACER_DP.dp))
+            ExplorerStreakRow(stamps = progress.stamps.size, streak = progress.streak)
+            Spacer(modifier = Modifier.height(Profile.PROFILE_SPACER_DP.dp))
+            ExplorerProgressBar(currentProgress)
+        }
+    }
+}
+
+@Composable
+private fun ExplorerHeader(level: Int) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Icon(
+            Icons.Default.Public,
+            contentDescription = null,
+            modifier = Modifier.size(Profile.ICON_SIZE_DP.dp),
+            tint = Color.White,
+        )
+        Spacer(modifier = Modifier.width(Profile.SPACER_SMALL_DP.dp))
+        Text(
+            text = stringResource(R.string.settings_explorer_profile),
+            style = MaterialTheme.typography.titleMedium,
+            color = Color.White,
+            fontWeight = FontWeight.Bold,
+        )
+        Spacer(modifier = Modifier.weight(1f))
+        Text(
+            text = stringResource(R.string.settings_level_fmt, level),
+            style = MaterialTheme.typography.bodyMedium,
+            color = Color.White.copy(alpha = 0.85f),
+        )
+    }
+}
+
+@Composable
+private fun ExplorerStreakRow(
+    stamps: Int,
+    streak: Int,
+) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        Text(
+            text = pluralStringResource(R.plurals.settings_stamps, stamps, stamps),
+            style = MaterialTheme.typography.bodyMedium,
+            color = Color.White.copy(alpha = 0.85f),
+        )
+        Spacer(modifier = Modifier.width(Profile.SPACER_MEDIUM_DP.dp))
+        Text(
+            text = stringResource(R.string.settings_streak_day, streak),
+            style = MaterialTheme.typography.bodyMedium,
+            color = Color.White.copy(alpha = 0.85f),
+        )
+    }
+}
+
+@Composable
+private fun ExplorerProgressBar(progress: Float) {
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Box(
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .height(Profile.PROGRESS_BAR_HEIGHT_DP.dp)
+                    .clip(RoundedCornerShape(Profile.PROGRESS_BAR_RADIUS_DP.dp))
+                    .background(Color.White.copy(alpha = 0.2f)),
+        ) {
+            Box(
+                modifier =
+                    Modifier
+                        .fillMaxWidth(progress)
+                        .height(Profile.PROGRESS_BAR_HEIGHT_DP.dp)
+                        .clip(RoundedCornerShape(Profile.PROGRESS_BAR_RADIUS_DP.dp))
+                        .background(Color.White),
+            )
+        }
+    }
+}
+
+@Composable
+private fun DailyWordSection(
+    notificationsEnabled: Boolean,
+    todayWord: com.code7.wordoftheworld.data.pack.Word?,
+    notificationTime: LocalTime,
+    onOpenPicker: () -> Unit,
+    onToggle: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    var previewVisible by remember { mutableIntStateOf(if (notificationsEnabled) 1 else 0) }
+
+    LaunchedEffect(notificationsEnabled) {
+        previewVisible = if (notificationsEnabled) 1 else 0
+    }
+
+    SectionCard(
+        title = stringResource(R.string.settings_daily_word),
+        icon = Icons.Default.Notifications,
+        modifier = modifier,
+    ) {
+        NotificationPreferenceRow(
+            enabled = notificationsEnabled,
+            onToggle = onToggle,
+        )
+
+        AnimatedVisibility(
+            visible = previewVisible == 1,
+            enter = slideInVertically { it },
+            exit = slideOutVertically { it },
+        ) {
+            todayWord?.let { word ->
+                NotificationPreviewCard(word = word)
+            }
+        }
+
+        TimePreferenceRow(
+            time = notificationTime,
+            onOpenPicker = onOpenPicker,
+        )
+    }
+}
+
+@Composable
+private fun NotificationPreviewCard(word: com.code7.wordoftheworld.data.pack.Word) {
+    Card(
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .padding(vertical = 8.dp),
+        shape = RoundedCornerShape(12.dp),
+        colors =
+            CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.secondaryContainer,
+            ),
+    ) {
+        Column(Modifier.padding(12.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                val flag = word.regions.firstOrNull()?.countryIso2 ?: ""
+                val flagText = if (flag.isNotEmpty()) " ${flagEmoji(flag)}" else ""
+                Text(
+                    text = stringResource(R.string.settings_preview_today_word, word.word + flagText),
+                    style = MaterialTheme.typography.bodyMedium,
+                    fontWeight = FontWeight.Medium,
+                )
+            }
+            Text(
+                text = word.meaning,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSecondaryContainer,
+                modifier = Modifier.padding(top = 4.dp),
+            )
+        }
+    }
+}
+
+@Composable
+private fun ThemeSection(
+    selected: ThemeMode,
+    onSelect: (ThemeMode) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val themeLabels =
+        mapOf(
+            ThemeMode.SYSTEM to R.string.settings_swatch_system,
+            ThemeMode.LIGHT to R.string.settings_swatch_light,
+            ThemeMode.DARK to R.string.settings_swatch_dark,
+        )
+
+    SectionCard(
+        title = stringResource(R.string.settings_theme),
+        icon = Icons.Default.Palette,
+        modifier = modifier,
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+        ) {
+            ThemeMode.entries.forEachIndexed { index, mode ->
+                ThemeSwatchTile(
+                    label = stringResource(themeLabels[mode]!!),
+                    selected = selected == mode,
+                    onSelect = { onSelect(mode) },
+                    modifier =
+                        Modifier
+                            .weight(1f)
+                            .staggeredEntrance(index),
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun ThemeSwatchTile(
+    label: String,
+    selected: Boolean,
+    onSelect: () -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val interactionSource = remember { MutableInteractionSource() }
+
+    val stateDesc = stringResource(R.string.a11y_theme_swatch, label)
+
+    Column(
+        modifier =
+            modifier
+                .clickable(onClick = onSelect, interactionSource = interactionSource, indication = null)
+                .clip(RoundedCornerShape(12.dp))
+                .then(
+                    if (selected) {
+                        Modifier.padding(1.5.dp)
+                    } else {
+                        Modifier
+                    },
+                ).background(
+                    if (selected) {
+                        MaterialTheme.colorScheme.primaryContainer
+                    } else {
+                        MaterialTheme.colorScheme.surfaceContainerHighest
+                    },
+                    RoundedCornerShape(12.dp),
+                ).semantics {
+                    this.stateDescription = stateDesc
+                },
+        horizontalAlignment = Alignment.CenterHorizontally,
+    ) {
+        // Swatch preview circle
+        Box(
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .height(40.dp),
+            contentAlignment = Alignment.Center,
+        ) {
+            val swatchColor =
+                if (selected) {
+                    MaterialTheme.colorScheme.primary
+                } else {
+                    MaterialTheme.colorScheme.onSurface.copy(alpha = 0.3f)
+                }
+            Canvas(modifier = Modifier.size(24.dp)) {
+                val size = size.minDimension
+                drawCircle(
+                    color = swatchColor,
+                    radius = size / 2,
+                    style = Stroke(width = 2f),
+                )
+            }
+        }
+
+        Text(
+            text = label,
+            style = MaterialTheme.typography.labelSmall,
+            modifier = Modifier.padding(vertical = 6.dp),
+        )
+    }
+}
+
+@Composable
+private fun AboutSection(
+    uriHandler: UriHandler,
+    modifier: Modifier = Modifier,
+) {
+    SectionCard(
+        title = stringResource(R.string.settings_about),
+        icon = Icons.Default.Info,
+        modifier = modifier,
+    ) {
+        VersionPreferenceRow()
+        UriPreferenceRow(
+            icon = Icons.Default.Description,
+            title = R.string.settings_license_content,
+            subtitle = R.string.settings_license_content_desc,
+            uriHandler = uriHandler,
+            uri = "https://creativecommons.org/licenses/by-sa/4.0/",
+        )
+        UriPreferenceRow(
+            icon = Icons.Default.Code,
+            title = R.string.settings_license_code,
+            subtitle = R.string.settings_license_code_desc,
+            uriHandler = uriHandler,
+            uri = "https://github.com/agent7jacob-7177/word-of-the-world-android",
+        )
     }
 }
 
@@ -274,7 +635,7 @@ private fun NotificationPreferenceRow(
             Modifier
                 .fillMaxWidth()
                 .clickable(onClick = onToggle)
-                .padding(16.dp),
+                .padding(Profile.BOTTOM_PAD_DP.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         val notifIcon =
@@ -318,7 +679,7 @@ private fun TimePreferenceRow(
             Modifier
                 .fillMaxWidth()
                 .clickable(onClick = onOpenPicker)
-                .padding(16.dp),
+                .padding(Profile.BOTTOM_PAD_DP.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Icon(
@@ -356,7 +717,7 @@ private fun VersionPreferenceRow() {
         modifier =
             Modifier
                 .fillMaxWidth()
-                .padding(16.dp),
+                .padding(Profile.BOTTOM_PAD_DP.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Icon(
@@ -391,7 +752,7 @@ private fun UriPreferenceRow(
             Modifier
                 .fillMaxWidth()
                 .clickable(onClick = { uriHandler.openUri(uri) })
-                .padding(16.dp),
+                .padding(Profile.BOTTOM_PAD_DP.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Icon(
@@ -418,13 +779,14 @@ private fun ActionPreferenceRow(
     icon: androidx.compose.ui.graphics.vector.ImageVector,
     label: String,
     onClick: () -> Unit,
+    modifier: Modifier = Modifier,
 ) {
     Row(
         modifier =
-            Modifier
+            modifier
                 .fillMaxWidth()
                 .clickable(onClick = onClick)
-                .padding(16.dp),
+                .padding(Profile.BOTTOM_PAD_DP.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Icon(
@@ -439,52 +801,16 @@ private fun ActionPreferenceRow(
     }
 }
 
-@Composable
-private fun ThemeModeRow(
-    selected: ThemeMode,
-    onSelect: (ThemeMode) -> Unit,
-) {
-    Column(modifier = Modifier.fillMaxWidth()) {
-        ThemeMode.entries.forEach { mode ->
-            Row(
-                modifier =
-                    Modifier
-                        .fillMaxWidth()
-                        .clickable { onSelect(mode) }
-                        .padding(horizontal = 16.dp, vertical = 8.dp),
-                verticalAlignment = Alignment.CenterVertically,
-            ) {
-                RadioButton(
-                    selected = selected == mode,
-                    onClick = { onSelect(mode) },
-                )
-                Text(
-                    text =
-                        stringResource(
-                            when (mode) {
-                                ThemeMode.SYSTEM -> R.string.settings_theme_system
-                                ThemeMode.LIGHT -> R.string.settings_theme_light
-                                ThemeMode.DARK -> R.string.settings_theme_dark
-                            },
-                        ),
-                    modifier = Modifier.padding(start = 12.dp),
-                    style = MaterialTheme.typography.bodyMedium,
-                )
-            }
-        }
+@ChecksSdkIntAtLeast(api = Build.VERSION_CODES.TIRAMISU)
+private fun requestNotificationPermission(context: Context): Boolean =
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+        val permission = Manifest.permission.POST_NOTIFICATIONS
+        context.checkSelfPermission(permission) == PackageManager.PERMISSION_GRANTED
+    } else {
+        true
     }
-}
 
-@Composable
-private fun SectionHeader(text: String) {
-    Text(
-        text = text.uppercase(),
-        modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp).semantics { heading() },
-        style = MaterialTheme.typography.labelMedium,
-        color = MaterialTheme.colorScheme.primary,
-        fontWeight = FontWeight.Bold,
-    )
-}
+private fun formatTime(time: LocalTime): String = String.format(Locale.ROOT, "%02d:%02d", time.hour, time.minute)
 
 @Composable
 private fun TimePickerDialog(
@@ -494,7 +820,7 @@ private fun TimePickerDialog(
     var hour by remember { mutableIntStateOf(initialTime.hour) }
     var minute by remember { mutableIntStateOf(initialTime.minute) }
 
-    Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(16.dp)) {
+    Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(Profile.BOTTOM_PAD_DP.dp)) {
         Text(
             text = stringResource(R.string.settings_select_time),
             style = MaterialTheme.typography.titleMedium,
@@ -534,14 +860,3 @@ private fun TimePickerDialog(
         }
     }
 }
-
-private fun formatTime(time: LocalTime): String = String.format(Locale.ROOT, "%02d:%02d", time.hour, time.minute)
-
-@ChecksSdkIntAtLeast(api = Build.VERSION_CODES.TIRAMISU)
-private fun requestNotificationPermission(context: Context): Boolean =
-    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-        val permission = Manifest.permission.POST_NOTIFICATIONS
-        context.checkSelfPermission(permission) == PackageManager.PERMISSION_GRANTED
-    } else {
-        true
-    }
