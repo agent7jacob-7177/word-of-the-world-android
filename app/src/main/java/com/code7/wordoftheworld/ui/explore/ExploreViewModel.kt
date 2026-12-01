@@ -13,9 +13,11 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import java.text.Normalizer
 import java.time.LocalDate
+import java.util.Locale
 
 class ExploreViewModel(
     private val packRepository: PackRepository,
+    private val userRepository: com.code7.wordoftheworld.data.user.UserRepository,
     private val clock: () -> LocalDate = { LocalDate.now() },
 ) : ViewModel() {
     private val _query = MutableStateFlow("")
@@ -26,6 +28,12 @@ class ExploreViewModel(
 
     private val _selectedCategory = MutableStateFlow<String?>(null)
     val selectedCategory: StateFlow<String?> = _selectedCategory
+
+    private val _learnedIds = MutableStateFlow(emptySet<String>())
+    val learnedIds: StateFlow<Set<String>> = _learnedIds
+
+    private val _countryCount = MutableStateFlow(0)
+    val countryCount: StateFlow<Int> = _countryCount
 
     val availableContinents: StateFlow<List<String>> =
         packRepository.pack
@@ -70,29 +78,45 @@ class ExploreViewModel(
 
             val q = normalize(queryText.trim())
 
-            allWords
-                .filter { word ->
-                    // Query filter
-                    if (q.isNotEmpty()) {
-                        val searchable =
-                            normalize(
-                                "${word.word} ${word.transliteration} ${word.meaning} ${word.language.name}",
-                            )
-                        if (!searchable.contains(q)) return@filter false
+            val filtered =
+                allWords
+                    .filter { word ->
+                        // Query filter
+                        if (q.isNotEmpty()) {
+                            val searchable =
+                                normalize(
+                                    "${word.word} ${word.transliteration} ${word.meaning} ${word.language.name}",
+                                )
+                            if (!searchable.contains(q)) return@filter false
+                        }
+                        // Continent filter
+                        if (continent != null && continent != label(word.continent)) return@filter false
+                        // Category filter
+                        if (category != null && category != label(word.category)) return@filter false
+                        true
                     }
-                    // Continent filter
-                    if (continent != null && continent != label(word.continent)) return@filter false
-                    // Category filter
-                    if (category != null && category != label(word.category)) return@filter false
-                    true
-                }.map { word ->
-                    WordEntry(word)
-                }
+
+            _countryCount.value =
+                filtered
+                    .mapNotNull { w -> w.regions.firstOrNull()?.countryIso2 }
+                    .toSet()
+                    .size
+
+            filtered
+                .map { word -> WordEntry(word) }
         }.stateIn(
             scope = viewModelScope,
             started = SharingStarted.Eagerly,
             initialValue = emptyList(),
         )
+
+    init {
+        viewModelScope.launch {
+            userRepository.learned.collect { learned ->
+                _learnedIds.value = learned
+            }
+        }
+    }
 
     fun setQuery(newQuery: String) {
         _query.value = newQuery
@@ -114,7 +138,7 @@ class ExploreViewModel(
                     com.code7.wordoftheworld.data.pack.Continent
                         .serializer(),
                     value,
-                ).trim('"')
+                ).trim('\"')
 
         fun label(value: com.code7.wordoftheworld.data.pack.Category): String =
             kotlinx.serialization.json.Json
@@ -122,7 +146,7 @@ class ExploreViewModel(
                     com.code7.wordoftheworld.data.pack.Category
                         .serializer(),
                     value,
-                ).trim('"')
+                ).trim('\"')
 
         fun normalize(text: String): String {
             val normalized = Normalizer.normalize(text, Normalizer.Form.NFD)
@@ -149,5 +173,6 @@ class ExploreViewModelFactory(
     override fun <T : androidx.lifecycle.ViewModel> create(modelClass: Class<T>): T =
         ExploreViewModel(
             packRepository = container.packRepository,
+            userRepository = container.userRepository,
         ) as T
 }
