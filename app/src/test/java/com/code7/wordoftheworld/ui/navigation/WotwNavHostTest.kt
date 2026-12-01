@@ -8,11 +8,13 @@ import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import com.code7.wordoftheworld.ui.today.TodayViewModel
+import org.junit.Assert.assertFalse
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -105,6 +107,28 @@ class WotwNavHostTest {
         composeTestRule.runOnUiThread { navController.navigate(PassportRoute) }
         composeTestRule.waitForIdle()
         composeTestRule.onNodeWithText("Passport").assertIsSelected()
+    }
+
+    @Test
+    fun finishedQuizDoesNotComeBackWithTheTodayTab() {
+        lateinit var navController: NavHostController
+        composeTestRule.setContent {
+            WordOfTheWorldTheme {
+                navController = rememberNavController()
+                WotwNavHost(navController = navController, todayUiState = testUiState)
+            }
+        }
+        composeTestRule.runOnUiThread { navController.navigate(QuizRoute(testUiState.word.id, "DAILY")) }
+        composeTestRule.waitForIdle()
+        composeTestRule.runOnUiThread { navController.leaveQuizForPassport() }
+        composeTestRule.waitForIdle()
+        composeTestRule.onNodeWithText("Passport").assertIsSelected()
+        composeTestRule.onNodeWithText("Today").performClick()
+        composeTestRule.waitForIdle()
+        composeTestRule.runOnUiThread {
+            assertFalse(navController.currentDestination?.hasRoute<QuizRoute>() == true)
+        }
+        composeTestRule.onNodeWithTag("settings_nav").assertIsDisplayed()
     }
 
     @Test
