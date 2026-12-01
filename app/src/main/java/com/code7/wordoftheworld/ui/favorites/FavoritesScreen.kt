@@ -34,24 +34,25 @@ import com.code7.wordoftheworld.R
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
+private fun FavoritesTitleBar() {
+    TopAppBar(
+        title = { Text(stringResource(R.string.favorites_title)) },
+        colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.surface),
+    )
+}
+
+@Composable
 fun FavoritesScreen(
     onOpenWord: (String) -> Unit,
     viewModel: FavoritesViewModel,
     modifier: Modifier = Modifier,
+    showTitle: Boolean = true,
 ) {
     val favorites by viewModel.favorites.collectAsState()
 
     Scaffold(
         modifier = modifier.fillMaxSize(),
-        topBar = {
-            TopAppBar(
-                title = { Text(stringResource(R.string.favorites_title)) },
-                colors =
-                    TopAppBarDefaults.topAppBarColors(
-                        containerColor = MaterialTheme.colorScheme.surface,
-                    ),
-            )
-        },
+        topBar = { if (showTitle) FavoritesTitleBar() },
     ) { innerPadding ->
         Column(
             modifier =
