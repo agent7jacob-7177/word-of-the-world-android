@@ -1,0 +1,102 @@
+{
+  "id": "naadam-mon",
+  "word": "наадам",
+  "transliteration": "naadam",
+  "ipa": "[näː.tɜ̆m]",
+  "part_of_speech": "noun",
+  "meaning": "a traditional Mongolian festival of wrestling, archery and horse racing",
+  "literal_meaning": "games",
+  "example": null,
+  "language": {
+    "name": "Mongolian",
+    "native_name": "Монгол",
+    "iso639_3": "mon",
+    "family_path": [
+      "Mongolic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MN",
+      "name": "Mongolia",
+      "lat": 47.91,
+      "lon": 106.91
+    },
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 35.86,
+      "lon": 104.2
+    },
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 61.52,
+      "lon": 87.53
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "наад- (-m)",
+      "language": "Mongolian",
+      "era": "unknown",
+      "note": "By surface analysis, наад- (naad-, “to play”) +‎ -м (-m)."
+    }
+  ],
+  "culture": "Naadam is a traditional festival celebrated in Mongolia, Inner Mongolia, and Tuva, featuring the 'three games of men': wrestling, horse racing, and archery. The term literally translates to 'games' and the event is locally termed 'eriin gurvan naadam'. Held during midsummer, the festival is a significant cultural event for ethnic Mongols. In 2010, Naadam was inscribed on the Representative List of the Intangible Cultural Heritage of Humanity by UNESCO, recognizing its importance as a traditional celebration.",
+  "facts": [
+    {
+      "text": "Naadam is a traditional festival celebrated in Mongolia, Inner Mongolia and Tuva, involving Mongolian wrestling, horse racing and archery.",
+      "source_url": "https://en.wikipedia.org/wiki/Naadam"
+    },
+    {
+      "text": "The festival is also locally termed 'eriin gurvan naadam' (lit. 'the three games of men'), and is held during midsummer.",
+      "source_url": "https://en.wikipedia.org/wiki/Naadam"
+    },
+    {
+      "text": "In 2010, Naadam was inscribed on the Representative List of the Intangible Cultural Heritage of Humanity of UNESCO.",
+      "source_url": "https://en.wikipedia.org/wiki/Naadam"
+    },
+    {
+      "text": "Mongolian is the principal language of the Mongolic language family that originated in the Mongolian Plateau and is spoken by ethnic Mongols native to modern Mongolia and surrounding parts of East, Central and North Asia.",
+      "source_url": "https://en.wikipedia.org/wiki/Mongolian language"
+    }
+  ],
+  "related_english": [
+    "games",
+    "festival",
+    "celebration"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — наадам",
+      "url": "https://en.wiktionary.org/wiki/наадам#Mongolian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92920009
+    },
+    {
+      "title": "Wikipedia — Mongolian language",
+      "url": "https://en.wikipedia.org/wiki/Mongolian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384656313
+    },
+    {
+      "title": "Wikipedia — Naadam",
+      "url": "https://en.wikipedia.org/wiki/Naadam",
+      "license": "CC BY-SA 4.0",
+      "revid": 1372336911
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

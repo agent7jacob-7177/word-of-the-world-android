@@ -1,0 +1,84 @@
+{
+  "id": "longyi-mya",
+  "word": "လုံချည်",
+  "transliteration": "longyi",
+  "ipa": "/lòʊɴd͡ʑì/",
+  "part_of_speech": "noun",
+  "meaning": "A sheet of cloth widely worn in Myanmar, approximately two meters long and eighty centimeters wide, held in place by folding fabric over without a knot.",
+  "literal_meaning": "to be covered + to tie",
+  "example": null,
+  "language": {
+    "name": "Burmese",
+    "native_name": "မြန်မာဘာသာ",
+    "iso639_3": "mya",
+    "family_path": [
+      "Sino-Tibetan",
+      "Tibeto-Burman",
+      "Lolo-Burmese"
+    ],
+    "script": "Myanmar",
+    "speakers_approx": "42.9 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MM",
+      "name": "Myanmar",
+      "lat": 19.7,
+      "lon": 96.2
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "လုံ (lum) + ချည် (hkyany)",
+      "language": "Burmese",
+      "era": "unknown",
+      "note": "Phono-semantic matching of Hindi lungi, using native syllables meaning 'to be covered' and 'to tie'."
+    }
+  ],
+  "culture": "The term လုံချည် refers to the longyi, a traditional garment in Myanmar. It is a sheet of cloth, typically around two meters long and eighty centimeters wide, often sewn into a cylindrical shape. Worn around the waist and extending to the feet, it is secured by folding the fabric over without using a knot. This specific folding technique has historical roots, as ancient lethwei fighters would hitch up the garment to compete in matches. Today, this same method is employed by players of chinlone, a traditional game involving a rattan ball. The word itself belongs to the Burmese language, a Tibeto-Burman tongue spoken in Myanmar as the official language and lingua franca, primarily by the Bamar ethnic group.",
+  "facts": [
+    {
+      "text": "The longyi is a sheet of cloth widely worn in Myanmar, approximately 2 metres long and 80 centimetres wide, held in place by folding fabric over without a knot.",
+      "source_url": "https://en.wikipedia.org/wiki/Longyi"
+    },
+    {
+      "text": "The Burmese word လုံချည် is a phono-semantic matching of the Hindi word lungi, combining native syllables for 'to be covered' and 'to tie'.",
+      "source_url": "https://en.wiktionary.org/wiki/လုံချည်#Burmese"
+    }
+  ],
+  "related_english": [
+    "lungi",
+    "sarong",
+    "wrapped skirt"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — လုံချည်",
+      "url": "https://en.wiktionary.org/wiki/လုံချည်#Burmese",
+      "license": "CC BY-SA 4.0",
+      "revid": 85141265
+    },
+    {
+      "title": "Wikipedia — Burmese language",
+      "url": "https://en.wikipedia.org/wiki/Burmese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388204808
+    },
+    {
+      "title": "Wikipedia — Longyi",
+      "url": "https://en.wikipedia.org/wiki/Longyi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384458844
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "bagsy-tuk",
+  "word": "bagşy",
+  "transliteration": "bagşy",
+  "ipa": "[bɑʁˈʃɯ]",
+  "part_of_speech": "noun",
+  "meaning": "folksinger",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Turkmen",
+    "native_name": "türkmençe",
+    "iso639_3": "tuk",
+    "family_path": [
+      "Turkic",
+      "Oghuz"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TM",
+      "name": "Turkmenistan",
+      "lat": 38.96,
+      "lon": 59.56
+    },
+    {
+      "country_iso2": "IR",
+      "name": "Iran",
+      "lat": 36.2,
+      "lon": 59.6
+    },
+    {
+      "country_iso2": "AF",
+      "name": "Afghanistan",
+      "lat": 34.5,
+      "lon": 67.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "博士",
+      "language": "Middle Chinese",
+      "era": "unknown",
+      "note": "Ultimately from Middle Chinese 博士 (pak dzriX)."
+    }
+  ],
+  "culture": "The term bagşy denotes a folksinger within the Turkmen language, a Turkic language of the Oghuz branch spoken by the Turkmens of Central Asia. It is the official language of Turkmenistan, with an estimated 4.7 million native speakers there, alongside 359,000 in northeastern Iran and 1.2 million in northwestern Afghanistan. The standardized form in Turkmenistan is based on the Teke dialect, whereas Iranian speakers use the Yomud dialect and Afghan speakers use the Ersary variety. Unlike other Oghuz languages, Turkmen preserved archaic features such as phonemic vowel length. The word is closely related to Azerbaijani, Turkish, and Khorasani Turkic.",
+  "facts": [
+    {
+      "text": "The Turkmen word bagşy means 'folksinger' and is ultimately derived from the Middle Chinese word 博士 (pak dzriX).",
+      "source_url": "https://en.wiktionary.org/wiki/bagşy#Turkmen"
+    },
+    {
+      "text": "The standardized form of Turkmen spoken in Turkmenistan is based on the Teke dialect, while Iranian Turkmen use the Yomud dialect and Afghan Turkmen use the Ersary variety.",
+      "source_url": "https://en.wikipedia.org/wiki/Turkmen language"
+    }
+  ],
+  "related_english": [
+    "folk singer",
+    "musician",
+    "bard"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bagşy",
+      "url": "https://en.wiktionary.org/wiki/bagşy#Turkmen",
+      "license": "CC BY-SA 4.0",
+      "revid": 90055463
+    },
+    {
+      "title": "Wikipedia — Turkmen language",
+      "url": "https://en.wikipedia.org/wiki/Turkmen language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388103811
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "sega-mfe",
+  "word": "sega",
+  "transliteration": "sega",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A genre of music and associated dance.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mauritian Creole",
+    "native_name": "kreol morisien",
+    "iso639_3": "mfe",
+    "family_path": [
+      "Creole",
+      "French-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MU",
+      "name": "Mauritius",
+      "lat": 0,
+      "lon": 0
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sega",
+      "language": "Mauritian Creole",
+      "era": "unknown",
+      "note": "Possibly from a Bantu source meaning 'dance'."
+    }
+  ],
+  "culture": "Sega is a genre of music and dance in Mauritius, a country where Mauritian Creole serves as the lingua franca. The language itself reflects a diverse legacy, incorporating words from enslaved people and indentured servants from African and Asian cultures. While English and French are used for administration, education, and media, Mauritian Creole is the primary home language for the population. The word 'sega' may have origins in a Bantu source meaning 'dance', linking the musical tradition to the African heritage of the island's population.",
+  "facts": [
+    {
+      "text": "Sega is a genre of music and associated dance in Mauritian Creole.",
+      "source_url": "https://en.wiktionary.org/wiki/sega#Mauritian Creole"
+    },
+    {
+      "text": "The word 'sega' possibly comes from a Bantu source meaning 'dance'.",
+      "source_url": "https://en.wiktionary.org/wiki/sega#Mauritian Creole"
+    },
+    {
+      "text": "Mauritian Creole is the lingua franca of Mauritius and has gradually replaced ancestral languages to become the primary home language.",
+      "source_url": "https://en.wikipedia.org/wiki/Mauritian Creole"
+    },
+    {
+      "text": "Around 1.3 million people speak Mauritian Creole.",
+      "source_url": "https://en.wikipedia.org/wiki/Mauritian Creole"
+    }
+  ],
+  "related_english": [
+    "dance",
+    "music genre"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — sega",
+      "url": "https://en.wiktionary.org/wiki/sega#Mauritian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 92095250
+    },
+    {
+      "title": "Wikipedia — Mauritian Creole",
+      "url": "https://en.wikipedia.org/wiki/Mauritian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387148757
+    },
+    {
+      "title": "Wikipedia — Sega",
+      "url": "https://en.wikipedia.org/wiki/Sega",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387330171
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

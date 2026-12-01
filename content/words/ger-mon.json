@@ -1,0 +1,88 @@
+{
+  "id": "ger-mon",
+  "word": "гэр",
+  "transliteration": "ger",
+  "ipa": "/ɡer/",
+  "part_of_speech": "noun",
+  "meaning": "a yurt; also simply a house",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mongolian",
+    "native_name": "Монгол",
+    "iso639_3": "mon",
+    "family_path": [
+      "Mongolic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MN",
+      "name": "Mongolia",
+      "lat": 46.8,
+      "lon": 102.9
+    },
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    },
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 62.0,
+      "lon": 96.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "гэр",
+      "language": "Mongolian",
+      "era": "unknown",
+      "note": "From Classical Mongolian ger, from Middle Mongol, from Proto-Mongolic *ger. Cognate with Buryat гэр, Khamnigan Mongol гэр, and Kalmyk гер."
+    }
+  ],
+  "culture": "Mongolian is the principal language of the Mongolic language family, originating on the Mongolian Plateau. It is spoken by ethnic Mongols and related peoples native to modern Mongolia and surrounding parts of East, Central, and North Asia. The language is official in Mongolia and the Chinese autonomous region of Inner Mongolia, and is recognized in Xinjiang, Qinghai, and Buryatia. With 5–6 million speakers, it includes the vast majority of Mongolia's residents and many ethnic Mongols in China. Khalkha Mongolian is the predominant variety in Mongolia, written in both Cyrillic and traditional scripts, while Inner Mongolia uses the traditional script. Modern Mongolian evolved from Middle Mongol, the language of the 13th and 14th-century Mongol Empire.",
+  "facts": [
+    {
+      "text": "The word гэр (ger) means yurt, ger, or house in Mongolian, and is also datedly used to mean light.",
+      "source_url": "https://en.wiktionary.org/wiki/гэр#Mongolian"
+    },
+    {
+      "text": "The word гэр (ger) is cognate with Buryat гэр (ger), Khamnigan Mongol гэр (ger), and Kalmyk гер (ger).",
+      "source_url": "https://en.wiktionary.org/wiki/гэр#Mongolian"
+    }
+  ],
+  "related_english": [
+    "yurt",
+    "tent",
+    "home"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — гэр",
+      "url": "https://en.wiktionary.org/wiki/гэр#Mongolian",
+      "license": "CC BY-SA 4.0",
+      "revid": 93360387
+    },
+    {
+      "title": "Wikipedia — Mongolian language",
+      "url": "https://en.wikipedia.org/wiki/Mongolian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384656313
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

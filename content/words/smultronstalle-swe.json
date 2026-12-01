@@ -1,0 +1,89 @@
+{
+  "id": "smultronstalle-swe",
+  "word": "smultronställe",
+  "transliteration": "smultronstalle",
+  "ipa": "/²smɵltrɔnˌstɛlɛ/",
+  "part_of_speech": "noun",
+  "meaning": "A pleasant place with sentimental and personal value",
+  "literal_meaning": "a spot where (many) wild strawberries grow",
+  "example": null,
+  "language": {
+    "name": "Swedish",
+    "native_name": "svenska",
+    "iso639_3": "swe",
+    "family_path": [
+      "Indo-European",
+      "North Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "at least 10 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SE",
+      "name": "Sweden",
+      "lat": 62.8,
+      "lon": 16.6
+    }
+  ],
+  "continent": "Europe",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "smultron",
+      "language": "Swedish",
+      "era": "unknown",
+      "note": "Wild strawberry"
+    },
+    {
+      "stage": 2,
+      "form": "ställe",
+      "language": "Swedish",
+      "era": "unknown",
+      "note": "Spot, place"
+    }
+  ],
+  "culture": "The word smultronställe literally translates to 'wild strawberry place'. It refers to a spot where wild strawberries grow, but is widely used figuratively to describe a pleasant place that holds sentimental and personal value for an individual. This concept reflects a connection to nature and personal memory, where a specific location is cherished not just for its scenery but for the feelings it evokes. The term is part of the Swedish language, which is spoken predominantly in Sweden and parts of Finland, and is a descendant of Old Norse.",
+  "facts": [
+    {
+      "text": "Smultronställe is a compound of smultron (wild strawberry) and ställe (spot, place).",
+      "source_url": "https://en.wiktionary.org/wiki/smultronställe#Swedish"
+    },
+    {
+      "text": "The word literally means a spot where many wild strawberries grow, and figuratively means a pleasant place with sentimental and personal value.",
+      "source_url": "https://en.wiktionary.org/wiki/smultronställe#Swedish"
+    }
+  ],
+  "related_english": [
+    "wild strawberry spot",
+    "sentimental place"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — smultronställe",
+      "url": "https://en.wiktionary.org/wiki/smultronställe#Swedish",
+      "license": "CC BY-SA 4.0",
+      "revid": 87730364
+    },
+    {
+      "title": "Wikipedia — Swedish language",
+      "url": "https://en.wikipedia.org/wiki/Swedish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385837748
+    },
+    {
+      "title": "Wikipedia — Smultronstalle",
+      "url": "https://en.wikipedia.org/wiki/Smultronstalle",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "sabar-wol",
+  "word": "sabar",
+  "transliteration": "sabar",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a traditional drum used in Wolof and Serer music",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Wolof",
+    "native_name": "Wolof làkk",
+    "iso639_3": "wol",
+    "family_path": [
+      "Niger–Congo",
+      "Senegambian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SN",
+      "name": "Senegal",
+      "lat": 14.4974,
+      "lon": -14.4524
+    },
+    {
+      "country_iso2": "GM",
+      "name": "The Gambia",
+      "lat": 13.4432,
+      "lon": -15.233
+    },
+    {
+      "country_iso2": "MR",
+      "name": "Mauritania",
+      "lat": 20.1952,
+      "lon": -15.6146
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sab",
+      "language": "Wolof",
+      "era": "unknown",
+      "note": "Probably from Wolof sab (to sing, yell, resonate, chirp, echo)."
+    },
+    {
+      "stage": 2,
+      "form": "sab",
+      "language": "Serer",
+      "era": "unknown",
+      "note": "Both the Wolof word and its root possibly borrowed from Serer."
+    }
+  ],
+  "culture": "The sabar is a traditional drum central to the music of the Wolof and Serer peoples in Senegal, Mauritania, and The Gambia. It is typically played with one hand and a stick called a galan, which is made from tamarind wood. The instrument is crafted from the wood of the dimb tree, carved by laobé (carvers), and skinned with goat skin secured by seven pegs and webbing by griots. Sabar also refers to the dance and music style performed at weddings and festivals, where men play the drum and women dance. Renowned exponents include the Senegalese musician Doudou N'Diaye Rose.",
+  "facts": [
+    {
+      "text": "The sabar is a traditional drum from Senegal that is also played in Mauritania and The Gambia, associated with Wolof and Serer people.",
+      "source_url": "https://en.wikipedia.org/wiki/Sabar"
+    },
+    {
+      "text": "Wolof is a Niger–Congo language spoken by the Wolof people in much of the West African subregion of Senegambia, split between Senegal, The Gambia, and Mauritania.",
+      "source_url": "https://en.wikipedia.org/wiki/Wolof language"
+    },
+    {
+      "text": "The sabar is made from the wood of the dimb tree from the Senegambia region, carved by the laobé, and skinned by the griot using goat skin secured with seven pegs.",
+      "source_url": "https://en.wikipedia.org/wiki/Sabar"
+    },
+    {
+      "text": "Sabar is recognized as a type of dance and the style of music played while using this drum, commonly performed at weddings and festivals where men play the drum and women dance.",
+      "source_url": "https://en.wikipedia.org/wiki/Sabar"
+    }
+  ],
+  "related_english": [
+    "drum",
+    "music",
+    "dance"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — sabar",
+      "url": "https://en.wiktionary.org/wiki/sabar#Wolof",
+      "license": "CC BY-SA 4.0",
+      "revid": 92555660
+    },
+    {
+      "title": "Wikipedia — Wolof language",
+      "url": "https://en.wikipedia.org/wiki/Wolof language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387142578
+    },
+    {
+      "title": "Wikipedia — Sabar",
+      "url": "https://en.wikipedia.org/wiki/Sabar",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385906252
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

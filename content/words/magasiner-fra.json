@@ -1,0 +1,87 @@
+{
+  "id": "magasiner-fra",
+  "word": "magasiner",
+  "transliteration": "magasiner",
+  "ipa": "/ma.ɡa.zi.ne/",
+  "part_of_speech": "verb",
+  "meaning": "to go shopping; also to shop around, comparing products and prices before buying",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "French",
+    "native_name": "français",
+    "iso639_3": "fra",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 310 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 56.13,
+      "lon": -106.35
+    }
+  ],
+  "continent": "North America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "magasin",
+      "language": "French",
+      "era": "unknown",
+      "note": "Formed from magasin plus the suffix -er."
+    },
+    {
+      "stage": 2,
+      "form": "magasiner",
+      "language": "French",
+      "era": "unknown",
+      "note": "A denominal derivation from magasin; possibly influenced by English shop."
+    }
+  ],
+  "culture": "Magasiner is a verb common and well-established in Quebec French and more generally in Canadian French. It is used intransitively to mean shopping or shopping around, transitively to mean shopping for specific items like insurance or loans, and reflexively to mean shopping for oneself. In France and much of the Francophonie outside North America, expressions such as faire les magasins, faire les boutiques, or faire du shopping are generally more common, and magasiner is usually regarded as a Canadianism.",
+  "facts": [
+    {
+      "text": "Magasiner is a Canadianism, common and well-established in Quebec French and more generally in Canadian French, whereas in France and much of the Francophonie outside North America, expressions such as faire les magasins or faire du shopping are generally more common.",
+      "source_url": "https://en.wiktionary.org/wiki/magasiner#French"
+    },
+    {
+      "text": "The verb is frequently used of comparison-shopping for products or services such as insurance, loans, or telecommunications plans.",
+      "source_url": "https://en.wiktionary.org/wiki/magasiner#French"
+    }
+  ],
+  "related_english": [
+    "to shop",
+    "to go shopping",
+    "to shop around"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — magasiner",
+      "url": "https://en.wiktionary.org/wiki/magasiner#French",
+      "license": "CC BY-SA 4.0",
+      "revid": 93706035
+    },
+    {
+      "title": "Wikipedia — French language",
+      "url": "https://en.wikipedia.org/wiki/French language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388746998
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

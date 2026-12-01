@@ -1,0 +1,103 @@
+{
+  "id": "habagat-ceb",
+  "word": "habagat",
+  "transliteration": "habagat",
+  "ipa": "/haˈbaɡat/ [haˈbaː.ɡat̪]",
+  "part_of_speech": "noun",
+  "meaning": "southwest monsoon",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Cebuano",
+    "native_name": "Bisayâ",
+    "iso639_3": "ceb",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Philippine"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 20 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 11.8,
+      "lon": 122.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*SabaRat",
+      "language": "Proto-Austronesian",
+      "era": "unknown",
+      "note": "Meaning 'east/south wind'."
+    },
+    {
+      "stage": 2,
+      "form": "*habaRat",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "Source of the Proto-Philippine form."
+    },
+    {
+      "stage": 3,
+      "form": "*habaRat",
+      "language": "Proto-Philippine",
+      "era": "unknown",
+      "note": "Inherited form."
+    },
+    {
+      "form": "habagat",
+      "language": "Cebuano",
+      "era": "unknown",
+      "note": "",
+      "stage": 4
+    }
+  ],
+  "culture": "The word habagat refers to the southwest monsoon, a significant weather pattern in the Philippines. In Cebuano, a language spoken in the southern Philippines by the Visayan people, this term describes the winds that shape the rainy season. Cebuano serves as a lingua franca in Central Visayas, most of Mindanao, and parts of Eastern Visayas, reflecting its wide usage across these regions. The language is natively known as Bisayâ and is distinct from other Visayan languages, though closely related to them. Its spread has historically been influenced by Spanish settlements and modern migration patterns.",
+  "facts": [
+    {
+      "text": "Habagat is a Cebuano noun meaning 'southwest monsoon'.",
+      "source_url": "https://en.wiktionary.org/wiki/habagat#Cebuano"
+    },
+    {
+      "text": "The word is inherited from Proto-Philippine *habaRat, which comes from Proto-Malayo-Polynesian *habaRat, ultimately from Proto-Austronesian *SabaRat meaning 'east/south wind'.",
+      "source_url": "https://en.wiktionary.org/wiki/habagat#Cebuano"
+    },
+    {
+      "text": "Cebuano is an Austronesian language spoken in the southern Philippines by the Visayan people and is the lingua franca of Central Visayas and most of Mindanao.",
+      "source_url": "https://en.wikipedia.org/wiki/Cebuano language"
+    }
+  ],
+  "related_english": [
+    "southwest monsoon"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — habagat",
+      "url": "https://en.wiktionary.org/wiki/habagat#Cebuano",
+      "license": "CC BY-SA 4.0",
+      "revid": 93489068
+    },
+    {
+      "title": "Wikipedia — Cebuano language",
+      "url": "https://en.wikipedia.org/wiki/Cebuano language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384734242
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "shule-swh",
+  "word": "shule",
+  "transliteration": "shule",
+  "ipa": "/ˈʃu.lɛ/",
+  "part_of_speech": "noun",
+  "meaning": "A school or educational institution.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.369,
+      "lon": 34.886
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": -0.023,
+      "lon": 37.904
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -18.665,
+      "lon": 35.529
+    }
+  ],
+  "continent": "Africa",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Schule",
+      "language": "German",
+      "era": "unknown",
+      "note": "Borrowed from German Schule."
+    },
+    {
+      "form": "shule",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Swahili, or Kiswahili, is a Bantu language spoken by millions across East Africa, particularly in Tanzania and Kenya. It serves as a vital lingua franca in the region and is an official language of the East African Community. The language's vocabulary reflects its coastal history, incorporating significant loanwords from Arabic, Portuguese, English, and German. The word 'shule' exemplifies this linguistic diversity, having been borrowed directly from the German word 'Schule'. Swahili's importance is recognized internationally, with the United Nations designating July 7 as Swahili Language Day to honor its role in regional unity and development.",
+  "facts": [
+    {
+      "text": "The Swahili word 'shule' is borrowed from the German word 'Schule'.",
+      "source_url": "https://en.wiktionary.org/wiki/shule#Swahili"
+    },
+    {
+      "text": "Swahili has a significant number of loanwords from Portuguese, English, and German.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "Swahili is one of the official languages of the East African Community, alongside English and French.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    }
+  ],
+  "related_english": [
+    "school"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — shule",
+      "url": "https://en.wiktionary.org/wiki/shule#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 95738225
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

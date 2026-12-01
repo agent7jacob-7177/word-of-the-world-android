@@ -1,0 +1,94 @@
+{
+  "id": "arepa-spa",
+  "word": "arepa",
+  "transliteration": "arepa",
+  "ipa": "/aˈɾepa/",
+  "part_of_speech": "noun",
+  "meaning": "a pancake made out of cornmeal and often filled with meat",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 636 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VE",
+      "name": "Venezuela",
+      "lat": 7.2,
+      "lon": -66.2
+    }
+  ],
+  "continent": "South America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "erepa",
+      "language": "Cumanagoto",
+      "era": "unknown",
+      "note": "Meaning 'corn'."
+    },
+    {
+      "form": "arepa",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The arepa is a type of flatbread made from ground maize dough, eaten in northern parts of South America since pre-Columbian times. It is notable primarily in the cuisine of Colombia and Venezuela, but also present in Bolivia, Ecuador, and Central America. The bread can be served with accompaniments such as cheese, cuajada, various types of meat, avocado, or diablito (deviled ham spread), and it can be split to make sandwiches. Sizes, maize types, and added ingredients vary based on preparation. The arepa is similar to the Mexican gordita, the Salvadoran pupusa, the Ecuadorian tortilla de maíz, and the Panamanian tortilla or changa.",
+  "facts": [
+    {
+      "text": "The Spanish word arepa is borrowed from Cumanagoto erepa, meaning 'corn'.",
+      "source_url": "https://en.wiktionary.org/wiki/arepa#Spanish"
+    },
+    {
+      "text": "An arepa is a type of flatbread made of ground maize dough that may be stuffed with a filling, eaten in northern parts of South America since pre-Columbian times.",
+      "source_url": "https://en.wikipedia.org/wiki/Arepa"
+    }
+  ],
+  "related_english": [
+    "corn bread",
+    "flatbread",
+    "pancake"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — arepa",
+      "url": "https://en.wiktionary.org/wiki/arepa#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 94546523
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388906545
+    },
+    {
+      "title": "Wikipedia — Arepa",
+      "url": "https://en.wikipedia.org/wiki/Arepa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1379270771
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

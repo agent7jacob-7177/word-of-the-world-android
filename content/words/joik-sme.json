@@ -1,0 +1,90 @@
+{
+  "id": "joik-sme",
+  "word": "juoigat",
+  "transliteration": "juoigat",
+  "ipa": "/ˈjuo̯jːkah(t)/",
+  "part_of_speech": "verb",
+  "meaning": "to yoik; to sing a joik",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Northern Sami",
+    "native_name": "davvisámegiella",
+    "iso639_3": "sme",
+    "family_path": [
+      "Uralic",
+      "Sámi",
+      "Western",
+      "Central"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "NO",
+      "name": "Norway",
+      "lat": 69.2,
+      "lon": 15.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*juojkëtēk",
+      "language": "Proto-Sami",
+      "era": "unknown",
+      "note": "Derived from the Proto-Sami form *juojkëtēk."
+    },
+    {
+      "form": "juoigat",
+      "language": "Northern Sami",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Northern Sámi is the most widely spoken of all Sámi languages, covering northern parts of Norway, Sweden, and Finland. The term is distinct from the exonym 'Lappish', which is disapproved of in favor of Sámi language names.",
+  "facts": [
+    {
+      "text": "Northern Sámi is the most widely spoken of all Sámi languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Northern Sámi"
+    },
+    {
+      "text": "The area where Northern Sámi is spoken covers the northern parts of Norway, Sweden and Finland.",
+      "source_url": "https://en.wikipedia.org/wiki/Northern Sámi"
+    },
+    {
+      "text": "The word juoigat means to yoik.",
+      "source_url": "https://en.wiktionary.org/wiki/juoigat#Northern Sami"
+    }
+  ],
+  "related_english": [
+    "yoik"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — juoigat",
+      "url": "https://en.wiktionary.org/wiki/juoigat#Northern Sami",
+      "license": "CC BY-SA 4.0",
+      "revid": 72691330
+    },
+    {
+      "title": "Wikipedia — Northern Sámi",
+      "url": "https://en.wikipedia.org/wiki/Northern Sámi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386496070
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

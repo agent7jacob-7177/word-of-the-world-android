@@ -1,0 +1,90 @@
+{
+  "id": "deltang-pes",
+  "word": "دلتنگ",
+  "transliteration": "deltang",
+  "ipa": "/dil.ˈtanɡ/",
+  "part_of_speech": "adjective",
+  "meaning": "sad, pained, homesick",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Persian",
+    "native_name": "فارسی",
+    "iso639_3": "pes",
+    "family_path": [
+      "Indo-European",
+      "Iranian",
+      "Western Iranian"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 91 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IR",
+      "name": "Iran",
+      "lat": 32.5,
+      "lon": 54.3
+    },
+    {
+      "country_iso2": "AF",
+      "name": "Afghanistan",
+      "lat": 33.9,
+      "lon": 66.1
+    },
+    {
+      "country_iso2": "TJ",
+      "name": "Tajikistan",
+      "lat": 38.6,
+      "lon": 71.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "دل (dil/del) + تنگ (tang)",
+      "language": "Persian",
+      "era": "unknown",
+      "note": "From دل (dil / del) + تنگ (tang)."
+    }
+  ],
+  "culture": "Persian is a Western Iranian language belonging to the Indo-European family, predominantly spoken in Iran, Afghanistan, and Tajikistan. It exists in three mutually intelligible standard varieties: Iranian Persian (Farsi), Afghan Persian (Dari), and Tajik Persian (Tajik). The language has a rich literary tradition, with famous works including the Shahnameh by Ferdowsi, the poetry of Rumi and Hafez, and the Rubaiyat of Omar Khayyam. Historically, Persian served as a prestigious language of bureaucracy and literature across West Asia, Central Asia, and South Asia, influencing neighboring languages such as Turkish, Armenian, and Indo-Aryan languages. Today, there are approximately 130 million Persian speakers worldwide.",
+  "facts": [
+    {
+      "text": "The definitions of the Persian word deltang are sad, pained, and homesick.",
+      "source_url": "https://en.wiktionary.org/wiki/دلتنگ#Persian"
+    },
+    {
+      "text": "The etymology of deltang is from دل (dil / del) + تنگ (tang).",
+      "source_url": "https://en.wiktionary.org/wiki/دلتنگ#Persian"
+    }
+  ],
+  "related_english": [
+    "sad",
+    "pained",
+    "homesick"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — دلتنگ",
+      "url": "https://en.wiktionary.org/wiki/دلتنگ#Persian",
+      "license": "CC BY-SA 4.0",
+      "revid": 93764250
+    },
+    {
+      "title": "Wikipedia — Persian language",
+      "url": "https://en.wikipedia.org/wiki/Persian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388701550
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

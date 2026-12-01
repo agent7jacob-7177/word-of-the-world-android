@@ -1,0 +1,92 @@
+{
+  "id": "ceilidh-gla",
+  "word": "cèilidh",
+  "transliteration": "ceilidh",
+  "ipa": "/ˈkʲʰeːli/",
+  "part_of_speech": "noun",
+  "meaning": "gossiping, visiting, visit; sojourning; pilgrimage",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Scottish Gaelic",
+    "native_name": "Gàidhlig",
+    "iso639_3": "gla",
+    "family_path": [
+      "Indo-European",
+      "Celtic",
+      "Goidelic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "GB",
+      "name": "Scotland",
+      "lat": 56.4907,
+      "lon": -4.2026
+    }
+  ],
+  "continent": "Europe",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "céilide",
+      "language": "Old Irish",
+      "era": "unknown",
+      "note": "From Old Irish céilide (“visit, visiting”), from céle (“companion”)."
+    },
+    {
+      "form": "cèilidh",
+      "language": "Scottish Gaelic",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The term cèilidh belongs to Scottish Gaelic, a Celtic language native to the Gaels of Scotland. Scottish Gaelic developed out of Old Irish alongside Irish and Manx, becoming a distinct spoken language in the 13th century. While most of modern Scotland was once Gaelic-speaking, the 2022 census recorded 69,701 speakers and 46,404 passive understanders. The language is indigenous under the European Charter for Regional or Minority Languages and became an official language of Scotland alongside Scots via the Scottish Languages Act 2025. A dialect known as Canadian Gaelic exists in Canada, particularly Nova Scotia.",
+  "facts": [
+    {
+      "text": "A cèilidh is a traditional Scottish and Irish social gathering that, in contemporary usage, usually involves dancing and playing Gaelic folk music.",
+      "source_url": "https://en.wikipedia.org/wiki/Cèilidh"
+    },
+    {
+      "text": "The word cèilidh originates from Old Irish céilide, meaning 'visit, visiting', which itself comes from céle, meaning 'companion'.",
+      "source_url": "https://en.wiktionary.org/wiki/cèilidh#Scottish Gaelic"
+    }
+  ],
+  "related_english": [
+    "ceilidh",
+    "céilí"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — cèilidh",
+      "url": "https://en.wiktionary.org/wiki/cèilidh#Scottish Gaelic",
+      "license": "CC BY-SA 4.0",
+      "revid": 93368278
+    },
+    {
+      "title": "Wikipedia — Scottish Gaelic",
+      "url": "https://en.wikipedia.org/wiki/Scottish Gaelic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387585131
+    },
+    {
+      "title": "Wikipedia — Cèilidh",
+      "url": "https://en.wikipedia.org/wiki/Cèilidh",
+      "license": "CC BY-SA 4.0",
+      "revid": 1374412804
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

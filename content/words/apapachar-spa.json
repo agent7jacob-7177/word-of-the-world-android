@@ -1,0 +1,78 @@
+{
+  "id": "apapachar-spa",
+  "word": "apapachar",
+  "transliteration": "apapachar",
+  "ipa": "/apapaˈt͡ʃaɾ/",
+  "part_of_speech": "verb",
+  "meaning": "to cuddle tenderly",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "519 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 23.6345,
+      "lon": -102.5528
+    }
+  ],
+  "continent": "North America",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "apapachar",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Reduplication of apachar from Classical Nahuatl pahpātzoā (“to bruise, mash, dint”), a reduplication of synonymous pātzoā (whence Spanish apachar)."
+    }
+  ],
+  "culture": "The verb apapachar is used in Bolivia, Chile, Colombia, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, and Panama to mean 'to cuddle'. Its etymology traces back to the Classical Nahuatl verb pahpātzoā, meaning 'to bruise, mash, or dint', which itself was a reduplication of the synonymous pātzoā.",
+  "facts": [
+    {
+      "text": "Apapachar is used in Bolivia, Chile, Colombia, El Salvador, Guatemala, Honduras, Mexico, Nicaragua, and Panama to mean 'to cuddle'.",
+      "source_url": "https://en.wiktionary.org/wiki/apapachar#Spanish"
+    },
+    {
+      "text": "The word is a reduplication of apachar, which comes from the Classical Nahuatl verb pahpātzoā, meaning 'to bruise, mash, or dint'.",
+      "source_url": "https://en.wiktionary.org/wiki/apapachar#Spanish"
+    }
+  ],
+  "related_english": [
+    "cuddle",
+    "to cuddle tenderly"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — apapachar",
+      "url": "https://en.wiktionary.org/wiki/apapachar#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 89994154
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388356391
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

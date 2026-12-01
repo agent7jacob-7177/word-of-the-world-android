@@ -1,0 +1,83 @@
+{
+  "id": "odo-aka",
+  "word": "ɔdɔ",
+  "transliteration": "odo",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "love; a term of endearment",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Akan",
+    "native_name": "Akan",
+    "iso639_3": "aka",
+    "family_path": [
+      "Niger-Congo",
+      "Kwa"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8.9 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GH",
+      "name": "Ghana",
+      "lat": 6.6,
+      "lon": -1.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ɔ- + dɔ",
+      "language": "Akan",
+      "era": "unknown",
+      "note": "Derived from the prefix ɔ- and the root dɔ."
+    }
+  ],
+  "culture": "The Akan language is widely spoken in Ghana, where approximately 44% of the population are native speakers and about 80% speak it as a first or second language. It serves as the main native language of the Akan people, with the Bono dialect also spoken across the border in Ivory Coast. Historically, Akan languages were introduced to the Caribbean and South America via the Atlantic slave trade, notably influencing the Ndyuka language in Suriname and the language of Jamaican Maroons. Cultural retention is evident in these descendant communities, such as the Akan naming practice of naming children after the day of the week they are born, and the continued popularity of Ananse spider stories in Jamaica and Suriname.",
+  "facts": [
+    {
+      "text": "The word ɔdɔ means love, loving kindness, or is used as a term of endearment in the Akan language.",
+      "source_url": "https://en.wiktionary.org/wiki/ɔdɔ#Akan"
+    },
+    {
+      "text": "The Akan word ɔdɔ is etymologically formed from ɔ- + dɔ and is compared to the Ga word hedɔɔ and the Ewe word lɔlɔ̃.",
+      "source_url": "https://en.wiktionary.org/wiki/ɔdɔ#Akan"
+    }
+  ],
+  "related_english": [
+    "love",
+    "loving kindness",
+    "endearment"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ɔdɔ",
+      "url": "https://en.wiktionary.org/wiki/ɔdɔ#Akan",
+      "license": "CC BY-SA 4.0",
+      "revid": 95831195
+    },
+    {
+      "title": "Wikipedia — Twi-Fante language",
+      "url": "https://en.wikipedia.org/wiki/Twi-Fante language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381546588
+    },
+    {
+      "title": "Wikipedia — Odo",
+      "url": "https://en.wikipedia.org/wiki/Odo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1369310458
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "tomatl-nci",
+  "word": "tomatl",
+  "transliteration": "tomatl",
+  "ipa": "/to.matɬ/",
+  "part_of_speech": "noun",
+  "meaning": "a tomatillo",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Classical Nahuatl",
+    "native_name": "Classical Nahuatl",
+    "iso639_3": "nci",
+    "family_path": [
+      "Uto-Aztecan",
+      "Nahuan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 19.4326,
+      "lon": -99.1332
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*toma-tl",
+      "language": "Proto-Nahuan",
+      "era": "unknown",
+      "note": "From Proto-Nahuan *toma-tl."
+    },
+    {
+      "form": "tomatl",
+      "language": "Classical Nahuatl",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Tomatl denotes a tomatillo within the solanaceae family. Classical Nahuatl, also known as Aztec or Nahuatl, was spoken in the Valley of Mexico and central Mexico as a lingua franca during the 16th-century Spanish conquest. Indigenous languages, including Classical Nahuatl, remained dominant until New Spain (Mexico) gained independence in 1821. Although largely displaced by Spanish in subsequent centuries, Classical Nahuatl survived through written sources transcribed by Nahua peoples and Spaniards in the Latin script.",
+  "facts": [
+    {
+      "text": "Tomatl is defined as a tomatillo, solanaceae family in Classical Nahuatl.",
+      "source_url": "https://en.wiktionary.org/wiki/tomatl#Classical Nahuatl"
+    },
+    {
+      "text": "Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
+    },
+    {
+      "text": "Indigenous languages, including Classical Nahuatl, remained dominant until New Spain became independent in 1821.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
+    },
+    {
+      "text": "Classical Nahuatl survived through written sources transcribed by Nahua peoples and Spaniards in the Latin script.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
+    }
+  ],
+  "related_english": [
+    "tomato"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tomatl",
+      "url": "https://en.wiktionary.org/wiki/tomatl#Classical Nahuatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 88899803
+    },
+    {
+      "title": "Wikipedia — Classical Nahuatl",
+      "url": "https://en.wikipedia.org/wiki/Classical Nahuatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386254858
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

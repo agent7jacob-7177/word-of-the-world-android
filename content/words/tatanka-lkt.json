@@ -1,0 +1,97 @@
+{
+  "id": "tatanka-lkt",
+  "word": "tȟatȟáŋka",
+  "transliteration": "tatanka",
+  "ipa": "/t͡xat͡xã́ka/",
+  "part_of_speech": "noun",
+  "meaning": "buffalo bull",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Lakota",
+    "native_name": "Lakȟótiyapi",
+    "iso639_3": "lkt",
+    "family_path": [
+      "Siouan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 10,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tȟa-",
+      "language": "Lakota",
+      "era": "unknown",
+      "note": "A prefix combined with the root for size."
+    },
+    {
+      "stage": 2,
+      "form": "tȟáŋka",
+      "language": "Lakota",
+      "era": "unknown",
+      "note": "Meaning 'to be large, to be an adult', forming the compound 'tȟatȟáŋka'."
+    }
+  ],
+  "culture": "The Lakota language is a Siouan language spoken by the Lakota people of the Sioux tribes, primarily in the northern plains states of North Dakota and South Dakota. It is one of the three major varieties of the Sioux language and is mutually intelligible with Western Dakota. Speakers make up one of the largest Native American language speech communities in the United States. Traditionally unwritten, efforts to develop a written form began in the late 19th and early 20th centuries through the work of Christian missionaries, linguists, and notable figures like Ella Cara Deloria and Albert White Hat Sr. Today, many communities maintain immersion programs for children and adults to preserve the language.",
+  "facts": [
+    {
+      "text": "The Lakota language is spoken by the Lakota people of the Sioux tribes and is mutually intelligible with the two dialects of the Dakota language.",
+      "source_url": "https://en.wikipedia.org/wiki/Lakota language"
+    },
+    {
+      "text": "Speakers of the Lakota language make up one of the largest Native American language speech communities in the United States, with approximately 2,000 speakers living mostly in North Dakota and South Dakota.",
+      "source_url": "https://en.wikipedia.org/wiki/Lakota language"
+    },
+    {
+      "text": "The word tȟatȟáŋka is cognate with the Dakota word thathą́ka, which also means buffalo bull.",
+      "source_url": "https://en.wiktionary.org/wiki/tȟatȟáŋka#Lakota"
+    },
+    {
+      "text": "The ring name of professional wrestler Christopher Chavis, known as Tatanka, is derived from the Lakota word for bison.",
+      "source_url": "https://en.wikipedia.org/wiki/Tatanka (wrestler)"
+    }
+  ],
+  "related_english": [
+    "buffalo",
+    "bison",
+    "bull"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tȟatȟáŋka",
+      "url": "https://en.wiktionary.org/wiki/tȟatȟáŋka#Lakota",
+      "license": "CC BY-SA 4.0",
+      "revid": 84057367
+    },
+    {
+      "title": "Wikipedia — Lakota language",
+      "url": "https://en.wikipedia.org/wiki/Lakota language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384022631
+    },
+    {
+      "title": "Wikipedia — Tatanka (wrestler)",
+      "url": "https://en.wikipedia.org/wiki/Tatanka (wrestler)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388365667
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

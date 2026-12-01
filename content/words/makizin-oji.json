@@ -1,0 +1,89 @@
+{
+  "id": "makizin-oji",
+  "word": "makizin",
+  "transliteration": "makizin",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a moccasin or shoe",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Ojibwe",
+    "native_name": "Ojibwemowin",
+    "iso639_3": "oji",
+    "family_path": [
+      "Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 61.5,
+      "lon": -98.1
+    }
+  ],
+  "continent": "North America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*maxkeseni",
+      "language": "Proto-Algonquian",
+      "era": "unknown",
+      "note": "From Proto-Algonquian *maxkeseni."
+    },
+    {
+      "form": "makizin",
+      "language": "Ojibwe",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Ojibwemowin is an indigenous language of North America belonging to the Algonquian family. It is spoken across a wide geographic area, including parts of Canada (Quebec, Ontario, Manitoba, Saskatchewan, Alberta) and the United States (Michigan, Wisconsin, Minnesota, North Dakota, Montana, Kansas, Oklahoma). The language features various dialects such as Eastern Ojibwe, Western Ojibwe, and Oji-Cree, with no single dialect considered the most prestigious. Ojibwemowin is considered relatively healthy, with active immersion schools in places like Wisconsin and Minnesota teaching children exclusively in the language.",
+  "facts": [
+    {
+      "text": "Ojibwemowin is an indigenous language of North America of the Algonquian language family, spoken in Canada and the United States.",
+      "source_url": "https://en.wikipedia.org/wiki/Ojibwe language"
+    },
+    {
+      "text": "The aggregated dialects of Ojibwemowin comprise the second most commonly spoken First Nations language in Canada and the fourth most widely spoken Native American language in the United States or Canada.",
+      "source_url": "https://en.wikipedia.org/wiki/Ojibwe language"
+    },
+    {
+      "text": "The word makizin in Ojibwe can refer to a moccasin, a shoe, or a tire.",
+      "source_url": "https://en.wiktionary.org/wiki/makizin#Ojibwe"
+    }
+  ],
+  "related_english": [
+    "moccasin",
+    "shoe",
+    "tire"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — makizin",
+      "url": "https://en.wiktionary.org/wiki/makizin#Ojibwe",
+      "license": "CC BY-SA 4.0",
+      "revid": 85826247
+    },
+    {
+      "title": "Wikipedia — Ojibwe language",
+      "url": "https://en.wikipedia.org/wiki/Ojibwe language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126422
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

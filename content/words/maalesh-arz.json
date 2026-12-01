@@ -1,0 +1,85 @@
+{
+  "id": "maalesh-arz",
+  "word": "معلش",
+  "transliteration": "maalesh",
+  "ipa": "/maʕ.liʃʃ/",
+  "part_of_speech": "interjection",
+  "meaning": "never mind, don't worry; also sorry or excuse me",
+  "literal_meaning": "[there's] nothing about it",
+  "example": null,
+  "language": {
+    "name": "Egyptian Arabic",
+    "native_name": "مصري",
+    "iso639_3": "arz",
+    "family_path": [
+      "Afro-Asiatic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "111 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "EG",
+      "name": "Egypt",
+      "lat": 26.8,
+      "lon": 30.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ماـ (ma-) + عليه (ʕalēh) + ـش (-š)",
+      "language": "Egyptian Arabic",
+      "era": "unknown",
+      "note": "Univerbation of the negative prefix ma-, the phrase ʕalēh meaning 'on it, about it', and the negative suffix -š, literally meaning '[there's] nothing about it'."
+    }
+  ],
+  "culture": "Egyptian Arabic, locally known as Masri, is the most widely spoken vernacular Arabic variety in Egypt and is understood across most Arabic-speaking countries due to the region's broad influence through cinema and music. While literary Arabic is used in formal media and news, the Egyptian vernacular is commonly written in the Arabic alphabet for local consumption, appearing in novels, plays, comics, and advertising. The language's vocabulary has been influenced by Coptic, Turkish, and European languages such as French, Italian, Greek, and English.",
+  "facts": [
+    {
+      "text": "Egyptian Arabic is the most widely spoken vernacular Arabic variety in Egypt, with an estimated 111 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Egyptian Arabic"
+    },
+    {
+      "text": "Egyptian Arabic is understood across most of the Arabic-speaking countries due to broad Egyptian influence in the region, including through Egyptian cinema and music.",
+      "source_url": "https://en.wikipedia.org/wiki/Egyptian Arabic"
+    },
+    {
+      "text": "The Egyptian vernacular is almost universally written in the Arabic alphabet for local consumption, appearing in novels, plays, comics, and advertising.",
+      "source_url": "https://en.wikipedia.org/wiki/Egyptian Arabic"
+    },
+    {
+      "text": "The word maalesh is a univerbation of the negative prefix ma-, the phrase ʕalēh, and the negative suffix -š, literally meaning '[there's] nothing about it'.",
+      "source_url": "https://en.wiktionary.org/wiki/معلش#Egyptian Arabic"
+    }
+  ],
+  "related_english": [
+    "it's okay",
+    "no problem",
+    "never mind",
+    "sorry"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — معلش",
+      "url": "https://en.wiktionary.org/wiki/معلش#Egyptian Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 95118064
+    },
+    {
+      "title": "Wikipedia — Egyptian Arabic",
+      "url": "https://en.wikipedia.org/wiki/Egyptian Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387727458
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

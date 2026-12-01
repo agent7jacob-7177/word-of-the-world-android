@@ -1,0 +1,104 @@
+{
+  "id": "rangoli-mar",
+  "word": "रांगोळी",
+  "transliteration": "rangoli",
+  "ipa": "/ɾaŋ.ɡo.ɭ̆i/",
+  "part_of_speech": "noun",
+  "meaning": "rangoli, painted decoration on the floor",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Marathi",
+    "native_name": "मराठी",
+    "iso639_3": "mar",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "83 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "रङ्गावलि (raṅgāvali)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Source of the Old Marathi form."
+    },
+    {
+      "stage": 2,
+      "form": "rāṃgavaḷī",
+      "language": "Old Marathi",
+      "era": "unknown",
+      "note": "Inherited form from which the modern word is derived."
+    },
+    {
+      "form": "रांगोळी",
+      "language": "Marathi",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "Rangoli is a traditional art form originating from the Indian subcontinent, where patterns are created on floors or tabletops using materials like powdered limestone, rice flour, and colored sand. In Hindu households, rangolis are an everyday practice, typically made outside the main entrance threshold in the early morning after cleaning. They are especially prominent during festivals such as Diwali, Onam, and Pongal. The designs represent happiness, positivity, and liveliness, and are intended to welcome Lakshmi, the goddess of wealth and good luck. Traditionally, the materials used served practical purposes: limestone and cereal powders were believed to prevent or feed insects, while the clean entrance was thought to ward off bad luck. Designs vary by region, reflecting local folklore and traditions, and are often passed down through generations.",
+  "facts": [
+    {
+      "text": "Rangoli designs are usually made during Diwali or Tihar, Onam, Pongal, Ugadi and other Hindu festivals in the Indian subcontinent.",
+      "source_url": "https://en.wikipedia.org/wiki/Rangoli"
+    },
+    {
+      "text": "The word रांगोळी comes from Old Marathi rāṃgavaḷī, which is derived from the Sanskrit word raṅgāvali.",
+      "source_url": "https://en.wiktionary.org/wiki/रांगोळी#Marathi"
+    },
+    {
+      "text": "Rangolis are intended to welcome Lakshmi, the goddess of wealth and good luck, and a household without a clean entrance and rangoli is believed to be an abode of bad luck.",
+      "source_url": "https://en.wikipedia.org/wiki/Rangoli"
+    }
+  ],
+  "related_english": [
+    "rangoli",
+    "kolam",
+    "alpana"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — रांगोळी",
+      "url": "https://en.wiktionary.org/wiki/रांगोळी#Marathi",
+      "license": "CC BY-SA 4.0",
+      "revid": 92244023
+    },
+    {
+      "title": "Wikipedia — Marathi language",
+      "url": "https://en.wikipedia.org/wiki/Marathi language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388506645
+    },
+    {
+      "title": "Wikipedia — Rangoli",
+      "url": "https://en.wikipedia.org/wiki/Rangoli",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384462905
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

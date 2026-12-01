@@ -1,0 +1,82 @@
+{
+  "id": "namjai-tha",
+  "word": "น้ำใจ",
+  "transliteration": "namjai",
+  "ipa": "/naːm˦˥.t͡ɕaj˧/",
+  "part_of_speech": "noun",
+  "meaning": "Spontaneous goodwill, sincerity, or benevolence",
+  "literal_meaning": "water heart",
+  "example": null,
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso639_3": "tha",
+    "family_path": [
+      "Kra–Dai",
+      "Tai"
+    ],
+    "script": "Thai",
+    "speakers_approx": "about 27 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TH",
+      "name": "Thailand",
+      "lat": 15.87,
+      "lon": 100.99
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "น้ำ (náam) + ใจ (jai)",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "A compound of น้ำ (meaning content, essence, quality, or element) and ใจ (meaning heart or mind)."
+    }
+  ],
+  "culture": "The word namjai combines the concept of water with the heart, reflecting a cultural view of goodwill as something fluid and essential. In Thai society, it denotes a spontaneous capacity for sympathy, benevolence, and sincerity. It is used to describe a person's true disposition or genuine intention, emphasizing the importance of having a good heart. The term is central to social interactions, where showing namjai is valued as a key moral virtue. It captures the idea of inner quality and attitude, much like water holds the essence of a substance.",
+  "facts": [
+    {
+      "text": "The Thai word น้ำใจ (namjai) is a compound of น้ำ (náam), meaning content or essence, and ใจ (jai), meaning heart or mind.",
+      "source_url": "https://en.wiktionary.org/wiki/น้ำใจ#Thai"
+    },
+    {
+      "text": "Thai is the sole official language of Thailand and is spoken by over 70 million people as of 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "The concept of namjai refers to spontaneous goodwill, sincerity, and a capacity for sympathy.",
+      "source_url": "https://en.wiktionary.org/wiki/น้ำใจ#Thai"
+    }
+  ],
+  "related_english": [
+    "goodwill",
+    "benevolence",
+    "sincerity",
+    "sympathy"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — น้ำใจ",
+      "url": "https://en.wiktionary.org/wiki/น้ำใจ#Thai",
+      "license": "CC BY-SA 4.0",
+      "revid": 76815219
+    },
+    {
+      "title": "Wikipedia — Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386888127
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

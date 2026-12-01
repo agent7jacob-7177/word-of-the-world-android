@@ -1,0 +1,96 @@
+{
+  "id": "fernweh-deu",
+  "word": "Fernweh",
+  "transliteration": "fernweh",
+  "ipa": "/ˈfɛʁnveː/",
+  "part_of_speech": "noun",
+  "meaning": "wanderlust (desire to travel, a longing for far-off places)",
+  "literal_meaning": "far pain",
+  "example": null,
+  "language": {
+    "name": "German",
+    "native_name": "Deutsch",
+    "iso639_3": "deu",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 95 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DE",
+      "name": "Germany",
+      "lat": 51.1657,
+      "lon": 10.4515
+    },
+    {
+      "country_iso2": "AT",
+      "name": "Austria",
+      "lat": 47.5161,
+      "lon": 14.5501
+    },
+    {
+      "country_iso2": "CH",
+      "name": "Switzerland",
+      "lat": 46.8182,
+      "lon": 8.2275
+    },
+    {
+      "country_iso2": "LI",
+      "name": "Liechtenstein",
+      "lat": 47.1414,
+      "lon": 9.5209
+    }
+  ],
+  "continent": "Europe",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "fern + Weh",
+      "language": "German",
+      "era": "unknown",
+      "note": "A compound of fern ('far') and Weh ('pain'), literally 'far pain' or 'far sickness', contrasted with Heimweh ('homesickness')."
+    }
+  ],
+  "culture": "Fernweh is a German noun that captures the specific longing for distant places, often described as wanderlust. It stands in direct contrast to Heimweh, which denotes homesickness or a longing for home. This linguistic distinction highlights a cultural appreciation for the desire to travel and explore far-off locations as a distinct emotional state from missing one's home. The word is part of the broader German tradition of compound nouns that describe complex feelings or concepts with precision. German is a West Germanic language spoken mainly in Western and Central Europe, serving as the official language in Germany, Austria, Switzerland, and Liechtenstein, with notable communities in other European countries and overseas.",
+  "facts": [
+    {
+      "text": "Fernweh literally translates to 'far pain' or 'far sickness' and is defined as wanderlust or a longing for far-off places.",
+      "source_url": "https://en.wiktionary.org/wiki/Fernweh#German"
+    },
+    {
+      "text": "The word is formed from fern ('far') and Weh ('pain'), and is contrasted with Heimweh ('homesickness').",
+      "source_url": "https://en.wiktionary.org/wiki/Fernweh#German"
+    }
+  ],
+  "related_english": [
+    "wanderlust",
+    "homesickness",
+    "longing for distant places"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Fernweh",
+      "url": "https://en.wiktionary.org/wiki/Fernweh#German",
+      "license": "CC BY-SA 4.0",
+      "revid": 93646901
+    },
+    {
+      "title": "Wikipedia — German language",
+      "url": "https://en.wikipedia.org/wiki/German language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388632188
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "sabaidi-lao",
+  "word": "ສະບາຍດີ",
+  "transliteration": "sabaidi",
+  "ipa": "[sa(ʔ˧˥).baːj˩(˧).diː˩(˧)]",
+  "part_of_speech": "interjection",
+  "meaning": "to be well, to be fine; hello",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Lao",
+    "native_name": "ພາສາລາວ",
+    "iso639_3": "lao",
+    "family_path": [
+      "Kra-Dai",
+      "Tai",
+      "Southwestern Tai"
+    ],
+    "script": "Lao",
+    "speakers_approx": "about 3.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "LA",
+      "name": "Laos",
+      "lat": 18.4,
+      "lon": 103.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ສະບາຍ (sa bāi) + ດີ (dī)",
+      "language": "Lao",
+      "era": "unknown",
+      "note": "Compound of ສະບາຍ (sa bāi) and ດີ (dī). Compare Thai สบายดี."
+    }
+  ],
+  "culture": "Lao is the official language of Laos and serves as a lingua franca among its ethnically and linguistically diverse population. It is spoken in the Isan region of northeastern Thailand, where it is usually called the Isan language. The Vientiane dialect serves as the de facto standard for the language. Lao is a tonal and analytic language with high mutual intelligibility with Thai and Isan, enabling direct communication between speakers despite differences in their respective writing systems. The language is written in the Lao script, an abugida that evolved from early Tai scripts. Additionally, Lao is spoken by diaspora communities, primarily in the United States, France, and Australia.",
+  "facts": [
+    {
+      "text": "The word ສະບາຍດີ means 'to be well, to be fine' and 'hello' in Lao.",
+      "source_url": "https://en.wiktionary.org/wiki/ສະບາຍດີ#Lao"
+    },
+    {
+      "text": "The etymology is ສະບາຍ (sa bāi) + ດີ (dī), comparable to Thai สบายดี.",
+      "source_url": "https://en.wiktionary.org/wiki/ສະບາຍດີ#Lao"
+    }
+  ],
+  "related_english": [
+    "hello",
+    "how are you",
+    "well-being"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ສະບາຍດີ",
+      "url": "https://en.wiktionary.org/wiki/ສະບາຍດີ#Lao",
+      "license": "CC BY-SA 4.0",
+      "revid": 91699093
+    },
+    {
+      "title": "Wikipedia — Lao language",
+      "url": "https://en.wikipedia.org/wiki/Lao language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383242262
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

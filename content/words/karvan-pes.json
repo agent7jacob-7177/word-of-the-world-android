@@ -1,0 +1,98 @@
+{
+  "id": "karvan-pes",
+  "word": "کاروان",
+  "transliteration": "karvan",
+  "ipa": "/kaːr.ˈwaːn/",
+  "part_of_speech": "noun",
+  "meaning": "caravan; convoy",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Persian",
+    "native_name": "فارسی",
+    "iso639_3": "pes",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian",
+      "Western Iranian"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 91 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IR",
+      "name": "Iran",
+      "lat": 32.4279,
+      "lon": 53.688
+    },
+    {
+      "country_iso2": "AF",
+      "name": "Afghanistan",
+      "lat": 33.9391,
+      "lon": 67.71
+    },
+    {
+      "country_iso2": "TJ",
+      "name": "Tajikistan",
+      "lat": 38.861,
+      "lon": 71.276
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kārawān",
+      "language": "Middle Persian",
+      "era": "unknown",
+      "note": "From Middle Persian kʾlwʾn' (kārawān), meaning “caravan; military column”."
+    },
+    {
+      "form": "کاروان",
+      "language": "Persian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The Persian word کاروان (karvan) is the etymological source of the English word 'caravan'. Persian is a Western Iranian language spoken in Iran, Afghanistan, and Tajikistan. Throughout history, it was considered prestigious by empires in West Asia, Central Asia, and South Asia. It served as an official language of bureaucracy for non-native speakers, including the Ottomans, Delhi Sultanates, Mughals, and Pashtuns. Persian influenced neighboring languages and was the first to break Arabic's monopoly on writing in the Muslim world. Famous medieval literature, such as Ferdowsi's Shahnameh and works by Rumi, was written in Persian.",
+  "facts": [
+    {
+      "text": "The Persian word کاروان (karvan) is the source of the English word 'caravan'.",
+      "source_url": "https://en.wiktionary.org/wiki/کاروان#Persian"
+    },
+    {
+      "text": "The word is defined in Persian as meaning 'caravan' or 'convoy'.",
+      "source_url": "https://en.wiktionary.org/wiki/کاروان#Persian"
+    }
+  ],
+  "related_english": [
+    "caravan"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — کاروان",
+      "url": "https://en.wiktionary.org/wiki/کاروان#Persian",
+      "license": "CC BY-SA 4.0",
+      "revid": 93594245
+    },
+    {
+      "title": "Wikipedia — Persian language",
+      "url": "https://en.wikipedia.org/wiki/Persian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388701550
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

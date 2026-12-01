@@ -1,0 +1,82 @@
+{
+  "id": "mistatim-crk",
+  "word": "mistatim",
+  "transliteration": "mistatim",
+  "ipa": "[ˈmɪs̠.tʌtˌtɪm]",
+  "part_of_speech": "noun",
+  "meaning": "a horse, literally a \"big dog\"",
+  "literal_meaning": "big dog",
+  "example": null,
+  "language": {
+    "name": "Plains Cree",
+    "native_name": "ᓀᐦᐃᔭᐍᐏᐣ",
+    "iso639_3": "crk",
+    "family_path": [
+      "Algonquian",
+      "Cree"
+    ],
+    "script": "Latin, Canadian Aboriginal Syllabics",
+    "speakers_approx": "about 34,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 52.0,
+      "lon": -106.0
+    }
+  ],
+  "continent": "North America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "misti- + atim",
+      "language": "Plains Cree",
+      "era": "unknown",
+      "note": "A compound of misti- meaning 'big' and atim meaning 'dog', used to name the horse after the dog upon its reintroduction by Europeans."
+    }
+  ],
+  "culture": "The word mistatim illustrates how Plains Cree speakers conceptualized the horse, a species introduced by Europeans, by comparing it to the familiar dog. This naming pattern, translating to 'big dog', is a common feature among various Native American languages, such as South Slavey and Navajo, reflecting a cultural strategy of integrating new animals into existing linguistic frameworks. Plains Cree itself is the most widely used dialect of the Cree language, spoken by approximately 34,000 people primarily in Saskatchewan and Alberta. The language is part of the Algonquian family and holds significant cultural value for the Cree community, with speaker numbers increasing alongside population growth in the region.",
+  "facts": [
+    {
+      "text": "Mistatim literally translates to 'big dog' in reference to horses, following a common pattern among Native Americans to name the horse after the dog.",
+      "source_url": "https://en.wikipedia.org/wiki/Mistatim"
+    },
+    {
+      "text": "The word shares its possessive forms with atim, which means 'dog' in Plains Cree.",
+      "source_url": "https://en.wiktionary.org/wiki/mistatim#Plains Cree"
+    }
+  ],
+  "related_english": [
+    "horse",
+    "big dog"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mistatim",
+      "url": "https://en.wiktionary.org/wiki/mistatim#Plains Cree",
+      "license": "CC BY-SA 4.0",
+      "revid": 93944886
+    },
+    {
+      "title": "Wikipedia — Plains Cree language",
+      "url": "https://en.wikipedia.org/wiki/Plains Cree language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384538204
+    },
+    {
+      "title": "Wikipedia — Mistatim",
+      "url": "https://en.wikipedia.org/wiki/Mistatim",
+      "license": "CC BY-SA 4.0",
+      "revid": 1378578751
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

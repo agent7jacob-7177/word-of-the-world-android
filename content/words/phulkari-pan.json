@@ -1,0 +1,93 @@
+{
+  "id": "phulkari-pan",
+  "word": "ਫੁਲਕਾਰੀ",
+  "transliteration": "phulkari",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "traditional Punjabi embroidery, or a shawl embroidered in this style",
+  "literal_meaning": "flower work",
+  "example": null,
+  "language": {
+    "name": "Punjabi",
+    "native_name": "ਪੰਜਾਬੀ",
+    "iso639_3": "pan",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan",
+      "Northwestern"
+    ],
+    "script": "Gurmukhi",
+    "speakers_approx": "over 156 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 30.9,
+      "lon": 75.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ਫੁੱਲ (phull, “flower”) + -ਕਾਰ (-kār, “work”) + -ਈ (-ī)",
+      "language": "Punjabi",
+      "era": "unknown",
+      "note": "Derived from ਫੁੱਲ (phull, “flower”) + -ਕਾਰ (-kār, “work”) + -ਈ (-ī)."
+    }
+  ],
+  "culture": "Phulkari is the folk embroidery of the Punjab region and Sindh in South Asia, traditionally created by women. It involves using darn stitch on coarse cotton cloth with coloured silken thread. The term covers items like chope, tilpatr, neelak, and bagh. While 'phulkari' refers to a shawl sparingly embroidered with flowers, 'bagh' describes an intricately embroidered pattern covering the entire garment. Historically, women would ceremonially begin embroidering by cleaning courtyards and inviting family, often singing folk songs expressing emotional attachment to the work of their mothers or grandmothers. The arts of phulkari and bagh are in decline in the 21st century, and fewer women know how to create them.",
+  "facts": [
+    {
+      "text": "Phulkari is the folk embroidery of the Punjab region and Sindh in South Asia, traditionally created by women.",
+      "source_url": "https://en.wikipedia.org/wiki/Phulkari"
+    },
+    {
+      "text": "The main characteristics of phulkari embroidery are the use of darn stitch on the wrong side of coarse cotton cloth with coloured silken thread.",
+      "source_url": "https://en.wikipedia.org/wiki/Phulkari"
+    },
+    {
+      "text": "In the Gurmukhi script, used in India, the word is written as ਫੁਲਕਾਰੀ.",
+      "source_url": "https://en.wikipedia.org/wiki/Phulkari"
+    },
+    {
+      "text": "The arts of phulkari and bagh are in decline in the 21st century, and fewer women know how to create them.",
+      "source_url": "https://en.wikipedia.org/wiki/Phulkari"
+    }
+  ],
+  "related_english": [
+    "embroidery",
+    "shawl",
+    "flower work"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ਫੁਲਕਾਰੀ",
+      "url": "https://en.wiktionary.org/wiki/ਫੁਲਕਾਰੀ#Punjabi",
+      "license": "CC BY-SA 4.0",
+      "revid": 87763123
+    },
+    {
+      "title": "Wikipedia — Punjabi language",
+      "url": "https://en.wikipedia.org/wiki/Punjabi language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388554634
+    },
+    {
+      "title": "Wikipedia — Phulkari",
+      "url": "https://en.wikipedia.org/wiki/Phulkari",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388150472
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

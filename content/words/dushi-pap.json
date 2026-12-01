@@ -1,0 +1,82 @@
+{
+  "id": "dushi-pap",
+  "word": "dushi",
+  "transliteration": "dushi",
+  "ipa": null,
+  "part_of_speech": "adjective",
+  "meaning": "sweet and delicious; also dear, darling or sweetheart",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Papiamento",
+    "native_name": "Papiamento",
+    "iso639_3": "pap",
+    "family_path": [
+      "Creole",
+      "Portuguese-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 350,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "CW",
+      "name": "Curaçao",
+      "lat": 12.17,
+      "lon": -68.99
+    }
+  ],
+  "continent": "North America",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "dushi",
+      "language": "Papiamentu",
+      "era": "unknown",
+      "note": "Derived from Portuguese doce, Spanish dulce, and Kabuverdianu dosi."
+    }
+  ],
+  "culture": "Papiamento, also known as Papiamentu, is a Portuguese-based creole language spoken in the Dutch Caribbean. It is the most widely spoken language on Aruba, Bonaire, and Curaçao. The language is largely based on 15th and 16th-century Portuguese and has been significantly influenced by Dutch and Spanish. While lexical similarities make some origins difficult to pinpoint, linguists believe it emerged from Portuguese-based creole languages of the West African coasts, sharing similarities with Cape Verdean and Guinea-Bissau Creoles.",
+  "facts": [
+    {
+      "text": "Papiamento is a Portuguese-based creole language spoken in the Dutch Caribbean, specifically on Aruba, Bonaire, and Curaçao.",
+      "source_url": "https://en.wikipedia.org/wiki/Papiamento"
+    },
+    {
+      "text": "The word dushi in Papiamentu means sweet, delicious, tasty, and also dear, regarded with affection or love, as well as sweetheart or darling.",
+      "source_url": "https://en.wiktionary.org/wiki/dushi#Papiamentu"
+    },
+    {
+      "text": "Papiamento emerged from Portuguese-based creole languages of the West African coasts and has been influenced considerably by Dutch and Spanish.",
+      "source_url": "https://en.wikipedia.org/wiki/Papiamento"
+    }
+  ],
+  "related_english": [
+    "sweet",
+    "delicious",
+    "darling",
+    "tasty"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — dushi",
+      "url": "https://en.wiktionary.org/wiki/dushi#Papiamentu",
+      "license": "CC BY-SA 4.0",
+      "revid": 93023626
+    },
+    {
+      "title": "Wikipedia — Papiamento",
+      "url": "https://en.wikipedia.org/wiki/Papiamento",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384092939
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

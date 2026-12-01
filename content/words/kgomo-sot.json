@@ -1,0 +1,88 @@
+{
+  "id": "kgomo-sot",
+  "word": "kgomo",
+  "transliteration": "kgomo",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A domesticated bovine animal, specifically a cow",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sotho",
+    "native_name": "Sesotho",
+    "iso639_3": "sot",
+    "family_path": [
+      "Niger-Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.6 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "LS",
+      "name": "Lesotho",
+      "lat": 29.37,
+      "lon": 28.23
+    },
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -30.56,
+      "lon": 22.94
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kgomo",
+      "language": "Sotho",
+      "era": "unknown",
+      "note": "From a Khoe language; compare Zulu inkomo."
+    }
+  ],
+  "culture": "The word kgomo belongs to Sotho, also known as Sesotho or Southern Sotho, a Southern Bantu language. It is spoken in Lesotho as its national language and in South Africa, where it holds official status. Like other Bantu languages, Sotho is agglutinative, employing numerous affixes along with derivational and inflexional rules to construct complete words. The term kgomo is etymologically linked to a Khoe language, with a comparison drawn to the Zulu word inkomo.",
+  "facts": [
+    {
+      "text": "The Sotho word kgomo is defined as a cow.",
+      "source_url": "https://en.wiktionary.org/wiki/kgomo#Sotho"
+    },
+    {
+      "text": "The etymology of kgomo is from a Khoe language, and the source compares it to the Zulu word inkomo.",
+      "source_url": "https://en.wiktionary.org/wiki/kgomo#Sotho"
+    }
+  ],
+  "related_english": [
+    "cow",
+    "bovine"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kgomo",
+      "url": "https://en.wiktionary.org/wiki/kgomo#Sotho",
+      "license": "CC BY-SA 4.0",
+      "revid": 81836527
+    },
+    {
+      "title": "Wikipedia — Sotho language",
+      "url": "https://en.wikipedia.org/wiki/Sotho language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386916128
+    },
+    {
+      "title": "Wikipedia — Murder of Masego Kgomo",
+      "url": "https://en.wikipedia.org/wiki/Murder of Masego Kgomo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1377681992
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

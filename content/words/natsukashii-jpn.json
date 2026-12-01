@@ -1,0 +1,96 @@
+{
+  "id": "natsukashii-jpn",
+  "word": "懐かしい",
+  "transliteration": "natsukashii",
+  "ipa": "[na̠t͡sɨ̥ka̠ɕiː]",
+  "part_of_speech": "adjective",
+  "meaning": "nostalgic; bringing back good memories of something missed or longed for",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "馴れ付く",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "The original form meaning 'to get used to and keep close; to become fond of'."
+    },
+    {
+      "stage": 2,
+      "form": "懐く",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "An abbreviation of 馴れ付く, originally describing wanting to keep something close or express fondness."
+    },
+    {
+      "stage": 3,
+      "form": "懐かしい",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "The modern adjective, first attested in the Man'yōshū poetry anthology completed in 759 CE."
+    }
+  ],
+  "culture": "The word natsukashii captures a complex emotional state that blends nostalgia with a sense of warmth and fondness. While often translated as 'nostalgic' in English, its etymological roots in the verb natsuku ('to get used to and keep close') suggest an original meaning of wanting to maintain closeness to something beloved. Over time, the term evolved to describe reminiscences of the past, leading to its current usage for feelings of longing for good memories. The concept is deeply embedded in Japanese literary tradition, with early attestations found in the Man'yōshū, one of the oldest existing collections of poetry in Japan, highlighting the long-standing cultural value placed on reflecting upon past experiences with affection.",
+  "facts": [
+    {
+      "text": "The adjective natsukashii was first attested in the Man'yōshū poetry anthology, which was completed in 759 CE.",
+      "source_url": "https://en.wiktionary.org/wiki/懐かしい#Japanese"
+    },
+    {
+      "text": "The word is derived from the verb natsuku, which means 'to get used to and keep close; to become fond of', itself an abbreviation of naretsuku.",
+      "source_url": "https://en.wiktionary.org/wiki/懐かしい#Japanese"
+    }
+  ],
+  "related_english": [
+    "nostalgic",
+    "reminiscent",
+    "longed for"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 懐かしい",
+      "url": "https://en.wiktionary.org/wiki/懐かしい#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92254272
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388917192
+    },
+    {
+      "title": "Wikipedia — Natsukashii",
+      "url": "https://en.wikipedia.org/wiki/Natsukashii",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

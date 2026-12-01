@@ -1,0 +1,92 @@
+{
+  "id": "qahwa-arb",
+  "word": "قهوة",
+  "transliteration": "qahwa",
+  "ipa": "/qah.wa/",
+  "part_of_speech": "noun",
+  "meaning": "coffee (the drink)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Arabic",
+    "native_name": "العربية",
+    "iso639_3": "arb",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Central Semitic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "380 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SA",
+      "name": "Saudi Arabia",
+      "lat": 24.1,
+      "lon": 44.5
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "قهوة",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Derived by medieval philologists from the root ق ه ي (q h y), relating to satiety, originally meaning wine or a psychotropic brew, with the 'coffee' sense of disputed origin."
+    }
+  ],
+  "culture": "Arabic coffee, known as qahwa, is a family of brewed coffee made from Coffea arabica beans that originated in Greater Yemen, specifically the port city of Mokha. It traveled to Mecca, Egypt, the Levant, and eventually to Turkey and Europe. The beverage is typically bitter, served without sugar, and brewed in a dallah or cezve, then poured into small patterned cups called finjān. Cardamom is a common spice added during preparation. Culturally, Arabic coffee is central to hospitality, served during family gatherings and when receiving guests, reflecting local customs. Its significance is recognized globally as an Intangible Cultural Heritage of Arab states by UNESCO, and Yemen celebrates a national 'Yemeni Coffee Day' on March 3 to encourage cultivation.",
+  "facts": [
+    {
+      "text": "Arabic coffee is an Intangible Cultural Heritage of Arab states, confirmed by UNESCO.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic coffee"
+    },
+    {
+      "text": "The word qahwa originally referred to mulled wine or any psychotropic brew before its meaning shifted to coffee.",
+      "source_url": "https://en.wiktionary.org/wiki/قهوة#Arabic"
+    },
+    {
+      "text": "Arabic coffee originated in Greater Yemen, beginning in the port city of Mokha, and later traveled to Mecca, Egypt, the Levant, Turkey, and Europe.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic coffee"
+    },
+    {
+      "text": "Arabic is a Central Semitic language of the Afroasiatic language family, spoken by as many as 380 million speakers in the Arab world.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    }
+  ],
+  "related_english": [
+    "coffee",
+    "café",
+    "brew"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — قهوة",
+      "url": "https://en.wiktionary.org/wiki/قهوة#Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 95375614
+    },
+    {
+      "title": "Wikipedia — Arabic",
+      "url": "https://en.wikipedia.org/wiki/Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388049590
+    },
+    {
+      "title": "Wikipedia — Arabic coffee",
+      "url": "https://en.wikipedia.org/wiki/Arabic coffee",
+      "license": "CC BY-SA 4.0",
+      "revid": 1375289103
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

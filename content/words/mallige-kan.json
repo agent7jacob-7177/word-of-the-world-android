@@ -1,0 +1,78 @@
+{
+  "id": "mallige-kan",
+  "word": "ಮಲ್ಲಿಗೆ",
+  "transliteration": "mallige",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "The common name for a fragrant flowering plant of the genus Jasminum.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kannada",
+    "native_name": "ಕನ್ನಡ",
+    "iso639_3": "kan",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Kannada",
+    "speakers_approx": "44 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 12.9716,
+      "lon": 77.5946
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ಮಲ್ಲಿಗೆ",
+      "language": "Kannada",
+      "era": "unknown",
+      "note": "Borrowed from Sanskrit mallikā."
+    }
+  ],
+  "culture": "Kannada is a Dravidian language spoken predominantly in the state of Karnataka in southwestern India, with 44 million native speakers. It serves as the official and administrative language of Karnataka and is recognized as one of the Classical languages of India. The language boasts an unbroken literary history of around 1500 years, with early literature composed by Jaina court poets. Kannada was the court language for numerous dynasties, including the Kadamba, Chalukya, and Vijayanagara empires. The word mallige is derived from Sanskrit, highlighting historical linguistic connections between Kannada and Sanskrit.",
+  "facts": [
+    {
+      "text": "Kannada is a Dravidian language spoken predominantly in the state of Karnataka in southwestern India.",
+      "source_url": "https://en.wikipedia.org/wiki/Kannada"
+    },
+    {
+      "text": "Kannada has an unbroken literary history of around 1500 years.",
+      "source_url": "https://en.wikipedia.org/wiki/Kannada"
+    },
+    {
+      "text": "The Kannada word mallige is borrowed from Sanskrit mallikā.",
+      "source_url": "https://en.wiktionary.org/wiki/ಮಲ್ಲಿಗೆ#Kannada"
+    }
+  ],
+  "related_english": [
+    "jasmine"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ಮಲ್ಲಿಗೆ",
+      "url": "https://en.wiktionary.org/wiki/ಮಲ್ಲಿಗೆ#Kannada",
+      "license": "CC BY-SA 4.0",
+      "revid": 84044100
+    },
+    {
+      "title": "Wikipedia — Kannada",
+      "url": "https://en.wikipedia.org/wiki/Kannada",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388779279
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

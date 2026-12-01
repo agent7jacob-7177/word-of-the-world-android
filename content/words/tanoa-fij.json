@@ -1,0 +1,85 @@
+{
+  "id": "tanoa-fij",
+  "word": "tanoa",
+  "transliteration": "tanoa",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a large wooden bowl for serving kava",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Fijian",
+    "native_name": "Na vosa vaka-Viti",
+    "iso639_3": "fij",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "350,000–450,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "FJ",
+      "name": "Fiji",
+      "lat": -18.77,
+      "lon": 178.07
+    }
+  ],
+  "continent": "Oceania",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tanoa",
+      "language": "Fijian",
+      "era": "unknown",
+      "note": "Borrowed from Samoan tanoa. The wooden kava bowl was introduced to Fiji via Tonga in the latter half of the 1700s."
+    }
+  ],
+  "culture": "The tanoa is a traditional wooden mixing bowl used in Fijian culture, specifically for serving yaqona (kava). Traditional tanoa are crafted from vesi timber and feature distinct regional variations in their leg counts: typically four legs on Viti Levu and eight or twelve legs in the Lau group. Ceremonial tanoa often include a frontal piece adorned with cowrie shells and a sinnet cord (wa tabu) pointing toward the chief, signifying status and protocol. Most tanoa are manufactured on Kabara Island, which serves as the center of wood-carving in Fiji.",
+  "facts": [
+    {
+      "text": "Traditional tanoa are made of vesi timber, typically with four legs on Viti Levu and eight or twelve legs in Lau.",
+      "source_url": "https://en.wiktionary.org/wiki/tanoa#Fijian"
+    },
+    {
+      "text": "Ceremonial tanoa have a frontal piece with cowrie shells and a sinnet cord (wa tabu) pointing toward the chief.",
+      "source_url": "https://en.wiktionary.org/wiki/tanoa#Fijian"
+    },
+    {
+      "text": "Most tanoa are manufactured on Kabara Island, the center of wood-carving in Fiji.",
+      "source_url": "https://en.wiktionary.org/wiki/tanoa#Fijian"
+    },
+    {
+      "text": "Fijian (Na vosa vaka-Viti) is an Austronesian language of the Malayo-Polynesian family spoken by some 350,000–450,000 ethnic Fijians as a native language.",
+      "source_url": "https://en.wikipedia.org/wiki/Fijian language"
+    }
+  ],
+  "related_english": [
+    "kava bowl",
+    "wooden bowl",
+    "basin"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tanoa",
+      "url": "https://en.wiktionary.org/wiki/tanoa#Fijian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92289129
+    },
+    {
+      "title": "Wikipedia — Fijian language",
+      "url": "https://en.wikipedia.org/wiki/Fijian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385323322
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "ibeji-yor",
+  "word": "ìbejì",
+  "transliteration": "ibeji",
+  "ipa": "/ì.bē.d͡ʒì/",
+  "part_of_speech": "noun",
+  "meaning": "twins, from words meaning \"to give birth to\" and \"two\"",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Yoruba",
+    "native_name": "Èdè Yorùbá",
+    "iso639_3": "yor",
+    "family_path": [
+      "Atlantic–Congo"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BJ",
+      "name": "Benin",
+      "lat": 9.3,
+      "lon": 2.3
+    }
+  ],
+  "continent": "Africa",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ì- + bí + èjì",
+      "language": "Yoruba",
+      "era": "unknown",
+      "note": "A compound of the nominalizing prefix ì-, the verb bí meaning 'to give birth to', and èjì meaning 'two'."
+    }
+  ],
+  "culture": "In Yoruba culture, twins are considered sacred and are believed to be granted protection by the Orisha Shango. The firstborn twin is known as Taiwo, while the second is called Kehinde; culturally, the second twin is viewed as the elder because Taiwo is sent to judge the world before Kehinde descends. If a twin dies, it is seen as bad fortune, prompting parents to commission a babalawo to carve a wooden figure representing the deceased. These figures, known as Ibeji, are dressed and decorated with cowrie shells, beads, and paint to reflect the family's status, and are cared for as if they were living persons. This tradition has influenced diasporic religions in Latin America, where Ibeji are syncretized with Saints Cosmas and Damian.",
+  "facts": [
+    {
+      "text": "The Yoruba word ìbejì is formed from the nominalizing prefix ì-, the verb bí meaning 'to give birth to', and èjì meaning 'two'.",
+      "source_url": "https://en.wiktionary.org/wiki/ibeji#Yoruba"
+    },
+    {
+      "text": "In Yoruba spirituality, the second twin (Kehinde) is considered the elder because the firstborn (Taiwo) is sent to judge if the world is fit before the second descends.",
+      "source_url": "https://en.wikipedia.org/wiki/Ibeji"
+    },
+    {
+      "text": "When a twin dies, parents commission a babalawo to carve a wooden Ibeji figure, which is dressed and cared for as if it were a real person.",
+      "source_url": "https://en.wikipedia.org/wiki/Ibeji"
+    }
+  ],
+  "related_english": [
+    "twins",
+    "divine twins"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ìbejì",
+      "url": "https://en.wiktionary.org/wiki/ibeji#Yoruba",
+      "license": "CC BY-SA 4.0",
+      "revid": 83539529
+    },
+    {
+      "title": "Wikipedia — Yoruba language",
+      "url": "https://en.wikipedia.org/wiki/Yoruba language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382452979
+    },
+    {
+      "title": "Wikipedia — Ibeji",
+      "url": "https://en.wikipedia.org/wiki/Ibeji",
+      "license": "CC BY-SA 4.0",
+      "revid": 1380625744
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

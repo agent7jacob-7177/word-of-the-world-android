@@ -1,0 +1,85 @@
+{
+  "id": "lobi-lin",
+  "word": "lobi",
+  "transliteration": "lobi",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "tomorrow; also yesterday, the same word for both",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Lingala",
+    "native_name": "Lingála",
+    "iso639_3": "lin",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 21 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CD",
+      "name": "Democratic Republic of the Congo",
+      "lat": -4.4,
+      "lon": 15.3
+    },
+    {
+      "country_iso2": "CG",
+      "name": "Republic of the Congo",
+      "lat": -4.3,
+      "lon": 15.3
+    }
+  ],
+  "continent": "Africa",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "lobi",
+      "language": "Lingala",
+      "era": "unknown",
+      "note": "Borrowed from Bangi lobi."
+    }
+  ],
+  "culture": "Lingala, also known as Ngala or Lingála, is a Bantu language primarily spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo. It is widely used in the capitals of these nations, Kinshasa and Brazzaville. Due to emigration, it also functions as a trade language in neighboring countries such as Angola and the Central African Republic. The language has approximately 20 million native speakers and is used by another 20 million as a second language, totaling around 40 million speakers. Additionally, significant portions of the Congolese diaspora in countries like Belgium, France, and the United States continue to speak Lingala.",
+  "facts": [
+    {
+      "text": "Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo.",
+      "source_url": "https://en.wikipedia.org/wiki/Lingala"
+    },
+    {
+      "text": "Lingala has 20 million native speakers and is used by another 20 million as a second language, for an approximate total of 40 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Lingala"
+    },
+    {
+      "text": "The word lobi in Lingala means both tomorrow and yesterday.",
+      "source_url": "https://en.wiktionary.org/wiki/lobi#Lingala"
+    }
+  ],
+  "related_english": [
+    "tomorrow",
+    "yesterday"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lobi",
+      "url": "https://en.wiktionary.org/wiki/lobi#Lingala",
+      "license": "CC BY-SA 4.0",
+      "revid": 92644294
+    },
+    {
+      "title": "Wikipedia — Lingala",
+      "url": "https://en.wikipedia.org/wiki/Lingala",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382787277
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

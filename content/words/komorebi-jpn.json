@@ -1,0 +1,81 @@
+{
+  "id": "komorebi-jpn",
+  "word": "木漏れ日",
+  "transliteration": "komorebi",
+  "ipa": "[ko̞mo̞ɾe̞bʲi]",
+  "part_of_speech": "noun",
+  "meaning": "sunlight filtering through trees",
+  "literal_meaning": "tree-leak sun(light)",
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "木 (ko) + 漏れ (more) + 日 (hi)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "Compound of 木 (tree), 漏れ (leaking/coming through), and 日 (sun/light). The hi changes to bi as an instance of rendaku."
+    }
+  ],
+  "culture": "The word komorebi belongs to the Japanese language, which is the principal language of the Japonic language family spoken by the Japanese people. It has around 123 million speakers, primarily in Japan, the only country where it is the national language, and within the Japanese diaspora worldwide. Japanese is an agglutinative, mora-timed language with relatively simple phonotactics, a pure vowel system, phonemic vowel and consonant length, and a lexically significant pitch-accent. The Japanese writing system combines Chinese characters, known as kanji, with two unique syllabaries derived from Chinese characters: hiragana and katakana.",
+  "facts": [
+    {
+      "text": "Komorebi is defined as sunlight filtering through trees.",
+      "source_url": "https://en.wiktionary.org/wiki/木漏れ日#Japanese"
+    },
+    {
+      "text": "The word is a compound of 木 (tree), 漏れ (leaking, coming through), and 日 (sun/light), with the hi changing to bi as an instance of rendaku.",
+      "source_url": "https://en.wiktionary.org/wiki/木漏れ日#Japanese"
+    }
+  ],
+  "related_english": [
+    "dappled sunlight",
+    "sunlight filtering through trees"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 木漏れ日",
+      "url": "https://en.wiktionary.org/wiki/木漏れ日#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92286261
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384948914
+    },
+    {
+      "title": "Wikipedia — Komorebi",
+      "url": "https://en.wikipedia.org/wiki/Komorebi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1288818890
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

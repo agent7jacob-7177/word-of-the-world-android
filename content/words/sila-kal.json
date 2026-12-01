@@ -1,0 +1,94 @@
+{
+  "id": "sila-kal",
+  "word": "sila",
+  "transliteration": "sila",
+  "ipa": "/sila/",
+  "part_of_speech": "noun",
+  "meaning": "weather, world, consciousness, intellect",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Greenlandic",
+    "native_name": "kalaallisut",
+    "iso639_3": "kal",
+    "family_path": [
+      "Eskimoan",
+      "Eskaleut"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 57,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "GL",
+      "name": "Greenland",
+      "lat": 74.8,
+      "lon": -41.5
+    }
+  ],
+  "continent": "North America",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*cəla",
+      "language": "Proto-Eskimo",
+      "era": "unknown",
+      "note": "Meaning 'universe, atmosphere, weather'."
+    },
+    {
+      "stage": 2,
+      "form": "*cila",
+      "language": "Proto-Inuit",
+      "era": "unknown",
+      "note": "Meaning 'universe, atmosphere, weather, outside world'."
+    },
+    {
+      "form": "sila",
+      "language": "Greenlandic",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "In Greenlandic, the word sila bridges the physical environment and the human mind. It refers simultaneously to weather, the world, and consciousness or intellect. This linguistic structure reflects a worldview where the external atmosphere and internal awareness are deeply interconnected. Greenlandic is an Inuit language spoken primarily in Greenland, where it serves as the sole official language. The language is polysynthetic, allowing for complex word formation, and is written in the Latin script. With approximately 57,000 native speakers, it is the largest Eskaleut language by speaker count. The integration of environmental terms into concepts of mind highlights the cultural importance of the natural world in Greenlandic society.",
+  "facts": [
+    {
+      "text": "Sila means weather, world, consciousness, and intellect in Greenlandic.",
+      "source_url": "https://en.wiktionary.org/wiki/sila#Greenlandic"
+    },
+    {
+      "text": "The word sila derives from Proto-Inuit *cila meaning universe, atmosphere, weather, and outside world.",
+      "source_url": "https://en.wiktionary.org/wiki/sila#Greenlandic"
+    }
+  ],
+  "related_english": [
+    "weather",
+    "world",
+    "consciousness",
+    "intellect"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — sila",
+      "url": "https://en.wiktionary.org/wiki/sila#Greenlandic",
+      "license": "CC BY-SA 4.0",
+      "revid": 95824252
+    },
+    {
+      "title": "Wikipedia — Greenlandic language",
+      "url": "https://en.wikipedia.org/wiki/Greenlandic language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388334519
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

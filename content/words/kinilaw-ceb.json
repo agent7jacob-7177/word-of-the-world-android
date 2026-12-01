@@ -1,0 +1,86 @@
+{
+  "id": "kinilaw-ceb",
+  "word": "kinilaw",
+  "transliteration": "kinilaw",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a Filipino ceviche dish consisting of cubed raw fish marinated in vinegar or calamondin juice along with vegetables and spices",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Cebuano",
+    "native_name": "Bisayâ",
+    "iso639_3": "ceb",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 20 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 12.8797,
+      "lon": 121.774
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kilaw + -in-",
+      "language": "Cebuano",
+      "era": "unknown",
+      "note": "Derived from the root 'kilaw' with the infix '-in-'."
+    }
+  ],
+  "culture": "Kinilaw is a Visayan and Cebuano term meaning \"to eat raw.\" It refers to a raw seafood dish and preparation method native to the Philippines. This process uses vinegar and acidic fruit juices, typically citrus, to denature ingredients rather than applying heat. While often served as appetizers or finger food with alcoholic drinks, the term can also apply to preparations involving meat and vegetables. In the northern Philippines, a similar term, kilawin, is used, though it more commonly refers to a lightly grilled meat dish. The word belongs to the Cebuano language, an Austronesian language spoken in the southern Philippines by the Visayan people.",
+  "facts": [
+    {
+      "text": "Kinilaw is a Visayan/Cebuano term that means \"to eat raw\" and refers to a raw seafood dish and preparation method native to the Philippines.",
+      "source_url": "https://en.wikipedia.org/wiki/Kinilaw"
+    },
+    {
+      "text": "The preparation relies on vinegar and acidic fruit juices to denature ingredients, and dishes are usually eaten as appetizers or as finger food with alcoholic drinks.",
+      "source_url": "https://en.wikipedia.org/wiki/Kinilaw"
+    },
+    {
+      "text": "The word kinilaw is derived from the root kilaw with the infix -in-.",
+      "source_url": "https://en.wiktionary.org/wiki/kinilaw#Cebuano"
+    }
+  ],
+  "related_english": [
+    "ceviche",
+    "raw fish",
+    "marinated seafood"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kinilaw",
+      "url": "https://en.wiktionary.org/wiki/kinilaw#Cebuano",
+      "license": "CC BY-SA 4.0",
+      "revid": 93489959
+    },
+    {
+      "title": "Wikipedia — Cebuano language",
+      "url": "https://en.wikipedia.org/wiki/Cebuano language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384734242
+    },
+    {
+      "title": "Wikipedia — Kinilaw",
+      "url": "https://en.wikipedia.org/wiki/Kinilaw",
+      "license": "CC BY-SA 4.0",
+      "revid": 1364570285
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

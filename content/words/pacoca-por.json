@@ -1,0 +1,87 @@
+{
+  "id": "pacoca-por",
+  "word": "paçoca",
+  "transliteration": "paçoca",
+  "ipa": "/paˈsɔ.kɐ/",
+  "part_of_speech": "noun",
+  "meaning": "A typical Brazilian dish made with cassava flour and dried meat, or a sweet snack made with peanuts.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -14.235,
+      "lon": -51.9253
+    }
+  ],
+  "continent": "South America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "apasok",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "Ultimately from Old Tupi apasok (“to crumble with one’s hands”)."
+    }
+  ],
+  "culture": "Paçoca is a typical Brazilian dish of indigenous origin, traditionally made with cassava flour and dried meat. In Portuguese, the term distinguishes between this savory dish, known as paçoca de carne-seca, and a sweet snack made with peanuts, called paçoca de amendoim. The word belongs to the Portuguese language, a Western Romance language from the Indo-European family. With approximately 267 million native speakers, it is the most widely spoken language in the Southern Hemisphere and the official language of eight countries, including Brazil and Portugal. The vocabulary includes loanwords from Celtic, Germanic, Arabic, African, Amerindian, and Asian languages, reflecting historical contact through wars, trade, and colonization.",
+  "facts": [
+    {
+      "text": "Paçoca is a typical Brazilian dish of indigenous origin, made with cassava flour and dried meat.",
+      "source_url": "https://en.wikipedia.org/wiki/Paçoca"
+    },
+    {
+      "text": "The word ultimately derives from Old Tupi apasok, meaning 'to crumble with one’s hands'.",
+      "source_url": "https://en.wiktionary.org/wiki/paçoca#Portuguese"
+    },
+    {
+      "text": "The two dishes may be distinguished as paçoca de carne-seca and paçoca de amendoim.",
+      "source_url": "https://en.wiktionary.org/wiki/paçoca#Portuguese"
+    }
+  ],
+  "related_english": [
+    "pounded food",
+    "sweet"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — paçoca",
+      "url": "https://en.wiktionary.org/wiki/paçoca#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 90779799
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387911982
+    },
+    {
+      "title": "Wikipedia — Paçoca",
+      "url": "https://en.wikipedia.org/wiki/Paçoca",
+      "license": "CC BY-SA 4.0",
+      "revid": 1307640344
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

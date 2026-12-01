@@ -1,0 +1,94 @@
+{
+  "id": "mgoi-yue",
+  "word": "唔該",
+  "transliteration": "mgoi",
+  "ipa": "/m̩²² kᵘɔi³³/",
+  "part_of_speech": "interjection",
+  "meaning": "excuse me (to get attention), please, thank you",
+  "literal_meaning": "should not",
+  "example": null,
+  "language": {
+    "name": "Cantonese",
+    "native_name": "廣東話",
+    "iso639_3": "yue",
+    "family_path": [
+      "Sino-Tibetan",
+      "Sinitic",
+      "Yue"
+    ],
+    "script": "Han",
+    "speakers_approx": "about 80 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HK",
+      "name": "Hong Kong",
+      "lat": 22.3,
+      "lon": 114.2
+    },
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 23.1,
+      "lon": 113.3
+    },
+    {
+      "country_iso2": "MO",
+      "name": "Macau",
+      "lat": 22.2,
+      "lon": 113.5
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "唔 + 該",
+      "language": "Cantonese",
+      "era": "unknown",
+      "note": "From the negation particle 唔 and the character 該 meaning 'should', literally '[this] should not [be done]'."
+    }
+  ],
+  "culture": "In Cantonese-speaking regions such as Hong Kong and Guangdong, 唔該 serves as a versatile social lubricant for everyday interactions. It is commonly used to say 'please' when making a request or 'excuse me' to get someone's attention. Crucially, it is also the standard way to say 'thank you' specifically for small favors or services that you have requested, such as receiving goods at a shop or being handed something. This usage distinguishes it from 多謝, which is reserved for expressing gratitude for greater favors, gifts, or patronage. Using 唔該 for significant gifts or applause can be considered offensive, highlighting the nuanced social hierarchy and politeness rules embedded in Cantonese communication.",
+  "facts": [
+    {
+      "text": "唔該 is used to mean 'thank you' specifically for something requested or for small favors; using it for greater favors like gifts or applause may be offensive.",
+      "source_url": "https://en.wiktionary.org/wiki/唔該#Chinese"
+    },
+    {
+      "text": "Cantonese is the traditional prestige variety of Yue Chinese and is the dominant and co-official language of Hong Kong and Macau.",
+      "source_url": "https://en.wikipedia.org/wiki/Cantonese"
+    },
+    {
+      "text": "With about 80 million total speakers as of 2023, standard Cantonese is by far the most spoken variant of Yue Chinese.",
+      "source_url": "https://en.wikipedia.org/wiki/Cantonese"
+    }
+  ],
+  "related_english": [
+    "please",
+    "excuse me",
+    "thank you"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 唔該",
+      "url": "https://en.wiktionary.org/wiki/唔該#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95772202
+    },
+    {
+      "title": "Wikipedia — Cantonese",
+      "url": "https://en.wikipedia.org/wiki/Cantonese",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386976614
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

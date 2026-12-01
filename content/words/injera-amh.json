@@ -1,0 +1,91 @@
+{
+  "id": "injera-amh",
+  "word": "እንጀራ",
+  "transliteration": "injera",
+  "ipa": "/ʔɨndʒəra/",
+  "part_of_speech": "noun",
+  "meaning": "A sour fermented pancake-like flatbread with a slightly spongy texture, traditionally made of teff flour, which serves as a staple food in Ethiopia.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Amharic",
+    "native_name": "አማርኛ",
+    "iso639_3": "amh",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic"
+    ],
+    "script": "Ethiopic",
+    "speakers_approx": "over 58.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ET",
+      "name": "Ethiopia",
+      "lat": 9.1,
+      "lon": 40.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Cognate with Somali canjeero, canjeelo",
+      "language": "Amharic",
+      "era": "unknown",
+      "note": "Cognate with Somali canjeero, canjeelo."
+    }
+  ],
+  "culture": "Injera is a sour fermented pancake-like flatbread with a slightly spongy texture, traditionally made of teff flour. In Ethiopia, it serves as a staple food and is central to the dining process in Amhara society, functioning similarly to how bread or rice is used elsewhere. It is typically stored in a mesob, a traditional basket used for serving and preserving the bread. The word is written in the Ethiopic script (fidäl), which is an abugida system where consonant-vowel sequences are written as units. Amharic, the language of this word, is the official working language of the Ethiopian federal government and is the largest and most widely spoken language in the country.",
+  "facts": [
+    {
+      "text": "Injera is a sour fermented pancake-like flatbread with a slightly spongy texture, traditionally made of teff flour.",
+      "source_url": "https://en.wikipedia.org/wiki/Injera"
+    },
+    {
+      "text": "Injera is central to the dining process in Amhara society, like bread or rice is elsewhere in parts of the world, and is usually stored in a mesob.",
+      "source_url": "https://en.wikipedia.org/wiki/Injera"
+    },
+    {
+      "text": "Amharic is written left-to-right using an extended Geʽez script, known as Ethiopic script or fidäl, meaning 'script, alphabet, letter, character'.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    },
+    {
+      "text": "The Amharic word እንጀራ is cognate with the Somali words canjeero and canjeelo.",
+      "source_url": "https://en.wiktionary.org/wiki/እንጀራ#Amharic"
+    }
+  ],
+  "related_english": [
+    "injera",
+    "spongy sourdough flatbread",
+    "teff bread"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — እንጀራ",
+      "url": "https://en.wiktionary.org/wiki/እንጀራ#Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 88543292
+    },
+    {
+      "title": "Wikipedia — Amharic",
+      "url": "https://en.wikipedia.org/wiki/Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383295415
+    },
+    {
+      "title": "Wikipedia — Injera",
+      "url": "https://en.wikipedia.org/wiki/Injera",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387154715
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "kolam-tam",
+  "word": "கோலம்",
+  "transliteration": "kolam",
+  "ipa": "/koːlɐm/",
+  "part_of_speech": "noun",
+  "meaning": "a decorative figure drawn on floors or walls with rice flour or white stone powder",
+  "literal_meaning": "form, shape, external or general appearance",
+  "example": null,
+  "language": {
+    "name": "Tamil",
+    "native_name": "தமிழ்",
+    "iso639_3": "tam",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Tamil",
+    "speakers_approx": "about 79 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    },
+    {
+      "country_iso2": "LK",
+      "name": "Sri Lanka",
+      "lat": 7.7,
+      "lon": 80.7
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "கோலம்",
+      "language": "Tamil",
+      "era": "unknown",
+      "note": "Cognate with Kannada ಕೋಲ (kōla), Malayalam കോലം (kōlaṁ), and Telugu కోలము (kōlamu)."
+    }
+  ],
+  "culture": "The Tamil word கோலம் (kolam) refers to a traditional decorative art form widely practiced across South India. It involves drawing geometrical line patterns composed of straight lines, curves, and loops around a grid of dots. These designs are typically drawn using rice flour, white stone powder, or chalk, often at the entrance of homes. While the term broadly means form or beauty, in this cultural context it specifically denotes the daily or festive floor art. The practice is common among female family members, though men and boys also participate. Similar traditions exist in other Indian languages, such as Muggu in Telugu and Rangole in Kannada, reflecting a shared regional aesthetic of welcoming decoration.",
+  "facts": [
+    {
+      "text": "The Tamil word கோலம் (kolam) is cognate with the Kannada word ಕೋಲ (kōla), the Malayalam word കോലം (kōlaṁ), and the Telugu word కోలము (kōlamu).",
+      "source_url": "https://en.wiktionary.org/wiki/கோலம்#Tamil"
+    },
+    {
+      "text": "Kolam is a form of traditional decorative art drawn using rice flour, white stone powder, chalk, or color powders, featuring geometrical line drawings around a grid pattern of dots.",
+      "source_url": "https://en.wikipedia.org/wiki/Kolam"
+    },
+    {
+      "text": "Tamil is a Dravidian language spoken by the Tamil people of South Asia, concentrated in Tamil Nadu and Pondicherry in India and the Northern and Eastern Provinces in Sri Lanka.",
+      "source_url": "https://en.wikipedia.org/wiki/Tamil language"
+    }
+  ],
+  "related_english": [
+    "floor art",
+    "rangoli",
+    "ornamental figure"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — கோலம்",
+      "url": "https://en.wiktionary.org/wiki/கோலம்#Tamil",
+      "license": "CC BY-SA 4.0",
+      "revid": 95725113
+    },
+    {
+      "title": "Wikipedia — Tamil language",
+      "url": "https://en.wikipedia.org/wiki/Tamil language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387771952
+    },
+    {
+      "title": "Wikipedia — Kolam",
+      "url": "https://en.wikipedia.org/wiki/Kolam",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383599564
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

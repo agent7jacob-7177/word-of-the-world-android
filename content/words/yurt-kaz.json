@@ -1,0 +1,88 @@
+{
+  "id": "yurt-kaz",
+  "word": "киіз үй",
+  "transliteration": "kiiz ui",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a yurt, literally a \"felt house\"",
+  "literal_meaning": "felt house",
+  "example": null,
+  "language": {
+    "name": "Kazakh",
+    "native_name": "Қазақша",
+    "iso639_3": "kaz",
+    "family_path": [
+      "Turkic",
+      "Kipchak"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "over 15 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KZ",
+      "name": "Kazakhstan",
+      "lat": 48.0,
+      "lon": 68.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "киіз",
+      "language": "Kazakh",
+      "era": "unknown",
+      "note": "From киіз (kiyiz, “felt”)."
+    },
+    {
+      "stage": 2,
+      "form": "үй",
+      "language": "Kazakh",
+      "era": "unknown",
+      "note": "From үй (üy, “house”)."
+    }
+  ],
+  "culture": "The term киіз үй belongs to the Kazakh language, a Turkic language of the Kipchak branch spoken in Central Asia by the Kazakh people. Kazakh is the official language of Kazakhstan and holds official status in the Altai Republic of Russia. It is also recognized as a minority language in the Ili Kazakh Autonomous Prefecture in Xinjiang, China, and in the Bayan-Ölgii Province of western Mongolia. The language is spoken by ethnic Kazakhs throughout the former Soviet Union, including Russia, as well as in Germany and Turkey. Like other Turkic languages, Kazakh is agglutinative and employs vowel harmony.",
+  "facts": [
+    {
+      "text": "Kazakh is a Turkic language of the Kipchak branch, spoken in Central Asia by the Kazakhs.",
+      "source_url": "https://en.wikipedia.org/wiki/Kazakh language"
+    },
+    {
+      "text": "The word киіз үй is composed of киіз (kiyiz, meaning 'felt') and үй (üy, meaning 'house').",
+      "source_url": "https://en.wiktionary.org/wiki/киіз үй#Kazakh"
+    },
+    {
+      "text": "Kazakh is the official language of Kazakhstan and has official status in the Altai Republic of Russia.",
+      "source_url": "https://en.wikipedia.org/wiki/Kazakh language"
+    }
+  ],
+  "related_english": [
+    "yurt",
+    "felt house",
+    "nomadic dwelling"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — киіз үй",
+      "url": "https://en.wiktionary.org/wiki/киіз үй#Kazakh",
+      "license": "CC BY-SA 4.0",
+      "revid": 93450934
+    },
+    {
+      "title": "Wikipedia — Kazakh language",
+      "url": "https://en.wikipedia.org/wiki/Kazakh language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388104430
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

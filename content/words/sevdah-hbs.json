@@ -1,0 +1,108 @@
+{
+  "id": "sevdah-hbs",
+  "word": "sevdah",
+  "transliteration": "sevdah",
+  "ipa": "/sěʋdaːx/",
+  "part_of_speech": "noun",
+  "meaning": "love, lovesickness; yearning for love",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Serbo-Croatian",
+    "native_name": "srpskohrvatski",
+    "iso639_3": "hbs",
+    "family_path": [
+      "Indo-European",
+      "Slavic",
+      "South Slavic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 17 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BA",
+      "name": "Bosnia and Herzegovina",
+      "lat": 44.2,
+      "lon": 17.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "سَوْدَاء (sawdāʔ)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "The ultimate source of the term, meaning 'black' or 'melancholy'."
+    },
+    {
+      "stage": 2,
+      "form": "sevdâ",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "Borrowed from Arabic, referring to lovesickness or melancholy."
+    },
+    {
+      "stage": 3,
+      "form": "sevdah",
+      "language": "Serbo-Croatian",
+      "era": "unknown",
+      "note": "Borrowed from Ottoman Turkish, used regionally to denote love or yearning."
+    }
+  ],
+  "culture": "Sevdah is a traditional genre of folk music originating in Bosnia and Herzegovina, also known as sevdalinka. It is an integral part of Bosniak culture but is spread among other peoples in the region, including Croatia, Montenegro, North Macedonia, and Serbia. The songs are characterized by slow or moderate tempo, elaborate structure, and intense, emotionally potent melodies that often address themes of longing, love, and unfulfilled desires. Traditionally performed without instruments, modern interpretations often feature an accordion, violin, guitar, and other string instruments. In 2024, sevdalinka was included on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
+  "facts": [
+    {
+      "text": "Sevdah is a traditional genre of folk music originating in Bosnia and Herzegovina, also known as sevdalinka.",
+      "source_url": "https://en.wikipedia.org/wiki/Sevdalinka"
+    },
+    {
+      "text": "In 2024, Sevdalinka was included on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
+      "source_url": "https://en.wikipedia.org/wiki/Sevdalinka"
+    },
+    {
+      "text": "Sevdah is borrowed from Ottoman Turkish sevdâ, which comes from Arabic sawdāʔ.",
+      "source_url": "https://en.wiktionary.org/wiki/sevdah#Serbo-Croatian"
+    },
+    {
+      "text": "Serbo-Croatian is a Western South Slavic language and the primary language of Serbia, Croatia, Bosnia and Herzegovina, and Montenegro.",
+      "source_url": "https://en.wikipedia.org/wiki/Serbo-Croatian"
+    }
+  ],
+  "related_english": [
+    "lovesickness",
+    "yearning",
+    "melancholy"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — sevdah",
+      "url": "https://en.wiktionary.org/wiki/sevdah#Serbo-Croatian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92686471
+    },
+    {
+      "title": "Wikipedia — Serbo-Croatian",
+      "url": "https://en.wikipedia.org/wiki/Serbo-Croatian",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387824446
+    },
+    {
+      "title": "Wikipedia — Sevdalinka",
+      "url": "https://en.wikipedia.org/wiki/Sevdalinka",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386384541
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

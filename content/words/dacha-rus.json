@@ -1,0 +1,91 @@
+{
+  "id": "dacha-rus",
+  "word": "дача",
+  "transliteration": "dacha",
+  "ipa": "[ˈdat͡ɕə]",
+  "part_of_speech": "noun",
+  "meaning": "a country house or second home; also a plot of land for gardening",
+  "literal_meaning": "giving",
+  "example": null,
+  "language": {
+    "name": "Russian",
+    "native_name": "Русский",
+    "iso639_3": "rus",
+    "family_path": [
+      "Indo-European",
+      "Balto-Slavic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "over 210 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 62.0,
+      "lon": 96.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*daťa",
+      "language": "Proto-Slavic",
+      "era": "unknown",
+      "note": "Inherited form from which the Russian word developed."
+    },
+    {
+      "stage": 2,
+      "form": "*dati",
+      "language": "Proto-Slavic",
+      "era": "unknown",
+      "note": "The root meaning 'to give', whence Russian дать (datʹ)."
+    }
+  ],
+  "culture": "The dacha is a central feature of life in Russia and the former Soviet Union, representing a seasonal or year-round second home often located in the exurbs of cities. Originally, the term referred to land allotted by the tsar to nobles, but during the Soviet era, it came to denote small plots of land given to citizens for gardening or growing vegetables. The name for the land was eventually applied to the buildings on it. While regulations once restricted these structures to small, single-story summer houses without permanent heating, they remain popular retreats for urban residents. About 62% of Russians visited their dachas in the summer as of 2019. The term has no exact English counterpart and is often associated with a distinctive lifestyle of self-sufficiency and connection to nature.",
+  "facts": [
+    {
+      "text": "The noun dacha comes from the verb datavat (to give) and originally referred to land allotted by the tsar to his nobles.",
+      "source_url": "https://en.wikipedia.org/wiki/Dacha"
+    },
+    {
+      "text": "Surveys in 1993–1994 suggested that about 25% of Russian families living in large cities had dachas.",
+      "source_url": "https://en.wikipedia.org/wiki/Dacha"
+    }
+  ],
+  "related_english": [
+    "dacha",
+    "villa",
+    "country house",
+    "allotment"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — дача",
+      "url": "https://en.wiktionary.org/wiki/дача#Russian",
+      "license": "CC BY-SA 4.0",
+      "revid": 93771809
+    },
+    {
+      "title": "Wikipedia — Russian language",
+      "url": "https://en.wikipedia.org/wiki/Russian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388679225
+    },
+    {
+      "title": "Wikipedia — Dacha",
+      "url": "https://en.wikipedia.org/wiki/Dacha",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381988404
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

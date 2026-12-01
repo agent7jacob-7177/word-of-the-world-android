@@ -1,0 +1,91 @@
+{
+  "id": "nne-ibo",
+  "word": "nne",
+  "transliteration": "nne",
+  "ipa": "/ń̩né/",
+  "part_of_speech": "noun",
+  "meaning": "A term for mother, referring to a female parent.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Igbo",
+    "native_name": "Ásụ̀sụ́ Ìgbò",
+    "iso639_3": "ibo",
+    "family_path": [
+      "Niger-Congo",
+      "Volta-Congo",
+      "Igboid"
+    ],
+    "script": "Latin",
+    "speakers_approx": "31 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NG",
+      "name": "Nigeria",
+      "lat": 6.0,
+      "lon": 7.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*í-nẽ̀ẽ́",
+      "language": "Proto-Igboid",
+      "era": "unknown",
+      "note": "Derived from the reconstructed Proto-Igboid form *í-nẽ̀ẽ́, with cognates found in Ekpeye, Ogbah, Ukwuani-Aboh-Ndoni, and Ika."
+    },
+    {
+      "form": "nne",
+      "language": "Igbo",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "In Igbo culture, the term 'nne' serves as the fundamental word for mother, reflecting the central role of maternal figures in family and social structures. The Igbo language, spoken by approximately 31 million people in the Southeastern part of Nigeria, is part of the Igboid cluster. While mutual intelligibility varies between northern, western, southern, and eastern groupings, a standard literary form known as 'Igbo izugbe' was developed around 1972. This standard is based on the Orlu, Anambra, and Umuahia dialects, aiming to create a unified written form for the language. The word 'nne' is closely related to similar terms in neighboring languages, highlighting the linguistic connections within the region.",
+  "facts": [
+    {
+      "text": "The word 'nne' means 'mother' in the Igbo language.",
+      "source_url": "https://en.wiktionary.org/wiki/nne#Igbo"
+    },
+    {
+      "text": "It is derived from the Proto-Igboid form *í-nẽ̀ẽ́ and has cognates in Ekpeye, Ogbah, Ukwuani-Aboh-Ndoni, and Ika.",
+      "source_url": "https://en.wiktionary.org/wiki/nne#Igbo"
+    }
+  ],
+  "related_english": [
+    "mother"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — nne",
+      "url": "https://en.wiktionary.org/wiki/nne#Igbo",
+      "license": "CC BY-SA 4.0",
+      "revid": 95867801
+    },
+    {
+      "title": "Wikipedia — Igbo language",
+      "url": "https://en.wikipedia.org/wiki/Igbo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387483133
+    },
+    {
+      "title": "Wikipedia — NNE",
+      "url": "https://en.wikipedia.org/wiki/NNE",
+      "license": "CC BY-SA 4.0",
+      "revid": 1378105462
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

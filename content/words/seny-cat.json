@@ -1,0 +1,114 @@
+{
+  "id": "seny-cat",
+  "word": "seny",
+  "transliteration": "seny",
+  "ipa": "[ˈse̞ɲ]",
+  "part_of_speech": "noun",
+  "meaning": "sense, common sense, sensibleness",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Catalan",
+    "native_name": "català",
+    "iso639_3": "cat",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Western Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 4.1 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.46,
+      "lon": -3.74
+    },
+    {
+      "country_iso2": "AD",
+      "name": "Andorra",
+      "lat": 42.54,
+      "lon": 1.52
+    },
+    {
+      "country_iso2": "FR",
+      "name": "France",
+      "lat": 46.6,
+      "lon": 1.8
+    },
+    {
+      "country_iso2": "IT",
+      "name": "Italy",
+      "lat": 41.87,
+      "lon": 12.56
+    }
+  ],
+  "continent": "Europe",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Old Catalan sen",
+      "language": "Old Catalan",
+      "era": "unknown",
+      "note": "Inherited from Old Catalan sen, from Vulgar Latin *sennus, from Frankish *sinn, possibly influenced by Latin sensus (“sense”)."
+    },
+    {
+      "stage": 2,
+      "form": "Old Catalan seny",
+      "language": "Old Catalan",
+      "era": "unknown",
+      "note": "Inherited from Latin signum (“signal”), of Proto-Indo-European origin. The meaning of \"bell\" is attested from the 6th century onwards."
+    }
+  ],
+  "culture": "Seny is described as a form of ancestral Catalan wisdom or sensibleness. It involves well-pondered perception of situations, level-headedness, awareness, integrity, and right action, characterized as \"a kind of refined good sense and self-realisation.\" The concept is culturally defined by its opposition to rauxa, which denotes impetuosity or capriciousness. Seny belongs to the Catalan language, a Western Romance language native to the eastern Iberian Peninsula, including Catalonia, the Balearic Islands, and the Valencian Community, as well as Andorra.",
+  "facts": [
+    {
+      "text": "Seny is a form of ancestral Catalan wisdom involving well-pondered perception, level-headedness, and right action.",
+      "source_url": "https://en.wikipedia.org/wiki/Seny"
+    },
+    {
+      "text": "The opposite of seny is rauxa, which means impetuosity or capriciousness.",
+      "source_url": "https://en.wikipedia.org/wiki/Seny"
+    },
+    {
+      "text": "Catalan is a Western Romance language native to the eastern Iberian Peninsula, with official status in Catalonia, the Balearic Islands, and the Valencian Community.",
+      "source_url": "https://en.wikipedia.org/wiki/Catalan language"
+    }
+  ],
+  "related_english": [
+    "sense",
+    "common sense",
+    "sensibleness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — seny",
+      "url": "https://en.wiktionary.org/wiki/seny#Catalan",
+      "license": "CC BY-SA 4.0",
+      "revid": 93721504
+    },
+    {
+      "title": "Wikipedia — Catalan language",
+      "url": "https://en.wikipedia.org/wiki/Catalan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384965336
+    },
+    {
+      "title": "Wikipedia — Seny",
+      "url": "https://en.wikipedia.org/wiki/Seny",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384903544
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

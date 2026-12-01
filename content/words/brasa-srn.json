@@ -1,0 +1,90 @@
+{
+  "id": "brasa-srn",
+  "word": "brasa",
+  "transliteration": "brasa",
+  "ipa": "/bɾasa/",
+  "part_of_speech": "verb",
+  "meaning": "to embrace, to hug, to cuddle",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sranan Tongo",
+    "native_name": "Sranantongo",
+    "iso639_3": "srn",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "519,600"
+  },
+  "regions": [
+    {
+      "country_iso2": "SR",
+      "name": "Suriname",
+      "lat": 3.8,
+      "lon": -56.0
+    }
+  ],
+  "continent": "South America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "abraçar",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Derived from the Portuguese verb meaning 'to embrace'."
+    },
+    {
+      "form": "brasa",
+      "language": "Sranan Tongo",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Sranan Tongo, also known as Taki-Taki or Surinamese Creole, is an English-based creole language spoken in Suriname, South America. It serves as an unofficial national language and lingua franca for approximately 519,600 people. The language developed among Afro-Surinamese, including enslaved Africans from Central and West Africa, after contact with English planters and indentured workers between 1651 and 1667. Although the Dutch took over the territory in 1667 and maintained the local language as a lingua franca, subsequent Dutch and African influences, along with Portuguese elements, made it distinct from other English-based Afro-Caribbean creoles. The word brasa reflects the historical Portuguese influence present in the language's vocabulary.",
+  "facts": [
+    {
+      "text": "Sranan Tongo is an English-based creole language from Suriname, where it is the first or second language for 519,600 Surinamese people.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    },
+    {
+      "text": "The word brasa in Sranan Tongo comes from the Portuguese word abraçar.",
+      "source_url": "https://en.wiktionary.org/wiki/brasa#Sranan Tongo"
+    },
+    {
+      "text": "There are influences from Portuguese present in the Sranan Tongo language.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    }
+  ],
+  "related_english": [
+    "embrace",
+    "hug",
+    "cuddle"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — brasa",
+      "url": "https://en.wiktionary.org/wiki/brasa#Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 93681832
+    },
+    {
+      "title": "Wikipedia — Sranan Tongo",
+      "url": "https://en.wikipedia.org/wiki/Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387903545
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

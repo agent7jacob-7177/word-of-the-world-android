@@ -1,0 +1,104 @@
+{
+  "id": "khoomii-mon",
+  "word": "хөөмий",
+  "transliteration": "khoomii",
+  "ipa": "/xɵː.miː/",
+  "part_of_speech": "noun",
+  "meaning": "a style of throat singing from Mongolia and eastern Siberia, often accompanied by the horsehead fiddle",
+  "literal_meaning": "throat",
+  "example": null,
+  "language": {
+    "name": "Mongolian",
+    "native_name": "Монгол",
+    "iso639_3": "mon",
+    "family_path": [
+      "Mongolic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MN",
+      "name": "Mongolia",
+      "lat": 47.91,
+      "lon": 106.91
+    },
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 35.86,
+      "lon": 104.02
+    },
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 61.52,
+      "lon": 105.32
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kögemei",
+      "language": "Proto-Mongolic",
+      "era": "unknown",
+      "note": "Meaning 'throat'."
+    },
+    {
+      "form": "хөөмий",
+      "language": "Mongolian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word хөөмий (khoomii) refers to a traditional style of throat singing that originates from Mongolia and eastern Siberia. This musical practice is often accompanied by the horsehead fiddle, a distinctive instrument in Mongolian culture. The term itself derives from the Proto-Mongolic word for throat, highlighting the physical technique required to produce the sound. Mongolian is the principal language of the Mongolic language family, spoken by ethnic Mongols and related peoples in modern Mongolia, Inner Mongolia in China, and parts of Russia such as Buryatia. The language is characterized by vowel harmony and a complex syllabic structure, and it serves as the official language of Mongolia and the Chinese autonomous region of Inner Mongolia.",
+  "facts": [
+    {
+      "text": "Khoomii is a style of throat singing from Mongolia and eastern Siberia, often accompanied by the horsehead fiddle.",
+      "source_url": "https://en.wiktionary.org/wiki/хөөмий#Mongolian"
+    },
+    {
+      "text": "The word хөөмий comes from the Proto-Mongolic *kögemei, meaning 'throat'.",
+      "source_url": "https://en.wiktionary.org/wiki/хөөмий#Mongolian"
+    },
+    {
+      "text": "Mongolian is the principal language of the Mongolic language family and is spoken by ethnic Mongols in modern Mongolia, Inner Mongolia, and surrounding parts of East, Central and North Asia.",
+      "source_url": "https://en.wikipedia.org/wiki/Mongolian language"
+    },
+    {
+      "text": "Mongolian is the official language of Mongolia and the Chinese autonomous region of Inner Mongolia, and is also a recognized language in Xinjiang, Qinghai, and Buryatia.",
+      "source_url": "https://en.wikipedia.org/wiki/Mongolian language"
+    }
+  ],
+  "related_english": [
+    "throat singing",
+    "fauces"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — хөөмий",
+      "url": "https://en.wiktionary.org/wiki/хөөмий#Mongolian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92920772
+    },
+    {
+      "title": "Wikipedia — Mongolian language",
+      "url": "https://en.wikipedia.org/wiki/Mongolian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384656313
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

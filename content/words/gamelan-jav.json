@@ -1,0 +1,88 @@
+{
+  "id": "gamelan-jav",
+  "word": "ꦒꦩꦼꦭꦤ꧀",
+  "transliteration": "gamelan",
+  "ipa": "/ɡa.məl.an/",
+  "part_of_speech": "noun",
+  "meaning": "gamelan, a genre of music named from a word meaning \"to strike\"",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Javanese",
+    "native_name": "Basa Jawa",
+    "iso639_3": "jav",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Javanese",
+    "speakers_approx": "over 68 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ID",
+      "name": "Indonesia",
+      "lat": -7.5,
+      "lon": 110.5
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "gamel + -an",
+      "language": "Javanese",
+      "era": "unknown",
+      "note": "Affixation of gamel (“to strike, to hit”) + -an, inherited from Old Javanese gamĕlan."
+    },
+    {
+      "stage": 2,
+      "form": "gamel + -an",
+      "language": "Javanese",
+      "era": "unknown",
+      "note": "Affixation of gamel (“groom”) + -an."
+    }
+  ],
+  "culture": "Gamelan is the traditional ensemble music of the Javanese, Sundanese, and Balinese peoples of Indonesia, predominantly featuring percussive instruments like metallophones and hand-drums. It plays a central role in Indonesian life, accompanying religious rituals, ceremonies, dance theatre, and wayang puppet shows. In 2021, Gamelan was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity, recognizing its role in fostering national identity, mental wellbeing, and interpersonal skills. The tradition is safeguarded through educational programs like 'Gamelan Goes to School' and international cultural diplomacy.",
+  "facts": [
+    {
+      "text": "Gamelan is the traditional ensemble music of the Javanese, Sundanese, and Balinese peoples of Indonesia, made up predominantly of percussive instruments.",
+      "source_url": "https://en.wikipedia.org/wiki/Gamelan"
+    },
+    {
+      "text": "On 15 December 2021, Gamelan was inscribed onto the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
+      "source_url": "https://en.wikipedia.org/wiki/Gamelan"
+    }
+  ],
+  "related_english": [
+    "percussion orchestra",
+    "groom"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ꦒꦩꦼꦭꦤ꧀",
+      "url": "https://en.wiktionary.org/wiki/ꦒꦩꦼꦭꦤ꧀#Javanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95714809
+    },
+    {
+      "title": "Wikipedia — Javanese language",
+      "url": "https://en.wikipedia.org/wiki/Javanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387010844
+    },
+    {
+      "title": "Wikipedia — Gamelan",
+      "url": "https://en.wikipedia.org/wiki/Gamelan",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387653884
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

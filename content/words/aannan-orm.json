@@ -1,0 +1,82 @@
+{
+  "id": "aannan-orm",
+  "word": "aannan",
+  "transliteration": "aannan",
+  "ipa": "/ɑːnːɐn/",
+  "part_of_speech": "noun",
+  "meaning": "milk, with a related word in Somali",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Oromo",
+    "native_name": "Oromo",
+    "iso639_3": "orm",
+    "family_path": [
+      "Afroasiatic",
+      "Cushitic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 41.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ET",
+      "name": "Ethiopia",
+      "lat": 8.7,
+      "lon": 39.6
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "aannan",
+      "language": "Oromo",
+      "era": "unknown",
+      "note": "Cognate with Somali caano."
+    }
+  ],
+  "culture": "Oromo is an Afroasiatic language belonging to the Cushitic branch, primarily spoken by the Oromo people native to northern Kenya and the Ethiopian state of Oromia. It serves as a lingua franca in these regions and is officially written in the Latin script. With more than 41.7 million speakers, it has the largest number of native speakers in Ethiopia and is the most widely spoken Cushitic language. Oromo is an official working language of Ethiopia and several regional states, including Oromia and Addis Ababa, where it is used in primary education and as an internet language for federal websites. Historically, it faced restrictions under Haile Selassie's government.",
+  "facts": [
+    {
+      "text": "Aannan is a cognate with the Somali word caano.",
+      "source_url": "https://en.wiktionary.org/wiki/aannan#Oromo"
+    },
+    {
+      "text": "Milk is valued in Oromo culture.",
+      "source_url": "https://en.wiktionary.org/wiki/aannan#Oromo"
+    }
+  ],
+  "related_english": [
+    "milk",
+    "latex"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — aannan",
+      "url": "https://en.wiktionary.org/wiki/aannan#Oromo",
+      "license": "CC BY-SA 4.0",
+      "revid": 91749972
+    },
+    {
+      "title": "Wikipedia — Oromo language",
+      "url": "https://en.wikipedia.org/wiki/Oromo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386626978
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "jeitinho-por",
+  "word": "jeitinho",
+  "transliteration": "jeitinho",
+  "ipa": "/ʒejˈt͡ʃĩ.ɲu/",
+  "part_of_speech": "noun",
+  "meaning": "workaround, hack (improvised solution)",
+  "literal_meaning": "little way",
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "jeito",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Meaning 'way'."
+    },
+    {
+      "stage": 2,
+      "form": "jeitinho",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Formed by adding the diminutive suffix -inho to jeito."
+    }
+  ],
+  "culture": "Jeitinho is a concept in Brazilian culture referring to a method of accomplishing a goal by circumventing or bending rules or transgressing social conventions. It is described as a deeply ingrained part of Brazilian culture. The term literally translates to 'little way' in Portuguese. Depending on the context, the concept can carry either positive or negative connotations, often representing an improvised solution or a workaround to navigate bureaucratic or social hurdles.",
+  "facts": [
+    {
+      "text": "Jeitinho is a method of accomplishing a goal by circumventing or bending the rules or transgressing social conventions.",
+      "source_url": "https://en.wikipedia.org/wiki/Jeitinho"
+    },
+    {
+      "text": "Depending on the context, jeitinho can have positive or negative connotations.",
+      "source_url": "https://en.wiktionary.org/wiki/jeitinho#Portuguese"
+    }
+  ],
+  "related_english": [
+    "workaround",
+    "hack",
+    "improvised solution"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — jeitinho",
+      "url": "https://en.wiktionary.org/wiki/jeitinho#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 88737894
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387911982
+    },
+    {
+      "title": "Wikipedia — Jeitinho",
+      "url": "https://en.wikipedia.org/wiki/Jeitinho",
+      "license": "CC BY-SA 4.0",
+      "revid": 1373503973
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

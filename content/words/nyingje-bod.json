@@ -1,0 +1,82 @@
+{
+  "id": "nyingje-bod",
+  "word": "སྙིང་རྗེ",
+  "transliteration": "nyingje",
+  "ipa": "/*zȵiŋ.rd͡ʑe/",
+  "part_of_speech": "noun",
+  "meaning": "compassion, favour, generosity, mercy",
+  "literal_meaning": "heart-lord",
+  "example": null,
+  "language": {
+    "name": "Tibetan",
+    "native_name": "Tibetan",
+    "iso639_3": "bod",
+    "family_path": [
+      "Tibetic",
+      "Sino-Tibetan"
+    ],
+    "script": "Tibetan",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 31.2,
+      "lon": 89.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "སྙིང་ (snying) + རྗེ (rje)",
+      "language": "Tibetan",
+      "era": "unknown",
+      "note": "A compound of snying (mind, heart) and rje (lord), literally meaning 'heart-lord' or 'lord of the heart/mind'."
+    }
+  ],
+  "culture": "In Tibetan Buddhism, nyingje (སྙིང་རྗེ) is a central spiritual concept translated as compassion or karuṇā. It represents a profound wish for all beings to be free from suffering and its causes. The term is used as an honorific, reflecting the deep respect accorded to this quality in religious contexts. The semantic development of the word parallels that of the Chinese character rén (仁), suggesting a shared cultural emphasis on benevolence and moral goodness in East Asian philosophical traditions. The word is built on the concept of the heart or mind as the seat of moral authority.",
+  "facts": [
+    {
+      "text": "The Tibetan word nyingje (སྙིང་རྗེ) is derived from snying (mind, heart) and rje (lord), literally meaning 'heart-lord'.",
+      "source_url": "https://en.wiktionary.org/wiki/སྙིང་རྗེ#Tibetan"
+    },
+    {
+      "text": "In Buddhist contexts, nyingje is an honorific term for compassion, corresponding to the Sanskrit concept of karuṇā.",
+      "source_url": "https://en.wiktionary.org/wiki/སྙིང་རྗེ#Tibetan"
+    },
+    {
+      "text": "The semantic development of nyingje is compared to that of the Chinese character rén (仁).",
+      "source_url": "https://en.wiktionary.org/wiki/སྙིང་རྗེ#Tibetan"
+    }
+  ],
+  "related_english": [
+    "compassion",
+    "mercy",
+    "generosity",
+    "favour"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — སྙིང་རྗེ",
+      "url": "https://en.wiktionary.org/wiki/སྙིང་རྗེ#Tibetan",
+      "license": "CC BY-SA 4.0",
+      "revid": 86671704
+    },
+    {
+      "title": "Wikipedia — Tibetan language",
+      "url": "https://en.wikipedia.org/wiki/Tibetan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1343466863
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b; region/family metadata accepted by agent07",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

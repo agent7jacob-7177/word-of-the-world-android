@@ -1,0 +1,92 @@
+{
+  "id": "flaner-fra",
+  "word": "flâner",
+  "transliteration": "flaner",
+  "ipa": "/fla.ne/",
+  "part_of_speech": "verb",
+  "meaning": "to wander around; to loiter, mill about",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "French",
+    "native_name": "français",
+    "iso639_3": "fra",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 310 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "FR",
+      "name": "France",
+      "lat": 46.6,
+      "lon": 3.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "flan(n)er",
+      "language": "Norman",
+      "era": "unknown",
+      "note": "A descendant of Old Norse flana."
+    },
+    {
+      "stage": 2,
+      "form": "flana",
+      "language": "Old Norse",
+      "era": "unknown",
+      "note": "Meaning 'to get into something heedlessly'."
+    },
+    {
+      "stage": 3,
+      "form": "flaner",
+      "language": "French",
+      "era": "19th century",
+      "note": "First known usage in French, borrowed from the Norman verb flan(n)er."
+    }
+  ],
+  "culture": "The verb flâner describes the act of wandering around or loitering, often with a sense of leisurely observation. It is categorized under travel, suggesting a connection to strolling aimlessly to watch city life. The word entered French in the 19th century, derived from a Norman verb that itself came from Old Norse, reflecting the complex linguistic history of the region. French is a Romance language descended from Vulgar Latin, influenced by Celtic and Frankish languages, and is spoken by approximately 310 million people worldwide across five continents.",
+  "facts": [
+    {
+      "text": "The French verb flâner means to wander around or to loiter, mill about.",
+      "source_url": "https://en.wiktionary.org/wiki/flâner#French"
+    },
+    {
+      "text": "Flâner was first used in French in the 19th century, borrowed from the Norman verb flan(n)er.",
+      "source_url": "https://en.wiktionary.org/wiki/flâner#French"
+    }
+  ],
+  "related_english": [
+    "wander",
+    "loiter",
+    "stroll"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — flâner",
+      "url": "https://en.wiktionary.org/wiki/flâner#French",
+      "license": "CC BY-SA 4.0",
+      "revid": 86528769
+    },
+    {
+      "title": "Wikipedia — French language",
+      "url": "https://en.wikipedia.org/wiki/French language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388746998
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

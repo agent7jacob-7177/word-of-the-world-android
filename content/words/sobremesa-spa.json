@@ -1,0 +1,88 @@
+{
+  "id": "sobremesa-spa",
+  "word": "sobremesa",
+  "transliteration": "sobremesa",
+  "ipa": "/sobɾeˈmesa/",
+  "part_of_speech": "noun",
+  "meaning": "The tradition of relaxing at the table after a meal; conversation held during this time.",
+  "literal_meaning": "upon the table",
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 636 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    }
+  ],
+  "continent": "Europe",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sobre- + mesa",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "A compound of the prefix sobre- (upon/over) and mesa (table)."
+    }
+  ],
+  "culture": "Sobremesa refers to the Spanish tradition of lingering at the table to relax and converse after finishing a meal. During this time, people engage in free conversation, and depending on local habits, they may be served coffee, tea, a small liqueur, or aguardiente, or smoke a cigar. This social practice is culturally significant enough that the 'sobremesa hour' is recognized as one of Spain's main television primetime slots, highlighting the importance of this post-meal social period in daily life.",
+  "facts": [
+    {
+      "text": "Sobremesa is the Spanish tradition of relaxing at the table after a meal, during which conversation is freely had.",
+      "source_url": "https://en.wikipedia.org/wiki/Sobremesa"
+    },
+    {
+      "text": "The word literally translates to 'upon the table' and is formed from the prefix sobre- and the noun mesa.",
+      "source_url": "https://en.wiktionary.org/wiki/sobremesa#Spanish"
+    },
+    {
+      "text": "The 'sobremesa hour' is considered one of Spain's main television primetime slots.",
+      "source_url": "https://en.wikipedia.org/wiki/Sobremesa"
+    }
+  ],
+  "related_english": [
+    "after-dinner conversation",
+    "lingering at the table"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — sobremesa",
+      "url": "https://en.wiktionary.org/wiki/sobremesa#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 94572327
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388356391
+    },
+    {
+      "title": "Wikipedia — Sobremesa",
+      "url": "https://en.wikipedia.org/wiki/Sobremesa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1366398215
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

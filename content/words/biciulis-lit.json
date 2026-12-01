@@ -1,0 +1,77 @@
+{
+  "id": "biciulis-lit",
+  "word": "bičiulis",
+  "transliteration": "bičiulis",
+  "ipa": "[bʲɪˈt͡ʃʲʊ̟lʲɪs]",
+  "part_of_speech": "noun",
+  "meaning": "comrade, pal, buddy",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Lithuanian",
+    "native_name": "lietuvių kalba",
+    "iso639_3": "lit",
+    "family_path": [
+      "Indo-European",
+      "Baltic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 4.0 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "LT",
+      "name": "Lithuania",
+      "lat": 54.4,
+      "lon": 25.3
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bičiulis",
+      "language": "Lithuanian",
+      "era": "unknown",
+      "note": "From bi̇̀čius (“beekeeper”) +‎ -ulis, from bitė (“bee”), referring to those with whom one shares bees and their products such as honey."
+    }
+  ],
+  "culture": "Lithuanian is an East Baltic language within the Baltic branch of the Indo-European family. It is the language of Lithuanians and the official language of Lithuania, as well as one of the official languages of the European Union. Around half a million inhabitants of Lithuania of non-Lithuanian background speak Lithuanian daily as a second language. Lithuanian is closely related to neighbouring Latvian, though the two languages are not mutually intelligible. It is written in a Latin script. Some linguists consider it to be the most conservative of the existing Indo-European languages, retaining features of the Proto-Indo-European language that have otherwise been lost.",
+  "facts": [
+    {
+      "text": "Bičiulis is a Lithuanian word meaning comrade, pal, or buddy.",
+      "source_url": "https://en.wiktionary.org/wiki/bičiulis#Lithuanian"
+    },
+    {
+      "text": "The etymology derives from bi̇̀čius (“beekeeper”) +‎ -ulis, from bitė (“bee”), referring to sharing bees and honey.",
+      "source_url": "https://en.wiktionary.org/wiki/bičiulis#Lithuanian"
+    }
+  ],
+  "related_english": [
+    "comrade",
+    "pal",
+    "buddy"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bičiulis",
+      "url": "https://en.wiktionary.org/wiki/bičiulis#Lithuanian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92279765
+    },
+    {
+      "title": "Wikipedia — Lithuanian language",
+      "url": "https://en.wikipedia.org/wiki/Lithuanian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383612700
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

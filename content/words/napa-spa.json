@@ -1,0 +1,79 @@
+{
+  "id": "napa-spa",
+  "word": "ñapa",
+  "transliteration": "ñapa",
+  "ipa": "/ˈɲapa/",
+  "part_of_speech": "noun",
+  "meaning": "a little something extra that a merchant gives a buyer as a bonus",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 636 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CO",
+      "name": "Colombia",
+      "lat": 4.57,
+      "lon": -74.29
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ñapa",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Variant of yapa, from Quechua yapa, yapay."
+    }
+  ],
+  "culture": "The term ñapa belongs to the Spanish language, a Romance language from the Indo-European family that evolved from Vulgar Latin on the Iberian Peninsula. Spanish is a global language with hundreds of millions of speakers, primarily in the Americas and Spain, and serves as an official language in 21 countries. It is the world's second-most spoken native language and the most widely spoken Romance language. The language's spread to overseas locations, particularly the Americas, was spurred by Spanish colonialism in the early modern period.",
+  "facts": [
+    {
+      "text": "The Spanish word ñapa is a variant of yapa, which comes from the Quechua word yapa, derived from yapay.",
+      "source_url": "https://en.wiktionary.org/wiki/ñapa#Spanish"
+    },
+    {
+      "text": "The definition of ñapa includes something added by a merchant to complete a requested amount or given as a bonus gratuity.",
+      "source_url": "https://en.wiktionary.org/wiki/ñapa#Spanish"
+    }
+  ],
+  "related_english": [
+    "lagniappe",
+    "gratuity",
+    "bonus"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ñapa",
+      "url": "https://en.wiktionary.org/wiki/ñapa#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 84539702
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388356391
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b; region/family metadata accepted by agent07",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

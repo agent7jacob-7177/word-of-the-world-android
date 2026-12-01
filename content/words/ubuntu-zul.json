@@ -1,0 +1,96 @@
+{
+  "id": "ubuntu-zul",
+  "word": "ubuntu",
+  "transliteration": "ubuntu",
+  "ipa": "/uɓúːntu/",
+  "part_of_speech": "noun",
+  "meaning": "humaneness and solidarity; humanity",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Zulu",
+    "native_name": "isiZulu",
+    "iso639_3": "zul",
+    "family_path": [
+      "Niger-Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 13.56 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -30.5595,
+      "lon": 22.9375
+    }
+  ],
+  "continent": "Africa",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*bʊ̀ntʊ̀",
+      "language": "Proto-Bantu",
+      "era": "unknown",
+      "note": "Inherited from Proto-Bantu *bʊ̀ntʊ̀."
+    },
+    {
+      "form": "ubuntu",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Zulu, also known by its endonym isiZulu, is a Southern Bantu language of the Nguni branch spoken in, and indigenous to, Southern Africa. Zulu is the most widely spoken home language in South Africa, becoming one of the country's 12 official languages in 1994. The term Ubuntu originates from the Nguni philosophy of ubuntu, which translates roughly as \"humanity to others\" or \"I am what I am because of who we all are.\" This concept is referenced in the name of the Ubuntu Linux distribution, which is based on Debian and developed by Canonical.",
+  "facts": [
+    {
+      "text": "Zulu is a Southern Bantu language of the Nguni branch spoken in Southern Africa, with about 13.56 million native speakers primarily in KwaZulu-Natal.",
+      "source_url": "https://en.wikipedia.org/wiki/Zulu language"
+    },
+    {
+      "text": "The name Ubuntu comes from the Nguni philosophy of ubuntu, which translates roughly as \"humanity to others\" or \"I am what I am because of who we all are\".",
+      "source_url": "https://en.wikipedia.org/wiki/Ubuntu"
+    },
+    {
+      "text": "Ubuntu is a Linux distribution based on Debian and composed primarily of free and open-source software, developed by Canonical and a community of contributors.",
+      "source_url": "https://en.wikipedia.org/wiki/Ubuntu"
+    }
+  ],
+  "related_english": [
+    "humanity",
+    "solidarity",
+    "humaneness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ubuntu",
+      "url": "https://en.wiktionary.org/wiki/ubuntu#Zulu",
+      "license": "CC BY-SA 4.0",
+      "revid": 94575675
+    },
+    {
+      "title": "Wikipedia — Zulu language",
+      "url": "https://en.wikipedia.org/wiki/Zulu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388379739
+    },
+    {
+      "title": "Wikipedia — Ubuntu",
+      "url": "https://en.wikipedia.org/wiki/Ubuntu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388531329
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

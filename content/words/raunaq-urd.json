@@ -1,0 +1,88 @@
+{
+  "id": "raunaq-urd",
+  "word": "رونق",
+  "transliteration": "raunaq",
+  "ipa": "/ɾɔː.nəq/",
+  "part_of_speech": "noun",
+  "meaning": "splendour or glow; also the liveliness and bustle of a place",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Urdu",
+    "native_name": "اُردُو",
+    "iso639_3": "urd",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Perso-Arabic",
+    "speakers_approx": "about 78 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PK",
+      "name": "Pakistan",
+      "lat": 30.0,
+      "lon": 69.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "رونق",
+      "language": "Urdu",
+      "era": "unknown",
+      "note": "Borrowed from Classical Persian رَوْنَق (rawnaq), which was itself borrowed from Arabic رَوْنَق (rawnaq). First attested in c. 1564 as Middle Hindi رونق."
+    }
+  ],
+  "culture": "The word raunaq describes the vibrant energy, brightness, and bustling atmosphere of a place or person. In Urdu, it captures the 'glow' of a face or the 'liveliness' of a gathering, reflecting a cultural appreciation for social warmth and visual brilliance. Urdu, an Indo-Aryan language spoken primarily in South Asia, serves as the national language and lingua franca of Pakistan. It shares a close linguistic relationship with Hindi, forming the Hindustani continuum, but distinguishes itself through the use of a Perso-Arabic script and vocabulary borrowed from Persian and Arabic. With approximately 246 million speakers, it holds official status in Pakistan and is recognized in the Eighth Schedule of the Indian Constitution.",
+  "facts": [
+    {
+      "text": "Raunaq is borrowed from Classical Persian رَوْنَق (rawnaq), which was borrowed from Arabic رَوْنَق (rawnaq).",
+      "source_url": "https://en.wiktionary.org/wiki/رونق#Urdu"
+    },
+    {
+      "text": "Urdu is an Indo-Aryan language spoken primarily in South Asia and is the national language and lingua franca of Pakistan.",
+      "source_url": "https://en.wikipedia.org/wiki/Urdu"
+    },
+    {
+      "text": "According to 2026 estimates by Ethnologue, Urdu is the 10th-most widely spoken language in the world, with 246 million total speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Urdu"
+    }
+  ],
+  "related_english": [
+    "splendour",
+    "brilliance",
+    "liveliness",
+    "bustlingness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — رونق",
+      "url": "https://en.wiktionary.org/wiki/رونق#Urdu",
+      "license": "CC BY-SA 4.0",
+      "revid": 95810481
+    },
+    {
+      "title": "Wikipedia — Urdu",
+      "url": "https://en.wikipedia.org/wiki/Urdu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388271514
+    },
+    {
+      "title": "Wikipedia — Raunaq",
+      "url": "https://en.wikipedia.org/wiki/Raunaq",
+      "license": "CC BY-SA 4.0",
+      "revid": 1341574726
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

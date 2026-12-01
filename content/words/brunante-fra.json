@@ -1,0 +1,78 @@
+{
+  "id": "brunante-fra",
+  "word": "brunante",
+  "transliteration": "brunante",
+  "ipa": "/bʁy.nɑ̃t/",
+  "part_of_speech": "noun",
+  "meaning": "dusk, twilight",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "French",
+    "native_name": "français",
+    "iso639_3": "fra",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 310 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 61.5,
+      "lon": -98.1
+    }
+  ],
+  "continent": "North America",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "brun + -ante",
+      "language": "French",
+      "era": "unknown",
+      "note": "From brun +‎ -ante."
+    }
+  ],
+  "culture": "The term brunante is used in North America to refer to dusk or twilight. It belongs to the French language, a Romance language of the Indo-European family that descended from the Vulgar Latin of the Roman Empire. French was influenced by native Celtic languages of Northern Roman Gaul and the Germanic Frankish language. It is spoken as a first language in Canada, specifically in Quebec, among other regions. French is an official language in 26 countries and is widely spoken across Europe, Africa, and the Americas.",
+  "facts": [
+    {
+      "text": "In North America, brunante is a French word meaning dusk or twilight.",
+      "source_url": "https://en.wiktionary.org/wiki/brunante#French"
+    },
+    {
+      "text": "The word is formed from brun +‎ -ante.",
+      "source_url": "https://en.wiktionary.org/wiki/brunante#French"
+    }
+  ],
+  "related_english": [
+    "dusk",
+    "twilight",
+    "brownness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — brunante",
+      "url": "https://en.wiktionary.org/wiki/brunante#French",
+      "license": "CC BY-SA 4.0",
+      "revid": 90726681
+    },
+    {
+      "title": "Wikipedia — French language",
+      "url": "https://en.wikipedia.org/wiki/French language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388746998
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

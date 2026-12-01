@@ -1,0 +1,101 @@
+{
+  "id": "morin-khuur-mon",
+  "word": "морин хуур",
+  "transliteration": "morin khuur",
+  "ipa": "[mœ.rɪ̆ŋ χoːr]",
+  "part_of_speech": "noun",
+  "meaning": "horse-head fiddle (string instrument with a carved horse head on top)",
+  "literal_meaning": "fiddle with a horse's head",
+  "example": null,
+  "language": {
+    "name": "Mongolian",
+    "native_name": "Монгол",
+    "iso639_3": "mon",
+    "family_path": [
+      "Mongolic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MN",
+      "name": "Mongolia",
+      "lat": 46.8,
+      "lon": 102.9
+    },
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    },
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 62.0,
+      "lon": 96.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "morin toluɣayi-tayi kuɣur",
+      "language": "Classical Mongolian",
+      "era": "unknown",
+      "note": "Derived from Classical Mongolian meaning “fiddle with a horse's head”."
+    }
+  ],
+  "culture": "The morin khuur, also known as the horsehead fiddle, is a traditional Mongolian bowed string instrument distinguished by a carved horse head on its neck. It holds a prominent place in Mongolian culture as one of the most important musical instruments of the Mongol people and is widely regarded as a national symbol of Mongolia. Recognizing its cultural significance, UNESCO has inscribed the morin khuur as one of the Masterpieces of the Oral and Intangible Heritage of Humanity. The instrument is central to the musical traditions of ethnic Mongols and related Mongolic peoples across modern Mongolia, Inner Mongolia in China, and Buryatia in Russia.",
+  "facts": [
+    {
+      "text": "The morin khuur is a traditional Mongolian bowed string instrument with a carved horse head on top.",
+      "source_url": "https://en.wikipedia.org/wiki/Morin khuur"
+    },
+    {
+      "text": "It is considered a symbol of the nation of Mongolia and is one of the most important musical instruments of the Mongol people.",
+      "source_url": "https://en.wikipedia.org/wiki/Morin khuur"
+    },
+    {
+      "text": "The word is derived from Classical Mongolian, literally meaning “fiddle with a horse's head”.",
+      "source_url": "https://en.wiktionary.org/wiki/морин хуур#Mongolian"
+    },
+    {
+      "text": "Mongolian is the principal language of the Mongolic language family, spoken by 5–6 million people in Mongolia, China, and Russia.",
+      "source_url": "https://en.wikipedia.org/wiki/Mongolian language"
+    }
+  ],
+  "related_english": [
+    "horse-head fiddle",
+    "horsehead fiddle"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — морин хуур",
+      "url": "https://en.wiktionary.org/wiki/морин хуур#Mongolian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92919914
+    },
+    {
+      "title": "Wikipedia — Mongolian language",
+      "url": "https://en.wikipedia.org/wiki/Mongolian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384656313
+    },
+    {
+      "title": "Wikipedia — Morin khuur",
+      "url": "https://en.wikipedia.org/wiki/Morin khuur",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381580051
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

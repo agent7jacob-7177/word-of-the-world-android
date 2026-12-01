@@ -1,0 +1,95 @@
+{
+  "id": "lahpet-mya",
+  "word": "လက်ဖက်",
+  "transliteration": "lahpet",
+  "ipa": "/ləpʰɛʔ/",
+  "part_of_speech": "noun",
+  "meaning": "the tea plant; also pickled tea leaves, mixed with other ingredients as a local delicacy",
+  "literal_meaning": "perhaps \"tea leaf\"",
+  "example": null,
+  "language": {
+    "name": "Burmese",
+    "native_name": "Burmese",
+    "iso639_3": "mya",
+    "family_path": [
+      "Sino-Tibetan",
+      "Tibeto-Burman",
+      "Lolo-Burmese"
+    ],
+    "script": "Myanmar",
+    "speakers_approx": "42.9 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MM",
+      "name": "Myanmar",
+      "lat": 19.7,
+      "lon": 95.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "လက် (lak)",
+      "language": "Burmese",
+      "era": "unknown",
+      "note": "Theorized to be from Proto-Sino-Tibetan *s-la (“leaf; tea”)."
+    },
+    {
+      "stage": 2,
+      "form": "ဖက် (hpak)",
+      "language": "Burmese",
+      "era": "unknown",
+      "note": "Meaning “leaf” or “to embrace”."
+    }
+  ],
+  "culture": "Lahpet is a national delicacy in Myanmar, regarded as a significant part of Burmese society and a traditional gesture of hospitality served to guests. It consists of fermented or pickled tea leaves, often mixed with other ingredients, and is unique to this region where tea is consumed both as a drink and an eaten delicacy. A popular expression highlights its status: \"Of all the leaves, lahpet's the best.\" The word itself reflects the physical act of handling tea, combining elements for \"arm\" and \"embrace,\" which also relates to historical units of measure based on the amount held in a cupped hand or encircled by arms.",
+  "facts": [
+    {
+      "text": "Lahpet is Burmese for fermented or pickled tea and is regarded as a national delicacy that plays a significant role in Burmese society.",
+      "source_url": "https://en.wikipedia.org/wiki/Lahpet"
+    },
+    {
+      "text": "The word လက်ဖက် (lahpet) is theorized to derive from an element meaning leaf or tea and an element meaning leaf or to embrace.",
+      "source_url": "https://en.wiktionary.org/wiki/လက်ဖက်#Burmese"
+    },
+    {
+      "text": "In English-speaking areas, laphet is most commonly encountered in the phrase \"tea leaf salad\" (လက်ဖက်သုပ်).",
+      "source_url": "https://en.wikipedia.org/wiki/Lahpet"
+    }
+  ],
+  "related_english": [
+    "tea",
+    "pickled tea",
+    "tea leaf salad"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — လက်ဖက်",
+      "url": "https://en.wiktionary.org/wiki/လက်ဖက်#Burmese",
+      "license": "CC BY-SA 4.0",
+      "revid": 89955770
+    },
+    {
+      "title": "Wikipedia — Burmese language",
+      "url": "https://en.wikipedia.org/wiki/Burmese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388204808
+    },
+    {
+      "title": "Wikipedia — Lahpet",
+      "url": "https://en.wikipedia.org/wiki/Lahpet",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385498366
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

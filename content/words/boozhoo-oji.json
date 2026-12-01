@@ -1,0 +1,104 @@
+{
+  "id": "boozhoo-oji",
+  "word": "boozhoo",
+  "transliteration": "boozhoo",
+  "ipa": "/boːʒoː/",
+  "part_of_speech": "interjection",
+  "meaning": "hello! greetings! welcome!",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Ojibwe",
+    "native_name": "Ojibwemowin",
+    "iso639_3": "oji",
+    "family_path": [
+      "Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 56.1304,
+      "lon": -106.3468
+    },
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 37.0902,
+      "lon": -95.7129
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bonjour",
+      "language": "French",
+      "era": "unknown",
+      "note": "Possibly from French bonjour or a clipping of Nanaboozhoo/Wanaboozhoo."
+    },
+    {
+      "stage": 2,
+      "form": "Nanaboozhoo/Wanaboozhoo",
+      "language": "Ojibwe",
+      "era": "unknown",
+      "note": "Possibly a clipping of the culture hero's name Nanaboozhoo or Wanaboozhoo."
+    },
+    {
+      "stage": 3,
+      "form": "boozhoo",
+      "language": "Ojibwe",
+      "era": "unknown",
+      "note": "Cognate with Ottawa boozhoo, Potawatomi bozho, and Menominee posoh."
+    }
+  ],
+  "culture": "Boozhoo is an Ojibwe word used for greetings. In some communities, it is slightly more formal than aaniin, while in others, only one of these words is commonly used. Ojibwemowin is an indigenous language of the Algonquian family, spoken in Canada from southwestern Quebec through Ontario, Manitoba, and parts of Saskatchewan, and in the United States from Michigan to Wisconsin and Minnesota. It comprises the second most commonly spoken First Nations language in Canada and the fourth most widely spoken Native American language in the US or Canada. The language is considered relatively healthy, with immersion schools like the Waadookodaading Ojibwe Language Immersion School in Wisconsin teaching children in Ojibwe only.",
+  "facts": [
+    {
+      "text": "Boozhoo is an Ojibwe word meaning welcome, greetings, hello, or hi.",
+      "source_url": "https://en.wiktionary.org/wiki/boozhoo#Ojibwe"
+    },
+    {
+      "text": "The word is cognate with Ottawa boozhoo, Potawatomi bozho, and Menominee posoh.",
+      "source_url": "https://en.wiktionary.org/wiki/boozhoo#Ojibwe"
+    },
+    {
+      "text": "Ojibwemowin is spoken in Canada from southwestern Quebec through Ontario, Manitoba, and parts of Saskatchewan, and in the United States from Michigan to Wisconsin and Minnesota.",
+      "source_url": "https://en.wikipedia.org/wiki/Ojibwe language"
+    },
+    {
+      "text": "The Waadookodaading Ojibwe Language Immersion School in Hayward, Wisconsin, teaches children in Ojibwe only.",
+      "source_url": "https://en.wikipedia.org/wiki/Ojibwe language"
+    }
+  ],
+  "related_english": [
+    "hello",
+    "greetings",
+    "welcome"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — boozhoo",
+      "url": "https://en.wiktionary.org/wiki/boozhoo#Ojibwe",
+      "license": "CC BY-SA 4.0",
+      "revid": 89869870
+    },
+    {
+      "title": "Wikipedia — Ojibwe language",
+      "url": "https://en.wikipedia.org/wiki/Ojibwe language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126422
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

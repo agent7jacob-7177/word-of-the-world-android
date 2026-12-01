@@ -1,0 +1,89 @@
+{
+  "id": "tianguis-spa",
+  "word": "tianguis",
+  "transliteration": "tianguis",
+  "ipa": "/ˈtjanɡis/",
+  "part_of_speech": "noun",
+  "meaning": "An open-air market or street market selling a wide range of goods, from traditional produce to modern items.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 519 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 19.4326,
+      "lon": -99.1332
+    }
+  ],
+  "continent": "North America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tiyānquiztli",
+      "language": "Classical Nahuatl",
+      "era": "unknown",
+      "note": "Borrowed from Classical Nahuatl tiyānquiztli, meaning 'it is a street market; marketplace'."
+    }
+  ],
+  "culture": "The tianguis is a traditional open-air market found in Mexico and Central America, with roots extending back to the pre-Hispanic period. The word originates from the Classical Nahuatl term tiyānquiztli, the language of the Aztec Empire. These markets continue to operate largely unchanged today, serving as vital community hubs where vendors sell a mix of traditional goods like agriculture supplies and modern, mass-produced items. While rural tianguis often feature local produce and livestock, urban versions focus more on general merchandise. Specialized tianguis events are also held for holidays like Christmas or for specific items such as cars and art, reflecting the enduring cultural importance of these gathering places in Spanish-speaking regions of the Americas.",
+  "facts": [
+    {
+      "text": "A tianguis is an open-air market or bazaar traditionally held on certain market days in towns or city neighborhoods in Mexico and Central America.",
+      "source_url": "https://en.wikipedia.org/wiki/Tianguis"
+    },
+    {
+      "text": "The word tianguis comes from tiyānquiztli or tianquiztli in Classical Nahuatl, the language of the Aztec Empire.",
+      "source_url": "https://en.wikipedia.org/wiki/Tianguis"
+    },
+    {
+      "text": "The tianguis tradition has its roots well into the pre-Hispanic period and continues in many cases essentially unchanged into the present day.",
+      "source_url": "https://en.wikipedia.org/wiki/Tianguis"
+    }
+  ],
+  "related_english": [
+    "street market",
+    "flea market",
+    "bazaar"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tianguis",
+      "url": "https://en.wiktionary.org/wiki/tianguis#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 88130373
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388356391
+    },
+    {
+      "title": "Wikipedia — Tianguis",
+      "url": "https://en.wikipedia.org/wiki/Tianguis",
+      "license": "CC BY-SA 4.0",
+      "revid": 1369062131
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "kundiman-tgl",
+  "word": "kundiman",
+  "transliteration": "kundiman",
+  "ipa": "/kunˈdiman/",
+  "part_of_speech": "noun",
+  "meaning": "a genre of native love songs or serenades",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tagalog",
+    "native_name": "Tagalog",
+    "iso639_3": "tgl",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 33 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 14.5,
+      "lon": 121.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kundiman",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": "The name is possibly due to the strong association of love to the color of the cloth. Compare with Cebuano, Hiligaynon, Calamian Tagbanwa, Palawan Batak, and Hanunoo kundiman."
+    }
+  ],
+  "culture": "Kundiman is a genre of traditional Filipino ballads characterized by romantic themes and a smooth, flowing rhythm with dramatic intervals. It emerged as an art song at the end of the 19th century and was formalized by composers like Francisco Santiago and Nicanor Abelardo, who blended verse and music. Traditionally, it served as the means of serenade in the Philippines. The lyrics are written in Tagalog, and while it is now a prominent art form, the singing tradition is said to have existed in the Visayan Islands before the Tagalogs adopted it.",
+  "facts": [
+    {
+      "text": "Kundiman is a genre of traditional Filipino ballads, predominantly with romantic themes, where the lyrics are written in Tagalog.",
+      "source_url": "https://en.wikipedia.org/wiki/Kundiman"
+    },
+    {
+      "text": "The kundiman emerged as an art song at the end of the 19th century and was formalized by Filipino composers such as Francisco Santiago and Nicanor Abelardo.",
+      "source_url": "https://en.wikipedia.org/wiki/Kundiman"
+    },
+    {
+      "text": "Tagalog is an Austronesian language spoken as a first language by the ethnic Tagalog people, who make up a quarter of the population of the Philippines.",
+      "source_url": "https://en.wikipedia.org/wiki/Tagalog language"
+    }
+  ],
+  "related_english": [
+    "love song",
+    "serenade",
+    "ballad"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kundiman",
+      "url": "https://en.wiktionary.org/wiki/kundiman#Tagalog",
+      "license": "CC BY-SA 4.0",
+      "revid": 87826425
+    },
+    {
+      "title": "Wikipedia — Tagalog language",
+      "url": "https://en.wikipedia.org/wiki/Tagalog language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387907451
+    },
+    {
+      "title": "Wikipedia — Kundiman",
+      "url": "https://en.wikipedia.org/wiki/Kundiman",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388288694
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

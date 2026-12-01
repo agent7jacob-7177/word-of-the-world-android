@@ -1,0 +1,82 @@
+{
+  "id": "khushi-urd",
+  "word": "خوشی",
+  "transliteration": "khushi",
+  "ipa": "/xʊ.ʃiː/",
+  "part_of_speech": "noun",
+  "meaning": "happiness; pleasure; delight; joy",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Urdu",
+    "native_name": "اُرْدُو",
+    "iso639_3": "urd",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Arabic (revised Perso-Arabic)",
+    "speakers_approx": "about 78 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PK",
+      "name": "Pakistan",
+      "lat": 33.0,
+      "lon": 72.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "خْوَشِی (xwašī)",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "Borrowed from Classical Persian خْوَشِی (xwašī), compare Iranian Persian خوشی (xoši)."
+    }
+  ],
+  "culture": "Urdu is an Indo-Aryan language spoken primarily in South Asia, serving as the national language and lingua franca of Pakistan. In India, it holds Eighth Schedule status and official recognition in several states. Urdu and Hindi share a common grammatical and phonological base, often referred to as Hindustani, making them mutually intelligible in colloquial speech. However, formal Urdu draws significant vocabulary from Persian and Arabic, while formal Hindi draws from Sanskrit. The language originated in the Delhi region around the Ganga-Yamuna doab, where Khari Boli was spoken. It replaced Persian as the official language of the British East India Company in 1837. With an estimated 246 million speakers, Urdu ranks as the 10th-most widely spoken language globally.",
+  "facts": [
+    {
+      "text": "Urdu is an Indo-Aryan language of the Indo-European family spoken primarily in South Asia and is the national language of Pakistan.",
+      "source_url": "https://en.wikipedia.org/wiki/Urdu"
+    },
+    {
+      "text": "The word خوشی (khushi) is borrowed from Classical Persian خْوَشِی (xwašī).",
+      "source_url": "https://en.wiktionary.org/wiki/خوشی#Urdu"
+    },
+    {
+      "text": "In 1837, Urdu became an official language of the British East India Company, replacing Persian across northern India.",
+      "source_url": "https://en.wikipedia.org/wiki/Urdu"
+    }
+  ],
+  "related_english": [
+    "happiness",
+    "pleasure",
+    "delight",
+    "joy"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — خوشی",
+      "url": "https://en.wiktionary.org/wiki/خوشی#Urdu",
+      "license": "CC BY-SA 4.0",
+      "revid": 95666381
+    },
+    {
+      "title": "Wikipedia — Urdu",
+      "url": "https://en.wikipedia.org/wiki/Urdu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388271514
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

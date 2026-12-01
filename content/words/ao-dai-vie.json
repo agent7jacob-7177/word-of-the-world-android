@@ -1,0 +1,86 @@
+{
+  "id": "ao-dai-vie",
+  "word": "áo dài",
+  "transliteration": "áo dài",
+  "ipa": "[ʔaːw˧˦ zaːj˨˩]",
+  "part_of_speech": "noun",
+  "meaning": "A traditional Vietnamese outfit consisting of a long split tunic worn over silk trousers.",
+  "literal_meaning": "long tunic",
+  "example": null,
+  "language": {
+    "name": "Vietnamese",
+    "native_name": "tiếng Việt",
+    "iso639_3": "vie",
+    "family_path": [
+      "Austroasiatic",
+      "Vietic"
+    ],
+    "script": "Latin (chữ Quốc ngữ)",
+    "speakers_approx": "about 86 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VN",
+      "name": "Vietnam",
+      "lat": 14.0,
+      "lon": 108.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "áo + dài",
+      "language": "Vietnamese",
+      "era": "unknown",
+      "note": "A compound of áo ('top; outfit') and dài ('long')."
+    }
+  ],
+  "culture": "The áo dài is a traditional Vietnamese outfit that serves as formalwear for both men and women. While the term historically referred to a diverse range of long gowns, the currently most common usage describes a Francized design by Nguyễn Cát Tường, known as 'áo dài Le Mur'. This specific version is a women's close-fitting design featuring a shirt made of two pieces of cloth sewn together and fastened with buttons. Other interpretations of the term include older designs such as the five-piece áo ngũ thân or the four-piece áo tứ thân, reflecting a broader category of garments rather than a single style.",
+  "facts": [
+    {
+      "text": "The term áo dài literally translates to 'long tunic' and refers to a traditional Vietnamese outfit consisting of a long split tunic worn over silk trousers.",
+      "source_url": "https://en.wikipedia.org/wiki/Áo dài"
+    },
+    {
+      "text": "Vietnamese is an Austroasiatic language primarily spoken throughout Vietnam, where it is the official language, and is written using a Latin-based alphabet known as chữ Quốc ngữ.",
+      "source_url": "https://en.wikipedia.org/wiki/Vietnamese language"
+    },
+    {
+      "text": "The currently most common usage of the term áo dài refers to a Francized design by Nguyễn Cát Tường, which is expressly a women's close-fitting design whose shirt is two pieces of cloth sewn together and fastened with buttons.",
+      "source_url": "https://en.wikipedia.org/wiki/Áo dài"
+    }
+  ],
+  "related_english": [
+    "long tunic",
+    "Vietnamese dress"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — áo dài",
+      "url": "https://en.wiktionary.org/wiki/áo dài#Vietnamese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95452543
+    },
+    {
+      "title": "Wikipedia — Vietnamese language",
+      "url": "https://en.wikipedia.org/wiki/Vietnamese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386811019
+    },
+    {
+      "title": "Wikipedia — Áo dài",
+      "url": "https://en.wikipedia.org/wiki/Áo dài",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388686240
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "nunchi-kor",
+  "word": "눈치",
+  "transliteration": "nunchi",
+  "ipa": "[nuɲt͡ɕʰi]",
+  "part_of_speech": "noun",
+  "meaning": "the ability to sense the right and wrong things to do in a situation",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Korean",
+    "native_name": "한국어",
+    "iso639_3": "kor",
+    "family_path": [
+      "Koreanic"
+    ],
+    "script": "Hangul",
+    "speakers_approx": "81 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KR",
+      "name": "South Korea",
+      "lat": 35.9078,
+      "lon": 127.7669
+    },
+    {
+      "country_iso2": "KP",
+      "name": "North Korea",
+      "lat": 40.3397,
+      "lon": 127.5101
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "눈츼",
+      "language": "Early Modern Korean",
+      "era": "unknown",
+      "note": "First attested in the Yeogeo yuhae (1690), derived from 눈 (eye) with an unknown suffix."
+    }
+  ],
+  "culture": "Nunchi is a Korean concept signifying the subtle art and ability to listen and gauge others' moods. Literally translated as 'eye-measure', it is of central importance to the dynamics of interpersonal relationships in Korean society. The concept relies on an understanding of one's status relative to the person with whom they are interacting and can be seen as the embodiment of skills necessary to communicate effectively in a high context culture. In Western culture, nunchi is often described as the concept of emotional intelligence. It is closely related to the broader concept of paralanguage, emphasizing non-verbal cues and social awareness.",
+  "facts": [
+    {
+      "text": "Nunchi first appears in the 17th century as nunch'ŭi (眼勢), meaning 'eye force/power'.",
+      "source_url": "https://en.wikipedia.org/wiki/Nunchi"
+    },
+    {
+      "text": "Nunchi is closely related to the broader concept of paralanguage but also relies on an understanding of one's status relative to the person with whom they are interacting.",
+      "source_url": "https://en.wikipedia.org/wiki/Nunchi"
+    }
+  ],
+  "related_english": [
+    "emotional intelligence",
+    "social awareness",
+    "reading the room"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 눈치",
+      "url": "https://en.wiktionary.org/wiki/눈치#Korean",
+      "license": "CC BY-SA 4.0",
+      "revid": 83858435
+    },
+    {
+      "title": "Wikipedia — Korean language",
+      "url": "https://en.wikipedia.org/wiki/Korean language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384914688
+    },
+    {
+      "title": "Wikipedia — Nunchi",
+      "url": "https://en.wikipedia.org/wiki/Nunchi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1367373917
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

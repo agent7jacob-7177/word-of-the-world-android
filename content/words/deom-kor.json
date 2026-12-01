@@ -1,0 +1,89 @@
+{
+  "id": "deom-kor",
+  "word": "덤",
+  "transliteration": "deom",
+  "ipa": "[tɘ(ː)m]",
+  "part_of_speech": "noun",
+  "meaning": "bonus, extra, supplement, freebie",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Korean",
+    "native_name": "한국어",
+    "iso639_3": "kor",
+    "family_path": [
+      "Koreanic"
+    ],
+    "script": "Hangul",
+    "speakers_approx": "81 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KR",
+      "name": "South Korea",
+      "lat": 36.4,
+      "lon": 127.8
+    },
+    {
+      "country_iso2": "KP",
+      "name": "North Korea",
+      "lat": 40.1,
+      "lon": 127.2
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "덤",
+      "language": "Korean",
+      "era": "unknown",
+      "note": "Of native Korean origin, cognate with 더하다 (deohada, 'to add')."
+    }
+  ],
+  "culture": "The word deom refers to something given as a bonus, extra, or freebie. It is etymologically linked to the verb deohada, meaning 'to add'. In Korean culture, where social interactions are often guided by complex hierarchies and honorifics, the concept of giving an extra item or bonus can reflect hospitality or generosity. The language itself, spoken by approximately 81 million people across the Korean peninsula, utilizes the Hangul alphabet, which was developed in the 15th century. While the script is now primary, historical usage of Hanja (Chinese characters) and mixed script remains part of the linguistic heritage. The term deom captures a simple yet positive aspect of exchange, highlighting the value placed on receiving something additional without extra cost.",
+  "facts": [
+    {
+      "text": "Deom is a native Korean word meaning bonus, extra, supplement, or freebie.",
+      "source_url": "https://en.wiktionary.org/wiki/덤#Korean"
+    },
+    {
+      "text": "The word is cognate with 더하다 (deohada), which means 'to add'.",
+      "source_url": "https://en.wiktionary.org/wiki/덤#Korean"
+    }
+  ],
+  "related_english": [
+    "bonus",
+    "extra",
+    "freebie",
+    "supplement"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 덤",
+      "url": "https://en.wiktionary.org/wiki/덤#Korean",
+      "license": "CC BY-SA 4.0",
+      "revid": 91002284
+    },
+    {
+      "title": "Wikipedia — Korean language",
+      "url": "https://en.wikipedia.org/wiki/Korean language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384914688
+    },
+    {
+      "title": "Wikipedia — Deom",
+      "url": "https://en.wikipedia.org/wiki/Deom",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

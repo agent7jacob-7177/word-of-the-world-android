@@ -1,0 +1,92 @@
+{
+  "id": "daba-ary",
+  "word": "دابا",
+  "transliteration": "daba",
+  "ipa": "/daː.ba/",
+  "part_of_speech": "adverb",
+  "meaning": "now; right now; at present",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Moroccan Arabic",
+    "native_name": "العربية المغربية الدارجة",
+    "iso639_3": "ary",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Arabic",
+      "Maghrebi Arabic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 31 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MA",
+      "name": "Morocco",
+      "lat": 31.7917,
+      "lon": -7.0926
+    }
+  ],
+  "continent": "Africa",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "إِذَا بِ (ʔiḏā bi)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Inherited from the Classical Arabic phrase إِذَا بِ."
+    },
+    {
+      "form": "دابا",
+      "language": "Moroccan Arabic",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Moroccan Arabic, also known as Darija, is the vernacular form of Arabic spoken by the majority of the population in Morocco. While Modern Standard Arabic is used in formal contexts such as religious sermons, government communications, and news broadcasts, Moroccan Arabic is the predominant spoken language and features strongly in television entertainment, cinema, and commercial advertising. The language is part of the Maghrebi Arabic dialect continuum, making it mutually intelligible to some extent with Algerian and Tunisian Arabic. Regional variations exist, with metropolitan dialects from cities like Casablanca, Rabat, and Marrakesh often dominating media and influencing the standard form of the vernacular.",
+  "facts": [
+    {
+      "text": "The word دابا (daba) is inherited from the Arabic phrase إِذَا بِ (ʔiḏā bi).",
+      "source_url": "https://en.wiktionary.org/wiki/دابا#Moroccan Arabic"
+    },
+    {
+      "text": "Moroccan Arabic is spoken by 91.9% of the population of Morocco, with 80.6% considering it their native language.",
+      "source_url": "https://en.wikipedia.org/wiki/Moroccan Arabic"
+    },
+    {
+      "text": "While Modern Standard Arabic is used in formal situations, Moroccan Arabic is the predominant spoken language and has a strong presence in media and advertising.",
+      "source_url": "https://en.wikipedia.org/wiki/Moroccan Arabic"
+    }
+  ],
+  "related_english": [
+    "now",
+    "right now",
+    "at present"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — دابا",
+      "url": "https://en.wiktionary.org/wiki/دابا#Moroccan Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 93230783
+    },
+    {
+      "title": "Wikipedia — Moroccan Arabic",
+      "url": "https://en.wikipedia.org/wiki/Moroccan Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388287542
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

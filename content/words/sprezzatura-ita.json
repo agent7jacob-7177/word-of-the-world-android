@@ -1,0 +1,102 @@
+{
+  "id": "sprezzatura-ita",
+  "word": "sprezzatura",
+  "transliteration": "sprezzatura",
+  "ipa": "/spret.t͡saˈtu.ra/",
+  "part_of_speech": "noun",
+  "meaning": "nonchalance; the art of making something difficult look easy",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Italian",
+    "native_name": "italiano",
+    "iso639_3": "ita",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "68–85 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IT",
+      "name": "Italy",
+      "lat": 41.9,
+      "lon": 12.5
+    },
+    {
+      "country_iso2": "SM",
+      "name": "San Marino",
+      "lat": 43.76,
+      "lon": 12.44
+    },
+    {
+      "country_iso2": "CH",
+      "name": "Switzerland",
+      "lat": 46.82,
+      "lon": 8.33
+    },
+    {
+      "country_iso2": "VA",
+      "name": "Vatican City",
+      "lat": 41.9,
+      "lon": 12.45
+    }
+  ],
+  "continent": "Europe",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sprezzare + -tura",
+      "language": "Italian",
+      "era": "unknown",
+      "note": "Derived from sprezzare ('to despise') and the suffix -tura. It gained its specific sense of nonchalance from Baldassare Castiglione's 1528 work Il Cortegiano."
+    }
+  ],
+  "culture": "Sprezzatura originated in Baldassare Castiglione's 1528 book The Book of the Courtier, where it was defined as a certain nonchalance used to conceal all art and make actions appear effortless. This concept became central to Renaissance courtly behavior, describing the ability to hide the conscious effort behind difficult actions. The term has since entered English and is used in aesthetics, fashion, and art to describe a style that appears casually elegant or deliberately careless, such as wearing classical outfits in a way that seems slightly off, as if done in a hurry.",
+  "facts": [
+    {
+      "text": "The term sprezzatura first appeared in Baldassare Castiglione's 1528 The Book of the Courtier, where it is defined as 'a certain nonchalance, so as to conceal all art and make whatever one does or says appear to be without effort'.",
+      "source_url": "https://en.wikipedia.org/wiki/Sprezzatura"
+    },
+    {
+      "text": "In the aesthetic context, sprezzatura is used in fashion where classical outfits can be purposefully worn in a way that seems a bit off, as if the pieces of clothing were put on while in a hurry.",
+      "source_url": "https://en.wikipedia.org/wiki/Sprezzatura"
+    }
+  ],
+  "related_english": [
+    "studied carelessness",
+    "nonchalance",
+    "effortless grace"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — sprezzatura",
+      "url": "https://en.wiktionary.org/wiki/sprezzatura#Italian",
+      "license": "CC BY-SA 4.0",
+      "revid": 94572775
+    },
+    {
+      "title": "Wikipedia — Italian language",
+      "url": "https://en.wikipedia.org/wiki/Italian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387543320
+    },
+    {
+      "title": "Wikipedia — Sprezzatura",
+      "url": "https://en.wikipedia.org/wiki/Sprezzatura",
+      "license": "CC BY-SA 4.0",
+      "revid": 1379756007
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

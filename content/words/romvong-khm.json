@@ -1,0 +1,81 @@
+{
+  "id": "romvong-khm",
+  "word": "រាំវង់",
+  "transliteration": "romvong",
+  "ipa": "rāṃvṅ´",
+  "part_of_speech": "noun",
+  "meaning": "Romvong, a traditional Khmer dance form",
+  "literal_meaning": "circle dance",
+  "example": null,
+  "language": {
+    "name": "Khmer",
+    "native_name": "ខ្មែរ",
+    "iso639_3": "khm",
+    "family_path": [
+      "Austroasiatic"
+    ],
+    "script": "Khmer",
+    "speakers_approx": "about 19 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KH",
+      "name": "Cambodia",
+      "lat": 12.7,
+      "lon": 104.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "រាំ (rŏəm, “dance”) + វង់ (vŭəng, “circle”)",
+      "language": "Khmer",
+      "era": "unknown",
+      "note": "A compound of the words for dance and circle."
+    }
+  ],
+  "culture": "Romvong is a popular folk dance in Cambodia, Laos, Malaysia, and Thailand, characterized by men and women dancing together in a circle. The dance is slow and round, continuously moving in a circular manner while incorporating graceful hand movements and simple footwork. It is often part of traditional festivities, popular celebrations, and modern parties across the region. In Cambodia, the dance is also found among various ethnic groups, including the Bunong, Krung, Tampuan, and Brao people, reflecting its widespread cultural significance beyond just the dominant Khmer culture.",
+  "facts": [
+    {
+      "text": "Romvong is a type of Southeast Asian dance where both men and women dance in a circle.",
+      "source_url": "https://en.wikipedia.org/wiki/Romvong"
+    },
+    {
+      "text": "The word is formed from the Khmer words for dance (រាំ) and circle (វង់).",
+      "source_url": "https://en.wiktionary.org/wiki/រាំវង់#Khmer"
+    }
+  ],
+  "related_english": [
+    "circle dance",
+    "folk dance"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — រាំវង់",
+      "url": "https://en.wiktionary.org/wiki/រាំវង់#Khmer",
+      "license": "CC BY-SA 4.0",
+      "revid": 90359843
+    },
+    {
+      "title": "Wikipedia — Khmer language",
+      "url": "https://en.wikipedia.org/wiki/Khmer language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386739373
+    },
+    {
+      "title": "Wikipedia — Romvong",
+      "url": "https://en.wikipedia.org/wiki/Romvong",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384774594
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

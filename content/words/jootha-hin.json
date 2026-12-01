@@ -1,0 +1,88 @@
+{
+  "id": "jootha-hin",
+  "word": "जूठा",
+  "transliteration": "jootha",
+  "ipa": "/d͡ʒuː.ʈʰɑː/",
+  "part_of_speech": "adjective",
+  "meaning": "already partly eaten or used by someone else, especially of food or utensils, and so considered impure",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "iso639_3": "hin",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 345 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 28.6,
+      "lon": 77.2
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Prakrit जुट्ठ (juṭṭha)",
+      "language": "Prakrit",
+      "era": "unknown",
+      "note": "Inherited from Prakrit जुट्ठ (juṭṭha) + Middle Indo-Aryan -ka-, from Sanskrit जुष्ट (juṣṭa, “pleased”)."
+    },
+    {
+      "stage": 2,
+      "form": "Sanskrit जुष्ट (juṣṭa)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Meaning 'pleased', the ultimate source of the term."
+    }
+  ],
+  "culture": "The term jootha belongs to Hindi, an Indo-Aryan language of the Indo-European family written in the Devanagari script. Hindi serves as a lingua franca across much of North, Central, East, Western, and Northeast India, alongside English. It is an official language in ten states and six union territories, and one of the 22 scheduled languages of the Republic of India. Modern Standard Hindi is mutually intelligible with standard Urdu, forming the common base known as Hindi–Urdu or Hindustani. Hindi is the fourth-most-spoken first language globally and the fastest-growing language in India.",
+  "facts": [
+    {
+      "text": "The word jootha means partially eaten, consumed, or used by someone else, and figuratively impure, defiled, or tainted.",
+      "source_url": "https://en.wiktionary.org/wiki/जूठा#Hindi"
+    },
+    {
+      "text": "Hindi is an Indo-Aryan language written in the Devanagari script, serving as a lingua franca across much of North, Central, East, Western, and Northeast India.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    },
+    {
+      "text": "Hindi is the fourth-most-spoken first language in the world, after Mandarin, Spanish, and English.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    }
+  ],
+  "related_english": [
+    "partially eaten",
+    "used by someone else",
+    "impure"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — जूठा",
+      "url": "https://en.wiktionary.org/wiki/जूठा#Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 93575983
+    },
+    {
+      "title": "Wikipedia — Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387691449
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "banitsa-bul",
+  "word": "баница",
+  "transliteration": "banitsa",
+  "ipa": "[ˈbanit͡sɐ]",
+  "part_of_speech": "noun",
+  "meaning": "A traditional pie made in Bulgaria, prepared by layering a mixture of whisked eggs, plain yogurt, and pieces of white brined cheese between filo pastry and baking it.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Bulgarian",
+    "native_name": "български",
+    "iso639_3": "bul",
+    "family_path": [
+      "Indo-European",
+      "South Slavic",
+      "Eastern South Slavic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 6.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BG",
+      "name": "Bulgaria",
+      "lat": 42.7,
+      "lon": 25.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*gъbanica, *gybanica",
+      "language": "Proto-Slavic",
+      "era": "unknown",
+      "note": "From (South) Proto-Slavic *gъbanica, *gybanica (“bending, folding”), in reference to the manner of preparation of banitsa (through folding of pastry sheets)."
+    }
+  ],
+  "culture": "Banitsa is a staple of Bulgarian cuisine, traditionally served for breakfast with plain yogurt, ayran, or boza. It is enjoyed both hot and cold, and various regional varieties exist, such as spinach (spanachnik) or sweet milk (mlechna banitsa). On New Year's Eve, lucky charms like coins or symbolic objects are baked into the pie to bring health or longevity, a tradition similar to fortune cookies. The word itself reflects the cooking method, referring to the folding of the pastry sheets. Banitsa is also prepared in neighboring regions like North Macedonia and southeastern Serbia, where it may be known as gibanica.",
+  "facts": [
+    {
+      "text": "Banitsa is prepared by layering a mixture of whisked eggs, plain yogurt, and pieces of white brined cheese between filo pastry and then baking it in an oven.",
+      "source_url": "https://en.wikipedia.org/wiki/Banitsa"
+    },
+    {
+      "text": "The name banitsa comes from the Proto-Slavic words for bending or folding, referring to the folding of pastry sheets during preparation.",
+      "source_url": "https://en.wiktionary.org/wiki/баница#Bulgarian"
+    },
+    {
+      "text": "Bulgarian is an Eastern South Slavic language spoken primarily in Bulgaria, where it is the official language and one of the official languages of the European Union.",
+      "source_url": "https://en.wikipedia.org/wiki/Bulgarian language"
+    },
+    {
+      "text": "Traditionally in Bulgaria, lucky charms such as coins or small symbolic objects are put into banitsa on New Year's Eve to symbolize health or longevity.",
+      "source_url": "https://en.wikipedia.org/wiki/Banitsa"
+    }
+  ],
+  "related_english": [
+    "pie",
+    "pastry",
+    "filo"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — баница",
+      "url": "https://en.wiktionary.org/wiki/баница#Bulgarian",
+      "license": "CC BY-SA 4.0",
+      "revid": 88343446
+    },
+    {
+      "title": "Wikipedia — Bulgarian language",
+      "url": "https://en.wikipedia.org/wiki/Bulgarian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385405038
+    },
+    {
+      "title": "Wikipedia — Banitsa",
+      "url": "https://en.wikipedia.org/wiki/Banitsa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1369836528
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

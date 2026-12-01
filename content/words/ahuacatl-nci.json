@@ -1,0 +1,113 @@
+{
+  "id": "ahuacatl-nci",
+  "word": "ahuacatl",
+  "transliteration": "ahuacatl",
+  "ipa": "/aːwakat͡ɬ/",
+  "part_of_speech": "noun",
+  "meaning": "the avocado",
+  "literal_meaning": "perhaps \"peel-thing\"",
+  "example": null,
+  "language": {
+    "name": "Classical Nahuatl",
+    "native_name": "Classical Nahuatl",
+    "iso639_3": "nci",
+    "family_path": [
+      "Uto-Aztecan",
+      "Nahuan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 23.9,
+      "lon": -102.6
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*pèwa-",
+      "language": "pre-Nahuan",
+      "era": "unknown",
+      "note": "From Proto-Nahuan *hewaka-tlɨ (“avocado”), itself from pre-Nahuan *pèwá-ka-tɨ."
+    },
+    {
+      "stage": 2,
+      "form": "*-ka-",
+      "language": "pre-Nahuan",
+      "era": "unknown",
+      "note": "Possibly analyzable as a root *pèwa- 'peel, skin, bark' plus a nominalizing suffix *-ka-."
+    },
+    {
+      "stage": 3,
+      "form": "*pèwa-ka-tɨ",
+      "language": "pre-Nahuan",
+      "era": "unknown",
+      "note": "Literally \"peel-thing\", perhaps in reference to the avocado's thick skin."
+    },
+    {
+      "stage": 4,
+      "form": "*hewaka-tlɨ",
+      "language": "Proto-Nahuan",
+      "era": "unknown",
+      "note": "Meaning 'avocado'."
+    },
+    {
+      "stage": 5,
+      "form": "ahuacatl",
+      "language": "Classical Nahuatl",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Classical Nahuatl, also known as Aztec or Nahuatl, was spoken in the Valley of Mexico and central Mexico as a lingua franca during the 16th-century Spanish conquest of the Aztec Empire. It remained dominant until Mexico's independence in 1821, after which it was largely displaced by Spanish. The language survived through written sources transcribed by Nahua peoples and Spaniards in the Latin script. While the word ahuacatl primarily means avocado, it has a colloquial meaning for 'testicle' by analogy with the fruit's shape and how it hangs from its branch. This secondary meaning was neither primary nor widespread, with atetl being the usual term for testicle in the 16th century.",
+  "facts": [
+    {
+      "text": "Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
+    },
+    {
+      "text": "The colloquial meaning of ahuacatl as 'testicle' is likely a later development by analogy with the shape of the fruit and the way it hangs from its branch.",
+      "source_url": "https://en.wiktionary.org/wiki/ahuacatl#Classical Nahuatl"
+    },
+    {
+      "text": "Classical Nahuatl survived through a multitude of written sources transcribed by Nahua peoples and Spaniards in the Latin script.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
+    }
+  ],
+  "related_english": [
+    "avocado"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ahuacatl",
+      "url": "https://en.wiktionary.org/wiki/ahuacatl#Classical Nahuatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 92135762
+    },
+    {
+      "title": "Wikipedia — Classical Nahuatl",
+      "url": "https://en.wikipedia.org/wiki/Classical Nahuatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386254858
+    },
+    {
+      "title": "Wikipedia — Ahuacatl",
+      "url": "https://en.wikipedia.org/wiki/Ahuacatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

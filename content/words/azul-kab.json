@@ -1,0 +1,76 @@
+{
+  "id": "azul-kab",
+  "word": "azul",
+  "transliteration": "azul",
+  "ipa": "/azul/",
+  "part_of_speech": "noun",
+  "meaning": "hello; a modern coined greeting",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kabyle",
+    "native_name": "Taqbaylit",
+    "iso639_3": "kab",
+    "family_path": [
+      "Afroasiatic",
+      "Berber"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "DZ",
+      "name": "Algeria",
+      "lat": 36.73,
+      "lon": 3.08
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "azul",
+      "language": "Kabyle",
+      "era": "unknown",
+      "note": "Learned borrowing from Tuareg uhal ('to greet') and/or tǝhult ('greeting'), coined by Mouloud Mammeri."
+    }
+  ],
+  "culture": "Azul is a neologism in the Kabyle language, which is also known as Taqbaylit. This language belongs to the Berber branch of the Afroasiatic family and is spoken by the Kabyle people in the north and northeast of Algeria, primarily in the region of Kabylia. The word was coined by Mouloud Mammeri as a greeting, drawing inspiration from Tuareg vocabulary. While the form azul reflects a mistaken adaptation of the Tuareg /h/ sound as /z/, it serves as a modern lexical item within the Kabyle linguistic community.",
+  "facts": [
+    {
+      "text": "Azul is a neologism in Kabyle meaning 'hello', coined by Mouloud Mammeri.",
+      "source_url": "https://en.wiktionary.org/wiki/azul#Kabyle"
+    },
+    {
+      "text": "The word is a learned borrowing from Tuareg uhal ('to greet') and/or tǝhult ('greeting'), with the form azul reflecting a mistaken adaptation of Tuareg /h/ as /z/.",
+      "source_url": "https://en.wiktionary.org/wiki/azul#Kabyle"
+    }
+  ],
+  "related_english": [
+    "hello",
+    "greeting"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — azul",
+      "url": "https://en.wiktionary.org/wiki/azul#Kabyle",
+      "license": "CC BY-SA 4.0",
+      "revid": 95738879
+    },
+    {
+      "title": "Wikipedia — Kabyle language",
+      "url": "https://en.wikipedia.org/wiki/Kabyle language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388682875
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "id": "puma-que",
+  "word": "puma",
+  "transliteration": "puma",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "the puma, also called the cougar or mountain lion",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Quechua",
+    "native_name": "Runa simi",
+    "iso639_3": "que",
+    "family_path": [
+      "Quechuan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 7.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PE",
+      "name": "Peru",
+      "lat": -12.0,
+      "lon": -75.0
+    }
+  ],
+  "continent": "South America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*puma",
+      "language": "Proto-Quechuan",
+      "era": "unknown",
+      "note": "Derived from Proto-Quechuan *puma; compare Classical Quechua puma."
+    }
+  ],
+  "culture": "The word puma originates from the Quechua language family, which is indigenous to the Andes region of South America. Quechua, also known as Runa simi or 'people's language' in Southern Quechua, is the most widely spoken pre-Columbian language family in the Americas. It originated in central Peru and spread to other Andean countries. Although it was the primary language of the Inca Empire, it survived Spanish colonization and remains widely spoken today, particularly in Peru where it is the majority language in some regions and co-official in others. In Ecuador, it is known as Kichwa and is the second most-spoken language after Spanish. The name of the big cat traveled from Quechua through Spanish into English, reflecting the deep connection between the indigenous languages of the Andes and the natural world.",
+  "facts": [
+    {
+      "text": "The word puma comes from the Quechua language, where it refers to the cougar or mountain lion (Puma concolor).",
+      "source_url": "https://en.wiktionary.org/wiki/puma#Quechua"
+    },
+    {
+      "text": "The big cat's name travelled from Quechua through Spanish into English.",
+      "source_url": "https://en.wiktionary.org/wiki/puma#Quechua"
+    }
+  ],
+  "related_english": [
+    "cougar",
+    "mountain lion"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — puma",
+      "url": "https://en.wiktionary.org/wiki/puma#Quechua",
+      "license": "CC BY-SA 4.0",
+      "revid": 95562378
+    },
+    {
+      "title": "Wikipedia — Quechuan languages",
+      "url": "https://en.wikipedia.org/wiki/Quechuan languages",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387688128
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

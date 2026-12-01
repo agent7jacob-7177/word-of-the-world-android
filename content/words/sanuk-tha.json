@@ -1,0 +1,85 @@
+{
+  "id": "sanuk-tha",
+  "word": "สนุก",
+  "transliteration": "sanuk",
+  "ipa": "/sa˨˩.nuk̚˨˩/",
+  "part_of_speech": "adjective",
+  "meaning": "pleasant; enjoyable; fun",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso639_3": "tha",
+    "family_path": [
+      "Kra-Dai",
+      "Tai"
+    ],
+    "script": "Thai",
+    "speakers_approx": "about 27 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TH",
+      "name": "Thailand",
+      "lat": 15.0,
+      "lon": 100.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "สนุก",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "Compare Khmer ស្រណុក (srɑnok, “easy; comfortable; pleasant”) or ស្នុក (snok, “easy”)."
+    }
+  ],
+  "culture": "The word belongs to Thai, a Tai language of the Kra–Dai family spoken by the Central Thai, Mon, Lao Wiang, and Phuan people in Central Thailand and Thai Chinese enclaves. It is the sole official language of Thailand and the most spoken of over 60 languages in the country. Thai is tonal and analytic, featuring complex orthography and relational markers. Over half its vocabulary derives from Pali, Sanskrit, Mon, and Old Khmer. Spoken Thai varies by sociolinguistic factors like age, gender, class, and location, forming a continuum with Lao and Isan. Most Thais in northern, southern, and northeastern regions are bilingual, speaking Central Thai alongside regional dialects. Standard Thai is based on the educated classes' register.",
+  "facts": [
+    {
+      "text": "Thai is a Tai language spoken by the Central Thai, Mon, Lao Wiang, and Phuan people in Central Thailand and Thai Chinese enclaves.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "Over half of Thai vocabulary is derived from or borrowed from Pali, Sanskrit, Mon and Old Khmer.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "The word sanuk means pleasant, enjoyable, or fun in Thai.",
+      "source_url": "https://en.wiktionary.org/wiki/สนุก#Thai"
+    },
+    {
+      "text": "Thai is a tonal and analytic language with a complex orthography and system of relational markers.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    }
+  ],
+  "related_english": [
+    "fun",
+    "enjoyable",
+    "pleasant"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — สนุก",
+      "url": "https://en.wiktionary.org/wiki/สนุก#Thai",
+      "license": "CC BY-SA 4.0",
+      "revid": 91575372
+    },
+    {
+      "title": "Wikipedia — Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386888127
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

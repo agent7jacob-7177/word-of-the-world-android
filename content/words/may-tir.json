@@ -1,0 +1,100 @@
+{
+  "id": "may-tir",
+  "word": "ማይ",
+  "transliteration": "may",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "water, from an ancient Semitic word",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tigrinya",
+    "native_name": "ትግርኛ",
+    "iso639_3": "tir",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic"
+    ],
+    "script": "Ethiopic",
+    "speakers_approx": "about 9.9 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ER",
+      "name": "Eritrea",
+      "lat": 15.4,
+      "lon": 38.7
+    },
+    {
+      "country_iso2": "ET",
+      "name": "Ethiopia",
+      "lat": 8.7,
+      "lon": 39.6
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*māy-",
+      "language": "Proto-Semitic",
+      "era": "unknown",
+      "note": "From Proto-Semitic *māy- (“water”)."
+    },
+    {
+      "form": "ማይ",
+      "language": "Tigrinya",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Tigrinya, also known as Tigrigna, is an Ethio-Semitic language belonging to the Semitic branch of the Afroasiatic family. It is primarily spoken by the Tigrinya and Tigrayan peoples, who are native to Eritrea and the Tigray Region of Ethiopia, respectively. The language is also used by the global diaspora of these regions. The word ማይ (may) is inherited from the ancient Proto-Semitic root *māy-, reflecting the deep linguistic connections within the Semitic branch. This etymological link highlights the shared heritage of Semitic languages across the region.",
+  "facts": [
+    {
+      "text": "Tigrinya is an Ethio-Semitic language, a subgrouping within the Semitic branch of the Afroasiatic languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Tigrinya language"
+    },
+    {
+      "text": "It is primarily spoken by the Tigrinya and Tigrayan peoples, native to Eritrea and to the Tigray Region of Ethiopia, respectively.",
+      "source_url": "https://en.wikipedia.org/wiki/Tigrinya language"
+    },
+    {
+      "text": "The Tigrinya word ማይ (may) is derived from the Proto-Semitic root *māy- meaning 'water'.",
+      "source_url": "https://en.wiktionary.org/wiki/ማይ#Tigrinya"
+    }
+  ],
+  "related_english": [
+    "water"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ማይ",
+      "url": "https://en.wiktionary.org/wiki/ማይ#Tigrinya",
+      "license": "CC BY-SA 4.0",
+      "revid": 88543182
+    },
+    {
+      "title": "Wikipedia — Tigrinya language",
+      "url": "https://en.wikipedia.org/wiki/Tigrinya language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388688866
+    },
+    {
+      "title": "Wikipedia — May",
+      "url": "https://en.wikipedia.org/wiki/May",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384372585
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "festa-mlt",
+  "word": "festa",
+  "transliteration": "festa",
+  "ipa": "/ˈfɛːs.ta/",
+  "part_of_speech": "noun",
+  "meaning": "festivity, feast, celebration, party, name day, holiday, vacation",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Maltese",
+    "native_name": "Malti",
+    "iso639_3": "mlt",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Central Semitic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "MT",
+      "name": "Malta",
+      "lat": 35.94,
+      "lon": 14.38
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "festa",
+      "language": "Maltese",
+      "era": "unknown",
+      "note": "Borrowed from Sicilian festa and/or Italian festa."
+    }
+  ],
+  "culture": "Maltese is a Central Semitic language derived from late medieval Sicilian Arabic, spoken by the Maltese people as a national language of Malta. It is the only official Semitic and Afroasiatic language of the European Union. The language evolved independently from Classical Arabic through a process of Latinisation following the Norman invasion, resulting in morphology deeply influenced by Romance languages like Italian and Sicilian. While the original Arabic base comprises about one-third of the vocabulary, approximately half is derived from standard Italian and Sicilian, with English making up 6–20%. Maltese is distinguished by being the only standardised Semitic language written exclusively in the Latin script.",
+  "facts": [
+    {
+      "text": "Maltese is a Central Semitic language derived from late medieval Sicilian Arabic, spoken by the Maltese people and is a national language of Malta.",
+      "source_url": "https://en.wikipedia.org/wiki/Maltese language"
+    },
+    {
+      "text": "About half of the Maltese vocabulary is derived from standard Italian and Sicilian, while English words make up 6–20% of the vocabulary.",
+      "source_url": "https://en.wikipedia.org/wiki/Maltese language"
+    },
+    {
+      "text": "Maltese is the only standardised Semitic language written exclusively in the Latin script.",
+      "source_url": "https://en.wikipedia.org/wiki/Maltese language"
+    },
+    {
+      "text": "The word festa in Maltese is borrowed from Sicilian festa and/or Italian festa.",
+      "source_url": "https://en.wiktionary.org/wiki/festa#Maltese"
+    }
+  ],
+  "related_english": [
+    "feast",
+    "festivity",
+    "celebration",
+    "holiday"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — festa",
+      "url": "https://en.wiktionary.org/wiki/festa#Maltese",
+      "license": "CC BY-SA 4.0",
+      "revid": 93023324
+    },
+    {
+      "title": "Wikipedia — Maltese language",
+      "url": "https://en.wikipedia.org/wiki/Maltese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387804362
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "dhaba-hin",
+  "word": "ढाबा",
+  "transliteration": "dhaba",
+  "ipa": "/ɖʱɑː.bɑː/",
+  "part_of_speech": "noun",
+  "meaning": "roadside restaurant; small roadside eatery",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "iso639_3": "hin",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 345 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ਢਾਬਾ",
+      "language": "Punjabi",
+      "era": "unknown",
+      "note": "Borrowed from Punjabi."
+    },
+    {
+      "stage": 2,
+      "form": "ढाबा",
+      "language": "Hindi",
+      "era": "unknown",
+      "note": "Modern Hindi form."
+    }
+  ],
+  "culture": "A dhaba is a type of roadside restaurant common in South Asia, particularly along national and state highways. Traditionally serving as truck stops frequented by truck drivers, dhabas generally serve local cuisine and are often open 24 hours a day. They are frequently located next to petrol stations. In recent times, eating at a dhaba has become a trend for the general public, whether the establishment is urban or roadside. The concept has also spread globally, with dhabas being established by South Asian diaspora communities in countries such as the United States.",
+  "facts": [
+    {
+      "text": "A dhaba is a roadside restaurant in South Asia that generally serves local cuisine and acts as a truck stop.",
+      "source_url": "https://en.wikipedia.org/wiki/Dhaba"
+    },
+    {
+      "text": "Dhabas are most commonly found next to petrol stations and are usually open 24 hours a day.",
+      "source_url": "https://en.wikipedia.org/wiki/Dhaba"
+    },
+    {
+      "text": "Hindi is an Indo-Aryan language written in the Devanagari script and serves as a lingua franca across much of India.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    }
+  ],
+  "related_english": [
+    "roadside restaurant",
+    "truck stop",
+    "eatery"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ढाबा",
+      "url": "https://en.wiktionary.org/wiki/ढाबा#Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 91396193
+    },
+    {
+      "title": "Wikipedia — Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387691449
+    },
+    {
+      "title": "Wikipedia — Dhaba",
+      "url": "https://en.wikipedia.org/wiki/Dhaba",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387680523
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

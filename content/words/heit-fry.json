@@ -1,0 +1,95 @@
+{
+  "id": "heit-fry",
+  "word": "heit",
+  "transliteration": "heit",
+  "ipa": "/hai̯t/",
+  "part_of_speech": "noun",
+  "meaning": "father, dad",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "West Frisian",
+    "native_name": "Westerlauwersk Frysk",
+    "iso639_3": "fry",
+    "family_path": [
+      "West Germanic",
+      "Anglo-Frisian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "NL",
+      "name": "Netherlands",
+      "lat": 53.0,
+      "lon": 5.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "atta",
+      "language": "Old Frisian",
+      "era": "unknown",
+      "note": "From Old Frisian atta. The h- is prothetic, comparable to deite."
+    },
+    {
+      "form": "heit",
+      "language": "West Frisian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "West Frisian is a West Germanic language spoken mostly in the province of Friesland in the north of the Netherlands, primarily by those of Frisian ancestry. It is the most widely spoken of the Frisian languages. The word heit, meaning father or dad, is a former term of endearment that has widely displaced the older word faar. This shift parallels how mem (mother) has displaced moer. The term is cognate with North Frisian aatj and related to Gothic atta.",
+  "facts": [
+    {
+      "text": "West Frisian is spoken mostly in the province of Friesland in the north of the Netherlands.",
+      "source_url": "https://en.wikipedia.org/wiki/West Frisian language"
+    },
+    {
+      "text": "Heit is a former term of endearment that has widely displaced faar, just as mem has displaced moer.",
+      "source_url": "https://en.wiktionary.org/wiki/heit#West Frisian"
+    },
+    {
+      "text": "The word heit derives from Old Frisian atta and is cognate with North Frisian aatj.",
+      "source_url": "https://en.wiktionary.org/wiki/heit#West Frisian"
+    }
+  ],
+  "related_english": [
+    "father",
+    "dad"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — heit",
+      "url": "https://en.wiktionary.org/wiki/heit#West Frisian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95717933
+    },
+    {
+      "title": "Wikipedia — West Frisian language",
+      "url": "https://en.wikipedia.org/wiki/West Frisian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385733072
+    },
+    {
+      "title": "Wikipedia — Jonathan Morgan Heit",
+      "url": "https://en.wikipedia.org/wiki/Jonathan Morgan Heit",
+      "license": "CC BY-SA 4.0",
+      "revid": 1364480742
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

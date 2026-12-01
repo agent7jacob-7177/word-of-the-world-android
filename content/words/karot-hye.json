@@ -1,0 +1,93 @@
+{
+  "id": "karot-hye",
+  "word": "կարոտ",
+  "transliteration": "karot",
+  "ipa": "/kɑˈɾot/ [kɑɾót]",
+  "part_of_speech": "noun",
+  "meaning": "longing or yearning; nostalgia",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Armenian",
+    "native_name": "հայերեն",
+    "iso639_3": "hye",
+    "family_path": [
+      "Indo-European"
+    ],
+    "script": "Armenian alphabet",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "AM",
+      "name": "Armenia",
+      "lat": 40.2,
+      "lon": 45.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "կարօտ",
+      "language": "Old Armenian",
+      "era": "unknown",
+      "note": "From Old Armenian կարօտ (karōt)."
+    },
+    {
+      "form": "կարոտ",
+      "language": "Armenian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Armenian, known endonymically as hayeren, is the sole member of an independent branch within the Indo-European language family. It serves as the native tongue of the Armenian people and the official language of Armenia. Historically spoken in the Armenian highlands, it is now widely used throughout the Armenian diaspora, with an estimated five to seven million speakers globally. The language utilizes a unique writing system, the Armenian alphabet, which was introduced in 405 AD by Mesrop Mashtots.",
+  "facts": [
+    {
+      "text": "The word կարոտ (karot) originates from the Old Armenian form կարօտ (karōt).",
+      "source_url": "https://en.wiktionary.org/wiki/կարոտ#Armenian"
+    },
+    {
+      "text": "In Armenian, կարոտ can mean longing, yearning, nostalgia, or being in want of something.",
+      "source_url": "https://en.wiktionary.org/wiki/կարոտ#Armenian"
+    }
+  ],
+  "related_english": [
+    "longing",
+    "yearning",
+    "nostalgia",
+    "wanting",
+    "needing"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — կարոտ",
+      "url": "https://en.wiktionary.org/wiki/կարոտ#Armenian",
+      "license": "CC BY-SA 4.0",
+      "revid": 89066947
+    },
+    {
+      "title": "Wikipedia — Armenian language",
+      "url": "https://en.wikipedia.org/wiki/Armenian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388462077
+    },
+    {
+      "title": "Wikipedia — Karot Hydropower Project",
+      "url": "https://en.wikipedia.org/wiki/Karot Hydropower Project",
+      "license": "CC BY-SA 4.0",
+      "revid": 1362091094
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

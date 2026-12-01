@@ -1,0 +1,109 @@
+{
+  "id": "kefi-ell",
+  "word": "κέφι",
+  "transliteration": "kefi",
+  "ipa": "/ˈcefi/",
+  "part_of_speech": "noun",
+  "meaning": "high spirits, good humour, gaiety and fun",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Greek",
+    "native_name": "Ελληνικά",
+    "iso639_3": "ell",
+    "family_path": [
+      "Indo-European",
+      "Hellenic"
+    ],
+    "script": "Greek",
+    "speakers_approx": "at least 13.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GR",
+      "name": "Greece",
+      "lat": 39.0,
+      "lon": 21.0
+    },
+    {
+      "country_iso2": "CY",
+      "name": "Cyprus",
+      "lat": 35.0,
+      "lon": 33.0
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Arabic كَيْف (kayf)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Meaning 'state, mood'."
+    },
+    {
+      "stage": 2,
+      "form": "Ottoman Turkish کیف (keyf)",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "Meaning 'fun, enjoyment'."
+    },
+    {
+      "form": "κέφι",
+      "language": "Greek",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "The Greek word κέφι (kefi) denotes a state of high spirits, good humour, and merriment, often associated with being in good condition or having fun. It entered the Greek language through borrowing from Ottoman Turkish, which itself derived it from Arabic. This linguistic path reflects the historical interactions in the Eastern Mediterranean and the Balkans. Today, the term remains in use in Greece and Cyprus, where Greek is an official language and spoken by millions. The word captures a specific cultural concept of joyful disposition and vitality.",
+  "facts": [
+    {
+      "text": "The Greek word κέφι (kefi) is borrowed from Ottoman Turkish کیف (keyf), meaning 'fun, enjoyment'.",
+      "source_url": "https://en.wiktionary.org/wiki/κέφι#Greek"
+    },
+    {
+      "text": "The Ottoman Turkish term derives from the Arabic word كَيْف (kayf), meaning 'state, mood'.",
+      "source_url": "https://en.wiktionary.org/wiki/κέφι#Greek"
+    },
+    {
+      "text": "Greek is an Indo-European language spoken by at least 13.5 million people in Greece, Cyprus, Italy, Albania, Turkey, and other countries of the Greek diaspora.",
+      "source_url": "https://en.wikipedia.org/wiki/Greek language"
+    }
+  ],
+  "related_english": [
+    "high spirits",
+    "good mood",
+    "gaiety"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — κέφι",
+      "url": "https://en.wiktionary.org/wiki/κέφι#Greek",
+      "license": "CC BY-SA 4.0",
+      "revid": 95808010
+    },
+    {
+      "title": "Wikipedia — Greek language",
+      "url": "https://en.wikipedia.org/wiki/Greek language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387599047
+    },
+    {
+      "title": "Wikipedia — Kefi",
+      "url": "https://en.wikipedia.org/wiki/Kefi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1339347348
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

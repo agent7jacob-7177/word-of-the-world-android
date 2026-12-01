@@ -1,0 +1,91 @@
+{
+  "id": "tehzeeb-urd",
+  "word": "تہذیب",
+  "transliteration": "tehzeeb",
+  "ipa": "/t̪əɦ.ziːb/",
+  "part_of_speech": "noun",
+  "meaning": "civilization, culture; politeness, manners",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Urdu",
+    "native_name": "اردو",
+    "iso639_3": "urd",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Perso-Arabic",
+    "speakers_approx": "about 78 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PK",
+      "name": "Pakistan",
+      "lat": 30.3753,
+      "lon": 69.3451
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "تَهْذِيب",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Arabic تَهْذِيب (tahḏīb)."
+    },
+    {
+      "form": "تہذیب",
+      "language": "Urdu",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word tehzeeb belongs to Urdu, an Indo-Aryan language spoken primarily in South Asia and serving as Pakistan's national language and lingua franca. In India, it holds official status in several regions. Urdu shares a common grammatical foundation with Hindi, but formal Urdu draws literary, political, and technical vocabulary from Persian and Arabic. This lexical influence stems from its history, where it adopted vocabulary from these languages while retaining a grammatical structure similar to Khari Boli. The term tehzeeb itself is borrowed from Arabic, reflecting this specific layer of Persian and Arabic influence on the formal Urdu lexicon.",
+  "facts": [
+    {
+      "text": "Urdu is an Indo-Aryan language spoken primarily in South Asia and is the national language and lingua franca of Pakistan.",
+      "source_url": "https://en.wikipedia.org/wiki/Urdu"
+    },
+    {
+      "text": "While formal Urdu draws literary, political, and technical vocabulary from Persian and Arabic, formal Hindi draws these aspects from Sanskrit.",
+      "source_url": "https://en.wikipedia.org/wiki/Urdu"
+    },
+    {
+      "text": "The word tehzeeb is borrowed from Arabic تَهْذِيب (tahḏīb) and means civilization, culture, politeness, or manners.",
+      "source_url": "https://en.wiktionary.org/wiki/تہذیب#Urdu"
+    }
+  ],
+  "related_english": [
+    "civilization",
+    "culture",
+    "politeness",
+    "manners"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — تہذیب",
+      "url": "https://en.wiktionary.org/wiki/تہذیب#Urdu",
+      "license": "CC BY-SA 4.0",
+      "revid": 92379785
+    },
+    {
+      "title": "Wikipedia — Urdu",
+      "url": "https://en.wikipedia.org/wiki/Urdu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388271514
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

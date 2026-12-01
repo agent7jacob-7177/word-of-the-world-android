@@ -1,0 +1,97 @@
+{
+  "id": "kaamos-fin",
+  "word": "kaamos",
+  "transliteration": "kaamos",
+  "ipa": "/ˈkɑːmos/",
+  "part_of_speech": "noun",
+  "meaning": "the polar night, the period of darkness when the sun does not rise above the horizon",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Finnish",
+    "native_name": "suomi",
+    "iso639_3": "fin",
+    "family_path": [
+      "Uralic",
+      "Finnic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "FI",
+      "name": "Finland",
+      "lat": 64.5,
+      "lon": 26.2
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "skamtid",
+      "language": "Norwegian",
+      "era": "unknown",
+      "note": "From Northern Sami skábma."
+    },
+    {
+      "stage": 2,
+      "form": "skábma",
+      "language": "Northern Sami",
+      "era": "unknown",
+      "note": "From Norwegian skamtid."
+    },
+    {
+      "stage": 3,
+      "form": "kaamos",
+      "language": "Finnish",
+      "era": "unknown",
+      "note": "Modern Finnish word borrowed from Northern Sami."
+    }
+  ],
+  "culture": "Kaamos is a Finnish noun belonging to the Finnic language of the Uralic family. Finnish is spoken by the majority of the population in Finland and is one of the two official languages of the country, alongside Swedish. The language is typologically agglutinative, using almost exclusively suffixal affixation, and its orthography employs a Latin-script alphabet derived from the Swedish alphabet.",
+  "facts": [
+    {
+      "text": "Kaamos is a Finnish noun defined as polar night, the period of darkness north of the Arctic Circle and south of the Antarctic Circle when the sun does not rise over the horizon.",
+      "source_url": "https://en.wiktionary.org/wiki/kaamos#Finnish"
+    },
+    {
+      "text": "The etymology of kaamos traces back to Northern Sami skábma, which in turn comes from Norwegian skamtid.",
+      "source_url": "https://en.wiktionary.org/wiki/kaamos#Finnish"
+    }
+  ],
+  "related_english": [
+    "polar night"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kaamos",
+      "url": "https://en.wiktionary.org/wiki/kaamos#Finnish",
+      "license": "CC BY-SA 4.0",
+      "revid": 90145853
+    },
+    {
+      "title": "Wikipedia — Finnish language",
+      "url": "https://en.wikipedia.org/wiki/Finnish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386792229
+    },
+    {
+      "title": "Wikipedia — Kaamos (philosophy)",
+      "url": "https://en.wikipedia.org/wiki/Kaamos (philosophy)",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

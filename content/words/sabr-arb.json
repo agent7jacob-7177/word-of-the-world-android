@@ -1,0 +1,88 @@
+{
+  "id": "sabr-arb",
+  "word": "صبر",
+  "transliteration": "sabr",
+  "ipa": "/sˤabr/",
+  "part_of_speech": "noun",
+  "meaning": "patience, forbearance; endurance, perseverance",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Arabic",
+    "native_name": "العربية",
+    "iso639_3": "arb",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Central Semitic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "up to 380 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SA",
+      "name": "Saudi Arabia",
+      "lat": 24.71,
+      "lon": 46.67
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Akkadian ṣibaru",
+      "language": "Akkadian",
+      "era": "unknown",
+      "note": "Borrowed from Aramaic, which derived it from Akkadian ṣibaru, meaning a pointed gardening instrument or a plant (aloe)."
+    }
+  ],
+  "culture": "Sabr is a central concept in Islam, defined as one of the two parts of faith alongside shukr (gratitude). It teaches spiritual steadfastness and the persistence of good actions, particularly when facing opposition, setbacks, or unexpected outcomes. The term encompasses patience, endurance, and perseverance, serving as a moral and spiritual guide for Muslims navigating life's challenges. The word also historically referred to the aloe plant, reflecting its association with resilience and healing.",
+  "facts": [
+    {
+      "text": "Sabr is one of the two parts of faith in Islam, the other being shukr.",
+      "source_url": "https://en.wikipedia.org/wiki/Sabr"
+    },
+    {
+      "text": "The word sabr is borrowed from Aramaic, found in Jewish Palestinian Aramaic and Classical Syriac, ultimately from Akkadian.",
+      "source_url": "https://en.wiktionary.org/wiki/صبر#Arabic"
+    },
+    {
+      "text": "Arabic is a Central Semitic language of the Afroasiatic language family spoken primarily in the Arab world.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    }
+  ],
+  "related_english": [
+    "patience",
+    "endurance",
+    "perseverance"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — صبر",
+      "url": "https://en.wiktionary.org/wiki/صبر#Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 93627117
+    },
+    {
+      "title": "Wikipedia — Arabic",
+      "url": "https://en.wikipedia.org/wiki/Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388049590
+    },
+    {
+      "title": "Wikipedia — Sabr",
+      "url": "https://en.wikipedia.org/wiki/Sabr",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385447060
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b; region/family metadata accepted by agent07",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "ambalama-sin",
+  "word": "අම්බලම",
+  "transliteration": "ambalama",
+  "ipa": "[ambələmə]",
+  "part_of_speech": "noun",
+  "meaning": "resthouse, roadside shed for travellers",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sinhala",
+    "native_name": "සිංහල",
+    "iso639_3": "sin",
+    "family_path": [
+      "Indo-Aryan"
+    ],
+    "script": "Sinhala",
+    "speakers_approx": "about 18 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "LK",
+      "name": "Sri Lanka",
+      "lat": 7.8731,
+      "lon": 80.7718
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Tamil அம்பலம் (ampalam)",
+      "language": "Tamil",
+      "era": "unknown",
+      "note": "Borrowed from Tamil."
+    },
+    {
+      "form": "අම්බලම",
+      "language": "Sinhala",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The term අම්බලම belongs to the Sinhala language, which is primarily spoken by the Sinhalese people of Sri Lanka and is one of the country's two national languages alongside Tamil. In this cultural context, an ambalama served as a simple structure constructed specifically to provide free shelter for pilgrims, traders, and travellers. These facilities were essential for rest during journeys, operating without any charges. While the physical structures known as ambalamas (or anbalange) largely disappeared by the end of the 1970s, the word itself remains part of the Sinhala lexicon, reflecting the historical infrastructure of travel and hospitality on the island.",
+  "facts": [
+    {
+      "text": "An ambalama is a place constructed for pilgrims, traders and travellers to rest in Sri Lanka.",
+      "source_url": "https://en.wikipedia.org/wiki/Ambalama"
+    },
+    {
+      "text": "There were no charges involved in using an Ambalama.",
+      "source_url": "https://en.wikipedia.org/wiki/Ambalama"
+    },
+    {
+      "text": "The last examples of anbalange remained until about the end of the 1970s.",
+      "source_url": "https://en.wikipedia.org/wiki/Ambalama"
+    },
+    {
+      "text": "The Sinhala word අම්බලම is borrowed from Tamil அம்பலம் (ampalam).",
+      "source_url": "https://en.wiktionary.org/wiki/අම්බලම#Sinhalese"
+    }
+  ],
+  "related_english": [
+    "resthouse",
+    "roadside shed",
+    "shelter"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — අම්බලම",
+      "url": "https://en.wiktionary.org/wiki/අම්බලම#Sinhalese",
+      "license": "CC BY-SA 4.0",
+      "revid": 81061574
+    },
+    {
+      "title": "Wikipedia — Sinhala language",
+      "url": "https://en.wikipedia.org/wiki/Sinhala language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388501791
+    },
+    {
+      "title": "Wikipedia — Ambalama",
+      "url": "https://en.wikipedia.org/wiki/Ambalama",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388147710
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

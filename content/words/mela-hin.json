@@ -1,0 +1,103 @@
+{
+  "id": "mela-hin",
+  "word": "मेला",
+  "transliteration": "mela",
+  "ipa": "/meː.lɑː/",
+  "part_of_speech": "noun",
+  "meaning": "festival, fair",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "iso639_3": "hin",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 345 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 28.61,
+      "lon": 77.21
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Sanskrit मेलक (melaka)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Ultimate source of the Sauraseni Prakrit form."
+    },
+    {
+      "stage": 2,
+      "form": "Sauraseni Prakrit melaga",
+      "language": "Sauraseni Prakrit",
+      "era": "unknown",
+      "note": "Inherited form from which the Hindi word developed."
+    },
+    {
+      "form": "मेला",
+      "language": "Hindi",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "In the Indian subcontinent, a mela refers to gatherings of all sizes, which can be religious, commercial, cultural, or sport-related. Historically, rural melas or village fairs were of great importance, serving as central community events. In modern times, the term is also used for theme-based shows and exhibitions promoting specific cultures, arts, or skills, where people can find eateries, entertainment, shops, and games. These events often create fond memories for children in the region. The tradition has been exported globally by South Asian diaspora communities. A notable example is the Kumbh Mela, held every twelve years at locations such as Prayagraj, Haridwar, Nashik, and Ujjain, which is one of the largest fairs in India and has hosted over 50 million people.",
+  "facts": [
+    {
+      "text": "The Hindi word मेला (mela) is inherited from the Sauraseni Prakrit form melaga, which itself comes from the Sanskrit word melaka.",
+      "source_url": "https://en.wiktionary.org/wiki/मेला#Hindi"
+    },
+    {
+      "text": "Hindi is an Indo-Aryan language written in the Devanagari script and serves as a lingua franca across much of North, Central, East, Western, and Northeast India.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    },
+    {
+      "text": "The Kumbh Mela, held every twelve years at Prayagraj, Haridwar, Nashik, and Ujjain, is one of the largest fairs in India, with over 50 million people gathering there in January 2001.",
+      "source_url": "https://en.wikipedia.org/wiki/Melā"
+    }
+  ],
+  "related_english": [
+    "fair",
+    "festival",
+    "gathering"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — मेला",
+      "url": "https://en.wiktionary.org/wiki/मेला#Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 87515302
+    },
+    {
+      "title": "Wikipedia — Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387691449
+    },
+    {
+      "title": "Wikipedia — Melā",
+      "url": "https://en.wikipedia.org/wiki/Melā",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388337032
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "ahimsa-san",
+  "word": "अहिंसा",
+  "transliteration": "ahimsa",
+  "ipa": "/ɐ́.ɦĩ.sɑː/",
+  "part_of_speech": "noun",
+  "meaning": "nonviolence, harmlessness, security, safety",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sanskrit",
+    "native_name": "संस्कृतम्",
+    "iso639_3": "san",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 28.6,
+      "lon": 77.2
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "अ- (a-) + हिंसा (hiṃsā)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "From अ- (a-) +‎ हिंसा (hiṃsā)."
+    }
+  ],
+  "culture": "Ahimsa is an ancient Indian principle of nonviolence applying to actions toward all living beings, serving as a key virtue in Jainism, Buddhism, and Hinduism. In Jainism, it is the first of the Pancha Mahavrata, strengthened by Mahavira in the 6th century BCE. The concept is inspired by the premise that all living beings possess divine spiritual energy, meaning hurting another hurts oneself. It encompasses deeds, words, and thoughts. The principle gained modern prominence through Mahatma Gandhi. Classical Hindu texts like the Mahabharata and Ramayana explore its application in war and self-defense. Sanskrit, the language of these texts, is a classical Indo-Aryan language sacred to Hinduism and used in Buddhist and Jain traditions.",
+  "facts": [
+    {
+      "text": "Ahimsa is the ancient Indian principle of nonviolence that applies to actions toward all living beings and is a key virtue in Jainism, Buddhism, and Hinduism.",
+      "source_url": "https://en.wikipedia.org/wiki/Ahimsa"
+    },
+    {
+      "text": "In Jainism, ahimsa is the first of the Pancha Mahavrata, and Mahavira strengthened this idea in the 6th century BCE.",
+      "source_url": "https://en.wikipedia.org/wiki/Ahimsa"
+    },
+    {
+      "text": "Sanskrit is a classical language belonging to the Indo-Aryan branch, sacred to Hinduism, and used in Buddhist and Jain texts.",
+      "source_url": "https://en.wikipedia.org/wiki/Sanskrit"
+    },
+    {
+      "text": "The word is derived from the negative prefix a- and the noun hiṃsā, with definitions including nonviolence, harmlessness, and security.",
+      "source_url": "https://en.wiktionary.org/wiki/अहिंसा#Sanskrit"
+    }
+  ],
+  "related_english": [
+    "nonviolence",
+    "non-harm",
+    "harmlessness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — अहिंसा",
+      "url": "https://en.wiktionary.org/wiki/अहिंसा#Sanskrit",
+      "license": "CC BY-SA 4.0",
+      "revid": 93641361
+    },
+    {
+      "title": "Wikipedia — Sanskrit",
+      "url": "https://en.wikipedia.org/wiki/Sanskrit",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388063436
+    },
+    {
+      "title": "Wikipedia — Ahimsa",
+      "url": "https://en.wikipedia.org/wiki/Ahimsa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384827521
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b; region/family metadata accepted by agent07",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

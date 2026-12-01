@@ -55,6 +55,9 @@ android {
             isIncludeAndroidResources = true
             all {
                 it.systemProperty("user.timezone", "UTC")
+                // Every Robolectric test starts the app, which loads the bundled 365-word pack; the
+                // default 512 MB heap runs out part-way through the suite.
+                it.maxHeapSize = "3g"
             }
         }
     }

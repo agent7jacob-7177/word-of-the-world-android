@@ -1,0 +1,96 @@
+{
+  "id": "depaysement-fra",
+  "word": "dépaysement",
+  "transliteration": "depaysement",
+  "ipa": "/de.pɛ.iz.mɑ̃/",
+  "part_of_speech": "noun",
+  "meaning": "The feeling of not being at home, in a foreign or different place, whether a good or a bad feeling; change of scenery",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "French",
+    "native_name": "français",
+    "iso639_3": "fra",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 310 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "FR",
+      "name": "France",
+      "lat": 46.603354,
+      "lon": 3.522678
+    },
+    {
+      "country_iso2": "BE",
+      "name": "Belgium",
+      "lat": 50.503887,
+      "lon": 4.469935
+    },
+    {
+      "country_iso2": "CH",
+      "name": "Switzerland",
+      "lat": 46.818188,
+      "lon": 8.227512
+    },
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 56.130368,
+      "lon": -106.346771
+    }
+  ],
+  "continent": "Europe",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "dépayser + -ment",
+      "language": "French",
+      "era": "unknown",
+      "note": "Derived from the verb dépayser with the suffix -ment."
+    }
+  ],
+  "culture": "Dépaysement captures the specific sensation of disorientation or displacement when entering an unfamiliar environment. While it can refer to a negative feeling of exile, it is frequently used in travel contexts to describe a positive change of scenery or the refreshing novelty of being in a foreign place. The term reflects the linguistic nuance of distinguishing between the physical act of traveling and the internal psychological shift of no longer feeling 'at home.' As French is spoken across diverse regions including Europe, Africa, and the Americas, the concept resonates with the experiences of Francophone travelers navigating different cultural landscapes.",
+  "facts": [
+    {
+      "text": "Dépaysement refers to the feeling of not being at home in a foreign or different place, which can be either a good or a bad feeling.",
+      "source_url": "https://en.wiktionary.org/wiki/dépaysement#French"
+    },
+    {
+      "text": "The word is derived from the verb dépayser combined with the suffix -ment.",
+      "source_url": "https://en.wiktionary.org/wiki/dépaysement#French"
+    }
+  ],
+  "related_english": [
+    "disorientation",
+    "change of scenery",
+    "culture shock"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — dépaysement",
+      "url": "https://en.wiktionary.org/wiki/dépaysement#French",
+      "license": "CC BY-SA 4.0",
+      "revid": 91418576
+    },
+    {
+      "title": "Wikipedia — French language",
+      "url": "https://en.wikipedia.org/wiki/French language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388746998
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "jangal-hin",
+  "word": "जंगल",
+  "transliteration": "jangal",
+  "ipa": "/d͡ʒəŋ.ɡəl/",
+  "part_of_speech": "noun",
+  "meaning": "forest, woods",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "iso639_3": "hin",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 345 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 20.5937,
+      "lon": 78.9629
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "जङ्गल",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Meaning 'arid or sterile region', inherited from Sauraseni Prakrit jaṃgala, which came from a substrate language."
+    },
+    {
+      "form": "जंगल",
+      "language": "Hindi",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The Hindi word jangal (जंगल) is historically significant as the source of the English word 'jungle'. While its Sanskrit ancestor, jaṅgala, originally referred to an arid or sterile region, the meaning in Hindi shifted to denote forest or woods. This linguistic evolution highlights how semantic shifts can occur over centuries as words travel through different languages and cultural contexts. The word remains a common term in modern Hindi for forest areas, reflecting the natural environment of the region where it is spoken.",
+  "facts": [
+    {
+      "text": "The Hindi word jangal is the source of the English word 'jungle'.",
+      "source_url": "https://en.wiktionary.org/wiki/जंगल#Hindi"
+    },
+    {
+      "text": "The Sanskrit ancestor of the word, jaṅgala, meant 'arid or sterile region'.",
+      "source_url": "https://en.wiktionary.org/wiki/जंगल#Hindi"
+    },
+    {
+      "text": "Hindi is an Indo-Aryan language written in the Devanagari script and is an official language of India.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    }
+  ],
+  "related_english": [
+    "jungle"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — जंगल",
+      "url": "https://en.wiktionary.org/wiki/जंगल#Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 92464255
+    },
+    {
+      "title": "Wikipedia — Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387691449
+    },
+    {
+      "title": "Wikipedia — Jangal",
+      "url": "https://en.wikipedia.org/wiki/Jangal",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376252509
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

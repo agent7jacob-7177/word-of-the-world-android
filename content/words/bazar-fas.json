@@ -1,0 +1,110 @@
+{
+  "id": "bazar-fas",
+  "word": "بازار",
+  "transliteration": "bazar",
+  "ipa": "/baː.ˈzaːr/",
+  "part_of_speech": "noun",
+  "meaning": "market, marketplace, bazaar",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Persian",
+    "native_name": "فارسی",
+    "iso639_3": "fas",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian",
+      "Western Iranian"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 91 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IR",
+      "name": "Iran",
+      "lat": 32.5,
+      "lon": 54.3
+    },
+    {
+      "country_iso2": "AF",
+      "name": "Afghanistan",
+      "lat": 33.9,
+      "lon": 66.1
+    },
+    {
+      "country_iso2": "TJ",
+      "name": "Tajikistan",
+      "lat": 38.6,
+      "lon": 71.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "wāzār",
+      "language": "Middle Persian",
+      "era": "unknown",
+      "note": "Inherited from Middle Persian wʾčʾl (wāzār, “market”); see it for further information."
+    },
+    {
+      "form": "بازار",
+      "language": "Persian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The term bazar denotes a market or marketplace in Persian, a Western Iranian language belonging to the Indo-Iranian subdivision of the Indo-European family. Persian is pluricentric, with three mutually intelligible standard varieties used officially in Iran, Afghanistan, and Tajikistan. It originated in southwestern Iran and has a rich literary history, with New Persian literature first recorded in the ninth century. Historically prestigious in West, Central, and South Asia, Persian served as an official bureaucratic language for empires including the Ottomans, Delhi Sultanates, and Mughals. It significantly influenced neighboring languages, including Turkic, Armenian, Georgian, Greek, and Indo-Aryan languages, while borrowing vocabulary from Arabic.",
+  "facts": [
+    {
+      "text": "Persian is a pluricentric language predominantly spoken and used officially within Iran, Afghanistan, and Tajikistan in three mutually intelligible standard varieties.",
+      "source_url": "https://en.wikipedia.org/wiki/Persian language"
+    },
+    {
+      "text": "There are approximately 130 million Persian speakers worldwide, including Persians, Lurs, Tajiks, Hazaras, Iranian Azeris, Iranian Kurds, Balochs, Tats, Afghan Pashtuns, and Aimaqs.",
+      "source_url": "https://en.wikipedia.org/wiki/Persian language"
+    },
+    {
+      "text": "The word bazar is inherited from Middle Persian wʾčʾl (wāzār, “market”); see it for further information.",
+      "source_url": "https://en.wiktionary.org/wiki/بازار#Persian"
+    }
+  ],
+  "related_english": [
+    "market",
+    "marketplace",
+    "bazaar"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — بازار",
+      "url": "https://en.wiktionary.org/wiki/بازار#Persian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92979418
+    },
+    {
+      "title": "Wikipedia — Persian language",
+      "url": "https://en.wikipedia.org/wiki/Persian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388701550
+    },
+    {
+      "title": "Wikipedia — Bazar (philosophy)",
+      "url": "https://en.wikipedia.org/wiki/Bazar (philosophy)",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

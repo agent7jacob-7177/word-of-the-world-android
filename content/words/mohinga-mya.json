@@ -1,0 +1,84 @@
+{
+  "id": "mohinga-mya",
+  "word": "မုန့်ဟင်းခါး",
+  "transliteration": "mohinga",
+  "ipa": "/mo̰ʊɴhɪ́ɴɡá/",
+  "part_of_speech": "noun",
+  "meaning": "A Burmese soup made with rice noodles and fish, considered the national dish of Myanmar.",
+  "literal_meaning": "snack soup",
+  "example": null,
+  "language": {
+    "name": "Burmese",
+    "native_name": "မြန်မာဘာသာ",
+    "iso639_3": "mya",
+    "family_path": [
+      "Sino-Tibetan",
+      "Tibeto-Burman",
+      "Lolo-Burmese"
+    ],
+    "script": "Myanmar",
+    "speakers_approx": "42.9 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MM",
+      "name": "Myanmar",
+      "lat": 19.7,
+      "lon": 95.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "မုန့် (mun.) + ဟင်းခါး (hang:hka:)",
+      "language": "Burmese",
+      "era": "unknown",
+      "note": "A compound of mun. meaning 'snack' and hang:hka: meaning 'soup'."
+    }
+  ],
+  "culture": "Mohinga is widely recognized as the national dish of Myanmar. It is traditionally a hearty breakfast consisting of rice noodles in a fish-based broth flavored with lemongrass, turmeric, and fish sauce. Common garnishes include boiled eggs, cilantro, and crispy fritters. While traditionally eaten in the morning, it is now consumed at any time of day and is readily available from street hawkers and roadside stalls across the country.",
+  "facts": [
+    {
+      "text": "Mohinga is the national dish of Myanmar.",
+      "source_url": "https://en.wikipedia.org/wiki/Mohinga"
+    },
+    {
+      "text": "The word mohinga is a compound of the Burmese words for 'snack' and 'soup'.",
+      "source_url": "https://en.wiktionary.org/wiki/မုန့်ဟင်းခါး#Burmese"
+    }
+  ],
+  "related_english": [
+    "rice noodle soup",
+    "fish soup",
+    "Burmese breakfast"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — မုန့်ဟင်းခါး",
+      "url": "https://en.wiktionary.org/wiki/မုန့်ဟင်းခါး#Burmese",
+      "license": "CC BY-SA 4.0",
+      "revid": 73223241
+    },
+    {
+      "title": "Wikipedia — Burmese language",
+      "url": "https://en.wikipedia.org/wiki/Burmese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388204808
+    },
+    {
+      "title": "Wikipedia — Mohinga",
+      "url": "https://en.wikipedia.org/wiki/Mohinga",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386968229
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

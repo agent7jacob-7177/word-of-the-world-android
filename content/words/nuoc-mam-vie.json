@@ -1,0 +1,89 @@
+{
+  "id": "nuoc-mam-vie",
+  "word": "nước mắm",
+  "transliteration": "nước mắm",
+  "ipa": "[nɨək̚˧˦ mam˧˦]",
+  "part_of_speech": "noun",
+  "meaning": "a light brown, watery fish sauce used in Vietnamese cookery",
+  "literal_meaning": "water of salted fish",
+  "example": null,
+  "language": {
+    "name": "Vietnamese",
+    "native_name": "tiếng Việt",
+    "iso639_3": "vie",
+    "family_path": [
+      "Austroasiatic",
+      "Vietic"
+    ],
+    "script": "Latin (chữ Quốc ngữ)",
+    "speakers_approx": "about 86 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VN",
+      "name": "Vietnam",
+      "lat": 14.0583,
+      "lon": 108.2772
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "nước",
+      "language": "Vietnamese",
+      "era": "unknown",
+      "note": "Meaning 'water'."
+    },
+    {
+      "stage": 2,
+      "form": "mắm",
+      "language": "Vietnamese",
+      "era": "unknown",
+      "note": "Meaning 'salted fish'."
+    }
+  ],
+  "culture": "Nước mắm is a term in Vietnamese, an Austroasiatic language primarily spoken throughout Vietnam where it is the official language. Vietnamese is spoken natively by around 86 million people and functions as the native language of the Viet people. It belongs to the Vietic subgroup and is tonal and isolating. The language uses a Latin-based alphabet known as chữ Quốc ngữ, which relies on 17th-century Portuguese orthography and was officially adopted in the early 20th century.",
+  "facts": [
+    {
+      "text": "Nước mắm is a light brown, watery fish sauce used in Vietnamese cookery.",
+      "source_url": "https://en.wiktionary.org/wiki/nước mắm#Vietnamese"
+    },
+    {
+      "text": "The word is a compound of nước ('water') and mắm ('salted fish').",
+      "source_url": "https://en.wiktionary.org/wiki/nước mắm#Vietnamese"
+    }
+  ],
+  "related_english": [
+    "fish sauce",
+    "dipping sauce"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — nước mắm",
+      "url": "https://en.wiktionary.org/wiki/nước mắm#Vietnamese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92046213
+    },
+    {
+      "title": "Wikipedia — Vietnamese language",
+      "url": "https://en.wikipedia.org/wiki/Vietnamese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386811019
+    },
+    {
+      "title": "Wikipedia: Nước chấm",
+      "url": "https://en.wikipedia.org/wiki/Nước_chấm",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381192533
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

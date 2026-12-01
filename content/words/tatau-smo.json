@@ -1,0 +1,96 @@
+{
+  "id": "tatau-smo",
+  "word": "tatau",
+  "transliteration": "tatau",
+  "ipa": null,
+  "part_of_speech": "verb",
+  "meaning": "a tattoo; also to wring out",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Samoan",
+    "native_name": "Gagana faʻa Sāmoa",
+    "iso639_3": "smo",
+    "family_path": [
+      "Oceanic",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 510,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "WS",
+      "name": "Samoa",
+      "lat": -13.759,
+      "lon": -171.079
+    },
+    {
+      "country_iso2": "US",
+      "name": "American Samoa",
+      "lat": -14.271,
+      "lon": -170.7
+    }
+  ],
+  "continent": "Oceania",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*tatau₁",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Oceanic *sau₃ meaning “flying fox wingbone”."
+    },
+    {
+      "stage": 2,
+      "form": "*tatau₃",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "A second etymological source listed as missing or incomplete in the entry."
+    }
+  ],
+  "culture": "Samoan is a Polynesian language spoken by Samoans of the Samoan Islands, which are split between the sovereign country of Samoa and the US territory of American Samoa. It is an official language alongside English in both jurisdictions. Among Polynesian languages, Samoan is the most widely spoken by native speakers, with approximately 260,000 speakers in the archipelago and a total worldwide estimate of 510,000 as of 2015. The language is notable for phonological differences between formal and informal speech, as well as a ceremonial form used in Samoan oratory. It is widely spoken across the Pacific region, particularly in New Zealand, Australia, and the United States, where it is the third-most widely spoken language in New Zealand.",
+  "facts": [
+    {
+      "text": "The word tatau means 'tattoo', but also refers to wringing out wet cloth or kava, and squeezing juice from fruit.",
+      "source_url": "https://en.wiktionary.org/wiki/tatau#Samoan"
+    },
+    {
+      "text": "The etymology of tatau traces back to Proto-Polynesian *tatau₁, derived from Proto-Oceanic *sau₃ meaning 'flying fox wingbone'.",
+      "source_url": "https://en.wiktionary.org/wiki/tatau#Samoan"
+    }
+  ],
+  "related_english": [
+    "tattoo",
+    "wring",
+    "squeeze"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tatau",
+      "url": "https://en.wiktionary.org/wiki/tatau#Samoan",
+      "license": "CC BY-SA 4.0",
+      "revid": 91781237
+    },
+    {
+      "title": "Wikipedia — Samoan language",
+      "url": "https://en.wikipedia.org/wiki/Samoan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386871224
+    },
+    {
+      "title": "Wikipedia — Tatau",
+      "url": "https://en.wikipedia.org/wiki/Tatau",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376953202
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "alofa-smo",
+  "word": "alofa",
+  "transliteration": "alofa",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "love; to love",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Samoan",
+    "native_name": "Gagana faʻa Sāmoa",
+    "iso639_3": "smo",
+    "family_path": [
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 510,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "WS",
+      "name": "Samoa",
+      "lat": -13.76,
+      "lon": -172.1
+    }
+  ],
+  "continent": "Oceania",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*qarofa",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Polynesian *qarofa. Cognate with Hawaiian aloha."
+    },
+    {
+      "form": "alofa",
+      "language": "Samoan",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Samoan, also known as Gagana faʻa Sāmoa or Gagana Sāmoa, is a Polynesian language spoken by Samoans in the Samoan Islands. These islands are administratively divided between the sovereign country of Samoa and the United States territory of American Samoa. Samoan holds official language status alongside English in both jurisdictions. It is widely spoken across the Pacific region, with significant speaker populations in New Zealand, Australia, and the United States. Among Polynesian languages, Samoan has the highest number of native speakers. Approximately 260,000 people speak it in the archipelago, and the total worldwide speaker count was estimated at 510,000 in 2015. The language is characterized by phonological differences between formal and informal speech, as well as a ceremonial form used in Samoan oratory.",
+  "facts": [
+    {
+      "text": "Alofa is a Samoan word meaning 'love' and can also function as a transitive verb meaning 'to love'.",
+      "source_url": "https://en.wiktionary.org/wiki/alofa#Samoan"
+    },
+    {
+      "text": "The word alofa is derived from the Proto-Polynesian *qarofa and is cognate with the Hawaiian word aloha.",
+      "source_url": "https://en.wiktionary.org/wiki/alofa#Samoan"
+    }
+  ],
+  "related_english": [
+    "love",
+    "to love"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — alofa",
+      "url": "https://en.wiktionary.org/wiki/alofa#Samoan",
+      "license": "CC BY-SA 4.0",
+      "revid": 90896121
+    },
+    {
+      "title": "Wikipedia — Samoan language",
+      "url": "https://en.wikipedia.org/wiki/Samoan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386871224
+    },
+    {
+      "title": "Wikipedia — Alofa",
+      "url": "https://en.wikipedia.org/wiki/Alofa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1261508365
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "mensore-ryu",
+  "word": "めんそーれ",
+  "transliteration": "mensore",
+  "ipa": "/mensoːɾe/",
+  "part_of_speech": "interjection",
+  "meaning": "An interjection used to welcome someone.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Okinawan",
+    "native_name": "ウチナーグチ",
+    "iso639_3": "ryu",
+    "family_path": [
+      "Japonic",
+      "Ryukyuan"
+    ],
+    "script": "Hiragana, Kanji",
+    "speakers_approx": "about 1.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 26.2,
+      "lon": 127.7
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "召せーん (misēn)",
+      "language": "Okinawan",
+      "era": "unknown",
+      "note": "Likely related to misēn, from Old Okinawan meshioware, attested in the Omoro Sōshi."
+    },
+    {
+      "stage": 2,
+      "form": "面(めん) + 候(そうら)え (sōrae)",
+      "language": "Okinawan",
+      "era": "unknown",
+      "note": "Alternative theory: first part is verb 'coming', second is contraction of sōrae."
+    }
+  ],
+  "culture": "The term belongs to the Okinawan language, also known as Uchinaaguchi, a Northern Ryukyuan language spoken primarily in the southern half of Okinawa Island and surrounding islands. The Shuri–Naha variant serves as the de facto standard, historically used by the royal court. Although the language is endangered and speakers are shifting to Japanese due to assimilation and education policies, it remains preserved in popular music, tourist shows, and local theater depicting regional customs.",
+  "facts": [
+    {
+      "text": "Mensore is an Okinawan interjection meaning 'welcome'.",
+      "source_url": "https://en.wiktionary.org/wiki/めんそーれ#Okinawan"
+    },
+    {
+      "text": "The word is likely related to the Old Okinawan verb meshioware, attested in the Omoro Sōshi.",
+      "source_url": "https://en.wiktionary.org/wiki/めんそーれ#Okinawan"
+    }
+  ],
+  "related_english": [
+    "welcome",
+    "greeting"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — めんそーれ",
+      "url": "https://en.wiktionary.org/wiki/めんそーれ#Okinawan",
+      "license": "CC BY-SA 4.0",
+      "revid": 84748713
+    },
+    {
+      "title": "Wikipedia — Okinawan language",
+      "url": "https://en.wikipedia.org/wiki/Okinawan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385560710
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "nakamal-bis",
+  "word": "nakamal",
+  "transliteration": "nakamal",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a traditional village meeting house; today also a kava bar",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Bislama",
+    "native_name": "Bislama",
+    "iso639_3": "bis",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 10,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "VU",
+      "name": "Vanuatu",
+      "lat": -15.3767,
+      "lon": 166.9557
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "na gamali",
+      "language": "Raga",
+      "era": "unknown",
+      "note": "Borrowed from a substrate language, such as Raga na gamali, with the initial na- reflecting the definite article na (“the”) typical of Oceanic languages."
+    }
+  ],
+  "culture": "In Vanuatu, the nakamal is a traditional meeting place found in every significant community, used for gatherings, ceremonies, and drinking kava. Its design and traditions vary by area; it is often a large building, but in the south, it is frequently a cleared area under a large banyan tree. Access is often restricted, particularly affecting women and men of low status. Since Vanuatu's independence, there has been a resurgence of kava drinking in towns like Port Vila, where small, lightly constructed buildings have emerged for buying prepared kava. Bislama, the language of this entry, is an English-based creole and the national language of Vanuatu.",
+  "facts": [
+    {
+      "text": "A nakamal is a traditional meeting place in Vanuatu used for gatherings, ceremonies, and the drinking of kava.",
+      "source_url": "https://en.wikipedia.org/wiki/Nakamal"
+    },
+    {
+      "text": "In many areas of Vanuatu, the nakamal is a large building that functions as a meeting house, while in the south, it is often a cleared area under a large banyan tree.",
+      "source_url": "https://en.wiktionary.org/wiki/nakamal#Bislama"
+    },
+    {
+      "text": "Since around Vanuatu's independence, there has been a resurgence of kava drinking in towns, with many people building small, lightly constructed buildings where people can buy prepared kava.",
+      "source_url": "https://en.wiktionary.org/wiki/nakamal#Bislama"
+    },
+    {
+      "text": "Bislama is an English-based creole language that is the national language of Vanuatu and one of its three official languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Bislama"
+    }
+  ],
+  "related_english": [
+    "kava bar",
+    "meeting house",
+    "clan"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — nakamal",
+      "url": "https://en.wiktionary.org/wiki/nakamal#Bislama",
+      "license": "CC BY-SA 4.0",
+      "revid": 91702060
+    },
+    {
+      "title": "Wikipedia — Bislama",
+      "url": "https://en.wikipedia.org/wiki/Bislama",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382680263
+    },
+    {
+      "title": "Wikipedia — Nakamal",
+      "url": "https://en.wikipedia.org/wiki/Nakamal",
+      "license": "CC BY-SA 4.0",
+      "revid": 1368543334
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

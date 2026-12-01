@@ -1,0 +1,92 @@
+{
+  "id": "yilunnta-amh",
+  "word": "ይሉኝታ",
+  "transliteration": "yiluññta",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "The inability to say no; concern for public opinion; peer pressure.",
+  "literal_meaning": "what they tell me",
+  "example": null,
+  "language": {
+    "name": "Amharic",
+    "native_name": "አማርኛ",
+    "iso639_3": "amh",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic"
+    ],
+    "script": "Ethiopic",
+    "speakers_approx": "over 58.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ET",
+      "name": "Ethiopia",
+      "lat": 9.1,
+      "lon": 40.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ይሉኝ (yiluññ)",
+      "language": "Amharic",
+      "era": "unknown",
+      "note": "Meaning 'what they tell me'."
+    },
+    {
+      "stage": 2,
+      "form": "-ታ (-ta)",
+      "language": "Amharic",
+      "era": "unknown",
+      "note": "A nominal suffix."
+    }
+  ],
+  "culture": "The Amharic word yiluññta describes a complex social phenomenon involving the pressure to conform to public opinion. It refers to the difficulty of refusing requests or saying 'no' due to a concern for how others might perceive the refusal. This concept highlights the importance of maintaining social harmony and avoiding offense in Amharic-speaking communities. The term reflects a cultural value where consideration for others and the fear of negative judgment can lead individuals to act against their own preferences or principles. This linguistic feature underscores the significant role of community perception and interpersonal relationships in daily life for speakers of Amharic, a language that serves as the official working language of the Ethiopian federal government and is spoken by millions as a first or second language.",
+  "facts": [
+    {
+      "text": "Yiluññta is defined as the inability to say 'no', caring about what others may think, and swallowing one’s pride to avoid offending others.",
+      "source_url": "https://en.wiktionary.org/wiki/ይሉኝታ#Amharic"
+    },
+    {
+      "text": "Amharic is an Ethio-Semitic language spoken as a first language by the Habesha Amhara people and serves as a lingua franca in Ethiopia.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    },
+    {
+      "text": "Amharic is written using the Ethiopic script, also known as fidäl, which is an abugida system where consonant-vowel sequences are written as units.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    },
+    {
+      "text": "In 2020, Amharic had over 33.7 million mother-tongue speakers and more than 25.1 million second language speakers in Ethiopia.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    }
+  ],
+  "related_english": [
+    "peer pressure",
+    "social conformity",
+    "fear of judgment"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ይሉኝታ",
+      "url": "https://en.wiktionary.org/wiki/ይሉኝታ#Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 90812960
+    },
+    {
+      "title": "Wikipedia — Amharic",
+      "url": "https://en.wikipedia.org/wiki/Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383295415
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

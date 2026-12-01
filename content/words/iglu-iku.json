@@ -1,0 +1,105 @@
+{
+  "id": "iglu-iku",
+  "word": "ᐃᒡᓗ",
+  "transliteration": "iglu",
+  "ipa": "[iɣ.ˈlu]",
+  "part_of_speech": "noun",
+  "meaning": "house, habitation",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Inuktitut",
+    "native_name": "ᐃᓄᒃᑎᑐᑦ",
+    "iso639_3": "iku",
+    "family_path": [
+      "Eskimo-Aleut",
+      "Inuit"
+    ],
+    "script": "Canadian Aboriginal syllabics",
+    "speakers_approx": "about 38,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 63.7,
+      "lon": -68.1
+    }
+  ],
+  "continent": "North America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*əŋlu",
+      "language": "Proto-Eskimo",
+      "era": "unknown",
+      "note": "Meaning 'house'."
+    },
+    {
+      "stage": 2,
+      "form": "*əɣlu",
+      "language": "Proto-Inuit",
+      "era": "unknown",
+      "note": "From Proto-Inuit *əɣlu, from Proto-Eskimo *əŋlu, both meaning “house”."
+    },
+    {
+      "form": "ᐃᒡᓗ",
+      "language": "Inuktitut",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "Inuktitut is a principal Inuit language of Canada, spoken north of the arctic tree line in Nunavut, the Northwest Territories, Quebec, Labrador, and Manitoba. It is written with Canadian Aboriginal syllabics and holds official status in Nunavut and the Northwest Territories. The word ᐃᒡᓗ (iglu) refers to a snow house, a shelter built of suitable snow. While often associated with all Inuit peoples, this structure was traditionally used primarily by people of Canada's Central Arctic and the Qaanaaq area of Greenland. Other Inuit groups typically constructed houses from whalebone and hides, using snow mainly for insulation. The design leverages the insulating properties of trapped air pockets in snow, allowing interiors to remain significantly warmer than the outside air, even with temperatures as low as −45 °C.",
+  "facts": [
+    {
+      "text": "Inuktitut is one of the principal Inuit languages of Canada, spoken in areas north of the arctic tree line including Nunavut, the Northwest Territories, and parts of Quebec, Labrador, and Manitoba.",
+      "source_url": "https://en.wikipedia.org/wiki/Inuktitut"
+    },
+    {
+      "text": "The term Inuktitut refers to a macrolanguage that includes Inuvialuktun and nearly all Inuit dialects of Canada, though Statistics Canada lists all Inuit languages as Inuktut in the census.",
+      "source_url": "https://en.wikipedia.org/wiki/Inuktitut"
+    },
+    {
+      "text": "An igloo is a shelter built of suitable snow, traditionally used only by people of Canada's Central Arctic and the Qaanaaq area of Greenland, while other Inuit used whalebone and hides.",
+      "source_url": "https://en.wikipedia.org/wiki/Igloo"
+    },
+    {
+      "text": "The word iglu comes from Proto-Inuit *əɣlu and Proto-Eskimo *əŋlu, both meaning 'house', and is cognate with Greenlandic illu.",
+      "source_url": "https://en.wiktionary.org/wiki/ᐃᒡᓗ#Inuktitut"
+    }
+  ],
+  "related_english": [
+    "igloo"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ᐃᒡᓗ",
+      "url": "https://en.wiktionary.org/wiki/ᐃᒡᓗ#Inuktitut",
+      "license": "CC BY-SA 4.0",
+      "revid": 92954477
+    },
+    {
+      "title": "Wikipedia — Inuktitut",
+      "url": "https://en.wikipedia.org/wiki/Inuktitut",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388552657
+    },
+    {
+      "title": "Wikipedia — Igloo",
+      "url": "https://en.wikipedia.org/wiki/Igloo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383221201
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

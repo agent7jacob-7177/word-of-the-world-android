@@ -1,0 +1,93 @@
+{
+  "id": "lakou-hat",
+  "word": "lakou",
+  "transliteration": "lakou",
+  "ipa": "/laku/",
+  "part_of_speech": "noun",
+  "meaning": "courtyard, yard",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Haitian Creole",
+    "native_name": "kreyòl ayisyen",
+    "iso639_3": "hat",
+    "family_path": [
+      "French Creole",
+      "Circum-Caribbean French"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 13 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HT",
+      "name": "Haiti",
+      "lat": 18.9,
+      "lon": -72.7
+    }
+  ],
+  "continent": "North America",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "la cour",
+      "language": "French",
+      "era": "unknown",
+      "note": "Derived from French 'la cour' meaning 'courtyard', fused into the single word 'lakou'."
+    },
+    {
+      "form": "lakou",
+      "language": "Haitian Creole",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The term lakou means courtyard or yard in Haitian Creole. Haitian Creole is an Afro-francophone-based creole language with a Romance foundation and significant Atlantic-Congo structural influences. It is one of the two official languages of Haiti, alongside French, and is the native language of the vast majority of the population. The language emerged from contact between French settlers and enslaved Africans during the Atlantic slave trade in the French colony of Saint-Domingue. While its vocabulary largely derives from 18th-century French, its grammar reflects West African languages such as Fongbe and Igbo. Haitian Creole is spoken by over 13 million people worldwide, primarily Haitian citizens and the diaspora, and is the most widely spoken creole language in the world.",
+  "facts": [
+    {
+      "text": "Lakou means courtyard or yard in Haitian Creole.",
+      "source_url": "https://en.wiktionary.org/wiki/lakou#Haitian Creole"
+    },
+    {
+      "text": "The word lakou comes from the French phrase la cour, meaning courtyard.",
+      "source_url": "https://en.wiktionary.org/wiki/lakou#Haitian Creole"
+    },
+    {
+      "text": "Haitian Creole is an Afro-francophone-based creole language with a Romance foundation and significant Atlantic-Congo structural influences.",
+      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
+    },
+    {
+      "text": "Haitian Creole is one of the two official languages of Haiti and is the most widely spoken creole language in the world.",
+      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
+    }
+  ],
+  "related_english": [
+    "courtyard",
+    "yard"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lakou",
+      "url": "https://en.wiktionary.org/wiki/lakou#Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 93704160
+    },
+    {
+      "title": "Wikipedia — Haitian Creole",
+      "url": "https://en.wikipedia.org/wiki/Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387731565
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "gemuetlichkeit-deu",
+  "word": "Gemütlichkeit",
+  "transliteration": "gemuetlichkeit",
+  "ipa": "/ɡəˈmyːtlɪçkaɪ̯t/",
+  "part_of_speech": "noun",
+  "meaning": "cosiness; a state or feeling of warmth, friendliness, and good cheer",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "German",
+    "native_name": "Deutsch",
+    "iso639_3": "deu",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 95 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DE",
+      "name": "Germany",
+      "lat": 51.1657,
+      "lon": 10.4515
+    },
+    {
+      "country_iso2": "AT",
+      "name": "Austria",
+      "lat": 47.5161,
+      "lon": 14.5501
+    },
+    {
+      "country_iso2": "CH",
+      "name": "Switzerland",
+      "lat": 46.8182,
+      "lon": 8.2275
+    },
+    {
+      "country_iso2": "LI",
+      "name": "Liechtenstein",
+      "lat": 47.1414,
+      "lon": 9.5209
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "gemütlich",
+      "language": "German",
+      "era": "unknown",
+      "note": "From gemütlich +‎ -keit."
+    },
+    {
+      "stage": 2,
+      "form": "-keit",
+      "language": "German",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Gemütlichkeit is a German-language word used to convey the idea of a state or feeling of warmth, friendliness, and good cheer. Other qualities encompassed by the term include cosiness, peace of mind, and a sense of belonging and well-being springing from social acceptance. The word belongs to the German language, which is a West Germanic language mainly spoken in Western and Central Europe. It is the majority and official language in Germany, Austria, Switzerland, and Liechtenstein.",
+  "facts": [
+    {
+      "text": "Gemütlichkeit is a German-language word used to convey the idea of a state or feeling of warmth, friendliness, and good cheer.",
+      "source_url": "https://en.wikipedia.org/wiki/Gemütlichkeit"
+    },
+    {
+      "text": "Other qualities encompassed by the term include cosiness, peace of mind, and a sense of belonging and well-being springing from social acceptance.",
+      "source_url": "https://en.wikipedia.org/wiki/Gemütlichkeit"
+    }
+  ],
+  "related_english": [
+    "cosiness",
+    "comfort",
+    "conviviality"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Gemütlichkeit",
+      "url": "https://en.wiktionary.org/wiki/Gemütlichkeit#German",
+      "license": "CC BY-SA 4.0",
+      "revid": 94539581
+    },
+    {
+      "title": "Wikipedia — German language",
+      "url": "https://en.wikipedia.org/wiki/German language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388632188
+    },
+    {
+      "title": "Wikipedia — Gemütlichkeit",
+      "url": "https://en.wikipedia.org/wiki/Gemütlichkeit",
+      "license": "CC BY-SA 4.0",
+      "revid": 1359686026
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

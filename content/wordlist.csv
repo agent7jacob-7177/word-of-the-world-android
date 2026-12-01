@@ -1,0 +1,366 @@
+day,id,word,wiktionary_title,wiktionary_language,transliteration,language,iso639_3,country_iso2,continent,script,category,why_interesting
+1,komorebi-jpn,木漏れ日,木漏れ日,Japanese,komorebi,Japanese,jpn,JP,Asia,Japanese,nature,Sunlight filtering through the leaves of trees
+2,saudade-por,saudade,saudade,Portuguese,saudade,Portuguese,por,PT,Europe,Latin,emotion,Bittersweet longing for someone or something absent
+3,alheri-hau,alheri,alheri,Hausa,alheri,Hausa,hau,NG,Africa,Latin,social,"Kindness or a good deed, from Arabic for ""the good"""
+4,anpil-hat,anpil,anpil,Haitian Creole,anpil,Haitian Creole,hat,HT,North America,Latin,everyday,"Many or very, from French for ""in a pile"""
+5,jootha-hin,जूठा,जूठा,Hindi,jootha,Hindi,hin,IN,Asia,Devanagari,food,Food or a utensil already touched by someone's mouth
+6,fonua-ton,fonua,fonua,Tongan,fonua,Tongan,ton,TO,Oceania,Latin,social,land soil and people united in one concept
+7,toifung-yue,颱風,颱風,Chinese,toifung,Cantonese,yue,HK,Asia,Han,weather,Typhoon; the history of this storm word is still debated
+8,pya-gug,py'a,py'a,Paraguayan Guarani,py'a,Paraguayan Guarani,gug,PY,South America,Latin,emotion,"Belly or stomach, also linked to the heart and consciousness"
+9,kiik-ekk,kiik,kiik,Estonian,kiik,Estonian,ekk,EE,Europe,Latin,everyday,A swing; big wooden village swings are an Estonian tradition
+10,negeso-bam,nɛgɛso,nɛgɛso,Bambara,nɛgɛso,Bambara,bam,ML,Africa,Latin,travel,"Bicycle, literally an ""iron horse"""
+11,gamosa-asm,গামোচা,গামোচা,Assamese,gamosa,Assamese,asm,IN,Asia,Bengali-Assamese,craft,"Woven cloth literally for wiping the body, now an emblem of Assam"
+12,potlatch-chn,potlatch,potlatch,Chinook Jargon,potlatch,Chinook Jargon,chn,CA,North America,Latin,social,Gift or gift-giving feast; from a Nuu-chah-nulth verb about giving
+13,dat-nuoc-vie,đất nước,đất nước,Vietnamese,đất nước,Vietnamese,vie,VN,Asia,Latin,nature,"""Country"", literally ""land water"""
+14,fest-noz-bre,fest-noz,fest-noz,Breton,fest-noz,Breton,bre,FR,Europe,Latin,music,"""Night festival"": a Breton evening of traditional group dancing"
+15,tehzeeb-urd,تہذیب,تہذیب,Urdu,tehzeeb,Urdu,urd,PK,Asia,Arabic,social,Refined manners and culture
+16,volana-mlg,volana,volana,Malagasy,volana,Malagasy,mlg,MG,Africa,Latin,time,"Both moon and month, with Austronesian roots shared with distant islands"
+17,kanji-tam,கஞ்சி,கஞ்சி,Tamil,kanji,Tamil,tam,IN,Asia,Tamil,food,Rice gruel; the source of the English word congee
+18,kaitiakitanga-mri,kaitiakitanga,kaitiakitanga,Māori,kaitiakitanga,Māori,mri,NZ,Oceania,Latin,nature,"Guardianship, now used for caring for the environment"
+19,talkoot-fin,talkoot,talkoot,Finnish,talkoot,Finnish,fin,FI,Europe,Latin,social,Voluntary communal work followed by food together
+20,bazar-fas,بازار,بازار,Persian,bazar,Persian,fas,IR,Asia,Arabic,travel,A market word used from Europe to Indonesia
+21,kgomo-sot,kgomo,kgomo,Sotho,kgomo,Southern Sotho,sot,LS,Africa,Latin,nature,"The word for cow, apparently borrowed from a Khoisan language"
+22,magasiner-fra,magasiner,magasiner,French,magasiner,French,fra,CA,North America,Latin,everyday,"Québec verb ""to shop"", formed from the word for store"
+23,habagat-ceb,habagat,habagat,Cebuano,habagat,Cebuano,ceb,PH,Asia,Latin,weather,The southwest monsoon that shapes the Philippine rainy season
+24,smultronstalle-swe,smultronställe,smultronställe,Swedish,smultronstalle,Swedish,swe,SE,Europe,Latin,nature,A wild strawberry spot as a personal refuge
+25,rangoli-mar,रांगोळी,रांगोळी,Marathi,rangoli,Marathi,mar,IN,Asia,Devanagari,craft,Colourful floor art made for festivals
+26,aannan-orm,aannan,aannan,Oromo,aannan,Oromo,orm,ET,Africa,Latin,food,"Milk, valued in Oromo culture; related to the Somali word"
+27,orang-utan-zsm,orang utan,orang utan,Malay,orang utan,Malay,zsm,MY,Asia,Latin,nature,"Literally ""forest person""; the source of English ""orangutan"""
+28,jeitinho-por,jeitinho,jeitinho,Portuguese,jeitinho,Portuguese,por,BR,South America,Latin,social,The Brazilian knack for finding a way
+29,makizin-oji,makizin,makizin,Ojibwe,makizin,Ojibwe,oji,CA,North America,Latin,everyday,"Shoe; a relative of the Algonquian word that gave English ""moccasin"""
+30,romvong-khm,រាំវង់,រាំវង់,Khmer,romvong,Khmer,khm,KH,Asia,Khmer,music,"A social dance whose name means ""circle dance"""
+31,wanderlust-deu,Wanderlust,Wanderlust,German,Wanderlust,German,deu,DE,Europe,Latin,travel,The urge to roam
+32,lanmer-crs,lanmer,lanmer,Seychellois Creole,lanmer,Seychellois Creole,crs,SC,Africa,Latin,nature,"The sea; French ""the sea"" fused into one Creole noun"
+33,gayau-yue,加油,加油,Chinese,gayau,Cantonese,yue,HK,Asia,Han,social,"A cheer of encouragement, literally ""add oil"""
+34,waka-mri,waka,waka,Māori,waka,Māori,mri,NZ,Oceania,Latin,travel,"Canoe, and by extension any vehicle"
+35,thekku-mal,തേക്ക്,തേക്ക്,Malayalam,thekku,Malayalam,mal,IN,Asia,Malayalam,nature,"The teak tree; this Dravidian word family gave English ""teak"""
+36,seny-cat,seny,seny,Catalan,seny,Catalan,cat,ES,Europe,Latin,philosophy,The Catalan ideal of calm good sense
+37,ibeji-yor,ìbejì,ibeji,Yoruba,ibeji,Yoruba,yor,BJ,Africa,Latin,family,"Twins, built from ""to give birth"" and ""two"""
+38,lahpet-mya,လက်ဖက်,လက်ဖက်,Burmese,lahpet,Burmese,mya,MM,Asia,Myanmar,food,"Means tea, including the pickled tea leaves Burmese people eat"
+39,tatanka-lkt,tȟatȟáŋka,tȟatȟáŋka,Lakota,tatanka,Lakota,lkt,US,North America,Latin,nature,"Bull bison, built from words for ruminant and large"
+40,kilig-tgl,kilig,kilig,Tagalog,kilig,Tagalog,tgl,PH,Asia,Latin,emotion,The giddy thrill of a romantic moment
+41,prozvonit-ces,prozvonit,prozvonit,Czech,prozvonit,Czech,ces,CZ,Europe,Latin,everyday,Calling someone and hanging up so they call back
+42,krar-amh,ክራር,ክራር,Amharic,krar,Amharic,amh,ET,Africa,Ethiopic,music,An Ethiopian lyre whose name descends from an ancient Semitic word
+43,bay-khm,បាយ,បាយ,Khmer,bay,Khmer,khm,KH,Asia,Khmer,food,"Cooked rice, and by extension any meal"
+44,cafune-por,cafuné,cafuné,Portuguese,cafuné,Portuguese,por,BR,South America,Latin,emotion,Tenderly running fingers through someone's hair; borrowed from Kimbundu
+45,maodun-cmn,矛盾,矛盾,Chinese,maodun,Mandarin,cmn,CN,Asia,Han,philosophy,"Contradiction, ""spear-shield"", from an ancient tale of a boastful weapons seller"
+46,duende-spa,duende,duende,Spanish,duende,Spanish,spa,ES,Europe,Latin,music,The heightened soul and emotion of flamenco art
+47,milagu-thanneer-tam,மிளகுத்தண்ணீர்,மிளகுத்தண்ணீர்,Tamil,milagu thanneer,Tamil,tam,IN,Asia,Tamil,food,"""Pepper water"", which became the soup name mulligatawny"
+48,uli-ibo,uli,uli,Igbo,uli,Igbo,ibo,NG,Africa,Latin,craft,"Indigo dye, which also names a celebrated Igbo drawing tradition"
+49,yuana-pap,yuana,yuana,Papiamentu,yuana,Papiamento,pap,CW,North America,Latin,nature,"Iguana, whose name traces back to the Indigenous Taíno language"
+50,ayat-ilo,ayat,ayat,Ilocano,ayat,Ilocano,ilo,PH,Asia,Latin,emotion,The Ilocano word for love and delight
+51,wikiwiki-haw,wikiwiki,wikiwiki,Hawaiian,wikiwiki,Hawaiian,haw,US,Oceania,Latin,time,"Means quick; it inspired the ""wiki"" in Wikipedia"
+52,noeul-kor,노을,노을,Korean,noeul,Korean,kor,KR,Asia,Hangul,nature,The red glow of the sky at sunrise or sunset
+53,dor-ron,dor,dor,Romanian,dor,Romanian,ron,RO,Europe,Latin,emotion,Deep yearning; a central theme of Romanian song
+54,mvura-sna,mvura,mvura,Shona,mvura,Shona,sna,ZW,Africa,Latin,weather,A single word for both water and rain
+55,tnaot-khm,ត្នោត,ត្នោត,Khmer,tnaot,Khmer,khm,KH,Asia,Khmer,nature,"The sugar palm, an emblem of the Cambodian countryside"
+56,manoomin-oji,manoomin,manoomin,Ojibwe,manoomin,Ojibwe,oji,US,North America,Latin,food,"Wild rice, a treasured staple of the Great Lakes region"
+57,sabai-tha,สบาย,สบาย,Thai,sabai,Thai,tha,TH,Asia,Thai,emotion,Comfortable and well; borrowed from a Pali word meaning beneficial
+58,joik-sme,juoigat,juoigat,Northern Sami,juoigat,Northern Sami,sme,NO,Europe,Latin,music,To sing a joik that evokes a person or place
+59,apapachar-spa,apapachar,apapachar,Spanish,apapachar,Spanish,spa,MX,North America,Latin,emotion,To cuddle tenderly; from a Nahuatl verb about squeezing or kneading
+60,supra-kat,სუფრა,სუფრა,Georgian,supra,Georgian,kat,GE,Asia,Georgian,food,A Georgian feast led by a toastmaster
+61,jangada-por,jangada,jangada,Portuguese,jangada,Portuguese,por,BR,South America,Latin,travel,"Raft boat whose name came from Malayalam, ultimately from Sanskrit"
+62,dombyra-kaz,домбыра,домбыра,Kazakh,dombyra,Kazakh,kaz,KZ,Asia,Cyrillic,music,"Two-stringed lute; its name may come from Persian for ""lamb's tail"""
+63,festa-mlt,festa,festa,Maltese,festa,Maltese,mlt,MT,Europe,Latin,social,Village feast honouring a patron saint with fireworks
+64,daladala-swh,daladala,daladala,Swahili,daladala,Swahili,swh,TZ,Africa,Latin,travel,"Tanzanian minibus, named for conductors calling out the old fare in slang"
+65,huntun-cmn,餛飩,餛飩,Chinese,huntun,Mandarin,cmn,CN,Asia,Han,food,Wonton; its name is linked to a word for primordial chaos
+66,tocayo-spa,tocayo,tocayo,Spanish,tocayo,Spanish,spa,MX,North America,Latin,social,Someone who shares your first name
+67,whenua-mao,whenua,whenua,Māori,whenua,Māori,mao,NZ,Oceania,Latin,nature,land earth and placenta sharing the same word
+68,huzun-tur,hüzün,hüzün,Turkish,huzun,Turkish,tur,TR,Asia,Latin,emotion,A collective melancholy Orhan Pamuk tied to Istanbul
+69,kombinowac-pol,kombinować,kombinować,Polish,kombinowac,Polish,pol,PL,Europe,Latin,everyday,Scheming a clever way around a problem
+70,adda-ben,আড্ডা,আড্ডা,Bengali,adda,Bengali,ben,IN,Asia,Bengali,social,Long relaxed conversation among friends
+71,aman-tzm,ⴰⵎⴰⵏ,ⴰⵎⴰⵏ,Central Atlas Tamazight,aman,Central Atlas Tamazight,tzm,MA,Africa,Tifinagh,nature,"Water, written in the ancient-rooted Tifinagh alphabet"
+72,deltang-pes,دلتنگ,دلتنگ,Persian,deltang,Persian,pes,IR,Asia,Arabic,emotion,"Sad with longing, literally ""tight-hearted"""
+73,pabien-pap,pabien,pabien,Papiamentu,pabien,Papiamento,pap,CW,North America,Latin,social,Used for both congratulations and happy birthday
+74,pochemuchka-rus,почемучка,почемучка,Russian,pochemuchka,Russian,rus,RU,Europe,Cyrillic,family,A child who asks why all the time
+75,gigil-tgl,gigil,gigil,Tagalog,gigil,Tagalog,tgl,PH,Asia,Latin,emotion,The overwhelming urge to squeeze something irresistibly cute
+76,sawubona-zul,sawubona,sawubona,Zulu,sawubona,Zulu,zul,ZA,Africa,Latin,social,"Everyday hello, contracted from a phrase meaning ""we see you"""
+77,langar-pan,ਲੰਗਰ,ਲੰਗਰ,Punjabi,langar,Punjabi,pan,IN,Asia,Gurmukhi,food,A free community kitchen open to all
+78,tanoa-fij,tanoa,tanoa,Fijian,tanoa,Fijian,fij,FJ,Oceania,Latin,craft,traditional wooden mixing bowl used in Fijian culture
+79,biciulis-lit,bičiulis,bičiulis,Lithuanian,bičiulis,Lithuanian,lit,LT,Europe,Latin,social,"Pal or comrade, from a word for beekeeper"
+80,nuoc-mam-vie,nước mắm,nước mắm,Vietnamese,nước mắm,Vietnamese,vie,VN,Asia,Latin,food,"Fish sauce, literally the ""water"" of salted fish"
+81,wahala-pcm,wahala,wahala,Nigerian Pidgin,wahala,Nigerian Pidgin,pcm,NG,Africa,Latin,everyday,Trouble; travelled from Arabic through Hausa and Yoruba
+82,majlis-arb,مجلس,مجلس,Arabic,majlis,Arabic,arb,AE,Asia,Arabic,social,A sitting room or gathering for talk and hospitality
+83,nyam-jam,nyam,nyam,Jamaican Creole,nyam,Jamaican Creole,jam,JM,North America,Latin,food,"To eat, a word with West African roots"
+84,inti-que,inti,inti,Quechua,inti,Quechua,que,PE,South America,Latin,nature,The sun; it also became the name of a former Peruvian currency
+85,zhiyin-cmn,知音,知音,Chinese,zhiyin,Mandarin,cmn,CN,Asia,Han,social,"A soulmate friend, literally ""knows the sound"", from a tale about a zither player"
+86,heit-fry,heit,heit,West Frisian,heit,West Frisian,fry,NL,Europe,Latin,family,"Dad, once a term of endearment that largely replaced the older word"
+87,injera-amh,እንጀራ,እንጀራ,Amharic,injera,Amharic,amh,ET,Africa,Ethiopic,food,Spongy sourdough flatbread that doubles as plate and utensil
+88,taarof-pes,تعارف,تعارف,Persian,taarof,Persian,pes,IR,Asia,Arabic,social,Elaborate Iranian etiquette of polite refusal and offering
+89,gluggavedur-isl,gluggaveður,gluggaveður,Icelandic,gluggavedur,Icelandic,isl,IS,Europe,Latin,weather,"Window weather: looks lovely, too cold to go out"
+90,jugaad-hin,जुगाड़,जुगाड़,Hindi,jugaad,Hindi,hin,IN,Asia,Devanagari,everyday,Frugal improvised fix; now a management buzzword
+91,dushi-pap,dushi,dushi,Papiamentu,dushi,Papiamento,pap,CW,North America,Latin,emotion,"Sweet, tasty and darling, all in one word"
+92,ceebu-jen-wol,ceebu jën,ceebu jën,Wolof,ceebu jën,Wolof,wol,SN,Africa,Latin,food,"Literally ""rice and fish"", Senegal's celebrated national dish"
+93,mevan-kmr,mêvan,mêvan,Northern Kurdish,mêvan,Northern Kurdish,kmr,TR,Asia,Latin,social,"Guest, a key figure in Kurdish traditions of hospitality"
+94,whanau-mao,whānau,whānau,Māori,whānau,Māori,mao,NZ,Oceania,Latin,family,extended family group including blood relatives and in-laws
+95,mohinga-mya,မုန့်ဟင်းခါး,မုန့်ဟင်းခါး,Burmese,mohinga,Burmese,mya,MM,Asia,Myanmar,food,"Rice noodle and fish soup, a favourite Burmese breakfast"
+96,meur-ras-cor,meur ras,meur ras,Cornish,meur ras,Cornish,cor,GB,Europe,Latin,social,"Cornish ""thank you"", shortened from a longer phrase of thanks"
+97,mamahuhu-cmn,馬馬虎虎,馬馬虎虎,Chinese,mamahuhu,Mandarin,cmn,CN,Asia,Han,everyday,"So-so or careless, written with doubled characters for horse and tiger"
+98,lalana-mlg,lalana,lalana,Malagasy,lalana,Malagasy,mlg,MG,Africa,Latin,philosophy,Means both a road and a law
+99,labrish-jam,labrish,labrish,Jamaican Creole,labrish,Jamaican Creole,jam,JM,North America,Latin,social,"Gossip or idle chatter, probably related to English ""blabber"""
+100,mudik-ind,mudik,mudik,Indonesian,mudik,Indonesian,ind,ID,Asia,Latin,travel,"The great annual journey home, related to a word for upstream or village"
+101,sprezzatura-ita,sprezzatura,sprezzatura,Italian,sprezzatura,Italian,ita,IT,Europe,Latin,philosophy,Studied effortlessness coined in the Renaissance
+102,yak-bod,གཡག,གཡག,Tibetan,yak,Tibetan,bod,CN,Asia,Tibetan,nature,"The origin of English ""yak""; in Tibetan it means the domestic animal"
+103,sabar-wol,sabar,sabar,Wolof,sabar,Wolof,wol,SN,Africa,Latin,music,"A drum and its lively music, probably linked to a verb about resounding"
+104,asado-spa,asado,asado,Spanish,asado,Spanish,spa,AR,South America,Latin,food,A barbecue that is also a social event
+105,mensore-ryu,めんそーれ,めんそーれ,Okinawan,mensore,Okinawan,ryu,JP,Asia,Japanese,social,"Okinawa's warm welcome, likely descended from an old honorific verb"
+106,sevdah-hbs,sevdah,sevdah,Serbo-Croatian,sevdah,Serbo-Croatian,hbs,BA,Europe,Latin,music,Longing sung in Bosnian folk music
+107,kinilaw-ceb,kinilaw,kinilaw,Cebuano,kinilaw,Cebuano,ceb,PH,Asia,Latin,food,Raw fish cured in vinegar or citrus
+108,talaka-hau,talaka,talaka,Hausa,talaka,Hausa,hau,NE,Africa,Latin,social,"A poor person or commoner, apparently borrowed from a Berber language"
+109,depanneur-fra,dépanneur,dépanneur,French,dépanneur,French,fra,CA,North America,Latin,everyday,"Québec corner shop, from a word for getting someone out of trouble"
+110,senja-zsm,senja,senja,Malay,senja,Malay,zsm,MY,Asia,Latin,time,"Dusk or twilight, a word borrowed from Sanskrit"
+111,wantok-tpi,wantok,wantok,Tok Pisin,wantok,Tok Pisin,tpi,PG,Oceania,Latin,social,"From ""one talk"": someone sharing your language, owed loyalty"
+112,garba-guj,ગરબા,ગરબા,Gujarati,garba,Gujarati,guj,IN,Asia,Gujarati,music,A circular folk dance of Gujarat
+113,toska-rus,тоска,тоска,Russian,toska,Russian,rus,RU,Europe,Cyrillic,emotion,Aching spiritual anguish praised by Nabokov as untranslatable
+114,ubuntu-zul,ubuntu,ubuntu,Zulu,ubuntu,Zulu,zul,ZA,Africa,Latin,philosophy,Humaneness and solidarity; an idea now known far beyond southern Africa
+115,mangga-sun,mangga,mangga,Sundanese,mangga,Sundanese,sun,ID,Asia,Latin,social,"A polite ""please, go ahead"" used when offering or asking leave"
+116,chidi-naatai-nav,chidí naatʼaʼí,chidí naatʼaʼí,Navajo,chidi naat'a'i,Navajo,nav,US,North America,Latin,travel,"Airplane, literally a ""car that flies"""
+117,momo-bod,མོག་མོག,མོག་མོག,Tibetan,momo,Tibetan,bod,CN,Asia,Tibetan,food,Stuffed dumplings whose name was borrowed from a Chinese word
+118,friluftsliv-nob,friluftsliv,friluftsliv,Norwegian Bokmål,friluftsliv,Norwegian Bokmål,nob,NO,Europe,Latin,nature,Open-air living; a national love of time outdoors
+119,oriki-yor,oríkì,oriki,Yoruba,oriki,Yoruba,yor,NG,Africa,Latin,music,"Praise poetry of long, vivid epithets for people, families and places"
+120,wayang-ind,wayang,wayang,Indonesian,wayang,Indonesian,ind,ID,Asia,Latin,craft,"Puppet theatre, from an old Javanese word for shadow"
+121,brasa-srn,brasa,brasa,Sranan Tongo,brasa,Sranan Tongo,srn,SR,South America,Latin,social,"A hug, from Portuguese ""to embrace"""
+122,tangping-cmn,躺平,躺平,Chinese,tangping,Mandarin,cmn,CN,Asia,Han,philosophy,"""Lying flat"": a recent online term for opting out of relentless competition"
+123,banitsa-bul,баница,баница,Bulgarian,banitsa,Bulgarian,bul,BG,Europe,Cyrillic,food,Layered pastry whose name refers to bending or folding the dough
+124,koru-mri,koru,koru,Māori,koru,Māori,mri,NZ,Oceania,Latin,nature,"A coil or loop, familiar as a spiral motif in Māori art"
+125,mela-hin,मेला,मेला,Hindi,mela,Hindi,hin,IN,Asia,Devanagari,social,A fair or festival gathering
+126,agbeli-ewe,agbeli,agbeli,Ewe,agbeli,Ewe,ewe,GH,Africa,Latin,food,"Cassava, from words meaning ""there is life"", showing its importance as food"
+127,chidi-nav,chidí,chidí,Navajo,chidí,Navajo,nav,US,North America,Latin,travel,"Car, possibly imitating the chugging sound of a Ford Model T"
+128,sababa-heb,סבבה,סבבה,Hebrew,sababa,Hebrew,heb,IL,Asia,Hebrew,everyday,"Cool, great; Hebrew slang borrowed from Arabic"
+129,utepils-nob,utepils,utepils,Norwegian Bokmål,utepils,Norwegian Bokmål,nob,NO,Europe,Latin,weather,A beer enjoyed outdoors in the first sun
+130,li-xi-vie,lì xì,lì xì,Vietnamese,lì xì,Vietnamese,vie,VN,Asia,Latin,family,"Giving lucky money at New Year, borrowed from Cantonese"
+131,koshari-arz,كشري,كشري,Egyptian Arabic,koshari,Egyptian Arabic,arz,EG,Africa,Arabic,food,"Rice, lentil and pasta street dish whose name comes from Hindi khichri"
+132,ana-mya,အားနာ,အားနာ,Burmese,ana,Burmese,mya,MM,Asia,Myanmar,emotion,"Hesitancy to impose on others, literally ""strength hurts"""
+133,sobremesa-spa,sobremesa,sobremesa,Spanish,sobremesa,Spanish,spa,ES,Europe,Latin,food,Lingering at the table talking after a meal
+134,coyotl-nci,coyotl,coyotl,Classical Nahuatl,coyotl,Classical Nahuatl,nci,MX,North America,Latin,nature,The source of the word coyote
+135,arepa-spa,arepa,arepa,Spanish,arepa,Spanish,spa,VE,South America,Latin,food,A corn bread with an Indigenous name
+136,shikamoo-swh,shikamoo,shikamoo,Swahili,shikamoo,Swahili,swh,TZ,Africa,Latin,social,"Respectful greeting to elders, shortened from a phrase about falling at their feet"
+137,sabr-arb,صبر,صبر,Arabic,sabr,Arabic,arb,SA,Asia,Arabic,philosophy,Patient endurance; also the name of the aloe plant
+138,aloha-haw,aloha,aloha,Hawaiian,aloha,Hawaiian,haw,US,Oceania,Latin,emotion,love affection and mutual caring in Hawaiian culture
+139,kaamos-fin,kaamos,kaamos,Finnish,kaamos,Finnish,fin,FI,Europe,Latin,weather,The polar night
+140,jangal-hin,जंगल,जंगल,Hindi,jangal,Hindi,hin,IN,Asia,Devanagari,nature,"Source of English ""jungle""; its Sanskrit ancestor meant arid land"
+141,alaafia-yor,àlàáfíà,alaafia,Yoruba,alaafia,Yoruba,yor,NG,Africa,Latin,social,"Wellbeing and peace, central to greetings; borrowed from Hausa"
+142,semishigure-jpn,蝉時雨,蝉時雨,Japanese,semishigure,Japanese,jpn,JP,Asia,Japanese,weather,"A chorus of cicadas, likened to a passing rain shower"
+143,cumbia-spa,cumbia,cumbia,Spanish,cumbia,Spanish,spa,CO,South America,Latin,music,A dance rhythm from the Caribbean coast of Colombia
+144,qajaq-iku,ᖃᔭᖅ,ᖃᔭᖅ,Inuktitut,qajaq,Inuktitut,iku,CA,North America,Canadian Syllabics,travel,The covered hunting boat whose name English knows as kayak
+145,badgir-pes,بادگیر,بادگیر,Persian,badgir,Persian,pes,IR,Asia,Arabic,craft,Windcatcher tower that cools buildings without electricity
+146,uitwaaien-nld,uitwaaien,uitwaaien,Dutch,uitwaaien,Dutch,nld,NL,Europe,Latin,nature,Walking in strong wind to clear your head
+147,thinnai-tam,திண்ணை,திண்ணை,Tamil,thinnai,Tamil,tam,IN,Asia,Tamil,social,A raised porch where neighbours sit and talk
+148,kasuwa-hau,kasuwa,kasuwa,Hausa,kasuwa,Hausa,hau,NG,Africa,Latin,everyday,Market; came through Kanuri from the Arabic word souq
+149,sukoon-urd,سکون,سکون,Urdu,sukoon,Urdu,urd,PK,Asia,Arabic,emotion,Deep inner peace and calm
+150,passeggiata-ita,passeggiata,passeggiata,Italian,passeggiata,Italian,ita,IT,Europe,Latin,social,The leisurely evening stroll through town
+151,mana-mao,mana,mana,Māori,mana,Māori,mao,NZ,Oceania,Latin,philosophy,spiritual power and authority passed through generations
+152,lootna-hin,लूटना,लूटना,Hindi,lootna,Hindi,hin,IN,Asia,Devanagari,everyday,"To plunder; its word family gave English ""loot"""
+153,poudrerie-fra,poudrerie,poudrerie,French,poudrerie,French,fra,CA,North America,Latin,weather,"Québec word for blowing snow, built on the word for powder"
+154,geel-som,geel,geel,Somali,geel,Somali,som,SO,Africa,Latin,nature,"Collective word for camels, central to Somali pastoral life and poetry"
+155,mezze-arb,مزة,مزة,Arabic,mazza,Arabic,arb,LB,Asia,Arabic,food,A spread of small shared dishes
+156,tertulia-spa,tertulia,tertulia,Spanish,tertulia,Spanish,spa,ES,Europe,Latin,social,A regular gathering for conversation
+157,shinrinyoku-jpn,森林浴,森林浴,Japanese,shinrinyoku,Japanese,jpn,JP,Asia,Japanese,nature,"Forest bathing, a term coined in 1982 by a forestry official"
+158,liboke-lin,liboke,liboke,Lingala,liboke,Lingala,lin,CD,Africa,Latin,food,A packet; also names food wrapped in leaves and cooked
+159,gambiarra-por,gambiarra,gambiarra,Portuguese,gambiarra,Portuguese,por,BR,South America,Latin,craft,An improvised makeshift fix
+160,gamelan-jav,ꦒꦩꦼꦭꦤ꧀,ꦒꦩꦼꦭꦤ꧀,Javanese,gamelan,Javanese,jav,ID,Asia,Javanese,music,"Percussion orchestra music, from a word meaning to strike"
+161,timoun-hat,timoun,timoun,Haitian Creole,timoun,Haitian Creole,hat,HT,North America,Latin,family,"Child, from French for ""little people"""
+162,kefi-ell,κέφι,κέφι,Greek,kefi,Greek,ell,GR,Europe,Greek,emotion,Joyful high spirits at a celebration
+163,chai-hin,चाय,चाय,Hindi,chai,Hindi,hin,IN,Asia,Devanagari,food,Tea; a word that travelled from Chinese across Asia
+164,argan-shi,argan,argan,Tashelhit,argan,Tashelhit,shi,MA,Africa,Latin,nature,Morocco's oil tree; the name relates to a verb meaning to grind
+165,nunchi-kor,눈치,눈치,Korean,nunchi,Korean,kor,KR,Asia,Hangul,social,"The knack of reading a room; the word starts with ""eye"""
+166,haka-mao,haka,haka,Māori,haka,Māori,mao,NZ,Oceania,Latin,music,traditional ceremonial dance performed with chanting and movement
+167,morrina-glg,morriña,morriña,Galician,morrina,Galician,glg,ES,Europe,Latin,emotion,Homesick longing for Galicia
+168,tsunami-jpn,津波,津波,Japanese,tsunami,Japanese,jpn,JP,Asia,Japanese,weather,Harbour wave
+169,baraka-arb,بركة,بركة,Arabic,baraka,Arabic,arb,MA,Africa,Arabic,philosophy,Blessing
+170,tamada-kat,თამადა,თამადა,Georgian,tamada,Georgian,kat,GE,Asia,Georgian,social,The toastmaster who guides a Georgian feast
+171,tomatl-nci,tomatl,tomatl,Classical Nahuatl,tomatl,Classical Nahuatl,nci,MX,North America,Latin,food,"A tomatillo-type fruit; this word family gave English ""tomato"""
+172,nyingje-bod,སྙིང་རྗེ,སྙིང་རྗེ,Tibetan,nyingje,Tibetan,bod,CN,Asia,Tibetan,emotion,"Compassion and kindness, built on the word for heart or mind"
+173,fjaka-hbs,fjaka,fjaka,Serbo-Croatian,fjaka,Croatian,hrv,HR,Europe,Latin,everyday,Sweet Dalmatian idleness on a warm day
+174,azul-kab,azul,azul,Kabyle,azul,Kabyle,kab,DZ,Africa,Latin,social,"A modern revived greeting, now a symbol of Amazigh identity"
+175,yakamoz-tur,yakamoz,yakamoz,Turkish,yakamoz,Turkish,tur,TR,Asia,Latin,nature,The shimmer of moonlight or plankton on the sea
+176,tanbou-hat,tanbou,tanbou,Haitian Creole,tanbou,Haitian Creole,hat,HT,North America,Latin,music,"Drum, central to Haitian music; from French tambour"
+177,yurt-kaz,киіз үй,киіз үй,Kazakh,kiiz ui,Kazakh,kaz,KZ,Asia,Cyrillic,everyday,The felt yurt of nomadic Kazakh life
+178,litost-ces,lítost,lítost,Czech,litost,Czech,ces,CZ,Europe,Latin,emotion,Sudden torment at your own misery; made famous by Kundera
+179,poncho-spa,poncho,poncho,Spanish,poncho,Spanish,spa,CL,South America,Latin,craft,A garment whose origin is still argued over
+180,pasalubong-tgl,pasalubong,pasalubong,Tagalog,pasalubong,Tagalog,tgl,PH,Asia,Latin,travel,A gift brought home by someone returning from a trip
+181,eish-arz,عيش,عيش,Egyptian Arabic,eish,Egyptian Arabic,arz,EG,Africa,Arabic,food,"Egyptians call bread by a word rooted in ""living"""
+182,tsundoku-jpn,積ん読,積ん読,Japanese,tsundoku,Japanese,jpn,JP,Asia,Japanese,everyday,Buying books and leaving them unread; a pun-like blend of piling and reading
+183,manaakitanga-mri,manaakitanga,manaakitanga,Māori,manaakitanga,Māori,mri,NZ,Oceania,Latin,social,"Hospitality, generosity and respect shown by caring for others"
+184,waldeinsamkeit-deu,Waldeinsamkeit,Waldeinsamkeit,German,waldeinsamkeit,German,deu,DE,Europe,Latin,nature,The feeling of being alone in the woods; a Romantic ideal
+185,ao-dai-vie,áo dài,áo dài,Vietnamese,áo dài,Vietnamese,vie,VN,Asia,Latin,craft,"Vietnam's flowing national garment, literally ""long top"""
+186,suq-arb,سوق,سوق,Arabic,suq,Arabic,arb,MA,Africa,Arabic,travel,The market
+187,hozho-nav,hózhǫ́,hózhǫ́,Navajo,hózhǫ́,Navajo,nav,US,North America,Latin,philosophy,"Expresses beauty, harmony and peace, a central Navajo ideal"
+188,mgoi-yue,唔該,唔該,Chinese,mgoi,Cantonese,yue,HK,Asia,Han,social,"Everyday ""please"", ""excuse me"" and ""thanks"", literally ""should not"""
+189,rushnyk-ukr,рушник,рушник,Ukrainian,rushnyk,Ukrainian,ukr,UA,Europe,Cyrillic,craft,Embroidered ritual cloth used at weddings and welcomes
+190,sadya-mal,സദ്യ,സദ്യ,Malayalam,sadya,Malayalam,mal,IN,Asia,Malayalam,food,A vegetarian feast served on a banana leaf
+191,gogga-afr,gogga,gogga,Afrikaans,gogga,Afrikaans,afr,ZA,Africa,Latin,nature,Any bug or insect; borrowed from a Khoe language
+192,jan-hye,ջան,ջան,Armenian,jan,Armenian,hye,AM,Asia,Armenian,family,"An affectionate ""dear"" added after names, borrowed from Persian"
+193,craic-gle,craic,craic,Irish,craic,Irish,gle,IE,Europe,Latin,social,A borrowed word that became a symbol of Irish fun
+194,alofa-smo,alofa,alofa,Samoan,alofa,Samoan,smo,WS,Oceania,Latin,emotion,love and compassion in Samoan culture
+195,halo-halo-tgl,halo-halo,halo-halo,Tagalog,halo-halo,Tagalog,tgl,PH,Asia,Latin,food,"Shaved-ice dessert whose name means ""mix-mix"""
+196,qanik-kal,qanik,qanik,Greenlandic,qanik,Greenlandic,kal,GL,North America,Latin,weather,"A snowflake, from an old word for falling snow"
+197,kushe-kri,kushɛ,kushɛ,Krio,kushe,Krio,kri,SL,Africa,Latin,social,"Sierra Leone's general hello, borrowed from Yoruba"
+198,atholhu-div,އަތޮޅު,އަތޮޅު,Dhivehi,atholhu,Dhivehi,div,MV,Asia,Thaana,nature,"An atoll or island province; the source of English ""atoll"""
+199,fika-swe,fika,fika,Swedish,fika,Swedish,swe,SE,Europe,Latin,food,Coffee break with something sweet as a daily social ritual
+200,bagsy-tuk,bagşy,bagşy,Turkmen,bagşy,Turkmen,tuk,TM,Asia,Latin,music,Folk singer-musician; the word ultimately comes from a Chinese title for a scholar
+201,odi-srn,odi,odi,Sranan Tongo,odi,Sranan Tongo,srn,SR,South America,Latin,social,"A greeting, descended from English ""howdy"""
+202,pongal-tam,பொங்கல்,பொங்கல்,Tamil,pongal,Tamil,tam,IN,Asia,Tamil,food,Rice boiled until it overflows; also a harvest festival
+203,xeer-som,xeer,xeer,Somali,xeer,Somali,som,SO,Africa,Latin,philosophy,Customary law that has long governed relations between Somali clans
+204,naaltsoos-nav,naaltsoos,naaltsoos,Navajo,naaltsoos,Navajo,nav,US,North America,Latin,everyday,"Paper or book, from a verb about handling flat flexible objects"
+205,dastarkhan-kaz,дастарқан,дастарқан,Kazakh,dastarqan,Kazakh,kaz,KZ,Asia,Cyrillic,food,The tablecloth and spread laid out for guests
+206,koselig-nob,koselig,koselig,Norwegian Bokmål,koselig,Norwegian Bokmål,nob,NO,Europe,Latin,emotion,Warm cosy feeling that helps Norwegians through dark winters
+207,phulkari-pan,ਫੁਲਕਾਰੀ,ਫੁਲਕਾਰੀ,Punjabi,phulkari,Punjabi,pan,IN,Asia,Gurmukhi,craft,"Vivid Punjabi embroidery, literally ""flower work"""
+208,kilombo-kmb,kilombo,kilombo,Kimbundu,kilombo,Kimbundu,kmb,AO,Africa,Latin,social,A camp or union; the source of Brazil's word quilombo
+209,bula-fij,bula,bula,Fijian,bula,Fijian,fij,FJ,Oceania,Latin,everyday,greeting meaning hello and wishing good life
+210,nutag-mon,нутаг,нутаг,Mongolian,nutag,Mongolian,mon,MN,Asia,Cyrillic,nature,"Homeland or birthplace, from an old word for grazing land"
+211,ceilidh-gla,cèilidh,cèilidh,Scottish Gaelic,ceilidh,Scottish Gaelic,gla,GB,Europe,Latin,music,A social gathering with music and dancing
+212,namjai-tha,น้ำใจ,น้ำใจ,Thai,namjai,Thai,tha,TH,Asia,Thai,social,"Spontaneous goodwill, built from the words for water and heart"
+213,sila-kal,sila,sila,Greenlandic,sila,Greenlandic,kal,GL,North America,Latin,philosophy,"Weather, the world and also intellect or consciousness"
+214,atay-ary,أتاي,أتاي,Moroccan Arabic,atay,Moroccan Arabic,ary,MA,Africa,Arabic,food,"Tea, a word probably brought by English or Dutch traders"
+215,gurbet-tur,gurbet,gurbet,Turkish,gurbet,Turkish,tur,TR,Asia,Latin,emotion,"Being far from one's homeland, and the feeling that brings"
+216,fernweh-deu,Fernweh,Fernweh,German,fernweh,German,deu,DE,Europe,Latin,travel,Longing for distant places; the opposite of homesickness
+217,kundiman-tgl,kundiman,kundiman,Tagalog,kundiman,Tagalog,tgl,PH,Asia,Latin,music,A genre of tender Filipino love songs
+218,switi-srn,switi,switi,Sranan Tongo,switi,Sranan Tongo,srn,SR,South America,Latin,everyday,"Lovely, pleasant and tasty, from English ""sweet"""
+219,odo-aka,ɔdɔ,ɔdɔ,Akan,odo,Akan,aka,GH,Africa,Latin,emotion,Love and loving kindness; compare the neighbouring Ewe and Ga words for love
+220,sabaidi-lao,ສະບາຍດີ,ສະບາຍດີ,Lao,sabaidi,Lao,lao,LA,Asia,Lao,social,"The Lao hello, which also means being well"
+221,scirocco-ita,scirocco,scirocco,Italian,scirocco,Italian,ita,IT,Europe,Latin,weather,A hot wind with an Arabic name
+222,ama-chr,ᎠᎹ,ᎠᎹ,Cherokee,ama,Cherokee,chr,US,North America,Cherokee,nature,"Means both water and salt, written in the Cherokee syllabary"
+223,dhaba-hin,ढाबा,ढाबा,Hindi,dhaba,Hindi,hin,IN,Asia,Devanagari,travel,A roadside restaurant
+224,abolo-ewe,abolo,abolo,Ewe,abolo,Ewe,ewe,TG,Africa,Latin,food,Steamed fermented corn bread; its name may come from Portuguese for cake
+225,natsukashii-jpn,懐かしい,懐かしい,Japanese,natsukashii,Japanese,jpn,JP,Asia,Japanese,emotion,Warm nostalgia
+226,tikanga-mao,tikanga,tikanga,Māori,tikanga,Māori,mao,NZ,Oceania,Latin,social,customs and traditional practices that guide community behaviour
+227,terroir-fra,terroir,terroir,French,terroir,French,fra,FR,Europe,Latin,food,How land and climate shape the taste of food
+228,morin-khuur-mon,морин хуур,морин хуур,Mongolian,morin khuur,Mongolian,mon,MN,Asia,Cyrillic,music,A two-stringed fiddle topped with a carved horse's head
+229,napa-spa,ñapa,ñapa,Spanish,ñapa,Spanish,spa,CO,North America,Latin,social,"A little extra a shopkeeper adds free, borrowed from Quechua"
+230,rosogolla-ben,রসগোল্লা,রসগোল্লা,Bengali,rosogolla,Bengali,ben,IN,Asia,Bengali,food,"Syrup-soaked cheese sweet, literally ""juice ball"""
+231,daba-ary,دابا,دابا,Moroccan Arabic,daba,Moroccan Arabic,ary,MA,Africa,Arabic,time,"The distinctive Moroccan way to say ""now"""
+232,zal-pol,żal,żal,Polish,zal,Polish,pol,PL,Europe,Latin,emotion,"Sorrow, regret and grievance in one word"
+233,zhailau-kaz,жайлау,жайлау,Kazakh,zhailau,Kazakh,kaz,KZ,Asia,Cyrillic,nature,"Summer pasture, from an old Turkic word for summer"
+234,yilunnta-amh,ይሉኝታ,ይሉኝታ,Amharic,yiluññta,Amharic,amh,ET,Africa,Ethiopic,social,"Concern for what others will say, even making it hard to refuse"
+235,kattumaram-tam,கட்டுமரம்,கட்டுமரம்,Tamil,kattumaram,Tamil,tam,IN,Asia,Tamil,travel,"""Tied logs"": the source of the English word catamaran"
+236,pacoca-por,paçoca,paçoca,Portuguese,paçoca,Portuguese,por,BR,South America,Latin,food,"Pounded food or sweet, from a Tupi word for crumbling by hand"
+237,lepak-zsm,lepak,lepak,Malay,lepak,Malay,zsm,MY,Asia,Latin,social,"To hang around idly and relax, often with friends"
+238,schadenfreude-deu,Schadenfreude,Schadenfreude,German,Schadenfreude,German,deu,DE,Europe,Latin,emotion,Joy at another's misfortune
+239,giizis-oji,giizis,giizis,Ojibwe,giizis,Ojibwe,oji,CA,North America,Latin,time,"One word for sun, moon and month"
+240,guru-san,गुरु,गुरु,Sanskrit,guru,Sanskrit,san,IN,Asia,Devanagari,social,"Teacher; literally heavy, weighty"
+241,pounamu-mri,pounamu,pounamu,Māori,pounamu,Māori,mri,NZ,Oceania,Latin,craft,"Prized New Zealand greenstone, also the name for its deep green colour"
+242,braai-afr,braai,braai,Afrikaans,braai,Afrikaans,afr,ZA,Africa,Latin,food,"Grilling over open flames, and the social gathering built around it"
+243,naiman-arb,نعيما,نعيما,Arabic,naiman,Arabic,arb,EG,Asia,Arabic,social,A wish said to someone fresh from a haircut or shave
+244,drom-rom,drom,drom,Romani,drom,Romani,rom,RO,Europe,Latin,travel,"Road or way, borrowed long ago from Greek"
+245,palov-uzb,palov,palov,Uzbek,palov,Uzbek,uzb,UZ,Asia,Latin,food,Uzbekistan's rice pilaf cooked for celebrations
+246,sega-mfe,sega,sega,Mauritian Creole,sega,Mauritian Creole,mfe,MU,Africa,Latin,music,Island music and dance whose name may come from a Bantu word
+247,raunaq-urd,رونق,رونق,Urdu,raunaq,Urdu,urd,PK,Asia,Arabic,social,The brightness and bustle that make a place or face glow
+248,waniyetu-lkt,waníyetu,waníyetu,Lakota,waniyetu,Lakota,lkt,US,North America,Latin,time,Means both winter and year; years were counted from first snowfall
+249,desenrascanco-por,desenrascanço,desenrascanço,Portuguese,desenrascanco,Portuguese,por,PT,Europe,Latin,everyday,Improvising your way out of a fix
+250,songket-zsm,songket,songket,Malay,songket,Malay,zsm,BN,Asia,Latin,craft,Handwoven cloth patterned with metallic threads
+251,maalesh-arz,معلش,معلش,Egyptian Arabic,maalesh,Egyptian Arabic,arz,EG,Africa,Arabic,social,"""Never mind"" and ""sorry"" in one; an all-purpose Egyptian phrase of reassurance"
+252,shunya-san,शून्य,शून्य,Sanskrit,shunya,Sanskrit,san,IN,Asia,Devanagari,philosophy,"Empty or void, and the word used for zero"
+253,susa-tpi,susa,susa,Tok Pisin,susa,Tok Pisin,tpi,PG,Oceania,Latin,family,"Sister, borrowed from Dutch zuster"
+254,pohoda-ces,pohoda,pohoda,Czech,pohoda,Czech,ces,CZ,Europe,Latin,emotion,Easy contentment
+255,mawsim-arb,موسم,موسم,Arabic,mawsim,Arabic,arb,OM,Asia,Arabic,weather,"Season, and the source of monsoon"
+256,ahuacatl-nci,ahuacatl,ahuacatl,Classical Nahuatl,ahuacatl,Classical Nahuatl,nci,MX,North America,Latin,food,The source of the word avocado
+257,mallige-kan,ಮಲ್ಲಿಗೆ,ಮಲ್ಲಿಗೆ,Kannada,mallige,Kannada,kan,IN,Asia,Kannada,nature,"Jasmine, a flower widely woven into garlands in Karnataka"
+258,nne-ibo,nne,nne,Igbo,nne,Igbo,ibo,NG,Africa,Latin,family,"Mother, a word with close relatives in many neighbouring languages"
+259,tango-spa,tango,tango,Spanish,tango,Spanish,spa,AR,South America,Latin,music,A dance name with a disputed origin
+260,jam-karet-ind,jam karet,jam karet,Indonesian,jam karet,Indonesian,ind,ID,Asia,Latin,time,"""Rubber time"": the idea that schedules can stretch"
+261,lagom-swe,lagom,lagom,Swedish,lagom,Swedish,swe,SE,Europe,Latin,philosophy,"Just the right amount, neither too much nor too little"
+262,manaschi-kir,манасчы,манасчы,Kyrgyz,manaschy,Kyrgyz,kir,KG,Asia,Cyrillic,music,A performer who recites the epic of Manas
+263,werq-amh,ወርቅ,ወርቅ,Amharic,werq,Amharic,amh,ET,Africa,Ethiopic,nature,"Means gold, from an ancient Semitic root meaning green"
+264,sisu-fin,sisu,sisu,Finnish,sisu,Finnish,fin,FI,Europe,Latin,philosophy,Stoic grit and determination against the odds
+265,firgun-heb,פרגון,פרגון,Hebrew,firgun,Hebrew,heb,IL,Asia,Hebrew,emotion,Generous unselfish delight in someone else's good fortune
+266,aput-kal,aput,aput,Greenlandic,aput,Greenlandic,kal,GL,North America,Latin,weather,"Snow lying on the ground, distinct from falling snow"
+267,karvan-pes,کاروان,کاروان,Persian,karvan,Persian,pes,IR,Asia,Arabic,travel,"A convoy of travellers; the source of English ""caravan"""
+268,nakamal-bis,nakamal,nakamal,Bislama,nakamal,Bislama,bis,VU,Oceania,Latin,social,"Traditional village meeting house, a word borrowed from local Vanuatu languages"
+269,pesa-swh,pesa,pesa,Swahili,pesa,Swahili,swh,KE,Africa,Latin,everyday,The word for money came from the Indian coin called paisa
+270,sanuk-tha,สนุก,สนุก,Thai,sanuk,Thai,tha,TH,Asia,Thai,emotion,"Fun and enjoyment, a quality often sought in work and daily life"
+271,hygge-dan,hygge,hygge,Danish,hygge,Danish,dan,DK,Europe,Latin,social,Cosy convivial contentment; Denmark's best-known word abroad
+272,pho-vie,phở,phở,Vietnamese,phở,Vietnamese,vie,VN,Asia,Latin,food,Famous noodle soup whose name was probably shortened from a longer dish name
+273,brunante-fra,brunante,brunante,French,brunante,French,fra,CA,North America,Latin,time,"Dusk in Québec, built from the word for brown"
+274,imbongi-zul,imbongi,imbongi,Zulu,imbongi,Zulu,zul,ZA,Africa,Latin,music,A traditional praise poet who performs at important gatherings
+275,jeong-kor,정,정,Korean,jeong,Korean,kor,KR,Asia,Hangul,emotion,A deep bond of affection
+276,samovar-rus,самовар,самовар,Russian,samovar,Russian,rus,RU,Europe,Cyrillic,craft,A self-boiler at the centre of the tea table
+277,qeej-mww,qeej,qeej,White Hmong,qeej,White Hmong,mww,LA,Asia,Latin,music,A bamboo reed mouth organ related to the Lao khaen
+278,piranha-por,piranha,piranha,Portuguese,piranha,Portuguese,por,BR,South America,Latin,nature,A Tupi fish name known worldwide
+279,vary-mlg,vary,vary,Malagasy,vary,Malagasy,mlg,MG,Africa,Latin,food,"Rice, the heart of Malagasy meals; its history blends two source words"
+280,keyif-tur,keyif,keyif,Turkish,keyif,Turkish,tur,TR,Asia,Latin,emotion,Relaxed contented pleasure in the moment
+281,meraki-ell,μεράκι,μεράκι,Greek,meraki,Greek,ell,GR,Europe,Greek,craft,Putting your soul into what you do
+282,vennela-tel,వెన్నెల,వెన్నెల,Telugu,vennela,Telugu,tel,IN,Asia,Telugu,nature,"Moonlight, formed by shortening words for light and moon"
+283,guagua-spa,guagua,guagua,Spanish,guagua,Spanish,spa,CU,North America,Latin,travel,"Caribbean word for bus, with a debated origin"
+284,pono-haw,pono,pono,Hawaiian,pono,Hawaiian,haw,US,Oceania,Latin,philosophy,righteousness and balance in Hawaiian culture
+285,kintsugi-jpn,金継ぎ,金継ぎ,Japanese,kintsugi,Japanese,jpn,JP,Asia,Japanese,craft,"Mending broken pottery with lacquer and gold, making the repair visible"
+286,dundun-yor,dùndún,dundun,Yoruba,dundun,Yoruba,yor,NG,Africa,Latin,music,A talking drum whose changing pitch can mimic the tones of speech
+287,hiraeth-cym,hiraeth,hiraeth,Welsh,hiraeth,Welsh,cym,GB,Europe,Latin,emotion,Longing for a home you cannot return to
+288,meokbang-kor,먹방,먹방,Korean,meokbang,Korean,kor,KR,Asia,Hangul,food,"Eating broadcast, a blend of ""eat"" and ""broadcast"" now used worldwide"
+289,pezuta-lkt,pȟežúta,pȟežúta,Lakota,pezuta,Lakota,lkt,US,North America,Latin,nature,"Medicine, literally ""herb roots"""
+290,ambalama-sin,අම්බලම,අම්බලම,Sinhalese,ambalama,Sinhala,sin,LK,Asia,Sinhala,travel,"A roadside rest shelter for travellers, a word borrowed from Tamil"
+291,chop-pcm,chop,chop,Nigerian Pidgin,chop,Nigerian Pidgin,pcm,NG,Africa,Latin,food,"Means to eat, and also to spend"
+292,gemuetlichkeit-deu,Gemütlichkeit,Gemütlichkeit,German,gemuetlichkeit,German,deu,DE,Europe,Latin,social,Warmth and belonging in good company
+293,davka-heb,דווקא,דווקא,Hebrew,davka,Hebrew,heb,IL,Asia,Hebrew,everyday,"Hard-to-translate word for ""precisely"", ""contrary to expectation"" or ""just to spite"""
+294,puma-que,puma,puma,Quechua,puma,Quechua,que,PE,South America,Latin,nature,The big cat's name travelled from Quechua through Spanish into English
+295,dimsam-yue,點心,點心,Chinese,dimsam,Cantonese,yue,HK,Asia,Han,food,"Small dishes shared with tea; the source of English ""dim sum"""
+296,pula-tsn,pula,pula,Tswana,pula,Tswana,tsn,BW,Africa,Latin,weather,Means rain; also Botswana's currency and a popular toast
+297,ichigoichie-jpn,一期一会,一期一会,Japanese,ichigo ichie,Japanese,jpn,JP,Asia,Japanese,time,"One meeting, once in a lifetime"
+298,abbiocco-ita,abbiocco,abbiocco,Italian,abbiocco,Italian,ita,IT,Europe,Latin,food,The drowsiness that follows a big meal
+299,vinaka-fij,vinaka,vinaka,Fijian,vinaka,Fijian,fij,FJ,Oceania,Latin,social,"Means good, and is the familiar Fijian way to say thanks"
+300,khaen-lao,ແຄນ,ແຄນ,Lao,khaen,Lao,lao,LA,Asia,Lao,music,A bamboo mouth organ central to Lao music
+301,lakou-hat,lakou,lakou,Haitian Creole,lakou,Haitian Creole,hat,HT,North America,Latin,family,"A courtyard, from French ""the courtyard"" fused into one word"
+302,may-tir,ማይ,ማይ,Tigrinya,may,Tigrinya,tir,ER,Africa,Ethiopic,nature,"Water, inherited from an ancient Semitic word"
+303,deom-kor,덤,덤,Korean,deom,Korean,kor,KR,Asia,Hangul,social,"A little extra thrown in free, related to the verb ""to add"""
+304,siesta-spa,siesta,siesta,Spanish,siesta,Spanish,spa,ES,Europe,Latin,time,Named after the sixth hour of the Roman day
+305,jalebi-hin,जलेबी,जलेबी,Hindi,jalebi,Hindi,hin,IN,Asia,Devanagari,food,Syrupy spiral sweet with a Persian and Arabic past
+306,okada-yor,ọ̀kadà,ọkada,Yoruba,okada,Yoruba,yor,NG,Africa,Latin,travel,"Motorcycle taxi, nicknamed after the now-defunct airline Okada Air"
+307,naadam-mon,наадам,наадам,Mongolian,naadam,Mongolian,mon,MN,Asia,Cyrillic,social,"Summer festival of wrestling, archery and horse racing, from a verb ""to play"""
+308,ruska-fin,ruska,ruska,Finnish,ruska,Finnish,fin,FI,Europe,Latin,weather,Autumn colours of the north
+309,mistatim-crk,mistatim,mistatim,Plains Cree,mistatim,Plains Cree,crk,CA,North America,Latin,nature,"Horse, literally ""big dog"""
+310,sharkara-san,शर्करा,शर्करा,Sanskrit,sharkara,Sanskrit,san,IN,Asia,Devanagari,food,"Gravel, then granulated sugar; ancestor of the English word ""sugar"""
+311,tatau-smo,tatau,tatau,Samoan,tatau,Samoan,smo,WS,Oceania,Latin,craft,Tattoo; the same word also means to wring out
+312,merantau-ind,merantau,merantau,Indonesian,merantau,Indonesian,ind,ID,Asia,Latin,travel,Leaving one's home region to make a living elsewhere
+313,lobi-lin,lobi,lobi,Lingala,lobi,Lingala,lin,CD,Africa,Latin,time,The same word means both yesterday and tomorrow
+314,bertsolari-eus,bertsolari,bertsolari,Basque,bertsolari,Basque,eus,ES,Europe,Latin,music,Improvised sung verse performed live in Basque
+315,chutzpah-heb,חוצפה,חוצפה,Hebrew,chutzpah,Hebrew,heb,IL,Asia,Hebrew,social,Brazen audacity; it travelled into English through Yiddish
+316,chevere-spa,chévere,chévere,Spanish,chevere,Spanish,spa,VE,South America,Latin,everyday,An everyday word for great
+317,karot-hye,կարոտ,կարոտ,Armenian,karot,Armenian,hye,AM,Asia,Armenian,emotion,Deep longing for someone or somewhere
+318,boozhoo-oji,boozhoo,boozhoo,Ojibwe,boozhoo,Ojibwe,oji,CA,North America,Latin,social,Hello; its debated origins include French bonjour and a culture hero's name
+319,safari-swh,safari,safari,Swahili,safari,Swahili,swh,TZ,Africa,Latin,travel,"Simply means journey; borrowed from Arabic, it travelled on into English"
+320,khoomii-mon,хөөмий,хөөмий,Mongolian,khoomii,Mongolian,mon,MN,Asia,Cyrillic,music,"Throat singing, from an old word for ""throat"""
+321,meitheal-gle,meitheal,meitheal,Irish,meitheal,Irish,gle,IE,Europe,Latin,social,Neighbours gathering to help bring in the harvest
+322,ondol-kor,온돌,온돌,Korean,ondol,Korean,kor,KR,Asia,Hangul,craft,"Traditional underfloor heating, literally understood as ""warm stone"""
+323,verkleurmannetjie-afr,verkleurmannetjie,verkleurmannetjie,Afrikaans,verkleurmannetjie,Afrikaans,afr,ZA,Africa,Latin,nature,"A chameleon, literally a little colour-changing man; also a fickle person"
+324,depaysement-fra,dépaysement,dépaysement,French,depaysement,French,fra,FR,Europe,Latin,travel,The disorientation of being somewhere unfamiliar
+325,pantun-zsm,pantun,pantun,Malay,pantun,Malay,zsm,MY,Asia,Latin,music,A four-line verse form that entered European poetry as the pantoum
+326,iglu-iku,ᐃᒡᓗ,ᐃᒡᓗ,Inuktitut,iglu,Inuktitut,iku,CA,North America,Canadian Syllabics,everyday,"Any house, not only a snow house; source of English ""igloo"""
+327,mahalla-uzb,mahalla,mahalla,Uzbek,mahalla,Uzbek,uzb,UZ,Asia,Latin,social,A close-knit Uzbek neighbourhood community
+328,umu-smo,umu,umu,Samoan,umu,Samoan,smo,WS,Oceania,Latin,food,"Earth or stone oven, an ancient Polynesian way of cooking"
+329,zellij-ary,زليج,زليج,Moroccan Arabic,zellij,Moroccan Arabic,ary,MA,Africa,Arabic,craft,Hand-cut tilework forming intricate geometric mosaics
+330,longyi-mya,လုံချည်,လုံချည်,Burmese,longyi,Burmese,mya,MM,Asia,Myanmar,everyday,Wrapped skirt-like garment whose name adapts Hindi lungi
+331,fujara-slk,fujara,fujara,Slovak,fujara,Slovak,slk,SK,Europe,Latin,music,A very long shepherd's flute from Slovakia
+332,lavash-hye,լավաշ,լավաշ,Armenian,lavash,Armenian,hye,AM,Asia,Armenian,food,Thin flatbread on UNESCO's intangible heritage list
+333,chaski-que,chaski,chaski,Quechua,chaski,Quechua,que,PE,South America,Latin,travel,Messenger; historically the relay runners who carried news across the Inca realm
+334,irie-jam,irie,irie,Jamaican Creole,irie,Jamaican Creole,jam,JM,North America,Latin,emotion,"All right, good and joyful; its origin is disputed"
+335,qahwa-arb,قهوة,قهوة,Arabic,qahwa,Arabic,arb,SA,Asia,Arabic,food,Arabic coffee; the root of the word coffee
+336,uxolo-xho,uxolo,uxolo,Xhosa,uxolo,Xhosa,xho,ZA,Africa,Latin,social,One word for both peace and pardon
+337,merak-hbs,merak,merak,Serbo-Croatian,merak,Bosnian,bos,BA,Europe,Latin,emotion,Contented pleasure in simple things
+338,vallam-mal,വള്ളം,വള്ളം,Malayalam,vallam,Malayalam,mal,IN,Asia,Malayalam,travel,A boat; Kerala's snake-boat races are famous
+339,tabu-fij,tabu,tabu,Fijian,tabu,Fijian,fij,FJ,Oceania,Latin,social,forbidden or sacred marking traditional restrictions
+340,kaluguran-pam,kaluguran,kaluguran,Kapampangan,kaluguran,Kapampangan,pam,PH,Asia,Latin,emotion,"One word covering love, a beloved, a dear one and a friend"
+341,shule-swh,shule,shule,Swahili,shule,Swahili,swh,TZ,Africa,Latin,everyday,The everyday word for school was borrowed from German Schule
+342,flaner-fra,flâner,flâner,French,flaner,French,fra,FR,Europe,Latin,travel,Strolling aimlessly to watch city life
+343,namaste-hin,नमस्ते,नमस्ते,Hindi,namaste,Hindi,hin,IN,Asia,Devanagari,social,A greeting that means I bow to you
+344,cacahuatl-nci,cacahuatl,cacahuatl,Classical Nahuatl,cacahuatl,Classical Nahuatl,nci,MX,North America,Latin,food,"Cacao bean, a word possibly older than Nahuatl, borrowed from another language"
+345,khushi-urd,خوشی,خوشی,Urdu,khushi,Urdu,urd,PK,Asia,Arabic,emotion,Happiness and joy
+346,kuier-afr,kuier,kuier,Afrikaans,kuier,Afrikaans,afr,ZA,Africa,Latin,social,"To stroll leisurely, and also to pay someone a visit"
+347,loyly-fin,löyly,löyly,Finnish,loyly,Finnish,fin,FI,Europe,Latin,everyday,The steam that rises when water hits hot sauna stones
+348,kolam-tam,கோலம்,கோலம்,Tamil,kolam,Tamil,tam,IN,Asia,Tamil,craft,Rice-flour patterns drawn at the doorstep each morning
+349,cacula-por,caçula,caçula,Portuguese,caçula,Portuguese,por,BR,South America,Latin,family,"The youngest child, a word from Kimbundu"
+350,krengjai-tha,เกรงใจ,เกรงใจ,Thai,krengjai,Thai,tha,TH,Asia,Thai,social,"Considerate reluctance to trouble others, literally ""fear heart"""
+351,umngqusho-xho,umngqusho,umngqusho,Xhosa,umngqusho,Xhosa,xho,ZA,Africa,Latin,food,Beloved samp dish whose name contains a Xhosa click sound
+352,torschlusspanik-deu,Torschlusspanik,Torschlusspanik,German,Torschlusspanik,German,deu,DE,Europe,Latin,time,Fear that time is running out
+353,genatsvale-kat,გენაცვალე,გენაცვალე,Georgian,genatsvale,Georgian,kat,GE,Asia,Georgian,emotion,"A term of endearment meaning literally ""I'm in your stead"""
+354,tianguis-spa,tianguis,tianguis,Spanish,tianguis,Spanish,spa,MX,North America,Latin,everyday,"Open-air street market, a name inherited from Nahuatl"
+355,mo-mya,မိုး,မိုး,Burmese,mo,Burmese,mya,MM,Asia,Myanmar,weather,One word for both the sky and rain
+356,pahoehoe-haw,pāhoehoe,pāhoehoe,Hawaiian,pahoehoe,Hawaiian,haw,US,Oceania,Latin,nature,"Smooth, ropy lava; the Hawaiian term is used by geologists worldwide"
+357,ger-mon,гэр,гэр,Mongolian,ger,Mongolian,mon,MN,Asia,Cyrillic,everyday,"The round felt tent, and also simply ""home"""
+358,nabad-som,nabad,nabad,Somali,nabad,Somali,som,SO,Africa,Latin,social,"Peace and wellbeing, used constantly in Somali greetings"
+359,lap-lao,ລາບ,ລາບ,Lao,lap,Lao,lao,LA,Asia,Lao,food,Seasoned minced salad regarded as a Lao national dish
+360,mooz-oji,mooz,mooz,Ojibwe,mooz,Ojibwe,oji,CA,North America,Latin,nature,"Moose, from an Algonquian root connected with stripping, as in bark"
+361,gezellig-nld,gezellig,gezellig,Dutch,gezellig,Dutch,nld,NL,Europe,Latin,social,"Cosy, friendly togetherness; used for people, places and evenings"
+362,maipenrai-tha,ไม่เป็นไร,ไม่เป็นไร,Thai,mai pen rai,Thai,tha,TH,Asia,Thai,philosophy,"Never mind, it is all right"
+363,tarab-arb,طرب,طرب,Arabic,tarab,Arabic,arb,EG,Africa,Arabic,music,Musical ecstasy shared by performers and listeners
+364,dacha-rus,дача,дача,Russian,dacha,Russian,rus,RU,Europe,Cyrillic,everyday,A country cottage with a garden
+365,ahimsa-san,अहिंसा,अहिंसा,Sanskrit,ahimsa,Sanskrit,san,IN,Asia,Devanagari,philosophy,Non-harm; the principle behind Gandhi's non-violence

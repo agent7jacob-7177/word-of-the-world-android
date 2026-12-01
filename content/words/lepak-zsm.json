@@ -1,0 +1,76 @@
+{
+  "id": "lepak-zsm",
+  "word": "lepak",
+  "transliteration": "lepak",
+  "ipa": "/ˈlepak/ [ˈle.paʔ]",
+  "part_of_speech": "verb",
+  "meaning": "to loiter about casually or idly, to hang around unproductively, to laze around or relax",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malay",
+    "native_name": "Bahasa Melayu",
+    "iso639_3": "zsm",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 80 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MY",
+      "name": "Malaysia",
+      "lat": 3.7,
+      "lon": 109.7
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*ləpak",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "Inherited from Proto-Malayo-Polynesian *ləpak. Onomatopoeic."
+    }
+  ],
+  "culture": "The word lepak belongs to the Malay language, an Austronesian pluricentric macrolanguage native to several islands of Maritime Southeast Asia and the Malay Peninsula. Malay is an official language of Brunei, Malaysia, and Singapore, where the standardised forms are known as Standard Malay. It is also the ethnic language of Malays in Sumatra, Borneo, and surrounding islands in Indonesia, as well as in the southeast Philippines, southern Thailand, and the Southern Province of Sri Lanka. Altogether, it is spoken as a first language by about 80 million people and as a first or second language by close to 300 million. The language is pluricentric, comprising a group of mutually intelligible speech varieties or dialect continuum.",
+  "facts": [
+    {
+      "text": "The word lepak is inherited from Proto-Malayo-Polynesian *ləpak and is onomatopoeic.",
+      "source_url": "https://en.wiktionary.org/wiki/lepak#Malay"
+    },
+    {
+      "text": "The meaning of lepak is to loiter about casually or idly, to hang around unproductively, to laze around or relax.",
+      "source_url": "https://en.wiktionary.org/wiki/lepak#Malay"
+    }
+  ],
+  "related_english": [
+    "loiter",
+    "hang around",
+    "laze around"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lepak",
+      "url": "https://en.wiktionary.org/wiki/lepak#Malay",
+      "license": "CC BY-SA 4.0",
+      "revid": 85845569
+    },
+    {
+      "title": "Wikipedia — Malay language",
+      "url": "https://en.wikipedia.org/wiki/Malay language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386964636
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

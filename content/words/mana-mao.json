@@ -1,0 +1,100 @@
+{
+  "id": "mana-mao",
+  "word": "mana",
+  "transliteration": "mana",
+  "ipa": "/ˈmana/ [ˈmɐnɐ]",
+  "part_of_speech": "noun",
+  "meaning": "power; mana",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mao",
+    "family_path": [
+      "Austronesian",
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -41.2866,
+      "lon": 174.7762
+    }
+  ],
+  "continent": "Oceania",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*mana",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Polynesian *mana, from Proto-Oceanic *mana."
+    },
+    {
+      "form": "mana",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Māori, also known as te reo Māori, is an Eastern Polynesian language and the language of the Māori people, the indigenous population of mainland New Zealand. It is the southernmost member of the Austronesian language family. The Māori Language Act 1987 gave the language recognition as one of New Zealand's official languages. In Māori culture, the language is considered to be among the greatest of all taonga, or cultural treasures. Māori is known for its metaphorical poetry and prose, often in the form of karakia, whaikōrero, whakapapa and karanga, and in performing arts such as mōteatea, waiata, and haka.",
+  "facts": [
+    {
+      "text": "Māori is an Eastern Polynesian language and the language of the Māori people, the indigenous population of mainland New Zealand.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    },
+    {
+      "text": "The Māori Language Act 1987 gave the language recognition as one of New Zealand's official languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    },
+    {
+      "text": "In Māori culture, the language is considered to be among the greatest of all taonga, or cultural treasures.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    },
+    {
+      "text": "The word mana derives from Proto-Polynesian *mana, which comes from Proto-Oceanic *mana.",
+      "source_url": "https://en.wiktionary.org/wiki/mana#Māori"
+    }
+  ],
+  "related_english": [
+    "power",
+    "authority",
+    "spiritual power"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mana",
+      "url": "https://en.wiktionary.org/wiki/mana#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 95546717
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388787706
+    },
+    {
+      "title": "Wikipedia: Mana (Oceanic cultures)",
+      "url": "https://en.wikipedia.org/wiki/Mana_(Oceanic_cultures)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381410201
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

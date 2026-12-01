@@ -1,0 +1,84 @@
+{
+  "id": "sisu-fin",
+  "word": "sisu",
+  "transliteration": "sisu",
+  "ipa": "/ˈsisu/",
+  "part_of_speech": "noun",
+  "meaning": "stoic determination, grit and courage in the face of adversity",
+  "literal_meaning": "inner",
+  "example": null,
+  "language": {
+    "name": "Finnish",
+    "native_name": "suomi",
+    "iso639_3": "fin",
+    "family_path": [
+      "Uralic",
+      "Finnic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "FI",
+      "name": "Finland",
+      "lat": 61.5,
+      "lon": 25.7
+    }
+  ],
+  "continent": "Europe",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sisä- + -u",
+      "language": "Finnish",
+      "era": "unknown",
+      "note": "Derived from sisä- meaning 'inner', originally referring to one's physical interior, hence figuratively 'character, spirit' and thus 'courage, determination'."
+    }
+  ],
+  "culture": "Sisu is a Finnish word variously translated as stoic determination, tenacity of purpose, grit, bravery, resilience, and hardiness. It is held by Finns to express their national character. The concept does not necessarily have a single-word literal equivalent in English, although tenacity, grit, resilience, and hardiness share similar meanings but do not necessarily imply stoicism or bravery. In recent years, sociologists and psychologists have conducted research on sisu, attempting to quantify it and identify its effects, beneficial and harmful, in both individuals and populations.",
+  "facts": [
+    {
+      "text": "Sisu is a Finnish word variously translated as stoic determination, tenacity of purpose, grit, bravery, resilience, and hardiness.",
+      "source_url": "https://en.wikipedia.org/wiki/Sisu"
+    },
+    {
+      "text": "It is held by Finns to express their national character.",
+      "source_url": "https://en.wikipedia.org/wiki/Sisu"
+    }
+  ],
+  "related_english": [
+    "grit",
+    "determination",
+    "courage",
+    "tenacity"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — sisu",
+      "url": "https://en.wiktionary.org/wiki/sisu#Finnish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95587874
+    },
+    {
+      "title": "Wikipedia — Finnish language",
+      "url": "https://en.wikipedia.org/wiki/Finnish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386792229
+    },
+    {
+      "title": "Wikipedia — Sisu",
+      "url": "https://en.wikipedia.org/wiki/Sisu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388453366
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

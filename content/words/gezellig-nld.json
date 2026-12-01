@@ -1,0 +1,135 @@
+{
+  "id": "gezellig-nld",
+  "word": "gezellig",
+  "transliteration": "gezellig",
+  "ipa": "/ɣəˈzɛ.ləx/",
+  "part_of_speech": "adjective",
+  "meaning": "having an inviting and friendly ambiance; cosy, nice, pleasant, sociable, convivial",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Dutch",
+    "native_name": "Nederlands",
+    "iso639_3": "nld",
+    "family_path": [
+      "Indo-European",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 25 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NL",
+      "name": "Netherlands",
+      "lat": 52.1326,
+      "lon": 5.2913
+    },
+    {
+      "country_iso2": "BE",
+      "name": "Belgium",
+      "lat": 50.5039,
+      "lon": 4.4699
+    },
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -33.9249,
+      "lon": 18.4241
+    },
+    {
+      "country_iso2": "NA",
+      "name": "Namibia",
+      "lat": -22.9576,
+      "lon": 18.9404
+    },
+    {
+      "country_iso2": "SR",
+      "name": "Suriname",
+      "lat": 3.9169,
+      "lon": -56.0277
+    },
+    {
+      "country_iso2": "AW",
+      "name": "Aruba",
+      "lat": 12.5211,
+      "lon": -70.0215
+    },
+    {
+      "country_iso2": "CW",
+      "name": "Curaçao",
+      "lat": 12.1696,
+      "lon": -68.96
+    },
+    {
+      "country_iso2": "SX",
+      "name": "Sint Maarten",
+      "lat": 18.0425,
+      "lon": -63.0548
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "gesellich",
+      "language": "Middle Dutch",
+      "era": "unknown",
+      "note": "Derived from gezel + -ig. Cognate with German gesellig."
+    }
+  ],
+  "culture": "Gezelligheid is a culturally Dutch concept describing a general sensation of individual well-being shared with others. It represents a positive atmosphere or vibe that colours personal experience in a favourable way within social contexts. Often described as difficult to translate and unique to Dutch emotion, it is considered by some to be at the heart of Dutch culture. The adjective gezellig applies to social gatherings where people have a good time interacting, to people with personalities that facilitate pleasant interactions, and to locations like living rooms or restaurants that enhance the atmosphere of social time.",
+  "facts": [
+    {
+      "text": "Gezelligheid is a culturally Dutch concept that describes a general and abstract sensation of individual well-being that one typically shares with others.",
+      "source_url": "https://en.wikipedia.org/wiki/Gezelligheid"
+    },
+    {
+      "text": "Unlike its common English translation cosy, the word gezellig is primarily about pleasant social interactions rather than physical comfort.",
+      "source_url": "https://en.wiktionary.org/wiki/gezellig#Dutch"
+    },
+    {
+      "text": "Dutch is a West Germanic language spoken by about 25 million people as a first language and 5 million as a second language.",
+      "source_url": "https://en.wikipedia.org/wiki/Dutch language"
+    },
+    {
+      "text": "Gezelligheid has been described as a word that is difficult to translate to English, as a unique emotion, and even as the heart of Dutch culture.",
+      "source_url": "https://en.wikipedia.org/wiki/Gezelligheid"
+    }
+  ],
+  "related_english": [
+    "cosy",
+    "nice",
+    "pleasant",
+    "sociable",
+    "convivial"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — gezellig",
+      "url": "https://en.wiktionary.org/wiki/gezellig#Dutch",
+      "license": "CC BY-SA 4.0",
+      "revid": 93631206
+    },
+    {
+      "title": "Wikipedia — Dutch language",
+      "url": "https://en.wikipedia.org/wiki/Dutch language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385405076
+    },
+    {
+      "title": "Wikipedia — Gezelligheid",
+      "url": "https://en.wikipedia.org/wiki/Gezelligheid",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388632209
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

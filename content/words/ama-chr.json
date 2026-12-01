@@ -1,0 +1,84 @@
+{
+  "id": "ama-chr",
+  "word": "ᎠᎹ",
+  "transliteration": "ama",
+  "ipa": "/àmã́/",
+  "part_of_speech": "noun",
+  "meaning": "water; salt",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Cherokee",
+    "native_name": "ᏣᎳᎩ ᎦᏬᏂᎯᏍᏗ",
+    "iso639_3": "chr",
+    "family_path": [
+      "Iroquoian"
+    ],
+    "script": "Cherokee syllabary",
+    "speakers_approx": "about 1,520–2,100"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*awẽʔ",
+      "language": "Proto-Iroquoian",
+      "era": "unknown",
+      "note": "From Proto-Iroquoian *awẽʔ."
+    },
+    {
+      "form": "ᎠᎹ",
+      "language": "Cherokee",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Cherokee, or Tsalagi, is an endangered-to-moribund Iroquoian language native to the Cherokee people. It developed orally in the Great Smoky Mountains and is written using the Cherokee syllabary invented by Sequoya in the 19th century. As a polysynthetic language, it differs significantly from Indo-European languages, with verbs comprising approximately 75% of the language. Preservation efforts include bilingual immersion schools in Oklahoma and North Carolina to support the remaining speakers of the Western and Eastern dialects.",
+  "facts": [
+    {
+      "text": "The Cherokee word ᎠᎹ (ama) means both 'water' and 'salt'.",
+      "source_url": "https://en.wiktionary.org/wiki/ᎠᎹ#Cherokee"
+    },
+    {
+      "text": "The word is derived from the Proto-Iroquoian *awẽʔ.",
+      "source_url": "https://en.wiktionary.org/wiki/ᎠᎹ#Cherokee"
+    }
+  ],
+  "related_english": [
+    "water",
+    "salt"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ᎠᎹ",
+      "url": "https://en.wiktionary.org/wiki/ᎠᎹ#Cherokee",
+      "license": "CC BY-SA 4.0",
+      "revid": 95267197
+    },
+    {
+      "title": "Wikipedia — Cherokee language",
+      "url": "https://en.wikipedia.org/wiki/Cherokee language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388527896
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

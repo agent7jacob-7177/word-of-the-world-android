@@ -1,0 +1,85 @@
+{
+  "id": "uxolo-xho",
+  "word": "uxolo",
+  "transliteration": "uxolo",
+  "ipa": "[úkǁoːlo]",
+  "part_of_speech": "noun",
+  "meaning": "peace, pardon",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Xhosa",
+    "native_name": "isiXhosa",
+    "iso639_3": "xho",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -33.0,
+      "lon": 28.0
+    },
+    {
+      "country_iso2": "ZW",
+      "name": "Zimbabwe",
+      "lat": -19.0,
+      "lon": 29.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "u- + -xola + -o",
+      "language": "Xhosa",
+      "era": "unknown",
+      "note": "Derived from the prefix u-, the root -xola, and the suffix -o."
+    }
+  ],
+  "culture": "The Xhosa language is a Bantu language indigenous to Southern Africa and is one of the official languages of South Africa and Zimbabwe. It is spoken as a first language by approximately 8 million people, particularly in the Eastern Cape, Western Cape, Northern Cape, and Gauteng provinces of South Africa, as well as in parts of Zimbabwe and Lesotho. Xhosa is notable for having one of the heaviest functional loads of click consonants among Bantu languages, with studies indicating that around 10% of basic vocabulary items contain a click. The word uxolo itself holds significant cultural weight, as it uniquely covers the concepts of both peace and pardon in a single term.",
+  "facts": [
+    {
+      "text": "The Xhosa language is spoken as a first language by approximately 8 million people.",
+      "source_url": "https://en.wikipedia.org/wiki/Xhosa language"
+    },
+    {
+      "text": "Xhosa has perhaps the heaviest functional load of click consonants in a Bantu language, with one count finding that 10% of basic vocabulary items contained a click.",
+      "source_url": "https://en.wikipedia.org/wiki/Xhosa language"
+    },
+    {
+      "text": "The word uxolo means both peace and pardon.",
+      "source_url": "https://en.wiktionary.org/wiki/uxolo#Xhosa"
+    }
+  ],
+  "related_english": [
+    "peace",
+    "pardon"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — uxolo",
+      "url": "https://en.wiktionary.org/wiki/uxolo#Xhosa",
+      "license": "CC BY-SA 4.0",
+      "revid": 72084988
+    },
+    {
+      "title": "Wikipedia — Xhosa language",
+      "url": "https://en.wikipedia.org/wiki/Xhosa language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381593861
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

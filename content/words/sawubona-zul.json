@@ -1,0 +1,85 @@
+{
+  "id": "sawubona-zul",
+  "word": "sawubona",
+  "transliteration": "sawubona",
+  "ipa": "/sawuɓóːna/",
+  "part_of_speech": "interjection",
+  "meaning": "hello; a greeting for any time of day",
+  "literal_meaning": "we see you",
+  "example": null,
+  "language": {
+    "name": "Zulu",
+    "native_name": "isiZulu",
+    "iso639_3": "zul",
+    "family_path": [
+      "Niger-Congo",
+      "Atlantic-Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 13.56 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -29.6,
+      "lon": 31.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "siyakubona",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "Contraction of siyakubona."
+    }
+  ],
+  "culture": "Sawubona is a Zulu greeting, and Zulu (isiZulu) is a Southern Bantu language spoken in Southern Africa, primarily in the KwaZulu-Natal province of South Africa. It is the most widely spoken home language in South Africa, accounting for 24% of the population, and became one of the country's 12 official languages in 1994. The singular form sawubona is used to greet a single person and can be used at any time of the day. For multiple people, the form sanibonani is used instead.",
+  "facts": [
+    {
+      "text": "Sawubona is a contraction of siyakubona.",
+      "source_url": "https://en.wiktionary.org/wiki/sawubona#Zulu"
+    },
+    {
+      "text": "The singular form sawubona is used to greet a single person and can be used anytime of the day.",
+      "source_url": "https://en.wiktionary.org/wiki/sawubona#Zulu"
+    },
+    {
+      "text": "For multiple people, sanibonani is used.",
+      "source_url": "https://en.wiktionary.org/wiki/sawubona#Zulu"
+    },
+    {
+      "text": "Zulu is the most widely spoken home language in South Africa (24% of the population) and became one of South Africa's 12 official languages in 1994.",
+      "source_url": "https://en.wikipedia.org/wiki/Zulu language"
+    }
+  ],
+  "related_english": [
+    "hello",
+    "good day"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — sawubona",
+      "url": "https://en.wiktionary.org/wiki/sawubona#Zulu",
+      "license": "CC BY-SA 4.0",
+      "revid": 91618944
+    },
+    {
+      "title": "Wikipedia — Zulu language",
+      "url": "https://en.wikipedia.org/wiki/Zulu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388379739
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

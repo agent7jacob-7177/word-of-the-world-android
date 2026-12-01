@@ -1,0 +1,98 @@
+{
+  "id": "pantun-zsm",
+  "word": "pantun",
+  "transliteration": "pantun",
+  "ipa": "-un",
+  "part_of_speech": "noun",
+  "meaning": "A Malayic oral poetic form; in English, the pantoum",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malay",
+    "native_name": "Bahasa Melayu",
+    "iso639_3": "zsm",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin, Jawi",
+    "speakers_approx": "about 80 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MY",
+      "name": "Malaysia",
+      "lat": 4.2,
+      "lon": 101.97
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sepantun",
+      "language": "Malay",
+      "era": "unknown",
+      "note": "Thought to evolve from the Malay word sepantun meaning 'same as'."
+    },
+    {
+      "stage": 2,
+      "form": "peng- + tuntun",
+      "language": "Malay",
+      "era": "unknown",
+      "note": "Another theory suggests origin from penuntun ('guider'), from the prefix peng- and verb tuntun ('to guide')."
+    },
+    {
+      "stage": 3,
+      "form": "tun / tuntun",
+      "language": "Austronesian",
+      "era": "unknown",
+      "note": "Alternative theory links it to Malay tun and similar Austronesian variants like Tagalog tonton or Old Javanese tuntun, suggesting a meaning of 'well-arranged words'."
+    }
+  ],
+  "culture": "Pantun is a traditional Malayic oral poetic form used to express intricate ideas and emotions. It typically consists of an even number of lines, with the quatrain (four lines) and couplet (two lines) being the most popular forms. The structure is disjunctive: the first part, called pembayang or sampiran, serves as a prefatory statement with no immediate logical connection to the second part, the maksud or isi. These two parts are linked by rhyme and verbal associations like puns. Historically, pantun has been integral to classical Malay literature, appearing in texts like the Malay Annals from the 15th-century Malacca Sultanate. It also thrived in daily communication, songs, rituals, and storytelling within traditional Malay society.",
+  "facts": [
+    {
+      "text": "Pantun is a disjunctive form of poetry that always comes in two parts: the first part is a prefatory statement called pembayang or sampiran, and the second is the closing statement called maksud or isi.",
+      "source_url": "https://en.wikipedia.org/wiki/Pantun"
+    },
+    {
+      "text": "The earliest literary records of pantun date back to the 15th century Malacca Sultanate, where it was featured in the Malay Annals and regarded as a high art integral to classical Malay literature.",
+      "source_url": "https://en.wikipedia.org/wiki/Pantun"
+    },
+    {
+      "text": "According to one theory, the word pantun evolved from the Malay word sepantun meaning 'same as', while another suggests it originated from penuntun meaning 'guider'.",
+      "source_url": "https://en.wiktionary.org/wiki/pantun#Malay"
+    }
+  ],
+  "related_english": [
+    "pantoum"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pantun",
+      "url": "https://en.wiktionary.org/wiki/pantun#Malay",
+      "license": "CC BY-SA 4.0",
+      "revid": 95735909
+    },
+    {
+      "title": "Wikipedia — Malay language",
+      "url": "https://en.wikipedia.org/wiki/Malay language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386964636
+    },
+    {
+      "title": "Wikipedia — Pantun",
+      "url": "https://en.wikipedia.org/wiki/Pantun",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381643506
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

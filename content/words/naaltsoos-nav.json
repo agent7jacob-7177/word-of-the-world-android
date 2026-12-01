@@ -1,0 +1,85 @@
+{
+  "id": "naaltsoos-nav",
+  "word": "naaltsoos",
+  "transliteration": "naaltsoos",
+  "ipa": "/nɑ̀ːlt͡sʰòːs/",
+  "part_of_speech": "noun",
+  "meaning": "paper documents or printed material",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Navajo",
+    "native_name": "Diné bizaad",
+    "iso639_3": "nav",
+    "family_path": [
+      "Na-Dené",
+      "Southern Athabaskan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "almost 170,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 36.0,
+      "lon": -109.5
+    }
+  ],
+  "continent": "North America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "na- (atelic, circuital) + ∅- (3rd person subject prefix) + -l- (classifier) + -tsoos (“carry a flat flexible object”, imperfective verb stem)",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "The word is a simple passive form of neiłtsoos, meaning 'a flat flexible object is being carried around'."
+    }
+  ],
+  "culture": "Navajo, or Diné bizaad, is a Southern Athabaskan language spoken primarily in the Southwestern United States, especially within the Navajo Nation. It is one of the most widely spoken Native American languages and the most widely spoken north of the Mexico–United States border. The language features a fairly large phonemic inventory with consonants not found in English, and its orthography uses the Latin script, developed in the late 1930s. During World War II, Navajo speakers served as code talkers, developing a secure code for sending secret messages that helped save many lives. The language is known for its complex noun morphology and flexible word order.",
+  "facts": [
+    {
+      "text": "Navajo is a Southern Athabaskan language of the Na-Dené family, spoken primarily in the Southwestern United States, especially in the Navajo Nation.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    },
+    {
+      "text": "Navajo is one of the most widely spoken Native American languages and is the most widely spoken north of the Mexico–United States border, with almost 170,000 Americans speaking Navajo at home as of 2011.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    },
+    {
+      "text": "In World War II, speakers of the Navajo language joined the military and developed a code for sending secret messages, widely credited with saving many lives and winning decisive battles.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    },
+    {
+      "text": "The Navajo language's orthography, developed in the late 1930s, is based on the Latin script.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    }
+  ],
+  "related_english": [
+    "paper",
+    "documentation",
+    "printed material"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — naaltsoos",
+      "url": "https://en.wiktionary.org/wiki/naaltsoos#Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 91648559
+    },
+    {
+      "title": "Wikipedia — Navajo language",
+      "url": "https://en.wikipedia.org/wiki/Navajo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386907143
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

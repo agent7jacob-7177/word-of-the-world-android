@@ -1,0 +1,81 @@
+{
+  "id": "li-xi-vie",
+  "word": "lì xì",
+  "transliteration": "lì xì",
+  "ipa": "[li˨˩ si˨˩]",
+  "part_of_speech": "verb",
+  "meaning": "to give money, usually in red envelopes, to children or elders during the Lunar New Year",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Vietnamese",
+    "native_name": "tiếng Việt",
+    "iso639_3": "vie",
+    "family_path": [
+      "Austroasiatic",
+      "Vietic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "86 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VN",
+      "name": "Vietnam",
+      "lat": 14.0583,
+      "lon": 108.2772
+    }
+  ],
+  "continent": "Asia",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "lì xì",
+      "language": "Vietnamese",
+      "era": "unknown",
+      "note": "From old or dialectal Cantonese 利市 (lai6 si6; lợi thị)."
+    }
+  ],
+  "culture": "The term lì xì is used chiefly in Central and Southern Vietnam to describe the act of giving money, typically in red envelopes, to children or elders during the Lunar New Year, or to give gratuity. It is also a clipping of tiền lì xì, meaning lucky money. Etymologically, the word is borrowed from old or dialectal Cantonese 利市. Vietnamese, the language in which this term is used, is an Austroasiatic language primarily spoken throughout Vietnam, where it serves as the official language. It belongs to the Vietic subgroup and is the native language of the Viet people. The language has traditionally been divided into three dialect groups: Northern, Central, and Southern.",
+  "facts": [
+    {
+      "text": "The term lì xì is used chiefly in Central and Southern Vietnam to describe giving money in red envelopes to children or elders during the Lunar New Year.",
+      "source_url": "https://en.wiktionary.org/wiki/lì xì#Vietnamese"
+    },
+    {
+      "text": "The word is borrowed from old or dialectal Cantonese 利市 (lai6 si6; lợi thị).",
+      "source_url": "https://en.wiktionary.org/wiki/lì xì#Vietnamese"
+    },
+    {
+      "text": "Vietnamese is an Austroasiatic language primarily spoken throughout Vietnam where it is the official language, spoken natively by around 86 million people.",
+      "source_url": "https://en.wikipedia.org/wiki/Vietnamese language"
+    }
+  ],
+  "related_english": [
+    "lucky money",
+    "red envelope",
+    "New Year gift"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lì xì",
+      "url": "https://en.wiktionary.org/wiki/lì xì#Vietnamese",
+      "license": "CC BY-SA 4.0",
+      "revid": 89618422
+    },
+    {
+      "title": "Wikipedia — Vietnamese language",
+      "url": "https://en.wikipedia.org/wiki/Vietnamese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386811019
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

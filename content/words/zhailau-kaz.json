@@ -1,0 +1,88 @@
+{
+  "id": "zhailau-kaz",
+  "word": "жайлау",
+  "transliteration": "zhailau",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "summer pasture",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kazakh",
+    "native_name": "Қазақша",
+    "iso639_3": "kaz",
+    "family_path": [
+      "Turkic",
+      "Kipchak"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 16 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KZ",
+      "name": "Kazakhstan",
+      "lat": 48.2,
+      "lon": 67.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*yāylag",
+      "language": "Proto-Turkic",
+      "era": "unknown",
+      "note": "Inherited from Proto-Turkic *yāylag, meaning 'place where one spends the summer'."
+    },
+    {
+      "stage": 2,
+      "form": "*yāy",
+      "language": "Proto-Turkic",
+      "era": "unknown",
+      "note": "Derived from *yāy, meaning 'summer'."
+    }
+  ],
+  "culture": "Kazakh is a Turkic language of the Kipchak branch, spoken primarily in Kazakhstan and also in parts of Russia, China, and Mongolia. It is an agglutinative language that employs vowel harmony, building words by adding suffixes to a stem. The language serves as the official language of Kazakhstan and is recognized in the Altai Republic of Russia. In October 2017, it was decreed that the writing system would change from Cyrillic to Latin script by 2025, with the proposed alphabet resembling the Turkish inventory but including specific additional letters.",
+  "facts": [
+    {
+      "text": "The word zhailau is inherited from Proto-Turkic *yāylag, meaning 'place where one spends the summer', which itself comes from *yāy, meaning 'summer'.",
+      "source_url": "https://en.wiktionary.org/wiki/жайлау#Kazakh"
+    },
+    {
+      "text": "The word zhailau has multiple meanings including 'summer pasture', 'to put, place, lay, arrange', 'to look after, take care of', and 'to dwell, inhabit, reside'.",
+      "source_url": "https://en.wiktionary.org/wiki/жайлау#Kazakh"
+    }
+  ],
+  "related_english": [
+    "summer pasture"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — жайлау",
+      "url": "https://en.wiktionary.org/wiki/жайлау#Kazakh",
+      "license": "CC BY-SA 4.0",
+      "revid": 89913100
+    },
+    {
+      "title": "Wikipedia — Kazakh language",
+      "url": "https://en.wikipedia.org/wiki/Kazakh language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388104430
+    },
+    {
+      "title": "Wikipedia — Zhailau",
+      "url": "https://en.wikipedia.org/wiki/Zhailau",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

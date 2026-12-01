@@ -1,0 +1,101 @@
+{
+  "id": "koru-mri",
+  "word": "koru",
+  "transliteration": "koru",
+  "ipa": "/ˈkoru/ [ˈkɔɾʉ]",
+  "part_of_speech": "noun",
+  "meaning": "coil, loop",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mri",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Nuclear Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 190,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -40.9,
+      "lon": 174.8
+    }
+  ],
+  "continent": "Oceania",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kolu",
+      "language": "Proto-Nuclear Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Nuclear Polynesian *kolu ultimately from Proto-Malayo-Polynesian *gəluŋ (compare with Malay gelung “loop”) from *-luŋ (“bend, curve”)."
+    },
+    {
+      "form": "koru",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The koru is a spiral shape evoking a newly unfurling frond from a silver fern frond. It is an integral symbol in Māori art, carving and tattooing, where it symbolises new life, growth, strength and peace. Its shape conveys the idea of perpetual movement, while the inner coil suggests returning to the point of origin. In Māori culture, the language is considered to be among the greatest of all taonga, or cultural treasures. Māori is known for its metaphorical poetry and prose, often in the form of karakia, whaikōrero, whakapapa and karanga, and in performing arts such as mōteatea, waiata, and haka.",
+  "facts": [
+    {
+      "text": "The koru is a spiral shape evoking a newly unfurling frond from a silver fern frond.",
+      "source_url": "https://en.wikipedia.org/wiki/Koru"
+    },
+    {
+      "text": "It is an integral symbol in Māori art, carving and tattooing, where it symbolises new life, growth, strength and peace.",
+      "source_url": "https://en.wikipedia.org/wiki/Koru"
+    },
+    {
+      "text": "The koru (Māori for 'loop or coil') is a spiral shape evoking a newly unfurling frond from a silver fern frond.",
+      "source_url": "https://en.wikipedia.org/wiki/Koru"
+    },
+    {
+      "text": "Its shape conveys the idea of perpetual movement, while the inner coil suggests returning to the point of origin.",
+      "source_url": "https://en.wikipedia.org/wiki/Koru"
+    }
+  ],
+  "related_english": [
+    "coil",
+    "loop",
+    "spiral"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — koru",
+      "url": "https://en.wiktionary.org/wiki/koru#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 93508544
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388787706
+    },
+    {
+      "title": "Wikipedia — Koru",
+      "url": "https://en.wikipedia.org/wiki/Koru",
+      "license": "CC BY-SA 4.0",
+      "revid": 1378837942
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

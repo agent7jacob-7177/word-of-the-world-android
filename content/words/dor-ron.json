@@ -1,0 +1,94 @@
+{
+  "id": "dor-ron",
+  "word": "dor",
+  "transliteration": "dor",
+  "ipa": "/ˈdor/",
+  "part_of_speech": "noun",
+  "meaning": "a wistful, melancholy longing; the feeling of missing someone or something",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Romanian",
+    "native_name": "limba română",
+    "iso639_3": "ron",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Eastern Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "22 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "RO",
+      "name": "Romania",
+      "lat": 46.0,
+      "lon": 25.0
+    },
+    {
+      "country_iso2": "MD",
+      "name": "Moldova",
+      "lat": 47.0,
+      "lon": 28.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "dolus",
+      "language": "Late Latin",
+      "era": "unknown",
+      "note": "From Late Latin dolus (“pain, grief”), a derivative of Latin dolor (“pain”)."
+    },
+    {
+      "form": "dor",
+      "language": "Romanian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word dor belongs to the Romanian language, which is the official and main language of Romania and Moldova. Romanian is part of the Eastern Romance sub-branch of Romance languages, evolving from Vulgar Latin dialects that separated from Western Romance languages between the 5th and 8th centuries. It is spoken by approximately 22 million people as a first language. The language is also spoken by stable communities in neighboring countries such as Bulgaria, Hungary, Serbia, and Ukraine, as well as by the Romanian diaspora. In Moldova, the official language was legally referred to as Romanian in 2023.",
+  "facts": [
+    {
+      "text": "Dor means wistfulness, melancholy, nostalgia, longing, or a feeling of missing someone or something.",
+      "source_url": "https://en.wiktionary.org/wiki/dor#Romanian"
+    },
+    {
+      "text": "The word dor is derived from Late Latin dolus, meaning pain or grief, which is a derivative of Latin dolor.",
+      "source_url": "https://en.wiktionary.org/wiki/dor#Romanian"
+    }
+  ],
+  "related_english": [
+    "longing",
+    "nostalgia",
+    "wistfulness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — dor",
+      "url": "https://en.wiktionary.org/wiki/dor#Romanian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95828491
+    },
+    {
+      "title": "Wikipedia — Romanian language",
+      "url": "https://en.wikipedia.org/wiki/Romanian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387105321
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

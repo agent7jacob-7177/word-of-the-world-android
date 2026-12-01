@@ -1,0 +1,81 @@
+{
+  "id": "poudrerie-fra",
+  "word": "poudrerie",
+  "transliteration": "poudrerie",
+  "ipa": "/pu.dʁə.ʁi/",
+  "part_of_speech": "noun",
+  "meaning": "blowing snow",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "French",
+    "native_name": "français",
+    "iso639_3": "fra",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 310 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 56.13,
+      "lon": -106.35
+    }
+  ],
+  "continent": "North America",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "poudre + -erie",
+      "language": "French",
+      "era": "unknown",
+      "note": "Derived from poudre (powder) and the suffix -erie."
+    }
+  ],
+  "culture": "In Quebec, the word poudrerie is used to describe blowing snow, a weather phenomenon common in the region's cold winters. The term is built on the word for powder, highlighting the fine, drifting nature of the snow. This usage reflects the specific linguistic adaptations found in Canadian French, where local weather conditions influence vocabulary. French is spoken in Quebec as a first language, and the term illustrates how regional dialects evolve to describe local environmental features.",
+  "facts": [
+    {
+      "text": "Poudrerie is a Canadian French term for blowing snow.",
+      "source_url": "https://en.wiktionary.org/wiki/poudrerie#French"
+    },
+    {
+      "text": "The word is derived from poudre (powder) and the suffix -erie.",
+      "source_url": "https://en.wiktionary.org/wiki/poudrerie#French"
+    },
+    {
+      "text": "French is spoken as a first language in Canada, particularly in Quebec.",
+      "source_url": "https://en.wikipedia.org/wiki/French language"
+    }
+  ],
+  "related_english": [
+    "blowing snow",
+    "powder snow"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — poudrerie",
+      "url": "https://en.wiktionary.org/wiki/poudrerie#French",
+      "license": "CC BY-SA 4.0",
+      "revid": 90697728
+    },
+    {
+      "title": "Wikipedia — French language",
+      "url": "https://en.wikipedia.org/wiki/French language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388746998
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

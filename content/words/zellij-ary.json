@@ -1,0 +1,98 @@
+{
+  "id": "zellij-ary",
+  "word": "زليج",
+  "transliteration": "zellij",
+  "ipa": "/zal.liːʒ/",
+  "part_of_speech": "noun",
+  "meaning": "tiles; zelliges",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Moroccan Arabic",
+    "native_name": "العربية المغربية الدارجة",
+    "iso639_3": "ary",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Arabic",
+      "Maghrebi Arabic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 31 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MA",
+      "name": "Morocco",
+      "lat": 31.7917,
+      "lon": -7.0926
+    }
+  ],
+  "continent": "Africa",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "زَلِّيج (zallīj)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Inherited from Arabic زَلِّيج (zallīj)."
+    },
+    {
+      "form": "زليج",
+      "language": "Moroccan Arabic",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Zellij refers to a distinctive style of mosaic tilework made from individually hand-chiseled tile pieces, fitted together to form intricate geometric patterns, particularly Islamic geometric motifs like radiating stars. This art form is a main characteristic of architecture in the western Islamic world, found in Morocco, Algeria, Tunisia, and historic sites in al-Andalus. Since the 14th century, it has been used for lower walls, fountains, minarets, and floors. While it fell out of fashion in most regions after the 15th century, it remains a living tradition in Morocco, where it continues to be produced today and influences modern designs, such as those seen in the Hassan II Mosque in Casablanca.",
+  "facts": [
+    {
+      "text": "Zellij is a style of mosaic tilework made from individually hand-chiseled tile pieces fitted together to form various patterns based on tessellations.",
+      "source_url": "https://en.wikipedia.org/wiki/Zellij"
+    },
+    {
+      "text": "Moroccan Arabic is the predominant spoken language in Morocco, spoken by 91.9% of the population, and is part of the Maghrebi Arabic dialect continuum.",
+      "source_url": "https://en.wikipedia.org/wiki/Moroccan Arabic"
+    },
+    {
+      "text": "The word زليج in Moroccan Arabic is inherited from Arabic زَلِّيج (zallīj) and refers to tiles or zelliges.",
+      "source_url": "https://en.wiktionary.org/wiki/زليج#Moroccan Arabic"
+    }
+  ],
+  "related_english": [
+    "zellige",
+    "zillij",
+    "mosaic tilework"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — زليج",
+      "url": "https://en.wiktionary.org/wiki/زليج#Moroccan Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 93326297
+    },
+    {
+      "title": "Wikipedia — Moroccan Arabic",
+      "url": "https://en.wikipedia.org/wiki/Moroccan Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388287542
+    },
+    {
+      "title": "Wikipedia — Zellij",
+      "url": "https://en.wikipedia.org/wiki/Zellij",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376750686
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

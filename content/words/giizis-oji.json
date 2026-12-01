@@ -1,0 +1,85 @@
+{
+  "id": "giizis-oji",
+  "word": "giizis",
+  "transliteration": "giizis",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "sun, moon, month",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Ojibwe",
+    "native_name": "Ojibwemowin",
+    "iso639_3": "oji",
+    "family_path": [
+      "Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 50.0,
+      "lon": -95.0
+    }
+  ],
+  "continent": "North America",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*ki·šeʔθwa",
+      "language": "Proto-Algonquian",
+      "era": "unknown",
+      "note": "Meaning 'sun'."
+    },
+    {
+      "form": "giizis",
+      "language": "Ojibwe",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The Ojibwe language, also known as Ojibwemowin, is an indigenous language of North America belonging to the Algonquian family. It is spoken across various regions in Canada, including southwestern Quebec, Ontario, Manitoba, and parts of Saskatchewan, as well as in the United States, particularly in Michigan, Wisconsin, and Minnesota. The language features numerous dialects, such as Eastern Ojibwe, Western Ojibwe, and Oji-Cree, each with local names and writing systems. Ojibwemowin is considered a relatively healthy indigenous language and is the second most commonly spoken First Nations language in Canada. Efforts to preserve and teach the language include immersion schools in Wisconsin and Minnesota, ensuring the transmission of linguistic heritage to younger generations.",
+  "facts": [
+    {
+      "text": "The word giizis means sun, moon, and month in the Ojibwe language.",
+      "source_url": "https://en.wiktionary.org/wiki/giizis#Ojibwe"
+    },
+    {
+      "text": "Giizis is derived from the Proto-Algonquian word *ki·šeʔθwa, meaning 'sun'.",
+      "source_url": "https://en.wiktionary.org/wiki/giizis#Ojibwe"
+    }
+  ],
+  "related_english": [
+    "sun",
+    "moon",
+    "month"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — giizis",
+      "url": "https://en.wiktionary.org/wiki/giizis#Ojibwe",
+      "license": "CC BY-SA 4.0",
+      "revid": 92699788
+    },
+    {
+      "title": "Wikipedia — Ojibwe language",
+      "url": "https://en.wikipedia.org/wiki/Ojibwe language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126422
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

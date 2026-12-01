@@ -1,0 +1,96 @@
+{
+  "id": "ichigoichie-jpn",
+  "word": "一期一会",
+  "transliteration": "ichigo ichie",
+  "ipa": "[it͡ɕiɡo̞it͡ɕie̞]",
+  "part_of_speech": "noun",
+  "meaning": "You should treasure every encounter, for it will never recur.",
+  "literal_meaning": "one lifetime, one encounter",
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "一期",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "The first component, ichigo, meaning 'one lifetime'."
+    },
+    {
+      "stage": 2,
+      "form": "一会",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "The second component, ichie, meaning 'one encounter'."
+    }
+  ],
+  "culture": "Ichi-go ichi-e is a Japanese four-character idiom that describes a cultural concept of treasuring the unrepeatable nature of a moment. The term reminds people to cherish any gathering they may take part in, citing the fact that any moment in life cannot be repeated. Even when the same group of people get together in the same place again, a particular gathering will never be replicated, making each moment a once-in-a-lifetime experience. This concept is most commonly associated with Japanese tea ceremonies, particularly those involving tea masters Sen no Rikyū and Ii Naosuke.",
+  "facts": [
+    {
+      "text": "Ichi-go ichi-e is a Japanese four-character idiom (yojijukugo) that describes a cultural concept of treasuring the unrepeatable nature of a moment.",
+      "source_url": "https://en.wikipedia.org/wiki/Ichi-go ichi-e"
+    },
+    {
+      "text": "The term reminds people to cherish any gathering that they may take part in, citing the fact that any moment in life cannot be repeated.",
+      "source_url": "https://en.wikipedia.org/wiki/Ichi-go ichi-e"
+    },
+    {
+      "text": "The concept is most commonly associated with Japanese tea ceremonies, especially tea masters Sen no Rikyū and Ii Naosuke.",
+      "source_url": "https://en.wikipedia.org/wiki/Ichi-go ichi-e"
+    },
+    {
+      "text": "Japanese is the principal language of the Japonic language family spoken by the Japanese people, with around 123 million speakers primarily in Japan.",
+      "source_url": "https://en.wikipedia.org/wiki/Japanese language"
+    }
+  ],
+  "related_english": [
+    "for this time only",
+    "once in a lifetime"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 一期一会",
+      "url": "https://en.wiktionary.org/wiki/一期一会#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92198188
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388917192
+    },
+    {
+      "title": "Wikipedia — Ichi-go ichi-e",
+      "url": "https://en.wikipedia.org/wiki/Ichi-go ichi-e",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376065626
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

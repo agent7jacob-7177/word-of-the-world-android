@@ -1,0 +1,112 @@
+{
+  "id": "terroir-fra",
+  "word": "terroir",
+  "transliteration": "terroir",
+  "ipa": "/tɛ.ʁwaʁ/",
+  "part_of_speech": "noun",
+  "meaning": "Area of natural land considered in terms of agriculture.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "French",
+    "native_name": "français",
+    "iso639_3": "fra",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 310 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "FR",
+      "name": "France",
+      "lat": 46.6,
+      "lon": 3.2
+    }
+  ],
+  "continent": "Europe",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "terre",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "From late Old French tieroir, terroir, inherited from Vulgar Latin *terratorium, from Classical Latin territorium, from Latin terra (“land”)."
+    },
+    {
+      "stage": 2,
+      "form": "territorium",
+      "language": "Classical Latin",
+      "era": "unknown",
+      "note": "Classical Latin territorial."
+    },
+    {
+      "stage": 3,
+      "form": "*terratorium",
+      "language": "Vulgar Latin",
+      "era": "unknown",
+      "note": "Inherited from Vulgar Latin *terratorium."
+    },
+    {
+      "stage": 4,
+      "form": "tieroir, terroir",
+      "language": "late Old French",
+      "era": "unknown",
+      "note": "From late Old French tieroir, terroir."
+    }
+  ],
+  "culture": "Terroir is a French term describing environmental factors affecting a crop's phenotype, such as unique contexts, farming practices, and growth habitat. These characteristics are said to have a character, which the term also refers to. It underpins the French wine appellation d'origine contrôlée (AOC) system, presuming that land imparts unique qualities specific to the site. This system models wine regulation in France and globally. The concept applies to various artisanal crops and foods, including wine, cheese, coffee, chocolate, tobacco, single malt whisky, onions, oysters, cannabis, and tea.",
+  "facts": [
+    {
+      "text": "Terroir is a French term used to describe environmental factors affecting a crop's phenotype, including unique environment contexts, farming practices and a crop's specific growth habitat.",
+      "source_url": "https://en.wikipedia.org/wiki/Terroir"
+    },
+    {
+      "text": "Terroir is the basis of the French wine appellation d'origine contrôlée (AOC) system, which is a model for wine appellation and regulation in France and around the world.",
+      "source_url": "https://en.wikipedia.org/wiki/Terroir"
+    },
+    {
+      "text": "The AOC system presumes that the land from which the grapes are grown imparts a unique quality that is specific to that growing site (the plants' habitat).",
+      "source_url": "https://en.wikipedia.org/wiki/Terroir"
+    },
+    {
+      "text": "Some artisanal crops and foods for which terroir may apply include wine, cheese, coffee, chocolate, tobacco, single malt whisky, onions, oysters, cannabis, and tea.",
+      "source_url": "https://en.wikipedia.org/wiki/Terroir"
+    }
+  ],
+  "related_english": [
+    "territory",
+    "terrain"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — terroir",
+      "url": "https://en.wiktionary.org/wiki/terroir#French",
+      "license": "CC BY-SA 4.0",
+      "revid": 90816532
+    },
+    {
+      "title": "Wikipedia — French language",
+      "url": "https://en.wikipedia.org/wiki/French language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388746998
+    },
+    {
+      "title": "Wikipedia — Terroir",
+      "url": "https://en.wikipedia.org/wiki/Terroir",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387405638
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

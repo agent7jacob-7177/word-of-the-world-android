@@ -1,0 +1,106 @@
+{
+  "id": "fonua-ton",
+  "word": "fonua",
+  "transliteration": "fonua",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "country (the territory of a nation)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tongan",
+    "native_name": "lea fakatonga",
+    "iso639_3": "ton",
+    "family_path": [
+      "Austronesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 187,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "TO",
+      "name": "Tonga",
+      "lat": -21.1,
+      "lon": -175.2
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*banua",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Malayo-Polynesian *banua."
+    },
+    {
+      "stage": 2,
+      "form": "*panua",
+      "language": "Proto-Oceanic",
+      "era": "unknown",
+      "note": "From Proto-Oceanic *panua."
+    },
+    {
+      "stage": 3,
+      "form": "*fenua",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Polynesian *fenua."
+    },
+    {
+      "form": "fonua",
+      "language": "Tongan",
+      "era": "unknown",
+      "note": "",
+      "stage": 4
+    }
+  ],
+  "culture": "Fonua is a word in the Tongan language, which is an Austronesian language of the Polynesian branch native to the island nation of Tonga. The language is primarily spoken by around 187,000 people and uses a verb–subject–object word order. While primarily spoken, its written form utilizes the Latin script. The term is also found as a surname among notable Tongan individuals, including athletes and politicians.",
+  "facts": [
+    {
+      "text": "The word fonua is defined as country, specifically referring to the territory of a nation.",
+      "source_url": "https://en.wiktionary.org/wiki/fonua#Tongan"
+    },
+    {
+      "text": "Fonua is also a surname associated with notable Tongan figures such as swimmers and rugby players.",
+      "source_url": "https://en.wikipedia.org/wiki/Fonua"
+    }
+  ],
+  "related_english": [
+    "country",
+    "territory",
+    "nation"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — fonua",
+      "url": "https://en.wiktionary.org/wiki/fonua#Tongan",
+      "license": "CC BY-SA 4.0",
+      "revid": 89846036
+    },
+    {
+      "title": "Wikipedia — Tongan language",
+      "url": "https://en.wikipedia.org/wiki/Tongan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384534932
+    },
+    {
+      "title": "Wikipedia — Fonua",
+      "url": "https://en.wikipedia.org/wiki/Fonua",
+      "license": "CC BY-SA 4.0",
+      "revid": 1228290665
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

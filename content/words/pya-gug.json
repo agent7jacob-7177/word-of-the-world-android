@@ -1,0 +1,90 @@
+{
+  "id": "pya-gug",
+  "word": "py'a",
+  "transliteration": "py'a",
+  "ipa": "-a",
+  "part_of_speech": "noun",
+  "meaning": "the belly or guts; also the heart, and consciousness",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Paraguayan Guarani",
+    "native_name": "avañe'ẽ",
+    "iso639_3": "gug",
+    "family_path": [
+      "Tupian",
+      "Tupi–Guarani"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PY",
+      "name": "Paraguay",
+      "lat": -24.0,
+      "lon": -56.0
+    }
+  ],
+  "continent": "South America",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*pɨʔa",
+      "language": "Proto-Tupi-Guarani",
+      "era": "unknown",
+      "note": "Inherited from Proto-Tupi-Guarani *pɨʔa. Cognate with Old Tupi py'a."
+    },
+    {
+      "form": "py'a",
+      "language": "Paraguayan Guarani",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Paraguayan Guarani, also known as Guarani or avañe'ẽ, is a Tupian language belonging to the Tupi–Guarani branch. It is one of the two official languages of Paraguay, alongside Spanish. The language is spoken by the majority of the population, with half of the rural population being monolingual speakers. It remains widely used among Paraguayan people and neighboring communities, which is unique among American languages as language shift towards European colonial languages is otherwise nearly universal in the Western Hemisphere. Paraguayans have maintained their traditional language while adopting Spanish, making it the most widely spoken indigenous language among non-indigenous communities in South America, with over four million speakers across these regions.",
+  "facts": [
+    {
+      "text": "Paraguayan Guarani is one of the two official languages of Paraguay, alongside Spanish.",
+      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
+    },
+    {
+      "text": "Half of the rural population in Paraguay are monolingual speakers of the Guarani language.",
+      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
+    },
+    {
+      "text": "The word py'a is inherited from Proto-Tupi-Guarani *pɨʔa and is cognate with Old Tupi py'a.",
+      "source_url": "https://en.wiktionary.org/wiki/py'a#Paraguayan Guarani"
+    }
+  ],
+  "related_english": [
+    "belly",
+    "stomach",
+    "consciousness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — py'a",
+      "url": "https://en.wiktionary.org/wiki/py'a#Paraguayan Guarani",
+      "license": "CC BY-SA 4.0",
+      "revid": 95632202
+    },
+    {
+      "title": "Wikipedia — Guarani language",
+      "url": "https://en.wikipedia.org/wiki/Guarani language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388284901
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

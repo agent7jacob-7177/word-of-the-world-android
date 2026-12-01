@@ -1,0 +1,83 @@
+{
+  "id": "pezuta-lkt",
+  "word": "pȟežúta",
+  "transliteration": "pezuta",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a medicinal herb; medicine",
+  "literal_meaning": "herb roots",
+  "example": null,
+  "language": {
+    "name": "Lakota",
+    "native_name": "Lakȟótiyapi",
+    "iso639_3": "lkt",
+    "family_path": [
+      "Siouan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 10,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pȟeží",
+      "language": "Lakota",
+      "era": "unknown",
+      "note": "Meaning 'grass, hay'."
+    },
+    {
+      "stage": 2,
+      "form": "húta",
+      "language": "Lakota",
+      "era": "unknown",
+      "note": "Meaning 'root'."
+    }
+  ],
+  "culture": "The Lakota language (Lakȟótiyapi) is a Siouan language spoken by the Lakota people of the Sioux tribes, primarily in the northern plains states of North Dakota and South Dakota in the United States. It is mutually intelligible with Western Dakota and is one of the three major varieties of the Sioux language. Speakers of Lakota make up one of the largest Native American language speech communities in the US, with approximately 2,000 speakers. Many communities have established immersion programs for both children and adults to support language revitalization. Traditionally, Lakota did not have a written form, but efforts to develop one began in the late 19th and early 20th centuries through the work of Christian missionaries, linguists, and indigenous scholars like Ella Cara Deloria and Albert White Hat Sr. The orthography has evolved to reflect contemporary needs and usage.",
+  "facts": [
+    {
+      "text": "The word pȟežúta literally means 'herb roots' and is composed of pȟeží (grass, hay) and húta (root).",
+      "source_url": "https://en.wiktionary.org/wiki/pȟežúta#Lakota"
+    },
+    {
+      "text": "pȟežúta refers to herb, medicinal herb, medicine, or spiritual and religious medicine.",
+      "source_url": "https://en.wiktionary.org/wiki/pȟežúta#Lakota"
+    }
+  ],
+  "related_english": [
+    "herb",
+    "medicinal herb",
+    "medicine"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pȟežúta",
+      "url": "https://en.wiktionary.org/wiki/pȟežúta#Lakota",
+      "license": "CC BY-SA 4.0",
+      "revid": 59196968
+    },
+    {
+      "title": "Wikipedia — Lakota language",
+      "url": "https://en.wikipedia.org/wiki/Lakota language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384022631
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

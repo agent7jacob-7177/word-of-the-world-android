@@ -1,0 +1,85 @@
+{
+  "id": "eish-arz",
+  "word": "عيش",
+  "transliteration": "eish",
+  "ipa": "/ʕeːʃ/",
+  "part_of_speech": "noun",
+  "meaning": "bread, from an Arabic word meaning \"living\"",
+  "literal_meaning": "living",
+  "example": null,
+  "language": {
+    "name": "Egyptian Arabic",
+    "native_name": "مصري",
+    "iso639_3": "arz",
+    "family_path": [
+      "Afro-Asiatic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "111 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "EG",
+      "name": "Egypt",
+      "lat": 26.8,
+      "lon": 30.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "عَيْش",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Inherited from Arabic عَيْش (ʕayš, “living”). The change in meaning is most likely due to high reliance on bread for nutrition, and thus staying alive."
+    },
+    {
+      "form": "عيش",
+      "language": "Egyptian Arabic",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "In Egyptian Arabic, the word for bread is eish, which is derived from the Arabic root for 'living' or 'life'. This linguistic connection highlights the central role of bread in the daily nutrition of Egyptians, where bread is essential for survival. Egyptian Arabic, also known as Masri, is the most widely spoken vernacular Arabic variety in Egypt and is part of the Afro-Asiatic language family. It originated in the Nile Delta and is understood across most Arabic-speaking countries due to the broad influence of Egyptian cinema and music. While primarily spoken, its written form appears in novels, plays, and comics, reflecting its vibrant role in local culture.",
+  "facts": [
+    {
+      "text": "The word eish in Egyptian Arabic is inherited from Arabic عَيْش, meaning 'living', with the meaning shift likely due to the high reliance on bread for nutrition.",
+      "source_url": "https://en.wiktionary.org/wiki/عيش#Egyptian Arabic"
+    },
+    {
+      "text": "Egyptian Arabic is part of the Afro-Asiatic language family and originated in the Nile Delta in Lower Egypt.",
+      "source_url": "https://en.wikipedia.org/wiki/Egyptian Arabic"
+    }
+  ],
+  "related_english": [
+    "bread",
+    "living",
+    "life"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — عيش",
+      "url": "https://en.wiktionary.org/wiki/عيش#Egyptian Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 93008950
+    },
+    {
+      "title": "Wikipedia — Egyptian Arabic",
+      "url": "https://en.wikipedia.org/wiki/Egyptian Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387727458
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

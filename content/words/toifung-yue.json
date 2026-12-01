@@ -1,0 +1,100 @@
+{
+  "id": "toifung-yue",
+  "word": "颱風",
+  "transliteration": "toifung",
+  "ipa": "/tʰaɪ̯³⁵ fɤŋ⁵⁵/ → /tʰaɪ̯³⁵ fɤŋ³/",
+  "part_of_speech": "noun",
+  "meaning": "a typhoon, a violent windstorm",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Cantonese",
+    "native_name": "廣東話",
+    "iso639_3": "yue",
+    "family_path": [
+      "Sino-Tibetan",
+      "Sinitic",
+      "Yue"
+    ],
+    "script": "Han",
+    "speakers_approx": "about 80 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HK",
+      "name": "Hong Kong",
+      "lat": 22.3,
+      "lon": 114.2
+    },
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 23.1,
+      "lon": 113.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "颱 + 風",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "A compound of 颱 ('violent wind') and 風 ('wind'). The former is a word attested from the eighteenth century."
+    },
+    {
+      "stage": 2,
+      "form": "台 + 風",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "A compound of 台 ('Taiwan') and 風 ('wind'), as most typhoons affecting the southeastern coast of China appear to have originated from the direction of Taiwan."
+    },
+    {
+      "stage": 3,
+      "form": "Phono-semantic matching",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "Phono-semantic matching of English 'typhoon'."
+    }
+  ],
+  "culture": "Cantonese is the traditional prestige variety of Yue Chinese and serves as a vital part of the cultural identity for native speakers in southeastern China, Hong Kong, and Macau. It is the dominant language in Hong Kong and Macau, and the lingua franca of Guangdong province. With approximately 80 million speakers, it is the most spoken non-Mandarin Chinese variety. While Cantonese shares vocabulary with Mandarin, the two have limited mutual intelligibility due to phonological and grammatical differences. In formal contexts, written Cantonese often adopts a form akin to Standard Mandarin, whereas vernacular Cantonese is primarily used in informal settings like social media and comic books.",
+  "facts": [
+    {
+      "text": "The etymology of the word for typhoon in Chinese is debated, with theories including a compound of 'violent wind' and 'wind', a compound referencing Taiwan, or a phono-semantic matching of the English word 'typhoon'.",
+      "source_url": "https://en.wiktionary.org/wiki/颱風#Chinese"
+    },
+    {
+      "text": "Cantonese is the traditional prestige variety of Yue Chinese and is viewed as a vital part of the cultural identity for its native speakers across southeastern China, Hong Kong, and Macau.",
+      "source_url": "https://en.wikipedia.org/wiki/Cantonese"
+    },
+    {
+      "text": "Standard Cantonese is by far the most spoken variant of Yue Chinese and non-Mandarin Chinese language, with about 80 million total speakers as of 2023.",
+      "source_url": "https://en.wikipedia.org/wiki/Cantonese"
+    }
+  ],
+  "related_english": [
+    "typhoon"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 颱風",
+      "url": "https://en.wiktionary.org/wiki/颱風#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95951207
+    },
+    {
+      "title": "Wikipedia — Cantonese",
+      "url": "https://en.wikipedia.org/wiki/Cantonese",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386976614
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

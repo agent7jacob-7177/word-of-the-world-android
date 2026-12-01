@@ -1,0 +1,93 @@
+{
+  "id": "okada-yor",
+  "word": "ọ̀kadà",
+  "transliteration": "okada",
+  "ipa": "/ɔ̀.kā.dà/",
+  "part_of_speech": "noun",
+  "meaning": "a motorcycle taxi, named after a defunct Nigerian airline, Okada Air",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Yoruba",
+    "native_name": "Èdè Yorùbá",
+    "iso639_3": "yor",
+    "family_path": [
+      "Atlantic–Congo"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NG",
+      "name": "Nigeria",
+      "lat": 7.5,
+      "lon": 4.5
+    },
+    {
+      "country_iso2": "BJ",
+      "name": "Benin",
+      "lat": 9.3,
+      "lon": 2.3
+    },
+    {
+      "country_iso2": "TG",
+      "name": "Togo",
+      "lat": 8.6,
+      "lon": 1.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ọkada",
+      "language": "Yoruba",
+      "era": "1990s",
+      "note": "From the now defunct Nigerian airline Okada Air, nicknamed for maneuvering through heavy Lagos traffic like the airline. Term originates from the Ẹ̀dó town of Okada."
+    }
+  ],
+  "culture": "The word ọ̀kadà belongs to Yoruba, an Atlantic–Congo language spoken by approximately 50 million people primarily in South West Nigeria, Benin, and parts of Togo. The term emerged in the 1990s from the defunct airline Okada Air, which was nicknamed for its ability to maneuver through heavy Lagos traffic and reach destinations timely, similar to the motorcycle taxi. This linguistic borrowing reflects the specific urban context of Lagos, where the airline's agility became associated with the transport mode described by the word.",
+  "facts": [
+    {
+      "text": "The term ọ̀kadà is defined as a motorcycle taxi or motorcycle in Yoruba.",
+      "source_url": "https://en.wiktionary.org/wiki/ọkada#Yoruba"
+    },
+    {
+      "text": "The word originates from the Ẹ̀dó town of Okada and the defunct airline Okada Air.",
+      "source_url": "https://en.wiktionary.org/wiki/ọkada#Yoruba"
+    }
+  ],
+  "related_english": [
+    "motorcycle taxi",
+    "motorcycle"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ọ̀kadà",
+      "url": "https://en.wiktionary.org/wiki/ọkada#Yoruba",
+      "license": "CC BY-SA 4.0",
+      "revid": 83152987
+    },
+    {
+      "title": "Wikipedia — Yoruba language",
+      "url": "https://en.wikipedia.org/wiki/Yoruba language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382452979
+    },
+    {
+      "title": "Wikipedia — Okada",
+      "url": "https://en.wikipedia.org/wiki/Okada",
+      "license": "CC BY-SA 4.0",
+      "revid": 1268396709
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

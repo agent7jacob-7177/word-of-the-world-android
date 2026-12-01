@@ -1,0 +1,86 @@
+{
+  "id": "kintsugi-jpn",
+  "word": "金継ぎ",
+  "transliteration": "kintsugi",
+  "ipa": "[kʲĩnt͡sɨɡʲi]",
+  "part_of_speech": "noun",
+  "meaning": "The art of repairing broken pottery with lacquer dusted or mixed with powdered gold",
+  "literal_meaning": "golden joinery",
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "金 (kin) + 継ぎ (tsugi)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "From 金(きん) (kin, “gold”) + 継(つ)ぎ (tsugi, “repairing, mending; joining”)."
+    }
+  ],
+  "culture": "Kintsugi is a term in the Japanese language, which is the principal language of the Japonic language family spoken by the Japanese people. Japanese is primarily spoken in Japan, the only country where it is the national language. The Japanese writing system combines Chinese characters, known as kanji, with two unique syllabaries derived from Chinese characters: hiragana and katakana.",
+  "facts": [
+    {
+      "text": "Kintsugi is the Japanese art of repairing broken pottery by mending the areas of breakage with urushi lacquer dusted or mixed with powdered gold, silver, or platinum.",
+      "source_url": "https://en.wikipedia.org/wiki/Kintsugi"
+    },
+    {
+      "text": "The term kintsugi literally translates to 'golden joinery', while the related term kintsukuroi means 'golden repair'.",
+      "source_url": "https://en.wikipedia.org/wiki/Kintsugi"
+    },
+    {
+      "text": "The method is similar to the maki-e technique.",
+      "source_url": "https://en.wikipedia.org/wiki/Kintsugi"
+    }
+  ],
+  "related_english": [
+    "golden joinery",
+    "golden repair",
+    "kintsukuroi"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 金継ぎ",
+      "url": "https://en.wiktionary.org/wiki/金継ぎ#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 90047989
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384948914
+    },
+    {
+      "title": "Wikipedia — Kintsugi",
+      "url": "https://en.wikipedia.org/wiki/Kintsugi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387908101
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

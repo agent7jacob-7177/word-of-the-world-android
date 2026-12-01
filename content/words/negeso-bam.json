@@ -1,0 +1,75 @@
+{
+  "id": "negeso-bam",
+  "word": "nɛgɛso",
+  "transliteration": "nɛgɛso",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a bicycle, literally an \"iron horse\"",
+  "literal_meaning": "iron horse",
+  "example": null,
+  "language": {
+    "name": "Bambara",
+    "native_name": "Bamanankan",
+    "iso639_3": "bam",
+    "family_path": [
+      "Mande"
+    ],
+    "script": "Latin, N'Ko, Arabic",
+    "speakers_approx": "about 4.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ML",
+      "name": "Mali",
+      "lat": 17.3,
+      "lon": -3.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "nɛgɛ + so",
+      "language": "Bambara",
+      "era": "unknown",
+      "note": "Formed from nɛgɛ ('iron, metal') and so ('horse')."
+    }
+  ],
+  "culture": "Bambara, also known as Malian or Bamanankan, serves as a lingua franca and national language in Mali. It is spoken by approximately 14 million people, including 4.2 million native speakers and 10 million second-language users. About 80 percent of Mali's population speaks Bambara as a first or second language. The language utilizes a subject–object–verb clause structure and features two lexical tones.",
+  "facts": [
+    {
+      "text": "The word nɛgɛso is defined as a bicycle in the Bambara language.",
+      "source_url": "https://en.wiktionary.org/wiki/nɛgɛso#Bambara"
+    },
+    {
+      "text": "The etymology of nɛgɛso is from nɛgɛ meaning 'iron, metal' plus so meaning 'horse'.",
+      "source_url": "https://en.wiktionary.org/wiki/nɛgɛso#Bambara"
+    }
+  ],
+  "related_english": [
+    "bicycle",
+    "iron horse"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — nɛgɛso",
+      "url": "https://en.wiktionary.org/wiki/nɛgɛso#Bambara",
+      "license": "CC BY-SA 4.0",
+      "revid": 63881952
+    },
+    {
+      "title": "Wikipedia — Bambara language",
+      "url": "https://en.wikipedia.org/wiki/Bambara language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384946485
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

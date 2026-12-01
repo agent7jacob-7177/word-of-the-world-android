@@ -1,0 +1,110 @@
+{
+  "id": "hygge-dan",
+  "word": "hygge",
+  "transliteration": "hygge",
+  "ipa": "/hykə/",
+  "part_of_speech": "noun",
+  "meaning": "cosiness; having a good time and enjoying oneself",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Danish",
+    "native_name": "dansk",
+    "iso639_3": "dan",
+    "family_path": [
+      "Indo-European",
+      "North Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DK",
+      "name": "Denmark",
+      "lat": 56.2639,
+      "lon": 9.5018
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*hugjaną",
+      "language": "Proto-Germanic",
+      "era": "unknown",
+      "note": "From Proto-Germanic *hugjaną (“to think, reconsider”)."
+    },
+    {
+      "stage": 2,
+      "form": "hyggja",
+      "language": "Old Norse",
+      "era": "unknown",
+      "note": "From Old Norse hyggja (“to think”)."
+    },
+    {
+      "stage": 3,
+      "form": "hyggiæ",
+      "language": "Old Danish",
+      "era": "unknown",
+      "note": "From Old Danish hyggiæ (“to think”)."
+    },
+    {
+      "stage": 4,
+      "form": "hygge",
+      "language": "Danish",
+      "era": "19th century",
+      "note": "The modern meaning was taken over from Norwegian in the 19th century."
+    }
+  ],
+  "culture": "Hygge is a word in Danish and Norwegian that describes a cozy, contented mood evoked by comfort and conviviality. As a cultural category with its sets of associated practices, hygge has more or less the same meaning in both places and in both languages. However, the emphasis on hygge as a core part of Danish culture is a recent phenomenon, dating to the late 20th century. In the 21st century, the concept has also been familiarized abroad.",
+  "facts": [
+    {
+      "text": "Hygge is a word in Danish and Norwegian that describes a cozy, contented mood evoked by comfort and conviviality.",
+      "source_url": "https://en.wikipedia.org/wiki/Hygge"
+    },
+    {
+      "text": "The emphasis on hygge as a core part of Danish culture is a recent phenomenon, dating to the late 20th century.",
+      "source_url": "https://en.wikipedia.org/wiki/Hygge"
+    },
+    {
+      "text": "The modern meaning has been taken over from Norwegian in the 19th century.",
+      "source_url": "https://en.wiktionary.org/wiki/hygge#Danish"
+    }
+  ],
+  "related_english": [
+    "cosiness",
+    "coziness",
+    "conviviality"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — hygge",
+      "url": "https://en.wiktionary.org/wiki/hygge#Danish",
+      "license": "CC BY-SA 4.0",
+      "revid": 94558524
+    },
+    {
+      "title": "Wikipedia — Danish language",
+      "url": "https://en.wikipedia.org/wiki/Danish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386911259
+    },
+    {
+      "title": "Wikipedia — Hygge",
+      "url": "https://en.wikipedia.org/wiki/Hygge",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388031037
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

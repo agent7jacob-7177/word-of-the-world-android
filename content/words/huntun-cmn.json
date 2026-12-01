@@ -1,0 +1,86 @@
+{
+  "id": "huntun-cmn",
+  "word": "餛飩",
+  "transliteration": "huntun",
+  "ipa": "/xu̯ən³⁵ tʰu̯ən³/",
+  "part_of_speech": "noun",
+  "meaning": "wonton (Chinese dumpling stuffed with meat or seafood and vegetables)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mandarin",
+    "native_name": "普通话",
+    "iso639_3": "cmn",
+    "family_path": [
+      "Sino-Tibetan",
+      "Sinitic"
+    ],
+    "script": "Han",
+    "speakers_approx": "about 990 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 35.86,
+      "lon": 104.2
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "混沌",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "From 混沌 (hùndùn), meaning “Hundun, chaos and confusion of the primordial world”."
+    }
+  ],
+  "culture": "The word huntun refers to a wonton, a type of Chinese dumpling commonly found across regional styles of Chinese cuisine. Its name is linked to the concept of primordial chaos, derived from the Chinese term for the confusion of the primordial world. Wontons have achieved significant popularity in East Asian cuisine and various Southeast Asian culinary traditions. While many styles exist throughout China, Cantonese wontons are particularly popular in the West due to the predominance of Cantonese restaurants overseas. The term is also transliterated as wantan or wuntun from Cantonese, and wenden from Shanghainese.",
+  "facts": [
+    {
+      "text": "The name huntun is linked to a word for primordial chaos, derived from the Chinese term for the confusion of the primordial world.",
+      "source_url": "https://en.wiktionary.org/wiki/餛飩#Chinese"
+    },
+    {
+      "text": "A wonton is a type of Chinese dumpling commonly found across regional styles of Chinese cuisine.",
+      "source_url": "https://en.wikipedia.org/wiki/Wonton"
+    },
+    {
+      "text": "Mandarin varieties are natively spoken by 71 percent of all Chinese speakers, spread over a large geographical area.",
+      "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
+    }
+  ],
+  "related_english": [
+    "wonton",
+    "Chinese dumpling"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 餛飩",
+      "url": "https://en.wiktionary.org/wiki/餛飩#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95770189
+    },
+    {
+      "title": "Wikipedia — Mandarin Chinese",
+      "url": "https://en.wikipedia.org/wiki/Mandarin Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387052796
+    },
+    {
+      "title": "Wikipedia — Wonton",
+      "url": "https://en.wikipedia.org/wiki/Wonton",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384786164
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

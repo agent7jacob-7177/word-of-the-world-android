@@ -1,0 +1,96 @@
+{
+  "id": "chevere-spa",
+  "word": "chévere",
+  "transliteration": "chevere",
+  "ipa": "/ˈt͡ʃebeɾe/",
+  "part_of_speech": "adjective",
+  "meaning": "terrific, cool, awesome",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 636 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VE",
+      "name": "Venezuela",
+      "lat": 7.2,
+      "lon": -66.2
+    }
+  ],
+  "continent": "South America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sebede",
+      "language": "Igbo",
+      "era": "unknown",
+      "note": "Attested in Cuba from the end of the 18th century."
+    },
+    {
+      "stage": 2,
+      "form": "chébere",
+      "language": "Efik",
+      "era": "unknown",
+      "note": "Possibly from Igbo sebede ('dandy') or Efik chébere ('bully')."
+    }
+  ],
+  "culture": "The term chévere is used as slang in Cuba, Puerto Rico, the Dominican Republic, Venezuela, Colombia, Ecuador, Peru, and El Salvador to mean terrific, cool, awesome, or nifty. In Guatemala, it specifically refers to a hot dog. The word is attested in Cuba from the end of the 18th century. Its etymology remains uncertain, with scholars suggesting possible origins in the Igbo word sebede meaning 'dandy' or the Efik word chébere meaning 'bully'.",
+  "facts": [
+    {
+      "text": "The word chévere is attested in Cuba from the end of the 18th century.",
+      "source_url": "https://en.wiktionary.org/wiki/chévere#Spanish"
+    },
+    {
+      "text": "In Guatemala, chévere means hot dog, while in other regions it is slang for terrific, cool, awesome, or nifty.",
+      "source_url": "https://en.wiktionary.org/wiki/chévere#Spanish"
+    },
+    {
+      "text": "The etymology is uncertain, possibly from Igbo sebede ('dandy') or Efik chébere ('bully').",
+      "source_url": "https://en.wiktionary.org/wiki/chévere#Spanish"
+    }
+  ],
+  "related_english": [
+    "cool",
+    "awesome",
+    "terrific"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — chévere",
+      "url": "https://en.wiktionary.org/wiki/chévere#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 91938516
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388906545
+    },
+    {
+      "title": "Wikipedia — Chevere",
+      "url": "https://en.wikipedia.org/wiki/Chevere",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

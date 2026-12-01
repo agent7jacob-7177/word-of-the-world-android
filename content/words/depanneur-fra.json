@@ -1,0 +1,78 @@
+{
+  "id": "depanneur-fra",
+  "word": "dépanneur",
+  "transliteration": "dépanneur",
+  "ipa": "/de.pa.nœʁ/",
+  "part_of_speech": "noun",
+  "meaning": "a convenience store in North American French; elsewhere a repairman or troubleshooter",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "French",
+    "native_name": "français",
+    "iso639_3": "fra",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 310 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 61.5,
+      "lon": -98.1
+    }
+  ],
+  "continent": "North America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "dépanner + -eur",
+      "language": "French",
+      "era": "unknown",
+      "note": "From dépanner +‎ -eur."
+    }
+  ],
+  "culture": "The term dépanneur belongs to the French language, a Romance language descended from Vulgar Latin. French is spoken as a first language in several regions, including Canada, specifically Quebec, as well as France, Belgium, and Switzerland. In North America, the word is defined as a convenience store, while its primary definition refers to a troubleshooter or repairman. The language is widely spoken globally, with significant native speaker populations in Europe and the Americas, and serves as an official language in 26 countries.",
+  "facts": [
+    {
+      "text": "In North America, dépanneur is defined as a convenience store.",
+      "source_url": "https://en.wiktionary.org/wiki/dépanneur#French"
+    },
+    {
+      "text": "The word dépanneur is derived from the verb dépanner combined with the suffix -eur.",
+      "source_url": "https://en.wiktionary.org/wiki/dépanneur#French"
+    }
+  ],
+  "related_english": [
+    "convenience store",
+    "corner shop",
+    "repairman"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — dépanneur",
+      "url": "https://en.wiktionary.org/wiki/dépanneur#French",
+      "license": "CC BY-SA 4.0",
+      "revid": 93691224
+    },
+    {
+      "title": "Wikipedia — French language",
+      "url": "https://en.wikipedia.org/wiki/French language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388746998
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

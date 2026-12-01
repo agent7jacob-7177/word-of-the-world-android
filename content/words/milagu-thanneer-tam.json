@@ -1,0 +1,89 @@
+{
+  "id": "milagu-thanneer-tam",
+  "word": "மிளகுத்தண்ணீர்",
+  "transliteration": "milagu thanneer",
+  "ipa": "/mɪɭɐɡʊt̪ːɐɳːiːɾ/",
+  "part_of_speech": "noun",
+  "meaning": "mulligatawny, a soup highly seasoned with pepper",
+  "literal_meaning": "pepper water",
+  "example": null,
+  "language": {
+    "name": "Tamil",
+    "native_name": "தமிழ்",
+    "iso639_3": "tam",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Tamil",
+    "speakers_approx": "about 79 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 11.0,
+      "lon": 78.0
+    },
+    {
+      "country_iso2": "LK",
+      "name": "Sri Lanka",
+      "lat": 7.0,
+      "lon": 81.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "மிளகு + தண்ணீர்",
+      "language": "Tamil",
+      "era": "unknown",
+      "note": "From மிளகு (miḷaku, “pepper”) + தண்ணீர் (taṇṇīr, “water”)."
+    }
+  ],
+  "culture": "The term belongs to the Tamil language, a Dravidian language spoken by the Tamil people primarily in Tamil Nadu and Pondicherry in India, as well as in Sri Lanka. Tamil is one of the longest-surviving classical languages, attested since c. 300 BCE, and was the lingua franca for early maritime traders in South India. It is an official language in Tamil Nadu, Puducherry, Sri Lanka, and Singapore, with a well-documented literary history including Sangam literature.",
+  "facts": [
+    {
+      "text": "The word is defined as 'mulligatawny, a soup highly seasoned with pepper'.",
+      "source_url": "https://en.wiktionary.org/wiki/மிளகுத்தண்ணீர்#Tamil"
+    },
+    {
+      "text": "The etymology is from மிளகு (miḷaku, “pepper”) + தண்ணீர் (taṇṇīr, “water”).",
+      "source_url": "https://en.wiktionary.org/wiki/மிளகுத்தண்ணீர்#Tamil"
+    },
+    {
+      "text": "Tamil is a Dravidian language spoken by the Tamil people of South Asia, concentrated in Tamil Nadu and Pondicherry.",
+      "source_url": "https://en.wikipedia.org/wiki/Tamil language"
+    },
+    {
+      "text": "Tamil is one of the longest-surviving classical languages, attested since c. 300 BCE.",
+      "source_url": "https://en.wikipedia.org/wiki/Tamil language"
+    }
+  ],
+  "related_english": [
+    "mulligatawny",
+    "pepper water"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — மிளகுத்தண்ணீர்",
+      "url": "https://en.wiktionary.org/wiki/மிளகுத்தண்ணீர்#Tamil",
+      "license": "CC BY-SA 4.0",
+      "revid": 95726235
+    },
+    {
+      "title": "Wikipedia — Tamil language",
+      "url": "https://en.wikipedia.org/wiki/Tamil language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387771952
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "pounamu-mri",
+  "word": "pounamu",
+  "transliteration": "pounamu",
+  "ipa": "/ˈpounamu/ [ˈpɔʉnɐmʉ]",
+  "part_of_speech": "noun",
+  "meaning": "greenstone (nephrite); also a dark green colour",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mri",
+    "family_path": [
+      "Austronesian",
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -42.0,
+      "lon": 172.0
+    }
+  ],
+  "continent": "Oceania",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pou + namu",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "Component pou likely an elision of powhatu ~ pōwhatu, while namu meaning 'green-blue' comes from Proto-Eastern Polynesian *namu."
+    }
+  ],
+  "culture": "Pounamu refers to several types of hard and durable stone found in the South Island of New Zealand, with nephrite jade being the most predominant. In Māori culture, these stones are highly valued and regarded as taonga, or cultural treasures. Carvings made from pounamu play an important role in Māori cultural expression. The term also denotes the deep green color associated with these stones. The Māori language, to which this word belongs, is an Eastern Polynesian language and the language of the Māori people, the indigenous population of mainland New Zealand. It is recognized as one of New Zealand's official languages, and the language is considered among the greatest of all taonga in Māori culture.",
+  "facts": [
+    {
+      "text": "Pounamu is a term for several types of hard and durable stone found in the South Island of New Zealand, the most predominant of which is nephrite jade.",
+      "source_url": "https://en.wikipedia.org/wiki/Pounamu"
+    },
+    {
+      "text": "Pounamu stones are highly valued in New Zealand and regarded as taonga (cultural treasures) by Māori.",
+      "source_url": "https://en.wikipedia.org/wiki/Pounamu"
+    },
+    {
+      "text": "Carvings made from pounamu play an important role in Māori culture.",
+      "source_url": "https://en.wikipedia.org/wiki/Pounamu"
+    },
+    {
+      "text": "The Māori Language Act 1987 gave the language recognition as one of New Zealand's official languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    }
+  ],
+  "related_english": [
+    "greenstone",
+    "nephrite",
+    "jade"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pounamu",
+      "url": "https://en.wiktionary.org/wiki/pounamu#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 94567622
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388787706
+    },
+    {
+      "title": "Wikipedia — Pounamu",
+      "url": "https://en.wikipedia.org/wiki/Pounamu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385799330
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

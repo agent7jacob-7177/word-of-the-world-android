@@ -1,0 +1,81 @@
+{
+  "id": "atholhu-div",
+  "word": "އަތޮޅު",
+  "transliteration": "atholhu",
+  "ipa": "/a.t̪o.ɭu/",
+  "part_of_speech": "noun",
+  "meaning": "province; atoll",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Dhivehi",
+    "native_name": "ދިވެހި",
+    "iso639_3": "div",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ],
+    "script": "Thaana",
+    "speakers_approx": "about 504,829"
+  },
+  "regions": [
+    {
+      "country_iso2": "MV",
+      "name": "Maldives",
+      "lat": 3.2,
+      "lon": 73.22
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "އަތޮޅު",
+      "language": "Dhivehi",
+      "era": "unknown",
+      "note": "Inherited from Old Dhivehi, perhaps from Sanskrit *saṃtīrtha (“level ford”). The alternative popular etymology from Persian is considered untenable."
+    }
+  ],
+  "culture": "The term belongs to Maldivian (Dhivehi), an Indo-Aryan language spoken by the Maldivian people in the Maldives and on Minicoy Island, India. It is written in the Thaana script and has four notable dialects, with the standard form based on Malé. The language has been influenced by Malayalam, Arabic, Hindustani, Persian, Tamil, French, Portuguese, and English. Notably, the English word 'atoll' is an anglicised form of the Maldivian word atoḷu, highlighting the global linguistic impact of this term for ring-shaped coral islands or reefs.",
+  "facts": [
+    {
+      "text": "Maldivian is an Indo-Aryan language belonging to the Indo-Iranian branch of the Indo-European language family, primarily spoken by the Maldivian people native to the Maldives and Minicoy Island.",
+      "source_url": "https://en.wikipedia.org/wiki/Maldivian language"
+    },
+    {
+      "text": "The English word 'atoll' is an anglicised form of the Maldivian word atoḷu.",
+      "source_url": "https://en.wikipedia.org/wiki/Maldivian language"
+    },
+    {
+      "text": "The word atholhu means 'province' in Dhivehi.",
+      "source_url": "https://en.wiktionary.org/wiki/އަތޮޅު#Dhivehi"
+    }
+  ],
+  "related_english": [
+    "atoll",
+    "island province"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — އަތޮޅު",
+      "url": "https://en.wiktionary.org/wiki/އަތޮޅު#Dhivehi",
+      "license": "CC BY-SA 4.0",
+      "revid": 92196446
+    },
+    {
+      "title": "Wikipedia — Maldivian language",
+      "url": "https://en.wikipedia.org/wiki/Maldivian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388500326
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

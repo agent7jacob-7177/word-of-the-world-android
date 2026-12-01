@@ -1,0 +1,86 @@
+{
+  "id": "nyam-jam",
+  "word": "nyam",
+  "transliteration": "nyam",
+  "ipa": "/ɲam/",
+  "part_of_speech": "noun",
+  "meaning": "to eat; also food or a meal",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Jamaican Creole",
+    "native_name": "Jamaican Patois",
+    "iso639_3": "jam",
+    "family_path": [
+      "English-African creole",
+      "Guinea Coast Creole English",
+      "Jamaicanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 3.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JM",
+      "name": "Jamaica",
+      "lat": 18.1,
+      "lon": -77.5
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "nyam",
+      "language": "Jamaican Creole",
+      "era": "unknown",
+      "note": "Borrowed from Wolof nyam, nyami, nyamnyam ('food; to eat'), or from Fula nyama, nyami, nyamgo ('to eat'). Possibly via Ghanaian Pidgin English."
+    }
+  ],
+  "culture": "Jamaican Creole, locally known as Patois, is a Caribbean English-based creole with substantial admixture from predominantly West African languages. It developed in the 17th century when enslaved people from West and Central Africa learned and nativised the languages of their enslavers. The word nyam reflects this heritage, sharing roots with terms in Wolof, Fula, and many other West African languages like Swahili and Hausa. Jamaican Patois is spoken by most Jamaicans as a first language and exists in gradations from conservative creole forms to those nearly identical to Standard English. It is heavily used in music genres such as mento, reggae, and dancehall, and has influenced dialects in the UK, US, and Canada through the Jamaican diaspora.",
+  "facts": [
+    {
+      "text": "Jamaican Patois is a Caribbean English-based creole language with substantial admixture from predominantly West African languages, spoken primarily in Jamaica and among the Jamaican diaspora.",
+      "source_url": "https://en.wikipedia.org/wiki/Jamaican Patois"
+    },
+    {
+      "text": "The word nyam is borrowed from Wolof nyam, nyami, nyamnyam ('food; to eat'), or from Fula nyama, nyami, nyamgo ('to eat'), and is cognate with Sranan Tongo nyan.",
+      "source_url": "https://en.wiktionary.org/wiki/nyam#Jamaican Creole"
+    },
+    {
+      "text": "Jamaican Creole exists in gradations between more conservative creole forms and forms virtually identical to Standard English, and is heavily used for musical purposes in genres like reggae and dancehall.",
+      "source_url": "https://en.wikipedia.org/wiki/Jamaican Patois"
+    },
+    {
+      "text": "Many other West African languages use similar terms for 'flesh' or 'meat', such as Chichewa nyama, Hausa nama, Lingala nyama, Swahili nyama, and Zulu inyama.",
+      "source_url": "https://en.wiktionary.org/wiki/nyam#Jamaican Creole"
+    }
+  ],
+  "related_english": [
+    "eat",
+    "food",
+    "meal"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — nyam",
+      "url": "https://en.wiktionary.org/wiki/nyam#Jamaican Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 93400185
+    },
+    {
+      "title": "Wikipedia — Jamaican Patois",
+      "url": "https://en.wikipedia.org/wiki/Jamaican Patois",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387146458
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "krar-amh",
+  "word": "ክራር",
+  "transliteration": "krar",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A type of lyre native to Ethiopia",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Amharic",
+    "native_name": "አማርኛ",
+    "iso639_3": "amh",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic"
+    ],
+    "script": "Ethiopic",
+    "speakers_approx": "over 58.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ET",
+      "name": "Ethiopia",
+      "lat": 9.145,
+      "lon": 40.48967
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kinnār-",
+      "language": "Proto-Semitic",
+      "era": "unknown",
+      "note": "From Proto-Semitic *kinnār-."
+    },
+    {
+      "form": "ክራር",
+      "language": "Amharic",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word ክራር (krar) is an Amharic term for a five-or-six stringed bowl-shaped lyre from Ethiopia and Eritrea. Amharic is an Ethio-Semitic language spoken as a first language by the Habesha Amhara people and serves as a lingua franca for other metropolitan populations in Ethiopia. It is the official working language of the Ethiopian federal government and the most widely spoken language in the country. The language is written left-to-right using an extended Geʽez script, known as Ethiopic script or fidäl.",
+  "facts": [
+    {
+      "text": "The krar is a five-or-six stringed bowl-shaped lyre from Ethiopia and Eritrea, tuned to a pentatonic scale.",
+      "source_url": "https://en.wikipedia.org/wiki/Krar"
+    },
+    {
+      "text": "Amharic is an Ethio-Semitic language spoken as a first language by the Habesha Amhara people and serves as a lingua franca for other metropolitan populations in Ethiopia.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    },
+    {
+      "text": "The krar, along with the masenqo and the washint, is one of the most widespread musical instruments in Northern Ethiopia and Eritrea.",
+      "source_url": "https://en.wikipedia.org/wiki/Krar"
+    },
+    {
+      "text": "Amharic is written left-to-right using an extended Geʽez script, known as Ethiopic script or fidäl.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    }
+  ],
+  "related_english": [
+    "lyre",
+    "Ethiopian harp",
+    "pentatonic instrument"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ክራር",
+      "url": "https://en.wiktionary.org/wiki/ክራር#Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 61551286
+    },
+    {
+      "title": "Wikipedia — Amharic",
+      "url": "https://en.wikipedia.org/wiki/Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383295415
+    },
+    {
+      "title": "Wikipedia — Krar",
+      "url": "https://en.wikipedia.org/wiki/Krar",
+      "license": "CC BY-SA 4.0",
+      "revid": 1372643644
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

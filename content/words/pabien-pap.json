@@ -1,0 +1,79 @@
+{
+  "id": "pabien-pap",
+  "word": "pabien",
+  "transliteration": "pabien",
+  "ipa": null,
+  "part_of_speech": "interjection",
+  "meaning": "congratulations; happy birthday",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Papiamentu",
+    "native_name": "Papiamentu",
+    "iso639_3": "pap",
+    "family_path": [
+      "Portuguese-based creole"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 350,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "CW",
+      "name": "Curaçao",
+      "lat": 12.17,
+      "lon": -68.99
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pabien",
+      "language": "Papiamentu",
+      "era": "unknown",
+      "note": "Derived from Portuguese 'parabéns' and Kabuverdianu 'parabens'."
+    }
+  ],
+  "culture": "Papiamentu is a Portuguese-based creole language spoken in the Dutch Caribbean, specifically on the ABC islands of Aruba, Bonaire, and Curaçao. It is the most widely spoken language in these regions. The language is largely based on 15th and 16th-century Portuguese but has been considerably influenced by Dutch and Spanish. Linguists believe Papiamentu emerged from Portuguese-based creole languages of the West African coasts, sharing many similarities with Cape Verdean Creole and Guinea-Bissau Creole. The word 'pabien' serves as a versatile social expression, used for both general congratulations and specifically for wishing someone a happy birthday.",
+  "facts": [
+    {
+      "text": "Papiamentu is a Portuguese-based creole language spoken in the Dutch Caribbean and is the most widely spoken language on Aruba, Bonaire, and Curaçao.",
+      "source_url": "https://en.wikipedia.org/wiki/Papiamento"
+    },
+    {
+      "text": "The word pabien is derived from Portuguese 'parabéns' and Kabuverdianu 'parabens'.",
+      "source_url": "https://en.wiktionary.org/wiki/pabien#Papiamentu"
+    },
+    {
+      "text": "Pabien is used for both congratulations and happy birthday.",
+      "source_url": "https://en.wiktionary.org/wiki/pabien#Papiamentu"
+    }
+  ],
+  "related_english": [
+    "congratulations",
+    "happy birthday"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pabien",
+      "url": "https://en.wiktionary.org/wiki/pabien#Papiamentu",
+      "license": "CC BY-SA 4.0",
+      "revid": 93023849
+    },
+    {
+      "title": "Wikipedia — Papiamento",
+      "url": "https://en.wikipedia.org/wiki/Papiamento",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384092939
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

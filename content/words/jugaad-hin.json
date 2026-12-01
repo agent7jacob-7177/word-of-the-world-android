@@ -1,0 +1,105 @@
+{
+  "id": "jugaad-hin",
+  "word": "जुगाड़",
+  "transliteration": "jugaad",
+  "ipa": "/d͡ʒʊ.ɡɑːɽ/",
+  "part_of_speech": "noun",
+  "meaning": "a lifehack or maneuver; also a homemade or locally made vehicle",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "iso639_3": "hin",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 345 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 28.61,
+      "lon": 77.21
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "योग (yoga)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Meaning 'use, application'."
+    },
+    {
+      "stage": 2,
+      "form": "-ka-",
+      "language": "Middle Indo-Aryan",
+      "era": "unknown",
+      "note": "Intermediate morphological stage."
+    },
+    {
+      "stage": 3,
+      "form": "-ḍa-",
+      "language": "Middle Indo-Aryan",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Jugaad is a term specifically used in South Asia to describe being resourceful, meaning using ingenuity to use scarce resources in a clever and unconventional way. While other cultures have terms for similar concepts, jugaad has gained recognition globally as a form of frugal innovation and management technique. Companies such as Facebook, GE, Google, and Tata Group have adopted jugaad practices to reduce research and development costs. It applies to creative thinking and life hacks that maximize resources, as well as infrastructural arrangements that allow for versatility and improvisation in use and repair. The concept is viewed as an important lesson for both emerging and developed economies.",
+  "facts": [
+    {
+      "text": "Jugaad is a term specifically used in South Asia to describe being resourceful, meaning using ingenuity to use scarce resources in a clever and unconventional way.",
+      "source_url": "https://en.wikipedia.org/wiki/Jugaad"
+    },
+    {
+      "text": "Jugaad is increasingly accepted as a management technique and is recognized all over the world as a form of frugal innovation.",
+      "source_url": "https://en.wikipedia.org/wiki/Jugaad"
+    },
+    {
+      "text": "Hindi is an Indo-Aryan language of the Indo-European language family, written in the Devanagari script, and is the fourth-most-spoken first language in the world.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    },
+    {
+      "text": "The word is probably derived from Sanskrit yoga, meaning use or application, combined with Middle Indo-Aryan morphemes.",
+      "source_url": "https://en.wiktionary.org/wiki/जुगाड़#Hindi"
+    }
+  ],
+  "related_english": [
+    "lifehack",
+    "frugal innovation",
+    "improvisation"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — जुगाड़",
+      "url": "https://en.wiktionary.org/wiki/जुगाड़#Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 95503177
+    },
+    {
+      "title": "Wikipedia — Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387691449
+    },
+    {
+      "title": "Wikipedia — Jugaad",
+      "url": "https://en.wikipedia.org/wiki/Jugaad",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387699890
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

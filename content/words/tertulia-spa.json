@@ -1,0 +1,85 @@
+{
+  "id": "tertulia-spa",
+  "word": "tertulia",
+  "transliteration": "tertulia",
+  "ipa": "/teɾˈtulja/",
+  "part_of_speech": "noun",
+  "meaning": "a regular social gathering; an informal meeting to talk about current affairs, arts and the like",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 636 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tertulia",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Unknown origin. See Wikipedia entry."
+    }
+  ],
+  "culture": "A tertulia is a social gathering with literary or artistic overtones, particularly in Iberia and Spanish America. It typically involves an informal meeting where people discuss current affairs, arts, and other topics. The term is originally Spanish and has been borrowed into Catalan and Portuguese. While not commonly used in English outside of Iberian or Latin American cultural contexts, it occasionally describes a television magazine or chat show programme. The associated term tertuliano has been translated to mean something akin to the chattering classes.",
+  "facts": [
+    {
+      "text": "A tertulia is a social gathering with literary or artistic overtones, especially in Iberia or in Spanish America.",
+      "source_url": "https://en.wikipedia.org/wiki/Tertulia"
+    },
+    {
+      "text": "The word tertulia is originally Spanish and was later borrowed into Catalan and Portuguese.",
+      "source_url": "https://en.wikipedia.org/wiki/Tertulia"
+    }
+  ],
+  "related_english": [
+    "talk show",
+    "social gathering",
+    "circle"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tertulia",
+      "url": "https://en.wiktionary.org/wiki/tertulia#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93739277
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388906545
+    },
+    {
+      "title": "Wikipedia — Tertulia",
+      "url": "https://en.wikipedia.org/wiki/Tertulia",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386247969
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

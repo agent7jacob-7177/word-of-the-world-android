@@ -1,0 +1,103 @@
+{
+  "id": "gayau-yue",
+  "word": "加油",
+  "transliteration": "gayau",
+  "ipa": "/t͡ɕi̯ä⁵⁵ joʊ̯³⁵/",
+  "part_of_speech": "interjection",
+  "meaning": "come on! go for it!; a cheer urging someone to make extra effort",
+  "literal_meaning": "to oil; to lubricate; to refuel",
+  "example": {
+    "text": "中國，加油！",
+    "translation": "Go, China!"
+  },
+  "language": {
+    "name": "Cantonese",
+    "native_name": "粵語",
+    "iso639_3": "yue",
+    "family_path": [
+      "Sino-Tibetan",
+      "Sinitic",
+      "Yue"
+    ],
+    "script": "Han",
+    "speakers_approx": "about 80 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HK",
+      "name": "Hong Kong",
+      "lat": 22.3,
+      "lon": 114.2
+    },
+    {
+      "country_iso2": "MO",
+      "name": "Macau",
+      "lat": 22.2,
+      "lon": 113.5
+    },
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 23.1,
+      "lon": 113.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "加油",
+      "language": "Cantonese",
+      "era": "1960s",
+      "note": "It started to be used as an interjection in the '60s and '70s during the Macau Grand Prix when people start chanting \"加油\", urging the drivers to step on the gas pedal to increase speed."
+    }
+  ],
+  "culture": "The phrase \"加油\" (Cantonese: gaa1 jau4) originated in the 1960s and 1970s at the Macau Grand Prix, where spectators chanted it to urge drivers to accelerate. It is mainly used during sporting events, games, or competitions, or simply to encourage someone. The Cantonese language itself is viewed as a vital and inseparable part of the cultural identity for its native speakers across large swaths of southeastern China, Hong Kong, and Macau, as well as in overseas communities. Cantonese is the traditional prestige variety of Yue Chinese and serves as the dominant and co-official language of Hong Kong and Macau. While the specific etymology of the interjection is noted with a question mark regarding sourcing, the broader cultural context of Cantonese as a key identity marker in these regions is well-established.",
+  "facts": [
+    {
+      "text": "It started to be used as an interjection in the '60s and '70s during the Macau Grand Prix when people start chanting \"加油\", urging the drivers to step on the gas pedal to increase speed.",
+      "source_url": "https://en.wiktionary.org/wiki/加油#Chinese"
+    },
+    {
+      "text": "Cantonese is viewed as a vital and inseparable part of the cultural identity for its native speakers across large swaths of southeastern China, Hong Kong, and Macau, as well as in overseas communities.",
+      "source_url": "https://en.wikipedia.org/wiki/Cantonese"
+    },
+    {
+      "text": "This interjection is idiomatic. It is mainly used during sporting events, games or competitions, or just to encourage someone.",
+      "source_url": "https://en.wiktionary.org/wiki/加油#Chinese"
+    }
+  ],
+  "related_english": [
+    "add oil",
+    "go for it",
+    "cheer on"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 加油",
+      "url": "https://en.wiktionary.org/wiki/加油#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95769286
+    },
+    {
+      "title": "Wikipedia — Cantonese",
+      "url": "https://en.wikipedia.org/wiki/Cantonese",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386976614
+    },
+    {
+      "title": "Wikipedia — Add oil",
+      "url": "https://en.wikipedia.org/wiki/Add oil",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388186929
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

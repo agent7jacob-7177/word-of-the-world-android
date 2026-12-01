@@ -1,0 +1,97 @@
+{
+  "id": "samovar-rus",
+  "word": "самовар",
+  "transliteration": "samovar",
+  "ipa": "[səmɐˈvar]",
+  "part_of_speech": "noun",
+  "meaning": "a large metal urn with a spigot, heated by coal or wood, for boiling water for tea",
+  "literal_meaning": "self-brewer",
+  "example": null,
+  "language": {
+    "name": "Russian",
+    "native_name": "русский язык",
+    "iso639_3": "rus",
+    "family_path": [
+      "Indo-European",
+      "Balto-Slavic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "over 210 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 62.0,
+      "lon": 96.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "вари́ть",
+      "language": "Russian",
+      "era": "unknown",
+      "note": "A verb meaning 'to boil'."
+    },
+    {
+      "stage": 2,
+      "form": "само-",
+      "language": "Russian",
+      "era": "unknown",
+      "note": "A prefix meaning 'self-'."
+    },
+    {
+      "stage": 3,
+      "form": "самовар",
+      "language": "Russian",
+      "era": "unknown",
+      "note": "A compound of the prefix 'self-' and a deverbal form of 'to boil', literally 'self-brewer'."
+    }
+  ],
+  "culture": "The samovar is a traditional metal container used to heat and boil water, typically for making tea. Originating in Russia, it has become a well-known cultural symbol that spread through Russian culture to other parts of Eastern Europe, as well as West, Central, and South Asia. Traditional samovars are heated with coal or kindling, while modern versions often use electricity. A distinctive feature is the ring-shaped attachment (konforka) around the chimney, which holds and heats a teapot filled with tea concentrate. The word itself translates literally to 'self-brewer', reflecting the device's ability to boil water independently.",
+  "facts": [
+    {
+      "text": "A samovar is a metal container traditionally used to heat and boil water, originating in Russia and spreading to Eastern Europe and Asia.",
+      "source_url": "https://en.wikipedia.org/wiki/Samovar"
+    },
+    {
+      "text": "The word самовар literally translates to 'self-brewer' and is composed of the prefix 'self-' and a form of the verb 'to boil'.",
+      "source_url": "https://en.wiktionary.org/wiki/самовар#Russian"
+    }
+  ],
+  "related_english": [
+    "tea urn",
+    "boiler",
+    "basket case"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — самовар",
+      "url": "https://en.wiktionary.org/wiki/самовар#Russian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95874989
+    },
+    {
+      "title": "Wikipedia — Russian language",
+      "url": "https://en.wikipedia.org/wiki/Russian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388679225
+    },
+    {
+      "title": "Wikipedia — Samovar",
+      "url": "https://en.wikipedia.org/wiki/Samovar",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383024305
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

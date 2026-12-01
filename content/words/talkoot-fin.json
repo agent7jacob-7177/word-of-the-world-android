@@ -1,0 +1,84 @@
+{
+  "id": "talkoot-fin",
+  "word": "talkoot",
+  "transliteration": "talkoot",
+  "ipa": "/ˈtɑlkoːt/",
+  "part_of_speech": "noun",
+  "meaning": "a gathering of volunteers to carry out a big task together, such as harvesting, construction or cleaning",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Finnish",
+    "native_name": "suomi",
+    "iso639_3": "fin",
+    "family_path": [
+      "Uralic",
+      "Finnic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "FI",
+      "name": "Finland",
+      "lat": 61.9241,
+      "lon": 25.7482
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*talko-",
+      "language": "Proto-Finnic",
+      "era": "unknown",
+      "note": "The word derives from the Proto-Finnic root *talko-, with cognates in Estonian (talgud), Karelian (talloh), Veps (touguh), and Votic (talko)."
+    },
+    {
+      "stage": 2,
+      "form": "*talkōs",
+      "language": "Proto-Baltic",
+      "era": "unknown",
+      "note": "This Proto-Finnic form was borrowed from the Proto-Baltic *talkōs, which is compared to Lithuanian talka meaning 'cooperated voluntary work'."
+    }
+  ],
+  "culture": "In Finnish culture, talkoot refers to a tradition of voluntary communal work. It involves a group of people gathering to complete a significant task, such as harvesting crops, building a structure, or cleaning a community space. This practice emphasizes cooperation and mutual aid, where participants work together towards a common goal. The activity is often followed by a shared meal, reinforcing social bonds within the community. As a concept, talkoot represents the spirit of volunteering and collective effort, distinct from paid labor. It highlights the value placed on community support and shared responsibility in Finnish society.",
+  "facts": [
+    {
+      "text": "Talkoot is a Finnish word that describes a gathering for carrying out a major task, such as harvesting, construction, or cleaning.",
+      "source_url": "https://en.wiktionary.org/wiki/talkoot#Finnish"
+    },
+    {
+      "text": "The term is etymologically borrowed from Proto-Baltic *talkōs, which is related to the Lithuanian word talka meaning 'cooperated voluntary work'.",
+      "source_url": "https://en.wiktionary.org/wiki/talkoot#Finnish"
+    }
+  ],
+  "related_english": [
+    "bee",
+    "dugnad",
+    "volunteering"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — talkoot",
+      "url": "https://en.wiktionary.org/wiki/talkoot#Finnish",
+      "license": "CC BY-SA 4.0",
+      "revid": 91759467
+    },
+    {
+      "title": "Wikipedia — Finnish language",
+      "url": "https://en.wikipedia.org/wiki/Finnish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386792229
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

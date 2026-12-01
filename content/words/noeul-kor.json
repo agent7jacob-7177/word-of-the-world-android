@@ -1,0 +1,82 @@
+{
+  "id": "noeul-kor",
+  "word": "노을",
+  "transliteration": "noeul",
+  "ipa": "[no̞ɯɭ]",
+  "part_of_speech": "noun",
+  "meaning": "the red glow of the sky at sunrise or sunset",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Korean",
+    "native_name": "한국어",
+    "iso639_3": "kor",
+    "family_path": [
+      "Koreanic"
+    ],
+    "script": "Hangul",
+    "speakers_approx": "81 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KR",
+      "name": "South Korea",
+      "lat": 35.7,
+      "lon": 128.6
+    },
+    {
+      "country_iso2": "KP",
+      "name": "North Korea",
+      "lat": 40.3,
+      "lon": 127.5
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "노을",
+      "language": "Middle Korean",
+      "era": "1527",
+      "note": "First attested in the Hunmong jahoe (훈몽자회) in 1527."
+    }
+  ],
+  "culture": "The word noeul refers to the red glow of the sky at sunrise or sunset, capturing the visual phenomenon of the beginning and ending of daylight. In Korean culture, this natural occurrence is linguistically distinct, reflecting a specific appreciation for the colors of the sky. Korean is the official language of both North and South Korea, where it is known as Hangugeo and Chosŏnŏ respectively. The language uses the Hangul alphabet, an alphabet system developed during the 15th century. Korean society's hierarchical structure influences the language, leading to a system of speech levels and honorifics that indicate the formality of a situation. The language is spoken by approximately 81 million people, primarily in Korea, with minority speakers in parts of China, Sakhalin, and Central Asia.",
+  "facts": [
+    {
+      "text": "The word noeul means sunrise or sunset glow, specifically the red sky at the beginning and ending of daylight.",
+      "source_url": "https://en.wiktionary.org/wiki/노을#Korean"
+    },
+    {
+      "text": "The word noeul was first attested in the Hunmong jahoe in 1527 as Middle Korean noeul.",
+      "source_url": "https://en.wiktionary.org/wiki/노을#Korean"
+    }
+  ],
+  "related_english": [
+    "sunset glow",
+    "sunrise glow",
+    "red sky"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 노을",
+      "url": "https://en.wiktionary.org/wiki/노을#Korean",
+      "license": "CC BY-SA 4.0",
+      "revid": 91216369
+    },
+    {
+      "title": "Wikipedia — Korean language",
+      "url": "https://en.wikipedia.org/wiki/Korean language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384914688
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

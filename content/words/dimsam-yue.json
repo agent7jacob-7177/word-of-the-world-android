@@ -1,0 +1,86 @@
+{
+  "id": "dimsam-yue",
+  "word": "點心",
+  "transliteration": "dimsam",
+  "ipa": "/ti̯ɛn²¹⁴⁻²¹ ɕin⁵⁵/ → /ti̯ɛn²¹⁴ ɕin⁴/",
+  "part_of_speech": "noun",
+  "meaning": "a snack or light refreshment; dim sum",
+  "literal_meaning": "refresh your hearts",
+  "example": null,
+  "language": {
+    "name": "Cantonese",
+    "native_name": "廣東話",
+    "iso639_3": "yue",
+    "family_path": [
+      "Sino-Tibetan",
+      "Sinitic",
+      "Yue"
+    ],
+    "script": "Han",
+    "speakers_approx": "about 80 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HK",
+      "name": "Hong Kong",
+      "lat": 22.3,
+      "lon": 114.2
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "點心",
+      "language": "Chinese",
+      "era": "Tang dynasty",
+      "note": "The term first appeared during the Tang dynasty, literally meaning 'refresh your hearts'. It was used to describe having a light snack before a main meal."
+    }
+  ],
+  "culture": "The word 點心 (diǎnxīn/dimsam) originates from the Tang dynasty, where it literally meant 'refresh your hearts' or 'light refreshment'. In Cantonese culture, particularly in Hong Kong and the Pearl River Delta, this concept evolved into the tradition of dim sum, which involves small dishes shared with tea. Cantonese is the traditional prestige variety of Yue Chinese and serves as the lingua franca in Guangdong province. It is the dominant language in Hong Kong and Macau, and is widely spoken by overseas Chinese communities in Southeast Asia and the Western world. The term reflects a culinary tradition centered around communal eating and tea pairing, distinct from the broader Chinese concept of breakfast or lunch.",
+  "facts": [
+    {
+      "text": "The word 點心 first appeared during the Tang dynasty, with early texts using it to mean having a light snack to 'refresh your hearts' before a main meal.",
+      "source_url": "https://en.wiktionary.org/wiki/點心#Chinese"
+    },
+    {
+      "text": "Cantonese is the traditional prestige variety of Yue Chinese and is the dominant and co-official language of Hong Kong and Macau.",
+      "source_url": "https://en.wikipedia.org/wiki/Cantonese"
+    },
+    {
+      "text": "With about 80 million speakers as of 2023, standard Cantonese is the most spoken variant of Yue Chinese and the most spoken non-Mandarin Chinese language.",
+      "source_url": "https://en.wikipedia.org/wiki/Cantonese"
+    },
+    {
+      "text": "The word 點心 is the source of the English term 'dim sum' and refers to small dishes shared with tea.",
+      "source_url": "https://en.wiktionary.org/wiki/點心#Chinese"
+    }
+  ],
+  "related_english": [
+    "dim sum",
+    "snack",
+    "light refreshment"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 點心",
+      "url": "https://en.wiktionary.org/wiki/點心#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95948233
+    },
+    {
+      "title": "Wikipedia — Cantonese",
+      "url": "https://en.wikipedia.org/wiki/Cantonese",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386976614
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

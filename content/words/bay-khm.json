@@ -1,0 +1,82 @@
+{
+  "id": "bay-khm",
+  "word": "បាយ",
+  "transliteration": "bay",
+  "ipa": "pāy",
+  "part_of_speech": "noun",
+  "meaning": "cooked rice; also food or a meal",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Khmer",
+    "native_name": "ខ្មែរ",
+    "iso639_3": "khm",
+    "family_path": [
+      "Austroasiatic"
+    ],
+    "script": "Khmer",
+    "speakers_approx": "about 19 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KH",
+      "name": "Cambodia",
+      "lat": 12.7,
+      "lon": 104.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*paaj",
+      "language": "Proto-Mon-Khmer",
+      "era": "unknown",
+      "note": "From Proto-Mon-Khmer *paaj (“cooked rice”); cognate with Bulo Stieng baːi (“meat, wild animal”)."
+    }
+  ],
+  "culture": "បាយ (bay) is a term in the Khmer language, an Austroasiatic tongue spoken natively by the Khmer people in Cambodia, Eastern Thailand, and Vietnam. It serves as an official and national language of Cambodia, with significant speaker populations in neighboring regions like Isan and the Mekong delta. Historically, the language was shaped by Sanskrit and Pali influences through Hinduism and Buddhism during the Chenla and Angkor empires. Khmer differs from neighboring languages such as Burmese, Thai, Lao, and Vietnamese in that it is not a tonal language. The language has been written in the Khmer script, an abugida descended from the Brahmi script via the southern Indian Pallava script, since at least the 7th century.",
+  "facts": [
+    {
+      "text": "បាយ (bay) is defined as 'rice (cooked rice)' and 'food, meal' in Khmer.",
+      "source_url": "https://en.wiktionary.org/wiki/បាយ#Khmer"
+    },
+    {
+      "text": "The term derives from Proto-Mon-Khmer *paaj, meaning 'cooked rice'.",
+      "source_url": "https://en.wiktionary.org/wiki/បាយ#Khmer"
+    }
+  ],
+  "related_english": [
+    "rice",
+    "meal",
+    "food"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — បាយ",
+      "url": "https://en.wiktionary.org/wiki/បាយ#Khmer",
+      "license": "CC BY-SA 4.0",
+      "revid": 91666040
+    },
+    {
+      "title": "Wikipedia — Khmer language",
+      "url": "https://en.wikipedia.org/wiki/Khmer language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386739373
+    },
+    {
+      "title": "Wikipedia — Bay",
+      "url": "https://en.wikipedia.org/wiki/Bay",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376168031
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

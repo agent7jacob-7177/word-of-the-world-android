@@ -1,0 +1,96 @@
+{
+  "id": "mawsim-arb",
+  "word": "موسم",
+  "transliteration": "mawsim",
+  "ipa": "/maw.sim/",
+  "part_of_speech": "noun",
+  "meaning": "a season, especially a festive or harvest one",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Arabic",
+    "native_name": "العربية",
+    "iso639_3": "arb",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Central Semitic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 380 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "OM",
+      "name": "Oman",
+      "lat": 20.6,
+      "lon": 56.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "وسم",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "A root meaning 'to become suitable, fitting,' compared with Hebrew מזומן and סיוון."
+    },
+    {
+      "stage": 2,
+      "form": "موسم",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "The modern word derived from the root."
+    }
+  ],
+  "culture": "In the Maghreb region, the term mawsim (also spelled moussem) designates an annual regional festival. These events typically combine the religious celebration of local Marabouts or Sufi Tariqas with various festivities and commercial activities. Mawsim events are very popular and often attract people from very distant places, serving as significant gatherings for both spiritual and social interaction within the community.",
+  "facts": [
+    {
+      "text": "The word mawsim is used in the Maghreb to designate an annual regional festival where worshippers combine religious celebration of local Marabouts or Sufi Tariqas with festivities and commercial activities.",
+      "source_url": "https://en.wikipedia.org/wiki/Mawsim"
+    },
+    {
+      "text": "Arabic is a Central Semitic language of the Afroasiatic language family spoken primarily in the Arab world, with as many as 380 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    },
+    {
+      "text": "The etymology of mawsim traces back to a root meaning 'to become suitable, fitting,' with comparisons to Hebrew words such as מזומן and סיוון.",
+      "source_url": "https://en.wiktionary.org/wiki/موسم#Arabic"
+    }
+  ],
+  "related_english": [
+    "season",
+    "monsoon"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — موسم",
+      "url": "https://en.wiktionary.org/wiki/موسم#Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 93353890
+    },
+    {
+      "title": "Wikipedia — Arabic",
+      "url": "https://en.wikipedia.org/wiki/Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388049590
+    },
+    {
+      "title": "Wikipedia — Mawsim",
+      "url": "https://en.wikipedia.org/wiki/Mawsim",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384739526
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "timoun-hat",
+  "word": "timoun",
+  "transliteration": "timoun",
+  "ipa": "/timun/",
+  "part_of_speech": "noun",
+  "meaning": "a young human being; a child",
+  "literal_meaning": "little people",
+  "example": null,
+  "language": {
+    "name": "Haitian Creole",
+    "native_name": "kreyòl ayisyen",
+    "iso639_3": "hat",
+    "family_path": [
+      "French Creole",
+      "Circum-Caribbean French"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 13 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HT",
+      "name": "Haiti",
+      "lat": 18.9,
+      "lon": -72.7
+    }
+  ],
+  "continent": "North America",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "petit monde",
+      "language": "Saint Dominican Creole French",
+      "era": "unknown",
+      "note": "Derived from French petit monde."
+    },
+    {
+      "stage": 2,
+      "form": "ti + moun",
+      "language": "Haitian Creole",
+      "era": "unknown",
+      "note": "By surface analysis, combining ti (little) and moun (person/people)."
+    }
+  ],
+  "culture": "Haitian Creole is one of the two official languages of Haiti, where it serves as the native language for the vast majority of the population. It emerged from contact between French settlers and enslaved Africans during the 17th and 18th centuries in the French colony of Saint-Domingue. While its vocabulary largely derives from 18th-century French, its grammar reflects West African Volta–Congo influences, particularly from Fongbe and Igbo languages.",
+  "facts": [
+    {
+      "text": "The word timoun means 'child' in Haitian Creole.",
+      "source_url": "https://en.wiktionary.org/wiki/timoun#Haitian Creole"
+    },
+    {
+      "text": "The etymology of timoun traces back to Saint Dominican Creole French petit monde, from French petit monde, and by surface analysis to ti + moun.",
+      "source_url": "https://en.wiktionary.org/wiki/timoun#Haitian Creole"
+    }
+  ],
+  "related_english": [
+    "child",
+    "little people"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — timoun",
+      "url": "https://en.wiktionary.org/wiki/timoun#Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 90168665
+    },
+    {
+      "title": "Wikipedia — Haitian Creole",
+      "url": "https://en.wikipedia.org/wiki/Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387731565
+    },
+    {
+      "title": "Wikipedia — Timoun",
+      "url": "https://en.wikipedia.org/wiki/Timoun",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

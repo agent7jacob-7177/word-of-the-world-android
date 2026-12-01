@@ -1,0 +1,81 @@
+{
+  "id": "maodun-cmn",
+  "word": "矛盾",
+  "transliteration": "maodun",
+  "ipa": "/mɑʊ̯³⁵ tu̯ən⁵¹/",
+  "part_of_speech": "noun",
+  "meaning": "a contradiction or inconsistency, named from an old tale of a seller of spears and shields",
+  "literal_meaning": "spear-shield",
+  "example": null,
+  "language": {
+    "name": "Mandarin",
+    "native_name": "Mandarin Chinese",
+    "iso639_3": "cmn",
+    "family_path": [
+      "Sino-Tibetan",
+      "Sinitic"
+    ],
+    "script": "Han",
+    "speakers_approx": "about 990 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 35.8617,
+      "lon": 104.1954
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "矛 (spear/lance) + 盾 (shield)",
+      "language": "Chinese",
+      "era": "circa 2nd century BCE",
+      "note": "From a tale in Han Feizi first attested in c. 2nd century BCE."
+    }
+  ],
+  "culture": "The term máodùn originates from a philosophical anecdote recorded in the Han Feizi, dating back to around the 2nd century BCE. The story describes a merchant in the state of Chu who boasted that his shields were impenetrable and his lances were capable of piercing anything. When asked what would happen if his lance struck his shield, he could not answer, as the two claims could not logically coexist. The text states that a shield that cannot be pierced and a lance that can pierce everything cannot exist in the same world. The word is used in Mandarin to describe contradictions, inconsistencies, or conflicts.",
+  "facts": [
+    {
+      "text": "The word máodùn is derived from a tale in Han Feizi first attested in c. 2nd century BCE.",
+      "source_url": "https://en.wiktionary.org/wiki/矛盾#Chinese"
+    },
+    {
+      "text": "Mandarin varieties are natively spoken by 71 percent of all Chinese speakers, spread over a large geographical area.",
+      "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
+    },
+    {
+      "text": "Standard Chinese is the official language of China and Taiwan, one of four official languages of Singapore, and one of six official languages of the United Nations.",
+      "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
+    }
+  ],
+  "related_english": [
+    "contradiction",
+    "paradox",
+    "inconsistency"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 矛盾",
+      "url": "https://en.wiktionary.org/wiki/矛盾#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95949280
+    },
+    {
+      "title": "Wikipedia — Mandarin Chinese",
+      "url": "https://en.wikipedia.org/wiki/Mandarin Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387052796
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

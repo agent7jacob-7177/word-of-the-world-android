@@ -1,0 +1,91 @@
+{
+  "id": "garba-guj",
+  "word": "ગરબા",
+  "transliteration": "garba",
+  "ipa": "/ˈɡəɾ.bo/",
+  "part_of_speech": "noun",
+  "meaning": "A Gujarati folk dance performed in a circle, especially during the Navratri festival",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Gujarati",
+    "native_name": "ગુજરાતી",
+    "iso639_3": "guj",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Gujarati",
+    "speakers_approx": "55.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.25,
+      "lon": 71.19
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ગર્ભ (garbha)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Inherited from Sanskrit गर्भ (garbha), meaning 'womb'."
+    },
+    {
+      "form": "ગરબા",
+      "language": "Gujarati",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word garba belongs to the Gujarati language, an Indo-Aryan language native to the Indian state of Gujarat and spoken predominantly by the Gujarati people. It is the official language of Gujarat and one of the 22 scheduled languages of India. Gujarati is also spoken by diaspora communities in various countries, including the United States, the United Kingdom, Kenya, and South Africa.",
+  "facts": [
+    {
+      "text": "Garba is a circular folk dance of Gujarat.",
+      "source_url": "https://en.wiktionary.org/wiki/ગરબા#Gujarati"
+    },
+    {
+      "text": "The word garba is inherited from the Sanskrit word garbha, meaning 'womb'.",
+      "source_url": "https://en.wiktionary.org/wiki/ગરબા#Gujarati"
+    }
+  ],
+  "related_english": [
+    "womb",
+    "garba dance"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ગરબા",
+      "url": "https://en.wiktionary.org/wiki/ગરબા#Gujarati",
+      "license": "CC BY-SA 4.0",
+      "revid": 82493749
+    },
+    {
+      "title": "Wikipedia — Gujarati language",
+      "url": "https://en.wikipedia.org/wiki/Gujarati language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387255464
+    },
+    {
+      "title": "Wikipedia: Garba (dance)",
+      "url": "https://en.wikipedia.org/wiki/Garba_(dance)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385844454
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "oriki-yor",
+  "word": "oríkì",
+  "transliteration": "oriki",
+  "ipa": "/ō.ɾí.kì/",
+  "part_of_speech": "noun",
+  "meaning": "A form of Yoruba oral praise poetry characterized by long epithets praising specific persons, families, or lineages.",
+  "literal_meaning": "The act of praising one's existence",
+  "example": null,
+  "language": {
+    "name": "Yoruba",
+    "native_name": "Èdè Yorùbá",
+    "iso639_3": "yor",
+    "family_path": [
+      "Atlantic–Congo"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NG",
+      "name": "Nigeria",
+      "lat": 9.5,
+      "lon": 8.0
+    },
+    {
+      "country_iso2": "BJ",
+      "name": "Benin",
+      "lat": 9.6,
+      "lon": 2.3
+    },
+    {
+      "country_iso2": "TG",
+      "name": "Togo",
+      "lat": 8.4,
+      "lon": 1.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "orí + kíkì",
+      "language": "Yoruba",
+      "era": "unknown",
+      "note": "Derived from orí (“head, destiny, conscience”) and kì (“to recite, praise”), literally meaning “The act of praising one's existence”."
+    }
+  ],
+  "culture": "Oríkì is a cultural phenomenon among Yoruba-speakers in West Africa, serving as a form of oral praise poetry known as ewì. It functions as a social and cultural tool to acknowledge the traits, accomplishments, and attributes of individuals, families, lineages, towns, animals, òrìṣà, and subethnic groups. The tradition includes oríkì ṣókí, a class of Yoruba names consisting of short single praise names or nicknames. Yoruba vocabulary, including terms related to these traditions, is also used in African diaspora religions such as Candomblé, Umbanda, and Santería, where it serves as a liturgical language for songs and chants rooted in cultural traditions.",
+  "facts": [
+    {
+      "text": "Oríkì is a form of Yoruba oral praise poetry, known as ewì, characterized by long epithets praising and acknowledging the traits, accomplishments, and attributes of a specific person, family, lineage, town, animal, òrìṣà, or subethnic group.",
+      "source_url": "https://en.wiktionary.org/wiki/oriki#Yoruba"
+    },
+    {
+      "text": "Oríkì is a cultural phenomenon amongst Yoruba-speakers of West Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Oríkì"
+    },
+    {
+      "text": "Yoruba is an Atlantic–Congo language spoken in West Africa, primarily in South West Nigeria, Benin, and parts of Togo, with roughly 50 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Yoruba language"
+    },
+    {
+      "text": "Yoruba vocabulary is used in African diaspora religions such as Candomblé, Umbanda, and Santería, where it serves as a liturgical language for songs or chants rooted in cultural traditions.",
+      "source_url": "https://en.wikipedia.org/wiki/Yoruba language"
+    }
+  ],
+  "related_english": [
+    "praise poetry",
+    "oral tradition",
+    "epithet"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — oríkì",
+      "url": "https://en.wiktionary.org/wiki/oriki#Yoruba",
+      "license": "CC BY-SA 4.0",
+      "revid": 87759433
+    },
+    {
+      "title": "Wikipedia — Yoruba language",
+      "url": "https://en.wikipedia.org/wiki/Yoruba language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382452979
+    },
+    {
+      "title": "Wikipedia — Oríkì",
+      "url": "https://en.wikipedia.org/wiki/Oríkì",
+      "license": "CC BY-SA 4.0",
+      "revid": 1377503525
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

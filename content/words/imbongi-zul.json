@@ -1,0 +1,87 @@
+{
+  "id": "imbongi-zul",
+  "word": "imbongi",
+  "transliteration": "imbongi",
+  "ipa": "/ímboːnɡi/",
+  "part_of_speech": "noun",
+  "meaning": "A praise singer, a traditional bard in Zulu culture.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Zulu",
+    "native_name": "isiZulu",
+    "iso639_3": "zul",
+    "family_path": [
+      "Southern Bantu",
+      "Nguni"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 13.56 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.0,
+      "lon": 30.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "in- + -bonga + -i",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "From in- + -bonga (“to thank”) + -i (agent noun suffix)."
+    }
+  ],
+  "culture": "The imbongi serves as an oral repository, storyteller, and historian, performing ceremonial activities at important events. Traditionally, they recite emotive poetry, sing, explain family relationships, retell historical events, and comment on current affairs. They are employed by patrons like kings or chiefs to compose verses or praise poems about the patron's activities. The term is used by a number of clans and nations in Southern Africa, where it is called a griot in West African nations.",
+  "facts": [
+    {
+      "text": "An imbongi is an oral repository who worked as a story teller and an oral historian, who performs ceremonial activities at important events.",
+      "source_url": "https://en.wikipedia.org/wiki/Imbongi"
+    },
+    {
+      "text": "The word imbongi is used by a number of clans and nations found in Southern Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Imbongi"
+    },
+    {
+      "text": "The word imbongi is derived from in- + -bonga (“to thank”) + -i (agent noun suffix).",
+      "source_url": "https://en.wiktionary.org/wiki/imbongi#Zulu"
+    }
+  ],
+  "related_english": [
+    "praise singer",
+    "praise poet",
+    "bard"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — imbongi",
+      "url": "https://en.wiktionary.org/wiki/imbongi#Zulu",
+      "license": "CC BY-SA 4.0",
+      "revid": 92271212
+    },
+    {
+      "title": "Wikipedia — Zulu language",
+      "url": "https://en.wikipedia.org/wiki/Zulu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388379739
+    },
+    {
+      "title": "Wikipedia — Imbongi",
+      "url": "https://en.wikipedia.org/wiki/Imbongi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1371469937
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

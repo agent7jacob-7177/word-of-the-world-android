@@ -1,0 +1,90 @@
+{
+  "id": "momo-bod",
+  "word": "མོག་མོག",
+  "transliteration": "momo",
+  "ipa": "/mo˩˨.mo˥˨/",
+  "part_of_speech": "noun",
+  "meaning": "Tibetan stuffed dumplings",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tibetan",
+    "native_name": "བོད་སྐད",
+    "iso639_3": "bod",
+    "family_path": [
+      "Sino-Tibetan",
+      "Tibeto-Burman"
+    ],
+    "script": "Tibetan",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "མོག་མོག",
+      "language": "Tibetan",
+      "era": "unknown",
+      "note": "Borrowed from Chinese 饃饃／馍馍 (mómo)."
+    }
+  ],
+  "culture": "The term མོག་མོག belongs to the Tibetan language, which encompasses several varieties. These include Lhasa Tibetan, also known as Standard Tibetan, which is the most widely used spoken dialect, and Classical Tibetan, which serves as the classical language and contemporary written standard. The word is pronounced /mo˩˨.mo˥˨/ in Lhasa Tibetan. Its etymology indicates it was borrowed from the Chinese word 饃饃／馍馍 (mómo).",
+  "facts": [
+    {
+      "text": "The Tibetan word མོག་མོག refers to Tibetan steamed bread or momo, Tibetan stuffed dumplings.",
+      "source_url": "https://en.wiktionary.org/wiki/མོག་མོག#Tibetan"
+    },
+    {
+      "text": "The word is borrowed from the Chinese word 饃饃／馍馍 (mómo).",
+      "source_url": "https://en.wiktionary.org/wiki/མོག་མོག#Tibetan"
+    },
+    {
+      "text": "Lhasa Tibetan, or Standard Tibetan, is the most widely used spoken dialect of the Tibetan language.",
+      "source_url": "https://en.wikipedia.org/wiki/Tibetan language"
+    },
+    {
+      "text": "Classical Tibetan is the classical language used also as a contemporary written standard.",
+      "source_url": "https://en.wikipedia.org/wiki/Tibetan language"
+    }
+  ],
+  "related_english": [
+    "steamed bread",
+    "dumplings"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — མོག་མོག",
+      "url": "https://en.wiktionary.org/wiki/མོག་མོག#Tibetan",
+      "license": "CC BY-SA 4.0",
+      "revid": 88273227
+    },
+    {
+      "title": "Wikipedia — Tibetan language",
+      "url": "https://en.wikipedia.org/wiki/Tibetan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1343466863
+    },
+    {
+      "title": "Wikipedia: Momo (food)",
+      "url": "https://en.wikipedia.org/wiki/Momo_(food)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384882192
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

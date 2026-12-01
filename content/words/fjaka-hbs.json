@@ -1,0 +1,87 @@
+{
+  "id": "fjaka-hbs",
+  "word": "fjaka",
+  "transliteration": "fjaka",
+  "ipa": "/fjâka/",
+  "part_of_speech": "noun",
+  "meaning": "drowsiness, sleepiness",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Croatian",
+    "native_name": "hrvatski",
+    "iso639_3": "hrv",
+    "family_path": [
+      "Indo-European",
+      "Slavic",
+      "South Slavic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.1 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HR",
+      "name": "Croatia",
+      "lat": 45.0,
+      "lon": 16.6
+    }
+  ],
+  "continent": "Europe",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "fiacca",
+      "language": "Italian",
+      "era": "unknown",
+      "note": "Borrowed from Italian fiacca."
+    },
+    {
+      "form": "fjaka",
+      "language": "Croatian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The term fjaka belongs to the Serbo-Croatian language, which is the linguistic basis for Croatian. Croatian is the standard variety of Serbo-Croatian mainly used by Croats and serves as the national official language and literary standard of Croatia. It is also an official language in Bosnia and Herzegovina, Montenegro, and the Serbian province of Vojvodina. The language is written in Gaj's Latin alphabet and is based on the Ijekavian Neo-Shtokavian dialect, a standard cemented by Croatian Vukovians in the late 19th and early 20th centuries. While other supradialects like Chakavian and Kajkavian exist, Standard Croatian is primarily based on Shtokavian.",
+  "facts": [
+    {
+      "text": "Fjaka is a regional term in Serbo-Croatian meaning drowsiness or sleepiness.",
+      "source_url": "https://en.wiktionary.org/wiki/fjaka#Serbo-Croatian"
+    },
+    {
+      "text": "The word fjaka was borrowed from the Italian word fiacca.",
+      "source_url": "https://en.wiktionary.org/wiki/fjaka#Serbo-Croatian"
+    }
+  ],
+  "related_english": [
+    "drowsiness",
+    "sleepiness",
+    "idleness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — fjaka",
+      "url": "https://en.wiktionary.org/wiki/fjaka#Serbo-Croatian",
+      "license": "CC BY-SA 4.0",
+      "revid": 85592533
+    },
+    {
+      "title": "Wikipedia — Croatian language",
+      "url": "https://en.wikipedia.org/wiki/Croatian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385405044
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

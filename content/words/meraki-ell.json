@@ -1,0 +1,92 @@
+{
+  "id": "meraki-ell",
+  "word": "μεράκι",
+  "transliteration": "meraki",
+  "ipa": "/meˈɾa.ci/",
+  "part_of_speech": "noun",
+  "meaning": "passion; zeal for making something happen, and the emotion that goes with it",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Greek",
+    "native_name": "ελληνικά",
+    "iso639_3": "ell",
+    "family_path": [
+      "Indo-European",
+      "Hellenic"
+    ],
+    "script": "Greek",
+    "speakers_approx": "at least 13.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GR",
+      "name": "Greece",
+      "lat": 39.0,
+      "lon": 21.0
+    },
+    {
+      "country_iso2": "CY",
+      "name": "Cyprus",
+      "lat": 35.0,
+      "lon": 33.0
+    }
+  ],
+  "continent": "Europe",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "مراق (merak)",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "From Ottoman Turkish مراق (merak), meaning 'desire, enthusiasm'."
+    },
+    {
+      "form": "μεράκι",
+      "language": "Greek",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word μεράκι belongs to the Greek language, an Indo-European tongue native to Greece, Cyprus, and other regions with Greek populations since antiquity. Greek holds a significant place in Western history, serving as the language for foundational texts in science and philosophy, as well as the New Testament. It is the official language of Greece and Cyprus and one of the 24 official languages of the European Union. The term itself reflects specific emotional states defined within the language, ranging from intense passion or sorrow to zeal and, in its plural form, joy or good mood.",
+  "facts": [
+    {
+      "text": "The Greek word μεράκι is defined as passion (intense desire or sorrow), zeal for the actualization of a desire, or joy/good mood (usually in the plural).",
+      "source_url": "https://en.wiktionary.org/wiki/μεράκι#Greek"
+    },
+    {
+      "text": "The etymology of μεράκι traces back to Ottoman Turkish مراق (merak), which means 'desire, enthusiasm'.",
+      "source_url": "https://en.wiktionary.org/wiki/μεράκι#Greek"
+    }
+  ],
+  "related_english": [
+    "passion",
+    "zeal",
+    "enthusiasm"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — μεράκι",
+      "url": "https://en.wiktionary.org/wiki/μεράκι#Greek",
+      "license": "CC BY-SA 4.0",
+      "revid": 83539932
+    },
+    {
+      "title": "Wikipedia — Greek language",
+      "url": "https://en.wikipedia.org/wiki/Greek language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387599047
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

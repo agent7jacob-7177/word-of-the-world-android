@@ -1,0 +1,86 @@
+{
+  "id": "sadya-mal",
+  "word": "സദ്യ",
+  "transliteration": "sadya",
+  "ipa": "/sɐd̪jɐ/",
+  "part_of_speech": "noun",
+  "meaning": "Kerala feast consisting of rice and numerous dishes, usually served in banana leaf",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malayalam",
+    "native_name": "മലയാളം",
+    "iso639_3": "mal",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Malayalam",
+    "speakers_approx": "about 37 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "സദ്യ",
+      "language": "Malayalam",
+      "era": "unknown",
+      "note": "Borrowed from Sanskrit सग्धि (sagdhi)."
+    }
+  ],
+  "culture": "Sadya is a traditional meal originating from the southern Indian state of Kerala, holding significant cultural importance for Malayalis. It consists of a variety of traditional vegetarian dishes and side-dishes, typically served as lunch on a banana leaf. This feast is traditionally served during major festivals such as Onam and Vishu, as well as for special occasions like birthdays and weddings. The meal represents a communal and celebratory aspect of Kerala's culinary heritage.",
+  "facts": [
+    {
+      "text": "Sadya is a meal originating from the southern state of Kerala in India, consisting of a variety of traditional vegetarian dishes and side-dishes usually served on a banana leaf as lunch.",
+      "source_url": "https://en.wikipedia.org/wiki/Sadya"
+    },
+    {
+      "text": "Sadya is typically served as a traditional feast for the festivals of Onam and Vishu, as well as other special occasions such as birthdays and weddings.",
+      "source_url": "https://en.wikipedia.org/wiki/Sadya"
+    },
+    {
+      "text": "The Malayalam word സദ്യ is borrowed from the Sanskrit word सग्धि (sagdhi).",
+      "source_url": "https://en.wiktionary.org/wiki/സദ്യ#Malayalam"
+    }
+  ],
+  "related_english": [
+    "feast",
+    "banquet",
+    "vegetarian meal"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — സദ്യ",
+      "url": "https://en.wiktionary.org/wiki/സദ്യ#Malayalam",
+      "license": "CC BY-SA 4.0",
+      "revid": 93593368
+    },
+    {
+      "title": "Wikipedia — Malayalam",
+      "url": "https://en.wikipedia.org/wiki/Malayalam",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387794503
+    },
+    {
+      "title": "Wikipedia — Sadya",
+      "url": "https://en.wikipedia.org/wiki/Sadya",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387748839
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

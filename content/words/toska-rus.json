@@ -1,0 +1,84 @@
+{
+  "id": "toska-rus",
+  "word": "тоска",
+  "transliteration": "toska",
+  "ipa": "[tɐˈska]",
+  "part_of_speech": "noun",
+  "meaning": "melancholy, depression, boredom, ennui, weariness, longing, yearning",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Russian",
+    "native_name": "Русский",
+    "iso639_3": "rus",
+    "family_path": [
+      "Indo-European",
+      "Balto-Slavic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "over 210 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 55.7558,
+      "lon": 37.6173
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*tъska",
+      "language": "Proto-Slavic",
+      "era": "unknown",
+      "note": "Inherited from Proto-Slavic *tъska, which is perhaps related to то́щий (tóščij) or ти́скать (tískatʹ)."
+    }
+  ],
+  "culture": "Toska is a Russian word belonging to the East Slavic language family, which is the native language of the Russian people. Russian is one of the four extant East Slavic languages and was the official language of the former Soviet Union. It remains an official language in Russia, Belarus, Kazakhstan, and Kyrgyzstan. The language is written using the Cyrillic script and is characterized by fusional morphology, where inflectional morphemes denote multiple grammatical features. Russian is the most spoken native language in Europe and the most spoken Slavic language, with over 210 million total speakers worldwide.",
+  "facts": [
+    {
+      "text": "Toska is an emotion described as melancholy, depression, boredom, ennui, weariness, longing, or yearning.",
+      "source_url": "https://en.wiktionary.org/wiki/тоска#Russian"
+    },
+    {
+      "text": "The word is inherited from Proto-Slavic *tъska, which is perhaps related to то́щий (tóščij) or ти́скать (tískatʹ).",
+      "source_url": "https://en.wiktionary.org/wiki/тоска#Russian"
+    }
+  ],
+  "related_english": [
+    "melancholy",
+    "longing",
+    "yearning",
+    "ennui"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — тоска",
+      "url": "https://en.wiktionary.org/wiki/тоска#Russian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95432181
+    },
+    {
+      "title": "Wikipedia — Russian language",
+      "url": "https://en.wikipedia.org/wiki/Russian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388679225
+    },
+    {
+      "title": "Wikipedia — Toska",
+      "url": "https://en.wikipedia.org/wiki/Toska",
+      "license": "CC BY-SA 4.0",
+      "revid": 1364338461
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

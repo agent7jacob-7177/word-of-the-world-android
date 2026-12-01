@@ -1,0 +1,92 @@
+{
+  "id": "fest-noz-bre",
+  "word": "fest-noz",
+  "transliteration": "fest-noz",
+  "ipa": "/fɛs(t)ˈnoːs/",
+  "part_of_speech": "noun",
+  "meaning": "night festival, night party",
+  "literal_meaning": "night festival",
+  "example": null,
+  "language": {
+    "name": "Breton",
+    "native_name": "brezhoneg",
+    "iso639_3": "bre",
+    "family_path": [
+      "Celtic",
+      "Insular Celtic",
+      "Gallo-Brittonic",
+      "Southwestern Brittonic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "107,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "FR",
+      "name": "France",
+      "lat": 42.5,
+      "lon": -2.9
+    }
+  ],
+  "continent": "Europe",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "fest + noz",
+      "language": "Breton",
+      "era": "unknown",
+      "note": "A compound of fest (festival) and noz (night)."
+    }
+  ],
+  "culture": "The fest-noz is a traditional Breton evening festival characterized by group dancing and live musicians playing acoustic instruments. While some might view these gatherings as modern inventions, the dances themselves are ancient, with some dating back to the Middle Ages. These events provide a way for the community to connect with its past and feel a sense of belonging with ancestors and place. In recognition of its cultural significance, the fest-noz was added by UNESCO to the Representative List of the Intangible Cultural Heritage of Humanity on 5 December 2012. Breton, the language in which the term originates, is the only Celtic language still spoken on the European mainland, having been brought to Brittany by migrating Britons during the Early Middle Ages.",
+  "facts": [
+    {
+      "text": "A fest-noz is a Breton traditional festival featuring group dancing and live acoustic music.",
+      "source_url": "https://en.wikipedia.org/wiki/Fest noz"
+    },
+    {
+      "text": "The fest-noz was added by UNESCO to the Representative List of the Intangible Cultural Heritage of Humanity on 5 December 2012.",
+      "source_url": "https://en.wikipedia.org/wiki/Fest noz"
+    },
+    {
+      "text": "Breton is a Southwestern Brittonic language spoken in Brittany, France, and is the only Celtic language still in use on the European mainland.",
+      "source_url": "https://en.wikipedia.org/wiki/Breton language"
+    },
+    {
+      "text": "The number of children attending Breton bilingual classes rose 33% between 2006 and 2012, reaching 14,709 students.",
+      "source_url": "https://en.wikipedia.org/wiki/Breton language"
+    }
+  ],
+  "related_english": [
+    "night festival",
+    "night party"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — fest-noz",
+      "url": "https://en.wiktionary.org/wiki/fest-noz#Breton",
+      "license": "CC BY-SA 4.0",
+      "revid": 91580026
+    },
+    {
+      "title": "Wikipedia — Breton language",
+      "url": "https://en.wikipedia.org/wiki/Breton language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386637775
+    },
+    {
+      "title": "Wikipedia — Fest noz",
+      "url": "https://en.wikipedia.org/wiki/Fest noz",
+      "license": "CC BY-SA 4.0",
+      "revid": 1372147101
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

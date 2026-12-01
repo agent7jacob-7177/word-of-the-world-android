@@ -1,0 +1,99 @@
+{
+  "id": "desenrascanco-por",
+  "word": "desenrascanço",
+  "transliteration": "desenrascanco",
+  "ipa": "/de.zẽ.ʁasˈkɐ̃.su/",
+  "part_of_speech": "noun",
+  "meaning": "the ability to improvise solutions to problems",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PT",
+      "name": "Portugal",
+      "lat": 39.6,
+      "lon": -8.8
+    },
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -14.2,
+      "lon": -51.9
+    }
+  ],
+  "continent": "Europe",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "desenrascar",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "From desenrascar (“to disentangle”) +‎ -anço, from des- (“un-”) + enrascar (“to entangle”), from rasca (“dragnet”)."
+    },
+    {
+      "stage": 2,
+      "form": "-anço",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "desenrascanço",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Desenrascanço is a term used in Portugal, referring to a hack or improvised solution, often described as a “MacGyverism”. It denotes the ability to find improvised solutions to problems. Portuguese is a Western Romance language from the Indo-European language family, spoken by approximately 267 million native speakers. It is the official language of eight countries, including Portugal, Brazil, and Angola, and is co-official in Macau and Equatorial Guinea. The language is part of the Ibero-Romance group and has significant dialectal variation, primarily between European and Brazilian Portuguese.",
+  "facts": [
+    {
+      "text": "In Portugal, desenrascanço refers to a hack or improvised solution, often described as a 'MacGyverism'.",
+      "source_url": "https://en.wiktionary.org/wiki/desenrascanço#Portuguese"
+    },
+    {
+      "text": "The word is derived from the verb desenrascar, meaning 'to disentangle', combined with the suffix -anço.",
+      "source_url": "https://en.wiktionary.org/wiki/desenrascanço#Portuguese"
+    }
+  ],
+  "related_english": [
+    "disentanglement",
+    "improvised solution",
+    "MacGyverism",
+    "hack"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — desenrascanço",
+      "url": "https://en.wiktionary.org/wiki/desenrascanço#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 93689053
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387911982
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

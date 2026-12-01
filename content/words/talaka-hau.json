@@ -1,0 +1,90 @@
+{
+  "id": "talaka-hau",
+  "word": "talaka",
+  "transliteration": "talaka",
+  "ipa": "/tá.là.kà/",
+  "part_of_speech": "noun",
+  "meaning": "poor person, pauper; commoners, peasants, working class, proletariat",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hausa",
+    "native_name": "Harshen Hausa",
+    "iso639_3": "hau",
+    "family_path": [
+      "Afroasiatic",
+      "Chadic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 58 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NE",
+      "name": "Niger",
+      "lat": 17.6,
+      "lon": 8.08
+    },
+    {
+      "country_iso2": "NG",
+      "name": "Nigeria",
+      "lat": 9.08,
+      "lon": 8.68
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "talaka",
+      "language": "Hausa",
+      "era": "unknown",
+      "note": "Borrowed from a Berber language, possibly Tamahaq taləqqe meaning 'pauper'."
+    }
+  ],
+  "culture": "Hausa is a Chadic language within the Afroasiatic family, serving as a major lingua franca across West Africa. It is spoken by over 94 million people, primarily in Niger and Nigeria, where it holds official status in Niger. The language is tonal, using pitch to distinguish words and grammatical structures. Beyond its linguistic role, Hausa has a vibrant cultural presence, notably through the Kannywood film industry in Nigeria. The word talaka reflects social stratification, distinguishing between the poor or working class and other social groups, illustrating how language encodes economic and social realities in the region.",
+  "facts": [
+    {
+      "text": "The word talaka in Hausa means 'poor person' or 'pauper' and can also refer to commoners, peasants, or the working class.",
+      "source_url": "https://en.wiktionary.org/wiki/talaka#Hausa"
+    },
+    {
+      "text": "Talaka is borrowed from a Berber language, such as Tamahaq taləqqe, which means 'pauper'.",
+      "source_url": "https://en.wiktionary.org/wiki/talaka#Hausa"
+    }
+  ],
+  "related_english": [
+    "pauper",
+    "commoner",
+    "peasant",
+    "proletariat"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — talaka",
+      "url": "https://en.wiktionary.org/wiki/talaka#Hausa",
+      "license": "CC BY-SA 4.0",
+      "revid": 91161226
+    },
+    {
+      "title": "Wikipedia — Hausa language",
+      "url": "https://en.wikipedia.org/wiki/Hausa language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388181325
+    },
+    {
+      "title": "Wikipedia — Talaka",
+      "url": "https://en.wikipedia.org/wiki/Talaka",
+      "license": "CC BY-SA 4.0",
+      "revid": 1253845325
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

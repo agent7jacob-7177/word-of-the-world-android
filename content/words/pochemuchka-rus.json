@@ -1,0 +1,83 @@
+{
+  "id": "pochemuchka-rus",
+  "word": "почемучка",
+  "transliteration": "pochemuchka",
+  "ipa": "[pət͡ɕɪˈmut͡ɕkə]",
+  "part_of_speech": "noun",
+  "meaning": "person, often a child, who asks a lot of questions",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Russian",
+    "native_name": "Русский язык",
+    "iso639_3": "rus",
+    "family_path": [
+      "Indo-European",
+      "Balto-Slavic",
+      "Slavic",
+      "East Slavic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "over 210 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 55.7558,
+      "lon": 37.6173
+    }
+  ],
+  "continent": "Europe",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "почему́ + -чка",
+      "language": "Russian",
+      "era": "unknown",
+      "note": "From почему́ (počemú, 'why') + -чка (-čka)."
+    }
+  ],
+  "culture": "Russian is spoken by over 210 million people worldwide and is the most spoken native language in Europe. The word gained notable recognition in English after being named in a BBC article as one of the most difficult words to translate across languages.",
+  "facts": [
+    {
+      "text": "The term pochemuchka describes a person, often a child, who asks a lot of questions.",
+      "source_url": "https://en.wiktionary.org/wiki/почемучка#Russian"
+    },
+    {
+      "text": "The word was inspired by a well-known Russian children's book titled Что я ви́дел (Što ja vídel, 'What I saw'), which tells the story of a highly inquisitive boy.",
+      "source_url": "https://en.wiktionary.org/wiki/почемучка#Russian"
+    },
+    {
+      "text": "The term gained currency in English after it was named in a BBC article as among the most difficult words (in any language) to translate.",
+      "source_url": "https://en.wiktionary.org/wiki/почемучка#Russian"
+    }
+  ],
+  "related_english": [
+    "curious child",
+    "questioner",
+    "inquisitive person"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — почемучка",
+      "url": "https://en.wiktionary.org/wiki/почемучка#Russian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92195759
+    },
+    {
+      "title": "Wikipedia — Russian language",
+      "url": "https://en.wikipedia.org/wiki/Russian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388679225
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

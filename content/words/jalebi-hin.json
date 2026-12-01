@@ -1,0 +1,90 @@
+{
+  "id": "jalebi-hin",
+  "word": "जलेबी",
+  "transliteration": "jalebi",
+  "ipa": "/d͡ʒə.leː.biː/",
+  "part_of_speech": "noun",
+  "meaning": "a sweet snack of deep-fried batter in pretzel or circular shapes, soaked in sugar syrup",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "iso639_3": "hin",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 345 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 28.61,
+      "lon": 77.21
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "जलेबी",
+      "language": "Hindi",
+      "era": "unknown",
+      "note": "Borrowed from Arabic زَلَيبِيَة (zalēbiya), imala form of زَلَابِيَة (zalābiya)."
+    }
+  ],
+  "culture": "The word जलेबी (jalebi) refers to a popular sweet snack found across South Asia, West Asia, and parts of Africa. In the South Asian variety, it is made by deep-frying maida flour batter into pretzel or circular shapes and soaking it in sugar syrup. It is commonly eaten with curd or rabri in North India, sometimes flavored with kewra essence. The term entered Hindi via Arabic, reflecting the region's culinary history. The snack remains a staple treat, with variations existing in West Asian and North African cuisines using different batters and syrups like honey and rose water.",
+  "facts": [
+    {
+      "text": "Jalebi is a common sweet snack in South Asia, West Asia and some parts of Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Jalebi"
+    },
+    {
+      "text": "The south Asian variety is made by deep-frying maida flour batter in pretzel or circular shapes, which are then soaked in sugar syrup.",
+      "source_url": "https://en.wikipedia.org/wiki/Jalebi"
+    },
+    {
+      "text": "The Hindi word जलेबी is borrowed from Arabic زَلَيبِيَة (zalēbiya), which is the imala form of زَلَابِيَة (zalābiya).",
+      "source_url": "https://en.wiktionary.org/wiki/जलेबी#Hindi"
+    },
+    {
+      "text": "Hindi is an Indo-Aryan language written in the Devanagari script and serves as a lingua franca across much of North, Central, East, Western, and Northeast India.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    }
+  ],
+  "related_english": [
+    "jalebi",
+    "syrupy spiral sweet"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — जलेबी",
+      "url": "https://en.wiktionary.org/wiki/जलेबी#Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 90986089
+    },
+    {
+      "title": "Wikipedia — Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387691449
+    },
+    {
+      "title": "Wikipedia — Jalebi",
+      "url": "https://en.wikipedia.org/wiki/Jalebi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384319266
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

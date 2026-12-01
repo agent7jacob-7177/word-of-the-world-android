@@ -1,0 +1,88 @@
+{
+  "id": "fujara-slk",
+  "word": "fujara",
+  "transliteration": "fujara",
+  "ipa": "/fujara/",
+  "part_of_speech": "noun",
+  "meaning": "a flute-like woodwind musical instrument",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Slovak",
+    "native_name": "slovenčina",
+    "iso639_3": "slk",
+    "family_path": [
+      "Indo-European",
+      "Balto-Slavic",
+      "Slavic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SK",
+      "name": "Slovakia",
+      "lat": 48.67,
+      "lon": 19.25
+    }
+  ],
+  "continent": "Europe",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "fujara",
+      "language": "Slovak",
+      "era": "unknown",
+      "note": "Derived from Romanian fluier."
+    }
+  ],
+  "culture": "The fujara is a large wind instrument of the tabor pipe class that originated in central Slovakia. It is described as a sophisticated folk shepherd's overtone fipple flute with a unique design in the contrabass range. The instrument ranges from 160 to 200 cm in length and is typically tuned in A, G, or F. It features three tone holes on the lower part of the main body. Sound is produced by a fipple at the upper end, with air led through a smaller parallel pipe called vzduchovod, meaning \"air channel\" in Slovak. The normal playing technique involves overblowing to access overtones, allowing a diatonic scale to be played using only the three tone holes due to the sound chamber's high aspect ratio. It is usually played standing, held vertically and braced against the right thigh.",
+  "facts": [
+    {
+      "text": "The fujara is a large wind instrument of the tabor pipe class that originated in central Slovakia as a shepherd's overtone fipple flute.",
+      "source_url": "https://en.wikipedia.org/wiki/Fujara"
+    },
+    {
+      "text": "The word fujara is derived from the Romanian word fluier.",
+      "source_url": "https://en.wiktionary.org/wiki/fujara#Slovak"
+    },
+    {
+      "text": "The fujara is tuned in A, G, or F and has three tone holes located on the lower part of the main body.",
+      "source_url": "https://en.wikipedia.org/wiki/Fujara"
+    }
+  ],
+  "related_english": [
+    "fujara",
+    "shepherd's flute",
+    "tabor pipe"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — fujara",
+      "url": "https://en.wiktionary.org/wiki/fujara#Slovak",
+      "license": "CC BY-SA 4.0",
+      "revid": 95537568
+    },
+    {
+      "title": "Wikipedia — Slovak language",
+      "url": "https://en.wikipedia.org/wiki/Slovak language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1380031459
+    },
+    {
+      "title": "Wikipedia — Fujara",
+      "url": "https://en.wikipedia.org/wiki/Fujara",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381275579
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "dastarkhan-kaz",
+  "word": "дастарқан",
+  "transliteration": "dastarqan",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "tablecloth",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kazakh",
+    "native_name": "Қазақша",
+    "iso639_3": "kaz",
+    "family_path": [
+      "Turkic",
+      "Kipchak"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "over 17 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KZ",
+      "name": "Kazakhstan",
+      "lat": 48.0,
+      "lon": 68.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "дастарқан",
+      "language": "Kazakh",
+      "era": "unknown",
+      "note": "From Persian دسترخوان (dastarxân)."
+    }
+  ],
+  "culture": "The word дастарқан belongs to the Kazakh language, a Turkic language of the Kipchak branch spoken in Central Asia by the Kazakhs. Kazakh is the official language of Kazakhstan and has official status in the Altai Republic of Russia, with minority status in China and Mongolia. It is spoken by many ethnic Kazakhs throughout the former Soviet Union, as well as in Germany and Turkey. Like other Turkic languages, Kazakh is an agglutinative language employing vowel harmony. The term is cognate with Azerbaijani dəstərxan, Kyrgyz дасторкон, Tajik дасторхон, and Uzbek dasturxon.",
+  "facts": [
+    {
+      "text": "The Kazakh word дастарқан means tablecloth and is derived from the Persian word دسترخوان (dastarxân).",
+      "source_url": "https://en.wiktionary.org/wiki/дастарқан#Kazakh"
+    },
+    {
+      "text": "The word is cognate with Azerbaijani dəstərxan, Kyrgyz дасторкон, Tajik дасторхон, and Uzbek dasturxon.",
+      "source_url": "https://en.wiktionary.org/wiki/дастарқан#Kazakh"
+    }
+  ],
+  "related_english": [
+    "tablecloth",
+    "spread"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — дастарқан",
+      "url": "https://en.wiktionary.org/wiki/дастарқан#Kazakh",
+      "license": "CC BY-SA 4.0",
+      "revid": 89161868
+    },
+    {
+      "title": "Wikipedia — Kazakh language",
+      "url": "https://en.wikipedia.org/wiki/Kazakh language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388104430
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

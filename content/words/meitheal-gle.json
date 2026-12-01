@@ -1,0 +1,78 @@
+{
+  "id": "meitheal-gle",
+  "word": "meitheal",
+  "transliteration": "meitheal",
+  "ipa": "/ˈmʲehəlˠ/",
+  "part_of_speech": "noun",
+  "meaning": "a group of people working together on farm work such as making hay, especially a band of reapers",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Irish",
+    "native_name": "Gaeilge",
+    "iso639_3": "gle",
+    "family_path": [
+      "Indo-European",
+      "Celtic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "IE",
+      "name": "Ireland",
+      "lat": 53.1424,
+      "lon": -7.6921
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Middle Irish methel",
+      "language": "Middle Irish",
+      "era": "unknown",
+      "note": "From Middle Irish methel, from Proto-Celtic *metelā (“troop of reapers”), from the root of *meteti (“to reap, cut”), from Proto-Indo-European *met- (“to cut, reap”)."
+    }
+  ],
+  "culture": "Meitheal is an Irish noun belonging to the Irish language, a Celtic language within the Indo-European family native to the Irish people and indigenous to the island of Ireland. For most of recorded Irish history, Irish was the dominant language of the Irish people, who took it with them to other regions, such as Scotland and the Isle of Man, where Middle Irish gave rise to Scottish Gaelic and Manx. Today, Irish is the national and first official language of the Republic of Ireland.",
+  "facts": [
+    {
+      "text": "Meitheal is an Irish noun defined as a group of people employed in the same agricultural work, such as making hay or cutting turf, or specifically a band of reapers.",
+      "source_url": "https://en.wiktionary.org/wiki/meitheal#Irish"
+    },
+    {
+      "text": "The word meitheal derives from Middle Irish methel, originating from Proto-Celtic *metelā meaning 'troop of reapers', which comes from the Proto-Indo-European root *met- meaning 'to cut, reap'.",
+      "source_url": "https://en.wiktionary.org/wiki/meitheal#Irish"
+    }
+  ],
+  "related_english": [
+    "work party",
+    "gang",
+    "team",
+    "reapers"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — meitheal",
+      "url": "https://en.wiktionary.org/wiki/meitheal#Irish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93345445
+    },
+    {
+      "title": "Wikipedia — Irish language",
+      "url": "https://en.wikipedia.org/wiki/Irish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388408505
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

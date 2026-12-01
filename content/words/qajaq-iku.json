@@ -1,0 +1,101 @@
+{
+  "id": "qajaq-iku",
+  "word": "ᖃᔭᖅ",
+  "transliteration": "qajaq",
+  "ipa": "/qaˈjaq/",
+  "part_of_speech": "noun",
+  "meaning": "kayak; small boat covered over by a surface deck with a hole for seating one person, traditionally used by the Inuit for hunting",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Inuktitut",
+    "native_name": "ᐃᓄᒃᑎᑐᑦ",
+    "iso639_3": "iku",
+    "family_path": [
+      "Eskimo-Aleut",
+      "Inuit"
+    ],
+    "script": "Canadian Syllabics",
+    "speakers_approx": "about 38,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 63.7,
+      "lon": -68.8
+    }
+  ],
+  "continent": "North America",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*qayaʀ",
+      "language": "Proto-Eskimo",
+      "era": "unknown",
+      "note": "Derived from Proto-Eskimo *qayaʀ."
+    },
+    {
+      "stage": 2,
+      "form": "*qayaq",
+      "language": "Proto-Inuit",
+      "era": "unknown",
+      "note": "From Proto-Inuit *qayaq, from Proto-Eskimo *qayaʀ."
+    },
+    {
+      "form": "ᖃᔭᖅ",
+      "language": "Inuktitut",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "Inuktitut is one of the principal Inuit languages of Canada, also known as Eastern Canadian Inuktitut. It is spoken in all areas north of the North American arctic tree line, including parts of Newfoundland and Labrador, Quebec, northeastern Manitoba, the Northwest Territories, and Nunavut. It is written using Canadian Aboriginal syllabics and holds official or legal recognition in Nunavut, the Northwest Territories, Nunavik, and Nunatsiavut. The 2016 Canadian census reported that 37,570 individuals self-reported Inuktitut as their mother tongue. The word ᖃᔭᖅ refers to a traditional small boat used by the Inuit for hunting.",
+  "facts": [
+    {
+      "text": "Inuktitut is spoken in all areas north of the North American arctic tree line, including parts of Newfoundland and Labrador, Quebec, northeastern Manitoba, the Northwest Territories, and Nunavut.",
+      "source_url": "https://en.wikipedia.org/wiki/Inuktitut"
+    },
+    {
+      "text": "The 2016 Canadian census reports that 37,570 individuals self-reported Inuktitut as their mother tongue.",
+      "source_url": "https://en.wikipedia.org/wiki/Inuktitut"
+    },
+    {
+      "text": "Inuktitut is one of the aboriginal languages written with Canadian Aboriginal syllabics.",
+      "source_url": "https://en.wikipedia.org/wiki/Inuktitut"
+    }
+  ],
+  "related_english": [
+    "kayak"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ᖃᔭᖅ",
+      "url": "https://en.wiktionary.org/wiki/ᖃᔭᖅ#Inuktitut",
+      "license": "CC BY-SA 4.0",
+      "revid": 94609871
+    },
+    {
+      "title": "Wikipedia — Inuktitut",
+      "url": "https://en.wikipedia.org/wiki/Inuktitut",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388552657
+    },
+    {
+      "title": "Wikipedia — Qajaq",
+      "url": "https://en.wikipedia.org/wiki/Qajaq",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376557868
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

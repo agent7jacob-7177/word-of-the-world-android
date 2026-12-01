@@ -1,0 +1,113 @@
+{
+  "id": "sukoon-urd",
+  "word": "سکون",
+  "transliteration": "sukoon",
+  "ipa": "/sʊ.kuːn/",
+  "part_of_speech": "noun",
+  "meaning": "peace, tranquility",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Urdu",
+    "native_name": "اُرْدُو",
+    "iso639_3": "urd",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Perso-Arabic",
+    "speakers_approx": "about 78 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PK",
+      "name": "Pakistan",
+      "lat": 30.3753,
+      "lon": 69.3451
+    },
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 20.5937,
+      "lon": 78.9629
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "سُكُون",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "From Arabic سُكُون (sukūn)."
+    },
+    {
+      "stage": 2,
+      "form": "سُکُون",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "Borrowed from Classical Persian سُکُون (sukūn)."
+    },
+    {
+      "form": "سکون",
+      "language": "Urdu",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "In Urdu, سکون (sukoon) denotes a state of peace, tranquility, or calm. The word is part of a linguistic tradition where Urdu has historically drawn literary, political, and technical vocabulary from Persian and Arabic, distinguishing its formal register from Hindi, which draws from Sanskrit. While Urdu and Hindi share a common grammatical foundation and are mutually intelligible in colloquial speech, the use of Arabic-derived terms like sukoon in formal contexts reflects the language's historical development. Urdu originated in the Delhi region and became an official language under British rule in 1837, replacing Persian. Today, it serves as the national language of Pakistan and holds official status in several Indian states, spoken by hundreds of millions across South Asia.",
+  "facts": [
+    {
+      "text": "Urdu is an Indo-Aryan language spoken primarily in South Asia and is the national language and lingua franca of Pakistan.",
+      "source_url": "https://en.wikipedia.org/wiki/Urdu"
+    },
+    {
+      "text": "Formal Urdu draws literary, political, and technical vocabulary from Persian and Arabic, while formal Hindi draws these aspects from Sanskrit.",
+      "source_url": "https://en.wikipedia.org/wiki/Urdu"
+    },
+    {
+      "text": "According to 2026 estimates by Ethnologue, Urdu is the 10th-most widely spoken language in the world, with 246 million total speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Urdu"
+    },
+    {
+      "text": "The word سکون is borrowed from Classical Persian, which in turn borrowed it from Arabic.",
+      "source_url": "https://en.wiktionary.org/wiki/سکون#Urdu"
+    }
+  ],
+  "related_english": [
+    "peace",
+    "tranquility",
+    "calm"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — سکون",
+      "url": "https://en.wiktionary.org/wiki/سکون#Urdu",
+      "license": "CC BY-SA 4.0",
+      "revid": 95811519
+    },
+    {
+      "title": "Wikipedia — Urdu",
+      "url": "https://en.wikipedia.org/wiki/Urdu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388271514
+    },
+    {
+      "title": "Wikipedia — Sukoon",
+      "url": "https://en.wikipedia.org/wiki/Sukoon",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388074611
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "asado-spa",
+  "word": "asado",
+  "transliteration": "asado",
+  "ipa": "/aˈsado/",
+  "part_of_speech": "noun",
+  "meaning": "a roast or barbecue",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 636 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "AR",
+      "name": "Argentina",
+      "lat": -35.4,
+      "lon": -65.2
+    }
+  ],
+  "continent": "South America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "asar",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "From asar."
+    },
+    {
+      "stage": 2,
+      "form": "asado",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "The past participle of asar, used as a noun for the roast or barbecue."
+    }
+  ],
+  "culture": "Asado refers to both the cooking technique and the social event of attending a barbecue in several South American countries, particularly Argentina and Uruguay, as well as Brazil's Rio Grande do Sul, Chile, and Paraguay. The meal typically features beef, pork, chicken, chorizo, and morcilla cooked over an open fire or a grill known as a parrilla. A designated cook, called the asador or parrillero, prepares the food. The event is often accompanied by red wine and side dishes like salads.",
+  "facts": [
+    {
+      "text": "Asado is the technique and social event of having or attending a barbecue in various South American countries, especially Argentina and Uruguay, as well as Brazil, Chile, and Paraguay.",
+      "source_url": "https://en.wikipedia.org/wiki/Asado"
+    },
+    {
+      "text": "An asado usually consists of beef, pork, chicken, chorizo, and morcilla cooked using an open fire or a grill called a parrilla, prepared by a designated cook called the asador or parrillero.",
+      "source_url": "https://en.wikipedia.org/wiki/Asado"
+    },
+    {
+      "text": "The Spanish word asado derives from the verb asar, meaning to roast or grill.",
+      "source_url": "https://en.wiktionary.org/wiki/asado#Spanish"
+    }
+  ],
+  "related_english": [
+    "roast",
+    "barbecue",
+    "grill"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — asado",
+      "url": "https://en.wiktionary.org/wiki/asado#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93677862
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388906545
+    },
+    {
+      "title": "Wikipedia — Asado",
+      "url": "https://en.wikipedia.org/wiki/Asado",
+      "license": "CC BY-SA 4.0",
+      "revid": 1371716249
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

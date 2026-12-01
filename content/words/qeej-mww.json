@@ -1,0 +1,87 @@
+{
+  "id": "qeej-mww",
+  "word": "qeej",
+  "transliteration": "qeej",
+  "ipa": "/qẽ˥˧/",
+  "part_of_speech": "noun",
+  "meaning": "Hmong reed mouth organ, also known as a lusheng",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "White Hmong",
+    "native_name": "Hmôngz",
+    "iso639_3": "mww",
+    "family_path": [
+      "Hmong-Mien",
+      "Hmongic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 4.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "LA",
+      "name": "Laos",
+      "lat": 19.8,
+      "lon": 102.5
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "qeej",
+      "language": "White Hmong",
+      "era": "unknown",
+      "note": "Cognate with Lao ແຄນ (khǣn), Thai แคน (kɛɛn), Khmer គែន (kɛɛn), and Vietnamese khèn; all are bamboo mouth organs in Southeast Asia."
+    }
+  ],
+  "culture": "The qeej, also known as the lusheng, is a traditional Hmong musical instrument with a history spanning approximately 3000 years in China. It is a polyphonic mouth organ constructed with multiple bamboo pipes fitted with free reeds into a hardwood blowing tube. The instrument holds special cultural significance in Miao regions, where it plays a central role in marriage and religious ceremonies. During the lusheng festival, performers often dance or swing the instrument from side to side while playing. Since 2006, the production technique for the lusheng has been recorded in China's State-Level Non-Material Cultural Heritage List, recognizing its importance to the cultural identity of the Hmong and related ethnic groups in southwestern China, Laos, and Vietnam.",
+  "facts": [
+    {
+      "text": "The qeej is a Hmong reed mouth organ, also known as a lusheng, which is a polyphonic instrument with multiple bamboo pipes fitted with free reeds.",
+      "source_url": "https://en.wikipedia.org/wiki/Lusheng"
+    },
+    {
+      "text": "The lusheng has a long history of 3000 years in China, traced back to the Tang Dynasty, and is used primarily in rural regions of southwestern China and nearby countries like Laos and Vietnam.",
+      "source_url": "https://en.wikipedia.org/wiki/Lusheng"
+    },
+    {
+      "text": "The lusheng has special cultural significance in Miao regions due to its role in marriage and religious ceremonies, and its production technique was recorded in China's State-Level Non-Material Cultural Heritage List in 2006.",
+      "source_url": "https://en.wikipedia.org/wiki/Lusheng"
+    }
+  ],
+  "related_english": [
+    "lusheng",
+    "reed mouth organ",
+    "bamboo mouth organ"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — qeej",
+      "url": "https://en.wiktionary.org/wiki/qeej#White Hmong",
+      "license": "CC BY-SA 4.0",
+      "revid": 87781769
+    },
+    {
+      "title": "Wikipedia — Hmong language",
+      "url": "https://en.wikipedia.org/wiki/Hmong language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1371846669
+    },
+    {
+      "title": "Wikipedia — Lusheng",
+      "url": "https://en.wikipedia.org/wiki/Lusheng",
+      "license": "CC BY-SA 4.0",
+      "revid": 1367764915
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

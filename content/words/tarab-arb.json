@@ -1,0 +1,88 @@
+{
+  "id": "tarab-arb",
+  "word": "طرب",
+  "transliteration": "tarab",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A state of aesthetic pleasure, enchantment, or musical ecstasy resulting from poetry or music, characterized by a heightened state of consciousness and intense emotion.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Arabic",
+    "native_name": "العربية",
+    "iso639_3": "arb",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Central Semitic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "380 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "EG",
+      "name": "Egypt",
+      "lat": 26.82,
+      "lon": 30.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ط ر ب",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Derived from the root ط ر ب (ṭ r b). Cognate with Mehri طرب meaning 'oud'."
+    }
+  ],
+  "culture": "Tarab is a central concept in Arab culture, referring to a heightened state of consciousness and intense emotional pleasure evoked by musical or poetic performance. It describes a subjective experience where the audience feels a deep, aesthetic appreciation and total involvement with the performance, similar to the Western notion of ecstasy. The term denotes both the emotional state of being enchanted and the specific style of music designed to evoke this response. Scholars describe it as a psychological state that defines the artistic performance and its reception by receptive audiences, highlighting a unique cultural emphasis on the emotional impact of art.",
+  "facts": [
+    {
+      "text": "Tarab is a concept of Arab culture that refers to a heightened state of consciousness, an intensely pleasant experience, or an intense state of emotion accompanied by awareness of a musical or poetic performance.",
+      "source_url": "https://en.wikipedia.org/wiki/Tarab"
+    },
+    {
+      "text": "The word طرب (tarab) is derived from the root ط ر ب (ṭ r b) and is cognate with the Mehri word طرب, which means 'oud'.",
+      "source_url": "https://en.wiktionary.org/wiki/طرب#Arabic"
+    },
+    {
+      "text": "Arabic is a Central Semitic language of the Afroasiatic language family, spoken by as many as 380 million speakers in the Arab world.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    }
+  ],
+  "related_english": [
+    "ecstasy",
+    "enchantment",
+    "musical rapture"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — طرب",
+      "url": "https://en.wiktionary.org/wiki/طرب#Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 93327818
+    },
+    {
+      "title": "Wikipedia — Arabic",
+      "url": "https://en.wikipedia.org/wiki/Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388049590
+    },
+    {
+      "title": "Wikipedia — Tarab",
+      "url": "https://en.wikipedia.org/wiki/Tarab",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381031844
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

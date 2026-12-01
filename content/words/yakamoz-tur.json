@@ -1,0 +1,91 @@
+{
+  "id": "yakamoz-tur",
+  "word": "yakamoz",
+  "transliteration": "yakamoz",
+  "ipa": "/ja.kaˈmoz/",
+  "part_of_speech": "noun",
+  "meaning": "Phosphorescence in the sea due to bioluminescent dinoflagellates; the reflection of moonlight or other lights on water",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Turkish",
+    "native_name": "Türkçe",
+    "iso639_3": "tur",
+    "family_path": [
+      "Turkic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 90 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TR",
+      "name": "Turkey",
+      "lat": 39.0,
+      "lon": 35.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "diakamós",
+      "language": "Greek",
+      "era": "unknown",
+      "note": "From Ottoman Turkish yakamoz, from Greek diakamós."
+    },
+    {
+      "stage": 2,
+      "form": "yakamoz",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "form": "yakamoz",
+      "language": "Turkish",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "Yakamoz is a Turkish word. Turkish is the most widely spoken Turkic language, with around 90 million speakers, and serves as the national language of Turkey and an official language of Cyprus. The language uses a Latin script, which replaced the Perso-Arabic script in 1928 as part of Atatürk's reforms. Turkish grammar features extensive agglutination and vowel harmony, where native words typically contain only front or only back vowels. Most native words are accented on the last syllable. The vocabulary includes significant contributions from Arabic, French, and Persian loanwords, as well as smaller contributions from Italian, Greek, and English.",
+  "facts": [
+    {
+      "text": "Yakamoz is defined as phosphorescence in the sea due to bioluminescent dinoflagellates or the reflection of moonlight or other lights on water.",
+      "source_url": "https://en.wiktionary.org/wiki/yakamoz#Turkish"
+    },
+    {
+      "text": "The word is derived from Ottoman Turkish yakamoz, which comes from the Greek word diakamós.",
+      "source_url": "https://en.wiktionary.org/wiki/yakamoz#Turkish"
+    }
+  ],
+  "related_english": [
+    "sea phosphorescence",
+    "moonlight reflection"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — yakamoz",
+      "url": "https://en.wiktionary.org/wiki/yakamoz#Turkish",
+      "license": "CC BY-SA 4.0",
+      "revid": 92221320
+    },
+    {
+      "title": "Wikipedia — Turkish language",
+      "url": "https://en.wikipedia.org/wiki/Turkish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388113903
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}
