@@ -99,7 +99,7 @@ class WotwNavHostTest {
         }
         composeTestRule.onNodeWithText("Explore").performClick()
         composeTestRule.waitUntil(5_000) {
-            composeTestRule.onAllNodesWithText("Continent").fetchSemanticsNodes().isNotEmpty()
+            composeTestRule.onAllNodesWithText("Search words, meanings, languages").fetchSemanticsNodes().isNotEmpty()
         }
     }
 

@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="explore_title">Explore</string>
+    <plurals name="explore_subtitle_words">
+        <item quantity="one">%d word</item>
+        <item quantity="other">%d words</item>
+    </plurals>
+    <plurals name="explore_subtitle_countries">
+        <item quantity="one">from %d country</item>
+        <item quantity="other">from %d countries</item>
+    </plurals>
     <string name="explore_search">Search</string>
     <string name="explore_search_hint">Search words, meanings, languages</string>
     <string name="explore_clear">Clear search</string>
     <string name="explore_continent">Continent</string>
     <string name="explore_category">Category</string>
     <string name="explore_empty">No words found</string>
+    <string name="explore_map_your_words">Your words on the map</string>
+    <string name="explore_learned_badge">learned</string>
+    <string name="explore_map_pin">Word on the map</string>
 </resources>
