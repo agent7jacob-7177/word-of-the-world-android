@@ -18,4 +18,21 @@
     <string name="settings_license_code">Code License</string>
     <string name="settings_license_code_desc">Code: MIT</string>
     <string name="settings_report_problem">Report a problem</string>
+    <!-- Explorer profile -->
+    <string name="settings_explorer_profile">Explorer</string>
+    <string name="settings_level_fmt">Level %d</string>
+    <string name="settings_stamps_fmt">%d stamps</string>
+    <string name="settings_streak_day">🔥 D-day streak</string>
+    <string name="settings_daily_word">Daily word</string>
+    <string name="settings_preview_today_word">Today\'s word: %s</string>
+    <string name="settings_preview_meaning">%s</string>
+    <string name="settings_theme">Theme</string>
+    <!-- Theme swatches -->
+    <string name="settings_swatch_system">System</string>
+    <string name="settings_swatch_light">Light</string>
+    <string name="settings_swatch_dark">Dark</string>
+    <!-- Accessibility -->
+    <string name="a11y_explorer_profile">Explorer profile: %1$s, %2$d stamps, %3$d-day streak</string>
+    <string name="a11y_theme_swatch">%s theme</string>
+    <string name="a11y_notification_preview">Notification preview</string>
 </resources>
