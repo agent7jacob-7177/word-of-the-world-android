@@ -4,13 +4,18 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
 import com.code7.wordoftheworld.R
 
-private val SpeakerCount = Regex("""([\d][\d.,]*)\s*(billion|million|thousand)""", RegexOption.IGNORE_CASE)
+private val SpeakerCount =
+    Regex("""([\d][\d.,]*(?:\s*[–-]\s*\d[\d.,]*)?)\s*(billion|million|thousand)""", RegexOption.IGNORE_CASE)
+
+/** A count without a unit, e.g. "about 150,000" or "350,000–450,000". */
+private val PlainCount =
+    Regex("""(?:(?:about|over|at least|almost|up to|under) )?\d[\d.,]*(?:–\d[\d.,]*)?""", RegexOption.IGNORE_CASE)
 private val ScriptSeparator = Regex("""\s*(?:[,;/+&]|\band\b)\s*""")
 
-/** "about 125 million" -> "125 M"; text without a recognisable count is returned unchanged. */
+/** "about 125 million" -> "125 M"; a plain count is kept; null when there is no usable number to show. */
 @Composable
-fun shortSpeakers(speakersApprox: String): String {
-    val match = SpeakerCount.find(speakersApprox) ?: return speakersApprox
+fun shortSpeakers(speakersApprox: String): String? {
+    val match = SpeakerCount.find(speakersApprox) ?: return plainCount(speakersApprox)
     val (number, unit) = match.destructured
     val template =
         when (unit.lowercase()) {
@@ -20,6 +25,11 @@ fun shortSpeakers(speakersApprox: String): String {
         }
     return stringResource(template, number)
 }
+
+private fun plainCount(speakersApprox: String): String? =
+    speakersApprox.trim().takeIf { text ->
+        PlainCount.matches(text) && text.any { it in '1'..'9' }
+    }
 
 /** Number of writing systems named in a script description such as "Hiragana, Kanji". */
 internal fun scriptCount(script: String): Int =

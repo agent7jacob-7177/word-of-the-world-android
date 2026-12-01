@@ -15,6 +15,9 @@ from typing import Dict, List, Set, Tuple
 import jsonschema
 import referencing
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import content_rules  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 SCHEMA_DIR = ROOT / "content" / "schema"
 
@@ -125,6 +128,8 @@ def validate_word(path: pathlib.Path, data: dict, require_approved: bool, seen_i
         if stages[i] <= stages[i - 1]:
             failures.append(f"etymology stage {i} not strictly ascending: {stages[i-1]} -> {stages[i]}")
 
+    failures.extend(content_rules.problems(data))
+
     # No duplicate ids
     word_id = data.get("id")
     if word_id is None:
@@ -165,6 +170,9 @@ def validate_pack(path: pathlib.Path, data: dict, require_approved: bool, seen_i
         if wid not in schedule_ids:
             failures.append(f"word id '{wid}' not in schedule[]")
 
+    for w in data.get("words", []):
+        failures.extend(f"word '{w.get('id')}': {p}" for p in content_rules.problems(w))
+
     # No duplicate ids across all inputs
     for wid in word_ids:
         if wid in seen_ids:
@@ -193,6 +201,7 @@ def main() -> int:
     failures_count = 0
     total_files = len(word_files) + len(pack_files)
     all_failures: List[Tuple[str, List[str]]] = []
+    all_warnings: List[Tuple[str, str]] = []  # printed, but do not fail the run
 
     # Path-level errors
     for err in path_errors:
@@ -214,6 +223,7 @@ def main() -> int:
         if reasons:
             all_failures.append((str(wf), reasons))
             failures_count += 1
+        all_warnings.extend((str(wf), w) for w in content_rules.warnings(data))
 
     # Validate pack files
     for pf in pack_files:
@@ -228,11 +238,15 @@ def main() -> int:
         if reasons:
             all_failures.append((str(pf), reasons))
             failures_count += 1
+        for word in data.get("words", []):
+            all_warnings.extend((str(pf), f"word '{word.get('id')}': {w}") for w in content_rules.warnings(word))
 
     # Print results
     for path, reasons in all_failures:
         for reason in reasons:
             print(f"FAIL {path}: {reason}")
+    for path, warning in all_warnings:
+        print(f"WARN {path}: {warning}")
 
     print(f"checked {total_files} files, {failures_count} failed")
 

@@ -80,7 +80,7 @@
         },
         "speakers_approx": {
           "type": "string",
-          "minLength": 1
+          "pattern": "^(?:unknown|(?:(?:about|over|at least|almost|up to|under) )?(?:\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?)(?:–(?:\\d{1,3}(?:,\\d{3})+|\\d+(?:\\.\\d+)?))?(?: (?:thousand|million|billion))?)$"
         }
       },
       "required": ["name", "native_name", "iso639_3", "family_path", "script", "speakers_approx"]

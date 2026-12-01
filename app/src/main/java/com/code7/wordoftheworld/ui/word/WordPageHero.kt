@@ -113,7 +113,8 @@ private fun StatChips(
     modifier: Modifier = Modifier,
 ) {
     val learned = if (isLearned) stringResource(R.string.chip_learned) else null
-    val speakers = stringResource(R.string.chip_speakers, shortSpeakers(word.language.speakersApprox))
+    val speakers =
+        shortSpeakers(word.language.speakersApprox)?.let { stringResource(R.string.chip_speakers, it) }
     val chips = listOfNotNull(learned, word.language.familyPath.firstOrNull(), speakers)
     FlowRow(
         modifier,
