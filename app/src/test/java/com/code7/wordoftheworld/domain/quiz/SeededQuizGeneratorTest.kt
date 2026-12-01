@@ -513,6 +513,30 @@ class SeededQuizGeneratorTest {
         assertTrue("Must include word's family", lf.options.contains(word.language.familyPath.first()))
     }
 
+    @Test
+    fun `family distractors are never on the word's own family path`() {
+        for (word in pack.words) {
+            for (day in 0L..30L) {
+                val round = generator.generate(word, pack, testDate.plusDays(day), QuizMode.DAILY).rounds[3]
+                if (round is QuizRound.LanguageFamily) {
+                    val wrong = round.options.filterIndexed { i, _ -> i != round.correctIndex }
+                    assertTrue(wrong.none { it in word.language.familyPath })
+                }
+            }
+        }
+    }
+
+    @Test
+    fun `single-word pack makes a true statement instead of inventing a false one`() {
+        val single = pack.copy(words = listOf(pack.words[0]))
+        for (day in 0L..30L) {
+            val round =
+                generator.generate(single.words[0], single, testDate.plusDays(day), QuizMode.DAILY).rounds[2]
+                    as QuizRound.FactOrFiction
+            assertTrue(round.isTrue)
+        }
+    }
+
     // ── Test: Single-word pack does not crash ────────────────────────────────
 
     @Test

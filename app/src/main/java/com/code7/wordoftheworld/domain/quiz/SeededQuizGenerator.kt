@@ -11,9 +11,8 @@ import kotlin.random.Random
  */
 class SeededQuizGenerator : QuizGenerator {
     private companion object {
-        private const val FALSE_STATEMENT_TYPES = 3
         private const val MAX_OPTIONS = 4
-        private const val SEED_MULTIPLIER = 31
+        private const val SEED_MULTIPLIER = 31L
     }
 
     override fun generate(
@@ -23,7 +22,7 @@ class SeededQuizGenerator : QuizGenerator {
         mode: QuizMode,
     ): Quiz {
         val others = pack.words.filter { it.id != word.id }
-        val seed = (word.id.hashCode() * SEED_MULTIPLIER + date.toEpochDay()).toLong()
+        val seed = word.id.hashCode() * SEED_MULTIPLIER + date.toEpochDay()
         val rng = Random(seed)
 
         return Quiz(
@@ -124,102 +123,56 @@ class SeededQuizGenerator : QuizGenerator {
         others: List<Word>,
         rng: Random,
     ): QuizRound.FactOrFiction {
-        val isTrue = rng.nextBoolean()
-        val statement =
-            if (isTrue) {
-                if (word.facts.isNotEmpty()) {
-                    val fact = word.facts[rng.nextInt(word.facts.size)]
-                    Statement.FromFact(fact.text, fact.sourceUrl)
-                } else {
-                    Statement.SpokenIn(word.language.name)
-                }
-            } else {
-                generateFalseStatement(word, others, rng)
-            }
-        return QuizRound.FactOrFiction(statement, isTrue)
-    }
-
-    private fun generateFalseStatement(
-        word: Word,
-        others: List<Word>,
-        rng: Random,
-    ): Statement {
-        val type = rng.nextInt(FALSE_STATEMENT_TYPES)
-        return when (type) {
-            0 -> {
-                val otherLangs =
-                    others
-                        .map { it.language.name }
-                        .distinct()
-                        .filter { it != word.language.name }
-                val chosen =
-                    if (otherLangs.isNotEmpty()) {
-                        otherLangs[
-                            rng.nextInt(
-                                otherLangs.size,
-                            ),
-                        ]
-                    } else {
-                        "Unknown Language"
-                    }
-                Statement.SpokenIn(chosen)
-            }
-
-            1 -> {
-                generateFalseBelongsToFamily(word, others, rng)
-            }
-
-            else -> {
-                generateFalseUsedIn(word, others, rng)
-            }
+        val wantFalse = !rng.nextBoolean()
+        val falseStatement = if (wantFalse) falseStatement(word, others, rng) else null
+        return if (falseStatement != null) {
+            QuizRound.FactOrFiction(falseStatement, false)
+        } else {
+            QuizRound.FactOrFiction(trueStatement(word, rng), true)
         }
     }
 
-    private fun generateFalseBelongsToFamily(
+    private fun trueStatement(
+        word: Word,
+        rng: Random,
+    ): Statement =
+        if (word.facts.isNotEmpty()) {
+            val fact = word.facts[rng.nextInt(word.facts.size)]
+            Statement.FromFact(fact.text, fact.sourceUrl)
+        } else {
+            Statement.SpokenIn(word.language.name)
+        }
+
+    /** A statement that is false for [word], or null when the pack offers no safe candidate. */
+    private fun falseStatement(
         word: Word,
         others: List<Word>,
         rng: Random,
-    ): Statement {
-        val otherFamilies =
+    ): Statement? {
+        val ownCountries = word.regions.map { it.countryIso2 }.toSet()
+        val languages =
+            others
+                .map { it.language.name }
+                .distinct()
+                .filter { it != word.language.name }
+                .map { Statement.SpokenIn(it) }
+        val families =
             others
                 .flatMap { it.language.familyPath }
                 .distinct()
                 .filter { it !in word.language.familyPath }
-        val chosen =
-            if (otherFamilies.isNotEmpty()) {
-                otherFamilies[
-                    rng.nextInt(
-                        otherFamilies.size,
-                    ),
-                ]
-            } else {
-                "Unknown Family"
-            }
-        return Statement.BelongsToFamily(chosen)
-    }
-
-    private fun generateFalseUsedIn(
-        word: Word,
-        others: List<Word>,
-        rng: Random,
-    ): Statement {
-        val otherCountries =
+                .map { Statement.BelongsToFamily(it) }
+        val countries =
             others
                 .filter { it.continent != word.continent }
                 .flatMap { it.regions }
-                .distinctBy { it.name }
-                .filter { it.name !in word.regions.map { r -> r.name } }
-        val chosen =
-            if (otherCountries.isNotEmpty()) {
-                otherCountries[
-                    rng.nextInt(
-                        otherCountries.size,
-                    ),
-                ].name
-            } else {
-                "Unknown Country"
-            }
-        return Statement.UsedIn(chosen)
+                .filter { it.countryIso2 !in ownCountries }
+                .distinctBy { it.countryIso2 }
+                .map { Statement.UsedIn(it.name) }
+        val kinds = listOf(languages, families, countries).filter { it.isNotEmpty() }
+        if (kinds.isEmpty()) return null
+        val kind = kinds[rng.nextInt(kinds.size)]
+        return kind[rng.nextInt(kind.size)]
     }
 
     // ── Fourth Round ───────────────────────────────────────────────────────
@@ -262,9 +215,9 @@ class SeededQuizGenerator : QuizGenerator {
 
         val otherFamilies =
             others
-                .flatMap { it.language.familyPath }
+                .mapNotNull { it.language.familyPath.firstOrNull() }
                 .distinct()
-                .filter { it != correctFamily }
+                .filter { it !in word.language.familyPath }
 
         val options =
             buildList {
