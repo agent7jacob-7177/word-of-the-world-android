@@ -10,7 +10,8 @@ Also read `docs/APP_ARCHITECTURE.md`.
   towards the **streak**. A second daily attempt on the same day earns 0 XP.
 - **Replay** = any past word, started from Detail ("Practice quiz"). XP only: **no stamp, no streak**.
 - 4 rounds, always in this order: `Meaning`, `WhereInWorld`, `FactOrFiction`, then `BuildTheWord` (or
-  `LanguageFamily` when the word has fewer than 2 etymology stages).
+  `LanguageFamily` when the word has fewer than 2 etymology stages or its stage order is not trusted; see
+  "Etymology order" in `docs/CONTENT_FORMAT.md`).
 - XP: `XpRules` (10 per correct, +10 for a perfect quiz, a level every 100 XP).
 - Streak = consecutive local days with a finished daily quiz, ending today or yesterday; computed from `LocalDate`s,
   never from timestamps (DST/timezone-safe).
@@ -45,7 +46,8 @@ Also read `docs/APP_ARCHITECTURE.md`.
 - `FactOrFiction`: 50/50 by seed. True → a random `Statement.FromFact` (or `SpokenIn(word.language.name)` if no facts).
   False → `SpokenIn(other language)`, `BelongsToFamily(other family_path[0])` or `UsedIn(country of another continent)`,
   never accidentally true (check against the word's own data).
-- `BuildTheWord`: etymology stages oldest first; `shuffled` must not be the identity. Fewer than 2 stages →
+- `BuildTheWord`: etymology stages oldest first; `shuffled` must not be the identity. Fewer than 2 stages, or an order the pipeline
+  has not verified while an era is unknown →
   `LanguageFamily` with the word's `familyPath[0]` + 3 other families.
 - Small packs: fewer than 4 options is allowed (min 2); never crash, never duplicate options.
 
