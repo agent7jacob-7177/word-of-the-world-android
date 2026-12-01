@@ -19,6 +19,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -158,6 +159,9 @@ fun WotwNavHost(
         bottomBar = {
             val backStackEntry by navController.currentBackStackEntryAsState()
             val inQuiz = backStackEntry?.destination?.hasRoute<QuizRoute>() == true
+            // Follow navigation that did not come from a tab tap (quiz -> passport, system back).
+            val routeIndex = navBarItems.indexOfFirst { backStackEntry?.destination?.hasRoute(it.route::class) == true }
+            LaunchedEffect(routeIndex) { if (routeIndex >= 0) selectedItem = routeIndex }
             AnimatedVisibility(
                 visible = !inQuiz,
                 enter = slideInVertically { it },

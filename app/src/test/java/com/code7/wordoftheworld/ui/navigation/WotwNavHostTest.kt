@@ -1,12 +1,15 @@
 package com.code7.wordoftheworld.ui.navigation
 
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.navigation.NavHostController
+import androidx.navigation.compose.rememberNavController
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import com.code7.wordoftheworld.ui.today.TodayViewModel
@@ -88,6 +91,20 @@ class WotwNavHostTest {
         composeTestRule.onNodeWithContentDescription("Play today's quiz").performClick()
         composeTestRule.waitForIdle()
         composeTestRule.onNodeWithTag("settings_nav").assertDoesNotExist()
+    }
+
+    @Test
+    fun bottomBarFollowsNavigationThatSkipsTheTabs() {
+        lateinit var navController: NavHostController
+        composeTestRule.setContent {
+            WordOfTheWorldTheme {
+                navController = rememberNavController()
+                WotwNavHost(navController = navController, todayUiState = testUiState)
+            }
+        }
+        composeTestRule.runOnUiThread { navController.navigate(PassportRoute) }
+        composeTestRule.waitForIdle()
+        composeTestRule.onNodeWithText("Passport").assertIsSelected()
     }
 
     @Test

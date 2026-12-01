@@ -62,6 +62,7 @@ import androidx.compose.ui.unit.sp
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.WotwApp
 import com.code7.wordoftheworld.data.pack.Continent
+import com.code7.wordoftheworld.ui.components.fitScale
 import com.code7.wordoftheworld.ui.components.flagEmoji
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
 import com.code7.wordoftheworld.ui.map.WorldMap
@@ -515,9 +516,10 @@ private fun WordCard(
             text = entry.wordText,
             style = MaterialTheme.typography.headlineSmall,
             fontWeight = FontWeight.Black,
-            fontSize = 22.sp,
+            fontSize = 22.sp * fitScale(entry.wordText, CardWord.FIT_CHARS),
             color = Color.White,
             maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
         )
         // Language text inline
         Text(
@@ -564,4 +566,8 @@ fun exploreViewModel(): ExploreViewModel {
     return androidx.lifecycle.viewmodel.compose.viewModel(
         factory = ExploreViewModelFactory(app.container),
     )
+}
+
+private object CardWord {
+    const val FIT_CHARS = 11
 }

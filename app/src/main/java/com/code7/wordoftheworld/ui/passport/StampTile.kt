@@ -32,9 +32,11 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.data.pack.Continent
+import com.code7.wordoftheworld.ui.components.fitScale
 import com.code7.wordoftheworld.ui.components.flagEmoji
 import com.code7.wordoftheworld.ui.quiz.QuizMotion
 import com.code7.wordoftheworld.ui.quiz.rememberReduceMotion
@@ -123,6 +125,16 @@ private fun TileText(
     Text(
         text,
         style = if (large) MaterialTheme.typography.titleSmall else MaterialTheme.typography.labelSmall,
+        fontSize =
+            if (large) {
+                MaterialTheme.typography.titleSmall.fontSize *
+                    fitScale(
+                        text,
+                        StampTitle.FIT_CHARS,
+                    )
+            } else {
+                TextUnit.Unspecified
+            },
         fontWeight = weight,
         color = Color.White,
         textAlign = TextAlign.Center,
@@ -170,4 +182,8 @@ private fun formatDate(date: LocalDate): String {
     val locale = LocalConfiguration.current.locales[0]
     val pattern = stringResource(R.string.passport_date_pattern)
     return remember(date, locale, pattern) { DateTimeFormatter.ofPattern(pattern, locale).format(date) }
+}
+
+private object StampTitle {
+    const val FIT_CHARS = 11
 }

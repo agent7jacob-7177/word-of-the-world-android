@@ -153,7 +153,7 @@ class DetailScreenTest {
             }
         }
         composeTestRule
-            .onNodeWithContentDescription("Play the practice quiz again")
+            .onNodeWithContentDescription("Play the practice quiz")
             .performScrollTo()
             .performClick()
         assertEquals(listOf("komorebi-jpn" to QuizMode.REPLAY), played)
