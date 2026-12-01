@@ -9,10 +9,9 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.unit.dp
-import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.ViewModelStore
-import com.code7.wordoftheworld.data.settings.SettingsRepository
+import com.code7.wordoftheworld.AppContainer
 import com.code7.wordoftheworld.domain.quiz.Progress
 import com.code7.wordoftheworld.speech.Pronouncer
 import com.code7.wordoftheworld.ui.map.WorldMap
@@ -29,9 +28,9 @@ import org.junit.Test
 import org.junit.rules.TemporaryFolder
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
-import java.io.File
 import java.time.LocalDate
 
 private const val PHONE = "w411dp-h891dp-xxhdpi"
@@ -78,12 +77,11 @@ class ScreensScreenshotTest {
 
     @Test
     fun settings() {
-        val file = File(tmp.root, "settings.preferences_pb")
-        val repository = SettingsRepository(PreferenceDataStoreFactory.create(produceFile = { file }))
+        val appContainer = AppContainer(RuntimeEnvironment.getApplication())
         val viewModel =
             ViewModelProvider.create(
                 viewModelStore,
-                settingsViewModelFactory(repository),
+                settingsViewModelFactory(appContainer),
             )[SettingsViewModel::class]
         composeRule.setScreenshotContent {
             SettingsScreen(viewModel = viewModel)
