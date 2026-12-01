@@ -10,6 +10,7 @@ Usage:
     python3 tools/content/draft.py --wordlist FILE --raw DIR --out DIR
     python3 tools/content/draft.py --wordlist FILE --raw DIR --out DIR --ids A B C
     python3 tools/content/draft.py --wordlist FILE --raw DIR --out DIR --force
+    python3 tools/content/draft.py --wordlist FILE --raw DIR --out DIR --renormalize
 """
 from __future__ import annotations
 
@@ -23,6 +24,9 @@ import urllib.parse
 import urllib.request
 
 import jsonschema
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import content_rules  # noqa: E402
 
 # ---------------------------------------------------------------------------
 # Constants
@@ -55,6 +59,9 @@ RULES:
 - culture: only claims the sources make (about the word, the concept, or the language and where it is spoken). No generalisations such as "deeply rooted", "often used in poetry" unless a source says so.
 - example: only a short usage example shown in the Wiktionary entry that is NOT a dated quotation from a book, song or article (those are copyrighted); otherwise null.
 - etymology: one stage per step the Wiktionary etymology actually describes; era is "unknown" unless the source names a period.
+- etymology order: oldest stage first, the modern word last. Wiktionary writes it the other way round ("from Old Danish X, from Old Norse Y" means Y is older).
+- etymology form: the word only, without its language name; note: never the same text on two stages. Give the Latin transliteration in brackets after a form in a historic script.
+- speakers_approx: a number such as "about 5.5 million" or "350,000", for all speakers of the language; "unknown" if the sources give only a percentage, a share or one country.
 
 Output ONLY a valid JSON object matching the schema. No markdown fences, no explanation."""
 
@@ -188,11 +195,6 @@ def force_fields(word_data: dict, raw: dict, row: dict, model: str = "unknown") 
             reg["name"] = _country_name(iso2) or iso2
     word_data["regions"] = [r for r in regions if isinstance(r, dict) and _centroid(r["country_iso2"])]
 
-    # speakers_approx is optional in practice: say so plainly instead of guessing.
-    lang = word_data["language"]
-    if not isinstance(lang.get("speakers_approx"), str) or not lang["speakers_approx"].strip():
-        lang["speakers_approx"] = "unknown"
-
     # Review
     word_data["review"] = {
         "status": "draft",
@@ -208,7 +210,31 @@ def force_fields(word_data: dict, raw: dict, row: dict, model: str = "unknown") 
         if ipa_list and isinstance(ipa_list, list) and len(ipa_list) > 0:
             word_data["ipa"] = ipa_list[0]
 
-    return word_data
+    # Order, scripts, notes, eras and speaker count follow docs/CONTENT_FORMAT.md, whatever the model wrote.
+    return content_rules.normalize_word(word_data, raw)
+
+
+def renormalize(rows: list[dict], raw_dir: str, out_dir: str) -> None:
+    """Apply the content rules to words already drafted, without calling the model.
+
+    A changed word goes back to "draft" so that it is checked and approved again.
+    """
+    for row in rows:
+        raw_path = os.path.join(raw_dir, f"{row['id']}.json")
+        out_path = os.path.join(out_dir, f"{row['id']}.json")
+        if not (os.path.isfile(raw_path) and os.path.isfile(out_path)):
+            continue
+        with open(raw_path, encoding="utf-8") as f:
+            raw = json.load(f)
+        with open(out_path, encoding="utf-8") as f:
+            before = f.read()
+        data = content_rules.normalize_word(json.loads(before), raw)
+        if data == json.loads(before):
+            continue
+        data["review"]["status"] = "draft"
+        with open(out_path, "w", encoding="utf-8") as f:
+            json.dump(data, f, indent=2, ensure_ascii=False)
+        print(f"RENORMALIZED {row['id']}")
 
 
 def validate_word(data: dict, schema: dict) -> list[str]:
@@ -226,7 +252,7 @@ def validate_word(data: dict, schema: dict) -> list[str]:
         if fu and fu not in sources_urls:
             errors.append(f"fact[{i}].source_url {fu!r} not in sources URLs")
 
-    return errors
+    return errors + content_rules.problems(data)
 
 
 def build_prompt(row: dict, raw: dict, example: dict) -> str:
@@ -265,6 +291,8 @@ def main(argv: list[str]) -> int:
     parser.add_argument("--out", required=True, help="Output directory for word JSON files")
     parser.add_argument("--ids", nargs="+", help="Only process these IDs")
     parser.add_argument("--force", action="store_true", help="Overwrite existing output files")
+    parser.add_argument("--renormalize", action="store_true",
+                        help="Only apply the content rules to existing word files; no model calls")
     parser.add_argument("--endpoint", default="http://localhost:8336/v1", help="LLM API endpoint base URL")
     parser.add_argument("--model", default="qwen3.6-35b-a3b", help="Model name for the request")
     parser.add_argument("--attempts", type=int, default=2, help="Model attempts per word (retries see the errors)")
@@ -281,6 +309,10 @@ def main(argv: list[str]) -> int:
         rows = [r for r in rows if r["id"] in id_set]
 
     os.makedirs(args.out, exist_ok=True)
+
+    if args.renormalize:
+        renormalize(rows, args.raw, args.out)
+        return 0
 
     model_name = args.model
     endpoint_url = f"{args.endpoint}/chat/completions"

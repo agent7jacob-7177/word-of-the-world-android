@@ -30,6 +30,9 @@ from typing import Any
 import jsonschema
 import referencing
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import content_rules  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 SCHEMA_DIR = ROOT / "content" / "schema"
 
@@ -122,8 +125,8 @@ def _split_claims(data: dict) -> list[tuple[int, str, str]]:
     for i, branch in enumerate(lang.get("family_path", [])):
         claims.append((len(claims) + 1, f"language.family_path[{i}]", branch))
 
-    # 7. speakers_approx
-    if lang.get("speakers_approx"):
+    # 7. speakers_approx ("unknown" claims nothing)
+    if lang.get("speakers_approx") not in (None, "", content_rules.SPEAKERS_UNKNOWN):
         claims.append((len(claims) + 1, "language.speakers_approx", lang["speakers_approx"]))
 
     # 8. regions names
@@ -324,7 +327,9 @@ def _process_word(
     # Update word file
     data["review"]["checked_by"] = f"factcheck:{model}"
     if flags:
-        data["review"]["flags"] = flags
+        # The order flag is set by draft.py from the source text; it is not a finding to overwrite.
+        kept = [f for f in data["review"].get("flags", []) if f == content_rules.ORDER_VERIFIED]
+        data["review"]["flags"] = kept + flags
     if unsupported_count == 0:
         data["review"]["status"] = "checked"
     # else leave as "draft"

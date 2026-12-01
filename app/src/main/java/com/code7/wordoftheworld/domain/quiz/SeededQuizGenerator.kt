@@ -182,7 +182,7 @@ class SeededQuizGenerator : QuizGenerator {
         others: List<Word>,
         rng: Random,
     ): QuizRound =
-        if (word.etymology.size >= 2) {
+        if (hasTrustedOrder(word)) {
             generateBuildTheWordRound(word, rng)
         } else {
             generateLanguageFamilyRound(word, others, rng)
@@ -236,3 +236,20 @@ class SeededQuizGenerator : QuizGenerator {
         return QuizRound.LanguageFamily(shuffled, correctIndex)
     }
 }
+
+private object StageOrder {
+    /** `review.flags` entry the content pipeline sets when the stages are known to be oldest first. */
+    const val VERIFIED_FLAG = "etymology-order-verified"
+    const val UNKNOWN_ERA = "unknown"
+}
+
+/**
+ * The stage order is only an answer to "oldest first" when the pipeline verified it or every stage
+ * names its era (docs/CONTENT_FORMAT.md, "Etymology order").
+ */
+private fun hasTrustedOrder(word: Word): Boolean =
+    word.etymology.size >= 2 &&
+        (StageOrder.VERIFIED_FLAG in word.review.flags || word.etymology.all { isKnownEra(it.era) })
+
+private fun isKnownEra(era: String): Boolean =
+    era.isNotBlank() && !era.trim().equals(StageOrder.UNKNOWN_ERA, ignoreCase = true)

@@ -105,6 +105,20 @@ class SectionsTest {
     }
 
     @Test
+    fun mapSectionHidesTheSpeakersTileWithoutANumber() {
+        composeRule.setContent {
+            MapSection(
+                language = testLanguage.copy(speakersApprox = "majority of the population in Finland"),
+                regions = testRegions,
+            )
+        }
+
+        composeRule.onNodeWithText("speakers", substring = true, useUnmergedTree = true).assertDoesNotExist()
+        composeRule.onNodeWithText("Finland", substring = true, useUnmergedTree = true).assertDoesNotExist()
+        composeRule.onNodeWithText("Japonic", useUnmergedTree = true).assertExists()
+    }
+
+    @Test
     fun factsSectionIsNumbered() {
         composeRule.setContent {
             FactsSection(

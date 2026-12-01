@@ -20,6 +20,9 @@ from typing import Any
 import jsonschema
 import referencing
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import content_rules  # noqa: E402
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 SCHEMA_DIR = ROOT / "content" / "schema"
 
@@ -61,6 +64,8 @@ def validate_word(data: dict, require_approved: bool) -> list[str]:
     errors = list(WORD_VALIDATOR.iter_errors(data))
     for e in errors:
         failures.append(f"schema: {'.'.join(str(c) for c in e.path) or 'root'}: {e.message}")
+
+    failures.extend(content_rules.problems(data))
 
     # review.status check
     if require_approved:
