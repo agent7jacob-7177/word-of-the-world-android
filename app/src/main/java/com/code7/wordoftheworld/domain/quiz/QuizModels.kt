@@ -47,7 +47,11 @@ data class WordPiece(
     val form: String,
     val language: String,
     val era: String,
-)
+) {
+    /** "Old Japanese, 800s", or just the language when the pack has no era for this stage. */
+    val origin: String
+        get() = if (era.isBlank() || era.equals("unknown", ignoreCase = true)) language else "$language, $era"
+}
 
 sealed interface QuizRound {
     /** Pick the meaning. `options` has 4 entries, `correctIndex` points at the word's own meaning. */

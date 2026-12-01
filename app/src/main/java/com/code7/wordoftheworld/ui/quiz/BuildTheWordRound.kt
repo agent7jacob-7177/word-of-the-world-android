@@ -80,8 +80,7 @@ private fun Reveal(
                             R.string.quiz_build_reveal_line,
                             index + 1,
                             piece.form,
-                            piece.language,
-                            piece.era,
+                            piece.origin,
                         ),
                     style = MaterialTheme.typography.bodyMedium,
                 )

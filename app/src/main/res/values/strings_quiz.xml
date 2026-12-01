@@ -38,9 +38,9 @@
 
     <string name="quiz_slot_empty_description">Slot %1$d, empty</string>
     <string name="quiz_slot_filled_description">Slot %1$d, filled</string>
-    <string name="quiz_tile_pool_description">%1$s, %2$s, %3$s. Tap to place</string>
+    <string name="quiz_tile_pool_description">%1$s, %2$s. Tap to place</string>
     <string name="quiz_tile_placed_description">%1$s, %2$s, in slot %3$d. Tap to take back</string>
-    <string name="quiz_build_reveal_line">%1$d. %2$s — %3$s, %4$s</string>
+    <string name="quiz_build_reveal_line">%1$d. %2$s — %3$s</string>
     <string name="quiz_chain_separator">" → "</string>
 
     <string name="quiz_correct_title">✓ Spot on!</string>
