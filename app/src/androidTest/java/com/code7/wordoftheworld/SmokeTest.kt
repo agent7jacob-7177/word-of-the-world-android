@@ -18,6 +18,7 @@ import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.printToString
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.fail
+import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -34,6 +35,19 @@ class SmokeTest {
     val composeRule = createAndroidComposeRule<MainActivity>()
 
     private fun str(id: Int) = composeRule.activity.getString(id)
+
+    /** A fresh install opens on the welcome screen; go past it into the app. */
+    @Before
+    fun dismissWelcome() {
+        val app = hasText(str(R.string.tab_today))
+        val start = hasText(str(R.string.intro_start))
+        composeRule.waitUntil(WELCOME_TIMEOUT) {
+            composeRule.onAllNodes(app or start).fetchSemanticsNodes().isNotEmpty()
+        }
+        if (composeRule.onAllNodes(start).fetchSemanticsNodes().isNotEmpty()) {
+            composeRule.onNode(start).performClick()
+        }
+    }
 
     private fun waitFor(matcher: SemanticsMatcher) {
         try {
@@ -149,5 +163,6 @@ class SmokeTest {
 
     private companion object {
         const val TIMEOUT = 20_000L
+        const val WELCOME_TIMEOUT = 10_000L
     }
 }

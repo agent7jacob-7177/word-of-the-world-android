@@ -27,6 +27,7 @@ class SettingsRepository(
         private val NOTIFICATION_TIME_KEY = intPreferencesKey("notification_time")
         private val THEME_MODE_KEY = intPreferencesKey("theme_mode")
         private val PACK_ETAG_KEY = stringPreferencesKey("pack_etag")
+        private val WELCOME_SEEN_KEY = booleanPreferencesKey("welcome_seen")
 
         fun create(context: Context): SettingsRepository = SettingsRepository(context.settingsDataStore)
     }
@@ -54,6 +55,22 @@ class SettingsRepository(
         dataStore.data.map { prefs ->
             prefs[PACK_ETAG_KEY]
         }
+
+    /** True once the first-launch welcome has been dismissed. */
+    val welcomeSeen: Flow<Boolean> =
+        dataStore.data.map { prefs ->
+            prefs[WELCOME_SEEN_KEY] ?: false
+        }
+
+    suspend fun setWelcomeSeen() {
+        withContext(io) {
+            dataStore.updateData { prefs ->
+                prefs.toMutablePreferences().also { mutable ->
+                    mutable[WELCOME_SEEN_KEY] = true
+                }
+            }
+        }
+    }
 
     suspend fun setNotificationsEnabled(enabled: Boolean) {
         withContext(io) {
