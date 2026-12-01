@@ -139,6 +139,7 @@ class SmokeTest {
         waitFor(remove)
 
         tab(R.string.tab_passport).performClick()
+        tab(R.string.passport_tab_favorites).performClick()
         waitFor(openWord)
 
         tab(R.string.tab_today).performClick()
@@ -147,6 +148,7 @@ class SmokeTest {
         waitFor(add)
 
         tab(R.string.tab_passport).performClick()
+        tab(R.string.passport_tab_favorites).performClick()
         waitGone(openWord)
     }
 

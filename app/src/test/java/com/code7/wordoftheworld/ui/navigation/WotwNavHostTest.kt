@@ -111,9 +111,9 @@ class WotwNavHostTest {
             }
         }
         composeTestRule.onNodeWithText("Passport").performClick()
-        composeTestRule.waitUntil(5_000) {
-            composeTestRule.onAllNodesWithText("No favorites yet", substring = true).fetchSemanticsNodes().isNotEmpty()
-        }
+        composeTestRule.onNodeWithText("Favorites").performClick()
+        composeTestRule.waitForIdle()
+        composeTestRule.onNodeWithText("No favorites yet", substring = true).assertIsDisplayed()
     }
 
     @Test

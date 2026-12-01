@@ -52,7 +52,9 @@ fun PassportScreen(
     PassportContent(
         state = state,
         onOpenWord = onOpenWord,
-        favorites = { FavoritesScreen(onOpenWord = onOpenWord, viewModel = favoritesViewModel()) },
+        favorites = {
+            FavoritesScreen(onOpenWord = onOpenWord, viewModel = favoritesViewModel(), showTitle = false)
+        },
         modifier = modifier,
     )
 }
