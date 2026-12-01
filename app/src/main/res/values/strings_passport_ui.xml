@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="passport_kicker">Word passport</string>
+    <string name="passport_tab_stamps">Stamps</string>
+    <string name="passport_tab_favorites">Favorites</string>
+    <string name="passport_level">Level %1$d</string>
+    <string name="passport_level_progress">Progress to level %1$d</string>
+    <string name="passport_xp">%1$d XP</string>
+    <string name="passport_streak" translatable="false">🔥 %1$d</string>
+    <string name="passport_streak_description">Streak in days: %1$d</string>
+    <string name="passport_counts" translatable="false">%1$s · %2$s</string>
+    <plurals name="passport_stamps">
+        <item quantity="one">%1$d stamp</item>
+        <item quantity="other">%1$d stamps</item>
+    </plurals>
+    <plurals name="passport_countries">
+        <item quantity="one">%1$d country</item>
+        <item quantity="other">%1$d countries</item>
+    </plurals>
+    <string name="passport_empty_title">Your first stamp</string>
+    <string name="passport_empty">Finish today\'s quiz to collect your first stamp</string>
+    <string name="passport_empty_map">World map with no stamped countries yet</string>
+    <string name="passport_stamp_description">%1$s, %2$s, stamped %3$s</string>
+    <string name="passport_open_word">Open stamped word</string>
+    <string name="passport_locked">Locked</string>
+    <string name="passport_locked_symbol" translatable="false">\?</string>
+    <string name="passport_date_pattern" translatable="false">d MMM yyyy</string>
+</resources>
