@@ -20,8 +20,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
+import com.code7.wordoftheworld.data.pack.Word
+import com.code7.wordoftheworld.ui.navigation.extendUnderStatusBar
 import com.code7.wordoftheworld.ui.quiz.results.QuizResultsScreen
 
 /** The whole quiz for a given [state]; stateless so it can be driven by tests. */
@@ -33,15 +36,20 @@ internal fun QuizContent(
     onClose: () -> Unit,
     onOpenPassport: () -> Unit,
     modifier: Modifier = Modifier,
+    onShareStamp: (Word) -> Unit = {},
+    topInset: Dp = 0.dp,
 ) {
-    Surface(modifier = modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
+    // The results gradient runs up behind the status bar; the rounds stay below it.
+    val frame = if (state is QuizUiState.Finished) modifier.extendUnderStatusBar(topInset) else modifier
+    Surface(modifier = frame.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
         when (state) {
             is QuizUiState.Finished -> {
                 QuizResultsScreen(
                     state = state.results,
-                    onShareStamp = {},
+                    onShareStamp = { onShareStamp(state.results.word) },
                     onOpenPassport = onOpenPassport,
                     onDone = onClose,
+                    topInset = topInset,
                 )
             }
 

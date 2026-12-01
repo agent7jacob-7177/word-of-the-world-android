@@ -238,6 +238,7 @@ private fun WotwNavGraph(
                         launchSingleTop = true
                     }
                 },
+                topInset = topInset,
             )
         }
         composable<SettingsRoute> { SettingsScreen() }

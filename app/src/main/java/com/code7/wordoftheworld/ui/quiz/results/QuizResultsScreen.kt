@@ -25,11 +25,13 @@ import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
+import com.code7.wordoftheworld.ui.detail.LightStatusBarIcons
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 
 private object Results {
@@ -49,14 +51,16 @@ fun QuizResultsScreen(
     onOpenPassport: () -> Unit,
     onDone: () -> Unit,
     modifier: Modifier = Modifier,
+    topInset: Dp = 0.dp,
 ) {
+    if (topInset > 0.dp) LightStatusBarIcons()
     val scheme = MaterialTheme.colorScheme
     val continent = state.word.continent
     val colors = remember(continent, scheme) { resultsColors(ContinentPalette.of(continent), scheme) }
     val timeMs = rememberResultsTime()
     Box(modifier.fillMaxSize().background(colors.background)) {
         Column(
-            Modifier.fillMaxSize().padding(horizontal = 22.dp, vertical = 16.dp),
+            Modifier.fillMaxSize().padding(top = topInset).padding(horizontal = 22.dp, vertical = 16.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {
