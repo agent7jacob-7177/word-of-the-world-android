@@ -1,0 +1,96 @@
+{
+  "id": "piranha-por",
+  "word": "piranha",
+  "transliteration": "piranha",
+  "ipa": "/piˈɾɐ̃.ɲɐ/",
+  "part_of_speech": "noun",
+  "meaning": "A freshwater fish species in the subfamily Serrasalminae, known for its sharp teeth and omnivorous diet.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*pira + *tãj",
+      "language": "Proto-Tupi-Guarani",
+      "era": "unknown",
+      "note": "The ultimate source of the word, combining elements for fish and a suffix."
+    },
+    {
+      "stage": 2,
+      "form": "pirãîa",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "An intermediate form from which the Portuguese word was borrowed."
+    },
+    {
+      "stage": 3,
+      "form": "piranha",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "The modern Portuguese word, borrowed from Old Tupi."
+    }
+  ],
+  "culture": "The word piranha in Portuguese originates from the Old Tupi language, reflecting the deep historical contact between European colonizers and Indigenous peoples of South America. Portuguese, a Western Romance language, has retained numerous loanwords from Amerindian languages due to this contact. The term is now used globally to refer to the freshwater fish known for its sharp teeth and omnivorous diet, which inhabit South American rivers and floodplains. In Portuguese-speaking countries, particularly Brazil, the word remains a common part of everyday vocabulary for nature and wildlife.",
+  "facts": [
+    {
+      "text": "The Portuguese word piranha is borrowed from Old Tupi pirãîa, which itself comes from Proto-Tupi-Guarani *pirãj.",
+      "source_url": "https://en.wiktionary.org/wiki/piranha#Portuguese"
+    },
+    {
+      "text": "Piranhas are freshwater fish in the subfamily Serrasalminae that inhabit South American rivers, floodplains, lakes, and reservoirs.",
+      "source_url": "https://en.wikipedia.org/wiki/Piranha"
+    }
+  ],
+  "related_english": [
+    "piranha"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — piranha",
+      "url": "https://en.wiktionary.org/wiki/piranha#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95446986
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387911982
+    },
+    {
+      "title": "Wikipedia — Piranha",
+      "url": "https://en.wikipedia.org/wiki/Piranha",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384484880
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

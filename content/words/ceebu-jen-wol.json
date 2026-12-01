@@ -1,0 +1,103 @@
+{
+  "id": "ceebu-jen-wol",
+  "word": "ceebu jën",
+  "transliteration": "ceebu jën",
+  "ipa": "/ˈcɛːbu ˈɟən/",
+  "part_of_speech": "noun",
+  "meaning": "thieboudienne, a traditional Senegalese dish of rice and fish",
+  "literal_meaning": "rice and fish",
+  "example": null,
+  "language": {
+    "name": "Wolof",
+    "native_name": "Wolof làkk",
+    "iso639_3": "wol",
+    "family_path": [
+      "Niger–Congo",
+      "Senegambian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SN",
+      "name": "Senegal",
+      "lat": 14.4974,
+      "lon": -14.4524
+    },
+    {
+      "country_iso2": "GM",
+      "name": "The Gambia",
+      "lat": 13.4432,
+      "lon": -15.233
+    },
+    {
+      "country_iso2": "MR",
+      "name": "Mauritania",
+      "lat": 20.1741,
+      "lon": -10.4488
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ceebu jën",
+      "language": "Wolof",
+      "era": "unknown",
+      "note": "Literally, 'rice and fish'."
+    }
+  ],
+  "culture": "Ceebu jën is the Wolof name for thieboudienne, a traditional dish from Senegal. The term literally translates to 'rice and fish'. It is prepared with fish, broken rice, and tomato sauce cooked in one pot. The dish is the national dish of Senegal and is also consumed in Mauritania, Guinea-Bissau, Guinea, Mali, The Gambia, and other West and Central African countries. Additional ingredients often include onions, carrots, cabbage, cassava, hot pepper, lime, peanut oil, and stock cubes. Wolof is the language of this term, spoken by the Wolof people in Senegal, The Gambia, and Mauritania.",
+  "facts": [
+    {
+      "text": "Ceebu jën is the national dish of Senegal.",
+      "source_url": "https://en.wikipedia.org/wiki/Thieboudienne"
+    },
+    {
+      "text": "The word ceebu jën literally means 'rice and fish' in Wolof.",
+      "source_url": "https://en.wiktionary.org/wiki/ceebu jën#Wolof"
+    },
+    {
+      "text": "Wolof is a Niger–Congo language spoken by the Wolof people in Senegal, The Gambia, and Mauritania.",
+      "source_url": "https://en.wikipedia.org/wiki/Wolof language"
+    },
+    {
+      "text": "Ceebu jën is prepared with fish, broken rice, and tomato sauce cooked in one pot.",
+      "source_url": "https://en.wikipedia.org/wiki/Thieboudienne"
+    }
+  ],
+  "related_english": [
+    "thieboudienne",
+    "jollof rice",
+    "benechin"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ceebu jën",
+      "url": "https://en.wiktionary.org/wiki/ceebu jën#Wolof",
+      "license": "CC BY-SA 4.0",
+      "revid": 95607034
+    },
+    {
+      "title": "Wikipedia — Wolof language",
+      "url": "https://en.wikipedia.org/wiki/Wolof language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387142578
+    },
+    {
+      "title": "Wikipedia — Thieboudienne",
+      "url": "https://en.wikipedia.org/wiki/Thieboudienne",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385537042
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

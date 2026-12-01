@@ -1,0 +1,88 @@
+{
+  "id": "uli-ibo",
+  "word": "uli",
+  "transliteration": "uli",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "indigo dye",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Igbo",
+    "native_name": "Ásụ̀sụ́ Ìgbò",
+    "iso639_3": "ibo",
+    "family_path": [
+      "Igboid"
+    ],
+    "script": "Latin",
+    "speakers_approx": "31 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NG",
+      "name": "Nigeria",
+      "lat": 6.0,
+      "lon": 7.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*ù-`-ɗìCè",
+      "language": "Proto-Igboid",
+      "era": "unknown",
+      "note": "From Proto-Igboid *ù-`-ɗìCè. Cognate with Ezaa ùrì, Izi ùrì, Ukwuani-Aboh-Ndoni ùlìè, Ika ùlì."
+    },
+    {
+      "form": "uli",
+      "language": "Igbo",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word uli belongs to the Igbo language, which is the principal native language of the Igbo people, an ethnicity located in the Southeastern part of Nigeria. This language is spoken by a total of 31 million people. Depending on classification criteria regarding languages versus dialects, there could be around 35 different Igbo languages. The core Igbo cluster, often referred to as Igbo proper, is generally considered one language, although there is limited mutual intelligibility between different regional groupings such as the north, west, south, and east. To facilitate communication across these diverse dialects, a standard literary language termed 'Igbo izugbe' (meaning 'general igbo') was developed and adopted around 1972. Its core foundation is based on the Orlu, Anambra, and Umuahia dialects, specifically omitting the nasalization and aspiration found in those varieties.",
+  "facts": [
+    {
+      "text": "The word uli is defined in the Igbo language as indigo dye.",
+      "source_url": "https://en.wiktionary.org/wiki/uli#Igbo"
+    },
+    {
+      "text": "Igbo is the principal native language of the Igbo people, an ethnicity in the Southeastern part of Nigeria.",
+      "source_url": "https://en.wikipedia.org/wiki/Igbo language"
+    },
+    {
+      "text": "Igbo languages are spoken by a total of 31 million people, with potentially around 35 different languages depending on classification.",
+      "source_url": "https://en.wikipedia.org/wiki/Igbo language"
+    }
+  ],
+  "related_english": [
+    "indigo dye",
+    "drawing tradition"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — uli",
+      "url": "https://en.wiktionary.org/wiki/uli#Igbo",
+      "license": "CC BY-SA 4.0",
+      "revid": 95497094
+    },
+    {
+      "title": "Wikipedia — Igbo language",
+      "url": "https://en.wikipedia.org/wiki/Igbo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387483133
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

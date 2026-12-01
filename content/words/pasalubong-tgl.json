@@ -1,0 +1,82 @@
+{
+  "id": "pasalubong-tgl",
+  "word": "pasalubong",
+  "transliteration": "pasalubong",
+  "ipa": "/pasaˈluboŋ/",
+  "part_of_speech": "noun",
+  "meaning": "gift brought by a traveller returning from a trip; souvenir",
+  "literal_meaning": "something for the time of meeting",
+  "example": null,
+  "language": {
+    "name": "Tagalog",
+    "native_name": "Tagalog",
+    "iso639_3": "tgl",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 33 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 11.8,
+      "lon": 122.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pa- + salubong",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": "The word is formed from the prefix pa- and the root salubong, literally meaning 'something for the time of meeting or encounter'."
+    }
+  ],
+  "culture": "In Filipino tradition, pasalubong refers to homecoming gifts brought for family, friends, or neighbors from a travel destination. These gifts can be any item or souvenir, typically given by the traveler upon arriving home. The practice is also associated with balikbayans, or overseas Filipinos returning to the Philippines, who may bring items for family, friends, relatives, or close non-relatives. The term reflects the cultural custom of sharing souvenirs with loved ones after a journey.",
+  "facts": [
+    {
+      "text": "Pasalubong are homecoming gifts brought for family, friends or neighbors in the Filipino tradition of bringing home gifts from a travel destination.",
+      "source_url": "https://en.wikipedia.org/wiki/Pasalubong"
+    },
+    {
+      "text": "Pasalubong are also associated with the balikbayan, Overseas Filipinos returning to the Philippines, and may refer to items that migrant workers bring home.",
+      "source_url": "https://en.wikipedia.org/wiki/Pasalubong"
+    }
+  ],
+  "related_english": [
+    "souvenir",
+    "gift",
+    "travel gift"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pasalubong",
+      "url": "https://en.wiktionary.org/wiki/pasalubong#Tagalog",
+      "license": "CC BY-SA 4.0",
+      "revid": 93568924
+    },
+    {
+      "title": "Wikipedia — Tagalog language",
+      "url": "https://en.wikipedia.org/wiki/Tagalog language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387907451
+    },
+    {
+      "title": "Wikipedia: Pasalubong",
+      "url": "https://en.wikipedia.org/wiki/Pasalubong",
+      "license": "CC BY-SA 4.0",
+      "revid": 1322519095
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

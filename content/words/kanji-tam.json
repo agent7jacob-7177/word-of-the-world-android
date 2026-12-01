@@ -1,0 +1,93 @@
+{
+  "id": "kanji-tam",
+  "word": "கஞ்சி",
+  "transliteration": "kanji",
+  "ipa": "/kɐɲdʒiː/",
+  "part_of_speech": "noun",
+  "meaning": "rice gruel or porridge (conjee)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tamil",
+    "native_name": "தமிழ்",
+    "iso639_3": "tam",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Tamil",
+    "speakers_approx": "about 79 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    },
+    {
+      "country_iso2": "LK",
+      "name": "Sri Lanka",
+      "lat": 7.7,
+      "lon": 80.7
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kañci",
+      "language": "Proto-Dravidian",
+      "era": "unknown",
+      "note": "Inherited from Proto-Dravidian *kañci (“gruel”). Cognate with Kannada, Malayalam, Telugu, Tulu, and Sanskrit forms."
+    },
+    {
+      "stage": 2,
+      "form": "kāñci",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Borrowed from Sanskrit kāñci."
+    }
+  ],
+  "culture": "The word கஞ்சி belongs to the Tamil language, a Dravidian language spoken by the Tamil people of South Asia, primarily in Tamil Nadu and Pondicherry in India, as well as in Sri Lanka. Tamil is one of the longest-surviving classical languages, attested since c. 300 BCE, and was the lingua franca for early maritime traders in South India. It features agglutinative morphology and has a well-documented literary history, including Sangam literature. The term covers meanings from nutritious gruel to slop for the poor, and in slang, it can refer to semen.",
+  "facts": [
+    {
+      "text": "கஞ்சி is a Tamil word meaning gruel, porridge, or rice water, and is listed as 'conjee' in definitions.",
+      "source_url": "https://en.wiktionary.org/wiki/கஞ்சி#Tamil"
+    },
+    {
+      "text": "The word is inherited from Proto-Dravidian *kañci and was also borrowed from Sanskrit kāñci.",
+      "source_url": "https://en.wiktionary.org/wiki/கஞ்சி#Tamil"
+    }
+  ],
+  "related_english": [
+    "congee"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — கஞ்சி",
+      "url": "https://en.wiktionary.org/wiki/கஞ்சி#Tamil",
+      "license": "CC BY-SA 4.0",
+      "revid": 95727080
+    },
+    {
+      "title": "Wikipedia — Tamil language",
+      "url": "https://en.wikipedia.org/wiki/Tamil language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387771952
+    },
+    {
+      "title": "Wikipedia — Kanji",
+      "url": "https://en.wikipedia.org/wiki/Kanji",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387402973
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

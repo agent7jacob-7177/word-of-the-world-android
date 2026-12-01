@@ -1,0 +1,92 @@
+{
+  "id": "manaakitanga-mri",
+  "word": "manaakitanga",
+  "transliteration": "manaakitanga",
+  "ipa": "/maˈnaakiˌtaŋa/ [mɐˈnɐɐkiˌtɐŋɐ]",
+  "part_of_speech": "noun",
+  "meaning": "Showing kindness, generosity, respect to others.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mri",
+    "family_path": [
+      "Austronesian",
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -40.9006,
+      "lon": 174.886
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "manaaki",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "Meaning 'to support, to take care of'."
+    },
+    {
+      "stage": 2,
+      "form": "-tanga",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "A nominalising suffix."
+    }
+  ],
+  "culture": "Manaakitanga is a central concept in Māori culture, referring to the expression of kindness, generosity, and respect through caring for others. The Māori language, known as te reo Māori, is the indigenous language of New Zealand and holds significant cultural value. It is considered one of the greatest taonga, or cultural treasures, in Māori society. The language is an Eastern Polynesian member of the Austronesian family and was granted official status in New Zealand through the Māori Language Act 1987. While its use declined in the 20th century due to government policies, a revival movement has strengthened its presence, with education and social awareness supporting its continued use today.",
+  "facts": [
+    {
+      "text": "Manaakitanga is defined as showing kindness, generosity, and respect to others.",
+      "source_url": "https://en.wiktionary.org/wiki/manaakitanga#Māori"
+    },
+    {
+      "text": "The word manaakitanga is derived from manaaki, meaning 'to support, to take care of', combined with the nominalising suffix -tanga.",
+      "source_url": "https://en.wiktionary.org/wiki/manaakitanga#Māori"
+    },
+    {
+      "text": "In Māori culture, the language is considered to be among the greatest of all taonga, or cultural treasures.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    },
+    {
+      "text": "The Māori Language Act 1987 gave the language recognition as one of New Zealand's official languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    }
+  ],
+  "related_english": [
+    "hospitality",
+    "generosity",
+    "respect"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — manaakitanga",
+      "url": "https://en.wiktionary.org/wiki/manaakitanga#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 93584289
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388787706
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

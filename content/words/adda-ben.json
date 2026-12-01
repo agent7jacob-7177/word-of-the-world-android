@@ -1,0 +1,101 @@
+{
+  "id": "adda-ben",
+  "word": "আড্ডা",
+  "transliteration": "adda",
+  "ipa": "/aɖːa/",
+  "part_of_speech": "noun",
+  "meaning": "adda, haunt; place, stand",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Bengali",
+    "native_name": "বাংলা",
+    "iso639_3": "ben",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ],
+    "script": "Bengali",
+    "speakers_approx": "over 242 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BD",
+      "name": "Bangladesh",
+      "lat": 23.8,
+      "lon": 90.4
+    },
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.5,
+      "lon": 88.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "আড্ডা (aḍḍa)",
+      "language": "Middle Bengali",
+      "era": "unknown",
+      "note": "Inherited from Middle Bengali আড্ডা (aḍḍa, “place, stand”), from Northwestern Indo-Aryan."
+    },
+    {
+      "stage": 2,
+      "form": "*aḍḍ-",
+      "language": "Ashokan Prakrit",
+      "era": "unknown",
+      "note": "From a derivation from Ashokan Prakrit *aḍḍ-, “to obstruct, stop”, from Dravidian."
+    }
+  ],
+  "culture": "The word আড্ডা belongs to Bengali, an Indo-Aryan language primarily spoken by the Bengali people in the Bengal region, including Bangladesh and India's West Bengal. With over 242 million native speakers, it is the official language of Bangladesh and several Indian states. The term is cognate with Hindi, Marathi, and Punjabi words sharing the root meaning of a place or stand.",
+  "facts": [
+    {
+      "text": "The Bengali word আড্ডা is inherited from Middle Bengali, where it meant 'place' or 'stand'.",
+      "source_url": "https://en.wiktionary.org/wiki/আড্ডা#Bengali"
+    },
+    {
+      "text": "The term is cognate with Hindi अड्डा (aḍḍā), Marathi अड्डा (aḍḍā), and Punjabi ਅੱਡਾ (aḍḍā).",
+      "source_url": "https://en.wiktionary.org/wiki/আড্ডা#Bengali"
+    },
+    {
+      "text": "An adda refers to informal socializing among individuals in neighborhoods, homes, tea stalls, clubs, or parks.",
+      "source_url": "https://en.wikipedia.org/wiki/Adda_(South_Asian)"
+    }
+  ],
+  "related_english": [
+    "haunt",
+    "hangout",
+    "gathering place"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — আড্ডা",
+      "url": "https://en.wiktionary.org/wiki/আড্ডা#Bengali",
+      "license": "CC BY-SA 4.0",
+      "revid": 91677225
+    },
+    {
+      "title": "Wikipedia — Bengali language",
+      "url": "https://en.wikipedia.org/wiki/Bengali language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388289877
+    },
+    {
+      "title": "Wikipedia: Adda (South Asian)",
+      "url": "https://en.wikipedia.org/wiki/Adda_(South_Asian)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376618425
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

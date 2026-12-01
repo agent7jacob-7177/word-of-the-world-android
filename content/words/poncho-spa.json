@@ -1,0 +1,99 @@
+{
+  "id": "poncho-spa",
+  "word": "poncho",
+  "transliteration": "poncho",
+  "ipa": "/ˈpont͡ʃo/",
+  "part_of_speech": "noun",
+  "meaning": "A kind of plainly formed, loose outer garment originating in the Americas, traditionally and usually made of fabric, and designed to keep the body warm.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 636 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    },
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 23.9,
+      "lon": -102.6
+    }
+  ],
+  "continent": "South America",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "punchu",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "The Spanish word was borrowed from Quechua punchu."
+    },
+    {
+      "form": "poncho",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word poncho entered Spanish from Quechua, reflecting the deep historical interaction between Spanish colonizers and Indigenous peoples of the Andes. The garment itself has been used by Native American peoples of the Andes, Greater Nicoya, Patagonia, and the Valley of Mexico since pre-Hispanic times. It is designed to keep the body warm and is traditionally made of fabric. In modern usage, the term also refers to a rain poncho made from watertight material. The word highlights how Spanish vocabulary absorbed terms for local items and clothing from Indigenous languages across the Americas.",
+  "facts": [
+    {
+      "text": "The Spanish word poncho is borrowed from Quechua punchu.",
+      "source_url": "https://en.wiktionary.org/wiki/poncho#Spanish"
+    },
+    {
+      "text": "A poncho is a kind of plainly formed, loose outer garment originating in the Americas, traditionally and usually made of fabric, and designed to keep the body warm.",
+      "source_url": "https://en.wikipedia.org/wiki/Poncho"
+    }
+  ],
+  "related_english": [
+    "blanket",
+    "woolen fabric"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — poncho",
+      "url": "https://en.wiktionary.org/wiki/poncho#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95558338
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388906545
+    },
+    {
+      "title": "Wikipedia — Poncho",
+      "url": "https://en.wikipedia.org/wiki/Poncho",
+      "license": "CC BY-SA 4.0",
+      "revid": 1374509024
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "halo-halo-tgl",
+  "word": "halo-halo",
+  "transliteration": "halo-halo",
+  "ipa": "/ˌhaloʔ ˈhaloʔ/",
+  "part_of_speech": "noun",
+  "meaning": "a mixture of different things; also the name of a dessert",
+  "literal_meaning": "mix-mix",
+  "example": null,
+  "language": {
+    "name": "Tagalog",
+    "native_name": "Tagalog",
+    "iso639_3": "tgl",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 33 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 11.8,
+      "lon": 122.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "halo-halo",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": "Reduplication of halo (\"mix\"), literally meaning \"mixture and mixtures\"."
+    }
+  ],
+  "culture": "Halo-halo is a popular cold dessert in the Philippines, often considered the unofficial national dessert. It is typically served in a tall clear glass with a long spoon and consists of crushed ice, evaporated milk or coconut milk, and various flavorings such as ube jam, sweetened beans, coconut strips, sago, gulaman, pinipig, boiled taro, flan, and fruit preserves. The dessert is frequently topped with a scoop of ube ice cream, though it may also be served without ice cream. While the Komisyon sa Wikang Filipino recommends spelling haluhalo for the dessert and halo-halo for general mixtures, this distinction is not always followed in practice.",
+  "facts": [
+    {
+      "text": "Halo-halo is a cold dessert in the Philippines made with crushed ice, evaporated milk or coconut milk, and flavorings such as ube jam, sweetened beans, coconut strips, sago, gulaman, pinipig, boiled taro, flan, and fruit preserves.",
+      "source_url": "https://en.wikipedia.org/wiki/Halo-halo"
+    },
+    {
+      "text": "According to the Komisyon sa Wikang Filipino, the dessert should be spelled as haluhalo and halo-halo for mixtures in general, with a difference in stress in pronunciation.",
+      "source_url": "https://en.wiktionary.org/wiki/halo-halo#Tagalog"
+    }
+  ],
+  "related_english": [
+    "mix-mix",
+    "mixture"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — halo-halo",
+      "url": "https://en.wiktionary.org/wiki/halo-halo#Tagalog",
+      "license": "CC BY-SA 4.0",
+      "revid": 92267770
+    },
+    {
+      "title": "Wikipedia — Tagalog language",
+      "url": "https://en.wikipedia.org/wiki/Tagalog language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387907451
+    },
+    {
+      "title": "Wikipedia — Halo-halo",
+      "url": "https://en.wikipedia.org/wiki/Halo-halo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383052663
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

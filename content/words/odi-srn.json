@@ -1,0 +1,90 @@
+{
+  "id": "odi-srn",
+  "word": "odi",
+  "transliteration": "odi",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A greeting; good wishes, regards",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sranan Tongo",
+    "native_name": "Sranantongo",
+    "iso639_3": "srn",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "519,600"
+  },
+  "regions": [
+    {
+      "country_iso2": "SR",
+      "name": "Suriname",
+      "lat": 3.8,
+      "lon": -56.0
+    }
+  ],
+  "continent": "South America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "howdy",
+      "language": "English",
+      "era": "unknown",
+      "note": "Derived from the English greeting 'howdy'."
+    },
+    {
+      "form": "odi",
+      "language": "Sranan Tongo",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Sranan Tongo, also known as Taki-Taki or Surinamese Creole, serves as a lingua franca and an unofficial national language in Suriname. It developed among Afro-Surinamese communities, including enslaved Africans from Central and West Africa, after contact with English planters and indentured workers between 1651 and 1667. Although the Dutch took over the territory in 1667, they maintained the local language for communication. Consequently, Sranan Tongo is an English-based creole that has distinct influences from Dutch and Portuguese, setting it apart from other Afro-Caribbean creoles. It is spoken by approximately 519,600 people in Suriname and is also used by the Surinamese diaspora in the Netherlands.",
+  "facts": [
+    {
+      "text": "Sranan Tongo is an English-based creole language spoken in Suriname, where it is considered both an unofficial national language and a lingua franca.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    },
+    {
+      "text": "The word 'odi' is a greeting meaning good wishes or regards, derived from the English word 'howdy'.",
+      "source_url": "https://en.wiktionary.org/wiki/odi#Sranan Tongo"
+    },
+    {
+      "text": "Sranan Tongo developed among Afro-Surinamese, enslaved Africans from Central and West Africa, after contact with English planters and indentured workers from 1651 to 1667.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    }
+  ],
+  "related_english": [
+    "howdy",
+    "hello",
+    "good day"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — odi",
+      "url": "https://en.wiktionary.org/wiki/odi#Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 95921763
+    },
+    {
+      "title": "Wikipedia — Sranan Tongo",
+      "url": "https://en.wikipedia.org/wiki/Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387903545
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "ana-mya",
+  "word": "အားနာ",
+  "transliteration": "ana",
+  "ipa": "/ʔánà/",
+  "part_of_speech": "verb",
+  "meaning": "to not want to disturb or inconvenience another person",
+  "literal_meaning": "to (have one's) strength hurt",
+  "example": null,
+  "language": {
+    "name": "Burmese",
+    "native_name": "မြန်မာ",
+    "iso639_3": "mya",
+    "family_path": [
+      "Sino-Tibetan",
+      "Tibeto-Burman",
+      "Lolo-Burmese"
+    ],
+    "script": "Myanmar",
+    "speakers_approx": "42.9 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MM",
+      "name": "Myanmar",
+      "lat": 19.75,
+      "lon": 95.95
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "အား (a:, “strength”) + နာ (na, “to hurt”)",
+      "language": "Burmese",
+      "era": "unknown",
+      "note": "Literally meaning 'to (have one's) strength hurt'."
+    }
+  ],
+  "culture": "The Burmese language is the official language and lingua franca of Myanmar, where it is spoken by the majority of the population, including the Bamar ethnic group. It is a tonal, pitch-register, and syllable-timed language belonging to the Lolo-Burmese grouping of the Sino-Tibetan family. Burmese is distinguished by its extensive case marking system and rich morphological inventory, setting it apart from other major Southeast Asian languages. The language uses a Brahmic script descended from either the Kadamba or Pallava alphabet. It is one of only four Tibeto-Burman languages with an old written tradition, alongside Tibetan, Meitei, and Newar. The word အားနာ reflects cultural values of social harmony and respect, capturing the hesitation to impose on others.",
+  "facts": [
+    {
+      "text": "Burmese is a tonal, pitch-register, and syllable-timed language, largely monosyllabic and agglutinative with a subject–object–verb word order.",
+      "source_url": "https://en.wikipedia.org/wiki/Burmese language"
+    },
+    {
+      "text": "Burmese is distinguished from other major Southeast Asian languages by its extensive case marking system and rich morphological inventory.",
+      "source_url": "https://en.wikipedia.org/wiki/Burmese language"
+    },
+    {
+      "text": "In 2019, Burmese was spoken by 42.9 million people globally, including by 32.9 million speakers as a first language and 10 million as a second language.",
+      "source_url": "https://en.wikipedia.org/wiki/Burmese language"
+    },
+    {
+      "text": "The word အားနာ literally translates to 'strength hurts', reflecting a concept of hesitancy to impose on others.",
+      "source_url": "https://en.wiktionary.org/wiki/အားနာ#Burmese"
+    }
+  ],
+  "related_english": [
+    "to not want to disturb",
+    "to fear inconveniencing",
+    "to be embarrassed by respect"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — အားနာ",
+      "url": "https://en.wiktionary.org/wiki/အားနာ#Burmese",
+      "license": "CC BY-SA 4.0",
+      "revid": 87866510
+    },
+    {
+      "title": "Wikipedia — Burmese language",
+      "url": "https://en.wikipedia.org/wiki/Burmese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388204808
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

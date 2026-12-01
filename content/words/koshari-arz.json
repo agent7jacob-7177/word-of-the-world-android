@@ -1,0 +1,98 @@
+{
+  "id": "koshari-arz",
+  "word": "كشري",
+  "transliteration": "koshari",
+  "ipa": "/ku.ʃa.ri(ː)/",
+  "part_of_speech": "noun",
+  "meaning": "Kushari, an Egyptian dish of rice, macaroni and lentils topped with a tomato-vinegar sauce and garnishes.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Egyptian Arabic",
+    "native_name": "مصري",
+    "iso639_3": "arz",
+    "family_path": [
+      "Afro-Asiatic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "111 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "EG",
+      "name": "Egypt",
+      "lat": 26.82,
+      "lon": 30.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "khichri",
+      "language": "Hindi",
+      "era": "unknown",
+      "note": "From Hindi khichri which is also the source of the word Kedgeree, a similar dish."
+    },
+    {
+      "form": "كشري",
+      "language": "Egyptian Arabic",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Koshari is recognized as Egypt's national dish and serves as a widely popular street food staple. The traditional preparation mixes pasta, Egyptian fried rice, vermicelli, and brown lentils, which are then topped with chickpeas, a garlicky tomato sauce, garlic vinegar, and crispy fried onions. Optional additions include sprinklings of garlic vinegar and hot sauce. The word itself is derived from the Hindi word khichri, highlighting a culinary connection between Egypt and South Asia.",
+  "facts": [
+    {
+      "text": "Koshari is Egypt's national dish and a widely popular street food.",
+      "source_url": "https://en.wikipedia.org/wiki/Koshary"
+    },
+    {
+      "text": "It is a traditional Egyptian staple that mixes pasta, Egyptian fried rice, vermicelli and brown lentils, topped with chickpeas, a garlicky tomato sauce, garlic vinegar, and crispy fried onions.",
+      "source_url": "https://en.wikipedia.org/wiki/Koshary"
+    },
+    {
+      "text": "Egyptian Arabic is the most widely spoken vernacular Arabic variety in Egypt and is part of the Afro-Asiatic language family.",
+      "source_url": "https://en.wikipedia.org/wiki/Egyptian Arabic"
+    },
+    {
+      "text": "The word كشري comes from the Hindi word khichri.",
+      "source_url": "https://en.wiktionary.org/wiki/كشري#Egyptian Arabic"
+    }
+  ],
+  "related_english": [
+    "kushari",
+    "koshari"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — كشري",
+      "url": "https://en.wiktionary.org/wiki/كشري#Egyptian Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 95865923
+    },
+    {
+      "title": "Wikipedia — Egyptian Arabic",
+      "url": "https://en.wikipedia.org/wiki/Egyptian Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387727458
+    },
+    {
+      "title": "Wikipedia — Koshary",
+      "url": "https://en.wikipedia.org/wiki/Koshary",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384934462
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

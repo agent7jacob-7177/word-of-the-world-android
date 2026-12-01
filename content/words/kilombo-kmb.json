@@ -1,0 +1,90 @@
+{
+  "id": "kilombo-kmb",
+  "word": "kilombo",
+  "transliteration": "kilombo",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "camp, union, task force",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kimbundu",
+    "native_name": "Kimbundu",
+    "iso639_3": "kmb",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 3.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "AO",
+      "name": "Angola",
+      "lat": -12.2,
+      "lon": 17.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kilombo",
+      "language": "Kimbundu",
+      "era": "unknown",
+      "note": "Cognate with Umbundu ocilombo meaning 'camp'."
+    }
+  ],
+  "culture": "The Kimbundu word kilombo, meaning 'war camp', is the etymological source for the Portuguese word quilombo. In Brazil, a quilombo refers to a settlement founded by people of African origin, many of whom were maroons or escaped slaves. These communities represented a form of active resistance against slavery, with inhabitants known as quilombolas. The term was primarily used in southern Brazil from the 1670s onward. Similar settlements in Colombia were called palenques, inhabited by palenqueros who spoke Spanish-African-based creole languages.",
+  "facts": [
+    {
+      "text": "Kimbundu is the second-most-spoken Bantu language in Angola, with speakers mostly concentrated in the north-west provinces.",
+      "source_url": "https://en.wikipedia.org/wiki/Kimbundu"
+    },
+    {
+      "text": "The Kimbundu word kilombo, meaning 'war camp', is the source of the Portuguese word quilombo.",
+      "source_url": "https://en.wikipedia.org/wiki/Quilombo"
+    },
+    {
+      "text": "Quilombos were settlements founded by people of African origin, primarily maroons or escaped slaves, and were classified as a form of active resistance by enslaved Africans.",
+      "source_url": "https://en.wikipedia.org/wiki/Quilombo"
+    },
+    {
+      "text": "Around 3.7 million people worldwide speak Kimbundu as of 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/Kimbundu"
+    }
+  ],
+  "related_english": [
+    "quilombo",
+    "maroon",
+    "palenque"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kilombo",
+      "url": "https://en.wiktionary.org/wiki/kilombo#Kimbundu",
+      "license": "CC BY-SA 4.0",
+      "revid": 91242116
+    },
+    {
+      "title": "Wikipedia — Kimbundu",
+      "url": "https://en.wikipedia.org/wiki/Kimbundu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383512031
+    },
+    {
+      "title": "Wikipedia — Quilombo",
+      "url": "https://en.wikipedia.org/wiki/Quilombo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387144044
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

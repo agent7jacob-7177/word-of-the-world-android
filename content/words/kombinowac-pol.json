@@ -1,0 +1,86 @@
+{
+  "id": "kombinowac-pol",
+  "word": "kombinować",
+  "transliteration": "kombinowac",
+  "ipa": "/kɔm.biˈnɔ.vat͡ɕ/",
+  "part_of_speech": "verb",
+  "meaning": "to get creative, wangle or scheme a way around a problem",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Polish",
+    "native_name": "polski",
+    "iso639_3": "pol",
+    "family_path": [
+      "Indo-European",
+      "West Slavic",
+      "Lechitic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 39.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PL",
+      "name": "Poland",
+      "lat": 51.9,
+      "lon": 19.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "combiner",
+      "language": "French",
+      "era": "unknown",
+      "note": "Derived from French combiner + Polish -ować."
+    },
+    {
+      "stage": 2,
+      "form": "-ować",
+      "language": "Polish",
+      "era": "unknown",
+      "note": "Combined with the Polish verbal suffix -ować."
+    }
+  ],
+  "culture": "Polish is a West Slavic language primarily spoken in Poland, with over 39.7 million native speakers. It is written in a 32-letter Latin alphabet featuring nine unique additions like ą and ę. The language developed in the 1700s from Old and Middle Polish. It is most closely related to Slovak and Czech. Polish was profoundly influenced by Latin, Romance languages, and Germanic languages, particularly German, which contributed many loanwords. Extensive usage of nonstandard dialects shaped the standard language, with many colloquialisms borrowed from German or Yiddish and adopted into everyday vernacular.",
+  "facts": [
+    {
+      "text": "The verb kombinować is derived from the French verb combiner and the Polish suffix -ować.",
+      "source_url": "https://en.wiktionary.org/wiki/kombinować#Polish"
+    },
+    {
+      "text": "In colloquial Polish, kombinować means to rustle up, wangle, figure out, get creative, or scheme.",
+      "source_url": "https://en.wiktionary.org/wiki/kombinować#Polish"
+    }
+  ],
+  "related_english": [
+    "combine",
+    "wangle",
+    "scheme",
+    "figure out"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kombinować",
+      "url": "https://en.wiktionary.org/wiki/kombinować#Polish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95543086
+    },
+    {
+      "title": "Wikipedia — Polish language",
+      "url": "https://en.wikipedia.org/wiki/Polish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388009782
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

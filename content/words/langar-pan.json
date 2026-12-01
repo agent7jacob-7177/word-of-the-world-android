@@ -1,0 +1,91 @@
+{
+  "id": "langar-pan",
+  "word": "ਲੰਗਰ",
+  "transliteration": "langar",
+  "ipa": "[ləŋɡəɾə̆]",
+  "part_of_speech": "noun",
+  "meaning": "a community kitchen, in Sikhism and Sufism",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Punjabi",
+    "native_name": "ਪੰਜਾਬੀ",
+    "iso639_3": "pan",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan",
+      "Northwestern"
+    ],
+    "script": "Gurmukhi",
+    "speakers_approx": "over 156 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 30.9,
+      "lon": 75.9
+    },
+    {
+      "country_iso2": "PK",
+      "name": "Pakistan",
+      "lat": 30.4,
+      "lon": 71.5
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ਲੰਗਰ",
+      "language": "Punjabi",
+      "era": "unknown",
+      "note": "Borrowed from Classical Persian لنگر (langar). Compare Hindi लंगर (laṅgar)."
+    }
+  ],
+  "culture": "The word ਲੰਗਰ (langar) is a Punjabi term belonging to the Indo-Aryan language family, primarily spoken by the Punjabi people in the Punjab regions of Pakistan and India. Punjabi is the third most spoken native language in South Asia and is written using the Gurmukhi script in India. The language has undergone lexical expansion from Arabic and Persian influence, particularly during the Islamic period, which contributed to the development of Sant Bhasha, the language of the Guru Granth Sahib, the holiest book in Sikhism. The term is used within the traditions of Sikhism and Sufism to refer to a community kitchen.",
+  "facts": [
+    {
+      "text": "The Punjabi word ਲੰਗਰ is borrowed from Classical Persian لنگر (langar).",
+      "source_url": "https://en.wiktionary.org/wiki/ਲੰਗਰ#Punjabi"
+    },
+    {
+      "text": "In Sikhism and Sufism, langar refers to a community kitchen.",
+      "source_url": "https://en.wiktionary.org/wiki/ਲੰਗਰ#Punjabi"
+    }
+  ],
+  "related_english": [
+    "community kitchen",
+    "free meal",
+    "anchor"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ਲੰਗਰ",
+      "url": "https://en.wiktionary.org/wiki/ਲੰਗਰ#Punjabi",
+      "license": "CC BY-SA 4.0",
+      "revid": 91702024
+    },
+    {
+      "title": "Wikipedia — Punjabi language",
+      "url": "https://en.wikipedia.org/wiki/Punjabi language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388554634
+    },
+    {
+      "title": "Wikipedia: Langar (Sikhism)",
+      "url": "https://en.wikipedia.org/wiki/Langar_(Sikhism)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384290476
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

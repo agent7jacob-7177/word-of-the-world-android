@@ -1,0 +1,78 @@
+{
+  "id": "gluggavedur-isl",
+  "word": "gluggaveður",
+  "transliteration": "gluggavedur",
+  "ipa": "[ˈklʏk(ː)aˌvɛːðʏr]",
+  "part_of_speech": "noun",
+  "meaning": "weather that looks appealing from inside but would be unpleasant to be outside in",
+  "literal_meaning": "window weather",
+  "example": null,
+  "language": {
+    "name": "Icelandic",
+    "native_name": "íslenska",
+    "iso639_3": "isl",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "North Germanic",
+      "West Scandinavian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 390,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "IS",
+      "name": "Iceland",
+      "lat": 64.9631,
+      "lon": -19.0208
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "gluggi + veður",
+      "language": "Icelandic",
+      "era": "unknown",
+      "note": "A compound of gluggi (window) and veður (weather)."
+    }
+  ],
+  "culture": "The term gluggaveður reflects the specific experience of living in Iceland, where weather conditions can change rapidly and often become harsh. It describes a phenomenon where the weather appears beautiful and inviting when viewed from the warmth and safety of indoors, yet would be uncomfortable or dangerous outside. This concept highlights the cultural appreciation for the contrast between the cozy interior and the wild exterior, a common theme in Icelandic life due to the country's climate. The word is part of a conservative Icelandic vocabulary that prefers new terms formed from native roots rather than loanwords, as maintained by the country's language regulator.",
+  "facts": [
+    {
+      "text": "Gluggaveður is an Icelandic noun meaning 'window weather', describing weather that looks appealing from inside but would be unpleasant to be outside in.",
+      "source_url": "https://en.wiktionary.org/wiki/gluggaveður#Icelandic"
+    },
+    {
+      "text": "The word is formed from gluggi (window) and veður (weather), illustrating the Icelandic practice of creating new terms from older native words rather than borrowing loanwords.",
+      "source_url": "https://en.wiktionary.org/wiki/gluggaveður#Icelandic"
+    }
+  ],
+  "related_english": [
+    "window weather",
+    "cozy weather"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — gluggaveður",
+      "url": "https://en.wiktionary.org/wiki/gluggaveður#Icelandic",
+      "license": "CC BY-SA 4.0",
+      "revid": 91471170
+    },
+    {
+      "title": "Wikipedia — Icelandic language",
+      "url": "https://en.wikipedia.org/wiki/Icelandic language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385105887
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

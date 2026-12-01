@@ -1,0 +1,83 @@
+{
+  "id": "keyif-tur",
+  "word": "keyif",
+  "transliteration": "keyif",
+  "ipa": "/ceˈjif/",
+  "part_of_speech": "noun",
+  "meaning": "pleasure, delight and good spirits",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Turkish",
+    "native_name": "Türkçe",
+    "iso639_3": "tur",
+    "family_path": [
+      "Turkic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 90 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TR",
+      "name": "Turkey",
+      "lat": 39.0,
+      "lon": 35.0
+    },
+    {
+      "country_iso2": "CY",
+      "name": "Cyprus",
+      "lat": 35.1,
+      "lon": 33.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "keyif",
+      "language": "Turkish",
+      "era": "unknown",
+      "note": "Inherited from Ottoman Turkish keyf, borrowed from Arabic kayf ('condition, state, mood')."
+    }
+  ],
+  "culture": "The Turkish language is the most widely spoken of the Turkic languages and serves as the national language of Turkey and an official language of Cyprus. It is characterized by extensive agglutination and vowel harmony, where native words typically contain only front or only back vowels. While over 80% of Turkish vocabulary stems from native Turkic roots, the language includes significant contributions from Arabic, French, and Persian loanwords, particularly those from the Ottoman era. In the early years of the Republic of Turkey, a language reform replaced the Perso-Arabic script with a Latin-based alphabet and sought to replace many loanwords with Turkish coinages. Turkish also features a strong T–V distinction to indicate politeness and social distance.",
+  "facts": [
+    {
+      "text": "The word keyif is inherited from Ottoman Turkish keyf, which was borrowed from the Arabic word kayf, meaning 'condition, state, mood'.",
+      "source_url": "https://en.wiktionary.org/wiki/keyif#Turkish"
+    },
+    {
+      "text": "The Turkish word keyif denotes concepts such as joy, pleasure, glee, delight, amusement, fun, merriment, good spirits, mood, humor, and enthusiasm, and is also used as slang for marijuana.",
+      "source_url": "https://en.wiktionary.org/wiki/keyif#Turkish"
+    }
+  ],
+  "related_english": [
+    "joy",
+    "pleasure",
+    "mood",
+    "enthusiasm"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — keyif",
+      "url": "https://en.wiktionary.org/wiki/keyif#Turkish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95807976
+    },
+    {
+      "title": "Wikipedia — Turkish language",
+      "url": "https://en.wikipedia.org/wiki/Turkish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388113903
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

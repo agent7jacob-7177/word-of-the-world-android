@@ -1,0 +1,110 @@
+{
+  "id": "wayang-ind",
+  "word": "wayang",
+  "transliteration": "wayang",
+  "ipa": "/ˈwajaŋ/",
+  "part_of_speech": "noun",
+  "meaning": "shadow play; the word goes back to one meaning \"shadow\"",
+  "literal_meaning": "shadow",
+  "example": null,
+  "language": {
+    "name": "Indonesian",
+    "native_name": "bahasa Indonesia",
+    "iso639_3": "ind",
+    "family_path": [
+      "Austronesian",
+      "Malay"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 290 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ID",
+      "name": "Indonesia",
+      "lat": -2.2,
+      "lon": 117.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "wayaṅ",
+      "language": "Old Javanese",
+      "era": "unknown",
+      "note": "From Old Javanese wayaṅ, meaning shadow."
+    },
+    {
+      "stage": 2,
+      "form": "wayang",
+      "language": "Javanese",
+      "era": "unknown",
+      "note": "From Javanese wayang, meaning shadow or imagination."
+    },
+    {
+      "stage": 3,
+      "form": "wayang",
+      "language": "Malay",
+      "era": "unknown",
+      "note": "From Malay wayang, meaning shadow or imagination."
+    },
+    {
+      "form": "wayang",
+      "language": "Indonesian",
+      "era": "unknown",
+      "note": "",
+      "stage": 4
+    }
+  ],
+  "culture": "Wayang is a traditional form of puppet theatre originating from the Indonesian island of Java, referring to the entire dramatic show. Performances are accompanied by a gamelan orchestra in Java and by gender wayang in Bali. The stories depict mythologies such as episodes from the Hindu epics the Ramayana and the Mahabharata, as well as local adaptations of cultural legends. Traditionally, a wayang is played out in a ritualized midnight-to-dawn show by a dalang, an artist and spiritual leader. UNESCO designated wayang theatre as a Masterpiece of the Oral and Intangible Heritage of Humanity on 7 November 2003, requiring Indonesians to preserve the tradition.",
+  "facts": [
+    {
+      "text": "Wayang is a traditional form of puppet theatre play originating from the Indonesian island of Java.",
+      "source_url": "https://en.wikipedia.org/wiki/Wayang"
+    },
+    {
+      "text": "UNESCO designated wayang theatre as a Masterpiece of the Oral and Intangible Heritage of Humanity on 7 November 2003.",
+      "source_url": "https://en.wikipedia.org/wiki/Wayang"
+    },
+    {
+      "text": "The term wayang comes from Old Javanese wayaṅ, meaning shadow.",
+      "source_url": "https://en.wiktionary.org/wiki/wayang#Indonesian"
+    }
+  ],
+  "related_english": [
+    "shadow play",
+    "puppet",
+    "dalang"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — wayang",
+      "url": "https://en.wiktionary.org/wiki/wayang#Indonesian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95831916
+    },
+    {
+      "title": "Wikipedia — Indonesian language",
+      "url": "https://en.wikipedia.org/wiki/Indonesian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386734307
+    },
+    {
+      "title": "Wikipedia — Wayang",
+      "url": "https://en.wikipedia.org/wiki/Wayang",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388251567
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

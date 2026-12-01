@@ -1,0 +1,94 @@
+{
+  "id": "mudik-ind",
+  "word": "mudik",
+  "transliteration": "mudik",
+  "ipa": "[ˈmu.dɪk]",
+  "part_of_speech": "verb",
+  "meaning": "to make the annual journey back to one's hometown in Indonesia, specifically at Eid al-Fitr",
+  "literal_meaning": "to go upstream",
+  "example": null,
+  "language": {
+    "name": "Indonesian",
+    "native_name": "bahasa Indonesia",
+    "iso639_3": "ind",
+    "family_path": [
+      "Austronesian",
+      "Malay"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 290 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ID",
+      "name": "Indonesia",
+      "lat": -0.789,
+      "lon": 113.921
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "m- + udik",
+      "language": "Betawi Malay",
+      "era": "unknown",
+      "note": "Derived from Betawi mudik, from Malay mudik, equivalent to the prefix m- and udik meaning 'upstream' or 'village'."
+    },
+    {
+      "stage": 2,
+      "form": "mudik",
+      "language": "Classical Malay",
+      "era": "unknown",
+      "note": "From Classical Malay mudik meaning 'to go upstream', cognate with Acehnese mudék."
+    }
+  ],
+  "culture": "Mudik is an Indonesian phenomenon where migrants return to their hometowns during major holidays, especially Eid al-Fitr. Millions travel from urban centers like Greater Jakarta, overwhelming transportation networks. The primary motivation is to visit family, especially parents, and gather with extended relatives scattered across different cities or overseas. The term is also used by Indonesians abroad to describe their return to Indonesia during the holiday season.",
+  "facts": [
+    {
+      "text": "Mudik is an Indonesian phenomenon where migrants return to their hometowns during major holidays, especially Eid al-Fitr.",
+      "source_url": "https://en.wikipedia.org/wiki/Mudik"
+    },
+    {
+      "text": "The primary motivation for mudik is to visit one's family, especially parents, and to attend gatherings of extended family members.",
+      "source_url": "https://en.wikipedia.org/wiki/Mudik"
+    },
+    {
+      "text": "The term mudik originates from Betawi and Malay, derived from m- + udik meaning 'upstream' or 'village'.",
+      "source_url": "https://en.wiktionary.org/wiki/mudik#Indonesian"
+    }
+  ],
+  "related_english": [
+    "homecoming",
+    "return to hometown",
+    "go upstream"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mudik",
+      "url": "https://en.wiktionary.org/wiki/mudik#Indonesian",
+      "license": "CC BY-SA 4.0",
+      "revid": 89973890
+    },
+    {
+      "title": "Wikipedia — Indonesian language",
+      "url": "https://en.wikipedia.org/wiki/Indonesian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386734307
+    },
+    {
+      "title": "Wikipedia — Mudik",
+      "url": "https://en.wikipedia.org/wiki/Mudik",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387772813
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

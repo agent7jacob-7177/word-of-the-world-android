@@ -1,0 +1,95 @@
+{
+  "id": "utepils-nob",
+  "word": "utepils",
+  "transliteration": "utepils",
+  "ipa": "/²ʉː.təˌpɪls/",
+  "part_of_speech": "noun",
+  "meaning": "a pilsner or other beer drunk outdoors, especially at an outdoor serving area",
+  "literal_meaning": "outdoor beer",
+  "example": null,
+  "language": {
+    "name": "Norwegian Bokmål",
+    "native_name": "Bokmål",
+    "iso639_3": "nob",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "North Germanic",
+      "Norwegian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "NO",
+      "name": "Norway",
+      "lat": 69.2,
+      "lon": 15.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ute",
+      "language": "Norwegian Bokmål",
+      "era": "unknown",
+      "note": "Meaning 'outside, outdoors'."
+    },
+    {
+      "stage": 2,
+      "form": "pils",
+      "language": "Norwegian Bokmål",
+      "era": "unknown",
+      "note": "A shortening of pilsner, meaning 'pilsner, beer'."
+    }
+  ],
+  "culture": "Utepils refers to a pilsner or other beer consumed outdoors, particularly marking the first outdoor beer of the year enjoyed in the spring sunshine. This practice is a seasonal ritual in Norwegian culture, signifying the transition from the dark, cold winter to warmer weather. The term was first attested in 1963 in the phrase vårens første utepils and was added to major dictionaries like Tanums store rettskrivningsordbok in 1996, and to Bokmålsordboka and Nynorskordboka in 2020.",
+  "facts": [
+    {
+      "text": "The word utepils was first attested in 1963 in the phrase vårens første utepils in the newspaper Arbeiderbladet.",
+      "source_url": "https://en.wiktionary.org/wiki/utepils#Norwegian Bokmål"
+    },
+    {
+      "text": "Bokmål is one of the official written standards for the Norwegian language, adopted by around 90% of the population in Norway.",
+      "source_url": "https://en.wikipedia.org/wiki/Bokmål"
+    },
+    {
+      "text": "The association with the first beer drunk outdoors in spring is present in the earliest known written attestation of the word.",
+      "source_url": "https://en.wiktionary.org/wiki/utepils#Norwegian Bokmål"
+    }
+  ],
+  "related_english": [
+    "outdoor beer",
+    "spring beer"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — utepils",
+      "url": "https://en.wiktionary.org/wiki/utepils#Norwegian Bokmål",
+      "license": "CC BY-SA 4.0",
+      "revid": 91596849
+    },
+    {
+      "title": "Wikipedia — Bokmål",
+      "url": "https://en.wikipedia.org/wiki/Bokmål",
+      "license": "CC BY-SA 4.0",
+      "revid": 1380751331
+    },
+    {
+      "title": "Wikipedia — Utepils",
+      "url": "https://en.wikipedia.org/wiki/Utepils",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

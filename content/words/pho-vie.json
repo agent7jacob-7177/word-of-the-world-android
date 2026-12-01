@@ -1,0 +1,93 @@
+{
+  "id": "pho-vie",
+  "word": "phở",
+  "transliteration": "phở",
+  "ipa": "[fəː˧˩]",
+  "part_of_speech": "noun",
+  "meaning": "a Vietnamese noodle soup, usually served with beef, pork or chicken",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Vietnamese",
+    "native_name": "tiếng Việt",
+    "iso639_3": "vie",
+    "family_path": [
+      "Austroasiatic",
+      "Vietic"
+    ],
+    "script": "Latin (chữ Quốc ngữ)",
+    "speakers_approx": "about 86 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VN",
+      "name": "Vietnam",
+      "lat": 14.0583,
+      "lon": 108.2772
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "lục phở / nhục phở",
+      "language": "Vietnamese",
+      "era": "early 20th century",
+      "note": "A clipping of earlier terms like lục phở or nhục phở, which were truncations of the Cantonese 牛肉粉 (ngau4 juk6 fan2, 'beef noodles'), likely resulting from street cries."
+    },
+    {
+      "stage": 2,
+      "form": "粉",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "Equivalent to a non-Sino-Vietnamese reading of Chinese 粉 (fěn). Doublet of phấn and bún, which were borrowed much earlier."
+    }
+  ],
+  "culture": "Phở is a popular food in Vietnam served in households, street-stalls, and restaurants nationwide. The city of Nam Định is credited with creating the traditional Vietnamese pho. It is a relatively recent addition to the country's cuisine, first appearing in written records in the early 20th century in Northern Vietnam. Influences from both French and Chinese culinary traditions are believed to have contributed to its development. In 2017, Vietnam designated December 12 as the 'Day of Pho' (Ngày của Phở). After the Vietnam War, refugees helped popularize the dish throughout the world.",
+  "facts": [
+    {
+      "text": "The word phở is a clipping of earlier terms like lục phở or nhục phở, which were truncations of the Cantonese 牛肉粉 (beef noodles), likely as a result of street cries.",
+      "source_url": "https://en.wiktionary.org/wiki/phở#Vietnamese"
+    },
+    {
+      "text": "Residents of the city of Nam Định were the first to create Vietnamese traditional pho.",
+      "source_url": "https://en.wikipedia.org/wiki/Pho"
+    },
+    {
+      "text": "In 2017, Vietnam made December 12 the 'Day of Pho' (Ngày của Phở).",
+      "source_url": "https://en.wikipedia.org/wiki/Pho"
+    }
+  ],
+  "related_english": [
+    "beef noodles",
+    "rice noodle soup"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — phở",
+      "url": "https://en.wiktionary.org/wiki/phở#Vietnamese",
+      "license": "CC BY-SA 4.0",
+      "revid": 91786369
+    },
+    {
+      "title": "Wikipedia — Vietnamese language",
+      "url": "https://en.wikipedia.org/wiki/Vietnamese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386811019
+    },
+    {
+      "title": "Wikipedia — Pho",
+      "url": "https://en.wikipedia.org/wiki/Pho",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384868822
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

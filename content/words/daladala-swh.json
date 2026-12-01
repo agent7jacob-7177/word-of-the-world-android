@@ -1,0 +1,81 @@
+{
+  "id": "daladala-swh",
+  "word": "daladala",
+  "transliteration": "daladala",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a Tanzanian minibus taxi, named for conductors calling out the old fare, \"dala, dala\"",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3690254,
+      "lon": 34.8888906
+    }
+  ],
+  "continent": "Africa",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "daladala",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "Reduplication of dala, which is slang for 5 shillings (borrowed from English 'dollar'), referring to the fare in the 1980s when conductors would call out 'dala, dala'."
+    }
+  ],
+  "culture": "The term daladala refers to the ubiquitous minibus taxis in Tanzania, a vital part of daily public transport. The word originates from the conductors' call of 'dala, dala' in the 1980s, when the fare was five shillings (dala). This slang term for the currency was itself borrowed from the English word 'dollar'. Swahili, the language of the word, is a Bantu language spoken by tens of millions across East Africa, particularly in Tanzania and Kenya. It serves as a lingua franca in the region and is an official language of the East African Community, reflecting the area's history of trade and cultural exchange with Arab, Portuguese, English, and German speakers.",
+  "facts": [
+    {
+      "text": "Daladala is a Swahili word used in Tanzania to refer to a matatu, a type of minibus taxi.",
+      "source_url": "https://en.wiktionary.org/wiki/daladala#Swahili"
+    },
+    {
+      "text": "The word is a reduplication of dala, slang for 5 shillings borrowed from English dollar, reflecting the fare in the 1980s when conductors would call out 'dala, dala'.",
+      "source_url": "https://en.wiktionary.org/wiki/daladala#Swahili"
+    },
+    {
+      "text": "Swahili is a Bantu language spoken by an estimated 40 to 200 million people, primarily in Tanzania and Kenya, and is one of the official languages of the East African Community.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    }
+  ],
+  "related_english": [
+    "matatu",
+    "minibus taxi",
+    "public transport"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — daladala",
+      "url": "https://en.wiktionary.org/wiki/daladala#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 92044867
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

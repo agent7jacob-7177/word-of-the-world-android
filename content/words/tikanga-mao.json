@@ -1,0 +1,89 @@
+{
+  "id": "tikanga-mao",
+  "word": "tikanga",
+  "transliteration": "tikanga",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "custom and the correct way of doing things; traditional lore and protocols",
+  "literal_meaning": "straightness, correctness",
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mao",
+    "family_path": [
+      "Austronesian",
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -40.9006,
+      "lon": 174.886
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tika + -nga",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "From tika (“straight, correct”) combined with the nominalising suffix -nga, literally meaning “straightness, correctness”."
+    }
+  ],
+  "culture": "In Māori culture, the language is considered one of the greatest taonga, or cultural treasures. Tikanga is defined as a customary system of values and practices that have developed over time and are deeply embedded in the social context. It encompasses practices, customary law, attitudes, and principles, often incorporating values from mātauranga Māori, or Māori knowledge. The term is translated into English with a wide range of meanings including culture, custom, ethic, etiquette, lore, manner, protocol, and style. Māori is known for its metaphorical poetry and prose, often in the form of karakia, whaikōrero, whakapapa, and karanga, which are integral to these cultural expressions.",
+  "facts": [
+    {
+      "text": "Tikanga is a Māori term for practices, customary law, attitudes, and principles, defined as a customary system of values and practices that have developed over time and are deeply embedded in the social context.",
+      "source_url": "https://en.wikipedia.org/wiki/Tikanga Māori"
+    },
+    {
+      "text": "The Māori Language Act 1987 gave the language recognition as one of New Zealand's official languages, and the 2018 New Zealand census reported that about 190,000 people could hold an everyday conversation in Māori.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    },
+    {
+      "text": "Written Māori uses the Latin script, which was adopted and the spelling standardised by Northern Māori in collaboration with English Protestant clergy in the 19th century.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    }
+  ],
+  "related_english": [
+    "custom",
+    "convention",
+    "protocol",
+    "lore",
+    "etiquette"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tikanga",
+      "url": "https://en.wiktionary.org/wiki/tikanga#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 90816848
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388787706
+    },
+    {
+      "title": "Wikipedia — Tikanga Māori",
+      "url": "https://en.wikipedia.org/wiki/Tikanga Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386008229
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

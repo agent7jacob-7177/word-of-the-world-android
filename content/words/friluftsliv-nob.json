@@ -1,0 +1,81 @@
+{
+  "id": "friluftsliv-nob",
+  "word": "friluftsliv",
+  "transliteration": "friluftsliv",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "an outdoor life or open-air life",
+  "literal_meaning": "open-air life",
+  "example": null,
+  "language": {
+    "name": "Norwegian Bokmål",
+    "native_name": "Bokmål",
+    "iso639_3": "nob",
+    "family_path": [
+      "Germanic",
+      "North Germanic",
+      "Norwegian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "NO",
+      "name": "Norway",
+      "lat": 60.47,
+      "lon": 6.46
+    }
+  ],
+  "continent": "Europe",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "frilufts- + liv",
+      "language": "Norwegian Bokmål",
+      "era": "unknown",
+      "note": "A compound of frilufts- (open-air) and liv (life)."
+    }
+  ],
+  "culture": "Friluftsliv represents a significant cultural concept in Norway, reflecting a national appreciation for time spent outdoors. The term translates to an outdoor or open-air life, embodying a lifestyle that values nature and fresh air. Norwegian Bokmål, the written standard under which this word is categorized, is adopted by approximately 90% of the population in Norway. It is one of the two official written standards for the Norwegian language, alongside Nynorsk. The language is regulated by the governmental Language Council of Norway and serves as a key medium for expressing cultural values related to the natural environment.",
+  "facts": [
+    {
+      "text": "Friluftsliv is defined as an outdoor life or open-air life in Norwegian Bokmål.",
+      "source_url": "https://en.wiktionary.org/wiki/friluftsliv#Norwegian Bokmål"
+    },
+    {
+      "text": "Bokmål is one of the official written standards for the Norwegian language, adopted by around 90% of the population in Norway.",
+      "source_url": "https://en.wikipedia.org/wiki/Bokmål"
+    },
+    {
+      "text": "The word is formed from the elements frilufts- and liv.",
+      "source_url": "https://en.wiktionary.org/wiki/friluftsliv#Norwegian Bokmål"
+    }
+  ],
+  "related_english": [
+    "open-air life",
+    "outdoor life"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — friluftsliv",
+      "url": "https://en.wiktionary.org/wiki/friluftsliv#Norwegian Bokmål",
+      "license": "CC BY-SA 4.0",
+      "revid": 88523128
+    },
+    {
+      "title": "Wikipedia — Bokmål",
+      "url": "https://en.wikipedia.org/wiki/Bokmål",
+      "license": "CC BY-SA 4.0",
+      "revid": 1380751331
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

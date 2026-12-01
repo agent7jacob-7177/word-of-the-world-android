@@ -1,0 +1,89 @@
+{
+  "id": "liboke-lin",
+  "word": "liboke",
+  "transliteration": "liboke",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A packet or bundle",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Lingala",
+    "native_name": "Lingála",
+    "iso639_3": "lin",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 21 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CD",
+      "name": "Democratic Republic of the Congo",
+      "lat": -4.0,
+      "lon": 21.0
+    },
+    {
+      "country_iso2": "CG",
+      "name": "Republic of the Congo",
+      "lat": -0.5,
+      "lon": 15.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "liboke",
+      "language": "Lingala",
+      "era": "unknown",
+      "note": "Borrowed from Bangi liboke."
+    }
+  ],
+  "culture": "Lingala, also known as Lingála, is a Bantu language primarily spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo. It serves as a major lingua franca in the capitals of Kinshasa and Brazzaville. Due to emigration, it is also used as a trade language in neighboring Angola and the Central African Republic. The language has approximately 20 million native speakers and another 20 million second-language speakers, totaling around 40 million. Significant diaspora communities in Belgium, France, and the United States also speak Lingala.",
+  "facts": [
+    {
+      "text": "Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo.",
+      "source_url": "https://en.wikipedia.org/wiki/Lingala"
+    },
+    {
+      "text": "Lingala has 20 million native speakers and is used by another 20 million as a second language, for an approximate total of 40 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Lingala"
+    },
+    {
+      "text": "The word liboke in Lingala is defined simply as a packet.",
+      "source_url": "https://en.wiktionary.org/wiki/liboke#Lingala"
+    },
+    {
+      "text": "The etymology of liboke indicates it was borrowed from the Bangi word liboke.",
+      "source_url": "https://en.wiktionary.org/wiki/liboke#Lingala"
+    }
+  ],
+  "related_english": [
+    "packet",
+    "wrapped food"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — liboke",
+      "url": "https://en.wiktionary.org/wiki/liboke#Lingala",
+      "license": "CC BY-SA 4.0",
+      "revid": 88249221
+    },
+    {
+      "title": "Wikipedia — Lingala",
+      "url": "https://en.wikipedia.org/wiki/Lingala",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382787277
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

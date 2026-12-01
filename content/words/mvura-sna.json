@@ -1,0 +1,91 @@
+{
+  "id": "mvura-sna",
+  "word": "mvura",
+  "transliteration": "mvura",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "water; rain",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Shona",
+    "native_name": "chiShona",
+    "iso639_3": "sna",
+    "family_path": [
+      "Niger-Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 14 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZW",
+      "name": "Zimbabwe",
+      "lat": -18.9,
+      "lon": 29.8
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -17.2,
+      "lon": 35.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*mbúdà",
+      "language": "Proto-Bantu",
+      "era": "unknown",
+      "note": "Derived from the Proto-Bantu root *mbúdà."
+    },
+    {
+      "form": "mvura",
+      "language": "Shona",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "In Shona, the word mvura serves as a single lexical item for both 'water' and 'rain'. This linguistic feature highlights the close relationship between the substance of water and the meteorological phenomenon of rainfall in the language. Shona is a Bantu language spoken by the Shona people primarily in Zimbabwe and Mozambique. The term is used to collectively describe Central Shonic varieties or specifically Standard Shona, which was codified in the mid-20th century. The broader Shonic group also includes Ndau and Kalanga languages. The single-word usage reflects how the language categorizes essential natural elements.",
+  "facts": [
+    {
+      "text": "The Shona word mvura means both 'water' and 'rain'.",
+      "source_url": "https://en.wiktionary.org/wiki/mvura#Shona"
+    },
+    {
+      "text": "The word mvura is derived from the Proto-Bantu form *mbúdà.",
+      "source_url": "https://en.wiktionary.org/wiki/mvura#Shona"
+    }
+  ],
+  "related_english": [
+    "water",
+    "rain"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mvura",
+      "url": "https://en.wiktionary.org/wiki/mvura#Shona",
+      "license": "CC BY-SA 4.0",
+      "revid": 85823652
+    },
+    {
+      "title": "Wikipedia — Shona language",
+      "url": "https://en.wikipedia.org/wiki/Shona language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386007425
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

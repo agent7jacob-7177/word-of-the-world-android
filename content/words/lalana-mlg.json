@@ -1,0 +1,91 @@
+{
+  "id": "lalana-mlg",
+  "word": "lalana",
+  "transliteration": "lalana",
+  "ipa": "[ˈla.lə.nə]",
+  "part_of_speech": "noun",
+  "meaning": "a road or path; also a law",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malagasy",
+    "native_name": "Malagasy",
+    "iso639_3": "mlg",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Barito"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 25 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MG",
+      "name": "Madagascar",
+      "lat": -18.87,
+      "lon": 46.67
+    }
+  ],
+  "continent": "Africa",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*zalan",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Malayo-Polynesian *zalan, from Proto-Austronesian *zalan."
+    },
+    {
+      "stage": 2,
+      "form": "la loi",
+      "language": "French",
+      "era": "unknown",
+      "note": "From French la loi."
+    }
+  ],
+  "culture": "Malagasy is an Austronesian language and dialect continuum spoken in Madagascar, serving as one of the two official languages alongside French. It is the westernmost Austronesian language, brought by speakers from the Sunda Islands around the 5th century AD. The standard variety, Official Malagasy, is based on the Merina dialect from the central plateau around Antananarivo. The language incorporates loanwords from Malay, Bantu, and Arabic, reflecting historical trade and settlement patterns.",
+  "facts": [
+    {
+      "text": "The word lalana in Malagasy means both a road or path and a law or the law.",
+      "source_url": "https://en.wiktionary.org/wiki/lalana#Malagasy"
+    },
+    {
+      "text": "The etymology of lalana traces back to Proto-Malayo-Polynesian *zalan and also includes a borrowing from French la loi.",
+      "source_url": "https://en.wiktionary.org/wiki/lalana#Malagasy"
+    }
+  ],
+  "related_english": [
+    "road",
+    "path",
+    "law"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lalana",
+      "url": "https://en.wiktionary.org/wiki/lalana#Malagasy",
+      "license": "CC BY-SA 4.0",
+      "revid": 95708804
+    },
+    {
+      "title": "Wikipedia — Malagasy language",
+      "url": "https://en.wikipedia.org/wiki/Malagasy language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384104365
+    },
+    {
+      "title": "Wikipedia — Lalana",
+      "url": "https://en.wikipedia.org/wiki/Lalana",
+      "license": "CC BY-SA 4.0",
+      "revid": 1374858448
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

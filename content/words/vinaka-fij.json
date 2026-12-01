@@ -1,0 +1,76 @@
+{
+  "id": "vinaka-fij",
+  "word": "vinaka",
+  "transliteration": "vinaka",
+  "ipa": "/βi.na.ka/",
+  "part_of_speech": "adjective",
+  "meaning": "good; today also used to say thank you",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Fijian",
+    "native_name": "Na vosa vaka-Viti",
+    "iso639_3": "fij",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "350,000–450,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "FJ",
+      "name": "Fiji",
+      "lat": -18.1,
+      "lon": 178.0
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "vina + ka",
+      "language": "Fijian",
+      "era": "unknown",
+      "note": "The word is formed from the components 'vina' and 'ka'."
+    }
+  ],
+  "culture": "In Fijian culture, the expression of gratitude has evolved over time. Traditionally, appreciation was shown through physical gestures, specifically soft claps of cupped hands, rather than verbal thanks. The use of the word 'vinaka' to mean 'thank you' is considered a modern adaptation influenced by European customs. Despite this shift, the word remains central to social interaction in Fiji, where Fijian is a national language alongside English and Fiji Hindi. The language itself is part of the Malayo-Polynesian family and is spoken by ethnic Fijians, with a standard form based on the Bau dialect.",
+  "facts": [
+    {
+      "text": "Traditionally, Fijians expressed appreciation through soft claps of cupped hands rather than verbal thanks.",
+      "source_url": "https://en.wiktionary.org/wiki/vinaka#Fijian"
+    },
+    {
+      "text": "The use of 'vinaka' as 'thank you' is a modernism influenced by European customs.",
+      "source_url": "https://en.wiktionary.org/wiki/vinaka#Fijian"
+    }
+  ],
+  "related_english": [
+    "good",
+    "thank you"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — vinaka",
+      "url": "https://en.wiktionary.org/wiki/vinaka#Fijian",
+      "license": "CC BY-SA 4.0",
+      "revid": 91821324
+    },
+    {
+      "title": "Wikipedia — Fijian language",
+      "url": "https://en.wikipedia.org/wiki/Fijian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385323322
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

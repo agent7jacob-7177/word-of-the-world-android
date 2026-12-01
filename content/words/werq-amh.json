@@ -1,0 +1,88 @@
+{
+  "id": "werq-amh",
+  "word": "ወርቅ",
+  "transliteration": "werq",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A precious yellow metal known as gold",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Amharic",
+    "native_name": "አማርኛ",
+    "iso639_3": "amh",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic"
+    ],
+    "script": "Ethiopic",
+    "speakers_approx": "over 58.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ET",
+      "name": "Ethiopia",
+      "lat": 9.145,
+      "lon": 40.489673
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*waraḳ-",
+      "language": "Proto-Semitic",
+      "era": "unknown",
+      "note": "From Proto-Semitic *waraḳ- (“green”). Cognates include Ge'ez ወርቅ (wärḳ) and Tigre ወርቅ (wärḳ)."
+    },
+    {
+      "form": "ወርቅ",
+      "language": "Amharic",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Amharic is an Ethio-Semitic language within the Semitic branch of the Afroasiatic family. It is spoken as a first language by the Habesha Amhara people and serves as a lingua franca for all other metropolitan populations in Ethiopia. The language serves as the official working language of the Ethiopian federal government and several federal regions. In 2020, it had over 33.7 million mother-tongue speakers, making it the largest and most widely spoken language in Ethiopia. It is also the second most widely spoken Semitic language globally after Arabic. Amharic is written left-to-right using an extended Geʽez script, known as Ethiopic script or fidäl, which functions as an abugida where consonant-vowel sequences are written as units.",
+  "facts": [
+    {
+      "text": "Amharic is spoken as a first language by the Habesha Amhara people and serves as a lingua franca for all other metropolitan populations in Ethiopia.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    },
+    {
+      "text": "In 2020, Amharic had over 33.7 million mother-tongue speakers, of which 31 million are ethnically Amhara, and more than 25.1 million second language speakers in 2019.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    },
+    {
+      "text": "Amharic is written left-to-right using an extended Geʽez script, known as Ethiopic script or fidäl, which is an abugida system.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    }
+  ],
+  "related_english": [
+    "gold"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ወርቅ",
+      "url": "https://en.wiktionary.org/wiki/ወርቅ#Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 90794715
+    },
+    {
+      "title": "Wikipedia — Amharic",
+      "url": "https://en.wikipedia.org/wiki/Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383295415
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

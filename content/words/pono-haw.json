@@ -1,0 +1,107 @@
+{
+  "id": "pono-haw",
+  "word": "pono",
+  "transliteration": "pono",
+  "ipa": "/ˈpo.no/",
+  "part_of_speech": "adjective",
+  "meaning": "righteousness, goodness and correct conduct; also well-being",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hawaiian",
+    "native_name": "‘ōlelo Hawai‘i",
+    "iso639_3": "haw",
+    "family_path": [
+      "Austronesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 300"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "Hawai‘i",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "Oceania",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*bənər",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "The ultimate source, with similarity to Malay benar considered accidental due to final *-r."
+    },
+    {
+      "stage": 2,
+      "form": "*bono(r)",
+      "language": "Proto-Oceanic",
+      "era": "unknown",
+      "note": "Probably an innovation of Eastern Polynesian; similarity to Malay benar is accidental due to final *-r."
+    },
+    {
+      "stage": 3,
+      "form": "*pono",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Polynesian *pono, from Proto-Oceanic *bono(r), from Proto-Malayo-Polynesian *bənər (compare with Malay benar). Probably an innovation of Eastern Polynesian, with the similarity being accide"
+    },
+    {
+      "form": "pono",
+      "language": "Hawaiian",
+      "era": "unknown",
+      "note": "",
+      "stage": 4
+    }
+  ],
+  "culture": "Hawaiian is a critically endangered Polynesian language native to the Hawaiian Islands and the historic language of the Hawaiian people. Alongside English, it holds official status in the U.S. state of Hawaiʻi. In 1896, the Republic of Hawaii passed Act 57, banning Hawaiian as the medium of instruction in public schools and punishing children for speaking it. Instruction resumed in 1987 after a 91-year gap. Public immersion preschools, known as Pūnana Leo, were established in 1984, leading to many fluent speakers among graduates. Despite these efforts, UNESCO still classifies the language as critically endangered.",
+  "facts": [
+    {
+      "text": "In Hawaiian, pono denotes righteousness, morality, goodness, excellence, correct procedure, true nature, rights, duty, prosperity, and well-being.",
+      "source_url": "https://en.wiktionary.org/wiki/pono#Hawaiian"
+    },
+    {
+      "text": "The word pono is derived from Proto-Polynesian *pono, which comes from Proto-Oceanic *bono(r) and Proto-Malayo-Polynesian *bənər.",
+      "source_url": "https://en.wiktionary.org/wiki/pono#Hawaiian"
+    }
+  ],
+  "related_english": [
+    "righteousness",
+    "morality",
+    "balance",
+    "well-being"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pono",
+      "url": "https://en.wiktionary.org/wiki/pono#Hawaiian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95923477
+    },
+    {
+      "title": "Wikipedia — Hawaiian language",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385298190
+    },
+    {
+      "title": "Wikipedia: Pono (word)",
+      "url": "https://en.wikipedia.org/wiki/Pono_(word)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382794081
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

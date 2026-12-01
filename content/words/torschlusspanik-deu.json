@@ -1,0 +1,105 @@
+{
+  "id": "torschlusspanik-deu",
+  "word": "Torschlusspanik",
+  "transliteration": "Torschlusspanik",
+  "ipa": "/toːɐ̯ʃlʊsˈpaːnɪk/",
+  "part_of_speech": "noun",
+  "meaning": "panic that the time to act is running out",
+  "literal_meaning": "gate-shut panic",
+  "example": null,
+  "language": {
+    "name": "German",
+    "native_name": "Deutsch",
+    "iso639_3": "deu",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 95 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DE",
+      "name": "Germany",
+      "lat": 51.1,
+      "lon": 10.3
+    }
+  ],
+  "continent": "Europe",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Tor",
+      "language": "German",
+      "era": "unknown",
+      "note": "The component meaning 'gate'."
+    },
+    {
+      "stage": 2,
+      "form": "Schluss",
+      "language": "German",
+      "era": "unknown",
+      "note": "The component meaning 'closing' or 'end'."
+    },
+    {
+      "stage": 3,
+      "form": "Panik",
+      "language": "German",
+      "era": "unknown",
+      "note": "The component meaning 'panic'."
+    },
+    {
+      "stage": 4,
+      "form": "Torschlusspanik",
+      "language": "German",
+      "era": "unknown",
+      "note": "A compound literally meaning 'gate-shut panic', referring to the fear caused by city gates being shut at nightfall."
+    }
+  ],
+  "culture": "Torschlusspanik is a German compound word that literally translates to 'gate-shut panic'. It originates from the historical practice of closing city gates at nightfall, a measure taken for safety reasons. This practice meant that latecomers were left outside the city walls, exposing them to various dangers. The term captures the specific anxiety of realizing that time to act is running out, metaphorically linking the physical danger of being locked out with the psychological fear of missed opportunities or impending negative consequences.",
+  "facts": [
+    {
+      "text": "Torschlusspanik literally means 'gate-shut panic' and refers to the fear that time to act is running out.",
+      "source_url": "https://en.wiktionary.org/wiki/Torschlusspanik#German"
+    },
+    {
+      "text": "The word originates from the practice of city gates being shut at nightfall, which left latecomers no choice but to stay outside and face various dangers.",
+      "source_url": "https://en.wiktionary.org/wiki/Torschlusspanik#German"
+    }
+  ],
+  "related_english": [
+    "eleventh hour panic",
+    "fear of missing out",
+    "panic of running out of time"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Torschlusspanik",
+      "url": "https://en.wiktionary.org/wiki/Torschlusspanik#German",
+      "license": "CC BY-SA 4.0",
+      "revid": 87028736
+    },
+    {
+      "title": "Wikipedia — German language",
+      "url": "https://en.wikipedia.org/wiki/German language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388632188
+    },
+    {
+      "title": "Wikipedia — Torschlusspanik",
+      "url": "https://en.wikipedia.org/wiki/Torschlusspanik",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

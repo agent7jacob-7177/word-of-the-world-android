@@ -1,0 +1,94 @@
+{
+  "id": "pohoda-ces",
+  "word": "pohoda",
+  "transliteration": "pohoda",
+  "ipa": "[ˈpoɦoda]",
+  "part_of_speech": "noun",
+  "meaning": "ease, comfort, or relaxation",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Czech",
+    "native_name": "čeština",
+    "iso639_3": "ces",
+    "family_path": [
+      "West Slavic",
+      "Czech–Slovak"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 12 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CZ",
+      "name": "Czech Republic",
+      "lat": 49.8,
+      "lon": 15.3
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "po",
+      "language": "Czech",
+      "era": "unknown",
+      "note": "Prefix."
+    },
+    {
+      "stage": 2,
+      "form": "hodit",
+      "language": "Czech",
+      "era": "unknown",
+      "note": "Verb."
+    }
+  ],
+  "culture": "The word pohoda conveys a sense of ease or relaxation and is used in both Czech and Slovak. It serves as the name for Pohoda, a prominent open-air summer music festival in Slovakia that began in 1997. Held annually at Trenčín Airport, the event is recognized as the largest Slovak music event and features a diverse programme including rock, pop, electronic, and folk music, alongside contemporary art forms such as theatre, film, and stand-up comedy. The festival has grown to host over 130 performers annually and is considered one of the best-known cultural brands in Slovakia, having received international recognition for its medium-sized festival status.",
+  "facts": [
+    {
+      "text": "The word pohoda means ease or relax in the Slovak and Czech languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Pohoda (music festival)"
+    },
+    {
+      "text": "Czech is a West Slavic language spoken by over 12 million people, serving as the official language of the Czech Republic.",
+      "source_url": "https://en.wikipedia.org/wiki/Czech language"
+    },
+    {
+      "text": "Pohoda is an open-air summer music festival in Slovakia, first organized in 1997 in Trenčín and held at Trenčín Airport since 2004.",
+      "source_url": "https://en.wikipedia.org/wiki/Pohoda (music festival)"
+    }
+  ],
+  "related_english": [
+    "ease",
+    "relax",
+    "comfort"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pohoda",
+      "url": "https://en.wiktionary.org/wiki/pohoda#Czech",
+      "license": "CC BY-SA 4.0",
+      "revid": 91099961
+    },
+    {
+      "title": "Wikipedia — Czech language",
+      "url": "https://en.wikipedia.org/wiki/Czech language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386244149
+    },
+    {
+      "title": "Wikipedia — Pohoda (music festival)",
+      "url": "https://en.wikipedia.org/wiki/Pohoda (music festival)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383681723
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "shikamoo-swh",
+  "word": "shikamoo",
+  "transliteration": "shikamoo",
+  "ipa": null,
+  "part_of_speech": "interjection",
+  "meaning": "a respectful greeting to someone of higher standing",
+  "literal_meaning": "to fall at one's feet",
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.369,
+      "lon": 34.886
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": -0.023,
+      "lon": 37.906
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -18.665,
+      "lon": 35.529
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "shikamoo",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "A shortening of -shika miguu ya (\"to fall at one's feet\")."
+    }
+  ],
+  "culture": "Shikamoo is a Swahili greeting used by an inferior to greet a superior. Swahili, also known as Kiswahili, is a Bantu language originally spoken by the Swahili people, primarily in Tanzania, Kenya, and Mozambique. It has significant Arabic influence, with about 40% of its vocabulary consisting of Arabic loanwords. Swahili serves as a lingua franca in East Africa and is one of the official languages of the East African Community alongside English and French.",
+  "facts": [
+    {
+      "text": "Shikamoo is used by an inferior to greet a superior.",
+      "source_url": "https://en.wiktionary.org/wiki/shikamoo#Swahili"
+    },
+    {
+      "text": "Swahili is a Bantu language originally spoken by the Swahili people, found primarily in Tanzania, Kenya, and Mozambique.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "Estimates of Swahili speakers range from 40 million to 200 million, with most native speakers residing in Tanzania and Kenya.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "Swahili is one of three official languages of the East African Community, alongside English and French.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    }
+  ],
+  "related_english": [
+    "greeting",
+    "respect",
+    "elder"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — shikamoo",
+      "url": "https://en.wiktionary.org/wiki/shikamoo#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 91957693
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

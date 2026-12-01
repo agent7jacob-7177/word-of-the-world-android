@@ -1,0 +1,93 @@
+{
+  "id": "wahala-pcm",
+  "word": "wahala",
+  "transliteration": "wahala",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "trouble, suffering, problem, bad luck",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Nigerian Pidgin",
+    "native_name": "Nigerian Pidgin",
+    "iso639_3": "pcm",
+    "family_path": [
+      "English-based creole"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 4.65 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NG",
+      "name": "Nigeria",
+      "lat": 9.5,
+      "lon": 8.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "wàhalā̀",
+      "language": "Hausa",
+      "era": "unknown",
+      "note": "From Arabic وَهْلَة (wahla, “fright, terror”)."
+    },
+    {
+      "stage": 2,
+      "form": "wàhálà",
+      "language": "Yoruba",
+      "era": "unknown",
+      "note": "From Hausa wàhalā̀."
+    },
+    {
+      "stage": 3,
+      "form": "wahala",
+      "language": "Nigerian Pidgin",
+      "era": "unknown",
+      "note": "From Yoruba wàhálà."
+    }
+  ],
+  "culture": "Nigerian Pidgin, also known as Naijá, is an English-based creole serving as a lingua franca across Nigeria. It emerged in the 17th and 18th centuries through contact between colonizing Britons and African slavers. It has the widest geographical coverage and largest speaker base in Nigeria besides English. Variations are also spoken in Benin, Ghana, and Cameroon.",
+  "facts": [
+    {
+      "text": "The word wahala in Nigerian Pidgin means trouble, suffering, problem, or bad luck.",
+      "source_url": "https://en.wiktionary.org/wiki/wahala#Nigerian Pidgin"
+    },
+    {
+      "text": "The etymology traces back to Yoruba wàhálà, which comes from Hausa wàhalā̀, ultimately from Arabic وَهْلَة (wahla, “fright, terror”).",
+      "source_url": "https://en.wiktionary.org/wiki/wahala#Nigerian Pidgin"
+    }
+  ],
+  "related_english": [
+    "trouble",
+    "suffering",
+    "problem",
+    "bad luck"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — wahala",
+      "url": "https://en.wiktionary.org/wiki/wahala#Nigerian Pidgin",
+      "license": "CC BY-SA 4.0",
+      "revid": 91796090
+    },
+    {
+      "title": "Wikipedia — Nigerian Pidgin",
+      "url": "https://en.wikipedia.org/wiki/Nigerian Pidgin",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388416617
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

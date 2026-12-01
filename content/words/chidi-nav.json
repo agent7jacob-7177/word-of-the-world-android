@@ -1,0 +1,90 @@
+{
+  "id": "chidi-nav",
+  "word": "chidí",
+  "transliteration": "chidí",
+  "ipa": "/t͡ʃʰɪ̀tɪ́/",
+  "part_of_speech": "noun",
+  "meaning": "automobile, car, truck, vehicle",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Navajo",
+    "native_name": "Diné bizaad",
+    "iso639_3": "nav",
+    "family_path": [
+      "Na-Dené",
+      "Athabaskan",
+      "Southern Athabaskan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "almost 170,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 36.0,
+      "lon": -109.0
+    }
+  ],
+  "continent": "North America",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "chid + -í",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "Possibly from chid, imitative of the sound of a Ford Model T engine, and the nominalizing suffix -í, meaning roughly \"chugger\"."
+    },
+    {
+      "stage": 2,
+      "form": "shichid",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "Alternatively derived from the neuter perfective verb shichid (“it sits squatting”)."
+    }
+  ],
+  "culture": "Navajo (Diné bizaad) is a Southern Athabaskan language of the Na-Dené family, spoken primarily in the Southwestern United States, especially within the Navajo Nation. It is one of the most widely spoken Native American languages. Most Navajo vocabulary is Athabaskan in origin, as the language has been conservative with loanwords due to its highly complex noun morphology. The word chidí, meaning automobile, is possibly derived from chid, imitative of the sound of a Ford Model T engine, and the nominalizing suffix -í.",
+  "facts": [
+    {
+      "text": "Navajo is a Southern Athabaskan language of the Na-Dené family, spoken primarily in the Southwestern United States, especially in the Navajo Nation.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    },
+    {
+      "text": "Most Navajo vocabulary is Athabaskan in origin, as the language has been conservative with loanwords due to its highly complex noun morphology.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    },
+    {
+      "text": "Chidí is possibly derived from chid, imitative of the sound of a Ford Model T engine, and the nominalizing suffix -í, meaning roughly \"chugger\".",
+      "source_url": "https://en.wiktionary.org/wiki/chidí#Navajo"
+    }
+  ],
+  "related_english": [
+    "automobile",
+    "car",
+    "truck",
+    "vehicle"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — chidí",
+      "url": "https://en.wiktionary.org/wiki/chidí#Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 92062261
+    },
+    {
+      "title": "Wikipedia — Navajo language",
+      "url": "https://en.wikipedia.org/wiki/Navajo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386907143
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

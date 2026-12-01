@@ -1,0 +1,88 @@
+{
+  "id": "badgir-pes",
+  "word": "بادگیر",
+  "transliteration": "badgir",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "windcatcher",
+  "literal_meaning": "wind catcher",
+  "example": null,
+  "language": {
+    "name": "Persian",
+    "native_name": "فارسی",
+    "iso639_3": "pes",
+    "family_path": [
+      "Indo-European",
+      "Iranian",
+      "Western Iranian"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 91 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IR",
+      "name": "Iran",
+      "lat": 32.4279,
+      "lon": 53.688
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "باد + گیر",
+      "language": "Persian",
+      "era": "unknown",
+      "note": "A compound of bâd (wind) and gir (catcher)."
+    }
+  ],
+  "culture": "The term badgir refers to a traditional architectural element used to create cross ventilation and passive cooling in buildings. These structures are widely used in North Africa, West Asia, and South Asia, relying on local weather and microclimate conditions for their design. Historically neglected in the late 20th century, windcatchers have seen a resurgence in the early 21st century as architects seek to increase ventilation and reduce power demand for air-conditioning. Unlike powered systems, windcatchers are silent and continue to function during electrical grid failures, offering a sustainable cooling solution that integrates with the natural environment.",
+  "facts": [
+    {
+      "text": "The Persian word badgir translates to windcatcher, a traditional architectural element used to create cross ventilation and passive cooling in buildings.",
+      "source_url": "https://en.wiktionary.org/wiki/بادگیر#Persian"
+    },
+    {
+      "text": "Windcatchers are widely used in North Africa, West Asia, and South Asia, with designs varying based on local prevailing winds, altitude changes, and humidity levels.",
+      "source_url": "https://en.wikipedia.org/wiki/Windcatcher"
+    },
+    {
+      "text": "The construction cost for a windcatcher-ventilated building is generally less than that of a similar building with conventional HVAC systems, and maintenance costs are lower.",
+      "source_url": "https://en.wikipedia.org/wiki/Windcatcher"
+    }
+  ],
+  "related_english": [
+    "windcatcher",
+    "wind tower",
+    "wind scoop"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — بادگیر",
+      "url": "https://en.wiktionary.org/wiki/بادگیر#Persian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92021349
+    },
+    {
+      "title": "Wikipedia — Persian language",
+      "url": "https://en.wikipedia.org/wiki/Persian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388701550
+    },
+    {
+      "title": "Wikipedia — Windcatcher",
+      "url": "https://en.wikipedia.org/wiki/Windcatcher",
+      "license": "CC BY-SA 4.0",
+      "revid": 1359825960
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

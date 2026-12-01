@@ -1,0 +1,91 @@
+{
+  "id": "xeer-som",
+  "word": "xeer",
+  "transliteration": "xeer",
+  "ipa": "/ˈħɛ̂ːr/",
+  "part_of_speech": "noun",
+  "meaning": "tribal law",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Somali",
+    "native_name": "Af Soomaali",
+    "iso639_3": "som",
+    "family_path": [
+      "Afroasiatic",
+      "Cushitic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 24 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SO",
+      "name": "Somalia",
+      "lat": 4.8,
+      "lon": 45.7
+    }
+  ],
+  "continent": "Africa",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "xeer",
+      "language": "Somali",
+      "era": "unknown",
+      "note": "Cognate with Maay heer, Dabarre heer (“custom”) and Oromo heera (“constitution, laws, principles”)."
+    }
+  ],
+  "culture": "Xeer is the traditional legal system used by Somalis in Djibouti, Somalia, Somaliland, the Somali Region of Ethiopia, and the North Eastern Province in Kenya. It is one of the three systems from which formal Somali law draws inspiration, alongside civil law and Islamic law. The system is believed to pre-date Islam, though it incorporates many Islamic legal principles. Under Xeer, elders known as xeer begti serve as mediator judges to settle court cases, taking precedent and custom into account. The system is polycentric, meaning different groups within Somali society have different interpretations of Xeer.",
+  "facts": [
+    {
+      "text": "Xeer is the traditional legal system used by Somalis in Djibouti, Somalia, Somaliland, the Somali Region of Ethiopia, and the North Eastern Province in Kenya.",
+      "source_url": "https://en.wikipedia.org/wiki/Xeer"
+    },
+    {
+      "text": "It is one of the three systems from which formal Somali law draws its inspiration, the others being civil law and Islamic law.",
+      "source_url": "https://en.wikipedia.org/wiki/Xeer"
+    },
+    {
+      "text": "Under this system, the elders, known as the xeer begti, serve as mediator judges and help settle court cases, taking precedent and custom into account.",
+      "source_url": "https://en.wikipedia.org/wiki/Xeer"
+    },
+    {
+      "text": "Xeer is polycentric in that different groups within Somali society have different interpretations of xeer.",
+      "source_url": "https://en.wikipedia.org/wiki/Xeer"
+    }
+  ],
+  "related_english": [
+    "customary law",
+    "tribal law",
+    "legal system"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — xeer",
+      "url": "https://en.wiktionary.org/wiki/xeer#Somali",
+      "license": "CC BY-SA 4.0",
+      "revid": 95735304
+    },
+    {
+      "title": "Wikipedia — Somali language",
+      "url": "https://en.wikipedia.org/wiki/Somali language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383459265
+    },
+    {
+      "title": "Wikipedia — Xeer",
+      "url": "https://en.wikipedia.org/wiki/Xeer",
+      "license": "CC BY-SA 4.0",
+      "revid": 1340143740
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

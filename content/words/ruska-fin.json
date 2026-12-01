@@ -1,0 +1,83 @@
+{
+  "id": "ruska-fin",
+  "word": "ruska",
+  "transliteration": "ruska",
+  "ipa": "/ˈruskɑ/",
+  "part_of_speech": "noun",
+  "meaning": "autumn foliage; the bright leaf colours of autumn",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Finnish",
+    "native_name": "suomi",
+    "iso639_3": "fin",
+    "family_path": [
+      "Uralic",
+      "Finnic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "FI",
+      "name": "Finland",
+      "lat": 64.5,
+      "lon": 26.2
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ruska",
+      "language": "Finnish",
+      "era": "unknown",
+      "note": "Borrowed from a Sami language, compare Northern Sami ruškat."
+    }
+  ],
+  "culture": "The word ruska refers to the bright autumn colours of deciduous trees and other plants in Finland. It is a significant seasonal marker in the country, where Finnish is an official language alongside Swedish. The term captures the visual phenomenon of fall foliage, which is a notable natural feature in the northern regions where Finnish is spoken. The language itself is a Finnic language of the Uralic family, typologically agglutinative, and uses a Latin-script alphabet derived from the Swedish alphabet. Finnish is spoken by the majority of the population in Finland and by ethnic Finns outside of Finland, as well as by minority groups in Sweden and Norway.",
+  "facts": [
+    {
+      "text": "Ruska denotes the brightly colored leaves of deciduous trees and other plants that appear in the autumn.",
+      "source_url": "https://en.wiktionary.org/wiki/ruska#Finnish"
+    },
+    {
+      "text": "The etymology of ruska is from a Sami language, with a comparison to Northern Sami ruškat.",
+      "source_url": "https://en.wiktionary.org/wiki/ruska#Finnish"
+    }
+  ],
+  "related_english": [
+    "autumn foliage",
+    "fall foliage",
+    "autumn colours"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ruska",
+      "url": "https://en.wiktionary.org/wiki/ruska#Finnish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95117390
+    },
+    {
+      "title": "Wikipedia — Finnish language",
+      "url": "https://en.wikipedia.org/wiki/Finnish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386792229
+    },
+    {
+      "title": "Wikipedia — Ruska (philosophy)",
+      "url": "https://en.wikipedia.org/wiki/Ruska (philosophy)",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

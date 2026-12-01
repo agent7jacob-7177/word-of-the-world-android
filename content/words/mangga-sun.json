@@ -1,0 +1,83 @@
+{
+  "id": "mangga-sun",
+  "word": "mangga",
+  "transliteration": "mangga",
+  "ipa": null,
+  "part_of_speech": "interjection",
+  "meaning": "please, go ahead; help yourself (said when offering something or giving permission)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sundanese",
+    "native_name": "Basa Sunda",
+    "iso639_3": "sun",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin, Sundanese script, Pegon script",
+    "speakers_approx": "about 32 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ID",
+      "name": "Indonesia",
+      "lat": -6.2,
+      "lon": 106.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sumangga",
+      "language": "Sundanese",
+      "era": "unknown",
+      "note": "Either a clipping of sumangga or borrowed from Javanese mangga."
+    },
+    {
+      "stage": 2,
+      "form": "mangga",
+      "language": "Javanese",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Sundanese, also known by the endonym Basa Sunda, is an Austronesian language spoken primarily by the Sundanese people in the western third of Java, Indonesia. Approximately 32 million native speakers represent about 15% of the country's total population. The language is written using the Sundanese script (ᮘᮞ ᮞᮥᮔ᮪ᮓ) and the Pegon script (بَاسَا سُوْندَا).",
+  "facts": [
+    {
+      "text": "Mangga is defined as 'please (go ahead); help yourself; certainly you may; here you are' when offering something or permissions.",
+      "source_url": "https://en.wiktionary.org/wiki/mangga#Sundanese"
+    },
+    {
+      "text": "The etymology of mangga is either a clipping of sumangga or a borrowing from Javanese ꦩꦁꦒ (mangga).",
+      "source_url": "https://en.wiktionary.org/wiki/mangga#Sundanese"
+    }
+  ],
+  "related_english": [
+    "please",
+    "go ahead",
+    "help yourself"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mangga",
+      "url": "https://en.wiktionary.org/wiki/mangga#Sundanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95735809
+    },
+    {
+      "title": "Wikipedia — Sundanese language",
+      "url": "https://en.wikipedia.org/wiki/Sundanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387405724
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

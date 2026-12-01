@@ -1,0 +1,107 @@
+{
+  "id": "schadenfreude-deu",
+  "word": "Schadenfreude",
+  "transliteration": "Schadenfreude",
+  "ipa": "/ˈʃaːdənˌfʁɔɪ̯də/",
+  "part_of_speech": "noun",
+  "meaning": "Malicious enjoyment derived from observing someone else's misfortune; gloating",
+  "literal_meaning": "harm-joy",
+  "example": null,
+  "language": {
+    "name": "German",
+    "native_name": "Deutsch",
+    "iso639_3": "deu",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 95 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DE",
+      "name": "Germany",
+      "lat": 51.1,
+      "lon": 10.3
+    },
+    {
+      "country_iso2": "AT",
+      "name": "Austria",
+      "lat": 47.6,
+      "lon": 14.1
+    },
+    {
+      "country_iso2": "CH",
+      "name": "Switzerland",
+      "lat": 46.8,
+      "lon": 8.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Schaden",
+      "language": "German",
+      "era": "unknown",
+      "note": "Damage, harm, or mishap."
+    },
+    {
+      "stage": 2,
+      "form": "Freude",
+      "language": "German",
+      "era": "unknown",
+      "note": "Joy."
+    }
+  ],
+  "culture": "Schadenfreude is a loanword from German that has been adopted into English to describe the experience of pleasure or self-satisfaction that comes from learning of the troubles, failures, or humiliation of another. The concept is considered an important social emotion that may help establish \"inequity aversion\" in humans, with studies detecting its presence in children as young as two years old. While the English language often uses the word \"gloat\" as a close equivalent, the German term captures a specific nuance of malicious enjoyment derived from observing the misfortunes of others.",
+  "facts": [
+    {
+      "text": "Schadenfreude is the experience of pleasure, joy, or self-satisfaction that comes from learning of the troubles, failures, pain, suffering, or humiliation of another.",
+      "source_url": "https://en.wikipedia.org/wiki/Schadenfreude"
+    },
+    {
+      "text": "Schadenfreude has been detected in children as young as two years old and may be an important social emotion establishing \"inequity aversion\".",
+      "source_url": "https://en.wikipedia.org/wiki/Schadenfreude"
+    },
+    {
+      "text": "The word is a compound of Schaden (\"damage, harm, mishap\") and Freude (\"joy\").",
+      "source_url": "https://en.wiktionary.org/wiki/Schadenfreude#German"
+    }
+  ],
+  "related_english": [
+    "gloat",
+    "malicious enjoyment",
+    "schadenfreude"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Schadenfreude",
+      "url": "https://en.wiktionary.org/wiki/Schadenfreude#German",
+      "license": "CC BY-SA 4.0",
+      "revid": 93590458
+    },
+    {
+      "title": "Wikipedia — German language",
+      "url": "https://en.wikipedia.org/wiki/German language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388632188
+    },
+    {
+      "title": "Wikipedia — Schadenfreude",
+      "url": "https://en.wikipedia.org/wiki/Schadenfreude",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388332897
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

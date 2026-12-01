@@ -1,0 +1,92 @@
+{
+  "id": "mahalla-uzb",
+  "word": "mahalla",
+  "transliteration": "mahalla",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "quarter, district",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Uzbek",
+    "native_name": "O'zbek",
+    "iso639_3": "uzb",
+    "family_path": [
+      "Turkic",
+      "Karluk"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 36 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "UZ",
+      "name": "Uzbekistan",
+      "lat": 41.4,
+      "lon": 64.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "مَحَلَّة (maḥalla)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Arabic, originally denoting a place where one makes a halt."
+    },
+    {
+      "form": "mahalla",
+      "language": "Uzbek",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "In Uzbekistan, the mahalla represents a close-knit neighborhood community, reflecting the word's meaning of a quarter or district. The term originates from Arabic, where it comes from the root ḥ-l-l, originally denoting a place where one makes a halt. It has been variously translated as district, quarter, ward, or neighborhood across many parts of the Arab world, the Balkans, West and Central Asia, and the Indian subcontinent. In the Maghreb, the term historically referred to a military formation or campaign for tax collection. Uzbek, a Karluk Turkic language, has absorbed external influences from Persian, Russian, and Arabic, with the word mahalla illustrating the linguistic contact in the region. The language is spoken by over 36 million people and is the official language of the Republic of Uzbekistan.",
+  "facts": [
+    {
+      "text": "Mahalla is an Uzbek word borrowed from Arabic مَحَلَّة (maḥalla), meaning quarter or district.",
+      "source_url": "https://en.wiktionary.org/wiki/mahalla#Uzbek"
+    },
+    {
+      "text": "The Arabic word mahalla comes from the root ḥ-l-l, originally denoting a place where one makes a halt.",
+      "source_url": "https://en.wikipedia.org/wiki/Mahalla"
+    }
+  ],
+  "related_english": [
+    "quarter",
+    "district",
+    "neighborhood"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mahalla",
+      "url": "https://en.wiktionary.org/wiki/mahalla#Uzbek",
+      "license": "CC BY-SA 4.0",
+      "revid": 92032623
+    },
+    {
+      "title": "Wikipedia — Uzbek language",
+      "url": "https://en.wikipedia.org/wiki/Uzbek language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388146569
+    },
+    {
+      "title": "Wikipedia — Mahalla",
+      "url": "https://en.wikipedia.org/wiki/Mahalla",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382713443
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

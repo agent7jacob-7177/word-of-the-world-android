@@ -1,0 +1,77 @@
+{
+  "id": "krengjai-tha",
+  "word": "เกรงใจ",
+  "transliteration": "krengjai",
+  "ipa": "/kreːŋ˧.t͡ɕaj˧/",
+  "part_of_speech": "verb",
+  "meaning": "to be considerate, respectful and thoughtful of someone's feelings",
+  "literal_meaning": "fear heart",
+  "example": null,
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso639_3": "tha",
+    "family_path": [
+      "Kra–Dai",
+      "Tai"
+    ],
+    "script": "Thai",
+    "speakers_approx": "about 27 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TH",
+      "name": "Thailand",
+      "lat": 15.87,
+      "lon": 100.99
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "เกรง + ใจ",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "From เกรง (to fear; to worry) + ใจ (heart; mind; etc)."
+    }
+  ],
+  "culture": "The term krengjai refers to the feeling of not wanting to disturb or cause inconvenience to someone through one's request or action. This concept is embedded in the Thai language, which is the sole official language of Thailand and spoken by the vast majority of the population, including Central Thai, Mon, Lao Wiang, and Phuan people. Thai is a tonal and analytic language with a complex orthography, serving as the dominant medium for television, education, and news. The word belongs to this linguistic context, where interpersonal interactions are shaped by the language's sociolinguistic factors such as age, gender, and class.",
+  "facts": [
+    {
+      "text": "The term refers to the feeling of not wanting to disturb or cause inconvenience to someone through one's request or action.",
+      "source_url": "https://en.wiktionary.org/wiki/เกรงใจ#Thai"
+    },
+    {
+      "text": "The word is etymologically derived from the combination of เกรง (to fear; to worry) and ใจ (heart; mind; etc).",
+      "source_url": "https://en.wiktionary.org/wiki/เกรงใจ#Thai"
+    }
+  ],
+  "related_english": [
+    "considerate",
+    "respectful",
+    "thoughtful"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — เกรงใจ",
+      "url": "https://en.wiktionary.org/wiki/เกรงใจ#Thai",
+      "license": "CC BY-SA 4.0",
+      "revid": 89641601
+    },
+    {
+      "title": "Wikipedia — Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386888127
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

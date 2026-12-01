@@ -1,0 +1,83 @@
+{
+  "id": "thekku-mal",
+  "word": "തേക്ക്",
+  "transliteration": "thekku",
+  "ipa": "/t̪eːkkɨ/",
+  "part_of_speech": "noun",
+  "meaning": "the teak tree, and its timber",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malayalam",
+    "native_name": "മലയാളം",
+    "iso639_3": "mal",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Malayalam",
+    "speakers_approx": "about 37 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 10.0,
+      "lon": 77.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*tēnkk-",
+      "language": "Proto-Dravidian",
+      "era": "unknown",
+      "note": "Inherited from Proto-Dravidian *tēnkk- (“teak”). Cognate with Kannada, Tamil, Telugu, and other Dravidian languages."
+    },
+    {
+      "form": "തേക്ക്",
+      "language": "Malayalam",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word തേക്ക് (thekku) refers to the teak tree, a tropical deciduous species valued for its durable timber. This Dravidian term is used in Malayalam, a language primarily spoken by the Malayali people in the Indian state of Kerala and the union territories of Lakshadweep and Puducherry. Malayalam holds official status in these regions and is recognized as one of India's 22 scheduled languages and 11 classical languages. The language has a rich literary tradition, with the oldest extant literary work being Ramacharitam from the late 12th or early 13th century.",
+  "facts": [
+    {
+      "text": "തേക്ക് (thekku) is a Malayalam word inherited from Proto-Dravidian *tēnkk-, meaning teak, and is cognate with words in Kannada, Tamil, Telugu, and other Dravidian languages.",
+      "source_url": "https://en.wiktionary.org/wiki/തേക്ക്#Malayalam"
+    },
+    {
+      "text": "Malayalam is a Dravidian language primarily spoken by the Malayali people in the Indian state of Kerala and the union territories of Lakshadweep and Puducherry.",
+      "source_url": "https://en.wikipedia.org/wiki/Malayalam"
+    }
+  ],
+  "related_english": [
+    "teak"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — തേക്ക്",
+      "url": "https://en.wiktionary.org/wiki/തേക്ക്#Malayalam",
+      "license": "CC BY-SA 4.0",
+      "revid": 93719087
+    },
+    {
+      "title": "Wikipedia — Malayalam",
+      "url": "https://en.wikipedia.org/wiki/Malayalam",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387794503
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

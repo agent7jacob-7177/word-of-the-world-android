@@ -1,0 +1,83 @@
+{
+  "id": "kaluguran-pam",
+  "word": "kaluguran",
+  "transliteration": "kaluguran",
+  "ipa": "/kəlʊɡʊˈɾan/ [kə.lʊ.ɡʊˈɾaːn]",
+  "part_of_speech": "noun",
+  "meaning": "love, or a beloved; also a dear friend",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kapampangan",
+    "native_name": "Amánung Sísuan",
+    "iso639_3": "pam",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 2.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 11.8,
+      "lon": 122.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "lugud + ka- -an",
+      "language": "Kapampangan",
+      "era": "unknown",
+      "note": "Derived from the root lugud with the affixes ka- and -an."
+    }
+  ],
+  "culture": "Kapampangan, also known honorifically as Amánung Sísuan or 'breastfed, or nurtured, language', is one of the eight major languages of the Philippines. It serves as the primary language for the Kapampangan ethnic group residing in the province of Pampanga and southern Tarlac on Luzon's central plains. The language is also spoken in neighboring provinces including northeastern Bataan, Bulacan, Nueva Ecija, and Zambales, and is used as a second language by some Aeta groups in Central Luzon.",
+  "facts": [
+    {
+      "text": "Kaluguran is derived from the root lugud with the affixes ka- and -an.",
+      "source_url": "https://en.wiktionary.org/wiki/kaluguran#Kapampangan"
+    },
+    {
+      "text": "Kaluguran means love, lover, beloved, dear, friend, or pal.",
+      "source_url": "https://en.wiktionary.org/wiki/kaluguran#Kapampangan"
+    }
+  ],
+  "related_english": [
+    "love",
+    "lover",
+    "friend",
+    "pal"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kaluguran",
+      "url": "https://en.wiktionary.org/wiki/kaluguran#Kapampangan",
+      "license": "CC BY-SA 4.0",
+      "revid": 93498212
+    },
+    {
+      "title": "Wikipedia — Kapampangan language",
+      "url": "https://en.wikipedia.org/wiki/Kapampangan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382266462
+    },
+    {
+      "title": "Wikipedia — Kaluguran",
+      "url": "https://en.wikipedia.org/wiki/Kaluguran",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

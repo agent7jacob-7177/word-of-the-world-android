@@ -1,0 +1,80 @@
+{
+  "id": "cacahuatl-nci",
+  "word": "cacahuatl",
+  "transliteration": "cacahuatl",
+  "ipa": "[ka.ˈka.wat͡ɬ]",
+  "part_of_speech": "noun",
+  "meaning": "cacao, cocoa bean",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Classical Nahuatl",
+    "native_name": "Classical Nahuatl",
+    "iso639_3": "nci",
+    "family_path": [
+      "Uto-Aztecan",
+      "Nahuan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 23.9,
+      "lon": -102.6
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kakawa-tl",
+      "language": "Proto-Nahuan",
+      "era": "unknown",
+      "note": "From Proto-Nahuan *kakawa-tl, ultimately a borrowing from Proto-Mixe-Zoquean *kakawa +‎ -tl (absolutive noun suffix)."
+    }
+  ],
+  "culture": "Classical Nahuatl, also known as Aztec or Nahuatl, was spoken in the Valley of Mexico and central Mexico as a lingua franca during the 16th-century Spanish conquest of the Aztec Empire. Although classified as extinct, the language survived through written sources transcribed by Nahua peoples and Spaniards using the Latin script. These texts are sometimes referred to as Codical Nahuatl when using the Aztec script in Mesoamerican codices, or Colonial Nahuatl when written in post-conquest documents. The language remained dominant until Mexico's independence in 1821, after which it was largely displaced by Spanish, eventually evolving into modern Nahuan languages.",
+  "facts": [
+    {
+      "text": "Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
+    },
+    {
+      "text": "Classical Nahuatl survived through a multitude of written sources transcribed by Nahua peoples and Spaniards in the Latin script.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
+    },
+    {
+      "text": "The word cacahuatl is derived from Proto-Nahuan *kakawa-tl, which is a borrowing from Proto-Mixe-Zoquean *kakawa plus the absolutive noun suffix -tl.",
+      "source_url": "https://en.wiktionary.org/wiki/cacahuatl#Classical Nahuatl"
+    }
+  ],
+  "related_english": [
+    "cacao",
+    "cocoa bean"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — cacahuatl",
+      "url": "https://en.wiktionary.org/wiki/cacahuatl#Classical Nahuatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 88609551
+    },
+    {
+      "title": "Wikipedia — Classical Nahuatl",
+      "url": "https://en.wikipedia.org/wiki/Classical Nahuatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386254858
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

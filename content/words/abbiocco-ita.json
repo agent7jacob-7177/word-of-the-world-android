@@ -1,0 +1,78 @@
+{
+  "id": "abbiocco-ita",
+  "word": "abbiocco",
+  "transliteration": "abbiocco",
+  "ipa": "/abˈbjɔk.ko/",
+  "part_of_speech": "noun",
+  "meaning": "fit of drowsiness, tiredness, especially after a meal",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Italian",
+    "native_name": "italiano",
+    "iso639_3": "ita",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "68–85 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IT",
+      "name": "Italy",
+      "lat": 41.9,
+      "lon": 12.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "abbioccare",
+      "language": "Italian",
+      "era": "unknown",
+      "note": "Deverbal from abbioccarsi (“to fall asleep”) +‎ -o."
+    }
+  ],
+  "culture": "Abbiocco is an Italian word. Italian is a Romance language of the Indo-European language family. It is a standardised form of literary Florentine Tuscan and, together with Sardinian, is the least differentiated Romance language from Latin by most measures. Current estimates indicate that between 68 and 85 million people speak Italian, including approximately 64 million native speakers as of 2024. Italian is an official language in Italy, San Marino, Switzerland, and Vatican City, and has official minority status in several other countries. Almost all native Italian words end with vowels, and the language has a 7-vowel sound system.",
+  "facts": [
+    {
+      "text": "Abbiocco is defined as a fit of drowsiness or tiredness, especially after a meal.",
+      "source_url": "https://en.wiktionary.org/wiki/abbiocco#Italian"
+    },
+    {
+      "text": "The word is derived from abbioccarsi (to fall asleep) plus the suffix -o.",
+      "source_url": "https://en.wiktionary.org/wiki/abbiocco#Italian"
+    }
+  ],
+  "related_english": [
+    "postprandial somnolence",
+    "food coma",
+    "drowsiness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — abbiocco",
+      "url": "https://en.wiktionary.org/wiki/abbiocco#Italian",
+      "license": "CC BY-SA 4.0",
+      "revid": 90744530
+    },
+    {
+      "title": "Wikipedia — Italian language",
+      "url": "https://en.wikipedia.org/wiki/Italian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387543320
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

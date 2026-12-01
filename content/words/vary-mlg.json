@@ -1,0 +1,86 @@
+{
+  "id": "vary-mlg",
+  "word": "vary",
+  "transliteration": "vary",
+  "ipa": "/varʲ/",
+  "part_of_speech": "noun",
+  "meaning": "rice (raw seeds used as food)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malagasy",
+    "native_name": "Malagasy",
+    "iso639_3": "mlg",
+    "family_path": [
+      "Austronesian",
+      "Barito"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 25 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MG",
+      "name": "Madagascar",
+      "lat": -19.4,
+      "lon": 46.7
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*bəRas",
+      "language": "Proto-Austronesian",
+      "era": "unknown",
+      "note": "From Proto-Malayic *bəras, Proto-Malayo-Polynesian *bəRas, ultimately from Proto-Austronesian *bəRas."
+    },
+    {
+      "stage": 2,
+      "form": "*pajay",
+      "language": "Proto-Austronesian",
+      "era": "unknown",
+      "note": "From Proto-Malayo-Polynesian *pajay (“rice plant”), from Proto-Austronesian *pajay (“rice plant”)."
+    }
+  ],
+  "culture": "Vary is the Malagasy word for rice. Malagasy is an Austronesian language and dialect continuum spoken in Madagascar and the Comoros by around 25 million people. It is the westernmost Austronesian language, brought to Madagascar by settlers from the Sunda Islands around the 5th century AD or between the 7th and 13th centuries. The language is most closely related to the Ma'anyan language spoken on Borneo. Standard Malagasy, based on the Merina dialect, is one of the official languages of Madagascar alongside French.",
+  "facts": [
+    {
+      "text": "Malagasy is an Austronesian language and dialect continuum spoken in Madagascar.",
+      "source_url": "https://en.wikipedia.org/wiki/Malagasy language"
+    },
+    {
+      "text": "Malagasy is the westernmost Austronesian language, brought to Madagascar with the settlement of Austronesian speakers from the Sunda Islands around the 5th century AD or perhaps between the 7th and 13th centuries.",
+      "source_url": "https://en.wikipedia.org/wiki/Malagasy language"
+    },
+    {
+      "text": "Vary is a blend from two etymologies: one from Proto-Austronesian *bəRas and another from Proto-Austronesian *pajay.",
+      "source_url": "https://en.wiktionary.org/wiki/vary#Malagasy"
+    }
+  ],
+  "related_english": [
+    "rice"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — vary",
+      "url": "https://en.wiktionary.org/wiki/vary#Malagasy",
+      "license": "CC BY-SA 4.0",
+      "revid": 95508935
+    },
+    {
+      "title": "Wikipedia — Malagasy language",
+      "url": "https://en.wikipedia.org/wiki/Malagasy language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384104365
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

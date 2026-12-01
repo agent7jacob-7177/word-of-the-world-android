@@ -1,0 +1,83 @@
+{
+  "id": "abolo-ewe",
+  "word": "abolo",
+  "transliteration": "abolo",
+  "ipa": "/à.bó.lò/",
+  "part_of_speech": "noun",
+  "meaning": "a traditional cornflour bread, fermented and steamed in fist-sized loaves; (by extension) Western-style bread",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Ewe",
+    "native_name": "Eʋe or Eʋegbe",
+    "iso639_3": "ewe",
+    "family_path": [
+      "Niger-Congo",
+      "Gbe languages"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GH",
+      "name": "Ghana",
+      "lat": 7.9465,
+      "lon": -1.0232
+    },
+    {
+      "country_iso2": "TG",
+      "name": "Togo",
+      "lat": 8.6195,
+      "lon": 0.8248
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "abolo",
+      "language": "Ewe",
+      "era": "unknown",
+      "note": "Perhaps from Portuguese bolo (“cake”). Compare Akan abodoo (“bread”) and Ga aboloo (“bread”)."
+    }
+  ],
+  "culture": "The word abolo belongs to the Ewe language, which is spoken by approximately 5 million people in West Africa, mainly in Ghana and Togo. Ewe is part of the Gbe language group, whose other major member is Fon, spoken mainly in Benin. Like many African languages, Ewe is tonal and may be a member of the Niger-Congo family. The term refers to a traditional cornflour bread that is fermented and steamed in fist-sized loaves, or by extension, Western-style bread. The etymology suggests historical contact with Portuguese speakers, potentially deriving from the word for cake.",
+  "facts": [
+    {
+      "text": "Abolo is defined as a traditional cornflour bread, fermented and steamed in fist-sized loaves.",
+      "source_url": "https://en.wiktionary.org/wiki/abolo#Ewe"
+    },
+    {
+      "text": "The etymology of abolo is perhaps from Portuguese bolo (“cake”), comparing Akan abodoo and Ga aboloo.",
+      "source_url": "https://en.wiktionary.org/wiki/abolo#Ewe"
+    }
+  ],
+  "related_english": [
+    "cornflour bread",
+    "steamed bread",
+    "fermented bread"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — abolo",
+      "url": "https://en.wiktionary.org/wiki/abolo#Ewe",
+      "license": "CC BY-SA 4.0",
+      "revid": 93601897
+    },
+    {
+      "title": "Wikipedia — Ewe language",
+      "url": "https://en.wikipedia.org/wiki/Ewe language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387361700
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

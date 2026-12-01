@@ -1,0 +1,87 @@
+{
+  "id": "bertsolari-eus",
+  "word": "bertsolari",
+  "transliteration": "bertsolari",
+  "ipa": "/bert͡s̺olaɾi/",
+  "part_of_speech": "noun",
+  "meaning": "a singer of bertsos, spontaneous songs sung in Basque",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Basque",
+    "native_name": "euskara",
+    "iso639_3": "eus",
+    "family_path": [
+      "Isolate"
+    ],
+    "script": "Latin",
+    "speakers_approx": "806,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 43.0,
+      "lon": -2.0
+    },
+    {
+      "country_iso2": "FR",
+      "name": "France",
+      "lat": 43.0,
+      "lon": -0.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bertso + -lari",
+      "language": "Basque",
+      "era": "unknown",
+      "note": "From bertso (“spontaneous song sung in Basque”) + -lari."
+    }
+  ],
+  "culture": "Bertsolaritza is the art of singing improvised songs in Basque, performed by bertsolaris. These performances occur at various occasions, including competitions, benefit lunches, and homage ceremonies. Traditionally sung by men, the practice now includes an increasing number of young female bertsolaris. The Basque language, to which this art form belongs, is a unique isolate in Europe, spoken by approximately 806,000 people in the Basque Country, a region straddling the westernmost Pyrenees in southwestern France and northern Spain. Despite historical suppression during the Francoist regime, Basque has seen a revival, with standardized forms developed to support education and media.",
+  "facts": [
+    {
+      "text": "Bertsolaritza is the art of singing improvised songs in Basque according to various melodies and rhyming patterns.",
+      "source_url": "https://en.wikipedia.org/wiki/Bertsolaritza"
+    },
+    {
+      "text": "The person who sings a bertso is called a bertsolari, and the art of composing bertsos is called bertsolaritza.",
+      "source_url": "https://en.wikipedia.org/wiki/Bertsolaritza"
+    }
+  ],
+  "related_english": [
+    "improvised singer",
+    "verse singer"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bertsolari",
+      "url": "https://en.wiktionary.org/wiki/bertsolari#Basque",
+      "license": "CC BY-SA 4.0",
+      "revid": 92931395
+    },
+    {
+      "title": "Wikipedia — Basque language",
+      "url": "https://en.wikipedia.org/wiki/Basque language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387573991
+    },
+    {
+      "title": "Wikipedia — Bertsolaritza",
+      "url": "https://en.wikipedia.org/wiki/Bertsolaritza",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382627409
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

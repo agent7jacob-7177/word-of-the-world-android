@@ -1,0 +1,100 @@
+{
+  "id": "haka-mao",
+  "word": "haka",
+  "transliteration": "haka",
+  "ipa": "/ˈhaka/ [ˈhɐkɐ]",
+  "part_of_speech": "noun",
+  "meaning": "A war dance; a haka.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mao",
+    "family_path": [
+      "Austronesian",
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -40.9006,
+      "lon": 174.886
+    }
+  ],
+  "continent": "Oceania",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*saka",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Polynesian *saka, from Proto-Central Pacific *saka, from Proto-Oceanic *sagaʀ."
+    },
+    {
+      "form": "haka",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Haka are a variety of ceremonial dances in Māori culture, performed by a group with vigorous movements and stamping of the feet accompanied by rhythmically shouted words. Traditionally performed by both men and women for social functions such as welcoming distinguished guests, acknowledging achievements, or attending funerals, haka are a significant performing art. In New Zealand, kapa haka groups are common in schools, and the main Māori performing arts competition, Te Matatini, takes place every two years. While often associated with rugby teams like the All Blacks, Māori scholars note that conceptions of haka as typically war dances are erroneous, and they emphasize the diversity of their social functions beyond battle preparation.",
+  "facts": [
+    {
+      "text": "Haka are a variety of ceremonial dances in Māori culture, performed by a group with vigorous movements and stamping of the feet with rhythmically shouted accompaniment.",
+      "source_url": "https://en.wikipedia.org/wiki/Haka"
+    },
+    {
+      "text": "The Māori Language Act 1987 gave the Māori language recognition as one of New Zealand's official languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    },
+    {
+      "text": "Haka have been traditionally performed by both men and women for a variety of social functions throughout Polynesia, including to welcome distinguished guests or acknowledge great achievements.",
+      "source_url": "https://en.wikipedia.org/wiki/Haka"
+    },
+    {
+      "text": "In Māori culture, the language is considered to be among the greatest of all taonga, or cultural treasures, and is known for its use in performing arts such as haka.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    }
+  ],
+  "related_english": [
+    "war dance",
+    "ceremonial dance",
+    "kapa haka"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — haka",
+      "url": "https://en.wiktionary.org/wiki/haka#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 93897134
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388787706
+    },
+    {
+      "title": "Wikipedia — Haka",
+      "url": "https://en.wikipedia.org/wiki/Haka",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388026393
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

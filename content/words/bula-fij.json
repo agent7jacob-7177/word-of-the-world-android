@@ -1,0 +1,116 @@
+{
+  "id": "bula-fij",
+  "word": "bula",
+  "transliteration": "bula",
+  "ipa": "/ᵐbu.la/",
+  "part_of_speech": "interjection",
+  "meaning": "hello!, from a word meaning \"life\" and \"to live\"",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Fijian",
+    "native_name": "Na vosa vaka-Viti",
+    "iso639_3": "fij",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "350,000–450,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "FJ",
+      "name": "Fiji",
+      "lat": -17.3,
+      "lon": 163.9
+    }
+  ],
+  "continent": "Oceania",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*wada",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Central Pacific *wola, from Proto-Oceanic *wola, from Proto-Eastern Malayo-Polynesian *woda, from Proto-Central-Eastern Malayo-Polynesian *wada, from Proto-Malayo-Polynesian *wada (“to exis"
+    },
+    {
+      "stage": 2,
+      "form": "*wada",
+      "language": "Proto-Central-Eastern Malayo-Polynesian",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "*woda",
+      "language": "Proto-Eastern Malayo-Polynesian",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 4,
+      "form": "*wola",
+      "language": "Proto-Oceanic",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 5,
+      "form": "*wola",
+      "language": "Proto-Central Pacific",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 6,
+      "form": "bula",
+      "language": "Fijian",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Fijian (Na vosa vaka-Viti) is an Austronesian language of the Malayo-Polynesian family spoken by approximately 339,210 to 450,000 ethnic Fijians. Recognized as a national language alongside English and Fiji Hindi in the 2013 constitution, it is also referred to as iTaukei. Standard Fijian is based on the Bau dialect, an East Fijian language. The term 'bula' functions as a common greeting and toast, while its deeper meanings relate to existence and life. A pidginized form of the language is used by many Indo-Fijians and Chinese, while Pidgin Hindustani is common in rural areas dominated by Indo-Fijians.",
+  "facts": [
+    {
+      "text": "Bula is a Fijian word meaning hello, hi, to live, to be alive, and life.",
+      "source_url": "https://en.wiktionary.org/wiki/bula#Fijian"
+    },
+    {
+      "text": "The word bula is derived from Proto-Central Pacific *wola, which comes from Proto-Oceanic *wola, Proto-Eastern Malayo-Polynesian *woda, Proto-Central-Eastern Malayo-Polynesian *wada, and Proto-Malayo-Polynesian *wada meaning 'to exist'.",
+      "source_url": "https://en.wiktionary.org/wiki/bula#Fijian"
+    }
+  ],
+  "related_english": [
+    "hello",
+    "hi",
+    "life",
+    "to live",
+    "to exist"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bula",
+      "url": "https://en.wiktionary.org/wiki/bula#Fijian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95530797
+    },
+    {
+      "title": "Wikipedia — Fijian language",
+      "url": "https://en.wikipedia.org/wiki/Fijian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385323322
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

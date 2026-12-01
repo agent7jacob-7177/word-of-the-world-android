@@ -1,0 +1,95 @@
+{
+  "id": "manoomin-oji",
+  "word": "manoomin",
+  "transliteration": "manoomin",
+  "ipa": "/mʌnoːmɪn/",
+  "part_of_speech": "noun",
+  "meaning": "wild rice, with a name that ends in an element meaning \"berry\"",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Ojibwe",
+    "native_name": "Ojibwemowin",
+    "iso639_3": "oji",
+    "family_path": [
+      "Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.0,
+      "lon": -93.0
+    },
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 50.0,
+      "lon": -85.0
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*maθo·mina",
+      "language": "Proto-Algonquian",
+      "era": "unknown",
+      "note": "From Proto-Algonquian *maθo·mina, containing a unique root and the suffix -min (“berry or berry-like object”). Not related to common preverb mino- (“good”)."
+    }
+  ],
+  "culture": "Manoomin, meaning wild rice, is a treasured staple of the Great Lakes region among the Ojibwe people. The Ojibwe language, also known as Ojibwemowin, is an indigenous language of the Algonquian family spoken across various dialects in Canada and the United States. Wild rice plants grow in shallow water in small lakes and slow-flowing streams, where the grain is gathered and eaten. The term manoomin is used to refer to these species of grasses and the harvested grain, which has a chewy outer sheath and a tender inner grain with a slightly vegetal taste. This food source remains significant in the cultural and dietary practices of the communities where the language is spoken.",
+  "facts": [
+    {
+      "text": "Manoomin is an Ojibwe word that refers to wild rice, specifically species of the genus Zizania.",
+      "source_url": "https://en.wiktionary.org/wiki/manoomin#Ojibwe"
+    },
+    {
+      "text": "The word derives from the Proto-Algonquian *maθo·mina, which includes a unique root and the suffix -min meaning 'berry or berry-like object'.",
+      "source_url": "https://en.wiktionary.org/wiki/manoomin#Ojibwe"
+    },
+    {
+      "text": "Wild rice grows in shallow water in small lakes and slow-flowing streams, and the grain is gathered and eaten in North America.",
+      "source_url": "https://en.wikipedia.org/wiki/Wild rice"
+    },
+    {
+      "text": "Ojibwemowin is spoken in Canada from southwestern Quebec through Ontario, Manitoba, and parts of Saskatchewan, and in the United States from Michigan to Wisconsin and Minnesota.",
+      "source_url": "https://en.wikipedia.org/wiki/Ojibwe language"
+    }
+  ],
+  "related_english": [
+    "wild rice",
+    "Zizania"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — manoomin",
+      "url": "https://en.wiktionary.org/wiki/manoomin#Ojibwe",
+      "license": "CC BY-SA 4.0",
+      "revid": 90299823
+    },
+    {
+      "title": "Wikipedia — Ojibwe language",
+      "url": "https://en.wikipedia.org/wiki/Ojibwe language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126422
+    },
+    {
+      "title": "Wikipedia — Wild rice",
+      "url": "https://en.wikipedia.org/wiki/Wild rice",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383397919
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "gogga-afr",
+  "word": "gogga",
+  "transliteration": "gogga",
+  "ipa": "/ˈχɔ.χa/",
+  "part_of_speech": "noun",
+  "meaning": "bug, insect",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Afrikaans",
+    "native_name": "Afrikaans",
+    "iso639_3": "afr",
+    "family_path": [
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "6.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -30.5595,
+      "lon": 22.9375
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "gogga",
+      "language": "Afrikaans",
+      "era": "unknown",
+      "note": "Borrowed from a Khoe language."
+    }
+  ],
+  "culture": "The word gogga is an example of Afrikaans vocabulary borrowed from indigenous Khoe languages, reflecting the historical contact between Dutch settlers and Khoisan peoples in South Africa. While the majority of Afrikaans vocabulary is of Dutch origin, this term highlights the linguistic influence of the Khoisan languages on the West Germanic language. Afrikaans is spoken primarily in South Africa and Namibia, and it emerged as a fusion of Dutch dialects and creole languages spoken by Khoisan, Nguni, and Coloured peoples.",
+  "facts": [
+    {
+      "text": "The Afrikaans word gogga, meaning bug or insect, is borrowed from a Khoe language.",
+      "source_url": "https://en.wiktionary.org/wiki/gogga#Afrikaans"
+    },
+    {
+      "text": "Afrikaans is a West Germanic language spoken in South Africa, Namibia, and to a lesser extent in Botswana, Zambia, Zimbabwe, and among the diaspora.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "Afrikaans emerged during the late 19th century as a fusion of Dutch dialects and Dutch-based creole languages spoken by Khoisan, Nguni and Coloured peoples.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    }
+  ],
+  "related_english": [
+    "bug",
+    "insect"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — gogga",
+      "url": "https://en.wiktionary.org/wiki/gogga#Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 82863024
+    },
+    {
+      "title": "Wikipedia — Afrikaans",
+      "url": "https://en.wikipedia.org/wiki/Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387606588
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

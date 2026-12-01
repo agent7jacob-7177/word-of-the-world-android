@@ -1,0 +1,85 @@
+{
+  "id": "kiik-ekk",
+  "word": "kiik",
+  "transliteration": "kiik",
+  "ipa": "/ˈkiːk/",
+  "part_of_speech": "noun",
+  "meaning": "swing; seesaw",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Estonian",
+    "native_name": "eesti keel",
+    "iso639_3": "ekk",
+    "family_path": [
+      "Uralic",
+      "Finnic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1.1 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "EE",
+      "name": "Estonia",
+      "lat": 58.6,
+      "lon": 25.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kiikkudak",
+      "language": "Proto-Finnic",
+      "era": "unknown",
+      "note": "From Proto-Finnic *kiikkudak."
+    },
+    {
+      "stage": 2,
+      "form": "kiikuma",
+      "language": "Estonian",
+      "era": "unknown",
+      "note": "Probably a deverbal from kiikuma (“to swing”)."
+    }
+  ],
+  "culture": "Estonian (eesti keel) is a Finnic language of the Uralic language family and serves as the official and national language of Estonia. It is written using the Latin alphabet and is the first language of the majority of the country's population. Additionally, it holds the status of an official language of the European Union. The language is spoken natively by approximately 1.1 million people, with about 922,000 speakers in Estonia and 160,000 elsewhere.",
+  "facts": [
+    {
+      "text": "The word kiik means 'swing' or 'seesaw'.",
+      "source_url": "https://en.wiktionary.org/wiki/kiik#Estonian"
+    },
+    {
+      "text": "The word is probably a deverbal from kiikuma ('to swing'), from Proto-Finnic *kiikkudak.",
+      "source_url": "https://en.wiktionary.org/wiki/kiik#Estonian"
+    }
+  ],
+  "related_english": [
+    "swing",
+    "seesaw"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kiik",
+      "url": "https://en.wiktionary.org/wiki/kiik#Estonian",
+      "license": "CC BY-SA 4.0",
+      "revid": 87814243
+    },
+    {
+      "title": "Wikipedia — Estonian language",
+      "url": "https://en.wikipedia.org/wiki/Estonian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388436836
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

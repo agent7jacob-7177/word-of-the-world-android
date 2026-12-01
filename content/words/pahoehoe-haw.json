@@ -1,0 +1,84 @@
+{
+  "id": "pahoehoe-haw",
+  "word": "pāhoehoe",
+  "transliteration": "pahoehoe",
+  "ipa": "/paːˌho.eˈho.e/",
+  "part_of_speech": "noun",
+  "meaning": "A kind of lava",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hawaiian",
+    "native_name": "ʻŌlelo Hawaiʻi",
+    "iso639_3": "haw",
+    "family_path": [
+      "Austronesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 300"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "Hawaii",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "Oceania",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pā- + hoehoe",
+      "language": "Hawaiian",
+      "era": "unknown",
+      "note": "Possibly from pā- (qualitative prefix) + hoehoe ('to paddle')."
+    }
+  ],
+  "culture": "The term pāhoehoe belongs to Hawaiian (‘ōlelo Hawai‘i), a critically endangered Polynesian language native to the Hawaiian Islands. Alongside English, it holds official status in the U.S. state of Hawaiʻi. The language faced severe suppression when Act 57 banned its use in public schools in 1896, a restriction lasting until 1987. During this period, English displaced Hawaiian on most islands, reducing native speakers to less than 0.1% of the population by 2001. Revitalization efforts included establishing Pūnana Leo immersion preschools in 1984. Today, Hawaiian Pidgin is more commonly spoken in Hawaiʻi than Hawaiian itself.",
+  "facts": [
+    {
+      "text": "Hawaiian is a critically endangered Polynesian language of the Austronesian family, native to the Hawaiian Islands.",
+      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
+    },
+    {
+      "text": "Act 57 banned Hawaiian as the medium of instruction in public schools from 1896 until 1987.",
+      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
+    },
+    {
+      "text": "Pūnana Leo, public Hawaiian-language immersion preschools, were established in 1984.",
+      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
+    },
+    {
+      "text": "Hawaiian Pidgin is more commonly spoken in Hawaiʻi than the Hawaiian language.",
+      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
+    }
+  ],
+  "related_english": [
+    "smooth lava",
+    "ropy lava"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pāhoehoe",
+      "url": "https://en.wiktionary.org/wiki/pāhoehoe#Hawaiian",
+      "license": "CC BY-SA 4.0",
+      "revid": 90339967
+    },
+    {
+      "title": "Wikipedia — Hawaiian language",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385298190
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

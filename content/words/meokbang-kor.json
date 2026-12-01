@@ -1,0 +1,88 @@
+{
+  "id": "meokbang-kor",
+  "word": "먹방",
+  "transliteration": "meokbang",
+  "ipa": "[mʌ̹k̚p͈a̠ŋ]",
+  "part_of_speech": "noun",
+  "meaning": "mukbang: an online video broadcast in which a person eats while interacting with their audience",
+  "literal_meaning": "eating broadcast",
+  "example": null,
+  "language": {
+    "name": "Korean",
+    "native_name": "한국어",
+    "iso639_3": "kor",
+    "family_path": [
+      "Koreanic"
+    ],
+    "script": "Hangul",
+    "speakers_approx": "81 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KR",
+      "name": "South Korea",
+      "lat": 35.8,
+      "lon": 128.0
+    },
+    {
+      "country_iso2": "KP",
+      "name": "North Korea",
+      "lat": 40.3,
+      "lon": 127.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "먹 + 방",
+      "language": "Korean",
+      "era": "unknown",
+      "note": "A compound of 먹 (meok-, “to eat”) and 방 (bang), which is short for 방송 (bangsong, “broadcast”)."
+    }
+  ],
+  "culture": "The term mukbang originated in South Korea and gained significant popularity there in the early 2010s before spreading internationally. It represents a genre of online video or live broadcast where a host eats food while interacting with an audience or providing commentary. This format has evolved into a viable career path for many young South Koreans, generating income through advertising, sponsorships, and viewer support. The phenomenon has expanded to include hosts from various countries on platforms like YouTube, Instagram, and TikTok, creating virtual communities for active communication among internet users.",
+  "facts": [
+    {
+      "text": "Mukbang is a video or online broadcast in which a host eats food while interacting with the audience or providing commentary.",
+      "source_url": "https://en.wikipedia.org/wiki/Mukbang"
+    },
+    {
+      "text": "The genre originated in South Korea and gained popularity there in the early 2010s, before spreading internationally since the mid-2010s.",
+      "source_url": "https://en.wikipedia.org/wiki/Mukbang"
+    }
+  ],
+  "related_english": [
+    "mukbang",
+    "eating broadcast",
+    "eating show"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 먹방",
+      "url": "https://en.wiktionary.org/wiki/먹방#Korean",
+      "license": "CC BY-SA 4.0",
+      "revid": 92517147
+    },
+    {
+      "title": "Wikipedia — Korean language",
+      "url": "https://en.wikipedia.org/wiki/Korean language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384914688
+    },
+    {
+      "title": "Wikipedia — Mukbang",
+      "url": "https://en.wikipedia.org/wiki/Mukbang",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388488885
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

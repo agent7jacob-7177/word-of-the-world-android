@@ -1,0 +1,89 @@
+{
+  "id": "jeong-kor",
+  "word": "정",
+  "transliteration": "jeong",
+  "ipa": "[t͡ɕʌ̹ŋ]",
+  "part_of_speech": "noun",
+  "meaning": "attachment to a person or thing; a feeling of connection, intimacy and warmth",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Korean",
+    "native_name": "한국어",
+    "iso639_3": "kor",
+    "family_path": [
+      "Koreanic"
+    ],
+    "script": "Hangul",
+    "speakers_approx": "about 81 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KR",
+      "name": "South Korea",
+      "lat": 36.4,
+      "lon": 127.8
+    },
+    {
+      "country_iso2": "KP",
+      "name": "North Korea",
+      "lat": 40.1,
+      "lon": 127.2
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "情",
+      "language": "Sino-Korean",
+      "era": "unknown",
+      "note": "Sino-Korean word from 情 (“feeling, emotion”)."
+    }
+  ],
+  "culture": "The concept of jeong represents a deep bond of affection and a feeling of connection that provokes social reciprocity. It is a key term in Korean culture, describing warm feelings and intimacy towards people or objects. The Korean language, spoken by approximately 81 million people across North and South Korea, utilizes the Hangul alphabet, which was developed in the 15th century. The society's hierarchical structure influences the language, leading to a system of speech levels and honorifics that indicate the formality of a situation. Jeong reflects the importance of interpersonal relationships and social bonds within this cultural context.",
+  "facts": [
+    {
+      "text": "정 is defined as attachment to a person or an object, a feeling of connection, intimacy, rapport, warm feelings that provoke social reciprocity.",
+      "source_url": "https://en.wiktionary.org/wiki/정#Korean"
+    },
+    {
+      "text": "The word 정 is also used as an adverb meaning really, very, or desperately.",
+      "source_url": "https://en.wiktionary.org/wiki/정#Korean"
+    }
+  ],
+  "related_english": [
+    "attachment",
+    "connection",
+    "intimacy",
+    "rapport"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 정",
+      "url": "https://en.wiktionary.org/wiki/정#Korean",
+      "license": "CC BY-SA 4.0",
+      "revid": 88326424
+    },
+    {
+      "title": "Wikipedia — Korean language",
+      "url": "https://en.wikipedia.org/wiki/Korean language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384914688
+    },
+    {
+      "title": "Wikipedia — Jeong (philosophy)",
+      "url": "https://en.wikipedia.org/wiki/Jeong (philosophy)",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

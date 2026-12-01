@@ -1,0 +1,98 @@
+{
+  "id": "duende-spa",
+  "word": "duende",
+  "transliteration": "duende",
+  "ipa": "/ˈdwende/",
+  "part_of_speech": "noun",
+  "meaning": "A small humanoid creature in Iberian folklore; by extension, charisma, charm, or magic.",
+  "literal_meaning": "master of the house",
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 636 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.4168,
+      "lon": -3.7038
+    }
+  ],
+  "continent": "Europe",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "duen de casa",
+      "language": "Old Spanish",
+      "era": "unknown",
+      "note": "Meaning 'master of the house', inherited into Spanish."
+    },
+    {
+      "form": "duende",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "In Spanish culture, the term duende has evolved from its folkloric roots to describe a heightened state of emotion and soul in artistic performance, particularly in flamenco. This concept refers to the intense, personal charisma and magic that an artist channels to deeply move an audience. It is not merely technical skill but an authentic expression of feeling that resonates on a spiritual level. The word captures a unique cultural appreciation for the raw power of art to evoke profound emotional responses, distinguishing it from simple charm or technique.",
+  "facts": [
+    {
+      "text": "The Spanish word duende is derived from Old Spanish duen de casa, meaning 'master of the house'.",
+      "source_url": "https://en.wiktionary.org/wiki/duende#Spanish"
+    },
+    {
+      "text": "In Iberian folklore, a duende is a small humanoid creature that invades homes at night to carry out mischief and scare residents.",
+      "source_url": "https://en.wiktionary.org/wiki/duende#Spanish"
+    },
+    {
+      "text": "The Duende is a humanoid figure of folklore found in Iberian, Ibero American, and Latin American cultures, comparable to dwarves, gnomes, or leprechauns.",
+      "source_url": "https://en.wikipedia.org/wiki/Duende"
+    }
+  ],
+  "related_english": [
+    "goblin",
+    "charisma",
+    "charm"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — duende",
+      "url": "https://en.wiktionary.org/wiki/duende#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93018911
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388356391
+    },
+    {
+      "title": "Wikipedia — Duende",
+      "url": "https://en.wikipedia.org/wiki/Duende",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386654137
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

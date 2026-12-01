@@ -1,0 +1,93 @@
+{
+  "id": "cacula-por",
+  "word": "caçula",
+  "transliteration": "caçula",
+  "ipa": "/kaˈsu.lɐ/",
+  "part_of_speech": "noun",
+  "meaning": "the youngest sibling; lastborn",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    },
+    {
+      "country_iso2": "PT",
+      "name": "Portugal",
+      "lat": 39.6,
+      "lon": -8.1
+    }
+  ],
+  "continent": "South America",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kasule",
+      "language": "Kimbundu",
+      "era": "unknown",
+      "note": "Borrowed from Kimbundu kasule."
+    },
+    {
+      "form": "caçula",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Caçula is a Portuguese word, a Western Romance language spoken by approximately 267 million native speakers. It is the most widely spoken language in the Southern Hemisphere and the official language of eight countries, including Portugal, Brazil, Angola, and Mozambique. The vocabulary of Portuguese includes numerous loanwords from African languages, resulting from historical contact based on wars, trade, and colonization.",
+  "facts": [
+    {
+      "text": "Caçula means the youngest sibling or lastborn child.",
+      "source_url": "https://en.wiktionary.org/wiki/caçula#Portuguese"
+    },
+    {
+      "text": "The word is borrowed from the Kimbundu language.",
+      "source_url": "https://en.wiktionary.org/wiki/caçula#Portuguese"
+    }
+  ],
+  "related_english": [
+    "youngest sibling",
+    "lastborn",
+    "baby"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — caçula",
+      "url": "https://en.wiktionary.org/wiki/caçula#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92142017
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387911982
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "whenua-mao",
+  "word": "whenua",
+  "transliteration": "whenua",
+  "ipa": "/ˈɸenua/ [ˈfɛnʉɐ]",
+  "part_of_speech": "noun",
+  "meaning": "land, ground or country; the same word also means placenta",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mao",
+    "family_path": [
+      "Austronesian",
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -40.9006,
+      "lon": 174.886
+    }
+  ],
+  "continent": "Oceania",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*panua",
+      "language": "Proto-Oceanic",
+      "era": "unknown",
+      "note": "From Proto-Oceanic *panua, from Proto-Malayo-Polynesian *banua."
+    },
+    {
+      "stage": 2,
+      "form": "*vanua",
+      "language": "Proto-Central Pacific",
+      "era": "unknown",
+      "note": "Cognates include Hawaiian henua and Tahitian fenua."
+    },
+    {
+      "stage": 3,
+      "form": "*fenua",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Polynesian *fenua, from Proto-Central Pacific *vanua, from Proto-Eastern Malayo-Polynesian, from Proto-Central-Eastern Malayo-Polynesian, from Proto-Oceanic *panua, from Proto-Malayo-Polyne"
+    },
+    {
+      "form": "whenua",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "",
+      "stage": 4
+    }
+  ],
+  "culture": "In Māori culture, the language is considered to be among the greatest of all taonga, or cultural treasures. Māori is known for its metaphorical poetry and prose, often in the form of karakia, whaikōrero, whakapapa and karanga, and in performing arts such as mōteatea, waiata, and haka. The term tangata whenua translates to 'people of the land'. It can refer to either a specific group of people with historical claims to a district, or more broadly, the Māori people whose ancestors have occupied the land for so many generations that they are considered to have become part of the land.",
+  "facts": [
+    {
+      "text": "The Māori word whenua translates to 'land', 'country', 'state', 'ground', 'placenta', and 'afterbirth'.",
+      "source_url": "https://en.wiktionary.org/wiki/whenua#Māori"
+    },
+    {
+      "text": "Tangata whenua is a New Zealand Māori term that translates to 'people of the land'.",
+      "source_url": "https://en.wikipedia.org/wiki/Tangata whenua"
+    },
+    {
+      "text": "In Māori culture, the language is considered to be among the greatest of all taonga, or cultural treasures.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    },
+    {
+      "text": "Māori is known for its metaphorical poetry and prose, often in the form of karakia, whaikōrero, whakapapa and karanga, and in performing arts such as mōteatea, waiata, and haka.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    }
+  ],
+  "related_english": [
+    "land",
+    "country",
+    "placenta"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — whenua",
+      "url": "https://en.wiktionary.org/wiki/whenua#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 90338989
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388787706
+    },
+    {
+      "title": "Wikipedia — Tangata whenua",
+      "url": "https://en.wikipedia.org/wiki/Tangata whenua",
+      "license": "CC BY-SA 4.0",
+      "revid": 1378586594
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "jangada-por",
+  "word": "jangada",
+  "transliteration": "jangada",
+  "ipa": "/ʒɐ̃ˈɡa.dɐ/",
+  "part_of_speech": "noun",
+  "meaning": "raft (flat makeshift watercraft)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -14.235,
+      "lon": -51.9253
+    }
+  ],
+  "continent": "South America",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "jangada",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Borrowed from Malayalam caṅṅāṭaṁ, from Sanskrit saṃghāṭa."
+    }
+  ],
+  "culture": "The jangada is a wooden fishing boat or sailing raft used in the northern region of Brazil. Its construction incorporates improvements in Neolithic handcraft, utilizing better materials and physics observed through experimentation. The details of its construction are closely guarded by artisans. The raft features a triangular 'latin' sail that allows it to sail against the wind by manipulating pressure differences on the air, similar to the principles used in airplane wings. The asymmetry of the sail's curve is due to the deft manipulation of the mast, which turns gently around its axis using lever mechanics.",
+  "facts": [
+    {
+      "text": "A jangada is a wooden fishing boat or sailing raft used in the northern region of Brazil.",
+      "source_url": "https://en.wikipedia.org/wiki/Jangada"
+    },
+    {
+      "text": "The word jangada is borrowed from Malayalam caṅṅāṭaṁ, which comes from Sanskrit saṃghāṭa.",
+      "source_url": "https://en.wiktionary.org/wiki/jangada#Portuguese"
+    },
+    {
+      "text": "Portuguese is a Western Romance language from the Indo-European language family, with approximately 267 million native speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
+    }
+  ],
+  "related_english": [
+    "raft",
+    "boat"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — jangada",
+      "url": "https://en.wiktionary.org/wiki/jangada#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92180167
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387911982
+    },
+    {
+      "title": "Wikipedia — Jangada",
+      "url": "https://en.wikipedia.org/wiki/Jangada",
+      "license": "CC BY-SA 4.0",
+      "revid": 1364343626
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

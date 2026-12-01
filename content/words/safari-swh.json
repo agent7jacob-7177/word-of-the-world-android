@@ -1,0 +1,112 @@
+{
+  "id": "safari-swh",
+  "word": "safari",
+  "transliteration": "safari",
+  "ipa": "/sɑˈfɑ.ɾi/",
+  "part_of_speech": "noun",
+  "meaning": "a journey or trip",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.369,
+      "lon": 34.886
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": -0.023,
+      "lon": 37.904
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -18.665,
+      "lon": 35.529
+    }
+  ],
+  "continent": "Africa",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "سَفَر (safar)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Arabic سَفَر (safar)."
+    },
+    {
+      "form": "safari",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Safari is a Swahili noun meaning 'journey' or 'trip'. Swahili, also known as Kiswahili, is a Bantu language originally spoken by the Swahili people, primarily in Tanzania, Kenya, and Mozambique along the East African coast. It serves as a major lingua franca in the region and is an official language of the East African Community. Approximately 40% of Swahili vocabulary consists of Arabic loanwords, a result of historical contact between Arab traders and Bantu inhabitants. In English, the term safari denotes an overland journey to observe or hunt wild animals, particularly in East Africa, where the 'Big Five' game animals are significant.",
+  "facts": [
+    {
+      "text": "Swahili is a Bantu language originally spoken by the Swahili people, found primarily in Tanzania, Kenya, and Mozambique along the East African coast.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, dating from the era of contact between Arab slave traders and Bantu inhabitants.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "A safari is an overland journey to observe or hunt wild animals, especially in East Africa, with the term derived from the Swahili word for journey.",
+      "source_url": "https://en.wikipedia.org/wiki/Safari"
+    },
+    {
+      "text": "Safari is a Swahili noun meaning 'journey' or 'trip', borrowed from the Arabic word safar.",
+      "source_url": "https://en.wiktionary.org/wiki/safari#Swahili"
+    }
+  ],
+  "related_english": [
+    "journey",
+    "trip",
+    "expedition"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — safari",
+      "url": "https://en.wiktionary.org/wiki/safari#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 95566141
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    },
+    {
+      "title": "Wikipedia — Safari",
+      "url": "https://en.wikipedia.org/wiki/Safari",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384684872
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

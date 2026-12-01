@@ -1,0 +1,98 @@
+{
+  "id": "umngqusho-xho",
+  "word": "umngqusho",
+  "transliteration": "umngqusho",
+  "ipa": "[úḿ̩ŋǃṳ̌ːʃo]",
+  "part_of_speech": "noun",
+  "meaning": "a South African dish of samp and sugar beans",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Xhosa",
+    "native_name": "isiXhosa",
+    "iso639_3": "xho",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -30.5595,
+      "lon": 22.9375
+    },
+    {
+      "country_iso2": "ZW",
+      "name": "Zimbabwe",
+      "lat": -19.0154,
+      "lon": 29.7261
+    },
+    {
+      "country_iso2": "LS",
+      "name": "Lesotho",
+      "lat": -29.6094,
+      "lon": 28.2336
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "um- + -ngqusha + -o",
+      "language": "Xhosa",
+      "era": "unknown",
+      "note": "Derived from the prefix um-, the root -ngqusha, and the suffix -o."
+    }
+  ],
+  "culture": "Umngqusho is a traditional staple meal for the Xhosa people, consisting of samp and sugar beans. It is typically served with hard body chicken, known as umleqwa in isiXhosa. The dish has been adopted by other tribes in South Africa and is a staple for most South African families, where it is referred to as isitambu by the Zulu people. The Xhosa version, served with butter or fat, was reportedly Nelson Mandela's favourite dish, highlighting its significance in South African culinary culture.",
+  "facts": [
+    {
+      "text": "Umngqusho is a South African dish based on samp and sugar beans, usually served with hard body chicken which is called umleqwa in isiXhosa.",
+      "source_url": "https://en.wikipedia.org/wiki/Umngqusho"
+    },
+    {
+      "text": "Xhosa is spoken as a first language by approximately 8 million people and as a second language in South Africa, particularly in Eastern Cape, Western Cape, Northern Cape and Gauteng, and also in parts of Zimbabwe and Lesotho.",
+      "source_url": "https://en.wikipedia.org/wiki/Xhosa language"
+    },
+    {
+      "text": "The Xhosa version of umngqusho, served with butter or fat, was apparently Nelson Mandela's favourite dish.",
+      "source_url": "https://en.wikipedia.org/wiki/Umngqusho"
+    }
+  ],
+  "related_english": [
+    "samp",
+    "sugar beans",
+    "hard body chicken"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — umngqusho",
+      "url": "https://en.wiktionary.org/wiki/umngqusho#Xhosa",
+      "license": "CC BY-SA 4.0",
+      "revid": 93730057
+    },
+    {
+      "title": "Wikipedia — Xhosa language",
+      "url": "https://en.wikipedia.org/wiki/Xhosa language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381593861
+    },
+    {
+      "title": "Wikipedia — Umngqusho",
+      "url": "https://en.wikipedia.org/wiki/Umngqusho",
+      "license": "CC BY-SA 4.0",
+      "revid": 1327048934
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

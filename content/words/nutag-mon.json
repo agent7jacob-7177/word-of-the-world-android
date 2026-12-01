@@ -1,0 +1,111 @@
+{
+  "id": "nutag-mon",
+  "word": "нутаг",
+  "transliteration": "nutag",
+  "ipa": "/nʊ.tʰäɢ/",
+  "part_of_speech": "noun",
+  "meaning": "homeland, birthplace or hometown",
+  "literal_meaning": "grazing place, native place",
+  "example": null,
+  "language": {
+    "name": "Mongolian",
+    "native_name": "Монгол",
+    "iso639_3": "mon",
+    "family_path": [
+      "Mongolic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MN",
+      "name": "Mongolia",
+      "lat": 46.8,
+      "lon": 102.9
+    },
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    },
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 62.0,
+      "lon": 96.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Proto-Mongolic *nuntug",
+      "language": "Proto-Mongolic",
+      "era": "unknown",
+      "note": "From Classical Mongolian nutuɣ, from Middle Mongol nuntux, nutux, from Proto-Mongolic *nuntug (“grazing place, native place”)."
+    },
+    {
+      "stage": 2,
+      "form": "Middle Mongol nuntux, nutux",
+      "language": "Middle Mongol",
+      "era": "unknown",
+      "note": "Evolved from the Proto-Mongolic root."
+    },
+    {
+      "stage": 3,
+      "form": "Classical Mongolian nutuɣ",
+      "language": "Classical Mongolian",
+      "era": "unknown",
+      "note": "The direct ancestor of the modern form."
+    },
+    {
+      "form": "нутаг",
+      "language": "Mongolian",
+      "era": "unknown",
+      "note": "",
+      "stage": 4
+    }
+  ],
+  "culture": "Mongolian is the principal language of the Mongolic language family, which originated in the Mongolian Plateau. It is spoken by ethnic Mongols and other closely related Mongolic peoples native to modern Mongolia and surrounding parts of East, Central, and North Asia. The language holds official status in Mongolia and the Chinese autonomous region of Inner Mongolia, and is recognized in Xinjiang, Qinghai, and Buryatia. With approximately 5–6 million speakers, it is an agglutinative language characterized by vowel harmony and a complex syllabic structure. While Khalkha Mongolian is predominant in Mongolia and written in Cyrillic, the traditional Mongolian script is used in Inner Mongolia and also in Mongolia. The word nutag itself derives from Proto-Mongolic *nuntug, linking the modern term to its historical roots as a 'grazing place' or 'native place'.",
+  "facts": [
+    {
+      "text": "The word nutag means homeland, birthplace, hometown, country, or territory, and historically referred to a subdivision of a banner.",
+      "source_url": "https://en.wiktionary.org/wiki/нутаг#Mongolian"
+    },
+    {
+      "text": "The etymology traces nutag from Classical Mongolian nutuɣ to Proto-Mongolic *nuntug, meaning 'grazing place, native place'.",
+      "source_url": "https://en.wiktionary.org/wiki/нутаг#Mongolian"
+    }
+  ],
+  "related_english": [
+    "homeland",
+    "birthplace",
+    "grazing land"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — нутаг",
+      "url": "https://en.wiktionary.org/wiki/нутаг#Mongolian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92920087
+    },
+    {
+      "title": "Wikipedia — Mongolian language",
+      "url": "https://en.wikipedia.org/wiki/Mongolian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384656313
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

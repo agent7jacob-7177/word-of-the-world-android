@@ -1,0 +1,91 @@
+{
+  "id": "manaschi-kir",
+  "word": "манасчы",
+  "transliteration": "manaschy",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A performer who recites the epic of Manas",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kyrgyz",
+    "native_name": "Кыргызча",
+    "iso639_3": "kir",
+    "family_path": [
+      "Turkic",
+      "Kipchak"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 5.6 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KG",
+      "name": "Kyrgyzstan",
+      "lat": 0,
+      "lon": 0
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Манас + -чы",
+      "language": "Kyrgyz",
+      "era": "unknown",
+      "note": "Derived from the name Manas and the agentive suffix -чы."
+    }
+  ],
+  "culture": "The term manaschi refers to a bard who recites the Epic of Manas, a monumental oral tradition of the Kyrgyz people. This epic is recognized as the longest historical epic poem known, holding the Guinness World Record for the longest epic. One version, recited by the bard Sayakbay Karalaev, contains over 2 million words, making it roughly 20 times longer than Homer's Odyssey and Iliad combined. The mythic poem has evolved over many centuries and is kept alive by these performers. The government of Kyrgyzstan celebrated the 1,000th anniversary of the epic's documentation in 1995, highlighting its significance in preserving the history and identity of the Kyrgyz people through oral performance.",
+  "facts": [
+    {
+      "text": "The Epic of Manas is the longest historical epic poem known and holds the Guinness World Record for the longest epic.",
+      "source_url": "https://en.wikipedia.org/wiki/Epic of Manas"
+    },
+    {
+      "text": "The mythic poem has evolved over many centuries, being kept alive by bards called manaschi or manaschy.",
+      "source_url": "https://en.wikipedia.org/wiki/Epic of Manas"
+    },
+    {
+      "text": "The most famous version of Manas by the bard Sayakbay Karalaev is estimated to have over 2 million words.",
+      "source_url": "https://en.wikipedia.org/wiki/Epic of Manas"
+    },
+    {
+      "text": "Kyrgyz is a Turkic language of the Kipchak branch spoken in Central Asia and is the official language of Kyrgyzstan.",
+      "source_url": "https://en.wikipedia.org/wiki/Kyrgyz language"
+    }
+  ],
+  "related_english": [
+    "bard",
+    "epic reciter",
+    "oral poet"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — манасчы",
+      "url": "https://en.wiktionary.org/wiki/манасчы#Kyrgyz",
+      "license": "CC BY-SA 4.0",
+      "revid": 87851536
+    },
+    {
+      "title": "Wikipedia — Kyrgyz language",
+      "url": "https://en.wikipedia.org/wiki/Kyrgyz language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1362682560
+    },
+    {
+      "title": "Wikipedia — Epic of Manas",
+      "url": "https://en.wikipedia.org/wiki/Epic of Manas",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388212188
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

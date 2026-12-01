@@ -1,0 +1,99 @@
+{
+  "id": "siesta-spa",
+  "word": "siesta",
+  "transliteration": "siesta",
+  "ipa": "/ˈsjesta/",
+  "part_of_speech": "noun",
+  "meaning": "A midday nap, especially an afternoon one taken during the hottest part of the day in some cultures",
+  "literal_meaning": "sixth hour",
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 636 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    }
+  ],
+  "continent": "Europe",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sextus",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "Feminine adjective meaning 'sixth'."
+    },
+    {
+      "stage": 2,
+      "form": "sexta",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "Feminine form of sextus, used in the phrase sexta (hora) meaning 'sixth hour' or noon."
+    },
+    {
+      "stage": 3,
+      "form": "siesta",
+      "language": "Old Spanish",
+      "era": "unknown",
+      "note": "Inherited from Latin sexta, referring to the sixth hour of the day."
+    }
+  ],
+  "culture": "The term siesta refers to a midday nap, typically taken in the early afternoon after a meal. Historically, the name derives from the Roman division of the day, where the sixth hour corresponded to noon. In Spanish and Portuguese cultures, this rest period is often associated with the two- to three-hour lunch break characteristic of working hours in warm-weather zones. While English-speaking media has sometimes conflated the nap with the break itself or viewed it as a sign of laziness, the practice remains widespread in Spain, Latin America, the Philippines, and other regions with hot climates. Recently, the concept has seen a revival in English-speaking countries under the term 'power nap,' reflecting a cultural shift that emphasizes the necessity of rest and sleep in the workplace.",
+  "facts": [
+    {
+      "text": "The word siesta is inherited from Old Spanish siesta, which comes from the Latin sexta (hora) meaning 'sixth hour' or noon, the feminine form of sextus meaning 'sixth'.",
+      "source_url": "https://en.wiktionary.org/wiki/siesta#Spanish"
+    },
+    {
+      "text": "A midday nap is frequently referred to by its Spanish name siesta and is a widespread tradition in countries in warm-weather zones, including the Mediterranean, Southern Europe, and Latin America.",
+      "source_url": "https://en.wikipedia.org/wiki/Siesta"
+    }
+  ],
+  "related_english": [
+    "nap",
+    "afternoon rest",
+    "midday sleep"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — siesta",
+      "url": "https://en.wiktionary.org/wiki/siesta#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 94571825
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388906545
+    },
+    {
+      "title": "Wikipedia — Siesta",
+      "url": "https://en.wikipedia.org/wiki/Siesta",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384050348
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

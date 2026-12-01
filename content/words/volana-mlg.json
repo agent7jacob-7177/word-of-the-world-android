@@ -1,0 +1,91 @@
+{
+  "id": "volana-mlg",
+  "word": "volana",
+  "transliteration": "volana",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "moon; also a month",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malagasy",
+    "native_name": "Malagasy",
+    "iso639_3": "mlg",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Barito"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 25 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MG",
+      "name": "Madagascar",
+      "lat": -18.77,
+      "lon": 46.87
+    }
+  ],
+  "continent": "Africa",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*bulan",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "Derived from Proto-Malayo-Polynesian *bulan, which itself comes from Proto-Austronesian *bulaN."
+    },
+    {
+      "stage": 2,
+      "form": "wulang",
+      "language": "Javanese",
+      "era": "unknown",
+      "note": "Also derived from Javanese wulang."
+    }
+  ],
+  "culture": "The Malagasy language is an Austronesian language spoken in Madagascar, making it the westernmost language of its family. It was brought to the island by Austronesian speakers from the Sunda Islands, located thousands of kilometers away. The language is part of the Barito group and is most closely related to the Ma'anyan language spoken on Borneo. Over time, Malagasy incorporated loanwords from Malay, Bantu, and Arabic due to trade and settlement. The standard variety, based on the Merina dialect, is one of the official languages of Madagascar alongside French. The language uses the Latin script, introduced in the early 19th century, replacing the earlier Sorabe script.",
+  "facts": [
+    {
+      "text": "Volana is a Malagasy word that means moon, month, and speech.",
+      "source_url": "https://en.wiktionary.org/wiki/volana#Malagasy"
+    },
+    {
+      "text": "The word volana comes from Proto-Malayo-Polynesian *bulan, from Proto-Austronesian *bulaN, and also from Javanese wulang.",
+      "source_url": "https://en.wiktionary.org/wiki/volana#Malagasy"
+    }
+  ],
+  "related_english": [
+    "moon",
+    "month",
+    "speech"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — volana",
+      "url": "https://en.wiktionary.org/wiki/volana#Malagasy",
+      "license": "CC BY-SA 4.0",
+      "revid": 90000154
+    },
+    {
+      "title": "Wikipedia — Malagasy language",
+      "url": "https://en.wikipedia.org/wiki/Malagasy language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384104365
+    },
+    {
+      "title": "Wikipedia — Volana",
+      "url": "https://en.wikipedia.org/wiki/Volana",
+      "license": "CC BY-SA 4.0",
+      "revid": 1293153267
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

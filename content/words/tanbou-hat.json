@@ -1,0 +1,92 @@
+{
+  "id": "tanbou-hat",
+  "word": "tanbou",
+  "transliteration": "tanbou",
+  "ipa": "/tãbu/",
+  "part_of_speech": "noun",
+  "meaning": "drum (instrument)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Haitian Creole",
+    "native_name": "kreyòl ayisyen",
+    "iso639_3": "hat",
+    "family_path": [
+      "French Creole",
+      "Circum-Caribbean French"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 13 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HT",
+      "name": "Haiti",
+      "lat": 18.97,
+      "lon": -72.29
+    }
+  ],
+  "continent": "North America",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tambour",
+      "language": "French",
+      "era": "unknown",
+      "note": "Derived from the French word for drum."
+    },
+    {
+      "form": "tanbou",
+      "language": "Haitian Creole",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The tanbou is a barrel drum and serves as the national musical instrument of Haiti. It is central to Haitian music and is used across many genres within the country. The instrument has also exerted influence beyond Haiti's borders, impacting musical traditions in the rest of the Caribbean and Latin America. Haitian Creole, the language in which the word is used, is an Afro-francophone-based creole with a Romance foundation and significant Atlantic-Congo structural influences. It is one of the two official languages of Haiti, spoken by the vast majority of the population, and is the most widely spoken creole language in the world.",
+  "facts": [
+    {
+      "text": "A tanbou is the national musical instrument and type of barrel drum from Haiti.",
+      "source_url": "https://en.wikipedia.org/wiki/Tanbou"
+    },
+    {
+      "text": "The drum is used in many music genres of Haiti and has been influential in the rest of the Caribbean and Latin American world.",
+      "source_url": "https://en.wikipedia.org/wiki/Tanbou"
+    }
+  ],
+  "related_english": [
+    "drum",
+    "barrel drum",
+    "tambour"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tanbou",
+      "url": "https://en.wiktionary.org/wiki/tanbou#Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 92915400
+    },
+    {
+      "title": "Wikipedia — Haitian Creole",
+      "url": "https://en.wikipedia.org/wiki/Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387731565
+    },
+    {
+      "title": "Wikipedia — Tanbou",
+      "url": "https://en.wikipedia.org/wiki/Tanbou",
+      "license": "CC BY-SA 4.0",
+      "revid": 1268214120
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

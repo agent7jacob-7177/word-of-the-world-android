@@ -1,0 +1,93 @@
+{
+  "id": "jan-hye",
+  "word": "ջան",
+  "transliteration": "jan",
+  "ipa": "/d͡ʒɑn/ [d͡ʒɑn]",
+  "part_of_speech": "interjection",
+  "meaning": "dear, darling; an affectionate word put after the word for the person addressed",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Armenian",
+    "native_name": "հայերեն",
+    "iso639_3": "hye",
+    "family_path": [
+      "Indo-European"
+    ],
+    "script": "Armenian",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "AM",
+      "name": "Armenia",
+      "lat": 40.2,
+      "lon": 45.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "جان",
+      "language": "Persian",
+      "era": "unknown",
+      "note": "From Persian جان (jân)."
+    },
+    {
+      "stage": 2,
+      "form": "ջան",
+      "language": "Middle Armenian",
+      "era": "unknown",
+      "note": "From Middle Armenian ջան (ǰan)."
+    },
+    {
+      "form": "ջան",
+      "language": "Armenian",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "The word ջան (jan) is an affectionate term of address in Armenian, often placed after the name of the person being spoken to, similar to 'dear' or 'darling' in English. It is widely used in everyday conversation to express warmth and closeness. The term is borrowed from Persian, where 'jan' also means soul or life, reflecting historical linguistic contact between the two cultures. In Armenian, it has expanded to include colloquial meanings such as 'body', 'spirit', and 'vigour', as well as serving as an exclamation of joy. The Armenian language itself is the sole member of its branch within the Indo-European family and uses a unique script introduced in 405 AD.",
+  "facts": [
+    {
+      "text": "The word ջան is an affectionate term of address, put after the word that identifies the addressee, meaning dear or darling.",
+      "source_url": "https://en.wiktionary.org/wiki/ջան#Armenian"
+    },
+    {
+      "text": "The etymology of ջան traces back to Middle Armenian ջան, which comes from Persian جان.",
+      "source_url": "https://en.wiktionary.org/wiki/ջան#Armenian"
+    }
+  ],
+  "related_english": [
+    "dear",
+    "darling",
+    "soul",
+    "life"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ջան",
+      "url": "https://en.wiktionary.org/wiki/ջան#Armenian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95500885
+    },
+    {
+      "title": "Wikipedia — Armenian language",
+      "url": "https://en.wikipedia.org/wiki/Armenian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388462077
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

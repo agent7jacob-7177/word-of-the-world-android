@@ -1,0 +1,116 @@
+{
+  "id": "aloha-haw",
+  "word": "aloha",
+  "transliteration": "aloha",
+  "ipa": "/aˈlo.ha/",
+  "part_of_speech": "noun",
+  "meaning": "love, affection and compassion; also said for hello and goodbye",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hawaiian",
+    "native_name": "ʻŌlelo Hawaiʻi",
+    "iso639_3": "haw",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Oceanic",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 300"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "Hawaii",
+      "lat": 20.7,
+      "lon": -156.3
+    }
+  ],
+  "continent": "Oceania",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*qaləpan",
+      "language": "Proto-Austronesian",
+      "era": "unknown",
+      "note": "Meaning 'to beckon, wave'."
+    },
+    {
+      "stage": 2,
+      "form": "*qaləpan",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "Derived from Proto-Austronesian."
+    },
+    {
+      "stage": 3,
+      "form": "*qalopan",
+      "language": "Proto-Oceanic",
+      "era": "unknown",
+      "note": "Derived from Proto-Malayo-Polynesian."
+    },
+    {
+      "stage": 4,
+      "form": "*qarofa",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "Derived from Proto-Oceanic."
+    },
+    {
+      "form": "aloha",
+      "language": "Hawaiian",
+      "era": "unknown",
+      "note": "",
+      "stage": 5
+    }
+  ],
+  "culture": "Aloha is central to Hawaiian culture, representing a complex sentiment that includes love, affection, peace, compassion, and mercy. It is used as a greeting and farewell, but also defines a spiritual force that holds existence together. The term is integral to hoʻoponopono, a traditional practice for resolving conflicts. In 1986, Hawaii enacted the Aloha Spirit law, requiring state officials to treat the public with aloha. This law breaks the concept down into an acronym: 'Akahai (kindness), Lōkahi (unity), ʻOluʻolu (agreeable), Haʻahaʻa (humility), and Ahonui (patience). Queen Liliʻuokalani described aloha as learning what is not said and seeing what cannot be seen. The word is considered to have no direct English equivalent, encompassing an ethic of care and respect for all people and the land.",
+  "facts": [
+    {
+      "text": "Aloha is considered central to the traditional Hawaiian practice of hoʻoponopono.",
+      "source_url": "https://en.wikipedia.org/wiki/Aloha"
+    },
+    {
+      "text": "The state of Hawaii introduced the Aloha Spirit law in 1986, which mandates that state officials and judges treat the public with Aloha.",
+      "source_url": "https://en.wikipedia.org/wiki/Aloha"
+    }
+  ],
+  "related_english": [
+    "love",
+    "affection",
+    "greetings",
+    "farewell"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — aloha",
+      "url": "https://en.wiktionary.org/wiki/aloha#Hawaiian",
+      "license": "CC BY-SA 4.0",
+      "revid": 93676284
+    },
+    {
+      "title": "Wikipedia — Hawaiian language",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385298190
+    },
+    {
+      "title": "Wikipedia — Aloha",
+      "url": "https://en.wikipedia.org/wiki/Aloha",
+      "license": "CC BY-SA 4.0",
+      "revid": 1375288238
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

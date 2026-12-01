@@ -1,0 +1,92 @@
+{
+  "id": "tnaot-khm",
+  "word": "ត្នោត",
+  "transliteration": "tnaot",
+  "ipa": "t̥not",
+  "part_of_speech": "noun",
+  "meaning": "the sugar palm, also called the palmyra palm",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Khmer",
+    "native_name": "ខ្មែរ",
+    "iso639_3": "khm",
+    "family_path": [
+      "Austroasiatic"
+    ],
+    "script": "Khmer",
+    "speakers_approx": "about 19 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KH",
+      "name": "Cambodia",
+      "lat": 12.7,
+      "lon": 104.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*tn(oo)t ~ tnu(u)t",
+      "language": "Proto-Mon-Khmer",
+      "era": "unknown",
+      "note": "From Proto-Mon-Khmer *tn(oo)t ~ tnu(u)t (“sugar palm”)."
+    },
+    {
+      "form": "ត្នោត",
+      "language": "Khmer",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Khmer is an Austroasiatic language spoken natively by the Khmer people and serves as the official and national language of Cambodia. It is also widely spoken by Khmer communities in Eastern Thailand, Isan, and the Southeastern and Mekong regions of Vietnam. The language has been influenced considerably by Sanskrit and Pali, particularly in royal and religious registers, due to historical empires like Chenla and Angkor. Khmer is primarily analytic and isolating, lacking inflections or case endings, instead using particles and auxiliary words for grammar. Unlike neighboring languages such as Burmese, Thai, Lao, and Vietnamese, Khmer is not tonal; words are stressed on the final syllable. The language has been written in the Khmer script, an abugida descended from the Brahmi script, since at least the 7th century.",
+  "facts": [
+    {
+      "text": "The word tnaot is derived from Proto-Mon-Khmer *tn(oo)t ~ tnu(u)t, meaning sugar palm.",
+      "source_url": "https://en.wiktionary.org/wiki/ត្នោត#Khmer"
+    },
+    {
+      "text": "Khmer is an Austroasiatic language spoken natively by the Khmer people and is the official and national language of Cambodia.",
+      "source_url": "https://en.wikipedia.org/wiki/Khmer language"
+    },
+    {
+      "text": "Khmer is not a tonal language, unlike neighboring Burmese, Thai, Lao, and Vietnamese.",
+      "source_url": "https://en.wikipedia.org/wiki/Khmer language"
+    },
+    {
+      "text": "The Khmer language has been written in the Khmer script, an abugida descended from the Brahmi script, since at least the 7th century.",
+      "source_url": "https://en.wikipedia.org/wiki/Khmer language"
+    }
+  ],
+  "related_english": [
+    "sugar palm",
+    "palmyra palm"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ត្នោត",
+      "url": "https://en.wiktionary.org/wiki/ត្នោត#Khmer",
+      "license": "CC BY-SA 4.0",
+      "revid": 92159501
+    },
+    {
+      "title": "Wikipedia — Khmer language",
+      "url": "https://en.wikipedia.org/wiki/Khmer language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386739373
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

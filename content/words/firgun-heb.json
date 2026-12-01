@@ -1,0 +1,97 @@
+{
+  "id": "firgun-heb",
+  "word": "פרגון",
+  "transliteration": "firgun",
+  "ipa": "/fiʁˈɡun/",
+  "part_of_speech": "noun",
+  "meaning": "Genuine delight or pride in another person's achievement or in something good that has happened or may happen to another person.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hebrew",
+    "native_name": "עברית",
+    "iso639_3": "heb",
+    "family_path": [
+      "Afroasiatic",
+      "Northwest Semitic",
+      "Canaanite"
+    ],
+    "script": "Hebrew",
+    "speakers_approx": "about 20 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IL",
+      "name": "Israel",
+      "lat": 31.0461,
+      "lon": 34.8516
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "פֿאַרגינען",
+      "language": "Yiddish",
+      "era": "unknown",
+      "note": "Borrowed from Yiddish פֿאַרגינען (farginen)."
+    },
+    {
+      "form": "פרגון",
+      "language": "Hebrew",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Firgun is an informal modern Hebrew term and concept in Israeli culture. It describes genuine, unselfish delight or pride in another person's accomplishment, or a generosity of spirit characterized by unselfish, empathetic joy when something good happens or might happen to another. The concept emphasizes the absence of negativity and ulterior motives, focusing instead on making someone feel good. Hebrew is a Northwest Semitic language within the Afroasiatic family, revived as a spoken language in the 19th century, and is the official language of the State of Israel. Firgun has no direct one-word equivalent in English.",
+  "facts": [
+    {
+      "text": "Firgun is an informal modern Hebrew term in Israeli culture describing genuine, unselfish delight in another's accomplishment.",
+      "source_url": "https://en.wikipedia.org/wiki/Firgun"
+    },
+    {
+      "text": "The infinitive form lefargen means to make someone feel good without any ulterior motives.",
+      "source_url": "https://en.wikipedia.org/wiki/Firgun"
+    },
+    {
+      "text": "The concept does not have a one-word equivalent in English.",
+      "source_url": "https://en.wikipedia.org/wiki/Firgun"
+    }
+  ],
+  "related_english": [
+    "genuine delight",
+    "unselfish pride",
+    "empathetic joy"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — פרגון",
+      "url": "https://en.wiktionary.org/wiki/פרגון#Hebrew",
+      "license": "CC BY-SA 4.0",
+      "revid": 89066206
+    },
+    {
+      "title": "Wikipedia — Hebrew language",
+      "url": "https://en.wikipedia.org/wiki/Hebrew language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387893428
+    },
+    {
+      "title": "Wikipedia — Firgun",
+      "url": "https://en.wikipedia.org/wiki/Firgun",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384080742
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "pula-tsn",
+  "word": "pula",
+  "transliteration": "pula",
+  "ipa": "/ˈpu.la/",
+  "part_of_speech": "noun",
+  "meaning": "rain; also the name of a currency and a popular toast",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tswana",
+    "native_name": "Setswana",
+    "iso639_3": "tsn",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "BW",
+      "name": "Botswana",
+      "lat": -22.32,
+      "lon": 24.68
+    },
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -25.75,
+      "lon": 28.23
+    },
+    {
+      "country_iso2": "ZW",
+      "name": "Zimbabwe",
+      "lat": -17.83,
+      "lon": 31.05
+    },
+    {
+      "country_iso2": "NA",
+      "name": "Namibia",
+      "lat": -22.96,
+      "lon": 18.96
+    }
+  ],
+  "continent": "Africa",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*mbúdà",
+      "language": "Proto-Bantu",
+      "era": "unknown",
+      "note": "Inherited from Proto-Bantu *mbúdà."
+    },
+    {
+      "form": "pula",
+      "language": "Tswana",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "In Botswana, the word 'pula' carries significant cultural weight beyond its literal meaning of rain. It is the name of the national currency, the pula, symbolizing the value of rain in an arid region. The term is also used as a popular toast, reflecting the importance of water and prosperity in daily social interactions. The Tswana language, or Setswana, is spoken by approximately 8.2 million people and serves as a lingua franca in Botswana and parts of South Africa, particularly in the North West Province. It is an official language in South Africa and Zimbabwe, with variations spoken by different ethnic groups such as the Bakgatla and Barolong.",
+  "facts": [
+    {
+      "text": "Pula means rain in the Tswana language.",
+      "source_url": "https://en.wiktionary.org/wiki/pula#Tswana"
+    },
+    {
+      "text": "The word pula is also the name of Botswana's currency and is used as a popular toast.",
+      "source_url": "https://en.wiktionary.org/wiki/pula#Tswana"
+    }
+  ],
+  "related_english": [
+    "rain",
+    "currency",
+    "toast"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pula",
+      "url": "https://en.wiktionary.org/wiki/pula#Tswana",
+      "license": "CC BY-SA 4.0",
+      "revid": 95629184
+    },
+    {
+      "title": "Wikipedia — Tswana language",
+      "url": "https://en.wikipedia.org/wiki/Tswana language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388636105
+    },
+    {
+      "title": "Wikipedia — Pula",
+      "url": "https://en.wikipedia.org/wiki/Pula",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388670144
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "potlatch-chn",
+  "word": "potlatch",
+  "transliteration": "potlatch",
+  "ipa": "/ˈpʌ.lʌt͡ʃ/",
+  "part_of_speech": "noun",
+  "meaning": "a gift, giving, or a ceremonial feast where gifts are given",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Chinook Jargon",
+    "native_name": "Chinuk Wawa",
+    "iso639_3": "chn",
+    "family_path": [
+      "Pidgin",
+      "Trade Language"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 56.1304,
+      "lon": -106.3468
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "p̕ačiƛ",
+      "language": "Nootka",
+      "era": "unknown",
+      "note": "From Nootka p̕ačiƛ meaning “to give in ceremony”."
+    },
+    {
+      "form": "potlatch",
+      "language": "Chinook Jargon",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word potlatch entered English via Chinook Jargon, a pidgin trade language that originated in the Pacific Northwest. Chinook Jargon spread during the 19th century from the lower Columbia River across modern Oregon, Washington, British Columbia, and parts of Alaska and California. It served as a contact language for trade and reflected its origins with approximately 15 percent of its lexicon derived from French. Many words from Chinook Jargon remain in common use in the Western United States and British Columbia today. The term specifically refers to the gift-giving feast practiced by Indigenous peoples of the Pacific Northwest Coast, such as the Haida, Tlingit, and Kwakwaka'wakw, where it functions as a primary governmental institution and economic system involving the giving away or destruction of wealth to demonstrate power and reaffirm social connections.",
+  "facts": [
+    {
+      "text": "Chinook Jargon is a language originating as a pidgin trade language in the Pacific Northwest that spread during the 19th century to areas in modern Oregon, Washington, British Columbia, and parts of Alaska.",
+      "source_url": "https://en.wikipedia.org/wiki/Chinook Jargon"
+    },
+    {
+      "text": "The word potlatch comes from the Chinook Jargon, meaning \"to give away\" or \"a gift\", originally from the Nuu-chah-nulth word paɬaˑč, to make a ceremonial gift in a potlatch.",
+      "source_url": "https://en.wikipedia.org/wiki/Potlatch"
+    },
+    {
+      "text": "Potlatch is the gift-giving feast practiced by Indigenous peoples of the Pacific Northwest Coast of Canada and the United States, among whom it is traditionally the primary governmental institution, legislative body, and economic system.",
+      "source_url": "https://en.wikipedia.org/wiki/Potlatch"
+    }
+  ],
+  "related_english": [
+    "gift",
+    "giving",
+    "gift-feast"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — potlatch",
+      "url": "https://en.wiktionary.org/wiki/potlatch#Chinook Jargon",
+      "license": "CC BY-SA 4.0",
+      "revid": 95672724
+    },
+    {
+      "title": "Wikipedia — Chinook Jargon",
+      "url": "https://en.wikipedia.org/wiki/Chinook Jargon",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387138630
+    },
+    {
+      "title": "Wikipedia — Potlatch",
+      "url": "https://en.wikipedia.org/wiki/Potlatch",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387084009
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

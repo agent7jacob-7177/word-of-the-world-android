@@ -1,0 +1,76 @@
+{
+  "id": "palov-uzb",
+  "word": "palov",
+  "transliteration": "palov",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A dish of pilaf.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Uzbek",
+    "native_name": "O'zbek tili",
+    "iso639_3": "uzb",
+    "family_path": [
+      "Turkic",
+      "Karluk"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 36 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "UZ",
+      "name": "Uzbekistan",
+      "lat": 41.4,
+      "lon": 64.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Sanskrit पुलाक (pulāka)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Ultimately from Sanskrit pulāka."
+    }
+  ],
+  "culture": "Palov is a term in the Uzbek language, which is a Karluk Turkic language and the official national language of the Republic of Uzbekistan. Uzbek is spoken by more than 36 million people as a native language, making it the second-most widely spoken Turkic language after Turkish. The language has been influenced by Persian, Russian, and Arabic, with Persian notably affecting its phonology, such as the rounding of the vowel /ɑ/ to /ɒ/. Uzbek and Uyghur are sister languages within the Karluk branch of Turkic.",
+  "facts": [
+    {
+      "text": "Palov is defined as pilaf in Uzbek.",
+      "source_url": "https://en.wiktionary.org/wiki/palov#Uzbek"
+    },
+    {
+      "text": "The word palov ultimately derives from the Sanskrit word पुलाक (pulāka).",
+      "source_url": "https://en.wiktionary.org/wiki/palov#Uzbek"
+    }
+  ],
+  "related_english": [
+    "pilaf",
+    "rice pilaf"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — palov",
+      "url": "https://en.wiktionary.org/wiki/palov#Uzbek",
+      "license": "CC BY-SA 4.0",
+      "revid": 93122270
+    },
+    {
+      "title": "Wikipedia — Uzbek language",
+      "url": "https://en.wikipedia.org/wiki/Uzbek language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388146569
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

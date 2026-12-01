@@ -1,0 +1,94 @@
+{
+  "id": "davka-heb",
+  "word": "דווקא",
+  "transliteration": "davka",
+  "ipa": null,
+  "part_of_speech": "adverb",
+  "meaning": "precisely; in fact; also contrary to what was expected, or just to spite",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hebrew",
+    "native_name": "עברית",
+    "iso639_3": "heb",
+    "family_path": [
+      "Afroasiatic",
+      "Northwest Semitic",
+      "Canaanite"
+    ],
+    "script": "Hebrew",
+    "speakers_approx": "about 20 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IL",
+      "name": "Israel",
+      "lat": 31.0461,
+      "lon": 34.8516
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "דווקא",
+      "language": "Aramaic",
+      "era": "unknown",
+      "note": "From Aramaic דווקא (dawqā), meaning 'exactness'."
+    },
+    {
+      "form": "דווקא",
+      "language": "Hebrew",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Davka is a Hebrew adverb that carries a nuance difficult to translate directly into English. It implies selecting a specific option among all possibilities, often with a sense of defiance or unexpectedness. For instance, it can mean doing something 'just to spite' or 'specifically' choosing one thing over others. The word is part of the modern Hebrew language, which was revived as a spoken language in the 19th century and is now the official language of Israel. Hebrew is a Northwest Semitic language within the Afroasiatic family and is the only Canaanite language still spoken today. It has a rich history as the liturgical language of Judaism and Samaritanism, surviving as a spoken language after ceasing to be a regular vernacular between 200 and 400 CE. Today, it is spoken by millions in Israel and by communities worldwide for religious study.",
+  "facts": [
+    {
+      "text": "Davka is a colloquial Hebrew adverb meaning 'unexpectedly', 'just to spite', 'specifically, precisely', or 'in fact, actually'.",
+      "source_url": "https://en.wiktionary.org/wiki/דווקא#Hebrew"
+    },
+    {
+      "text": "The word carries a nuance of selecting 'among all possibilities, specifically this one', rather than just 'specifically'.",
+      "source_url": "https://en.wiktionary.org/wiki/דווקא#Hebrew"
+    }
+  ],
+  "related_english": [
+    "precisely",
+    "specifically",
+    "actually",
+    "contrary to expectation"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — דווקא",
+      "url": "https://en.wiktionary.org/wiki/דווקא#Hebrew",
+      "license": "CC BY-SA 4.0",
+      "revid": 91314670
+    },
+    {
+      "title": "Wikipedia — Hebrew language",
+      "url": "https://en.wikipedia.org/wiki/Hebrew language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387893428
+    },
+    {
+      "title": "Wikipedia — Davka",
+      "url": "https://en.wikipedia.org/wiki/Davka",
+      "license": "CC BY-SA 4.0",
+      "revid": 1359494286
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

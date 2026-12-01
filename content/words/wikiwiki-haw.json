@@ -1,0 +1,86 @@
+{
+  "id": "wikiwiki-haw",
+  "word": "wikiwiki",
+  "transliteration": "wikiwiki",
+  "ipa": "/ˌwi.kiˈwi.ki/",
+  "part_of_speech": "verb",
+  "meaning": "to be quick, to be speedy",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hawaiian",
+    "native_name": "‘ōlelo Hawai‘i",
+    "iso639_3": "haw",
+    "family_path": [
+      "Austronesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 300"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "Hawaiʻi",
+      "lat": 20.7,
+      "lon": -156.3
+    }
+  ],
+  "continent": "Oceania",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "wiki",
+      "language": "Proto-Eastern Polynesian",
+      "era": "unknown",
+      "note": "Reduplication of wiki, from Proto-Eastern Polynesian *witi (compare Tahitian viti (“fast, rapid, alert”))."
+    },
+    {
+      "stage": 2,
+      "form": "wikiwiki",
+      "language": "Hawaiian",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Hawaiian is a critically endangered Polynesian language native to the Hawaiian Islands and the historic native language of the Hawaiian people. It holds official status alongside English in the U.S. state of Hawaiʻi. After 1896, English-only laws banned its use in public schools for 91 years, leading to a drastic decline in native speakers. Revitalization efforts began around 1949, including the establishment of Pūnana Leo immersion preschools in 1984. Despite these efforts, UNESCO still classifies the language as critically endangered. Hawaiian Pidgin is also commonly spoken in the region.",
+  "facts": [
+    {
+      "text": "The word wikiwiki is a stative verb meaning to be quick or to be speedy.",
+      "source_url": "https://en.wiktionary.org/wiki/wikiwiki#Hawaiian"
+    },
+    {
+      "text": "The term is a reduplication of wiki, derived from Proto-Eastern Polynesian *witi.",
+      "source_url": "https://en.wiktionary.org/wiki/wikiwiki#Hawaiian"
+    }
+  ],
+  "related_english": [
+    "quick",
+    "speedy",
+    "fast"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — wikiwiki",
+      "url": "https://en.wiktionary.org/wiki/wikiwiki#Hawaiian",
+      "license": "CC BY-SA 4.0",
+      "revid": 91679208
+    },
+    {
+      "title": "Wikipedia — Hawaiian language",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385298190
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

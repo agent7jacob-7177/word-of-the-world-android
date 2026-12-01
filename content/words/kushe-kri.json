@@ -1,0 +1,90 @@
+{
+  "id": "kushe-kri",
+  "word": "kushɛ",
+  "transliteration": "kushe",
+  "ipa": "/kú.ʃɛ́/",
+  "part_of_speech": "interjection",
+  "meaning": "hello (general greeting)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Krio",
+    "native_name": "Krio",
+    "iso639_3": "kri",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "SL",
+      "name": "Sierra Leone",
+      "lat": 8.5,
+      "lon": -11.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kúuṣẹ́",
+      "language": "Yoruba",
+      "era": "unknown",
+      "note": "Borrowed from Yoruba kúuṣẹ́."
+    },
+    {
+      "form": "kushɛ",
+      "language": "Krio",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Kushɛ serves as a general greeting in Krio, the lingua franca of Sierra Leone. Krio is spoken by 96 percent of the country's population and unites different ethnic groups, particularly in trade and social interaction. It is the primary language of communication among Sierra Leoneans at home and abroad and has heavily influenced Sierra Leonean English. Although English is the official language, Krio has no official status but is widely used. The language originated as a contact language between colonizing British and African slave traders during the transatlantic slave trade.",
+  "facts": [
+    {
+      "text": "Kushɛ is a general greeting in the Krio language.",
+      "source_url": "https://en.wiktionary.org/wiki/kushɛ#Krio"
+    },
+    {
+      "text": "The word kushɛ is borrowed from the Yoruba word kúuṣẹ́.",
+      "source_url": "https://en.wiktionary.org/wiki/kushɛ#Krio"
+    }
+  ],
+  "related_english": [
+    "hello"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kushɛ",
+      "url": "https://en.wiktionary.org/wiki/kushɛ#Krio",
+      "license": "CC BY-SA 4.0",
+      "revid": 92187639
+    },
+    {
+      "title": "Wikipedia — Krio language",
+      "url": "https://en.wikipedia.org/wiki/Krio language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387119394
+    },
+    {
+      "title": "Wikipedia — Kushe Rural Municipality",
+      "url": "https://en.wikipedia.org/wiki/Kushe Rural Municipality",
+      "license": "CC BY-SA 4.0",
+      "revid": 1379432649
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

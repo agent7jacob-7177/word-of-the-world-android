@@ -1,0 +1,87 @@
+{
+  "id": "cumbia-spa",
+  "word": "cumbia",
+  "transliteration": "cumbia",
+  "ipa": "/ˈkumbja/",
+  "part_of_speech": "noun",
+  "meaning": "A musical rhythm and folk dance tradition of Latin America, generally involving elements from American Indigenous peoples, Europeans, and Africans.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 636 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CO",
+      "name": "Colombia",
+      "lat": 3.9,
+      "lon": -73.1
+    }
+  ],
+  "continent": "South America",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "cumbia",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Of African, probably Bantu, origin."
+    }
+  ],
+  "culture": "The term cumbia in Spanish refers to a musical rhythm and folk dance tradition that originated in Colombia. It emerged from the cultural convergence of American Indigenous, African, and Spanish elements during the colonial period. The Colombian cumbia is considered the origin of all other variations of the genre. Traditionally, the music involves three drums and three flutes, creating a simple rhythm characterized by the sound of the guacharaca. The genre frequently incorporates brass instruments and piano. The word is also related to Cuban Spanish cumbé, which denotes an Afro-Caribbean dance.",
+  "facts": [
+    {
+      "text": "Cumbia is a musical rhythm and traditional folk dance from Colombia that has elements of three different cultures: American Indigenous, African, and Spanish.",
+      "source_url": "https://en.wikipedia.org/wiki/Cumbia"
+    },
+    {
+      "text": "The Spanish word cumbia is of African, probably Bantu, origin and is akin to the Cuban Spanish word cumbé, meaning Afro-Caribbean dance.",
+      "source_url": "https://en.wiktionary.org/wiki/cumbia#Spanish"
+    },
+    {
+      "text": "Spanish is a Romance language with about 636 million speakers total, including second-language speakers, and is the official language of 21 countries.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+    }
+  ],
+  "related_english": [
+    "cumbia"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — cumbia",
+      "url": "https://en.wiktionary.org/wiki/cumbia#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 94551750
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388906545
+    },
+    {
+      "title": "Wikipedia — Cumbia",
+      "url": "https://en.wikipedia.org/wiki/Cumbia",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383430056
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

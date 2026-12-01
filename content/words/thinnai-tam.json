@@ -1,0 +1,77 @@
+{
+  "id": "thinnai-tam",
+  "word": "திண்ணை",
+  "transliteration": "thinnai",
+  "ipa": "/t̪ɪɳːɐɪ̯/",
+  "part_of_speech": "noun",
+  "meaning": "a raised platform or veranda in a house, used as a seat",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tamil",
+    "native_name": "தமிழ்",
+    "iso639_3": "tam",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Tamil",
+    "speakers_approx": "about 79 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "திண்ணை",
+      "language": "Tamil",
+      "era": "unknown",
+      "note": "Cognate with Malayalam തിണ്ണ (tiṇṇa), Kannada ದಿಣ್ಣೆ (diṇ್ಣe) and Telugu ತಿನ್ನೆ (tinne)."
+    }
+  ],
+  "culture": "The term thinnai belongs to Tamil, a Dravidian language spoken by the Tamil people primarily in Tamil Nadu, Pondicherry, and parts of Sri Lanka. As one of the longest-surviving classical languages, Tamil has a literary history attested since around 300 BCE, including Sangam literature. The language utilizes a script that evolved from Tamil Brahmi and features agglutinative morphology. The term thinnai specifically refers to a pial or raised platform within a house, serving as a seat or veranda, reflecting the material culture of traditional Tamil domestic architecture.",
+  "facts": [
+    {
+      "text": "Thinnai is defined as a pial, a raised platform or veranda in a house used as a seat, or a mound.",
+      "source_url": "https://en.wiktionary.org/wiki/திண்ணை#Tamil"
+    },
+    {
+      "text": "The pronunciation of thinnai is given as /t̪ɪɳːɐɪ̯/ in the source text.",
+      "source_url": "https://en.wiktionary.org/wiki/திண்ணை#Tamil"
+    }
+  ],
+  "related_english": [
+    "veranda",
+    "porch",
+    "raised platform",
+    "pial"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — திண்ணை",
+      "url": "https://en.wiktionary.org/wiki/திண்ணை#Tamil",
+      "license": "CC BY-SA 4.0",
+      "revid": 95728972
+    },
+    {
+      "title": "Wikipedia — Tamil language",
+      "url": "https://en.wikipedia.org/wiki/Tamil language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387771952
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

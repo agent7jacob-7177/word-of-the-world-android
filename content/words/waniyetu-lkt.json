@@ -1,0 +1,80 @@
+{
+  "id": "waniyetu-lkt",
+  "word": "waníyetu",
+  "transliteration": "waniyetu",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "winter; a year; age",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Lakota",
+    "native_name": "Lakȟótiyapi",
+    "iso639_3": "lkt",
+    "family_path": [
+      "Siouan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 10,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.0,
+      "lon": -100.0
+    }
+  ],
+  "continent": "North America",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "waníyetu",
+      "language": "Lakota",
+      "era": "unknown",
+      "note": "Lakota people historically counted a year from the first snowfall to the next year’s first snowfall, hence why the word means both 'winter' and 'year'."
+    }
+  ],
+  "culture": "The Lakota language is a Siouan language spoken by the Lakota people of the Sioux tribes, primarily in the northern plains states of North Dakota and South Dakota. It is mutually intelligible with Western Dakota and is one of the three major varieties of the Sioux language. The Lakota language did not have a written form traditionally, but efforts to develop one began in the late 19th and early 20th centuries through the work of Christian missionaries, linguists, and notable figures like Ella Cara Deloria and Albert White Hat Sr. Today, the language is part of one of the largest Native American language speech communities in the United States, with many communities offering immersion programs for children and adults.",
+  "facts": [
+    {
+      "text": "The Lakota language is spoken by the Lakota people of the Sioux tribes and is mutually intelligible with the two dialects of the Dakota language.",
+      "source_url": "https://en.wikipedia.org/wiki/Lakota language"
+    },
+    {
+      "text": "Speakers of the Lakota language make up one of the largest Native American language speech communities in the United States, with approximately 2,000 speakers living mostly in North Dakota and South Dakota.",
+      "source_url": "https://en.wikipedia.org/wiki/Lakota language"
+    },
+    {
+      "text": "Historically, Lakota people counted a year from the first snowfall to the next year’s first snowfall, which is why waníyetu can mean either 'winter' or 'year'.",
+      "source_url": "https://en.wiktionary.org/wiki/waníyetu#Lakota"
+    }
+  ],
+  "related_english": [
+    "winter",
+    "year",
+    "age"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — waníyetu",
+      "url": "https://en.wiktionary.org/wiki/waníyetu#Lakota",
+      "license": "CC BY-SA 4.0",
+      "revid": 93363018
+    },
+    {
+      "title": "Wikipedia — Lakota language",
+      "url": "https://en.wikipedia.org/wiki/Lakota language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384022631
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

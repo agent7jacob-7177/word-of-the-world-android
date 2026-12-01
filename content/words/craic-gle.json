@@ -1,0 +1,101 @@
+{
+  "id": "craic-gle",
+  "word": "craic",
+  "transliteration": "craic",
+  "ipa": "/kɾˠac/",
+  "part_of_speech": "noun",
+  "meaning": "fun, conversation and good company",
+  "literal_meaning": null,
+  "example": {
+    "text": "What's the craic?",
+    "translation": "How are you? or What's happening?"
+  },
+  "language": {
+    "name": "Irish",
+    "native_name": "Gaeilge",
+    "iso639_3": "gle",
+    "family_path": [
+      "Indo-European",
+      "Celtic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "IE",
+      "name": "Ireland",
+      "lat": 53.2,
+      "lon": -8.0
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "crack",
+      "language": "English",
+      "era": "unknown",
+      "note": "Meaning: conviviality; fun; good conversation."
+    },
+    {
+      "stage": 2,
+      "form": "crack",
+      "language": "Ulster Scots",
+      "era": "unknown",
+      "note": "Meaning: gossip; story; conversation."
+    },
+    {
+      "stage": 3,
+      "form": "craic",
+      "language": "Irish",
+      "era": "mid-20th century",
+      "note": "Borrowed from English and Ulster Scots crack; the Irish spelling was later reborrowed into English."
+    }
+  ],
+  "culture": "Craic is a term for news, gossip, fun, entertainment, and enjoyable conversation, particularly prominent in Ireland. It is often used with the definite article as in the expression \"What's the craic?\", meaning \"How are you?\" or \"What's happening?\". The Scots and English crack was borrowed into Irish as craic in the mid-20th century and the Irish spelling was then reborrowed into English. Under both spellings, the term has become popular and significant in Ireland.",
+  "facts": [
+    {
+      "text": "Craic and crack are terms for news, gossip, fun, entertainment, and enjoyable conversation, particularly prominent in Ireland.",
+      "source_url": "https://en.wikipedia.org/wiki/Craic"
+    },
+    {
+      "text": "The Scots and English crack was borrowed into Irish as craic in the mid-20th century and the Irish spelling was then reborrowed into English.",
+      "source_url": "https://en.wikipedia.org/wiki/Craic"
+    }
+  ],
+  "related_english": [
+    "crack",
+    "gossip",
+    "fun",
+    "conversation"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — craic",
+      "url": "https://en.wiktionary.org/wiki/craic#Irish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95801295
+    },
+    {
+      "title": "Wikipedia — Irish language",
+      "url": "https://en.wikipedia.org/wiki/Irish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388408505
+    },
+    {
+      "title": "Wikipedia — Craic",
+      "url": "https://en.wikipedia.org/wiki/Craic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381661586
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

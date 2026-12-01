@@ -1,0 +1,108 @@
+{
+  "id": "wanderlust-deu",
+  "word": "Wanderlust",
+  "transliteration": "Wanderlust",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "the urge to travel, the love of the great outdoors",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "German",
+    "native_name": "Deutsch",
+    "iso639_3": "deu",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 95 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DE",
+      "name": "Germany",
+      "lat": 51.1,
+      "lon": 10.3
+    },
+    {
+      "country_iso2": "AT",
+      "name": "Austria",
+      "lat": 47.6,
+      "lon": 14.1
+    },
+    {
+      "country_iso2": "CH",
+      "name": "Switzerland",
+      "lat": 46.8,
+      "lon": 8.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "wandern",
+      "language": "German",
+      "era": "unknown",
+      "note": "Meaning 'to hike/wander'."
+    },
+    {
+      "stage": 2,
+      "form": "Lust",
+      "language": "German",
+      "era": "unknown",
+      "note": "Meaning 'desire'."
+    },
+    {
+      "stage": 3,
+      "form": "Wanderlust",
+      "language": "German",
+      "era": "unknown",
+      "note": "Compound of wandern and Lust."
+    }
+  ],
+  "culture": "Wanderlust is a term that originates from German Romanticism, reflecting a cultural emphasis on the urge to wander or travel and explore the world. The concept captures a strong desire for movement and discovery, which has resonated beyond Germany to become a widely recognized word in English and other languages. The term highlights the German-speaking tradition of valuing travel and exploration as significant aspects of personal experience and cultural identity.",
+  "facts": [
+    {
+      "text": "Wanderlust is a strong desire to wander or travel and explore the world.",
+      "source_url": "https://en.wikipedia.org/wiki/Wanderlust"
+    },
+    {
+      "text": "The term has its roots in German Romanticism.",
+      "source_url": "https://en.wikipedia.org/wiki/Wanderlust"
+    }
+  ],
+  "related_english": [
+    "wanderlust"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Wanderlust",
+      "url": "https://en.wiktionary.org/wiki/Wanderlust#German",
+      "license": "CC BY-SA 4.0",
+      "revid": 93471709
+    },
+    {
+      "title": "Wikipedia — German language",
+      "url": "https://en.wikipedia.org/wiki/German language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388632188
+    },
+    {
+      "title": "Wikipedia — Wanderlust",
+      "url": "https://en.wikipedia.org/wiki/Wanderlust",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388724725
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

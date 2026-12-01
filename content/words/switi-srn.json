@@ -1,0 +1,91 @@
+{
+  "id": "switi-srn",
+  "word": "switi",
+  "transliteration": "switi",
+  "ipa": null,
+  "part_of_speech": "adjective",
+  "meaning": "Lovely, pleasant, tasty, sweet",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sranan Tongo",
+    "native_name": "Sranantongo",
+    "iso639_3": "srn",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "519,600"
+  },
+  "regions": [
+    {
+      "country_iso2": "SR",
+      "name": "Suriname",
+      "lat": 3.8,
+      "lon": -56.0
+    }
+  ],
+  "continent": "South America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sweet",
+      "language": "English",
+      "era": "unknown",
+      "note": "Derived from the English word 'sweet'."
+    },
+    {
+      "form": "switi",
+      "language": "Sranan Tongo",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Sranan Tongo, also known as Taki-Taki or Surinamese Creole, is an English-based creole language spoken in Suriname, South America. It serves as an unofficial national language and a lingua franca for approximately 519,600 people. The language developed among Afro-Surinamese and enslaved Africans from Central and West Africa after contact with English planters between 1651 and 1667. Although Dutch colonists took over the territory in 1667, they maintained the local language as a means of communication. Consequently, Sranan Tongo retains its English base while incorporating influences from Dutch and Portuguese, distinguishing it from other Afro-Caribbean creoles. The word 'switi' reflects this English heritage, directly borrowing the term for sweetness and pleasantness.",
+  "facts": [
+    {
+      "text": "Sranan Tongo is an English-based creole language spoken in Suriname, where it is the first or second language for 519,600 people.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    },
+    {
+      "text": "The word 'switi' in Sranan Tongo is derived directly from the English word 'sweet' and means lovely, pleasant, tasty, or sweet.",
+      "source_url": "https://en.wiktionary.org/wiki/switi#Sranan Tongo"
+    },
+    {
+      "text": "Sranan Tongo developed among Afro-Surinamese and enslaved Africans after contact with English planters from 1651 to 1667.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    }
+  ],
+  "related_english": [
+    "sweet",
+    "lovely",
+    "pleasant",
+    "tasty"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — switi",
+      "url": "https://en.wiktionary.org/wiki/switi#Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 94580146
+    },
+    {
+      "title": "Wikipedia — Sranan Tongo",
+      "url": "https://en.wikipedia.org/wiki/Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387903545
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

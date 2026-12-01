@@ -1,0 +1,80 @@
+{
+  "id": "verkleurmannetjie-afr",
+  "word": "verkleurmannetjie",
+  "transliteration": "verkleurmannetjie",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a chameleon; also a fickle person",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Afrikaans",
+    "native_name": "Afrikaans",
+    "iso639_3": "afr",
+    "family_path": [
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "6.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -30.5595,
+      "lon": 22.9375
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "verkleur + mannetjie",
+      "language": "Afrikaans",
+      "era": "unknown",
+      "note": "Compound of verkleur + mannetjie."
+    }
+  ],
+  "culture": "Afrikaans is a West Germanic language spoken in South Africa, Namibia, and to a lesser extent Botswana, Zambia, Zimbabwe, and Argentina. It emerged during the late 19th century as a fusion of Dutch dialects, mainly Hollandic and Zeelandic, spoken by Dutch settlers since the 17th century, and Dutch-based creole languages spoken by Khoisan, Nguni, and Coloured peoples. It is the third most spoken home language in South Africa among its 12 official languages. While it has adopted words from German, Malay, and Khoisan languages, an estimated 90 to 95% of its vocabulary is of Dutch origin. Differences from Dutch often lie in more analytic morphology and grammar, with a large degree of mutual intelligibility, especially in written form.",
+  "facts": [
+    {
+      "text": "The word is defined as an animal (chameleon) or a person with inconstant behavior.",
+      "source_url": "https://en.wiktionary.org/wiki/verkleurmannetjie#Afrikaans"
+    },
+    {
+      "text": "Afrikaans emerged during the late 19th century as a fusion of Dutch dialects and Dutch-based creole languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "By 2022, Afrikaans was spoken by 6.3 million people, representing 10.6% of the population.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    }
+  ],
+  "related_english": [
+    "chameleon",
+    "fickle person",
+    "inconstant"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — verkleurmannetjie",
+      "url": "https://en.wiktionary.org/wiki/verkleurmannetjie#Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 81854615
+    },
+    {
+      "title": "Wikipedia — Afrikaans",
+      "url": "https://en.wikipedia.org/wiki/Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387606588
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "zhiyin-cmn",
+  "word": "知音",
+  "transliteration": "zhiyin",
+  "ipa": "/ʈ͡ʂɻ̩⁵⁵ in⁵⁵/",
+  "part_of_speech": "noun",
+  "meaning": "a soulmate or bosom friend who keenly appreciates your talents",
+  "literal_meaning": "to have a thorough understanding of music; to be proficient in music",
+  "example": null,
+  "language": {
+    "name": "Mandarin",
+    "native_name": "普通话",
+    "iso639_3": "cmn",
+    "family_path": [
+      "Sino-Tibetan",
+      "Sinitic"
+    ],
+    "script": "Han",
+    "speakers_approx": "about 990 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 35.86,
+      "lon": 104.2
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "知音",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "From the old Chinese story about the deep friendship between two men, Boya (a qin player) and Ziqi (a woodcutter). Despite Ziqi's humble background, upon hearing Boya play his qin he was surprisingly "
+    }
+  ],
+  "culture": "The term zhiyin originates from a classical Chinese narrative involving a qin player named Boya and a woodcutter named Ziqi. Although Ziqi came from a humble background, he demonstrated a remarkable ability to identify the subjects represented in Boya's musical performances. The word is used in Mandarin, which is the largest branch of the Sinitic languages and is natively spoken by 71 percent of all Chinese speakers across a vast geographical area. Mandarin varieties are not always mutually intelligible with the Beijing dialect, yet the group is often placed first in lists of languages by number of native speakers. Standard Chinese, based on the Beijing dialect, is the official language of China and Taiwan, and one of the official languages of Singapore and the United Nations.",
+  "facts": [
+    {
+      "text": "The etymology of zhiyin comes from the story of Boya, a qin player, and Ziqi, a woodcutter who could identify the subjects of Boya's music despite his humble background.",
+      "source_url": "https://en.wiktionary.org/wiki/知音#Chinese"
+    },
+    {
+      "text": "Mandarin is the largest branch of the Sinitic languages, with varieties natively spoken by 71 percent of all Chinese speakers spread over a large geographical area.",
+      "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
+    },
+    {
+      "text": "Standard Chinese, based on the Beijing dialect, is the official language of China and Taiwan, and one of the official languages of Singapore and the United Nations.",
+      "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
+    }
+  ],
+  "related_english": [
+    "soul mate",
+    "bosom friend",
+    "intimate friend"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 知音",
+      "url": "https://en.wiktionary.org/wiki/知音#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 91537020
+    },
+    {
+      "title": "Wikipedia — Mandarin Chinese",
+      "url": "https://en.wikipedia.org/wiki/Mandarin Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387052796
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "guru-san",
+  "word": "गुरु",
+  "transliteration": "guru",
+  "ipa": "/ɡu.ɾú/",
+  "part_of_speech": "noun",
+  "meaning": "a teacher, master or sage; a venerable person",
+  "literal_meaning": "heavy; weighty",
+  "example": null,
+  "language": {
+    "name": "Sanskrit",
+    "native_name": "संस्कृतम्",
+    "iso639_3": "san",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 28.6,
+      "lon": 77.2
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*gr̥Húš",
+      "language": "Proto-Indo-Iranian",
+      "era": "unknown",
+      "note": "From Proto-Indo-European *gʷr̥h₂ús (“heavy”). Cognate with Ancient Greek βαρύς (barús), Gothic kaurus, Latin gravis, Persian گران (gerân)."
+    },
+    {
+      "form": "गुरु",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "In Sanskrit, the term guru literally means heavy or weighty, conveying a sense of importance and gravity. In pan-Indian traditions, a guru is more than a teacher; they serve as a mentor, guide, and spiritual exemplar who helps mould values and aids in the spiritual evolution of a student. The concept is ancient, with the oldest references found in the earliest Vedic texts of Hinduism. By the 1st millennium BCE, the guru and the gurukula (a school run by a guru) were established traditions in India, helping to compose and transmit the Vedas, Upanishads, and various philosophical texts. The tradition also appears in Jainism, Sikhism, and Vajrayāna Buddhism, where the guru is a revered spiritual preceptor.",
+  "facts": [
+    {
+      "text": "The Sanskrit word guru literally means heavy or weighty, and also signifies great, large, important, serious, and venerable.",
+      "source_url": "https://en.wiktionary.org/wiki/गुरु#Sanskrit"
+    },
+    {
+      "text": "Sanskrit is a classical language belonging to the Indo-Aryan branch of the Indo-European languages, and it is the sacred language of Hinduism.",
+      "source_url": "https://en.wikipedia.org/wiki/Sanskrit"
+    },
+    {
+      "text": "The oldest references to the concept of guru are found in the earliest Vedic texts of Hinduism, and by the 1st millennium BCE, the guru and gurukula were established traditions in India.",
+      "source_url": "https://en.wikipedia.org/wiki/Guru"
+    },
+    {
+      "text": "In pan-Indian traditions, a guru is a reverential figure who serves as a counsellor, exemplar in life, and inspirational source for the spiritual evolution of a student.",
+      "source_url": "https://en.wikipedia.org/wiki/Guru"
+    }
+  ],
+  "related_english": [
+    "guru",
+    "teacher",
+    "master"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — गुरु",
+      "url": "https://en.wiktionary.org/wiki/गुरु#Sanskrit",
+      "license": "CC BY-SA 4.0",
+      "revid": 95923095
+    },
+    {
+      "title": "Wikipedia — Sanskrit",
+      "url": "https://en.wikipedia.org/wiki/Sanskrit",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388063436
+    },
+    {
+      "title": "Wikipedia — Guru",
+      "url": "https://en.wikipedia.org/wiki/Guru",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388505211
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

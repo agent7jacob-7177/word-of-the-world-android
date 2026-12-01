@@ -1,0 +1,104 @@
+{
+  "id": "saudade-por",
+  "word": "saudade",
+  "transliteration": "saudade",
+  "ipa": "/sawˈda.d͡ʒi/",
+  "part_of_speech": "noun",
+  "meaning": "a wistful, melancholy longing; the feeling of missing something or someone",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PT",
+      "name": "Portugal",
+      "lat": 39.5,
+      "lon": -8.5
+    },
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -14.2,
+      "lon": -51.9
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sōlitātem",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "Derived from Latin sōlitātem meaning 'solitude'."
+    },
+    {
+      "stage": 2,
+      "form": "saudade",
+      "language": "Portuguese",
+      "era": "16th century",
+      "note": "First attested in the 16th century, inherited from Old Galician-Portuguese soydade, suydade, soedade."
+    }
+  ],
+  "culture": "Saudade is a central concept in Portuguese and Galician culture, describing an emotional state of melancholic or profoundly nostalgic longing for a beloved yet absent person or thing. It is often associated with the repressed understanding that one might never encounter the object of longing again. The term captures a recollection of feelings, experiences, places, or events that cause a sense of separation from the joy they once caused. Duarte Nunes Leão defined it as 'Memory of something with a desire for it.' In Brazil, the concept is culturally significant enough to have an official celebration day on 30 January, although this is not widely acknowledged in Portugal.",
+  "facts": [
+    {
+      "text": "Saudade is an emotional state of melancholic or profoundly nostalgic longing for a beloved yet absent someone-or-something.",
+      "source_url": "https://en.wikipedia.org/wiki/Saudade"
+    },
+    {
+      "text": "It derives from the Latin word for 'solitude' and was first attested in the 16th century.",
+      "source_url": "https://en.wiktionary.org/wiki/saudade#Portuguese"
+    },
+    {
+      "text": "The verb to miss may be translated as ter saudade, sentir saudade, or estar com saudade.",
+      "source_url": "https://en.wiktionary.org/wiki/saudade#Portuguese"
+    }
+  ],
+  "related_english": [
+    "nostalgia",
+    "yearning",
+    "longing",
+    "wistfulness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — saudade",
+      "url": "https://en.wiktionary.org/wiki/saudade#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95863481
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387911982
+    },
+    {
+      "title": "Wikipedia — Saudade",
+      "url": "https://en.wikipedia.org/wiki/Saudade",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385973198
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

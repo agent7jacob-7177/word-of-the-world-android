@@ -1,0 +1,83 @@
+{
+  "id": "gamosa-asm",
+  "word": "গামোচা",
+  "transliteration": "gamosa",
+  "ipa": "/ɡɑ.mʊ.sɑ/",
+  "part_of_speech": "noun",
+  "meaning": "gamosa, traditional Assamese gamucha",
+  "literal_meaning": "body wiper",
+  "example": null,
+  "language": {
+    "name": "Assamese",
+    "native_name": "অসমীয়া",
+    "iso639_3": "asm",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Bengali-Assamese",
+    "speakers_approx": "over 15 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 26.7,
+      "lon": 91.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "গা (ga) + মোছা (müsa)",
+      "language": "Assamese",
+      "era": "unknown",
+      "note": "A compound of ga (body) and müsa (to wipe, wiper), literally meaning 'body wiper'."
+    }
+  ],
+  "culture": "The gamosa is a significant article of cloth for the people of Assam, India. It is generally a white rectangular piece of cloth with a red border on three sides and red woven motifs on the fourth, though other colors are also used. While cotton yarn is the most common material, special occasion gamosas are made from Pat silk. In Assamese culture, the gamosa is not only used like a towel but also serves as a way of honoring. It is an important element in many festivals of Assam, including Bihu, with different communities having their own styles. The most common style is white with red works.",
+  "facts": [
+    {
+      "text": "A 1,455.3 meter long Gamusa displayed in Delhi created a world record as it became the world's longest hand woven piece of cloth.",
+      "source_url": "https://en.wikipedia.org/wiki/Gamosa"
+    },
+    {
+      "text": "Although গামোচা (gamüsa) literally means 'body wiper', its usage in Assamese culture is not only like a towel but it's also a way of honoring.",
+      "source_url": "https://en.wiktionary.org/wiki/গামোচা#Assamese"
+    }
+  ],
+  "related_english": [
+    "towel",
+    "hand woven cloth",
+    "body wiper"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — গামোচা",
+      "url": "https://en.wiktionary.org/wiki/গামোচা#Assamese",
+      "license": "CC BY-SA 4.0",
+      "revid": 60964336
+    },
+    {
+      "title": "Wikipedia — Assamese language",
+      "url": "https://en.wikipedia.org/wiki/Assamese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386071006
+    },
+    {
+      "title": "Wikipedia — Gamosa",
+      "url": "https://en.wikipedia.org/wiki/Gamosa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381006585
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

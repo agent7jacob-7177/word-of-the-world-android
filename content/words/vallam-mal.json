@@ -1,0 +1,88 @@
+{
+  "id": "vallam-mal",
+  "word": "വള്ളം",
+  "transliteration": "vallam",
+  "ipa": "/ʋɐɭɭɐm/",
+  "part_of_speech": "noun",
+  "meaning": "A boat or vessel used for water transport",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malayalam",
+    "native_name": "മലയാളം",
+    "iso639_3": "mal",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Malayalam",
+    "speakers_approx": "about 37 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 10.0,
+      "lon": 76.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "വള്ളം",
+      "language": "Malayalam",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Malayalam is a Dravidian language primarily spoken by the Malayali people in Kerala and the union territories of Lakshadweep and Puducherry. It is one of India's 22 scheduled languages and holds classical status. The language descends from early Middle Tamil, separating between the 9th and 13th centuries. Its script evolved from Vatteluttu, incorporating Grantha letters for Indo-Aryan loanwords. The oldest extant literary work distinct from Tamil is the Ramacharitam, dating to the late 12th or early 13th century.",
+  "facts": [
+    {
+      "text": "Malayalam is a Dravidian language primarily spoken by the Malayali people in Kerala and the union territories of Lakshadweep and Puducherry.",
+      "source_url": "https://en.wikipedia.org/wiki/Malayalam"
+    },
+    {
+      "text": "The current Malayalam script is based on the Vatteluttu script, extended with Grantha script letters to adopt Indo-Aryan loanwords.",
+      "source_url": "https://en.wikipedia.org/wiki/Malayalam"
+    },
+    {
+      "text": "The oldest extant literary work in Malayalam distinct from the Tamil tradition is Ramacharitam, dating to the late 12th or early 13th century.",
+      "source_url": "https://en.wikipedia.org/wiki/Malayalam"
+    },
+    {
+      "text": "The etymology section for the word is marked as missing or incomplete in the source.",
+      "source_url": "https://en.wiktionary.org/wiki/വള്ളം#Malayalam"
+    }
+  ],
+  "related_english": [
+    "boat"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — വള്ളം",
+      "url": "https://en.wiktionary.org/wiki/വള്ളം#Malayalam",
+      "license": "CC BY-SA 4.0",
+      "revid": 90769177
+    },
+    {
+      "title": "Wikipedia — Malayalam",
+      "url": "https://en.wikipedia.org/wiki/Malayalam",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387794503
+    },
+    {
+      "title": "Wikipedia — Vallam",
+      "url": "https://en.wikipedia.org/wiki/Vallam",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376957734
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "id": "waldeinsamkeit-deu",
+  "word": "Waldeinsamkeit",
+  "transliteration": "waldeinsamkeit",
+  "ipa": "[ˈvaltʔaɪ̯nzaːmkaɪ̯t]",
+  "part_of_speech": "noun",
+  "meaning": "woodland solitude (the feeling of solitude in the woods)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "German",
+    "native_name": "Deutsch",
+    "iso639_3": "deu",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 95 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DE",
+      "name": "Germany",
+      "lat": 51.1657,
+      "lon": 10.4515
+    },
+    {
+      "country_iso2": "AT",
+      "name": "Austria",
+      "lat": 47.5161,
+      "lon": 14.5501
+    },
+    {
+      "country_iso2": "CH",
+      "name": "Switzerland",
+      "lat": 46.8182,
+      "lon": 8.2275
+    },
+    {
+      "country_iso2": "LI",
+      "name": "Liechtenstein",
+      "lat": 47.1416,
+      "lon": 9.5215
+    }
+  ],
+  "continent": "Europe",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Wald",
+      "language": "German",
+      "era": "unknown",
+      "note": "From Wald (“forest”) + Einsamkeit (“loneliness”)."
+    },
+    {
+      "stage": 2,
+      "form": "Einsamkeit",
+      "language": "German",
+      "era": "unknown",
+      "note": "Popularized by Ludwig Tieck and associated with German Romanticism."
+    },
+    {
+      "stage": 3,
+      "form": "Waldeinsamkeit",
+      "language": "German",
+      "era": "unknown",
+      "note": "A compound of Wald and Einsamkeit, popularized by Ludwig Tieck and associated with German Romanticism."
+    }
+  ],
+  "culture": "Waldeinsamkeit is a poetic term in the German language, which is a West Germanic language mainly spoken in Western and Central Europe. The word is now uncommon in modern German. It originates from the combination of Wald meaning forest and Einsamkeit meaning loneliness. This concept is historically linked to German Romanticism, a cultural movement. The term captures the specific feeling of solitude found within a forest, reflecting how the language conceptualizes this natural experience.",
+  "facts": [
+    {
+      "text": "Waldeinsamkeit is a poetic term, now uncommon, that refers to the feeling of solitude in the woods.",
+      "source_url": "https://en.wiktionary.org/wiki/Waldeinsamkeit#German"
+    },
+    {
+      "text": "The word is formed from Wald (forest) and Einsamkeit (loneliness) and was popularized by Ludwig Tieck.",
+      "source_url": "https://en.wiktionary.org/wiki/Waldeinsamkeit#German"
+    },
+    {
+      "text": "The concept is associated with German Romanticism.",
+      "source_url": "https://en.wiktionary.org/wiki/Waldeinsamkeit#German"
+    }
+  ],
+  "related_english": [
+    "woodland solitude",
+    "forest loneliness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Waldeinsamkeit",
+      "url": "https://en.wiktionary.org/wiki/Waldeinsamkeit#German",
+      "license": "CC BY-SA 4.0",
+      "revid": 95410209
+    },
+    {
+      "title": "Wikipedia — German language",
+      "url": "https://en.wikipedia.org/wiki/German language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388632188
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

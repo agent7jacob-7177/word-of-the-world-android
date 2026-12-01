@@ -1,0 +1,99 @@
+{
+  "id": "tsunami-jpn",
+  "word": "津波",
+  "transliteration": "tsunami",
+  "ipa": "[t͡sɨna̠mʲi]",
+  "part_of_speech": "noun",
+  "meaning": "a tsunami, a tidal wave",
+  "literal_meaning": "harbour wave",
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "津",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "Meaning 'cove, inlet, outlet'."
+    },
+    {
+      "stage": 2,
+      "form": "波",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "Meaning 'wave'."
+    },
+    {
+      "stage": 3,
+      "form": "津波",
+      "language": "Japanese",
+      "era": "early 1600s",
+      "note": "Compound of tsu and nami, named because tsunamis are more damaging to sea ports."
+    }
+  ],
+  "culture": "The term tsunami is a Japanese compound meaning 'harbour wave', reflecting the observation that these events cause significant damage to coastal ports and inlets. The word entered international usage to describe a series of waves caused by the displacement of a large volume of water, typically in an ocean or large lake. While historically referred to as 'tidal waves', this term is now discouraged in scientific contexts to avoid the false impression of a causal relationship with tides. The Japanese writing system uses kanji characters for this word, and the concept is central to oceanography and disaster preparedness in Japan, a country situated in a seismically active region.",
+  "facts": [
+    {
+      "text": "The word tsunami is a compound of 津 (tsu, 'cove, inlet, outlet') and 波 (nami, 'wave'), named because tsunamis are more damaging to sea ports.",
+      "source_url": "https://en.wiktionary.org/wiki/津波#Japanese"
+    },
+    {
+      "text": "The term is attested since at least the Kōyō Gunkan of the early 1600s.",
+      "source_url": "https://en.wiktionary.org/wiki/津波#Japanese"
+    },
+    {
+      "text": "A tsunami is a series of waves in a water body caused by the displacement of a large volume of water, generally in an ocean or a large lake.",
+      "source_url": "https://en.wikipedia.org/wiki/Tsunami"
+    }
+  ],
+  "related_english": [
+    "tidal wave",
+    "harbour wave"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 津波",
+      "url": "https://en.wiktionary.org/wiki/津波#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92725225
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388917192
+    },
+    {
+      "title": "Wikipedia — Tsunami",
+      "url": "https://en.wikipedia.org/wiki/Tsunami",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388606933
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

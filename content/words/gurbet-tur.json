@@ -1,0 +1,92 @@
+{
+  "id": "gurbet-tur",
+  "word": "gurbet",
+  "transliteration": "gurbet",
+  "ipa": "/ɡuɾˈbet/",
+  "part_of_speech": "noun",
+  "meaning": "Any place far away from one's homeland; the state or feeling of being a stranger and/or longing for one's homeland.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Turkish",
+    "native_name": "Türkçe",
+    "iso639_3": "tur",
+    "family_path": [
+      "Turkic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 90 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TR",
+      "name": "Turkey",
+      "lat": 39.0,
+      "lon": 35.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "غُرْبَة",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Inherited from Ottoman Turkish غربت (gurbet), borrowed from Arabic غُرْبَة (ḡurba)."
+    },
+    {
+      "stage": 2,
+      "form": "غربت",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "Inherited from Ottoman Turkish غربت (gurbet)."
+    },
+    {
+      "form": "gurbet",
+      "language": "Turkish",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "Turkish is the most widely spoken Turkic language, with around 90 million speakers, primarily in Turkey and Cyprus, with significant populations in Europe and other regions. The language's vocabulary is over 80% native Turkic, though it includes significant contributions from Ottoman-era Arabic, French, and Persian loanwords. During the Turkish language reform in the early Republic of Turkey, many loanwords, especially those from Arabic, were replaced by Turkish coinages due to linguistic purism. The language uses the Latin alphabet, introduced in 1928, and is characterized by agglutination, vowel harmony, and a subject-object-verb word order.",
+  "facts": [
+    {
+      "text": "Gurbet is defined as any place far away from one's homeland, or the state or feeling of being a stranger and longing for one's homeland.",
+      "source_url": "https://en.wiktionary.org/wiki/gurbet#Turkish"
+    },
+    {
+      "text": "The word is inherited from Ottoman Turkish, which borrowed it from Arabic غُرْبَة (ḡurba).",
+      "source_url": "https://en.wiktionary.org/wiki/gurbet#Turkish"
+    }
+  ],
+  "related_english": [
+    "exile",
+    "homesickness",
+    "stranger"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — gurbet",
+      "url": "https://en.wiktionary.org/wiki/gurbet#Turkish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95720509
+    },
+    {
+      "title": "Wikipedia — Turkish language",
+      "url": "https://en.wikipedia.org/wiki/Turkish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388113903
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "chop-pcm",
+  "word": "chop",
+  "transliteration": "chop",
+  "ipa": null,
+  "part_of_speech": "verb",
+  "meaning": "to eat; to spend",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Nigerian Pidgin",
+    "native_name": "Naijá",
+    "iso639_3": "pcm",
+    "family_path": [
+      "English-based creole"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 4.65 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NG",
+      "name": "Nigeria",
+      "lat": 9.082,
+      "lon": 8.6753
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "chop",
+      "language": "English",
+      "era": "unknown",
+      "note": "Inherited from English chop, when used in pork chop."
+    },
+    {
+      "form": "chop",
+      "language": "Nigerian Pidgin",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Nigerian Pidgin, also known as Naijá, is an English-based creole that serves as a lingua franca across Nigeria. It emerged during the 17th and 18th centuries through contact between colonizing Britons and African slavers involved in the Atlantic slave trade. The language has become the most widely spoken form in Nigeria besides English, with significant geographical coverage and a large number of speakers. Variations of Nigerian Pidgin are also spoken in neighboring West and Central African countries such as Benin, Ghana, and Cameroon. It is often referred to as Pidgin, Broken, or Vernacular and functions as a vehicular language for diverse ethnic groups.",
+  "facts": [
+    {
+      "text": "Nigerian Pidgin is an English-based creole language spoken as a lingua franca across Nigeria.",
+      "source_url": "https://en.wikipedia.org/wiki/Nigerian Pidgin"
+    },
+    {
+      "text": "The word 'chop' in Nigerian Pidgin means to eat or to spend.",
+      "source_url": "https://en.wiktionary.org/wiki/chop#Nigerian Pidgin"
+    },
+    {
+      "text": "Nigerian Pidgin came into existence during the 17th and 18th centuries as a result of contact between colonizing Britons and African slavers involved in the Atlantic slave trade.",
+      "source_url": "https://en.wikipedia.org/wiki/Nigerian Pidgin"
+    }
+  ],
+  "related_english": [
+    "eat",
+    "spend",
+    "pork chop"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — chop",
+      "url": "https://en.wiktionary.org/wiki/chop#Nigerian Pidgin",
+      "license": "CC BY-SA 4.0",
+      "revid": 95877462
+    },
+    {
+      "title": "Wikipedia — Nigerian Pidgin",
+      "url": "https://en.wikipedia.org/wiki/Nigerian Pidgin",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388416617
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

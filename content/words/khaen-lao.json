@@ -1,0 +1,91 @@
+{
+  "id": "khaen-lao",
+  "word": "ແຄນ",
+  "transliteration": "khaen",
+  "ipa": "[kʰɛːn˧˥]",
+  "part_of_speech": "noun",
+  "meaning": "khene (traditional musical instrument)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Lao",
+    "native_name": "ພາສາລາວ",
+    "iso639_3": "lao",
+    "family_path": [
+      "Kra-Dai",
+      "Southwestern Tai"
+    ],
+    "script": "Lao",
+    "speakers_approx": "about 3.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "LA",
+      "name": "Laos",
+      "lat": 19.8,
+      "lon": 102.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ແຄນ",
+      "language": "Lao",
+      "era": "unknown",
+      "note": "Cognate with Thai แคน, Isan แคน, Khün Lü Tai Dam and Shan ၵႅၼ်း."
+    }
+  ],
+  "culture": "The khaen is a traditional bamboo mouth organ and serves as the national instrument of Laos. It is constructed with bamboo pipes connected to a hollowed-out hardwood reservoir, using free reeds made of brass or silver. The instrument is central to Lao social life, promoting family and social cohesion through its music. In 2017, khaen music was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity. The instrument utilizes five pentatonic modes organized into two families and is played as a solo, in ensembles, or accompanying singers. It is also used by ethnic Lao Isan, Tai groups in Vietnam, and in Cambodian dance drama.",
+  "facts": [
+    {
+      "text": "The khaen is a Lao mouth organ whose pipes, usually made of bamboo, are connected to a hardwood reservoir into which air is blown.",
+      "source_url": "https://en.wikipedia.org/wiki/Khaen"
+    },
+    {
+      "text": "Khaen music was inscribed in 2017 on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
+      "source_url": "https://en.wikipedia.org/wiki/Khaen"
+    },
+    {
+      "text": "Lao is a Southwestern Tai language and the official language of Laos, written in the Lao script.",
+      "source_url": "https://en.wikipedia.org/wiki/Lao language"
+    },
+    {
+      "text": "The word ແຄນ is cognate with Thai แคน, Isan แคน, Khün ᨣᩯ᩠ᨶ, Lü ᦶᦅᧃ, Tai Dam ꪵꪁꪙ, and Shan ၵႅၼ်း.",
+      "source_url": "https://en.wiktionary.org/wiki/ແຄນ#Lao"
+    }
+  ],
+  "related_english": [
+    "khene",
+    "mouth organ",
+    "bamboo instrument"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ແຄນ",
+      "url": "https://en.wiktionary.org/wiki/ແຄນ#Lao",
+      "license": "CC BY-SA 4.0",
+      "revid": 81882161
+    },
+    {
+      "title": "Wikipedia — Lao language",
+      "url": "https://en.wikipedia.org/wiki/Lao language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383242262
+    },
+    {
+      "title": "Wikipedia — Khaen",
+      "url": "https://en.wikipedia.org/wiki/Khaen",
+      "license": "CC BY-SA 4.0",
+      "revid": 1374796056
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

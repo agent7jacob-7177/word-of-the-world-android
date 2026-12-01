@@ -1,0 +1,114 @@
+{
+  "id": "taarof-pes",
+  "word": "تعارف",
+  "transliteration": "taarof",
+  "ipa": "/ta.ʔaː.ˈruf/",
+  "part_of_speech": "noun",
+  "meaning": "The intricate Persian system of etiquette and good manners, emphasizing extreme deference, humility, and respect.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Persian",
+    "native_name": "فارسی",
+    "iso639_3": "pes",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian",
+      "Western Iranian"
+    ],
+    "script": "Perso-Arabic",
+    "speakers_approx": "about 91 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IR",
+      "name": "Iran",
+      "lat": 32.4279,
+      "lon": 53.688
+    },
+    {
+      "country_iso2": "AF",
+      "name": "Afghanistan",
+      "lat": 33.9391,
+      "lon": 67.71
+    },
+    {
+      "country_iso2": "TJ",
+      "name": "Tajikistan",
+      "lat": 38.861,
+      "lon": 71.2761
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "تَعَارُف (taʕāruf)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Arabic تَعَارُف (taʕāruf), from تَعَارَفَ (taʕārafa)."
+    },
+    {
+      "form": "تعارف",
+      "language": "Persian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Taarof is an Iranian system of honor norms, civility, or etiquette emphasizing deference and social rank. It functions as ritual politeness that levels the playing field and promotes equality within a hierarchical culture. The practice involves managing social relations with decorous manners and can serve as a basis for mutual goodwill or, negatively, as a social weapon that confuses the recipient. It is considered a fundamental aspect for understanding Iranian culture and hospitality. Scholar William O. Beeman describes it as a complex of behaviors marking social status differences, where individuals defer to superiors, confer favor on inferiors, or press honor on equals to navigate shifting rights and obligations in different social environments.",
+  "facts": [
+    {
+      "text": "Taarof refers to an Iranian system of honour norms, a form of civility, or an art of etiquette, that emphasizes both deference and social rank.",
+      "source_url": "https://en.wikipedia.org/wiki/Taarof"
+    },
+    {
+      "text": "Taarof is a ritual politeness that levels the playing field and promotes equality in a hierarchical culture.",
+      "source_url": "https://en.wikipedia.org/wiki/Taarof"
+    },
+    {
+      "text": "Taarof is sometimes considered one of the most fundamental aspects for understanding Iranian culture, and the most important aspect of Iranian hospitality.",
+      "source_url": "https://en.wikipedia.org/wiki/Taarof"
+    },
+    {
+      "text": "According to scholar William O. Beeman, Taarof encompasses a broad complex of behaviors which mark and underscore differences in social status.",
+      "source_url": "https://en.wikipedia.org/wiki/Taarof"
+    }
+  ],
+  "related_english": [
+    "etiquette",
+    "courtesy",
+    "politeness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — تعارف",
+      "url": "https://en.wiktionary.org/wiki/تعارف#Persian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95942705
+    },
+    {
+      "title": "Wikipedia — Persian language",
+      "url": "https://en.wikipedia.org/wiki/Persian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388701550
+    },
+    {
+      "title": "Wikipedia — Taarof",
+      "url": "https://en.wikipedia.org/wiki/Taarof",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385845637
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

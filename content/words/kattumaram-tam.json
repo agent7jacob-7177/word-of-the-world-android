@@ -1,0 +1,90 @@
+{
+  "id": "kattumaram-tam",
+  "word": "கட்டுமரம்",
+  "transliteration": "kattumaram",
+  "ipa": "/kɐʈːʊmɐɾɐm/",
+  "part_of_speech": "noun",
+  "meaning": "a makeshift boat made by binding logs together with a rope; raft",
+  "literal_meaning": "tied wood",
+  "example": null,
+  "language": {
+    "name": "Tamil",
+    "native_name": "தமிழ்",
+    "iso639_3": "tam",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Tamil",
+    "speakers_approx": "about 79 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 10.8,
+      "lon": 78.7
+    },
+    {
+      "country_iso2": "LK",
+      "name": "Sri Lanka",
+      "lat": 7.9,
+      "lon": 80.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "கட்டு + மரம்",
+      "language": "Tamil",
+      "era": "unknown",
+      "note": "A compound of கட்டு (kaṭṭu, 'to tie, bind') and மரம் (maram, 'log, tree')."
+    }
+  ],
+  "culture": "The kattumaram is a traditional watercraft used in Southern India, Sri Lanka, and Bangladesh. It is made from three to seven tree trunks tied together with fiber lashings and/or treenails. The lashings are not permanent, and the individual tree trunks are commonly separated to dry under the sun when the kattumaram are beached. Most kattumaram are rafts because they are not watertight and rely on the buoyancy of the individual logs. However, some types known as teppa are watertight due to the addition of polystyrene fillings on the hull, making them true boats. They are propelled by oars, paddles, or lateen or lug sails. Modern versions made from fibreglass are known as 'fibre-teppa'. The term kattumaram is also the origin of the English word 'catamaran', which later evolved to mean the unrelated double-hulled outrigger boats of the Austronesian peoples.",
+  "facts": [
+    {
+      "text": "Kattumaram is a traditional Tamil watercraft used in the Coast of Southern India, Sri Lanka, and Bangladesh.",
+      "source_url": "https://en.wikipedia.org/wiki/Kattumaram"
+    },
+    {
+      "text": "The name kattumaram is Tamil for 'tied wood,' from kattu 'binding' + maram 'wood'.",
+      "source_url": "https://en.wikipedia.org/wiki/Kattumaram"
+    },
+    {
+      "text": "The term kattumaram is the origin of the English word catamaran, which later evolved to mean the unrelated double-hulled outrigger boats of the Austronesian peoples.",
+      "source_url": "https://en.wikipedia.org/wiki/Kattumaram"
+    }
+  ],
+  "related_english": [
+    "catamaran"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — கட்டுமரம்",
+      "url": "https://en.wiktionary.org/wiki/கட்டுமரம்#Tamil",
+      "license": "CC BY-SA 4.0",
+      "revid": 95726897
+    },
+    {
+      "title": "Wikipedia — Tamil language",
+      "url": "https://en.wikipedia.org/wiki/Tamil language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387771952
+    },
+    {
+      "title": "Wikipedia — Kattumaram",
+      "url": "https://en.wikipedia.org/wiki/Kattumaram",
+      "license": "CC BY-SA 4.0",
+      "revid": 1380368362
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

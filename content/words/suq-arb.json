@@ -1,0 +1,108 @@
+{
+  "id": "suq-arb",
+  "word": "سوق",
+  "transliteration": "suq",
+  "ipa": "/suːq/",
+  "part_of_speech": "noun",
+  "meaning": "a market or marketplace",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Arabic",
+    "native_name": "العربية",
+    "iso639_3": "arb",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Central Semitic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 380 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MA",
+      "name": "Morocco",
+      "lat": 29.9,
+      "lon": -8.4
+    }
+  ],
+  "continent": "Africa",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "siāqum",
+      "language": "Akkadian",
+      "era": "unknown",
+      "note": "Meaning 'to become narrow'."
+    },
+    {
+      "stage": 2,
+      "form": "sūqum",
+      "language": "Akkadian",
+      "era": "unknown",
+      "note": "Meaning 'street'."
+    },
+    {
+      "stage": 3,
+      "form": "šūqā’",
+      "language": "Aramaic",
+      "era": "unknown",
+      "note": "Meaning 'street, market'."
+    },
+    {
+      "stage": 4,
+      "form": "سوق",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Meaning 'market'."
+    }
+  ],
+  "culture": "The word suq refers to a market, a central institution in Arab life. Arabic is a Central Semitic language of the Afroasiatic family, spoken primarily in the Arab world. It is the liturgical language of Islam, serving around two billion Muslims worldwide, and is one of six official languages of the United Nations. Arabic is written with the Arabic alphabet, an abjad script written from right to left. During the Middle Ages, it served as a major vehicle for culture and learning in science, mathematics, and philosophy, leading to many European languages borrowing words from it. The language is spoken by as many as 380 million people, making it the fifth-most spoken language globally.",
+  "facts": [
+    {
+      "text": "Arabic is the liturgical language of Islam, serving around two billion Muslims worldwide.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    },
+    {
+      "text": "Arabic is written with the Arabic alphabet, an abjad script that is written from right to left.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    },
+    {
+      "text": "The word سوق (suq) is derived from Aramaic šūqā’ (street, market), which comes from Akkadian sūqum (street), ultimately from Akkadian siāqum (to become narrow).",
+      "source_url": "https://en.wiktionary.org/wiki/سوق#Arabic"
+    }
+  ],
+  "related_english": [
+    "market",
+    "souq"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — سوق",
+      "url": "https://en.wiktionary.org/wiki/سوق#Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 95942345
+    },
+    {
+      "title": "Wikipedia — Arabic",
+      "url": "https://en.wikipedia.org/wiki/Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388049590
+    },
+    {
+      "title": "Wikipedia — سوق",
+      "url": "https://en.wikipedia.org/wiki/سوق",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

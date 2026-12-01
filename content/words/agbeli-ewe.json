@@ -1,0 +1,89 @@
+{
+  "id": "agbeli-ewe",
+  "word": "agbeli",
+  "transliteration": "agbeli",
+  "ipa": "/à.ɡ͡bè.lì/",
+  "part_of_speech": "noun",
+  "meaning": "cassava, a staple root vegetable",
+  "literal_meaning": "there is life",
+  "example": null,
+  "language": {
+    "name": "Ewe",
+    "native_name": "Eʋe or Eʋegbe",
+    "iso639_3": "ewe",
+    "family_path": [
+      "Niger-Congo",
+      "Gbe languages"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GH",
+      "name": "Ghana",
+      "lat": 7.9,
+      "lon": -1.2
+    },
+    {
+      "country_iso2": "TG",
+      "name": "Togo",
+      "lat": 8.4,
+      "lon": 1.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "agbe + li",
+      "language": "Ewe",
+      "era": "unknown",
+      "note": "A compound of agbe (life) and li (to exist), literally meaning 'there is life', indicating the significance of cassava as a staple food in Ewe society."
+    }
+  ],
+  "culture": "The Ewe language is spoken by approximately 5 million people in West Africa, primarily in Ghana and Togo. It belongs to the Gbe language group, which also includes Fon, mainly spoken in Benin. Ewe is a tonal language and is considered a possible member of the Niger-Congo family. The word agbeli, meaning cassava, reflects the cultural importance of this crop as a staple food. Cassava's significance is linguistically encoded in the term itself, which translates literally to 'there is life', highlighting the crop's vital role in sustaining the Ewe people.",
+  "facts": [
+    {
+      "text": "The word agbeli comes from agbe (life) and li (to exist), literally meaning 'there is life', indicating the significance of cassava as a staple food in Ewe society.",
+      "source_url": "https://en.wiktionary.org/wiki/agbeli#Ewe"
+    },
+    {
+      "text": "Agbeli is the Ewe word for cassava.",
+      "source_url": "https://en.wiktionary.org/wiki/agbeli#Ewe"
+    }
+  ],
+  "related_english": [
+    "cassava",
+    "manioc",
+    "yuca"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — agbeli",
+      "url": "https://en.wiktionary.org/wiki/agbeli#Ewe",
+      "license": "CC BY-SA 4.0",
+      "revid": 93548842
+    },
+    {
+      "title": "Wikipedia — Ewe language",
+      "url": "https://en.wikipedia.org/wiki/Ewe language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387361700
+    },
+    {
+      "title": "Wikipedia — Agbeli",
+      "url": "https://en.wikipedia.org/wiki/Agbeli",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "inti-que",
+  "word": "inti",
+  "transliteration": "inti",
+  "ipa": "/in.ti/",
+  "part_of_speech": "noun",
+  "meaning": "the sun; an Andean god",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Quechua",
+    "native_name": "Runa simi",
+    "iso639_3": "que",
+    "family_path": [
+      "Quechuan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 7.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PE",
+      "name": "Peru",
+      "lat": -12.0464,
+      "lon": -77.0428
+    }
+  ],
+  "continent": "South America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Possibly related to anti",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "Possibly related to anti (“east”) since the sun rises from that direction. This is disputed."
+    }
+  ],
+  "culture": "Inti is the ancient Inca sun god and the national patron of the Inca state. The Inca divided his identity according to the stages of the sun, viewing him as a cluster of solar aspects rather than a single entity. Worshiped as a patron deity, Inti is often linked to the origin and expansion of the Inca Sun Cult, with Pachacuti frequently associated with this tradition. The most common belief was that Inti was born of Viracocha, the God of Creation. The word inti itself is a loanword from Puquina, which explains why historically unrelated languages such as Quechua, Aymara, and Mapuche have similar words for the Sun. In Mapuche and Central Andean cosmology, the Sun and the Moon are viewed as spouses.",
+  "facts": [
+    {
+      "text": "Inti is the ancient Inca sun god and the national patron of the Inca state.",
+      "source_url": "https://en.wikipedia.org/wiki/Inti"
+    },
+    {
+      "text": "The word inti is a loanword from Puquina, explaining why historically unrelated languages such as Quechua, Aymara and Mapuche have similar words for the Sun.",
+      "source_url": "https://en.wikipedia.org/wiki/Inti"
+    },
+    {
+      "text": "Quechua is the most widely spoken pre-Columbian language family of the Americas, with an estimated 8–10 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Quechuan languages"
+    },
+    {
+      "text": "The sun rises from the east, which may explain why inti is possibly related to anti (“east”).",
+      "source_url": "https://en.wiktionary.org/wiki/inti#Quechua"
+    }
+  ],
+  "related_english": [
+    "sun",
+    "Inca sun god"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — inti",
+      "url": "https://en.wiktionary.org/wiki/inti#Quechua",
+      "license": "CC BY-SA 4.0",
+      "revid": 94497460
+    },
+    {
+      "title": "Wikipedia — Quechuan languages",
+      "url": "https://en.wikipedia.org/wiki/Quechuan languages",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387688128
+    },
+    {
+      "title": "Wikipedia — Inti",
+      "url": "https://en.wikipedia.org/wiki/Inti",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383392807
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "pesa-swh",
+  "word": "pesa",
+  "transliteration": "pesa",
+  "ipa": "/ˈpɛ.sɑ/",
+  "part_of_speech": "noun",
+  "meaning": "money; the word comes from the Indian coin called paisa",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": -1.286389,
+      "lon": 36.817223
+    },
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.369028,
+      "lon": 34.888889
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -18.665695,
+      "lon": 35.529562
+    }
+  ],
+  "continent": "Africa",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "paisa",
+      "language": "Hindi/Urdu",
+      "era": "unknown",
+      "note": "Borrowed from Hindi पैसा (paisā) or Urdu پَیسَہ (paisa)."
+    }
+  ],
+  "culture": "Swahili, also known as Kiswahili, is a Bantu language originally spoken by the Swahili people, who are found primarily in Tanzania, Kenya, and Mozambique along the East African coast. Estimates of speakers range from 40 million to 200 million. About 40% of its vocabulary consists of Arabic loanwords, with significant influences from Portuguese, English, and German. The language emerged as a lingua franca during the era of contact between Arab traders and Bantu inhabitants. It is an official language of the East African Community and a working language of the African Union. The East African Kiswahili Commission was established in 2015 to promote the language and coordinate its development for regional integration.",
+  "facts": [
+    {
+      "text": "Swahili is a Bantu language originally spoken by the Swahili people, found primarily in Tanzania, Kenya, and Mozambique.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, with additional influences from Portuguese, English, and German.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "The East African Kiswahili Commission began operations in 2015 to promote the language and coordinate its development.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "The Swahili word pesa is borrowed from Hindi paisā or Urdu paisa.",
+      "source_url": "https://en.wiktionary.org/wiki/pesa#Swahili"
+    }
+  ],
+  "related_english": [
+    "money",
+    "paisa"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pesa",
+      "url": "https://en.wiktionary.org/wiki/pesa#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 95636314
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

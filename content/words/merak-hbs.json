@@ -1,0 +1,87 @@
+{
+  "id": "merak-hbs",
+  "word": "merak",
+  "transliteration": "merak",
+  "ipa": "/měraːk/",
+  "part_of_speech": "noun",
+  "meaning": "desire, yearning, and enjoyment thereof; enjoyment of the simple things in life",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Bosnian",
+    "native_name": "bosanski",
+    "iso639_3": "bos",
+    "family_path": [
+      "Indo-European",
+      "Slavic",
+      "South Slavic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 3.1 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BA",
+      "name": "Bosnia and Herzegovina",
+      "lat": 44.0,
+      "lon": 18.0
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "مراق",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "Borrowed from Ottoman Turkish مراق (merak)."
+    },
+    {
+      "form": "merak",
+      "language": "Bosnian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Bosnian is the standard variety of the Serbo-Croatian language mainly used by Bosniaks. It is notable among the varieties of Serbo-Croatian for a number of Arabic, Persian and Ottoman Turkish loanwords, largely due to the language's interaction with those cultures through Islamic ties. The term merak appears within this linguistic context, where Bosnian serves as one of the official languages of Bosnia and Herzegovina.",
+  "facts": [
+    {
+      "text": "The word is borrowed from Ottoman Turkish مراق (merak).",
+      "source_url": "https://en.wiktionary.org/wiki/merak#Serbo-Croatian"
+    },
+    {
+      "text": "Merak is defined as desire, yearning, and enjoyment thereof, or enjoyment of the simple things in life.",
+      "source_url": "https://en.wiktionary.org/wiki/merak#Serbo-Croatian"
+    }
+  ],
+  "related_english": [
+    "desire",
+    "yearning",
+    "enjoyment"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — merak",
+      "url": "https://en.wiktionary.org/wiki/merak#Serbo-Croatian",
+      "license": "CC BY-SA 4.0",
+      "revid": 93519187
+    },
+    {
+      "title": "Wikipedia — Bosnian language",
+      "url": "https://en.wikipedia.org/wiki/Bosnian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387433557
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

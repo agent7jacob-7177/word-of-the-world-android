@@ -1,0 +1,91 @@
+{
+  "id": "gigil-tgl",
+  "word": "gigil",
+  "transliteration": "gigil",
+  "ipa": "/ˈɡiɡil/",
+  "part_of_speech": "noun",
+  "meaning": "Suppressed, overwhelming pleasure, thrill, or sometimes also anger, manifested by the gritting of teeth, tight gripping of hands, and/or trembling of the body",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tagalog",
+    "native_name": "Tagalog",
+    "iso639_3": "tgl",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 33 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 14.5,
+      "lon": 121.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*gigil",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "Inherited from Proto-Malayo-Polynesian *gigil. Compare Ilocano gerger, Kapampangan galgal, Malay gegar or Malay gigil."
+    },
+    {
+      "form": "gigil",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Gigil is a Tagalog word. Tagalog is an Austronesian language spoken as a first language by the ethnic Tagalog people, who make up a quarter of the population of the Philippines, and as a second language by the majority. Its standardized and codified form, Filipino, is the national language of the Philippines, and is one language of the nation's two official languages, alongside English. Tagalog is closely related to other Philippine languages, such as Ilocano and Kapampangan, and more distantly to other Austronesian languages, such as Malay.",
+  "facts": [
+    {
+      "text": "Gigil refers to suppressed, overwhelming pleasure, thrill, or sometimes anger, manifested by gritting teeth, tight gripping of hands, and/or trembling of the body.",
+      "source_url": "https://en.wiktionary.org/wiki/gigil#Tagalog"
+    },
+    {
+      "text": "The word is inherited from Proto-Malayo-Polynesian *gigil and compares to Ilocano gerger, Kapampangan galgal, and Malay gegar or gigil.",
+      "source_url": "https://en.wiktionary.org/wiki/gigil#Tagalog"
+    }
+  ],
+  "related_english": [
+    "urge to squeeze",
+    "overwhelming thrill",
+    "cuteness aggression"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — gigil",
+      "url": "https://en.wiktionary.org/wiki/gigil#Tagalog",
+      "license": "CC BY-SA 4.0",
+      "revid": 93782972
+    },
+    {
+      "title": "Wikipedia — Tagalog language",
+      "url": "https://en.wikipedia.org/wiki/Tagalog language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387907451
+    },
+    {
+      "title": "Wikipedia — Gigil",
+      "url": "https://en.wikipedia.org/wiki/Gigil",
+      "license": "CC BY-SA 4.0",
+      "revid": 1379632771
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "kuier-afr",
+  "word": "kuier",
+  "transliteration": "kuier",
+  "ipa": "/ˈkœi̯.ər/",
+  "part_of_speech": "verb",
+  "meaning": "to walk leisurely; also to visit",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Afrikaans",
+    "native_name": "Afrikaans",
+    "iso639_3": "afr",
+    "family_path": [
+      "West Germanic",
+      "Dutch"
+    ],
+    "script": "Latin",
+    "speakers_approx": "6.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -30.5595,
+      "lon": 22.9375
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "cuderen",
+      "language": "Middle Dutch",
+      "era": "unknown",
+      "note": "From Middle Dutch cuderen."
+    },
+    {
+      "stage": 2,
+      "form": "kuieren",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "From Dutch kuieren."
+    },
+    {
+      "form": "kuier",
+      "language": "Afrikaans",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "Afrikaans is a West Germanic language spoken primarily in South Africa and Namibia, with smaller communities in Botswana, Zambia, Zimbabwe, and among the diaspora in countries like Australia and the United Kingdom. It emerged in the late 19th century as a fusion of Dutch dialects, mainly Hollandic and Zeelandic, spoken by settlers since the 17th century, along with influences from Dutch-based creole languages spoken by Khoisan, Nguni, and Coloured peoples. While it has adopted words from German, Malay, and Khoisan languages, approximately 90 to 95% of its vocabulary is of Dutch origin. The language is one of South Africa's 12 official languages and holds significant mutual intelligibility with Dutch, particularly in written form.",
+  "facts": [
+    {
+      "text": "The Afrikaans word 'kuier' functions as both an intransitive verb meaning to walk leisurely or gallivant, and a transitive or intransitive verb meaning to visit.",
+      "source_url": "https://en.wiktionary.org/wiki/kuier#Afrikaans"
+    },
+    {
+      "text": "Afrikaans is the third most spoken home language in South Africa, with an estimated 6.3 million speakers as of 2022.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "The term 'kuier' is categorized under the social category, reflecting its use in contexts of leisurely strolling and visiting others.",
+      "source_url": "https://en.wiktionary.org/wiki/kuier#Afrikaans"
+    }
+  ],
+  "related_english": [
+    "stroll",
+    "gallivant",
+    "visit"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kuier",
+      "url": "https://en.wiktionary.org/wiki/kuier#Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 56719990
+    },
+    {
+      "title": "Wikipedia — Afrikaans",
+      "url": "https://en.wikipedia.org/wiki/Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387606588
+    },
+    {
+      "title": "Wikipedia — Awak Kuier",
+      "url": "https://en.wikipedia.org/wiki/Awak Kuier",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385808336
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

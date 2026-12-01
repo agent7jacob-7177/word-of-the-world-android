@@ -1,0 +1,77 @@
+{
+  "id": "tocayo-spa",
+  "word": "tocayo",
+  "transliteration": "tocayo",
+  "ipa": "/toˈkaʝo/",
+  "part_of_speech": "noun",
+  "meaning": "namesake (person having the same name)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 636 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 23.6345,
+      "lon": -102.5528
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tōcāyoh",
+      "language": "Classical Nahuatl",
+      "era": "unknown",
+      "note": "From Classical Nahuatl tōcāyoh, meaning 'one who has a name, person of renown', the possessive form of tōcāitl ('name')."
+    }
+  ],
+  "culture": "The word tocayo is a notable example of Spanish lexical borrowing from Indigenous languages of the Americas, specifically Classical Nahuatl. It first appeared in written records in 1739. While folk etymologies sometimes link it to Latin bridal formulas, linguistic analysis suggests it entered Spanish through contact with Nahuatl speakers in Mexico. The term reflects the historical interaction between Spanish colonizers and Indigenous populations, preserving a Nahuatl concept of identity tied to naming conventions. Today, it is used across Spanish-speaking regions, though pronunciation varies by geography, such as the use of /ʃ/ or /ʒ/ in the Pampas region versus /j/ in northern Mexico and Central America.",
+  "facts": [
+    {
+      "text": "Tocayo is a Mexican Spanish term derived from Classical Nahuatl tōcāyoh, meaning 'one who has a name, person of renown'.",
+      "source_url": "https://en.wiktionary.org/wiki/tocayo#Spanish"
+    },
+    {
+      "text": "The word was first attested in 1739.",
+      "source_url": "https://en.wiktionary.org/wiki/tocayo#Spanish"
+    }
+  ],
+  "related_english": [
+    "namesake"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tocayo",
+      "url": "https://en.wiktionary.org/wiki/tocayo#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 91931103
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388356391
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

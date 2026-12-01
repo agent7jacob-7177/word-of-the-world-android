@@ -1,0 +1,91 @@
+{
+  "id": "kaitiakitanga-mri",
+  "word": "kaitiakitanga",
+  "transliteration": "kaitiakitanga",
+  "ipa": "/kaiˈtiakiˌtaŋa/ [kɐiˈtiɐkiˌtɐŋɐ]",
+  "part_of_speech": "noun",
+  "meaning": "guardianship; trusteeship",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mri",
+    "family_path": [
+      "Austronesian",
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -40.9006,
+      "lon": 174.886
+    }
+  ],
+  "continent": "Oceania",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kaitiaki + -tanga",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "From kaitiaki ('guardian') + -tanga (nominalising suffix). By surface analysis, kai- (agent prefix) + tiaki ('to guard') + -tanga (nominalising suffix)."
+    }
+  ],
+  "culture": "In traditional Māori worldview, kaitiakitanga represents the concept of guardianship of the natural environment. It refers to the process and practices of protecting and looking after the environment, with a kaitiaki serving as a guardian. This concept has been increasingly integrated into public policy in New Zealand, particularly regarding environmental and resource controls under the Resource Management Act. The Māori language itself, te reo Māori, is considered one of the greatest taonga (cultural treasures) in Māori culture. It is known for its metaphorical poetry and prose, often expressed through forms such as karakia, whaikōrero, whakapapa, and karanga, as well as in performing arts like mōteatea, waiata, and haka.",
+  "facts": [
+    {
+      "text": "In the traditional Māori worldview, kaitiakitanga is the concept of guardianship of the natural environment, referring to the process and practices of protecting and looking after the environment.",
+      "source_url": "https://en.wikipedia.org/wiki/Kaitiakitanga"
+    },
+    {
+      "text": "The concept and terminology of kaitiakitanga has been increasingly brought into public policy, particularly relating to environmental and resource controls under the Resource Management Act.",
+      "source_url": "https://en.wikipedia.org/wiki/Kaitiakitanga"
+    },
+    {
+      "text": "Māori is an Eastern Polynesian language and the language of the Māori people, the indigenous population of mainland New Zealand, and is recognized as one of New Zealand's official languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    },
+    {
+      "text": "In Māori culture, the language is considered to be among the greatest of all taonga, or cultural treasures.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    }
+  ],
+  "related_english": [
+    "guardianship",
+    "trusteeship",
+    "trust"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kaitiakitanga",
+      "url": "https://en.wiktionary.org/wiki/kaitiakitanga#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 91800942
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388787706
+    },
+    {
+      "title": "Wikipedia — Kaitiakitanga",
+      "url": "https://en.wikipedia.org/wiki/Kaitiakitanga",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381758973
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

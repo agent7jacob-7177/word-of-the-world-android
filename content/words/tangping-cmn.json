@@ -1,0 +1,91 @@
+{
+  "id": "tangping-cmn",
+  "word": "躺平",
+  "transliteration": "tangping",
+  "ipa": "/tʰɑŋ²¹⁴⁻²¹ pʰiŋ³⁵/",
+  "part_of_speech": "verb",
+  "meaning": "to lose passion and be unwilling to struggle; to quiet quit",
+  "literal_meaning": "to lie flat",
+  "example": null,
+  "language": {
+    "name": "Mandarin",
+    "native_name": "Mandarin",
+    "iso639_3": "cmn",
+    "family_path": [
+      "Sino-Tibetan",
+      "Sinitic"
+    ],
+    "script": "Han",
+    "speakers_approx": "about 990 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "躺平",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "Originated in mainland China Internet posts around February 2020. Popularized by a 2021 post titled 'Lying Flat is Justice' on Baidu Tieba."
+    }
+  ],
+  "culture": "Tang ping (躺平) is a Chinese slang term that emerged as a personal rejection of societal pressure to overwork and over-achieve, particularly in response to the 996 working hour system. It describes choosing to adopt a low-desire life, prioritizing psychological health over economic materialism while simplifying goals. Novelist Liao Zenghu described it as a passive-aggressive resistance movement, and The New York Times identified it as part of a nascent Chinese counterculture. The phrase was listed among the ten most popular memes on the Chinese Internet in 2021 by the National Language Resources Monitoring and Research Center. In 2025, the Cyberspace Administration of China mandated that social media platforms censor expressions of lying flat and other \"negative worldviews\".",
+  "facts": [
+    {
+      "text": "Tang ping is a Chinese slang term for a personal rejection of societal pressure to overwork and over-achieve, such as in the 996 working hour system.",
+      "source_url": "https://en.wikipedia.org/wiki/Tang ping"
+    },
+    {
+      "text": "The term originated in Internet posts by users from mainland China, especially on the microblogging site Weibo, around February 2020.",
+      "source_url": "https://en.wiktionary.org/wiki/躺平#Chinese"
+    },
+    {
+      "text": "The National Language Resources Monitoring and Research Center, affiliated with China's Ministry of Education, listed the phrase among the ten most popular memes on the Chinese Internet in 2021.",
+      "source_url": "https://en.wikipedia.org/wiki/Tang ping"
+    },
+    {
+      "text": "In 2025, the Cyberspace Administration of China mandated that social media platforms censor expressions of lying flat and other \"negative worldviews\".",
+      "source_url": "https://en.wikipedia.org/wiki/Tang ping"
+    }
+  ],
+  "related_english": [
+    "lying flat",
+    "quiet quitting",
+    "let it rot"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 躺平",
+      "url": "https://en.wiktionary.org/wiki/躺平#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 91372115
+    },
+    {
+      "title": "Wikipedia — Mandarin Chinese",
+      "url": "https://en.wikipedia.org/wiki/Mandarin Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387052796
+    },
+    {
+      "title": "Wikipedia — Tang ping",
+      "url": "https://en.wikipedia.org/wiki/Tang ping",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388479970
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

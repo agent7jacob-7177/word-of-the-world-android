@@ -1,0 +1,86 @@
+{
+  "id": "tamada-kat",
+  "word": "თამადა",
+  "transliteration": "tamada",
+  "ipa": "[tʰämädä]",
+  "part_of_speech": "noun",
+  "meaning": "A toastmaster at a Georgian supra (feast) or wedding",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Georgian",
+    "native_name": "ქართული ენა",
+    "iso639_3": "kat",
+    "family_path": [
+      "Kartvelian"
+    ],
+    "script": "Georgian",
+    "speakers_approx": "3.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GE",
+      "name": "Georgia",
+      "lat": 42.3,
+      "lon": 43.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "თამადა",
+      "language": "Georgian",
+      "era": "unknown",
+      "note": "Borrowed from Circassian, specifically East Circassian тхьэмадэ (tḥɛmadɛ). The earliest known attestation is found in David Chubinashvili’s 1887 Georgian-Russian Dictionary."
+    }
+  ],
+  "culture": "In Georgian culture, the tamada serves as the toastmaster at a supra, a traditional feast. This role is central to the social structure of the gathering, as the tamada introduces each toast and guides the conversation. The position requires the individual to be eloquent, intelligent, and quick-witted, often engaging in an oratory contest with guests who wish to offer more original or emotional toasts. The tamada is seen as a bridge between past, present, and future, toasting ancestors and descendants. Historically, the tamada held significant control over the table, including regulating when guests could leave, though this authority has diminished in modern times.",
+  "facts": [
+    {
+      "text": "A tamada is a Georgian toastmaster at a supra (feast) or wedding, corresponding to the symposiarch at the Greek symposion.",
+      "source_url": "https://en.wikipedia.org/wiki/Tamada"
+    },
+    {
+      "text": "Georgian is the most widely spoken Kartvelian language and the official language of Georgia, with approximately 3.8 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Georgian language"
+    },
+    {
+      "text": "The word tamada was borrowed from Circassian, with the earliest known attestation found in David Chubinashvili’s 1887 Georgian-Russian Dictionary.",
+      "source_url": "https://en.wiktionary.org/wiki/თამადა#Georgian"
+    }
+  ],
+  "related_english": [
+    "toastmaster",
+    "supra",
+    "feast"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — თამადა",
+      "url": "https://en.wiktionary.org/wiki/თამადა#Georgian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92288151
+    },
+    {
+      "title": "Wikipedia — Georgian language",
+      "url": "https://en.wikipedia.org/wiki/Georgian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387497960
+    },
+    {
+      "title": "Wikipedia — Tamada",
+      "url": "https://en.wikipedia.org/wiki/Tamada",
+      "license": "CC BY-SA 4.0",
+      "revid": 1346820761
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

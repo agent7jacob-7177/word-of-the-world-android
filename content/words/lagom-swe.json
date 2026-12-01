@@ -1,0 +1,89 @@
+{
+  "id": "lagom-swe",
+  "word": "lagom",
+  "transliteration": "lagom",
+  "ipa": "/ˈlɑːˌɡɔm/",
+  "part_of_speech": "adjective",
+  "meaning": "just right, fitting, neither too much nor too little",
+  "literal_meaning": "with the laws",
+  "example": null,
+  "language": {
+    "name": "Swedish",
+    "native_name": "svenska",
+    "iso639_3": "swe",
+    "family_path": [
+      "Indo-European",
+      "North Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "at least 10 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SE",
+      "name": "Sweden",
+      "lat": 60.1282,
+      "lon": 18.6435
+    },
+    {
+      "country_iso2": "FI",
+      "name": "Finland",
+      "lat": 61.9241,
+      "lon": 25.7482
+    }
+  ],
+  "continent": "Europe",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "lag",
+      "language": "Swedish",
+      "era": "1637",
+      "note": "The adjective is attested since 1637, from the plural dative form of lag (“law”), so literally \"with the laws\"."
+    }
+  ],
+  "culture": "Lagom is a Swedish word meaning 'just the right amount' or 'not too much, not too little'. It can be variously translated as 'in moderation', 'in balance', 'perfect-simple', 'just enough', 'ideal' and 'suitable'. Whereas words like sufficient and average suggest some degree of abstinence, scarcity, or failure, lagom carries the connotation of appropriateness, although not necessarily perfection. The archetypical Swedish proverb \"Lagom är bäst\", literally 'The right amount is best', is also translated as 'Enough is as good as a feast', or as 'There is virtue in moderation'.",
+  "facts": [
+    {
+      "text": "The adjective lagom is attested since 1637, from the plural dative form of lag (“law”), so literally \"with the laws\".",
+      "source_url": "https://en.wiktionary.org/wiki/lagom#Swedish"
+    },
+    {
+      "text": "Lagom is a Swedish word meaning 'just the right amount' or 'not too much, not too little'.",
+      "source_url": "https://en.wikipedia.org/wiki/Lagom"
+    }
+  ],
+  "related_english": [
+    "just right",
+    "moderation",
+    "balance"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lagom",
+      "url": "https://en.wiktionary.org/wiki/lagom#Swedish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93964042
+    },
+    {
+      "title": "Wikipedia — Swedish language",
+      "url": "https://en.wikipedia.org/wiki/Swedish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385837748
+    },
+    {
+      "title": "Wikipedia — Lagom",
+      "url": "https://en.wikipedia.org/wiki/Lagom",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383147059
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

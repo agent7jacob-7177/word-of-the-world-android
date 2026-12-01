@@ -1,0 +1,102 @@
+{
+  "id": "scirocco-ita",
+  "word": "scirocco",
+  "transliteration": "scirocco",
+  "ipa": "/ʃiˈrɔk.ko/",
+  "part_of_speech": "noun",
+  "meaning": "sirocco (hot southerly to southeasterly wind)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Italian",
+    "native_name": "italiano",
+    "iso639_3": "ita",
+    "family_path": [
+      "Indo-European",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 85 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IT",
+      "name": "Italy",
+      "lat": 42.8,
+      "lon": 12.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ἔξαλος (éxalos)",
+      "language": "Ancient Greek",
+      "era": "unknown",
+      "note": "Meaning \"out of the sea\", referring to a wind from the southeast."
+    },
+    {
+      "stage": 2,
+      "form": "*ἐξαλώτης (*exalṓtēs)",
+      "language": "Massalian Ancient Greek",
+      "era": "unknown",
+      "note": "Derived from éxalos."
+    },
+    {
+      "stage": 3,
+      "form": "eyssiroc",
+      "language": "Old Occitan",
+      "era": "unknown",
+      "note": "A variant form, possibly alongside eissalot."
+    },
+    {
+      "stage": 4,
+      "form": "scirocco",
+      "language": "Italian",
+      "era": "unknown",
+      "note": "Likely borrowed from Old Occitan eissalot and its variants."
+    }
+  ],
+  "culture": "The Italian word scirocco refers to a specific Mediterranean wind that originates in the Sahara and can reach hurricane speeds in North Africa and Southern Europe, particularly during the summer season. Traditionally, the term was thought to be a derivative of the Arabic word for \"east\" (šarq), reflecting the wind's direction. However, linguistic analysis suggests a more complex origin involving Massalian Ancient Greek and Old Occitan. The word is closely related to the Sicilian sciroccu and is akin to Italian barocco. In Italian, native words typically end with vowels, and the language features a seven-vowel sound system with contrast between short and long consonants, including gemination, which is evident in the double 'c' pronunciation of scirocco.",
+  "facts": [
+    {
+      "text": "Scirocco is a hot southerly to southeasterly wind, also known as sirocco, which comes from the Sahara and can reach hurricane speeds in North Africa and Southern Europe.",
+      "source_url": "https://en.wikipedia.org/wiki/Sirocco"
+    },
+    {
+      "text": "The etymology of scirocco is likely from Old Occitan eissalot and its variants, which derive from Massalian Ancient Greek *exalṓtēs, itself from ἔξαλος meaning \"out of the sea\".",
+      "source_url": "https://en.wiktionary.org/wiki/scirocco#Italian"
+    }
+  ],
+  "related_english": [
+    "sirocco"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — scirocco",
+      "url": "https://en.wiktionary.org/wiki/scirocco#Italian",
+      "license": "CC BY-SA 4.0",
+      "revid": 91746282
+    },
+    {
+      "title": "Wikipedia — Italian language",
+      "url": "https://en.wikipedia.org/wiki/Italian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387543320
+    },
+    {
+      "title": "Wikipedia — Sirocco",
+      "url": "https://en.wikipedia.org/wiki/Sirocco",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381453517
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

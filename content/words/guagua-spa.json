@@ -1,0 +1,102 @@
+{
+  "id": "guagua-spa",
+  "word": "guagua",
+  "transliteration": "guagua",
+  "ipa": "/ˈɡwaɡwa/",
+  "part_of_speech": "noun",
+  "meaning": "a bus, in the Caribbean and the Canary Islands",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "519 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CU",
+      "name": "Cuba",
+      "lat": 21.5,
+      "lon": -77.8
+    },
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.4,
+      "lon": -3.7
+    }
+  ],
+  "continent": "North America",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "wagon",
+      "language": "English",
+      "era": "unknown",
+      "note": "Originally Cuban; possibly from English wagon or expression de guagua meaning 'for free'."
+    },
+    {
+      "stage": 2,
+      "form": "wawa",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "Borrowed from Quechua wawa meaning infant or child, possibly imitative of a baby's sound."
+    }
+  ],
+  "culture": "The word guagua demonstrates significant regional variation in Spanish-speaking areas. In the Caribbean, Canary Islands, Guatemala, and Equatorial Guinea, it refers to a bus. In Cuba and the Dominican Republic, it denotes a hemipter. Conversely, in Argentina, Bolivia, Chile, Colombia, Ecuador, and Peru, it means baby or infant. Additionally, in Peru, it refers to a type of sweet bread shaped like a baby. The Cuban origin traces to early cheap buses or the phrase 'for free', while the American usage derives from the Quechua word wawa.",
+  "facts": [
+    {
+      "text": "In the Caribbean, Canary Islands, Guatemala, and Equatorial Guinea, guagua means bus.",
+      "source_url": "https://en.wiktionary.org/wiki/guagua#Spanish"
+    },
+    {
+      "text": "In Argentina, Bolivia, Chile, Colombia, Ecuador, and Peru, guagua means baby or infant.",
+      "source_url": "https://en.wiktionary.org/wiki/guagua#Spanish"
+    },
+    {
+      "text": "In Peru, guagua also refers to a type of sweet bread shaped like a baby.",
+      "source_url": "https://en.wiktionary.org/wiki/guagua#Spanish"
+    }
+  ],
+  "related_english": [
+    "bus",
+    "baby",
+    "wagon"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — guagua",
+      "url": "https://en.wiktionary.org/wiki/guagua#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 94498153
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388356391
+    },
+    {
+      "title": "Wikipedia — Guagua",
+      "url": "https://en.wikipedia.org/wiki/Guagua",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388331744
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

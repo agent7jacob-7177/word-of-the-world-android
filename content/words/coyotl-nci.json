@@ -1,0 +1,101 @@
+{
+  "id": "coyotl-nci",
+  "word": "coyotl",
+  "transliteration": "coyotl",
+  "ipa": "/ˈkojoːt͡ɬ/",
+  "part_of_speech": "noun",
+  "meaning": "the coyote",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Classical Nahuatl",
+    "native_name": "Classical Nahuatl",
+    "iso639_3": "nci",
+    "family_path": [
+      "Uto-Aztecan",
+      "Nahuan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 23.9,
+      "lon": -102.6
+    }
+  ],
+  "continent": "North America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kayoC-ta",
+      "language": "Proto-Uto-Aztecan",
+      "era": "unknown",
+      "note": "From Proto-Nahuan *koyoo-tl."
+    },
+    {
+      "stage": 2,
+      "form": "*koyoo-tl",
+      "language": "Proto-Nahuan",
+      "era": "unknown",
+      "note": "From Proto-Uto-Aztecan *kayoC-ta."
+    },
+    {
+      "stage": 3,
+      "form": "coyotl",
+      "language": "Classical Nahuatl",
+      "era": "unknown",
+      "note": "The Classical Nahuatl form meaning coyote."
+    }
+  ],
+  "culture": "Classical Nahuatl, also known as Aztec or Nahuatl, was a set of Nahuatl variants spoken in the Valley of Mexico and central Mexico as a lingua franca during the 16th-century Spanish conquest of the Aztec Empire. Indigenous languages, including Classical Nahuatl, remained dominant until Mexico's independence in 1821, after which Spanish largely displaced them. Although classified as extinct, the language survived through written sources transcribed by Nahua peoples and Spaniards using the Latin script. The term may refer to Codical Nahuatl, found in Mesoamerican codices via the Aztec script, or Colonial Nahuatl, found in post-conquest documents written in the Latin alphabet.",
+  "facts": [
+    {
+      "text": "Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
+    },
+    {
+      "text": "Classical Nahuatl may be called Codical Nahuatl when referring to variants employed in Mesoamerican codices through the Aztec script, or Colonial Nahuatl if written in post-conquest documents in the Latin alphabet.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
+    },
+    {
+      "text": "The word coyotl is derived from Proto-Nahuan *koyoo-tl, which itself comes from Proto-Uto-Aztecan *kayoC-ta.",
+      "source_url": "https://en.wiktionary.org/wiki/coyotl#Classical Nahuatl"
+    }
+  ],
+  "related_english": [
+    "coyote"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — coyotl",
+      "url": "https://en.wiktionary.org/wiki/coyotl#Classical Nahuatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 93686989
+    },
+    {
+      "title": "Wikipedia — Classical Nahuatl",
+      "url": "https://en.wikipedia.org/wiki/Classical Nahuatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386254858
+    },
+    {
+      "title": "Wikipedia — Coyotl (philosophy)",
+      "url": "https://en.wikipedia.org/wiki/Coyotl (philosophy)",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

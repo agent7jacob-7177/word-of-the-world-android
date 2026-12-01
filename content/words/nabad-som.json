@@ -1,0 +1,80 @@
+{
+  "id": "nabad-som",
+  "word": "nabad",
+  "transliteration": "nabad",
+  "ipa": "/nɑ̀ˈbɑ́d/",
+  "part_of_speech": "noun",
+  "meaning": "peace, wellbeing",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Somali",
+    "native_name": "Af Soomaali",
+    "iso639_3": "som",
+    "family_path": [
+      "Afroasiatic",
+      "Cushitic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 24 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SO",
+      "name": "Somalia",
+      "lat": 4.8,
+      "lon": 45.7
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*nabzə́",
+      "language": "Somali",
+      "era": "unknown",
+      "note": "From earlier *nabzə́. Cognate with Maay nebed, Dabarre nebid, Rendille nebey, Jiiddu nawyé."
+    }
+  ],
+  "culture": "Somali is a Cushitic language belonging to the wider Afroasiatic language family. It is spoken primarily in Greater Somalia and the Somali diaspora as a mother tongue. The language holds official status in Somalia, Somaliland, and Ethiopia, serves as a national language in Djibouti, and is a recognized minority language in Kenya. Officially written with the Somali Latin alphabet, it also utilizes an Arabic alphabet and indigenous scripts such as Osmanya, Kaddare, and Borama informally.",
+  "facts": [
+    {
+      "text": "Somali is a Cushitic language belonging to the wider Afroasiatic language family.",
+      "source_url": "https://en.wikipedia.org/wiki/Somali language"
+    },
+    {
+      "text": "Somali is spoken primarily in Greater Somalia and the Somali diaspora as a mother tongue.",
+      "source_url": "https://en.wikipedia.org/wiki/Somali language"
+    },
+    {
+      "text": "The language is officially written with the Somali Latin alphabet, although an Arabic alphabet and several indigenous scripts are used informally.",
+      "source_url": "https://en.wikipedia.org/wiki/Somali language"
+    }
+  ],
+  "related_english": [
+    "peace",
+    "wellbeing"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — nabad",
+      "url": "https://en.wiktionary.org/wiki/nabad#Somali",
+      "license": "CC BY-SA 4.0",
+      "revid": 91203311
+    },
+    {
+      "title": "Wikipedia — Somali language",
+      "url": "https://en.wikipedia.org/wiki/Somali language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383459265
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

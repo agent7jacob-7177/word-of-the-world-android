@@ -1,0 +1,94 @@
+{
+  "id": "rushnyk-ukr",
+  "word": "рушник",
+  "transliteration": "rushnyk",
+  "ipa": "[rʊʃˈnɪk]",
+  "part_of_speech": "noun",
+  "meaning": "towel; traditional embroidered towel or cloth used for ceremonies or holy sites",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Ukrainian",
+    "native_name": "українська мова",
+    "iso639_3": "ukr",
+    "family_path": [
+      "Indo-European",
+      "East Slavic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 32 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "UA",
+      "name": "Ukraine",
+      "lat": 48.3794,
+      "lon": 31.1656
+    }
+  ],
+  "continent": "Europe",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "рука (ruká) + -ник (-nýk)",
+      "language": "Ukrainian",
+      "era": "unknown",
+      "note": "Surface analysis of the word, combining ruká (hand) and the suffix -nik."
+    },
+    {
+      "stage": 2,
+      "form": "рꙋчникъ (ručnik)",
+      "language": "Old Ruthenian",
+      "era": "unknown",
+      "note": "Inherited form from Old Ruthenian."
+    }
+  ],
+  "culture": "The rushnyk is a decorative and ritual cloth made of linen or cotton, featuring woven or embroidered designs, symbols, and cryptograms of the ancient world. It plays a significant role in sacred East Slavic rituals, religious services, and ceremonial events such as weddings and funerals. Each region has its own distinct designs and patterns with hidden meanings, which are passed down from generation to generation and studied by ethnographers. In Ukraine, the Rushnyk Museum is located in Pereiaslav as part of The Museum of Folk Architecture and Way of Life of Central Naddniprianshchyna, preserving these cultural artifacts alongside collections found in other ethnographic museums.",
+  "facts": [
+    {
+      "text": "A rushnyk is a decorative and ritual cloth made of linen or cotton that usually represents woven or embroidered designs, symbols, and cryptograms of the ancient world.",
+      "source_url": "https://en.wikipedia.org/wiki/Rushnyk"
+    },
+    {
+      "text": "Rushnyks have been used in sacred East Slavic rituals, religious services, and ceremonial events such as weddings and funerals.",
+      "source_url": "https://en.wikipedia.org/wiki/Rushnyk"
+    },
+    {
+      "text": "In Ukraine, the Rushnyk Museum is located in Pereiaslav as part of The Museum of Folk Architecture and Way of Life of Central Naddniprianshchyna.",
+      "source_url": "https://en.wikipedia.org/wiki/Rushnyk"
+    }
+  ],
+  "related_english": [
+    "towel",
+    "rushnik",
+    "ruchnik"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — рушник",
+      "url": "https://en.wiktionary.org/wiki/рушник#Ukrainian",
+      "license": "CC BY-SA 4.0",
+      "revid": 91589416
+    },
+    {
+      "title": "Wikipedia — Ukrainian language",
+      "url": "https://en.wikipedia.org/wiki/Ukrainian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384702722
+    },
+    {
+      "title": "Wikipedia — Rushnyk",
+      "url": "https://en.wikipedia.org/wiki/Rushnyk",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382442476
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

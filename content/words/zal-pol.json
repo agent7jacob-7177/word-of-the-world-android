@@ -1,0 +1,95 @@
+{
+  "id": "zal-pol",
+  "word": "żal",
+  "transliteration": "zal",
+  "ipa": "/ˈʐal/",
+  "part_of_speech": "noun",
+  "meaning": "grief, sorrow or regret; also a grievance or grudge",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Polish",
+    "native_name": "język polski",
+    "iso639_3": "pol",
+    "family_path": [
+      "Indo-European",
+      "Slavic",
+      "West Slavic",
+      "Lechitic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 39.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PL",
+      "name": "Poland",
+      "lat": 52.1,
+      "lon": 19.3
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*žalь",
+      "language": "Proto-Slavic",
+      "era": "unknown",
+      "note": "Inherited from Proto-Slavic *žalь."
+    },
+    {
+      "form": "żal",
+      "language": "Polish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The Polish word żal belongs to the Polish language, a West Slavic language of the Lechitic subgroup primarily spoken in Poland. It is written in the Latin script, which includes nine specific additions to the basic alphabet, such as ż. The term denotes emotional pain regarding past actions or experiences, often involving a wish that things had been different, as well as remorse or animosity caused by disappointment. In historical and poetic contexts, the plural form żale refers to lyrical works expressing complaints about fate or grief after death. Polish is a synthetic language with seven grammatical cases and fixed penultimate stress, developed from Old and Middle Polish.",
+  "facts": [
+    {
+      "text": "The word żal means grief, regret, or sorrow, specifically describing emotional pain on account of something done or experienced in the past.",
+      "source_url": "https://en.wiktionary.org/wiki/żal#Polish"
+    },
+    {
+      "text": "In Old Polish literature, the plural form żale referred to lyrical works expressing complaints about fate or grief after someone's death.",
+      "source_url": "https://en.wiktionary.org/wiki/żal#Polish"
+    }
+  ],
+  "related_english": [
+    "grief",
+    "regret",
+    "sorrow",
+    "grievance"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — żal",
+      "url": "https://en.wiktionary.org/wiki/żal#Polish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95584817
+    },
+    {
+      "title": "Wikipedia — Polish language",
+      "url": "https://en.wikipedia.org/wiki/Polish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388009782
+    },
+    {
+      "title": "Wikipedia — Żal",
+      "url": "https://en.wikipedia.org/wiki/Żal",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

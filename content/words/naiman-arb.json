@@ -1,0 +1,82 @@
+{
+  "id": "naiman-arb",
+  "word": "نعيما",
+  "transliteration": "naiman",
+  "ipa": null,
+  "part_of_speech": "adverb",
+  "meaning": "A wish said to someone fresh from a haircut or shave",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Arabic",
+    "native_name": "العربية",
+    "iso639_3": "arb",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Central Semitic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "380 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "EG",
+      "name": "Egypt",
+      "lat": 26.82,
+      "lon": 30.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Accusative from نَعِيم (naʕīm)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "The word is formed as an accusative case of the root noun naʕīm."
+    }
+  ],
+  "culture": "نعيما (naiman) is a colloquial Arabic expression used as a social courtesy. It is said to a person who has just shaved, gotten a haircut, or taken a bath or shower. The word functions as a wish for comfort or well-being following personal grooming. The standard responses to this greeting are جَمِيعًا (jamīʕan) or أَنْعَمَ اللّٰهُ عَلَيْك (ʔanʕama llāhu ʕalayk). Arabic is a Central Semitic language spoken primarily in the Arab world, serving as the liturgical language of Islam and one of the six official languages of the United Nations.",
+  "facts": [
+    {
+      "text": "نعيما is a colloquial Arabic word said to a person who has shaved, got a haircut, or taken a bath or shower.",
+      "source_url": "https://en.wiktionary.org/wiki/نعيما#Arabic"
+    },
+    {
+      "text": "The word is derived as an accusative form from نَعِيم (naʕīm).",
+      "source_url": "https://en.wiktionary.org/wiki/نعيما#Arabic"
+    },
+    {
+      "text": "Arabic is spoken by as many as 380 million speakers in the Arab world and is one of the six official languages of the United Nations.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    }
+  ],
+  "related_english": [
+    "blessings",
+    "well-being",
+    "grooming wish"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — نعيما",
+      "url": "https://en.wiktionary.org/wiki/نعيما#Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 91168592
+    },
+    {
+      "title": "Wikipedia — Arabic",
+      "url": "https://en.wikipedia.org/wiki/Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388049590
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "koselig-nob",
+  "word": "koselig",
+  "transliteration": "koselig",
+  "ipa": null,
+  "part_of_speech": "adjective",
+  "meaning": "cosy and comfortable; nice, pleasant",
+  "literal_meaning": null,
+  "example": {
+    "text": "Hei! Koselig!",
+    "translation": "Hi! Cozy!"
+  },
+  "language": {
+    "name": "Norwegian Bokmål",
+    "native_name": "Bokmål",
+    "iso639_3": "nob",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "North Germanic",
+      "Norwegian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "NO",
+      "name": "Norway",
+      "lat": 60.472,
+      "lon": 6.496
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kose + -lig",
+      "language": "Norwegian Bokmål",
+      "era": "unknown",
+      "note": "Derived from the verb 'kose' combined with the suffix '-lig'."
+    }
+  ],
+  "culture": "In Norwegian Bokmål, koselig is defined as cosy, comfortable, nice, or pleasant. It also functions as a greeting, derived from the phrase \"koselig å hilse på deg\" (nice to meet/see you). Consequently, it typically follows other salutations like \"Hei! Koselig!\" or \"Hallo, koselig\". Bokmål itself is one of the official written standards for Norwegian, adopted by approximately 90% of the population, and is regulated by the governmental Language Council of Norway.",
+  "facts": [
+    {
+      "text": "Koselig is used as a greeting, most frequently appearing following other words of greeting such as 'Hei! Koselig!' or 'Hallo, koselig'.",
+      "source_url": "https://en.wiktionary.org/wiki/koselig#Norwegian Bokmål"
+    },
+    {
+      "text": "Bokmål is one of the official written standards for the Norwegian language, adopted by around 90% of the population in Norway.",
+      "source_url": "https://en.wikipedia.org/wiki/Bokmål"
+    },
+    {
+      "text": "The greeting usage of koselig originates from the Norwegian phrase 'koselig å hilse på deg', meaning 'nice to meet/see you'.",
+      "source_url": "https://en.wiktionary.org/wiki/koselig#Norwegian Bokmål"
+    }
+  ],
+  "related_english": [
+    "cosy",
+    "cozy",
+    "comfortable",
+    "pleasant"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — koselig",
+      "url": "https://en.wiktionary.org/wiki/koselig#Norwegian Bokmål",
+      "license": "CC BY-SA 4.0",
+      "revid": 88536779
+    },
+    {
+      "title": "Wikipedia — Bokmål",
+      "url": "https://en.wikipedia.org/wiki/Bokmål",
+      "license": "CC BY-SA 4.0",
+      "revid": 1380751331
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

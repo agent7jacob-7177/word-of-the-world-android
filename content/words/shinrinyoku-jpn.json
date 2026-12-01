@@ -1,0 +1,80 @@
+{
+  "id": "shinrinyoku-jpn",
+  "word": "森林浴",
+  "transliteration": "shinrinyoku",
+  "ipa": "[ɕĩn̺ɾʲĩɰ̃jo̞kɯ̟]",
+  "part_of_speech": "noun",
+  "meaning": "forest bathing",
+  "literal_meaning": "forest bath",
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "森林 + 浴",
+      "language": "Japanese",
+      "era": "1982",
+      "note": "A compound of shinrin (forest) and yoku (bath, bathing), coined in 1982 by Tomohide Akiyama, a director at the Ministry of Agriculture, Forestry and Fisheries."
+    }
+  ],
+  "culture": "Shinrinyoku, or forest bathing, is a practice of therapeutic relaxation involving spending time in a forest or natural atmosphere with a focus on sensory engagement. Coined in 1982 by a Japanese forestry official, the term reflects a structured approach to connecting with nature. The practice has gained popularity in various regions, including the United States, where it is often compared to other health trends like yoga and meditation. It is linked to numerous health benefits and can be performed individually, guided, or in groups, representing a modern adoption of traditional appreciation for natural environments.",
+  "facts": [
+    {
+      "text": "Shinrinyoku is a practice of therapeutic relaxation where one spends time in a forest or natural atmosphere, focusing on sensory engagement to connect with nature.",
+      "source_url": "https://en.wikipedia.org/wiki/Shinrin-yoku"
+    },
+    {
+      "text": "The term was coined in 1982 by Tomohide Akiyama, a director of the Ministry of Agriculture, Forestry and Fisheries, from a compound of shinrin (forest) and yoku (bath, bathing).",
+      "source_url": "https://en.wiktionary.org/wiki/森林浴#Japanese"
+    }
+  ],
+  "related_english": [
+    "forest bathing"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 森林浴",
+      "url": "https://en.wiktionary.org/wiki/森林浴#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95947671
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384948914
+    },
+    {
+      "title": "Wikipedia — Shinrin-yoku",
+      "url": "https://en.wikipedia.org/wiki/Shinrin-yoku",
+      "license": "CC BY-SA 4.0",
+      "revid": 1362176270
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

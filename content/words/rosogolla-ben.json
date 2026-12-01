@@ -1,0 +1,94 @@
+{
+  "id": "rosogolla-ben",
+  "word": "রসগোল্লা",
+  "transliteration": "rosogolla",
+  "ipa": "/rɔʃoɡolːa/",
+  "part_of_speech": "noun",
+  "meaning": "rasgulla, roshogolla",
+  "literal_meaning": "ball filled with juice",
+  "example": null,
+  "language": {
+    "name": "Bengali",
+    "native_name": "বাংলা",
+    "iso639_3": "ben",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ],
+    "script": "Bengali",
+    "speakers_approx": "over 242 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.5,
+      "lon": 88.3
+    },
+    {
+      "country_iso2": "BD",
+      "name": "Bangladesh",
+      "lat": 23.8,
+      "lon": 90.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "রস + গোল্লা",
+      "language": "Bengali",
+      "era": "unknown",
+      "note": "A compound of রস (ros, “juice”) and গোল্লা (gōlla, “ball”), literally meaning “ball filled with juice”."
+    }
+  ],
+  "culture": "The word রসগোল্লা refers to a syrupy dessert popular in the eastern part of the Indian subcontinent, made from ball-shaped dumplings of chhena dough cooked in light sugar syrup. The dessert is a significant cultural item in the Bengal region, with its origin disputed between West Bengal and Odisha. In 2017, West Bengal received geographical indication (GI) status for 'Banglar rosogolla', while Odisha was granted GI status for 'Odisha rasagola' in 2019. The term reflects the linguistic tradition of Bengali, an Indo-Aryan language spoken by over 242 million people primarily in Bangladesh and the Indian states of West Bengal, Tripura, and Assam.",
+  "facts": [
+    {
+      "text": "Rasgulla is a syrupy dessert made from ball-shaped dumplings of chhena dough cooked in light sugar syrup until the syrup permeates the dumplings.",
+      "source_url": "https://en.wikipedia.org/wiki/Rasgulla"
+    },
+    {
+      "text": "Bengali is the official, national, and most widely spoken language of Bangladesh, with 98% of Bangladeshis using it as their first language.",
+      "source_url": "https://en.wikipedia.org/wiki/Bengali language"
+    },
+    {
+      "text": "In 2017, West Bengal received geographical indication (GI) status for Banglar rosogolla, and in 2019, the Government of Odisha was granted GI status for Odisha rasagola.",
+      "source_url": "https://en.wikipedia.org/wiki/Rasgulla"
+    }
+  ],
+  "related_english": [
+    "rasgulla",
+    "roshogolla",
+    "syrup-filled ball"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — রসগোল্লা",
+      "url": "https://en.wiktionary.org/wiki/রসগোল্লা#Bengali",
+      "license": "CC BY-SA 4.0",
+      "revid": 95804460
+    },
+    {
+      "title": "Wikipedia — Bengali language",
+      "url": "https://en.wikipedia.org/wiki/Bengali language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388289877
+    },
+    {
+      "title": "Wikipedia — Rasgulla",
+      "url": "https://en.wikipedia.org/wiki/Rasgulla",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388108471
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

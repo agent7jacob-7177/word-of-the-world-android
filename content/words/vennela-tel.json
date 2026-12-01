@@ -1,0 +1,80 @@
+{
+  "id": "vennela-tel",
+  "word": "వెన్నెల",
+  "transliteration": "vennela",
+  "ipa": "/ʋenːela/",
+  "part_of_speech": "noun",
+  "meaning": "The light cast by the moon, specifically referring to moonlight.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Telugu",
+    "native_name": "తెలుగు",
+    "iso639_3": "tel",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Telugu",
+    "speakers_approx": "about 100 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 17.3,
+      "lon": 78.5
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "వెలుగు + నెల",
+      "language": "Telugu",
+      "era": "unknown",
+      "note": "Clipped compound of వెలుగు (velugu, 'light') + నెల (nela, 'moon'). Cognate with Tamil வெண்ணிலா (veṇṇilā)."
+    }
+  ],
+  "culture": "Telugu is a Dravidian language native to Andhra Pradesh and Telangana, where it serves as an official language. Spoken by about 100 million people, it is the most widely spoken member of the Dravidian family and holds classical language status in India. The language has a recorded history of at least 2,000 years and is known for its prolific literary tradition and musicality. The term appears in popular culture, such as the 2005 Telugu romantic comedy film titled Vennela.",
+  "facts": [
+    {
+      "text": "వెన్నెల is a clipped compound of వెలుగు (velugu, meaning 'light') and నెల (nela, meaning 'moon').",
+      "source_url": "https://en.wiktionary.org/wiki/వెన్నెల#Telugu"
+    },
+    {
+      "text": "Vennela is a 2005 Telugu romantic comedy film written and directed by Deva Katta.",
+      "source_url": "https://en.wikipedia.org/wiki/Vennela"
+    }
+  ],
+  "related_english": [
+    "moonlight"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — వెన్నెల",
+      "url": "https://en.wiktionary.org/wiki/వెన్నెల#Telugu",
+      "license": "CC BY-SA 4.0",
+      "revid": 87463063
+    },
+    {
+      "title": "Wikipedia — Telugu language",
+      "url": "https://en.wikipedia.org/wiki/Telugu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388078525
+    },
+    {
+      "title": "Wikipedia — Vennela",
+      "url": "https://en.wikipedia.org/wiki/Vennela",
+      "license": "CC BY-SA 4.0",
+      "revid": 1357560309
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

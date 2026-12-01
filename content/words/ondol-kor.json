@@ -1,0 +1,88 @@
+{
+  "id": "ondol-kor",
+  "word": "온돌",
+  "transliteration": "ondol",
+  "ipa": "[o̞ndo̞ɭ]",
+  "part_of_speech": "noun",
+  "meaning": "A Korean form of underfloor heating that uses direct heat transfer from wood smoke to the underside of a thick masonry floor",
+  "literal_meaning": "warm stone",
+  "example": null,
+  "language": {
+    "name": "Korean",
+    "native_name": "한국어",
+    "iso639_3": "kor",
+    "family_path": [
+      "Koreanic"
+    ],
+    "script": "Hangul",
+    "speakers_approx": "81 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KR",
+      "name": "South Korea",
+      "lat": 35.9,
+      "lon": 127.76
+    },
+    {
+      "country_iso2": "KP",
+      "name": "North Korea",
+      "lat": 40.33,
+      "lon": 127.51
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "온(溫) + 돌 (dol)",
+      "language": "Korean",
+      "era": "unknown",
+      "note": "Presumably from on (warm) + dol (stone), literally meaning \"warm stone\"."
+    }
+  ],
+  "culture": "Ondol is a traditional heating system in Korean architecture that utilizes direct heat transfer from wood smoke to warm the underside of a thick masonry floor. The system typically consists of an agungi (firebox) located in an adjoining room, horizontal smoke passages under a raised floor supported by stone piers, and a vertical chimney to provide draft. The heated floor is covered with stone slabs, clay, and an impervious layer such as oiled paper. In modern usage, the term ondol also refers to any type of underfloor heating or to a sleeping room in Korean style, contrasting with Western-style rooms.",
+  "facts": [
+    {
+      "text": "Ondol is a form of underfloor heating in Korean traditional architecture that uses direct heat transfer from wood smoke to heat the underside of a thick masonry floor.",
+      "source_url": "https://en.wikipedia.org/wiki/Ondol"
+    },
+    {
+      "text": "The main components of the traditional ondol are an agungi (firebox), a raised masonry floor underlain by horizontal smoke passages, and a vertical, freestanding chimney on the opposite exterior wall providing a draft.",
+      "source_url": "https://en.wikipedia.org/wiki/Ondol"
+    }
+  ],
+  "related_english": [
+    "underfloor heating",
+    "hypocaust",
+    "warm stone"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 온돌",
+      "url": "https://en.wiktionary.org/wiki/온돌#Korean",
+      "license": "CC BY-SA 4.0",
+      "revid": 89554680
+    },
+    {
+      "title": "Wikipedia — Korean language",
+      "url": "https://en.wikipedia.org/wiki/Korean language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384914688
+    },
+    {
+      "title": "Wikipedia — Ondol",
+      "url": "https://en.wikipedia.org/wiki/Ondol",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384941741
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

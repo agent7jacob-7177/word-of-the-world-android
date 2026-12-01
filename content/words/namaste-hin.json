@@ -1,0 +1,96 @@
+{
+  "id": "namaste-hin",
+  "word": "नमस्ते",
+  "transliteration": "namaste",
+  "ipa": "/nə.məs.t̪eː/",
+  "part_of_speech": "interjection",
+  "meaning": "a greeting used for hello, goodbye and most other purposes",
+  "literal_meaning": "salutations to you",
+  "example": null,
+  "language": {
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "iso639_3": "hin",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 345 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "नमस्ते",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Borrowed from Sanskrit नमस्ते (namaste, “salutations to you”)."
+    },
+    {
+      "form": "नमस्ते",
+      "language": "Hindi",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "In India, नमस्ते (namaste) and नमस्कार (namaskār) serve as non-religious greetings for most purposes. Elsewhere, they might be considered Hindu or Indic greetings. Religious greetings include जय श्री राम (jay śrī rām) for Hindus, जय जिनेंद्र (jay jinendra) for Jains, सत श्री अकाल (sat śrī akāl) for Sikhs, and सलाम अलैकुम (salām alaikum) for Muslims. It is often considered gracious to greet someone in their religion’s greeting. In modern Hindi urban usage, English hi and hello are also common. Namastē is a customary manner of respectfully greeting and honouring a person or group, used by people of the Hindu, Buddhist and Jain traditions. It is usually spoken with a slight bow and hands pressed together, palms touching and fingers pointing upwards, thumbs close to the chest. This gesture is Añjali Mudrā.",
+  "facts": [
+    {
+      "text": "Hindi is an official language of India and serves as a lingua franca across much of North, Central, East, Western, and Northeast India.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    },
+    {
+      "text": "Namastē is a customary Hindu manner of respectfully greeting and honouring a person or group, used at any time of day.",
+      "source_url": "https://en.wikipedia.org/wiki/Namaste"
+    },
+    {
+      "text": "In modern Hindi urban usage, English hi and hello are also common alongside traditional greetings.",
+      "source_url": "https://en.wiktionary.org/wiki/नमस्ते#Hindi"
+    }
+  ],
+  "related_english": [
+    "salutation",
+    "greeting",
+    "farewell"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — नमस्ते",
+      "url": "https://en.wiktionary.org/wiki/नमस्ते#Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 93575455
+    },
+    {
+      "title": "Wikipedia — Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387691449
+    },
+    {
+      "title": "Wikipedia — Namaste",
+      "url": "https://en.wikipedia.org/wiki/Namaste",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386405096
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

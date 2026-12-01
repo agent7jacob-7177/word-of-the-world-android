@@ -1,0 +1,82 @@
+{
+  "id": "orang-utan-zsm",
+  "word": "orang utan",
+  "transliteration": "orang utan",
+  "ipa": "/ˌoraŋ ˈutan/ [ˌʔo.raŋ ˈʔu.t̪an]",
+  "part_of_speech": "noun",
+  "meaning": "orangutan (arboreal anthropoid ape)",
+  "literal_meaning": "forest person",
+  "example": null,
+  "language": {
+    "name": "Malay",
+    "native_name": "Bahasa Melayu",
+    "iso639_3": "zsm",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 80 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MY",
+      "name": "Malaysia",
+      "lat": 4.2,
+      "lon": 101.97
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "orang + utan",
+      "language": "Malay",
+      "era": "unknown",
+      "note": "Compound of orang ('person, man') + utan ('forest'), literally 'forest person'. General use displaced mawas and mayas."
+    }
+  ],
+  "culture": "The Malay word orang utan is a compound of orang ('person, man') and utan ('forest'), literally meaning 'forest person'. In Malay, the general use of this term displaced older words such as mawas and mayas. Malay, known natively as Bahasa Melayu, is an Austronesian pluricentric macrolanguage native to several islands of Maritime Southeast Asia and the Malay Peninsula. It is an official language in Brunei, Malaysia, and Singapore, where the standardised forms are known as Standard Malay. Altogether, it is spoken as a first language by about 80 million people and as a first or second language by close to 300 million.",
+  "facts": [
+    {
+      "text": "The Malay word orang utan is a compound of orang ('person, man') + utan ('forest'), literally 'forest person'.",
+      "source_url": "https://en.wiktionary.org/wiki/orang utan#Malay"
+    },
+    {
+      "text": "In Malay, the general use of orang utan displaced older terms such as mawas and mayas.",
+      "source_url": "https://en.wiktionary.org/wiki/orang utan#Malay"
+    },
+    {
+      "text": "Malay (Bahasa Melayu) is an Austronesian pluricentric macrolanguage native to several islands of Maritime Southeast Asia and the Malay Peninsula.",
+      "source_url": "https://en.wikipedia.org/wiki/Malay language"
+    },
+    {
+      "text": "Malay is an official language of Brunei, Malaysia, and Singapore, where the standardised forms are known as Standard Malay.",
+      "source_url": "https://en.wikipedia.org/wiki/Malay language"
+    }
+  ],
+  "related_english": [
+    "orangutan"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — orang utan",
+      "url": "https://en.wiktionary.org/wiki/orang utan#Malay",
+      "license": "CC BY-SA 4.0",
+      "revid": 92933775
+    },
+    {
+      "title": "Wikipedia — Malay language",
+      "url": "https://en.wikipedia.org/wiki/Malay language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386964636
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

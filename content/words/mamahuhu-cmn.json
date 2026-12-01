@@ -1,0 +1,81 @@
+{
+  "id": "mamahuhu-cmn",
+  "word": "馬馬虎虎",
+  "transliteration": "mamahuhu",
+  "ipa": "/mä²¹⁴⁻³⁵ mä²¹⁴⁻²¹ xu⁵⁵ xu⁵⁵/",
+  "part_of_speech": "adjective",
+  "meaning": "careless; sloppy; so-so; neither good nor bad",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mandarin",
+    "native_name": "Mandarin Chinese",
+    "iso639_3": "cmn",
+    "family_path": [
+      "Sino-Tibetan",
+      "Sinitic"
+    ],
+    "script": "Han",
+    "speakers_approx": "about 990 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 35.86,
+      "lon": 104.2
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "馬馬虎虎",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "An AABB-type reduplication of 馬虎 (mǎhu, 'careless; not serious') for emphasis."
+    }
+  ],
+  "culture": "The term 馬馬虎虎 (mǎmǎhūhū) is a common colloquial expression in Mandarin Chinese used to describe an attitude that is careless, sloppy, or merely 'so-so'. While the literal combination of these animals might seem exotic to learners, the phrase is a standard part of everyday speech rather than a poetic or archaic idiom. It reflects a linguistic pattern where repetition intensifies the meaning, serving as a practical descriptor for mediocrity or lack of attention to detail in daily contexts.",
+  "facts": [
+    {
+      "text": "The word 馬馬虎虎 is an AABB-type reduplication of 馬虎 (mǎhu), meaning 'careless; not serious', used for emphasis.",
+      "source_url": "https://en.wiktionary.org/wiki/馬馬虎虎#Chinese"
+    },
+    {
+      "text": "Mandarin varieties are natively spoken by 71 percent of all Chinese speakers, spread over a large geographical area.",
+      "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
+    },
+    {
+      "text": "Standard Chinese is the official language of China and Taiwan, and one of the official languages of Singapore and the United Nations.",
+      "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
+    }
+  ],
+  "related_english": [
+    "careless",
+    "sloppy",
+    "so-so"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 馬馬虎虎",
+      "url": "https://en.wiktionary.org/wiki/馬馬虎虎#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 91536938
+    },
+    {
+      "title": "Wikipedia — Mandarin Chinese",
+      "url": "https://en.wikipedia.org/wiki/Mandarin Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387052796
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

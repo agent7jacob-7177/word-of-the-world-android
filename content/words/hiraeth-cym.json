@@ -1,0 +1,94 @@
+{
+  "id": "hiraeth-cym",
+  "word": "hiraeth",
+  "transliteration": "hiraeth",
+  "ipa": "/ˈhɪraɨ̯θ/",
+  "part_of_speech": "noun",
+  "meaning": "a deep, wistful longing or homesickness for something, someone or somewhere",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Welsh",
+    "native_name": "Cymraeg",
+    "iso639_3": "cym",
+    "family_path": [
+      "Indo-European",
+      "Celtic",
+      "Western Brittonic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "GB",
+      "name": "Wales",
+      "lat": 52.0,
+      "lon": -3.0
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*hiraɨθ",
+      "language": "Proto-Brythonic",
+      "era": "unknown",
+      "note": "From Proto-Brythonic *hiraɨθ, from Proto-Celtic *sīraxto-, akin to Gaulish siraxta (“longing”)."
+    },
+    {
+      "stage": 2,
+      "form": "hir + -aeth",
+      "language": "Welsh",
+      "era": "unknown",
+      "note": "By surface analysis, hir +‎ -aeth."
+    }
+  ],
+  "culture": "Hiraeth is a Welsh word for a type of longing or homesickness for Wales, particularly with a nostalgic character. Welsh (Cymraeg) is a Celtic language of the Brittonic subgroup native to the Welsh people. It is spoken natively in Wales by about 18% of the population, with official status in Wales alongside English. The term captures a deep feeling of yearning for something, someone or somewhere, including a longing for a romanticized ideal of Wales or Welsh culture.",
+  "facts": [
+    {
+      "text": "Hiraeth is a Welsh word for a type of longing or homesickness for Wales, particularly with a nostalgic character.",
+      "source_url": "https://en.wikipedia.org/wiki/Hiraeth"
+    },
+    {
+      "text": "The word denotes a deep feeling of yearning for something, someone or somewhere, including longing for a romanticized ideal of Wales or Welsh culture.",
+      "source_url": "https://en.wiktionary.org/wiki/hiraeth#Welsh"
+    }
+  ],
+  "related_english": [
+    "homesickness",
+    "nostalgia",
+    "longing",
+    "wistfulness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — hiraeth",
+      "url": "https://en.wiktionary.org/wiki/hiraeth#Welsh",
+      "license": "CC BY-SA 4.0",
+      "revid": 93457940
+    },
+    {
+      "title": "Wikipedia — Welsh language",
+      "url": "https://en.wikipedia.org/wiki/Welsh language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387331079
+    },
+    {
+      "title": "Wikipedia — Hiraeth",
+      "url": "https://en.wikipedia.org/wiki/Hiraeth",
+      "license": "CC BY-SA 4.0",
+      "revid": 1370537324
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

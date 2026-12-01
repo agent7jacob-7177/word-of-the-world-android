@@ -1,0 +1,106 @@
+{
+  "id": "maipenrai-tha",
+  "word": "ไม่เป็นไร",
+  "transliteration": "mai pen rai",
+  "ipa": "/maj˥˩.pen˧.raj˧/",
+  "part_of_speech": "interjection",
+  "meaning": "never mind; it's all right; no problem",
+  "literal_meaning": "not be anything",
+  "example": null,
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso639_3": "tha",
+    "family_path": [
+      "Kra–Dai",
+      "Tai"
+    ],
+    "script": "Thai",
+    "speakers_approx": "about 27 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TH",
+      "name": "Thailand",
+      "lat": 15.0,
+      "lon": 101.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ไม่",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "The word for 'not'."
+    },
+    {
+      "stage": 2,
+      "form": "เป็น",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "The word for 'be'."
+    },
+    {
+      "stage": 3,
+      "form": "ไร",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "The word for 'anything'."
+    }
+  ],
+  "culture": "The phrase mai pen rai is a central part of Thai social interaction, conveying a sense of forgiveness, flexibility, and non-attachment to minor inconveniences. It is used to dismiss problems, accept apologies, or politely decline offers. The concept reflects a cultural emphasis on maintaining harmony and avoiding conflict by treating issues as unimportant rather than confronting them directly. In texting, the phrase is often abbreviated as มปร. The language it belongs to, Thai, is the sole official language of Thailand and is spoken by over 70 million people. It is a tonal and analytic language with a complex orthography, and its vocabulary includes many borrowings from Pali, Sanskrit, Mon, and Old Khmer.",
+  "facts": [
+    {
+      "text": "The Thai language is spoken by over 70 million people in Thailand as of 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "Thai is the sole official language of Thailand.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "Over half of Thai vocabulary is derived from or borrowed from Pali, Sanskrit, Mon and Old Khmer.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "In texting, the interjection is abbreviated as มปร.",
+      "source_url": "https://en.wiktionary.org/wiki/ไม่เป็นไร#Thai"
+    }
+  ],
+  "related_english": [
+    "never mind",
+    "it's okay",
+    "no worries",
+    "it doesn't matter"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ไม่เป็นไร",
+      "url": "https://en.wiktionary.org/wiki/ไม่เป็นไร#Thai",
+      "license": "CC BY-SA 4.0",
+      "revid": 93777289
+    },
+    {
+      "title": "Wikipedia — Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386888127
+    },
+    {
+      "title": "Wikipedia — Mai pen rai",
+      "url": "https://en.wikipedia.org/wiki/Mai pen rai",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

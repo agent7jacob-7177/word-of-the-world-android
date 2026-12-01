@@ -1,0 +1,77 @@
+{
+  "id": "dat-nuoc-vie",
+  "word": "đất nước",
+  "transliteration": "đất nước",
+  "ipa": "[ʔɗət̚˧˦ nɨək̚˧˦]",
+  "part_of_speech": "noun",
+  "meaning": "country; nation",
+  "literal_meaning": "land water",
+  "example": null,
+  "language": {
+    "name": "Vietnamese",
+    "native_name": "tiếng Việt",
+    "iso639_3": "vie",
+    "family_path": [
+      "Austroasiatic",
+      "Vietic"
+    ],
+    "script": "Latin (chữ Quốc ngữ)",
+    "speakers_approx": "about 86 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VN",
+      "name": "Vietnam",
+      "lat": 14.0585,
+      "lon": 108.2772
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "đất + nước",
+      "language": "Vietnamese",
+      "era": "unknown",
+      "note": "From đất ('land') + nước ('water')."
+    }
+  ],
+  "culture": "The word đất nước is a Vietnamese term meaning 'country' or 'nation'. It is part of the Vietnamese language, an Austroasiatic language primarily spoken in Vietnam where it holds official status. Vietnamese is tonal and isolating, using the Latin-based script chữ Quốc ngữ, which was officially adopted in the early 20th century. The term is often shortened to just nước in common usage. The language is spoken natively by around 86 million people and serves as the native language of the Viet people.",
+  "facts": [
+    {
+      "text": "The word đất nước means 'country; nation' in Vietnamese.",
+      "source_url": "https://en.wiktionary.org/wiki/đất nước#Vietnamese"
+    },
+    {
+      "text": "The term is often shortened to just nước in usage.",
+      "source_url": "https://en.wiktionary.org/wiki/đất nước#Vietnamese"
+    }
+  ],
+  "related_english": [
+    "country",
+    "nation",
+    "homeland"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — đất nước",
+      "url": "https://en.wiktionary.org/wiki/đất nước#Vietnamese",
+      "license": "CC BY-SA 4.0",
+      "revid": 85141504
+    },
+    {
+      "title": "Wikipedia — Vietnamese language",
+      "url": "https://en.wikipedia.org/wiki/Vietnamese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386811019
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

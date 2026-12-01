@@ -1,0 +1,89 @@
+{
+  "id": "baraka-arb",
+  "word": "بركة",
+  "transliteration": "baraka",
+  "ipa": "/ba.ra.ka/",
+  "part_of_speech": "noun",
+  "meaning": "a blessing, boon or bliss",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Arabic",
+    "native_name": "العربية",
+    "iso639_3": "arb",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Central Semitic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 380 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MA",
+      "name": "Morocco",
+      "lat": 29.9,
+      "lon": -8.4
+    }
+  ],
+  "continent": "Africa",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "بركة",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Compare Hebrew בריכה (brekhá, “pond, pool”)."
+    }
+  ],
+  "culture": "The word baraka (بركة) holds significant cultural weight in the Arab world, primarily denoting a blessing, bliss, or boon. As the liturgical language of Islam, Arabic serves around two billion Muslims worldwide, and concepts like baraka are deeply embedded in religious and social contexts, representing divine favor or spiritual abundance. Beyond its spiritual connotations, the word also retains literal meanings related to water storage, such as a pond, pool, or tank, reflecting the historical importance of water management in the region. Arabic is one of the six official languages of the United Nations and is widely taught globally, influencing many other languages through centuries of cultural exchange, particularly in science, mathematics, and philosophy during the Middle Ages.",
+  "facts": [
+    {
+      "text": "Arabic is the liturgical language of Islam, serving around two billion Muslims worldwide.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    },
+    {
+      "text": "The word baraka in Arabic means bliss, blessing, boon, pond, pool, tank, or receptacle.",
+      "source_url": "https://en.wiktionary.org/wiki/بركة#Arabic"
+    },
+    {
+      "text": "Arabic is spoken by as many as 380 million speakers, both native and non-native, in the Arab world.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    }
+  ],
+  "related_english": [
+    "blessing",
+    "bliss",
+    "pond",
+    "pool"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — بركة",
+      "url": "https://en.wiktionary.org/wiki/بركة#Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 95508906
+    },
+    {
+      "title": "Wikipedia — Arabic",
+      "url": "https://en.wikipedia.org/wiki/Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388049590
+    },
+    {
+      "title": "Wikipedia — بركة",
+      "url": "https://en.wikipedia.org/wiki/بركة",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b; region/family metadata accepted by agent07",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

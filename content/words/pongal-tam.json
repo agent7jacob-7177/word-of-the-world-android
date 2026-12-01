@@ -1,0 +1,86 @@
+{
+  "id": "pongal-tam",
+  "word": "பொங்கல்",
+  "transliteration": "pongal",
+  "ipa": "/poŋɡɐl/",
+  "part_of_speech": "noun",
+  "meaning": "a dish of boiled rice seasoned with salt, pepper, cumin seeds and ghee; from a verb meaning \"to boil, to bubble\"",
+  "literal_meaning": "boiling, bubbling",
+  "example": null,
+  "language": {
+    "name": "Tamil",
+    "native_name": "தமிழ்",
+    "iso639_3": "tam",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Tamil",
+    "speakers_approx": "about 79 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "பொங்கு + -அல்",
+      "language": "Tamil",
+      "era": "unknown",
+      "note": "Derived from பொங்கு (poṅku) meaning to increase, bubble, or boil, combined with the suffix -அல் (-al)."
+    }
+  ],
+  "culture": "The word பொங்கல் belongs to the Tamil language, a Dravidian language spoken by the Tamil people of South Asia. Tamil is the official language of the Indian state of Tamil Nadu and the union territory of Puducherry, as well as being an official language in Sri Lanka and Singapore. The language is one of the longest-surviving classical languages, attested since around 300 BCE, and was recognized as a classical language of India in 2004. It features agglutinative morphology and has a rich literary history including Sangam literature.",
+  "facts": [
+    {
+      "text": "Tamil is the official language of the state of Tamil Nadu and union territory of Puducherry in India, and is also an official language of Sri Lanka and Singapore.",
+      "source_url": "https://en.wikipedia.org/wiki/Tamil language"
+    },
+    {
+      "text": "The word பொங்கல் is a gerund of பொங்கு, meaning to increase, bubble, or boil, and signifies concepts like fulness, abundance, and excess.",
+      "source_url": "https://en.wiktionary.org/wiki/பொங்கல்#Tamil"
+    },
+    {
+      "text": "Tamil is one of the longest-surviving classical languages in the world, attested since c. 300 BCE, and was the first to be recognized as a classical language of India in 2004.",
+      "source_url": "https://en.wikipedia.org/wiki/Tamil language"
+    }
+  ],
+  "related_english": [
+    "boiling",
+    "bubbling",
+    "overflowing rice"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — பொங்கல்",
+      "url": "https://en.wiktionary.org/wiki/பொங்கல்#Tamil",
+      "license": "CC BY-SA 4.0",
+      "revid": 95725420
+    },
+    {
+      "title": "Wikipedia — Tamil language",
+      "url": "https://en.wikipedia.org/wiki/Tamil language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387771952
+    },
+    {
+      "title": "Wikipedia: Pongal (festival)",
+      "url": "https://en.wikipedia.org/wiki/Pongal_(festival)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387773308
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

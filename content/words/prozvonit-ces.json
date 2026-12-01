@@ -1,0 +1,77 @@
+{
+  "id": "prozvonit-ces",
+  "word": "prozvonit",
+  "transliteration": "prozvonit",
+  "ipa": "[ˈprozvoɲɪt]",
+  "part_of_speech": "verb",
+  "meaning": "to ring someone and hang up before they answer, letting them know something without paying for the call",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Czech",
+    "native_name": "čeština",
+    "iso639_3": "ces",
+    "family_path": [
+      "West Slavic",
+      "Czech–Slovak"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 12 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CZ",
+      "name": "Czech Republic",
+      "lat": 49.8,
+      "lon": 15.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pro- + zvonit",
+      "language": "Czech",
+      "era": "unknown",
+      "note": "From pro- + zvonit."
+    }
+  ],
+  "culture": "The word prozvonit belongs to the Czech language, a West Slavic language of the Czech–Slovak group that serves as the official language of the Czech Republic. Spoken by over 12 million people, Czech is closely related to Slovak, exhibiting high mutual intelligibility, and is also related to Polish to a lesser degree. It is a fusional language characterized by a rich morphological system and relatively flexible word order. The language is written in the Latin script and has been significantly influenced by Latin and German vocabulary. Its phonology includes a moderately-sized inventory with ten monophthongs, three diphthongs, and 25 consonants, featuring a raised alveolar trill represented by the grapheme ř.",
+  "facts": [
+    {
+      "text": "The Czech word prozvonit means to flash, defined as initiating a phone call and stopping it before the call is picked to inform the receiver without paying for the call.",
+      "source_url": "https://en.wiktionary.org/wiki/prozvonit#Czech"
+    },
+    {
+      "text": "The etymology of prozvonit is derived from the prefix pro- combined with the verb zvonit.",
+      "source_url": "https://en.wiktionary.org/wiki/prozvonit#Czech"
+    }
+  ],
+  "related_english": [
+    "flash",
+    "call back",
+    "phone flash"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — prozvonit",
+      "url": "https://en.wiktionary.org/wiki/prozvonit#Czech",
+      "license": "CC BY-SA 4.0",
+      "revid": 91123623
+    },
+    {
+      "title": "Wikipedia — Czech language",
+      "url": "https://en.wikipedia.org/wiki/Czech language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386244149
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

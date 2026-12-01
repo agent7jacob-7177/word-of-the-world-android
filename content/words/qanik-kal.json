@@ -1,0 +1,102 @@
+{
+  "id": "qanik-kal",
+  "word": "qanik",
+  "transliteration": "qanik",
+  "ipa": "/qanik/",
+  "part_of_speech": "noun",
+  "meaning": "a snowflake, from an old word for falling snow",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Greenlandic",
+    "native_name": "kalaallisut",
+    "iso639_3": "kal",
+    "family_path": [
+      "Eskimoan",
+      "Eskaleut"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 57,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "GL",
+      "name": "Greenland",
+      "lat": 74.8,
+      "lon": -41.5
+    }
+  ],
+  "continent": "North America",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*qan(n)iɣ",
+      "language": "Proto-Eskimo",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 2,
+      "form": "*qan(n)i-",
+      "language": "Proto-Inuit",
+      "era": "unknown",
+      "note": "Meaning 'falling snow, snowflake, snow'."
+    },
+    {
+      "form": "qanik",
+      "language": "Greenlandic",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "Greenlandic is the sole official language of Greenland and is primarily spoken by the Greenlandic people. It belongs to the Inuit branch of the Eskimoan languages and is closely related to Canadian Inuit languages like Inuktitut. The language is polysynthetic, allowing for the creation of long words by stringing together roots and suffixes. Greenlandic is notable for its lack of grammatical tense, with temporal relations expressed through context or temporal particles. The language uses the Latin script, which has been in use since Danish colonization began in the 1700s, with an orthographic reform in 1973 that significantly improved literacy rates.",
+  "facts": [
+    {
+      "text": "The Greenlandic word qanik means 'snowflake' and is derived from Proto-Inuit *qan(n)i- meaning 'falling snow, snowflake, snow'.",
+      "source_url": "https://en.wiktionary.org/wiki/qanik#Greenlandic"
+    },
+    {
+      "text": "Greenlandic is the sole official language of Greenland, with about 57,000 native speakers as of 2025.",
+      "source_url": "https://en.wikipedia.org/wiki/Greenlandic language"
+    },
+    {
+      "text": "Greenlandic is a polysynthetic language that allows the creation of long words by stringing together roots and suffixes.",
+      "source_url": "https://en.wikipedia.org/wiki/Greenlandic language"
+    }
+  ],
+  "related_english": [
+    "snowflake",
+    "falling snow"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — qanik",
+      "url": "https://en.wiktionary.org/wiki/qanik#Greenlandic",
+      "license": "CC BY-SA 4.0",
+      "revid": 84200374
+    },
+    {
+      "title": "Wikipedia — Greenlandic language",
+      "url": "https://en.wikipedia.org/wiki/Greenlandic language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388334519
+    },
+    {
+      "title": "Wikipedia — Qanik",
+      "url": "https://en.wikipedia.org/wiki/Qanik",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

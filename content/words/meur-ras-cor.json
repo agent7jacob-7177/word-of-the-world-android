@@ -1,0 +1,91 @@
+{
+  "id": "meur-ras-cor",
+  "word": "meur ras",
+  "transliteration": "meur ras",
+  "ipa": null,
+  "part_of_speech": "interjection",
+  "meaning": "thanks, thank you",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Cornish",
+    "native_name": "Kernewek",
+    "iso639_3": "cor",
+    "family_path": [
+      "Indo-European",
+      "Celtic",
+      "Southwestern Brittonic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "GB",
+      "name": "Cornwall",
+      "lat": 53.9,
+      "lon": -2.9
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "meur ras",
+      "language": "Cornish",
+      "era": "unknown",
+      "note": "A shortened expression for meur ras dhe jy (“many thanks to you”)."
+    }
+  ],
+  "culture": "Cornish (Kernewek) is a Celtic language native to Cornwall, descending from Common Brittonic alongside Welsh and Breton. It was the main language of Cornwall during the medieval period before being gradually replaced by English. Although it became extinct as a living community language by the end of the 18th century, a revival began in the early 20th century. Today, it is recognized under the European Charter for Regional or Minority Languages and is considered an important part of Cornish identity. The language is taught in schools, appears on street nameplates, and is used in modern media such as music and children's books.",
+  "facts": [
+    {
+      "text": "The phrase 'meur ras' is a shortened expression for 'meur ras dhe jy', which translates to 'many thanks to you'.",
+      "source_url": "https://en.wiktionary.org/wiki/meur ras#Cornish"
+    },
+    {
+      "text": "Cornish is a Celtic language of the Brittonic subgroup that is native to the Cornish people and their homeland, Cornwall.",
+      "source_url": "https://en.wikipedia.org/wiki/Cornish language"
+    },
+    {
+      "text": "Cornish remained a common community language in parts of Cornwall until the mid-18th century, and there is some evidence for traditional speakers persisting into the 19th century.",
+      "source_url": "https://en.wikipedia.org/wiki/Cornish language"
+    },
+    {
+      "text": "The language has a growing number of second-language speakers, and a small but increasing number of families now raise children to speak revived Cornish as a first language.",
+      "source_url": "https://en.wikipedia.org/wiki/Cornish language"
+    }
+  ],
+  "related_english": [
+    "thanks",
+    "thank you"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — meur ras",
+      "url": "https://en.wiktionary.org/wiki/meur ras#Cornish",
+      "license": "CC BY-SA 4.0",
+      "revid": 87604181
+    },
+    {
+      "title": "Wikipedia — Cornish language",
+      "url": "https://en.wikipedia.org/wiki/Cornish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384599992
+    },
+    {
+      "title": "Wikipedia — Meur ras",
+      "url": "https://en.wikipedia.org/wiki/Meur ras",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "lavash-hye",
+  "word": "լավաշ",
+  "transliteration": "lavash",
+  "ipa": "/lɑˈvɑʃ/ [lɑvɑ́ʃ]",
+  "part_of_speech": "noun",
+  "meaning": "A soft, thin flatbread made with flour, water, yeast, and salt, baked in a tandoor, and sometimes sprinkled with sesame seeds or poppy seeds before baking",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Armenian",
+    "native_name": "հայերեն",
+    "iso639_3": "hye",
+    "family_path": [
+      "Indo-European"
+    ],
+    "script": "Armenian alphabet",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "AM",
+      "name": "Armenia",
+      "lat": 40.0,
+      "lon": 45.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Proto-Semitic *lawaṯ-",
+      "language": "Proto-Semitic",
+      "era": "unknown",
+      "note": "Of Semitic origin, from a verb meaning 'to wind, to wallow', which means 'to knead' in Aramaic languages. Compare Assyrian Neo-Aramaic lāwāšā ('a flap of thin bread')."
+    },
+    {
+      "stage": 2,
+      "form": "լավաշ",
+      "language": "Armenian",
+      "era": "unknown",
+      "note": "A dialectal word, unattested in Old or Middle Armenian. Related to synonymous Middle Armenian լաւշ (lawš) / լօշ (lōš), whence լոշ (loš)."
+    }
+  ],
+  "culture": "Lavash is a staple food in Armenia and is considered an expression of culture in the country. In 2014, UNESCO inscribed lavash on the Intangible Cultural Heritage List as an expression of culture in Armenia. This recognition was controversial in other countries in the region, leading to a separate listing in 2016 regarding the culture of lavash and other flatbreads in Iran, Azerbaijan, Kazakhstan, Kyrgyzstan, and Turkey. In Armenian culture, the preparation of lavash by women is a community event. The bread is large and thin, soft when fresh but often dried to last for months. It is cooked quickly in a tandoor or on a saj griddle and can be rehydrated to restore softness. Soft lavash is used for wraps with kebabs, meat, or cheese, while dried lavash is sometimes broken up and eaten in dishes like the Armenian stew khash.",
+  "facts": [
+    {
+      "text": "Lavash is a thin flatbread made of leavened or unleavened wheat dough, baked in a tandoor or on a saj griddle, and is common to the cuisines of South Caucasus and West Asia.",
+      "source_url": "https://en.wikipedia.org/wiki/Lavash"
+    },
+    {
+      "text": "The UNESCO Intangible Cultural Heritage List inscribed lavash 'as an expression of culture in Armenia' in 2014, a move that was controversial in other countries in the region.",
+      "source_url": "https://en.wikipedia.org/wiki/Lavash"
+    },
+    {
+      "text": "The word lavash is related to synonymous Middle Armenian words and is found in neighbouring languages such as Persian, Georgian, Turkish, and Azerbaijani, all referring to types of flat bread.",
+      "source_url": "https://en.wiktionary.org/wiki/լավաշ#Armenian"
+    }
+  ],
+  "related_english": [
+    "flatbread",
+    "tandoor bread",
+    "Armenian bread"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — լավաշ",
+      "url": "https://en.wiktionary.org/wiki/լավաշ#Armenian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92309110
+    },
+    {
+      "title": "Wikipedia — Armenian language",
+      "url": "https://en.wikipedia.org/wiki/Armenian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388462077
+    },
+    {
+      "title": "Wikipedia — Lavash",
+      "url": "https://en.wikipedia.org/wiki/Lavash",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388701602
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

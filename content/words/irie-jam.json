@@ -1,0 +1,98 @@
+{
+  "id": "irie-jam",
+  "word": "irie",
+  "transliteration": "irie",
+  "ipa": "/ˈaɪɹi/",
+  "part_of_speech": "adjective",
+  "meaning": "All right, cool, good, great, merry, nice.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Jamaican Creole",
+    "native_name": "Jamaican Patois",
+    "iso639_3": "jam",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 3.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JM",
+      "name": "Jamaica",
+      "lat": 18.1096,
+      "lon": -77.2975
+    }
+  ],
+  "continent": "North America",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "eerie",
+      "language": "English",
+      "era": "19th century",
+      "note": "One theory suggests it is an alteration of the 19th-century word 'eerie' meaning 'hearty'."
+    },
+    {
+      "stage": 2,
+      "form": "I + free / merry",
+      "language": "Iyaric",
+      "era": "unknown",
+      "note": "Another theory proposes a blend of 'I' and 'free' or 'merry' within the Iyaric framework."
+    },
+    {
+      "stage": 3,
+      "form": "all right",
+      "language": "English",
+      "era": "unknown",
+      "note": "A third possibility is that it derives from the English phrase 'all right'."
+    }
+  ],
+  "culture": "Jamaican Creole, locally known as Patois, is a Caribbean English-based creole language with substantial admixture from predominantly West African languages, as well as influences from Arawak, Spanish, French, and other languages. It is spoken primarily in Jamaica and among the Jamaican diaspora in regions such as the United Kingdom, the United States, and Canada. The language developed in the 17th century when enslaved people from West and Central Africa learned and nativized the vernacular languages of their enslavers. While standard British English is typically used for writing in Jamaica, Jamaican Patois has gained ground as a literary language and is heavily used in musical genres like mento, reggae, and dancehall. Words and slang from Jamaican Patois can be heard in other Caribbean countries and have influenced varieties of English in places like London and New York City.",
+  "facts": [
+    {
+      "text": "Jamaican Creole is a Caribbean English-based creole language with substantial admixture from predominantly West African languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Jamaican Patois"
+    },
+    {
+      "text": "The word 'irie' is attested from the 20th century and its origin is considered uncertain and disputed, with theories including alteration from the 19th-century word 'eerie' or a blend of 'I' and 'free' in Iyaric.",
+      "source_url": "https://en.wiktionary.org/wiki/irie#Jamaican Creole"
+    },
+    {
+      "text": "Jamaican Patois exists mainly as a spoken language and is heavily used for musical purposes, especially in mento, reggae, and dancehall.",
+      "source_url": "https://en.wikipedia.org/wiki/Jamaican Patois"
+    }
+  ],
+  "related_english": [
+    "all right",
+    "cool",
+    "good",
+    "great",
+    "merry",
+    "nice"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — irie",
+      "url": "https://en.wiktionary.org/wiki/irie#Jamaican Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 93526832
+    },
+    {
+      "title": "Wikipedia — Jamaican Patois",
+      "url": "https://en.wikipedia.org/wiki/Jamaican Patois",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387146458
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

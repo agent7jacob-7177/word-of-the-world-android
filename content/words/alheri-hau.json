@@ -1,0 +1,96 @@
+{
+  "id": "alheri-hau",
+  "word": "alheri",
+  "transliteration": "alheri",
+  "ipa": "/ʔàl.héː.rìː/",
+  "part_of_speech": "noun",
+  "meaning": "kindness; a good deed",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hausa",
+    "native_name": "Harshen Hausa",
+    "iso639_3": "hau",
+    "family_path": [
+      "Afroasiatic",
+      "Chadic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 58 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NG",
+      "name": "Nigeria",
+      "lat": 9.5,
+      "lon": 8.0
+    },
+    {
+      "country_iso2": "NE",
+      "name": "Niger",
+      "lat": 17.3,
+      "lon": 9.3
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "اَلْخَيْر (al-ḵayr)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "From Arabic اَلْخَيْر (al-ḵayr)."
+    },
+    {
+      "form": "alheri",
+      "language": "Hausa",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Hausa is a Chadic language of the Afroasiatic family, spoken by over 94.5 million people in West Africa. It is primarily used by the Hausa people in Niger, where it is the sole official language having replaced French in 2025, and Nigeria. It serves as a lingua franca in northern Nigeria, southern Niger, northern Cameroon, Ghana, Benin, Togo, southern Chad, and parts of Sudan. The language is tonal, using pitch to distinguish words and mark grammar. In Nigeria, the Hausa film industry is known as Kannywood.",
+  "facts": [
+    {
+      "text": "Hausa is a Chadic language of the Afroasiatic family spoken by over 94.5 million people in West Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Hausa language"
+    },
+    {
+      "text": "In Niger, Hausa is the sole official language, having replaced French in 2025.",
+      "source_url": "https://en.wikipedia.org/wiki/Hausa language"
+    },
+    {
+      "text": "The word alheri is borrowed from Arabic اَلْخَيْر (al-ḵayr).",
+      "source_url": "https://en.wiktionary.org/wiki/alheri#Hausa"
+    }
+  ],
+  "related_english": [
+    "kindness",
+    "good deed",
+    "wealth"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — alheri",
+      "url": "https://en.wiktionary.org/wiki/alheri#Hausa",
+      "license": "CC BY-SA 4.0",
+      "revid": 79467294
+    },
+    {
+      "title": "Wikipedia — Hausa language",
+      "url": "https://en.wikipedia.org/wiki/Hausa language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388181325
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

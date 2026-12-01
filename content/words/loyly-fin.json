@@ -1,0 +1,84 @@
+{
+  "id": "loyly-fin",
+  "word": "löyly",
+  "transliteration": "loyly",
+  "ipa": "/ˈløy̯ly/",
+  "part_of_speech": "noun",
+  "meaning": "the steam that rises from the sauna stove, or the heat of the sauna",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Finnish",
+    "native_name": "suomi",
+    "iso639_3": "fin",
+    "family_path": [
+      "Uralic",
+      "Finnic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "FI",
+      "name": "Finland",
+      "lat": 61.92,
+      "lon": 25.75
+    }
+  ],
+  "continent": "Europe",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*leülü",
+      "language": "Proto-Finnic",
+      "era": "unknown",
+      "note": "From Proto-Finnic *leülü (compare Estonian leil), from Proto-Finno-Ugric *lewle (“spirit, soul”)."
+    },
+    {
+      "stage": 2,
+      "form": "*lewle",
+      "language": "Proto-Finno-Ugric",
+      "era": "unknown",
+      "note": "Cognates include Northern Sami lievla, Komi-Permyak лов (lov), Udmurt лул (lul), Northern Khanty ԓыԓ (łył), and Hungarian lélek (“soul, ghost”)."
+    }
+  ],
+  "culture": "Löyly is a Finnish word belonging to the Finnic branch of the Uralic language family. Finnish is spoken by the majority of the population in Finland and is one of the two official languages of the country, alongside Swedish. The term denotes the steam rising from the sauna stove or the heat itself. Historically, it served as an obsolete synonym for henki, meaning spirit.",
+  "facts": [
+    {
+      "text": "Löyly is defined as the steam that rises from the sauna stove (kiuas) or the heat of the sauna.",
+      "source_url": "https://en.wiktionary.org/wiki/löyly#Finnish"
+    },
+    {
+      "text": "Löyly is an obsolete synonym of henki, which means spirit.",
+      "source_url": "https://en.wiktionary.org/wiki/löyly#Finnish"
+    }
+  ],
+  "related_english": [
+    "sauna steam",
+    "sauna heat",
+    "sauna bath"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — löyly",
+      "url": "https://en.wiktionary.org/wiki/löyly#Finnish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93592130
+    },
+    {
+      "title": "Wikipedia — Finnish language",
+      "url": "https://en.wikipedia.org/wiki/Finnish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386792229
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

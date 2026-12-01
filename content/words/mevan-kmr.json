@@ -1,0 +1,84 @@
+{
+  "id": "mevan-kmr",
+  "word": "mêvan",
+  "transliteration": "mêvan",
+  "ipa": "/meːˈvɑːn/",
+  "part_of_speech": "noun",
+  "meaning": "A guest; a visitor.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Northern Kurdish",
+    "native_name": "Kurmancî",
+    "iso639_3": "kmr",
+    "family_path": [
+      "Indo-European",
+      "Iranian",
+      "Kurdish"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 17 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TR",
+      "name": "Turkey",
+      "lat": 39.0,
+      "lon": 35.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "mêvan",
+      "language": "Northern Kurdish",
+      "era": "unknown",
+      "note": "Compare Persian مهمان (mehmân, “guest”)."
+    }
+  ],
+  "culture": "Northern Kurdish, also known as Kurmanji, is the northernmost of the Kurdish languages and the most widely spoken form. It is spoken predominantly in southeast Turkey, northwest and northeast Iran, northern Iraq, northern Syria, and the Caucasus and Khorasan regions. Kurmanji serves as the main liturgical language of Yazidism. The sacred hymns of the Yazidis, known as qewls, are composed almost entirely in this language. These hymns are passed down chiefly by oral recitation among the Yazidi clergy, who sing them from memory at religious rites and festivals. The vocabulary often contains rarely used old Kurdish words and religious terminology.",
+  "facts": [
+    {
+      "text": "Mêvan is a Northern Kurdish word defined as 'guest'.",
+      "source_url": "https://en.wiktionary.org/wiki/mêvan#Northern Kurdish"
+    },
+    {
+      "text": "The etymology compares the word to Persian مهمان (mehmân, “guest”).",
+      "source_url": "https://en.wiktionary.org/wiki/mêvan#Northern Kurdish"
+    },
+    {
+      "text": "Northern Kurdish is the most widely spoken form of Kurdish, spoken in Turkey, Iran, Iraq, Syria, and other regions.",
+      "source_url": "https://en.wikipedia.org/wiki/Kurmanji"
+    },
+    {
+      "text": "Kurmanji is the main liturgical language of Yazidism, with sacred hymns called qewls composed almost entirely in it.",
+      "source_url": "https://en.wikipedia.org/wiki/Kurmanji"
+    }
+  ],
+  "related_english": [
+    "guest"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mêvan",
+      "url": "https://en.wiktionary.org/wiki/mêvan#Northern Kurdish",
+      "license": "CC BY-SA 4.0",
+      "revid": 78151911
+    },
+    {
+      "title": "Wikipedia — Kurmanji",
+      "url": "https://en.wikipedia.org/wiki/Kurmanji",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383619031
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

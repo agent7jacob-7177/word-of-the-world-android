@@ -1,0 +1,96 @@
+{
+  "id": "dombyra-kaz",
+  "word": "домбыра",
+  "transliteration": "dombyra",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A long-necked, plucked lute used in the traditional music of the Kazakhs and other Central Asian peoples; the principal national instrument of Kazakhstan",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kazakh",
+    "native_name": "Қазақша",
+    "iso639_3": "kaz",
+    "family_path": [
+      "Turkic",
+      "Kipchak"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 16 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KZ",
+      "name": "Kazakhstan",
+      "lat": 48.0,
+      "lon": 68.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "donb-e barre",
+      "language": "Persian",
+      "era": "unknown",
+      "note": "Borrowed from Persian دنب بره (donb-e barre), literally “lamb's tail”."
+    },
+    {
+      "form": "домбыра",
+      "language": "Kazakh",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The dombyra is a long-necked, plucked lute and serves as the principal national instrument of Kazakhstan. Along with the bowed fiddle qyl-qobyz, it is one of the two most widely recognized symbols of Kazakh musical culture. The instrument is used in the traditional music of several Central Asian peoples, including the Kazakhs, Hazaras, Uzbeks, Tajiks, Nogais, Bashkirs, and Tatars. Kazakh, the language associated with the term, is a Turkic language of the Kipchak branch spoken in Central Asia by the Kazakhs. It is the official language of Kazakhstan and has official status in the Altai Republic of Russia.",
+  "facts": [
+    {
+      "text": "The dombyra is a long-necked, plucked lute used in the traditional music of the Kazakhs, Hazaras, Uzbeks, Tajiks, Nogais, Bashkirs, and Tatars.",
+      "source_url": "https://en.wikipedia.org/wiki/Dombra"
+    },
+    {
+      "text": "The dombyra is the principal national instrument of Kazakhstan and, together with the qyl-qobyz, is one of the two most widely recognised symbols of Kazakh musical culture.",
+      "source_url": "https://en.wikipedia.org/wiki/Dombra"
+    },
+    {
+      "text": "The word домбыра is borrowed from Persian دنب بره (donb-e barre), literally meaning 'lamb's tail'.",
+      "source_url": "https://en.wiktionary.org/wiki/домбыра#Kazakh"
+    }
+  ],
+  "related_english": [
+    "dombra",
+    "lute",
+    "lamb's tail"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — домбыра",
+      "url": "https://en.wiktionary.org/wiki/домбыра#Kazakh",
+      "license": "CC BY-SA 4.0",
+      "revid": 95370048
+    },
+    {
+      "title": "Wikipedia — Kazakh language",
+      "url": "https://en.wikipedia.org/wiki/Kazakh language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388104430
+    },
+    {
+      "title": "Wikipedia — Dombra",
+      "url": "https://en.wikipedia.org/wiki/Dombra",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388390964
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "hozho-nav",
+  "word": "hózhǫ́",
+  "transliteration": "hózhǫ́",
+  "ipa": "/hóʒṍ/",
+  "part_of_speech": "adjective",
+  "meaning": "beauty, harmony, peace and balance; a state of wholeness and contentment",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Navajo",
+    "native_name": "Diné bizaad",
+    "iso639_3": "nav",
+    "family_path": [
+      "Na-Dené",
+      "Southern Athabaskan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "almost 170,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ho- + -◌́- + -∅- + -zhǫ́",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "From ho- (space, area, things) + -◌́- (ni-modal 3rd person subject prefix) + -∅- (classifier) + -zhǫ́ (neuter imperfective stem of the root -ZHǪǪD, to be nice, peaceful, beautiful)."
+    }
+  ],
+  "culture": "Hózhǫ́ is a Navajo word belonging to the Navajo language, a Southern Athabaskan language of the Na-Dené family spoken primarily in the Southwestern United States, especially within the Navajo Nation. Navajo is one of the most widely spoken Native American languages and the most widely spoken north of the Mexico–United States border, with almost 170,000 speakers at home as of 2011. The language uses a Latin-based orthography developed in the late 1930s and features a complex phonemic inventory distinguishing vowels for nasality, length, and tone. The word hózhǫ́ functions as an impersonal verb meaning 'it is beautiful, peaceful, harmonious, nice' and as a nominalization representing states such as beauty, harmony, peace, balance, happiness, contentment, wholeness, and goodness.",
+  "facts": [
+    {
+      "text": "Hózhǫ́ is defined as an impersonal verb meaning 'it is beautiful, peaceful, harmonious, nice' and a nominalization for beauty, harmony, peace, balance, happiness, contentment, wholeness, and goodness.",
+      "source_url": "https://en.wiktionary.org/wiki/hózhǫ́#Navajo"
+    },
+    {
+      "text": "The etymology combines ho- (space), a ni-modal prefix, a classifier, and the root -ZHǪǪD (to be nice, peaceful, beautiful).",
+      "source_url": "https://en.wiktionary.org/wiki/hózhǫ́#Navajo"
+    }
+  ],
+  "related_english": [
+    "beauty",
+    "harmony",
+    "peace",
+    "balance"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — hózhǫ́",
+      "url": "https://en.wiktionary.org/wiki/hózhǫ́#Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 90710262
+    },
+    {
+      "title": "Wikipedia — Navajo language",
+      "url": "https://en.wikipedia.org/wiki/Navajo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386907143
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

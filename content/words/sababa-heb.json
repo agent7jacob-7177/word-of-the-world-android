@@ -1,0 +1,92 @@
+{
+  "id": "sababa-heb",
+  "word": "סבבה",
+  "transliteration": "sababa",
+  "ipa": null,
+  "part_of_speech": "interjection",
+  "meaning": "cool! great! all right",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hebrew",
+    "native_name": "עברית",
+    "iso639_3": "heb",
+    "family_path": [
+      "Afroasiatic",
+      "Northwest Semitic",
+      "Canaanite"
+    ],
+    "script": "Hebrew",
+    "speakers_approx": "about 20 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IL",
+      "name": "Israel",
+      "lat": 31.5,
+      "lon": 35.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "صَبَابَة",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "From Arabic صَبَابَة (ṣabāba)."
+    },
+    {
+      "form": "סבבה",
+      "language": "Hebrew",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The term סבבה is classified as colloquial Hebrew. Hebrew is a Northwest Semitic language within the Afroasiatic family and the only Canaanite language still spoken today. It is also one of only two Northwest Semitic languages with contemporary speakers, alongside Aramaic. Originally a regional dialect of the Israelites, it served as the liturgical language of Judaism since the Second Temple period. After ceasing to be a regular spoken language between 200 and 400 CE, it was revived as a spoken language in the 19th century, marking the only successful large-scale example of linguistic revival. Modern Hebrew became the main language of the Yishuv in Palestine and later the official language of the State of Israel.",
+  "facts": [
+    {
+      "text": "Sababa is a colloquial Hebrew word derived from the Arabic word ṣabāba.",
+      "source_url": "https://en.wiktionary.org/wiki/סבבה#Hebrew"
+    },
+    {
+      "text": "Hebrew is a Northwest Semitic language within the Afroasiatic language family and is the only Canaanite language still spoken today.",
+      "source_url": "https://en.wikipedia.org/wiki/Hebrew language"
+    },
+    {
+      "text": "The Hebrew language was revived as a spoken language in the 19th century and is the only successful large-scale example of linguistic revival.",
+      "source_url": "https://en.wikipedia.org/wiki/Hebrew language"
+    }
+  ],
+  "related_english": [
+    "cool",
+    "great",
+    "fine",
+    "alright"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — סבבה",
+      "url": "https://en.wiktionary.org/wiki/סבבה#Hebrew",
+      "license": "CC BY-SA 4.0",
+      "revid": 84386614
+    },
+    {
+      "title": "Wikipedia — Hebrew language",
+      "url": "https://en.wikipedia.org/wiki/Hebrew language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387893428
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

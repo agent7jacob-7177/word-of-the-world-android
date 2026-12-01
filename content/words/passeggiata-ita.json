@@ -1,0 +1,88 @@
+{
+  "id": "passeggiata-ita",
+  "word": "passeggiata",
+  "transliteration": "passeggiata",
+  "ipa": "/pas.sedˈd͡ʒa.ta/",
+  "part_of_speech": "noun",
+  "meaning": "a walk, stroll or promenade",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Italian",
+    "native_name": "italiano",
+    "iso639_3": "ita",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "68–85 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IT",
+      "name": "Italy",
+      "lat": 42.8,
+      "lon": 12.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "passeggiata",
+      "language": "Italian",
+      "era": "unknown",
+      "note": "Deverbal formed with the feminine past participle of passeggiare (“to walk, stroll”)."
+    }
+  ],
+  "culture": "In Italian, the word also extends to mean a public walk or promenade, referring to the physical place where these strolls occur. Colloquially, it can be used figuratively to describe something easy, like a 'piece of cake' or a 'cinch'. Italian is a Romance language spoken by approximately 64 million native speakers, primarily in Italy, San Marino, Switzerland, and Vatican City. It is known for its vowel endings and gemination of consonants, and it serves as a major working language in Europe and the Catholic Church.",
+  "facts": [
+    {
+      "text": "The Italian word passeggiata is a deverbal formed with the feminine past participle of passeggiare, meaning to walk or stroll.",
+      "source_url": "https://en.wiktionary.org/wiki/passeggiata#Italian"
+    },
+    {
+      "text": "Italian is a standardised form of literary Florentine Tuscan and is the least differentiated Romance language from Latin by most measures.",
+      "source_url": "https://en.wikipedia.org/wiki/Italian language"
+    },
+    {
+      "text": "Current estimates indicate that between 68 and 85 million people speak Italian, including approximately 64 million native speakers as of 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/Italian language"
+    }
+  ],
+  "related_english": [
+    "stroll",
+    "promenade",
+    "walk"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — passeggiata",
+      "url": "https://en.wiktionary.org/wiki/passeggiata#Italian",
+      "license": "CC BY-SA 4.0",
+      "revid": 90608352
+    },
+    {
+      "title": "Wikipedia — Italian language",
+      "url": "https://en.wikipedia.org/wiki/Italian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387543320
+    },
+    {
+      "title": "Wikipedia — Passeggiata",
+      "url": "https://en.wikipedia.org/wiki/Passeggiata",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

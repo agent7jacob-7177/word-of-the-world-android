@@ -1,0 +1,83 @@
+{
+  "id": "mooz-oji",
+  "word": "mooz",
+  "transliteration": "mooz",
+  "ipa": "/mõːz/",
+  "part_of_speech": "noun",
+  "meaning": "a moose, a large North American deer with distinctive antlers and a long snout",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Ojibwe",
+    "native_name": "Ojibwemowin",
+    "iso639_3": "oji",
+    "family_path": [
+      "Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 61.5,
+      "lon": -98.1
+    }
+  ],
+  "continent": "North America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*mo·swa",
+      "language": "Proto-Algonquian",
+      "era": "unknown",
+      "note": "From Proto-Algonquian *mo·swa, meaning 'moose; it strips'. Cognates include Ottawa moos, Potawatomi mozo/mos, Plains Cree môswa, Unami mus, and English moose."
+    },
+    {
+      "form": "mooz",
+      "language": "Ojibwe",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word mooz is part of Ojibwemowin, an indigenous language of North America belonging to the Algonquian family. Spoken across Canada from Quebec to Alberta and in the US from Michigan to Montana, it is the second most common First Nations language in Canada. The language remains relatively healthy, with immersion schools in Wisconsin and Minnesota teaching children exclusively in Ojibwe. The term mooz derives from a Proto-Algonquian root meaning 'it strips', referencing the moose's behavior of stripping bark, highlighting the animal's presence in the natural environment of the regions where Ojibwe is spoken.",
+  "facts": [
+    {
+      "text": "The word mooz is derived from Proto-Algonquian *mo·swa, meaning 'moose; it strips', and is cognate with English moose.",
+      "source_url": "https://en.wiktionary.org/wiki/mooz#Ojibwe"
+    },
+    {
+      "text": "The IPA pronunciation of mooz is /mõːz/, with an alternative spelling moonz.",
+      "source_url": "https://en.wiktionary.org/wiki/mooz#Ojibwe"
+    }
+  ],
+  "related_english": [
+    "moose"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mooz",
+      "url": "https://en.wiktionary.org/wiki/mooz#Ojibwe",
+      "license": "CC BY-SA 4.0",
+      "revid": 90119019
+    },
+    {
+      "title": "Wikipedia — Ojibwe language",
+      "url": "https://en.wikipedia.org/wiki/Ojibwe language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126422
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

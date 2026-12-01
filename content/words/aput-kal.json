@@ -1,0 +1,84 @@
+{
+  "id": "aput-kal",
+  "word": "aput",
+  "transliteration": "aput",
+  "ipa": "/aput/",
+  "part_of_speech": "noun",
+  "meaning": "snow (on the ground)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Greenlandic",
+    "native_name": "Kalaallisut",
+    "iso639_3": "kal",
+    "family_path": [
+      "Eskimoan",
+      "Eskaleut"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 57,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "GL",
+      "name": "Greenland",
+      "lat": 71.7,
+      "lon": -42.6
+    }
+  ],
+  "continent": "North America",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*ạp-unt",
+      "language": "Proto-Inuit",
+      "era": "unknown",
+      "note": "Derived from Proto-Eskimo *apə."
+    },
+    {
+      "form": "aput",
+      "language": "Greenlandic",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word aput refers specifically to snow that has already settled on the ground, distinguishing it from falling snow. This distinction is significant in Greenlandic, a language spoken primarily by the Greenlandic people native to Greenland. Greenlandic is the sole official language of the autonomous territory and belongs to the Eskimoan branch of the Eskaleut language family. It is a polysynthetic language, allowing for the creation of long words by stringing together roots and suffixes. The language uses the Latin script, which has been in use since Danish colonization began in the 1700s, following an extensive orthographic reform in 1973 that improved literacy rates.",
+  "facts": [
+    {
+      "text": "Aput means snow on the ground in Greenlandic.",
+      "source_url": "https://en.wiktionary.org/wiki/aput#Greenlandic"
+    },
+    {
+      "text": "The word aput is cognate with Inuktitut apot and Inupiaq apun, tracing back to Proto-Eskimo *apə.",
+      "source_url": "https://en.wiktionary.org/wiki/aput#Greenlandic"
+    }
+  ],
+  "related_english": [
+    "snow on the ground"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — aput",
+      "url": "https://en.wiktionary.org/wiki/aput#Greenlandic",
+      "license": "CC BY-SA 4.0",
+      "revid": 90518812
+    },
+    {
+      "title": "Wikipedia — Greenlandic language",
+      "url": "https://en.wikipedia.org/wiki/Greenlandic language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388334519
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

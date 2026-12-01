@@ -1,0 +1,85 @@
+{
+  "id": "wantok-tpi",
+  "word": "wantok",
+  "transliteration": "wantok",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a close friend, to whom one gives complete loyalty; any person with a shared set of Melanesian cultural values, usually based on speaking a closely related language",
+  "literal_meaning": "one talk",
+  "example": null,
+  "language": {
+    "name": "Tok Pisin",
+    "native_name": "Tok Pisin",
+    "iso639_3": "tpi",
+    "family_path": [
+      "English creole"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "PG",
+      "name": "Papua New Guinea",
+      "lat": -6.5,
+      "lon": 145.3
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "one talk",
+      "language": "English",
+      "era": "unknown",
+      "note": "Derived from the English phrase 'one talk', analyzed as wan + tok."
+    },
+    {
+      "form": "wantok",
+      "language": "Tok Pisin",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word wantok originates from the English phrase 'one talk' and reflects the social structure of Papua New Guinea. It describes a close friend to whom one gives complete loyalty, or any person sharing a set of Melanesian cultural values, often based on speaking a closely related language. Tok Pisin, the language from which this word comes, is an English creole spoken throughout Papua New Guinea. It is one of the official languages of the country and the most widely used language there. Between five and six million people use Tok Pisin to some degree, and it serves as a dominant lingua franca among town-dwellers, slowly crowding out other languages of Papua New Guinea.",
+  "facts": [
+    {
+      "text": "Wantok refers to a close friend to whom one gives complete loyalty, or any person with a shared set of Melanesian cultural values, usually based on speaking a closely related language.",
+      "source_url": "https://en.wiktionary.org/wiki/wantok#Tok Pisin"
+    },
+    {
+      "text": "The word wantok is derived from the English phrase 'one talk' and is analyzed as wan + tok.",
+      "source_url": "https://en.wiktionary.org/wiki/wantok#Tok Pisin"
+    }
+  ],
+  "related_english": [
+    "one talk",
+    "close friend",
+    "loyalty"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — wantok",
+      "url": "https://en.wiktionary.org/wiki/wantok#Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 91561706
+    },
+    {
+      "title": "Wikipedia — Tok Pisin",
+      "url": "https://en.wikipedia.org/wiki/Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126358
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

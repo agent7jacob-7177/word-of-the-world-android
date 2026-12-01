@@ -1,0 +1,88 @@
+{
+  "id": "aman-tzm",
+  "word": "ⴰⵎⴰⵏ",
+  "transliteration": "aman",
+  "ipa": "/aman/",
+  "part_of_speech": "noun",
+  "meaning": "water, the clear liquid essential for life",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Central Atlas Tamazight",
+    "native_name": "ⵜⴰⵎⴰⵣⵉⵖⵜ",
+    "iso639_3": "tzm",
+    "family_path": [
+      "Afroasiatic",
+      "Berber"
+    ],
+    "script": "Tifinagh",
+    "speakers_approx": "about 2.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MA",
+      "name": "Morocco",
+      "lat": 31.7917,
+      "lon": -7.0926
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*ama-n",
+      "language": "Proto-Berber",
+      "era": "unknown",
+      "note": "Inherited from Proto-Berber *ama-n."
+    },
+    {
+      "form": "ⴰⵎⴰⵏ",
+      "language": "Central Atlas Tamazight",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Central Atlas Tamazight is a Berber language spoken by approximately 2.7 million people, representing about 7.4% of Morocco's population. It is one of the most-spoken Berber languages in the country, second only to Tachelhit. While neighboring languages may also use the term Tamazight, speakers of Central Atlas Tamazight use it exclusively to refer to their language. Historically, the language lacked a significant writing tradition until the 20th century. Today, it is officially written in the Tifinagh script for educational purposes in Moroccan schools, although the Latin and Arabic alphabets are also used in linguistic literature. The language belongs to the Afroasiatic family and features a phonemic three-vowel system, emphatic consonants, and a complex verb conjugation system influenced by extensive borrowing from Arabic.",
+  "facts": [
+    {
+      "text": "Central Atlas Tamazight is spoken by around 2.7 million people, which constitutes 7.4% of the population of Morocco.",
+      "source_url": "https://en.wikipedia.org/wiki/Central Atlas Tamazight"
+    },
+    {
+      "text": "The language is now officially written in the Tifinagh script for instruction in Moroccan schools.",
+      "source_url": "https://en.wikipedia.org/wiki/Central Atlas Tamazight"
+    },
+    {
+      "text": "The word ⴰⵎⴰⵏ (aman) means water and is inherited from Proto-Berber *ama-n.",
+      "source_url": "https://en.wiktionary.org/wiki/ⴰⵎⴰⵏ#Central Atlas Tamazight"
+    }
+  ],
+  "related_english": [
+    "water"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ⴰⵎⴰⵏ",
+      "url": "https://en.wiktionary.org/wiki/ⴰⵎⴰⵏ#Central Atlas Tamazight",
+      "license": "CC BY-SA 4.0",
+      "revid": 93426259
+    },
+    {
+      "title": "Wikipedia — Central Atlas Tamazight",
+      "url": "https://en.wikipedia.org/wiki/Central Atlas Tamazight",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385930452
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

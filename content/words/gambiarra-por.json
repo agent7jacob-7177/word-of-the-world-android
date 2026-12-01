@@ -1,0 +1,85 @@
+{
+  "id": "gambiarra-por",
+  "word": "gambiarra",
+  "transliteration": "gambiarra",
+  "ipa": "/ɡɐ̃.biˈa.ʁɐ/",
+  "part_of_speech": "noun",
+  "meaning": "an improvised workaround or lifehack",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -14.235,
+      "lon": -51.9253
+    },
+    {
+      "country_iso2": "PT",
+      "name": "Portugal",
+      "lat": 39.3999,
+      "lon": -8.2245
+    }
+  ],
+  "continent": "South America",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "gâmbia + -arra",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Derived from gâmbia meaning 'leg' combined with the suffix -arra."
+    }
+  ],
+  "culture": "Portuguese is a Western Romance language spoken by approximately 267 million native speakers, primarily in the Southern Hemisphere. It is the official language of eight countries, including Portugal and Brazil, and is co-official in Macau and Equatorial Guinea. People who speak Portuguese are known as Lusophone. The language exhibits significant dialectal variation, with two primary standardized varieties: European Portuguese and Brazilian Portuguese. While there is broad mutual intelligibility among the lusophone population, differences exist in speech patterns, vocabulary, and grammar across these regions.",
+  "facts": [
+    {
+      "text": "Gambiarra is defined as a MacGyverism, workaround, or lifehack in Portuguese.",
+      "source_url": "https://en.wiktionary.org/wiki/gambiarra#Portuguese"
+    },
+    {
+      "text": "The word is derived from gâmbia, meaning 'leg', combined with the suffix -arra.",
+      "source_url": "https://en.wiktionary.org/wiki/gambiarra#Portuguese"
+    }
+  ],
+  "related_english": [
+    "workaround",
+    "MacGyverism",
+    "lifehack",
+    "makeshift fix"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — gambiarra",
+      "url": "https://en.wiktionary.org/wiki/gambiarra#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92356688
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387911982
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

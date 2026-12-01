@@ -1,0 +1,88 @@
+{
+  "id": "chidi-naatai-nav",
+  "word": "chidí naatʼaʼí",
+  "transliteration": "chidi naat'a'i",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "an airplane, literally \"a car that flies\"",
+  "literal_meaning": "car that flies",
+  "example": null,
+  "language": {
+    "name": "Navajo",
+    "native_name": "Diné bizaad",
+    "iso639_3": "nav",
+    "family_path": [
+      "Na-Dené",
+      "Athabaskan",
+      "Southern Athabaskan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "almost 170,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 36.0,
+      "lon": -109.5
+    }
+  ],
+  "continent": "North America",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "chidí",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "Meaning 'automobile'."
+    },
+    {
+      "stage": 2,
+      "form": "naatʼaʼí",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "Meaning 'something that flies', derived from naatʼaʼ ('it flies') plus the nominalizer -í."
+    }
+  ],
+  "culture": "The word chidí naatʼaʼí demonstrates the descriptive and compositional nature of Navajo vocabulary, combining existing terms to name new concepts. Navajo is a Southern Athabaskan language spoken primarily in the Southwestern United States, particularly within the Navajo Nation. It is one of the most widely spoken Native American languages in the region. The language's orthography was developed in the late 1930s using the Latin script. Historically, Navajo speakers served as code talkers during World War II, using their language to transmit secret military messages that were credited with saving many lives and contributing to decisive victories. This historical role highlights the language's complexity and utility, while the term for airplane reflects how the language adapts to modern technology through literal description rather than direct borrowing.",
+  "facts": [
+    {
+      "text": "The Navajo word for airplane, chidí naatʼaʼí, literally translates to 'car that flies'.",
+      "source_url": "https://en.wiktionary.org/wiki/chidí naatʼaʼí#Navajo"
+    },
+    {
+      "text": "Navajo is spoken primarily in the Southwestern United States, especially in the Navajo Nation, and was one of the most widely spoken Native American languages as of 2011.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    },
+    {
+      "text": "During World War II, Navajo speakers developed a code using their language for secret messages, which is widely credited with saving many lives.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    }
+  ],
+  "related_english": [
+    "airplane",
+    "flying car"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — chidí naatʼaʼí",
+      "url": "https://en.wiktionary.org/wiki/chidí naatʼaʼí#Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 88004859
+    },
+    {
+      "title": "Wikipedia — Navajo language",
+      "url": "https://en.wikipedia.org/wiki/Navajo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386907143
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "yak-bod",
+  "word": "གཡག",
+  "transliteration": "yak",
+  "ipa": "/*ɡjak/",
+  "part_of_speech": "noun",
+  "meaning": "yak (domestic)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tibetan",
+    "native_name": "བོད་སྐད",
+    "iso639_3": "bod",
+    "family_path": [
+      "Sino-Tibetan"
+    ],
+    "script": "Tibetan",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Proto-Sino-Tibetan *g-jak ~ g-jaŋ",
+      "language": "Proto-Sino-Tibetan",
+      "era": "unknown",
+      "note": "STEDT derives this from Proto-Sino-Tibetan *g-jak ~ g-jaŋ meaning 'sheep, yak', though Jacques, d'Alpoim Guedes, and Zhang (2021) argue its only genuine cognate is Tamangic *Bhjaː ('male yak')."
+    }
+  ],
+  "culture": "The word གཡག (yak) in Tibetan refers to the domestic yak, a long-haired cattle species descended from the wild yak. This animal is found throughout the Himalayan region, the Tibetan Plateau, Tajikistan, the Pamir Mountains, and extends north to Mongolia and Siberia. The term is linguistically significant as it is the origin of the English word 'yak'. In Tibetan, the word specifically denotes the domesticated animal, distinguishing it from its wild ancestor.",
+  "facts": [
+    {
+      "text": "The Tibetan word གཡག means 'yak (domestic)' and is the origin of the English word 'yak'.",
+      "source_url": "https://en.wiktionary.org/wiki/གཡག#Tibetan"
+    },
+    {
+      "text": "The yak (Bos grunniens) is a species of long-haired domesticated Asian cattle found throughout the Himalayan region, the Tibetan Plateau, Tajikistan, the Pamir Mountains, Mongolia, and Siberia.",
+      "source_url": "https://en.wikipedia.org/wiki/Yak"
+    },
+    {
+      "text": "The yak is descended from the wild yak (Bos mutus).",
+      "source_url": "https://en.wikipedia.org/wiki/Yak"
+    }
+  ],
+  "related_english": [
+    "yak"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — གཡག",
+      "url": "https://en.wiktionary.org/wiki/གཡག#Tibetan",
+      "license": "CC BY-SA 4.0",
+      "revid": 92196974
+    },
+    {
+      "title": "Wikipedia — Tibetan language",
+      "url": "https://en.wikipedia.org/wiki/Tibetan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1343466863
+    },
+    {
+      "title": "Wikipedia — Yak",
+      "url": "https://en.wikipedia.org/wiki/Yak",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388543240
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

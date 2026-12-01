@@ -1,0 +1,91 @@
+{
+  "id": "shunya-san",
+  "word": "शून्य",
+  "transliteration": "shunya",
+  "ipa": "/ɕuːn.jɐ́/",
+  "part_of_speech": "adjective",
+  "meaning": "empty or void; also zero",
+  "literal_meaning": "blank; deserted",
+  "example": null,
+  "language": {
+    "name": "Sanskrit",
+    "native_name": "संस्कृतम्",
+    "iso639_3": "san",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 20.59,
+      "lon": 78.96
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*ḱówH-",
+      "language": "Proto-Indo-European",
+      "era": "unknown",
+      "note": "Meaning 'hollow', related to Latin cavus and Ancient Greek κύαρ."
+    }
+  ],
+  "culture": "Sanskrit is a classical language of the Indo-Aryan branch, historically significant as the sacred language of Hinduism and a key medium for Buddhist and Jain texts. It served as a link language in ancient and medieval South Asia and influenced languages across Southeast and East Asia. The language was codified by Pāṇini in the mid-1st millennium BCE. While no longer spoken as a first language in India, it remains in the Eighth Schedule of the Constitution and is widely used in Hindu and Buddhist rituals. The word shunya carries deep philosophical weight, representing concepts of void and nonexistence in Buddhist thought, as well as the mathematical concept of zero.",
+  "facts": [
+    {
+      "text": "In Sanskrit, shunya means 'empty', 'void', or 'deserted', and is used in mathematics to denote zero.",
+      "source_url": "https://en.wiktionary.org/wiki/शून्य#Sanskrit"
+    },
+    {
+      "text": "The term is etymologically formed from the Proto-Indo-European root *ḱówH- meaning 'hollow'.",
+      "source_url": "https://en.wiktionary.org/wiki/शून्य#Sanskrit"
+    },
+    {
+      "text": "Sanskrit is a classical language belonging to the Indo-Aryan branch, arising in South Asia after predecessor languages diffused from the northwest.",
+      "source_url": "https://en.wikipedia.org/wiki/Sanskrit"
+    },
+    {
+      "text": "Sanskrit is the sacred language of Hinduism and the language of classical Hindu philosophy, as well as texts of Buddhism and Jainism.",
+      "source_url": "https://en.wikipedia.org/wiki/Sanskrit"
+    }
+  ],
+  "related_english": [
+    "zero",
+    "void",
+    "empty"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — शून्य",
+      "url": "https://en.wiktionary.org/wiki/शून्य#Sanskrit",
+      "license": "CC BY-SA 4.0",
+      "revid": 93636559
+    },
+    {
+      "title": "Wikipedia — Sanskrit",
+      "url": "https://en.wikipedia.org/wiki/Sanskrit",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388063436
+    },
+    {
+      "title": "Wikipedia — Shun'ya",
+      "url": "https://en.wikipedia.org/wiki/Shun'ya",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384773853
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

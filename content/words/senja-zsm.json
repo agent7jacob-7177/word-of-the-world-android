@@ -1,0 +1,91 @@
+{
+  "id": "senja-zsm",
+  "word": "senja",
+  "transliteration": "senja",
+  "ipa": "/sənˈd͡ʒa/ [səɲˈd͡ʒa]",
+  "part_of_speech": "noun",
+  "meaning": "dusk, twilight — the time of day just after sunset but before nightfall",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malay",
+    "native_name": "Bahasa Melayu",
+    "iso639_3": "zsm",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 80 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MY",
+      "name": "Malaysia",
+      "lat": 4.2,
+      "lon": 101.97
+    }
+  ],
+  "continent": "Asia",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Sanskrit संध्या (saṃdhyā)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Borrowed from Sanskrit saṃdhyā, meaning “evening, twilight”."
+    },
+    {
+      "form": "senja",
+      "language": "Malay",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The Malay language is a pluricentric macrolanguage native to several islands of Maritime Southeast Asia and the Malay Peninsula. It serves as an official language in Brunei, Malaysia, and Singapore, where the standardised forms are known as Standard Malay. Within the Malay language family, Indonesian is the official language in Indonesia and a working language in Timor-Leste. Malay is the ethnic language of Malays in Sumatra, Borneo, surrounding islands, the Malay Peninsula, southeast Philippines, southern Thailand, and the Southern Province of Sri Lanka. Altogether, it is spoken as a first language by about 80 million people and as a first or second language by close to 300 million. The word senja, meaning dusk or twilight, reflects the linguistic heritage of the region, having been borrowed from Sanskrit.",
+  "facts": [
+    {
+      "text": "Senja is a Malay word meaning dusk or twilight, defined as the time of day just after sunset but before nightfall.",
+      "source_url": "https://en.wiktionary.org/wiki/senja#Malay"
+    },
+    {
+      "text": "The word senja was borrowed from Sanskrit संध्या (saṃdhyā), which means “evening, twilight”.",
+      "source_url": "https://en.wiktionary.org/wiki/senja#Malay"
+    }
+  ],
+  "related_english": [
+    "dusk",
+    "twilight",
+    "evening"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — senja",
+      "url": "https://en.wiktionary.org/wiki/senja#Malay",
+      "license": "CC BY-SA 4.0",
+      "revid": 89360829
+    },
+    {
+      "title": "Wikipedia — Malay language",
+      "url": "https://en.wikipedia.org/wiki/Malay language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386964636
+    },
+    {
+      "title": "Wikipedia — Senja",
+      "url": "https://en.wikipedia.org/wiki/Senja",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382639477
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

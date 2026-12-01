@@ -1,0 +1,106 @@
+{
+  "id": "umu-smo",
+  "word": "umu",
+  "transliteration": "umu",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "stone oven",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Samoan",
+    "native_name": "Gagana faʻa Sāmoa",
+    "iso639_3": "smo",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "510,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "WS",
+      "name": "Samoa",
+      "lat": -13.76,
+      "lon": -172.1
+    },
+    {
+      "country_iso2": "US",
+      "name": "American Samoa",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "Oceania",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*qumun",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Malayo-Polynesian *qumun"
+    },
+    {
+      "stage": 2,
+      "form": "*qumun",
+      "language": "Proto-Oceanic",
+      "era": "unknown",
+      "note": "From Proto-Oceanic *qumun"
+    },
+    {
+      "stage": 3,
+      "form": "*qumu",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Polynesian *qumu (“earth oven”)"
+    },
+    {
+      "form": "umu",
+      "language": "Samoan",
+      "era": "unknown",
+      "note": "",
+      "stage": 4
+    }
+  ],
+  "culture": "Samoan (Gagana faʻa Sāmoa or Gagana Sāmoa) is a Polynesian language spoken by Samoans of the Samoan Islands, which are split between the sovereign country of Samoa and the United States territory of American Samoa. It is an official language, alongside English, in both jurisdictions. The language is widely spoken across the Pacific region, heavily in New Zealand, Australia, and the United States. Among Polynesian languages, Samoan is the most widely spoken by native speakers. It is spoken by approximately 260,000 people in the archipelago, with a total worldwide estimate of 510,000 speakers in 2015. The language is notable for phonological differences between formal and informal speech, as well as a ceremonial form used in Samoan oratory.",
+  "facts": [
+    {
+      "text": "Umu is defined as a stone oven in the Samoan language.",
+      "source_url": "https://en.wiktionary.org/wiki/umu#Samoan"
+    },
+    {
+      "text": "The term umu is etymologically derived from Proto-Polynesian *qumu, which in turn comes from Proto-Oceanic *qumun and Proto-Malayo-Polynesian *qumun.",
+      "source_url": "https://en.wiktionary.org/wiki/umu#Samoan"
+    }
+  ],
+  "related_english": [
+    "earth oven",
+    "stone oven"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — umu",
+      "url": "https://en.wiktionary.org/wiki/umu#Samoan",
+      "license": "CC BY-SA 4.0",
+      "revid": 93974488
+    },
+    {
+      "title": "Wikipedia — Samoan language",
+      "url": "https://en.wikipedia.org/wiki/Samoan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386871224
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

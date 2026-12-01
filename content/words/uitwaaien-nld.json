@@ -1,0 +1,85 @@
+{
+  "id": "uitwaaien-nld",
+  "word": "uitwaaien",
+  "transliteration": "uitwaaien",
+  "ipa": "/ˈœy̯t.ʋaːi̯.ə(n)/",
+  "part_of_speech": "verb",
+  "meaning": "to go out in windy weather, particularly into nature or a park, as a means of refreshing oneself and clearing one's mind",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Dutch",
+    "native_name": "Nederlands",
+    "iso639_3": "nld",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 25 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NL",
+      "name": "Netherlands",
+      "lat": 52.1326,
+      "lon": 5.2913
+    }
+  ],
+  "continent": "Europe",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "uit",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "From uit (“out”) + waaien (“to blow”, of wind)."
+    },
+    {
+      "stage": 2,
+      "form": "waaien",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "Meaning 'to blow', of wind."
+    }
+  ],
+  "culture": "Uitwaaien is a Dutch term defined as going out in windy weather, often into nature or a park, to refresh oneself and clear one's mind. Dutch is a West Germanic language spoken by approximately 25 million people as a first language and 5 million as a second language. It is the native language of most of the population in the Netherlands and Flanders, where it is the third most spoken Germanic language. Dutch is also an official language in Suriname, several Caribbean islands, and historically in South Africa and parts of Indonesia. It is considered a close relative of German and English, sharing features like limited case systems and Germanic vocabulary, while lacking the High German consonant shift.",
+  "facts": [
+    {
+      "text": "Uitwaaien is an idiomatic Dutch verb meaning to go out in windy weather, particularly into nature or a park, as a means of refreshing oneself and clearing one's mind.",
+      "source_url": "https://en.wiktionary.org/wiki/uitwaaien#Dutch"
+    },
+    {
+      "text": "The word uitwaaien is derived from the prefix uit, meaning 'out', and the verb waaien, meaning 'to blow', specifically referring to the wind.",
+      "source_url": "https://en.wiktionary.org/wiki/uitwaaien#Dutch"
+    }
+  ],
+  "related_english": [
+    "to blow out",
+    "wind therapy",
+    "clearing one's head"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — uitwaaien",
+      "url": "https://en.wiktionary.org/wiki/uitwaaien#Dutch",
+      "license": "CC BY-SA 4.0",
+      "revid": 83675289
+    },
+    {
+      "title": "Wikipedia — Dutch language",
+      "url": "https://en.wikipedia.org/wiki/Dutch language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385405076
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

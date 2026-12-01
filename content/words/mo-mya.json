@@ -1,0 +1,87 @@
+{
+  "id": "mo-mya",
+  "word": "မိုး",
+  "transliteration": "mo",
+  "ipa": "/mó/",
+  "part_of_speech": "noun",
+  "meaning": "the sky; also rain",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Burmese",
+    "native_name": "မြန်မာဘာသာ",
+    "iso639_3": "mya",
+    "family_path": [
+      "Sino-Tibetan",
+      "Tibeto-Burman",
+      "Lolo-Burmese"
+    ],
+    "script": "Myanmar",
+    "speakers_approx": "42.9 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MM",
+      "name": "Myanmar",
+      "lat": 19.7,
+      "lon": 96.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*r-məw",
+      "language": "Proto-Sino-Tibetan",
+      "era": "unknown",
+      "note": "Meaning 'sky, clouds, fog'. Doublet of မြူ (mru, 'fog')."
+    },
+    {
+      "form": "မိုး",
+      "language": "Burmese",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The Burmese word မိုး (mo) is notable for covering both the sky and rain, reflecting a conceptual link between the atmosphere and precipitation. Burmese is a tonal, pitch-register language spoken in Myanmar, where it serves as the official language and lingua franca. It is the native language of the Bamar people and is spoken by approximately 80% of the country's population. The language belongs to the Lolo-Burmese grouping of the Sino-Tibetan family and uses a Brahmic-derived script. Its semantic range extends from natural phenomena like rain to structural elements like roofs, illustrating how environmental concepts can shape vocabulary.",
+  "facts": [
+    {
+      "text": "The word မိုး (mo) means both 'sky' and 'rain' in Burmese, highlighting a semantic connection between the atmosphere and precipitation.",
+      "source_url": "https://en.wiktionary.org/wiki/မိုး#Burmese"
+    },
+    {
+      "text": "The term derives from the Proto-Sino-Tibetan *r-məw, meaning 'sky, clouds, fog', and is a doublet of မြူ (mru, 'fog').",
+      "source_url": "https://en.wiktionary.org/wiki/မိုး#Burmese"
+    }
+  ],
+  "related_english": [
+    "sky",
+    "rain",
+    "roof"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — မိုး",
+      "url": "https://en.wiktionary.org/wiki/မိုး#Burmese",
+      "license": "CC BY-SA 4.0",
+      "revid": 89527014
+    },
+    {
+      "title": "Wikipedia — Burmese language",
+      "url": "https://en.wikipedia.org/wiki/Burmese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388204808
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

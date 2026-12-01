@@ -1,0 +1,80 @@
+{
+  "id": "genatsvale-kat",
+  "word": "გენაცვალე",
+  "transliteration": "genatsvale",
+  "ipa": "[ɡ̊e̞nät͡sʰʷäle̞]",
+  "part_of_speech": "interjection",
+  "meaning": "darling, dear (expression of endearment)",
+  "literal_meaning": "I'm in your stead",
+  "example": null,
+  "language": {
+    "name": "Georgian",
+    "native_name": "ქართული ენა",
+    "iso639_3": "kat",
+    "family_path": [
+      "Kartvelian"
+    ],
+    "script": "Georgian",
+    "speakers_approx": "3.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GE",
+      "name": "Georgia",
+      "lat": 42.3,
+      "lon": 43.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "გენაცვალე",
+      "language": "Georgian",
+      "era": "unknown",
+      "note": "Literally, 'I'm in your stead'."
+    }
+  ],
+  "culture": "The Georgian language is the most widely spoken Kartvelian language and serves as the official language of Georgia, where it is the native or primary language for 88% of the population. It is distinct from other major language families and is most closely related to regional languages like Mingrelian and Svan. Georgian utilizes its own unique scripts, with the Mkhedruli script being dominant in modern usage. The language features a rich consonant system, complex verb structures, and a vigesimal numeric system based on 20. The term 'genatsvale' reflects the language's capacity for expressive idiomatic phrases used in daily social interactions.",
+  "facts": [
+    {
+      "text": "Georgian is the most widely spoken Kartvelian language and the official language of Georgia, spoken natively or primarily by 88% of the population.",
+      "source_url": "https://en.wikipedia.org/wiki/Georgian language"
+    },
+    {
+      "text": "The word გენაცვალე (genatsvale) is an idiomatic expression of endearment meaning 'darling' or 'dear', literally translating to 'I'm in your stead'.",
+      "source_url": "https://en.wiktionary.org/wiki/გენაცვალე#Georgian"
+    },
+    {
+      "text": "Georgian is written with its own unique scripts, and the Mkhedruli script is dominant in modern usage, corresponding closely to Georgian phonemes.",
+      "source_url": "https://en.wikipedia.org/wiki/Georgian language"
+    }
+  ],
+  "related_english": [
+    "darling",
+    "dear",
+    "sweetheart"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — გენაცვალე",
+      "url": "https://en.wiktionary.org/wiki/გენაცვალე#Georgian",
+      "license": "CC BY-SA 4.0",
+      "revid": 93010139
+    },
+    {
+      "title": "Wikipedia — Georgian language",
+      "url": "https://en.wikipedia.org/wiki/Georgian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387497960
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

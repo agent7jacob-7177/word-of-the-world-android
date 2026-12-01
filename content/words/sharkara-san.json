@@ -1,0 +1,90 @@
+{
+  "id": "sharkara-san",
+  "word": "शर्करा",
+  "transliteration": "sharkara",
+  "ipa": "/ɕɐ́ɾ.kɐ.ɾɑː/",
+  "part_of_speech": "noun",
+  "meaning": "gravel or grit; also ground or candied sugar",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sanskrit",
+    "native_name": "संस्कृतम्",
+    "iso639_3": "san",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 20.59,
+      "lon": 78.96
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*śárkaraH",
+      "language": "Proto-Indo-Aryan",
+      "era": "unknown",
+      "note": "From Proto-Indo-Aryan *śárkaraH, from Proto-Indo-Iranian *ćárkaraH, from Proto-Indo-European *ḱorkeh₂ (“gravel, boulder”)."
+    },
+    {
+      "form": "शर्करा",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Sanskrit is a classical language of the Indo-Aryan branch, arising in South Asia after predecessor languages diffused from the northwest in the late Bronze Age. It serves as the sacred language of Hinduism and the language of classical Hindu philosophy, as well as historical texts of Buddhism and Jainism. Historically a link language in ancient and medieval South Asia, it became a language of religion and high culture upon transmission to Southeast and East Asia, significantly influencing their formal vocabularies. The language was codified by Pāṇini in the Aṣṭādhyāyī and remains a ceremonial and ritual language in Hindu and Buddhist practices today.",
+  "facts": [
+    {
+      "text": "The Sanskrit word sharkara means gravel, grit, pebbles, or ground/candied sugar.",
+      "source_url": "https://en.wiktionary.org/wiki/शर्करा#Sanskrit"
+    },
+    {
+      "text": "Sanskrit is a classical language belonging to the Indo-Aryan branch of the Indo-European languages, arising in South Asia after predecessor languages diffused there from the northwest in the late Bronze Age.",
+      "source_url": "https://en.wikipedia.org/wiki/Sanskrit"
+    },
+    {
+      "text": "Sanskrit is the sacred language of Hinduism and was a link language in ancient and medieval South Asia, becoming a language of religion and high culture upon transmission to Southeast and East Asia.",
+      "source_url": "https://en.wikipedia.org/wiki/Sanskrit"
+    }
+  ],
+  "related_english": [
+    "sugar",
+    "gravel",
+    "grit"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — शर्करा",
+      "url": "https://en.wiktionary.org/wiki/शर्करा#Sanskrit",
+      "license": "CC BY-SA 4.0",
+      "revid": 94593342
+    },
+    {
+      "title": "Wikipedia — Sanskrit",
+      "url": "https://en.wikipedia.org/wiki/Sanskrit",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388063436
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

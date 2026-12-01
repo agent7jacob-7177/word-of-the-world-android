@@ -1,0 +1,100 @@
+{
+  "id": "argan-shi",
+  "word": "argan",
+  "transliteration": "argan",
+  "ipa": "/arɡan/",
+  "part_of_speech": "noun",
+  "meaning": "the argan tree; its name comes from a verb meaning \"to grind\"",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tashelhit",
+    "native_name": "Taclḥiyt",
+    "iso639_3": "shi",
+    "family_path": [
+      "Afroasiatic",
+      "Berber"
+    ],
+    "script": "Latin, Arabic, Tifinagh",
+    "speakers_approx": "about 5.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MA",
+      "name": "Morocco",
+      "lat": 31.7917,
+      "lon": -7.0926
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "argan",
+      "language": "Medieval Tashelhit",
+      "era": "unknown",
+      "note": "Inherited from Medieval Tashelhit اَرْكَانْ (“argan”), a verbal noun of رچ (reg, “to grind, to crush”)."
+    },
+    {
+      "form": "argan",
+      "language": "Tashelhit",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word 'argan' belongs to Tashelhit, a Berber language of the Afroasiatic family spoken in southern Morocco by the Shilha people. According to the 2024 Moroccan census, it is spoken by approximately 5.2 million people, representing 14.2% of the population. The language area includes the western High Atlas, Anti-Atlas, and Sous River basin. Tashelhit has a distinct literary tradition dating back centuries, with manuscripts in Arabic script. The argan tree is native to the calcareous semi-desert regions of southern Morocco, specifically the Sous, Chiadma, and Haha areas, as well as parts of Algeria, Mauritania, and Western Sahara.",
+  "facts": [
+    {
+      "text": "Tashelhit is a Berber language of the Afroasiatic language family spoken in southern Morocco by the Shilha people.",
+      "source_url": "https://en.wikipedia.org/wiki/Shilha language"
+    },
+    {
+      "text": "As of the 2024 Moroccan census, Shilha is spoken by approximately 5.2 million people, representing 14.2% of the population.",
+      "source_url": "https://en.wikipedia.org/wiki/Shilha language"
+    },
+    {
+      "text": "Sideroxylon spinosum, known as argan, is a species of flowering plant native to the calcareous semi-desert Sous, Chiadma and Haha regions of Morocco.",
+      "source_url": "https://en.wikipedia.org/wiki/Sideroxylon spinosum"
+    },
+    {
+      "text": "Argan trees grow to 8–10 m high, live up to approximately 200 years, and are thorny with gnarled trunks and wide spreading crowns.",
+      "source_url": "https://en.wikipedia.org/wiki/Sideroxylon spinosum"
+    }
+  ],
+  "related_english": [
+    "argan tree",
+    "argan oil",
+    "Sideroxylon spinosum"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — argan",
+      "url": "https://en.wiktionary.org/wiki/argan#Tashelhit",
+      "license": "CC BY-SA 4.0",
+      "revid": 94546529
+    },
+    {
+      "title": "Wikipedia — Shilha language",
+      "url": "https://en.wikipedia.org/wiki/Shilha language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386831820
+    },
+    {
+      "title": "Wikipedia — Sideroxylon spinosum",
+      "url": "https://en.wikipedia.org/wiki/Sideroxylon spinosum",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381905097
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "huzun-tur",
+  "word": "hüzün",
+  "transliteration": "huzun",
+  "ipa": "/hyˈzyn/",
+  "part_of_speech": "noun",
+  "meaning": "sadness, melancholy, gloominess",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Turkish",
+    "native_name": "Türkçe",
+    "iso639_3": "tur",
+    "family_path": [
+      "Turkic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 90 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TR",
+      "name": "Turkey",
+      "lat": 39.1,
+      "lon": 35.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "hüzün",
+      "language": "Turkish",
+      "era": "unknown",
+      "note": "Inherited from Ottoman Turkish حزن (ḥazen, ḥüzn, “sadness, sorrow, melancholy, a sad thought or feeling”), from Arabic حُزْن (ḥuzn), verbal noun of حَزَنَ (ḥazana, “to make sad, to sadden”)."
+    }
+  ],
+  "culture": "Hüzün is a word in the Turkish language, which is the most widely spoken Turkic language and the national language of Turkey. Turkish is characterized by extensive agglutination, vowel harmony, and a subject–object–verb word order. The vocabulary includes significant contributions from Ottoman-era Arabic, French, and Persian loanwords, though many were replaced during the Turkish language reform. The word hüzün itself is inherited from Ottoman Turkish, reflecting the historical influence of Arabic on the language's emotional lexicon.",
+  "facts": [
+    {
+      "text": "Hüzün is a Turkish word defined as sadness, melancholy, or gloominess.",
+      "source_url": "https://en.wiktionary.org/wiki/hüzün#Turkish"
+    },
+    {
+      "text": "The word is inherited from Ottoman Turkish, which borrowed it from the Arabic root ḥ-z-n, meaning to make sad.",
+      "source_url": "https://en.wiktionary.org/wiki/hüzün#Turkish"
+    }
+  ],
+  "related_english": [
+    "sadness",
+    "melancholy",
+    "gloominess"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — hüzün",
+      "url": "https://en.wiktionary.org/wiki/hüzün#Turkish",
+      "license": "CC BY-SA 4.0",
+      "revid": 92187543
+    },
+    {
+      "title": "Wikipedia — Turkish language",
+      "url": "https://en.wikipedia.org/wiki/Turkish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388113903
+    },
+    {
+      "title": "Wikipedia — Micleușeni",
+      "url": "https://en.wikipedia.org/wiki/Micleușeni",
+      "license": "CC BY-SA 4.0",
+      "revid": 1374542022
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

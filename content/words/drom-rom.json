@@ -1,0 +1,88 @@
+{
+  "id": "drom-rom",
+  "word": "drom",
+  "transliteration": "drom",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A way or road; a path or route.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Romani",
+    "native_name": "rromani ćhib",
+    "iso639_3": "rom",
+    "family_path": [
+      "Indo-Aryan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "3.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "RO",
+      "name": "Romania",
+      "lat": 45.9,
+      "lon": 24.9
+    }
+  ],
+  "continent": "Europe",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "δρόμος (drómos)",
+      "language": "Medieval Greek",
+      "era": "unknown",
+      "note": "Borrowed from Medieval Greek δρόμος (drómos, “road”)."
+    },
+    {
+      "form": "drom",
+      "language": "Romani",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Romani is an Indo-Aryan macrolanguage spoken by the Romani people, with major dialects including Balkan, Vlax, and Sinte varieties. It is considered the second-largest minority language in Europe, with an estimated 3.5 million speakers. Speakers are typically bilingual and accustomed to borrowing from surrounding national languages, leading to Para-Romani varieties like Caló and Angloromani. This linguistic adaptation makes cross-border communication difficult, and there are no standard guides for Romani language use.",
+  "facts": [
+    {
+      "text": "The word 'drom' is defined as 'way, road' in Romani.",
+      "source_url": "https://en.wiktionary.org/wiki/drom#Romani"
+    },
+    {
+      "text": "Romani is an Indo-Aryan macrolanguage of the Romani people, with largest dialects being Balkan, Vlax, and Sinte Romani.",
+      "source_url": "https://en.wikipedia.org/wiki/Romani language"
+    },
+    {
+      "text": "With 3.5 million speakers in Europe, Romani is the second-largest minority language in Europe, behind Catalan.",
+      "source_url": "https://en.wikipedia.org/wiki/Romani language"
+    }
+  ],
+  "related_english": [
+    "road",
+    "way"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — drom",
+      "url": "https://en.wiktionary.org/wiki/drom#Romani",
+      "license": "CC BY-SA 4.0",
+      "revid": 93893449
+    },
+    {
+      "title": "Wikipedia — Romani language",
+      "url": "https://en.wikipedia.org/wiki/Romani language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388509154
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b; region/family metadata accepted by agent07",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

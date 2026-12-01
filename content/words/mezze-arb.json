@@ -1,0 +1,89 @@
+{
+  "id": "mezze-arb",
+  "word": "مزة",
+  "transliteration": "mazza",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "meze; a single act of sucking or slurping",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Arabic",
+    "native_name": "العربية",
+    "iso639_3": "arb",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Central Semitic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "380 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "LB",
+      "name": "Lebanon",
+      "lat": 33.85,
+      "lon": 35.85
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "مزة",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "Instance noun of مَزّ (mazz, “sucking, slurping”)."
+    },
+    {
+      "stage": 2,
+      "form": "مزة",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Ottoman Turkish مزه (meze), borrowed from Persian مزه (maze)."
+    }
+  ],
+  "culture": "The word مزة belongs to the Arabic language, a Central Semitic language of the Afroasiatic family spoken primarily in the Arab world. Arabic serves as the liturgical language of Islam for around two billion Muslims and is one of six official languages of the United Nations. It is widely taught in schools and used in governments and media across the region. The term denotes both a culinary concept (meze) and a physical action (sucking or slurping).",
+  "facts": [
+    {
+      "text": "The word مزة is an instance noun of مَزّ (mazz), meaning sucking or slurping.",
+      "source_url": "https://en.wiktionary.org/wiki/مزة#Arabic"
+    },
+    {
+      "text": "Arabic is spoken by as many as 380 million speakers in the Arab world.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    },
+    {
+      "text": "Arabic is the liturgical language of Islam, serving around two billion Muslims worldwide.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    }
+  ],
+  "related_english": [
+    "meze"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — مزة",
+      "url": "https://en.wiktionary.org/wiki/مزة#Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 93008873
+    },
+    {
+      "title": "Wikipedia — Arabic",
+      "url": "https://en.wikipedia.org/wiki/Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388049590
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b; region/family metadata accepted by agent07",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

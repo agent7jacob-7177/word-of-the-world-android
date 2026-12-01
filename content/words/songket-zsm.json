@@ -1,0 +1,90 @@
+{
+  "id": "songket-zsm",
+  "word": "songket",
+  "transliteration": "songket",
+  "ipa": "/soŋket/",
+  "part_of_speech": "noun",
+  "meaning": "A type of cloth made of silk or cotton interwoven with metallic threads which form intricate patterns and motifs.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malay",
+    "native_name": "Bahasa Melayu",
+    "iso639_3": "zsm",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 80 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BN",
+      "name": "Brunei",
+      "lat": 4.5,
+      "lon": 114.7
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "songket",
+      "language": "Malay",
+      "era": "unknown",
+      "note": "Possibly from Musi songket. Alternatively, from sungkit."
+    }
+  ],
+  "culture": "Songket is a traditional tenun fabric belonging to the brocade family, hand-woven in silk or cotton with intricate patterns created by inserting gold or silver metallic threads using a supplementary weft technique. This craft is associated with the Srivijaya Empire, with Palembang in South Sumatra believed to be the origin of the tradition since the 8th century CE. The fabric is significant across Maritime Southeast Asia, including Brunei, Indonesia, and Malaysia. In Malaysia, songket was recognized as intangible national heritage in 2012, and in 2021, UNESCO officially recognized the Malaysian songket tradition as a Masterpiece of the Oral and Intangible Heritage of Humanity. In Indonesia, several specific songket traditions have been recognized as Intangible Cultural Heritage by the Ministry of Education and Culture between 2013 and 2019.",
+  "facts": [
+    {
+      "text": "Songket is a tenun fabric that belongs to the brocade family of textiles of Brunei, Indonesia, and Malaysia, hand-woven in silk or cotton and intricately patterned with gold or silver threads.",
+      "source_url": "https://en.wikipedia.org/wiki/Songket"
+    },
+    {
+      "text": "Based on the analysis of statues at the Bumiayu temple, South Sumatra, it can be seen that songket has been worn by the people of South Sumatra since the 8th century CE, when Srivijaya was based in Palembang.",
+      "source_url": "https://en.wikipedia.org/wiki/Songket"
+    },
+    {
+      "text": "In 2021, UNESCO officially recognized Songket as a Masterpiece of the Oral and Intangible Heritage of Humanity from Malaysia.",
+      "source_url": "https://en.wikipedia.org/wiki/Songket"
+    },
+    {
+      "text": "Malay is an Austronesian pluricentric macrolanguage native to several islands of Maritime Southeast Asia and the Malay Peninsula, spoken as a first language by about 80 million people.",
+      "source_url": "https://en.wikipedia.org/wiki/Malay language"
+    }
+  ],
+  "related_english": [
+    "brocade",
+    "handwoven cloth",
+    "metallic threads"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — songket",
+      "url": "https://en.wiktionary.org/wiki/songket#Malay",
+      "license": "CC BY-SA 4.0",
+      "revid": 85057218
+    },
+    {
+      "title": "Wikipedia — Malay language",
+      "url": "https://en.wikipedia.org/wiki/Malay language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386964636
+    },
+    {
+      "title": "Wikipedia — Songket",
+      "url": "https://en.wikipedia.org/wiki/Songket",
+      "license": "CC BY-SA 4.0",
+      "revid": 1380808488
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

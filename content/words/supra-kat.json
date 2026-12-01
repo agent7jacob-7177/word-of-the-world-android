@@ -1,0 +1,98 @@
+{
+  "id": "supra-kat",
+  "word": "სუფრა",
+  "transliteration": "supra",
+  "ipa": "[supʰɾä]",
+  "part_of_speech": "noun",
+  "meaning": "tablecloth; the table on which supra is conducted",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Georgian",
+    "native_name": "ქართული ენა",
+    "iso639_3": "kat",
+    "family_path": [
+      "Kartvelian"
+    ],
+    "script": "Georgian",
+    "speakers_approx": "3.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GE",
+      "name": "Georgia",
+      "lat": 42.3,
+      "lon": 43.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Arabic سُفْرَة (sufra)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 2,
+      "form": "Classical Persian سفره (sufra)",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "Borrowed from Classical Persian سفره (sufra, “tablecloth”), ultimately from Arabic سُفْرَة (sufra, “victuals; table, especially for eating”), including the meaning."
+    },
+    {
+      "form": "სუფრა",
+      "language": "Georgian",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "The term supra denotes both a tablecloth and the table itself within the Georgian language. Georgian is the most widely spoken Kartvelian language and serves as the official language of Georgia, where it is the native or primary language for 88% of the population. The language is distinct from major global language families, being closely related to regional languages like Mingrelian and Svan. It utilizes its own unique writing systems, such as the Mkhedruli script, and features a complex verb structure with up to eight morphemes, a rich consonant system, and a vigesimal numeric system based on twenty.",
+  "facts": [
+    {
+      "text": "Supra is borrowed from Classical Persian سفره (sufra), meaning 'tablecloth'.",
+      "source_url": "https://en.wiktionary.org/wiki/სუფრა#Georgian"
+    },
+    {
+      "text": "The Classical Persian term is ultimately derived from Arabic سُفْرَة (sufra), meaning 'victuals; table, especially for eating'.",
+      "source_url": "https://en.wiktionary.org/wiki/სუფრა#Georgian"
+    }
+  ],
+  "related_english": [
+    "tablecloth",
+    "feast table",
+    "supra"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — სუფრა",
+      "url": "https://en.wiktionary.org/wiki/სუფრა#Georgian",
+      "license": "CC BY-SA 4.0",
+      "revid": 84119308
+    },
+    {
+      "title": "Wikipedia — Georgian language",
+      "url": "https://en.wikipedia.org/wiki/Georgian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387497960
+    },
+    {
+      "title": "Wikipedia: Supra (feast)",
+      "url": "https://en.wikipedia.org/wiki/Supra_(feast)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1374113998
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

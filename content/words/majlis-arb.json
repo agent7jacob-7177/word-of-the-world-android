@@ -1,0 +1,88 @@
+{
+  "id": "majlis-arb",
+  "word": "مجلس",
+  "transliteration": "majlis",
+  "ipa": "/mad͡ʒ.lis/",
+  "part_of_speech": "noun",
+  "meaning": "a place of meeting; by extension a gathering, session or council",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Arabic",
+    "native_name": "العربية",
+    "iso639_3": "arb",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Central Semitic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "380 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "AE",
+      "name": "United Arab Emirates",
+      "lat": 24.45,
+      "lon": 54.37
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "مَجْلِس",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Noun of place from the verb جَلَسَ (jalasa)."
+    }
+  ],
+  "culture": "Majlis is an Arabic term meaning 'sitting room'. It is used to describe various types of special gatherings among common interest groups of administrative, social or religious nature in countries with linguistic or cultural connections to the Muslim world. Majlis can refer to a legislature as well and is used in the name of legislative councils or assemblies in some states.",
+  "facts": [
+    {
+      "text": "Majlis is an Arabic term meaning 'sitting room' used to describe various types of special gatherings among common interest groups of administrative, social or religious nature in countries with linguistic or cultural connections to the Muslim world.",
+      "source_url": "https://en.wikipedia.org/wiki/Majlis"
+    },
+    {
+      "text": "Arabic is a Central Semitic language of the Afroasiatic language family spoken primarily in the Arab world by as many as 380 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    },
+    {
+      "text": "The word majlis functions as a noun of place derived from the verb jalasa.",
+      "source_url": "https://en.wiktionary.org/wiki/مجلس#Arabic"
+    }
+  ],
+  "related_english": [
+    "sitting room",
+    "council",
+    "assembly"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — مجلس",
+      "url": "https://en.wiktionary.org/wiki/مجلس#Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 93544643
+    },
+    {
+      "title": "Wikipedia — Arabic",
+      "url": "https://en.wikipedia.org/wiki/Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388049590
+    },
+    {
+      "title": "Wikipedia — Majlis",
+      "url": "https://en.wikipedia.org/wiki/Majlis",
+      "license": "CC BY-SA 4.0",
+      "revid": 1379541058
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

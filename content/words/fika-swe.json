@@ -1,0 +1,100 @@
+{
+  "id": "fika-swe",
+  "word": "fika",
+  "transliteration": "fika",
+  "ipa": "/²fiːka/",
+  "part_of_speech": "noun",
+  "meaning": "having coffee, tea, saft, or the like, usually with cookies, pastries, or other (sweet) snacks, usually with others, as a social activity",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swedish",
+    "native_name": "svenska",
+    "iso639_3": "swe",
+    "family_path": [
+      "Indo-European",
+      "North Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "at least 10 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SE",
+      "name": "Sweden",
+      "lat": 60.1,
+      "lon": 18.6
+    },
+    {
+      "country_iso2": "FI",
+      "name": "Finland",
+      "lat": 61.9,
+      "lon": 25.7
+    }
+  ],
+  "continent": "Europe",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kaffi",
+      "language": "Swedish dialect",
+      "era": "unknown",
+      "note": "This sense is attested in writing from 1910. One possible explanation is that the word is formed by backslang of the syllables in the dialectal word kaffi (“coffee”), from Dutch koffie or a similar so"
+    },
+    {
+      "stage": 2,
+      "form": "fikia",
+      "language": "Old Swedish",
+      "era": "1527",
+      "note": "Attested in writing from 1527. From Old Swedish fikia (“to hurry, to eagerly strive for”). Related to Danish fige, Norwegian Nynorsk fika, Icelandic fíkjask."
+    },
+    {
+      "stage": 3,
+      "form": "fika",
+      "language": "Swedish",
+      "era": "unknown",
+      "note": "Another possible etymology is that it is derived from the older verb fika (desire, crave), in the sense of craving something sweet."
+    }
+  ],
+  "culture": "Fika is a social activity involving coffee, tea, or saft, often accompanied by cookies, pastries, or other sweet snacks. It is sometimes enjoyed at more or less fixed times of the day, such as mid-morning or mid-afternoon, and is similar to English afternoon tea. Swedish, the language associated with this practice, is a North Germanic language spoken predominantly in Sweden and parts of Finland. It has at least 10 million native speakers and is a descendant of Old Norse. Swedish is largely mutually intelligible with Norwegian and Danish. Standard Swedish is the national language, while regional dialects still exist. Swedish also has co-official status in Finland and is spoken by a diaspora community, notably in Oslo, Norway.",
+  "facts": [
+    {
+      "text": "The sense of having coffee is attested in writing from 1910.",
+      "source_url": "https://en.wiktionary.org/wiki/fika#Swedish"
+    },
+    {
+      "text": "The older verb meaning 'to hurry' or 'to desire' is attested in writing from 1527.",
+      "source_url": "https://en.wiktionary.org/wiki/fika#Swedish"
+    },
+    {
+      "text": "Fika is sometimes enjoyed at more or less fixed times of the day, for example mid-morning or mid-afternoon.",
+      "source_url": "https://en.wiktionary.org/wiki/fika#Swedish"
+    }
+  ],
+  "related_english": [
+    "coffee break",
+    "afternoon tea"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — fika",
+      "url": "https://en.wiktionary.org/wiki/fika#Swedish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95801050
+    },
+    {
+      "title": "Wikipedia — Swedish language",
+      "url": "https://en.wikipedia.org/wiki/Swedish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385837748
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "tsundoku-jpn",
+  "word": "積ん読",
+  "transliteration": "tsundoku",
+  "ipa": "[t͡sɨ̃ndo̞kɯ̟]",
+  "part_of_speech": "noun",
+  "meaning": "buying books and leaving them unread, typically piled up with other unread books",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "積む (tsumu) + 読 (doku)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "Compound of 積む (tsumu, “to pile up”) + 読 (doku, “to read, reading”, on'yomi), punning on 積んどく (tsundoku), contraction of 積んでおく (tsunde oku, “to leave piled up”)."
+    }
+  ],
+  "culture": "Tsundoku is a Japanese term describing the phenomenon of acquiring reading materials but letting them pile up in a home without reading them, or referring to the unread books themselves. The term originated in the Meiji era (1868–1912) as Japanese slang. It combines elements of tsunde-oku (\"to pile things up ready for later and leave\") and dokusho (\"reading books\"). Japanese is the principal language of the Japonic language family spoken by the Japanese people, primarily in Japan. It is an agglutinative, mora-timed language with a lexically significant pitch-accent and a complex system of honorifics. The writing system combines kanji with hiragana and katakana.",
+  "facts": [
+    {
+      "text": "Tsundoku is the phenomenon of acquiring reading materials but letting them pile up in a home without reading them, or refers to unread books on a bookshelf meant for reading later.",
+      "source_url": "https://en.wikipedia.org/wiki/Tsundoku"
+    },
+    {
+      "text": "The term originated in the Meiji era (1868–1912) as Japanese slang, combining elements of tsunde-oku (\"to pile things up ready for later and leave\") and dokusho (\"reading books\").",
+      "source_url": "https://en.wikipedia.org/wiki/Tsundoku"
+    },
+    {
+      "text": "In his 2007 book The Black Swan, Nassim Nicholas Taleb popularized the term antilibrary, which has been compared with tsundoku.",
+      "source_url": "https://en.wikipedia.org/wiki/Tsundoku"
+    }
+  ],
+  "related_english": [
+    "book hoarding",
+    "unread books",
+    "book pile"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 積ん読",
+      "url": "https://en.wiktionary.org/wiki/積ん読#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 94488257
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384948914
+    },
+    {
+      "title": "Wikipedia — Tsundoku",
+      "url": "https://en.wikipedia.org/wiki/Tsundoku",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387860220
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

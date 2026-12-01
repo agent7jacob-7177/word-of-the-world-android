@@ -1,0 +1,91 @@
+{
+  "id": "kilig-tgl",
+  "word": "kilig",
+  "transliteration": "kilig",
+  "ipa": "/kiˈliɡ/",
+  "part_of_speech": "adjective",
+  "meaning": "a shiver or thrill of excitement, especially the butterflies of a romantic moment",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tagalog",
+    "native_name": "Tagalog",
+    "iso639_3": "tgl",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "25 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 14.5,
+      "lon": 121.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kilig",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "Inherited from Proto-Malayo-Polynesian *kilig (“shudder”)."
+    },
+    {
+      "form": "kilig",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "In Philippine culture, the Tagalog word kilíg refers to the feeling of excitement due to various love circumstances. It describes the sensation of having butterflies in the stomach and the feeling of being flushed, which only a certain person can make one feel. The term is widely recognized as capturing the specific romantic excitement associated with these physical and emotional responses.",
+  "facts": [
+    {
+      "text": "The Tagalog word kilíg refers to the feeling of excitement due to various love circumstances, including feeling butterflies in the stomach and being flushed.",
+      "source_url": "https://en.wikipedia.org/wiki/Kilig"
+    },
+    {
+      "text": "The word kilíg is inherited from the Proto-Malayo-Polynesian *kilig, which meant shudder.",
+      "source_url": "https://en.wiktionary.org/wiki/kilig#Tagalog"
+    }
+  ],
+  "related_english": [
+    "thrill",
+    "frisson",
+    "butterflies in the stomach"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kilig",
+      "url": "https://en.wiktionary.org/wiki/kilig#Tagalog",
+      "license": "CC BY-SA 4.0",
+      "revid": 93555477
+    },
+    {
+      "title": "Wikipedia — Tagalog language",
+      "url": "https://en.wikipedia.org/wiki/Tagalog language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387907451
+    },
+    {
+      "title": "Wikipedia — Kilig",
+      "url": "https://en.wikipedia.org/wiki/Kilig",
+      "license": "CC BY-SA 4.0",
+      "revid": 1314528994
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

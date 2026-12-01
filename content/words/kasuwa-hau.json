@@ -1,0 +1,96 @@
+{
+  "id": "kasuwa-hau",
+  "word": "kasuwa",
+  "transliteration": "kasuwa",
+  "ipa": "/kàː.sú.wáː/",
+  "part_of_speech": "noun",
+  "meaning": "a place where goods are bought and sold; a market",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hausa",
+    "native_name": "Harshen Hausa",
+    "iso639_3": "hau",
+    "family_path": [
+      "Afroasiatic",
+      "Chadic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 58 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NG",
+      "name": "Nigeria",
+      "lat": 9.5,
+      "lon": 8.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "سُوق (sūq)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 2,
+      "form": "kàsúgù",
+      "language": "Kanuri",
+      "era": "unknown",
+      "note": "Borrowed from Kanuri kàsúgù, from Arabic سُوق (sūq)."
+    },
+    {
+      "form": "kasuwa",
+      "language": "Hausa",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "Hausa is a Chadic language of the Afroasiatic family spoken by over 94.5 million people in West Africa, primarily by the Hausa people in Niger and Nigeria. In Niger, it is the sole official language, having replaced French in 2025. It serves as a lingua franca in northern Nigeria, southern Niger, northern Cameroon, Ghana, Benin, Togo, southern Chad, and parts of Sudan. The language is tonal, using relative pitch to distinguish words and mark grammatical categories. In Nigeria, the Hausa film industry is known as Kannywood.",
+  "facts": [
+    {
+      "text": "Hausa is a Chadic language of the Afroasiatic language family spoken by over 94.5 million people in West Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Hausa language"
+    },
+    {
+      "text": "In Niger, Hausa is the sole official language, having replaced French in 2025.",
+      "source_url": "https://en.wikipedia.org/wiki/Hausa language"
+    },
+    {
+      "text": "The word kasuwa is borrowed from Kanuri kàsúgù, from Arabic سُوق (sūq).",
+      "source_url": "https://en.wiktionary.org/wiki/kasuwa#Hausa"
+    }
+  ],
+  "related_english": [
+    "market",
+    "souq"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kasuwa",
+      "url": "https://en.wiktionary.org/wiki/kasuwa#Hausa",
+      "license": "CC BY-SA 4.0",
+      "revid": 70401238
+    },
+    {
+      "title": "Wikipedia — Hausa language",
+      "url": "https://en.wikipedia.org/wiki/Hausa language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388181325
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

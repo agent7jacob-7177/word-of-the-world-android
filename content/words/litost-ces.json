@@ -1,0 +1,77 @@
+{
+  "id": "litost-ces",
+  "word": "lítost",
+  "transliteration": "litost",
+  "ipa": "[ˈliːtost]",
+  "part_of_speech": "noun",
+  "meaning": "regret; remorse, repentance (a feeling of regret or remorse for doing wrong)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Czech",
+    "native_name": "čeština",
+    "iso639_3": "ces",
+    "family_path": [
+      "West Slavic",
+      "Czech–Slovak"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 12 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CZ",
+      "name": "Czech Republic",
+      "lat": 49.8,
+      "lon": 15.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "litovat + -ost",
+      "language": "Czech",
+      "era": "unknown",
+      "note": "Formed from the verb litovat and the suffix -ost."
+    }
+  ],
+  "culture": "Lítost is a Czech noun. Czech is a West Slavic language of the Czech–Slovak group, historically known as Bohemian, and serves as the official language of the Czech Republic. It is spoken by over 12 million people, including second-language speakers. The language is closely related to Slovak, with which it shares high mutual intelligibility, and to Polish to a lesser degree. Czech is a fusional language with a rich system of morphology and relatively flexible word order. Its vocabulary has been extensively influenced by Latin and German. The modern written standard was codified in the later 18th to mid-19th century during the Czech National Revival.",
+  "facts": [
+    {
+      "text": "Lítost is defined as regret or remorse, specifically a feeling of regret or remorse for doing wrong.",
+      "source_url": "https://en.wiktionary.org/wiki/lítost#Czech"
+    },
+    {
+      "text": "Lítost is formed from the verb litovat and the suffix -ost.",
+      "source_url": "https://en.wiktionary.org/wiki/lítost#Czech"
+    }
+  ],
+  "related_english": [
+    "regret",
+    "remorse",
+    "repentance"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lítost",
+      "url": "https://en.wiktionary.org/wiki/lítost#Czech",
+      "license": "CC BY-SA 4.0",
+      "revid": 91937916
+    },
+    {
+      "title": "Wikipedia — Czech language",
+      "url": "https://en.wikipedia.org/wiki/Czech language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386244149
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

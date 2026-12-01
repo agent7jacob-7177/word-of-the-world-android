@@ -1,0 +1,87 @@
+{
+  "id": "dundun-yor",
+  "word": "dùndún",
+  "transliteration": "dundun",
+  "ipa": "/dũ̀.dṹ/",
+  "part_of_speech": "noun",
+  "meaning": "A type of talking drum; a pitch-bending drum that mimics the tonal speech of Yorùbá",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Yoruba",
+    "native_name": "Èdè Yorùbá",
+    "iso639_3": "yor",
+    "family_path": [
+      "Atlantic–Congo"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NG",
+      "name": "Nigeria",
+      "lat": 7.5,
+      "lon": 4.5
+    },
+    {
+      "country_iso2": "BJ",
+      "name": "Benin",
+      "lat": 9.3,
+      "lon": 2.3
+    },
+    {
+      "country_iso2": "TG",
+      "name": "Togo",
+      "lat": 8.6,
+      "lon": 1.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "dundun",
+      "language": "Yoruba",
+      "era": "unknown",
+      "note": "Possibly onomatopoeic."
+    }
+  ],
+  "culture": "The dùndún is a Yoruba musical instrument belonging to the talking drum family, which is one of the four main families of drums used by the Yoruba people. These drums are notable for their ability to change pitch, allowing them to mimic the tonal patterns of the Yorùbá language itself. The Yorùbá language is an Atlantic–Congo language spoken by the Yoruba people in West Africa, primarily in South West Nigeria, Benin, and parts of Togo. It is spoken by roughly 50 million people, including second-language speakers. As a pluricentric language, its dialectal area spans these regions, with smaller migrated communities in Côte d'Ivoire, Sierra Leone, and Gambia.",
+  "facts": [
+    {
+      "text": "The dùndún is a type of talking drum that mimics the tonal speech of Yorùbá.",
+      "source_url": "https://en.wiktionary.org/wiki/dundun#Yoruba"
+    },
+    {
+      "text": "The dùndún is part of the talking drum family, which is one of the four families of drums among the Yoruba.",
+      "source_url": "https://en.wiktionary.org/wiki/dundun#Yoruba"
+    }
+  ],
+  "related_english": [
+    "talking drum",
+    "pitch-bending drum"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — dùndún",
+      "url": "https://en.wiktionary.org/wiki/dundun#Yoruba",
+      "license": "CC BY-SA 4.0",
+      "revid": 91206435
+    },
+    {
+      "title": "Wikipedia — Yoruba language",
+      "url": "https://en.wikipedia.org/wiki/Yoruba language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382452979
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

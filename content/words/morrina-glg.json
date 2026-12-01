@@ -1,0 +1,77 @@
+{
+  "id": "morrina-glg",
+  "word": "morriña",
+  "transliteration": "morrina",
+  "ipa": "/moˈriɲa/",
+  "part_of_speech": "noun",
+  "meaning": "longing, nostalgia or homesickness",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Galician",
+    "native_name": "galego",
+    "iso639_3": "glg",
+    "family_path": [
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 2.4 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 42.5,
+      "lon": -8.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Latin etymon",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "Ultimately from the same Latin etymon as its cognates, Portuguese morrinha, Asturian morrina and English murrain."
+    }
+  ],
+  "culture": "Galician, also known as Galego, is a Western Ibero-Romance language with official status in Galicia, an autonomous community in northwestern Spain, alongside Spanish. Modern Galician belongs to the West Iberian language group and evolved locally from Vulgar Latin, developing from Galician-Portuguese. Its lexicon is predominantly Latin, with Germanic, Celtic, and Andalusian Arabic influences. The language is regulated by the Royal Galician Academy.",
+  "facts": [
+    {
+      "text": "The word morriña means longing, nostalgia, homesickness, murrain, or grime in Galician.",
+      "source_url": "https://en.wiktionary.org/wiki/morriña#Galician"
+    },
+    {
+      "text": "Morriña is ultimately from the same Latin etymon as Portuguese morrinha, Asturian morrina, and English murrain.",
+      "source_url": "https://en.wiktionary.org/wiki/morriña#Galician"
+    }
+  ],
+  "related_english": [
+    "homesickness",
+    "nostalgia",
+    "longing"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — morriña",
+      "url": "https://en.wiktionary.org/wiki/morriña#Galician",
+      "license": "CC BY-SA 4.0",
+      "revid": 93389351
+    },
+    {
+      "title": "Wikipedia — Galician language",
+      "url": "https://en.wikipedia.org/wiki/Galician language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385033588
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

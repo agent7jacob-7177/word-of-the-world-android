@@ -1,0 +1,96 @@
+{
+  "id": "alaafia-yor",
+  "word": "àlàáfíà",
+  "transliteration": "alaafia",
+  "ipa": "/à.làá.fí.à/",
+  "part_of_speech": "noun",
+  "meaning": "good health, peace (often used in salutations)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Yoruba",
+    "native_name": "Èdè Yorùbá",
+    "iso639_3": "yor",
+    "family_path": [
+      "Atlantic–Congo"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NG",
+      "name": "Nigeria",
+      "lat": 7.5,
+      "lon": 4.5
+    },
+    {
+      "country_iso2": "BJ",
+      "name": "Benin",
+      "lat": 9.3,
+      "lon": 2.3
+    },
+    {
+      "country_iso2": "TG",
+      "name": "Togo",
+      "lat": 8.5,
+      "lon": 1.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "lāfiyā̀",
+      "language": "Hausa",
+      "era": "unknown",
+      "note": "From Hausa lāfiyā̀."
+    },
+    {
+      "form": "àlàáfíà",
+      "language": "Yoruba",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Yoruba is an Atlantic–Congo language spoken by approximately 50 million people, including second-language speakers, primarily in South West Nigeria, Benin, and parts of Togo. As a pluricentric language, it features dialects across these regions with smaller communities in other West African nations. The language holds significant cultural weight beyond daily conversation; its vocabulary is preserved in African diaspora religions like Candomblé, Umbanda, and Santería. In these traditions, Yoruba-derived lexicon serves as a liturgical language for rituals and chants, maintaining cultural roots even among practitioners who are not fluent in the vernacular.",
+  "facts": [
+    {
+      "text": "In Yoruba, àlàáfíà means good health and peace and is often used in salutations.",
+      "source_url": "https://en.wiktionary.org/wiki/alaafia#Yoruba"
+    },
+    {
+      "text": "The Yoruba word is borrowed from the Hausa word lāfiyā̀.",
+      "source_url": "https://en.wiktionary.org/wiki/alaafia#Yoruba"
+    }
+  ],
+  "related_english": [
+    "good health",
+    "peace"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — àlàáfíà",
+      "url": "https://en.wiktionary.org/wiki/alaafia#Yoruba",
+      "license": "CC BY-SA 4.0",
+      "revid": 82472881
+    },
+    {
+      "title": "Wikipedia — Yoruba language",
+      "url": "https://en.wikipedia.org/wiki/Yoruba language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382452979
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

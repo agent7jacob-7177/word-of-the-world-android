@@ -1,0 +1,97 @@
+{
+  "id": "chutzpah-heb",
+  "word": "חוצפה",
+  "transliteration": "chutzpah",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "audacity; shameless confidence",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hebrew",
+    "native_name": "עברית",
+    "iso639_3": "heb",
+    "family_path": [
+      "Afroasiatic",
+      "Northwest Semitic",
+      "Canaanite"
+    ],
+    "script": "Hebrew",
+    "speakers_approx": "about 20 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IL",
+      "name": "Israel",
+      "lat": 31.0461,
+      "lon": 34.8516
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "חוצפא",
+      "language": "Aramaic",
+      "era": "unknown",
+      "note": "From Aramaic חוצפא (ḥuṣpāʾ, “audacity”)."
+    },
+    {
+      "form": "חוצפה",
+      "language": "Hebrew",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The Hebrew word חוצפה (ḥuṣpā) originally denoted insolence or audacity. It entered English via Yiddish, where it carried a strongly negative connotation of shameless boldness. In American English, the term has broadened in meaning, often used in business parlance to describe courage, mettle, or ardor. This shift reflects how the concept of audacity can be viewed as either a vice or a virtue depending on context. Hebrew itself is a Northwest Semitic language and the only successful large-scale example of linguistic revival, having been revived as a spoken language in the 19th century.",
+  "facts": [
+    {
+      "text": "The Hebrew word חוצפה means audacity, shameless confidence, or cheek.",
+      "source_url": "https://en.wiktionary.org/wiki/חוצפה#Hebrew"
+    },
+    {
+      "text": "The word derives from the Aramaic חוצפא, meaning audacity.",
+      "source_url": "https://en.wiktionary.org/wiki/חוצפה#Hebrew"
+    },
+    {
+      "text": "In American English, chutzpah is sometimes interpreted as meaning the amount of courage, mettle, or ardor that an individual has.",
+      "source_url": "https://en.wikipedia.org/wiki/Chutzpah"
+    }
+  ],
+  "related_english": [
+    "audacity",
+    "nerve",
+    "gall"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — חוצפה",
+      "url": "https://en.wiktionary.org/wiki/חוצפה#Hebrew",
+      "license": "CC BY-SA 4.0",
+      "revid": 83504109
+    },
+    {
+      "title": "Wikipedia — Hebrew language",
+      "url": "https://en.wikipedia.org/wiki/Hebrew language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387893428
+    },
+    {
+      "title": "Wikipedia — Chutzpah",
+      "url": "https://en.wikipedia.org/wiki/Chutzpah",
+      "license": "CC BY-SA 4.0",
+      "revid": 1364136225
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

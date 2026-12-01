@@ -1,0 +1,90 @@
+{
+  "id": "sabai-tha",
+  "word": "สบาย",
+  "transliteration": "sabai",
+  "ipa": "/sa˨˩.baːj˧/",
+  "part_of_speech": "adjective",
+  "meaning": "comfortable, happy and well",
+  "literal_meaning": null,
+  "example": {
+    "text": "สบายดีไหม",
+    "translation": "How are you?"
+  },
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso639_3": "tha",
+    "family_path": [
+      "Kra–Dai",
+      "Tai"
+    ],
+    "script": "Thai",
+    "speakers_approx": "about 27 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TH",
+      "name": "Thailand",
+      "lat": 15.87,
+      "lon": 100.99
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Pali sappāya",
+      "language": "Pali",
+      "era": "unknown",
+      "note": "From Pali sappāya (“beneficial”), possibly via Middle Khmer. Cognate with Khmer sapbaay and Lao sa bāi."
+    }
+  ],
+  "culture": "The word belongs to Thai, the sole official language of Thailand and the most spoken language in the country with over 70 million speakers. It is used by the Central Thai, Mon, Lao Wiang, and Phuan people, and serves as the medium for education, media, and news across diverse ethnic groups. The term is linguistically related to the Khmer word sapbaay and the Lao word sa bāi. While the Thai word sabai shares a spelling with sbai, a traditional shawl-like garment worn by women in Thailand, Cambodia, and Laos, the source text indicates the garment derives from the Indian sari, not from the linguistic root of the comfort term.",
+  "facts": [
+    {
+      "text": "The Thai word sabai comes from Pali sappāya, meaning beneficial, and is cognate with Khmer sapbaay and Lao sa bāi.",
+      "source_url": "https://en.wiktionary.org/wiki/สบาย#Thai"
+    },
+    {
+      "text": "Thai is the sole official language of Thailand, spoken by over 70 million people as of 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "Sbai is a shawl-like garment worn by women in Cambodia, Laos, and Thailand, derived from the Indian sari.",
+      "source_url": "https://en.wikipedia.org/wiki/Sbai"
+    }
+  ],
+  "related_english": [
+    "comfortable",
+    "well",
+    "at ease"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — สบาย",
+      "url": "https://en.wiktionary.org/wiki/สบาย#Thai",
+      "license": "CC BY-SA 4.0",
+      "revid": 91213417
+    },
+    {
+      "title": "Wikipedia — Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386888127
+    },
+    {
+      "title": "Wikipedia — Sbai",
+      "url": "https://en.wikipedia.org/wiki/Sbai",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388038274
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

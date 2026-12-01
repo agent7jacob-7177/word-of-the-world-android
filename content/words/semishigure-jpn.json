@@ -1,0 +1,89 @@
+{
+  "id": "semishigure-jpn",
+  "word": "蝉時雨",
+  "transliteration": "semishigure",
+  "ipa": "[se̞mʲiɕiɡɯ̟ɾe̞]",
+  "part_of_speech": "noun",
+  "meaning": "The sound of many cicadas chirping in unison, which is likened to the sound of drizzling rain.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 36.2,
+      "lon": 138.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "蝉 (semi) + 時雨 (shigure)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "Compound of 蝉 (semi, 'cicada') + 時雨 (shigure, 'rainshower')."
+    }
+  ],
+  "culture": "The term semishigure belongs to the Japanese language, which is the principal language of the Japonic language family spoken by the Japanese people, primarily in Japan. Japanese is an agglutinative, mora-timed language with a complex system of honorifics and a writing system that combines Chinese characters (kanji) with the syllabaries hiragana and katakana. The word itself is a compound of semi and shigure, reflecting the linguistic structure of the language. This term is also recognized in cultural contexts beyond linguistics, such as in cinema, where it served as the title for the 2005 Japanese drama film The Samurai I Loved.",
+  "facts": [
+    {
+      "text": "Semishigure is a compound of the words semi (cicada) and shigure (rainshower).",
+      "source_url": "https://en.wiktionary.org/wiki/蝉時雨#Japanese"
+    },
+    {
+      "text": "The word refers to the sound of many cicadas chirping in unison, likened to the sound of drizzling rain.",
+      "source_url": "https://en.wiktionary.org/wiki/蝉時雨#Japanese"
+    },
+    {
+      "text": "Japanese is the principal language of the Japonic language family spoken by the Japanese people, primarily in Japan.",
+      "source_url": "https://en.wikipedia.org/wiki/Japanese language"
+    },
+    {
+      "text": "The term semishigure was used as the title for the 2005 Japanese drama film The Samurai I Loved.",
+      "source_url": "https://en.wikipedia.org/wiki/The Samurai I Loved"
+    }
+  ],
+  "related_english": [
+    "cicada chorus",
+    "cicada rain"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 蝉時雨",
+      "url": "https://en.wiktionary.org/wiki/蝉時雨#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 93357154
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384948914
+    },
+    {
+      "title": "Wikipedia — The Samurai I Loved",
+      "url": "https://en.wikipedia.org/wiki/The Samurai I Loved",
+      "license": "CC BY-SA 4.0",
+      "revid": 1363770354
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:gemma4-e4b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": []
+  }
+}

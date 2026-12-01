@@ -1,0 +1,94 @@
+{
+  "id": "susa-tpi",
+  "word": "susa",
+  "transliteration": "susa",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A female sibling; sister",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tok Pisin",
+    "native_name": "Tok Pisin",
+    "iso639_3": "tpi",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "PG",
+      "name": "Papua New Guinea",
+      "lat": -6.314993,
+      "lon": 146.949666
+    }
+  ],
+  "continent": "Oceania",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "zuster",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "Borrowed from Dutch zuster."
+    },
+    {
+      "form": "susa",
+      "language": "Tok Pisin",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Tok Pisin is an English-based creole language spoken throughout Papua New Guinea and serves as one of the country's official languages. It functions as the most widely used lingua franca in the nation, facilitating communication among diverse ethnic groups. While it is spoken by between five and six million people, fluency varies, and it is increasingly becoming a first language for children in urban families and those of police and defence force members. The language has gradually overtaken Hiri Motu as the dominant language among town-dwellers, with approximately one million people using it as a primary language. Tok Pisin is slowly crowding out other indigenous languages of Papua New Guinea.",
+  "facts": [
+    {
+      "text": "The Tok Pisin word susa means 'sister' and is borrowed from the Dutch word zuster.",
+      "source_url": "https://en.wiktionary.org/wiki/susa#Tok Pisin"
+    },
+    {
+      "text": "Tok Pisin is an English creole language spoken throughout Papua New Guinea and is one of the official languages of the country.",
+      "source_url": "https://en.wikipedia.org/wiki/Tok Pisin"
+    },
+    {
+      "text": "Between five and six million people use Tok Pisin to some degree, and it is the most widely used language in Papua New Guinea.",
+      "source_url": "https://en.wikipedia.org/wiki/Tok Pisin"
+    }
+  ],
+  "related_english": [
+    "sister"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — susa",
+      "url": "https://en.wiktionary.org/wiki/susa#Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 93972663
+    },
+    {
+      "title": "Wikipedia — Tok Pisin",
+      "url": "https://en.wikipedia.org/wiki/Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126358
+    },
+    {
+      "title": "Wikipedia — Susa",
+      "url": "https://en.wikipedia.org/wiki/Susa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385601206
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}
