@@ -3,14 +3,16 @@ package com.code7.wordoftheworld.domain.quiz
 import com.code7.wordoftheworld.data.pack.Pack
 import com.code7.wordoftheworld.data.pack.Word
 import java.time.LocalDate
+import kotlin.random.Random
 
 /**
- * PLACEHOLDER (replaced by #121): a minimal quiz so the UI tasks can run before the real generator lands.
- * Rounds follow the contract order; content is deliberately simple.
+ * Deterministic quiz generator seeded by word id and date.
+ * Rounds follow the contract order: Meaning → WhereInWorld → FactOrFiction → BuildTheWord|LanguageFamily.
  */
 class SeededQuizGenerator : QuizGenerator {
     private companion object {
-        const val OPTIONS = 4
+        private const val MAX_OPTIONS = 4
+        private const val SEED_MULTIPLIER = 31L
     }
 
     override fun generate(
@@ -20,31 +22,217 @@ class SeededQuizGenerator : QuizGenerator {
         mode: QuizMode,
     ): Quiz {
         val others = pack.words.filter { it.id != word.id }
-        val meanings = (listOf(word.meaning) + others.map { it.meaning }).distinct().take(OPTIONS)
-        val region = word.regions.first()
-        val countries =
-            (listOf(region) + others.flatMap { it.regions })
-                .distinctBy { it.countryIso2 }
-                .take(OPTIONS)
-                .map { CountryOption(it.countryIso2, it.name, it.lat, it.lon) }
-        val fourth =
-            if (word.etymology.size >= 2) {
-                val pieces = word.etymology.sortedBy { it.stage }.map { WordPiece(it.form, it.language, it.era) }
-                QuizRound.BuildTheWord(pieces, pieces.indices.reversed().toList())
-            } else {
-                QuizRound.LanguageFamily(listOf(word.language.familyPath.first()), 0)
-            }
+        val seed = word.id.hashCode() * SEED_MULTIPLIER + date.toEpochDay()
+        val rng = Random(seed)
+
         return Quiz(
             word = word,
             date = date,
             mode = mode,
             rounds =
                 listOf(
-                    QuizRound.Meaning(meanings, 0),
-                    QuizRound.WhereInWorld(countries, 0),
-                    QuizRound.FactOrFiction(Statement.SpokenIn(word.language.name), true),
-                    fourth,
+                    generateMeaningRound(word, others, rng),
+                    generateWhereRound(word, others, rng),
+                    generateFactOrFictionRound(word, others, rng),
+                    generateFourthRound(word, others, rng),
                 ),
         )
+    }
+
+    // ── Meaning Round ──────────────────────────────────────────────────────
+
+    private fun generateMeaningRound(
+        word: Word,
+        others: List<Word>,
+        rng: Random,
+    ): QuizRound.Meaning {
+        val candidates =
+            others
+                .sortedBy { w ->
+                    val continentScore = if (w.continent != word.continent) 0 else 1
+                    val randomScore = rng.nextFloat()
+                    continentScore * 1f + randomScore
+                }
+
+        val options =
+            buildList {
+                add(word.meaning)
+                for (candidate in candidates) {
+                    if (size >= MAX_OPTIONS) break
+                    val meaning = candidate.meaning
+                    if (meaning != word.meaning && !contains(meaning)) {
+                        add(meaning)
+                    }
+                }
+            }
+
+        val shuffled = options.shuffled(rng)
+        val correctIndex = shuffled.indexOf(word.meaning)
+
+        return QuizRound.Meaning(shuffled, correctIndex)
+    }
+
+    // ── WhereInWorld Round ─────────────────────────────────────────────────
+
+    private fun generateWhereRound(
+        word: Word,
+        others: List<Word>,
+        rng: Random,
+    ): QuizRound.WhereInWorld {
+        val correctRegion = word.regions.first()
+
+        val otherContinentRegions =
+            others
+                .filter { it.continent != word.continent }
+                .flatMap { it.regions }
+                .distinctBy { it.countryIso2 }
+
+        val sameContinentRegions =
+            others
+                .filter { it.continent == word.continent }
+                .flatMap { it.regions }
+                .distinctBy { it.countryIso2 }
+
+        val candidates = otherContinentRegions + sameContinentRegions
+
+        val options =
+            buildList {
+                add(
+                    CountryOption(correctRegion.countryIso2, correctRegion.name, correctRegion.lat, correctRegion.lon),
+                )
+                for (candidate in candidates) {
+                    if (size >= MAX_OPTIONS) break
+                    if (!any { it.countryIso2 == candidate.countryIso2 }) {
+                        add(
+                            CountryOption(candidate.countryIso2, candidate.name, candidate.lat, candidate.lon),
+                        )
+                    }
+                }
+            }
+
+        val shuffled = options.shuffled(rng)
+        val correctIndex = shuffled.indexOfFirst { it.countryIso2 == correctRegion.countryIso2 }
+
+        return QuizRound.WhereInWorld(shuffled, correctIndex)
+    }
+
+    // ── FactOrFiction Round ────────────────────────────────────────────────
+
+    private fun generateFactOrFictionRound(
+        word: Word,
+        others: List<Word>,
+        rng: Random,
+    ): QuizRound.FactOrFiction {
+        val wantFalse = !rng.nextBoolean()
+        val falseStatement = if (wantFalse) falseStatement(word, others, rng) else null
+        return if (falseStatement != null) {
+            QuizRound.FactOrFiction(falseStatement, false)
+        } else {
+            QuizRound.FactOrFiction(trueStatement(word, rng), true)
+        }
+    }
+
+    private fun trueStatement(
+        word: Word,
+        rng: Random,
+    ): Statement =
+        if (word.facts.isNotEmpty()) {
+            val fact = word.facts[rng.nextInt(word.facts.size)]
+            Statement.FromFact(fact.text, fact.sourceUrl)
+        } else {
+            Statement.SpokenIn(word.language.name)
+        }
+
+    /** A statement that is false for [word], or null when the pack offers no safe candidate. */
+    private fun falseStatement(
+        word: Word,
+        others: List<Word>,
+        rng: Random,
+    ): Statement? {
+        val ownCountries = word.regions.map { it.countryIso2 }.toSet()
+        val languages =
+            others
+                .map { it.language.name }
+                .distinct()
+                .filter { it != word.language.name }
+                .map { Statement.SpokenIn(it) }
+        val families =
+            others
+                .flatMap { it.language.familyPath }
+                .distinct()
+                .filter { it !in word.language.familyPath }
+                .map { Statement.BelongsToFamily(it) }
+        val countries =
+            others
+                .filter { it.continent != word.continent }
+                .flatMap { it.regions }
+                .filter { it.countryIso2 !in ownCountries }
+                .distinctBy { it.countryIso2 }
+                .map { Statement.UsedIn(it.name) }
+        val kinds = listOf(languages, families, countries).filter { it.isNotEmpty() }
+        if (kinds.isEmpty()) return null
+        val kind = kinds[rng.nextInt(kinds.size)]
+        return kind[rng.nextInt(kind.size)]
+    }
+
+    // ── Fourth Round ───────────────────────────────────────────────────────
+
+    private fun generateFourthRound(
+        word: Word,
+        others: List<Word>,
+        rng: Random,
+    ): QuizRound =
+        if (word.etymology.size >= 2) {
+            generateBuildTheWordRound(word, rng)
+        } else {
+            generateLanguageFamilyRound(word, others, rng)
+        }
+
+    private fun generateBuildTheWordRound(
+        word: Word,
+        rng: Random,
+    ): QuizRound.BuildTheWord {
+        val pieces =
+            word.etymology
+                .sortedBy { it.stage }
+                .map { WordPiece(it.form, it.language, it.era) }
+
+        val indices = pieces.indices.toList()
+        var shuffled = indices.shuffled(rng)
+        while (shuffled == indices) {
+            shuffled = indices.shuffled(rng)
+        }
+
+        return QuizRound.BuildTheWord(pieces, shuffled)
+    }
+
+    private fun generateLanguageFamilyRound(
+        word: Word,
+        others: List<Word>,
+        rng: Random,
+    ): QuizRound.LanguageFamily {
+        val correctFamily = word.language.familyPath.first()
+
+        val otherFamilies =
+            others
+                .mapNotNull { it.language.familyPath.firstOrNull() }
+                .distinct()
+                .filter { it !in word.language.familyPath }
+
+        val options =
+            buildList {
+                add(correctFamily)
+                for (family in otherFamilies) {
+                    if (size >= MAX_OPTIONS) break
+                    if (!contains(family)) {
+                        add(family)
+                    }
+                }
+            }
+
+        val shuffled = options.shuffled(rng)
+        val correctIndex = shuffled.indexOf(correctFamily)
+
+        return QuizRound.LanguageFamily(shuffled, correctIndex)
     }
 }
