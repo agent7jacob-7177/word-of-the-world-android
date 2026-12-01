@@ -236,12 +236,7 @@ private fun WotwNavGraph(
                 wordId = route.wordId,
                 mode = QuizMode.valueOf(route.mode),
                 onClose = { navController.popBackStack() },
-                onOpenPassport = {
-                    navController.navigate(PassportRoute) {
-                        popUpTo(navController.graph.startDestinationId) { saveState = true }
-                        launchSingleTop = true
-                    }
-                },
+                onOpenPassport = { navController.leaveQuizForPassport() },
                 topInset = topInset,
             )
         }
@@ -258,6 +253,18 @@ private fun WotwNavGraph(
                 )
             }
         }
+    }
+}
+
+/**
+ * Results -> "See passport". The finished quiz is popped first; otherwise the Today tab's saved state
+ * would bring the old results screen back the next time that tab is opened.
+ */
+internal fun NavHostController.leaveQuizForPassport() {
+    popBackStack()
+    navigate(PassportRoute) {
+        popUpTo(graph.startDestinationId) { saveState = true }
+        launchSingleTop = true
     }
 }
 
