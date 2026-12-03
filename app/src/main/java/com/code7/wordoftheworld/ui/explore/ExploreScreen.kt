@@ -147,7 +147,8 @@ private fun ExploreScreenContent(
         if (uiState.unlockedWords.isEmpty() && uiState.lockedWords.isEmpty()) {
             ExploreEmptyState(innerPadding)
         } else {
-            ExploreContent(uiState, learnedIds, onOpen)
+            // While searching, results take the map's place: on small phones the map and keyboard left no room.
+            ExploreContent(uiState, learnedIds, onOpen, showMap = query.isBlank())
         }
     }
 }
@@ -173,9 +174,21 @@ private fun ExploreContent(
     uiState: ExploreUiState,
     learnedIds: Set<String>,
     onOpen: (String) -> Unit,
+    showMap: Boolean = true,
 ) {
     Column(modifier = Modifier.padding(horizontal = 14.dp)) {
         Spacer(Modifier.height(8.dp))
+        if (showMap) ExploreMapSection(uiState, onOpen)
+        WordGrid(uiState.unlockedWords, learnedIds, onOpen)
+    }
+}
+
+@Composable
+private fun ExploreMapSection(
+    uiState: ExploreUiState,
+    onOpen: (String) -> Unit,
+) {
+    Column {
         ExploreMap(
             clusters = uiState.countryClusters,
             todayIso = uiState.todayIso,
@@ -187,7 +200,6 @@ private fun ExploreContent(
             },
         )
         Spacer(Modifier.height(12.dp))
-        WordGrid(uiState.unlockedWords, learnedIds, onOpen)
     }
 }
 
