@@ -79,5 +79,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/thekku-mal.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q36236_(mal)-Vis_M-%E0%B4%A4%E0%B5%87%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%8D.wav",
+    "author": "Vis M",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

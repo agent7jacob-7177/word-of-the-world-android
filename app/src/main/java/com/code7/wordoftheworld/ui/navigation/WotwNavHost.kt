@@ -119,6 +119,7 @@ private fun TodayDestination(
         uiState = state,
         onToggleFavorite = vm::toggleFavorite,
         pronouncer = container.pronouncer,
+        clipPlayer = container.clipPlayer,
         progress = progress,
         dailyDone = dailyDone,
         onPlayQuiz = onPlayQuiz,

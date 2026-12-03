@@ -29,6 +29,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.data.pack.Word
+import com.code7.wordoftheworld.domain.Voice
 import com.code7.wordoftheworld.ui.components.GradientHero
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
@@ -46,6 +47,8 @@ data class WordPageActions(
     val onPronounce: (() -> Unit)?,
     val onShare: () -> Unit,
     val onPractice: () -> Unit,
+    /** Which voice the pronounce button uses; labelled under it. */
+    val voice: Voice = Voice.Synthetic,
 )
 
 /**
@@ -77,6 +80,7 @@ fun WordPageHero(
             HeroText(word, Modifier.padding(top = 26.dp, start = 4.dp, end = 4.dp))
             actions.onPronounce?.let {
                 SayItPill(word.word, colors.end, it, Modifier.padding(top = 18.dp))
+                VoiceLabel(actions.voice, Modifier.padding(top = 4.dp, start = 4.dp))
             }
             StatChips(word, isLearned, Modifier.padding(top = 18.dp))
             PracticeCard(actions.onPractice, Modifier.padding(top = 22.dp))

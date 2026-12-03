@@ -90,5 +90,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/arepa-spa.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Es-arepa.ogg",
+    "author": "Ahoraes",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

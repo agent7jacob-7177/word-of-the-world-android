@@ -79,5 +79,13 @@
     "checked_by": "factcheck:gemma4-e4b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/merantau-ind.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q9240_(ind)-Iripseudocorus-merantau.wav",
+    "author": "Iripseudocorus",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

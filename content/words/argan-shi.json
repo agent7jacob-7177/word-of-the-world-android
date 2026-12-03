@@ -96,5 +96,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/argan-shi.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q34152_(shi)-Abdeaitali-argan.wav",
+    "author": "Abdeaitali",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

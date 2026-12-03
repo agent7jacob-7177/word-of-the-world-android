@@ -83,5 +83,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/pacoca-por.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pt-br_(Koehne)-pa%C3%A7oca.mp3",
+    "author": "André Koehne",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modified": true
   }
 }

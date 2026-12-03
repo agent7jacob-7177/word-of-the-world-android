@@ -6,6 +6,8 @@ Usage:
 PATH can be a word file, a directory of word files, or a pack.json file.
 """
 
+from __future__ import annotations
+
 import argparse
 import json
 import pathlib
@@ -148,6 +150,41 @@ def validate_word(path: pathlib.Path, data: dict, require_approved: bool, seen_i
     return failures
 
 
+def _assets_dir(pack_path: pathlib.Path) -> pathlib.Path | None:
+    """The app assets directory when the pack is the bundled one (`assets/content/pack.json`), else None."""
+    pack_path = pack_path.resolve()
+    if pack_path.parent.name == "content" and pack_path.parent.parent.name == "assets":
+        return pack_path.parent.parent
+    return None
+
+
+def audio_asset_problems(path: pathlib.Path, data: dict) -> List[str]:
+    """For a bundled pack: every clip a word names exists and is not empty."""
+    assets = _assets_dir(path)
+    if assets is None:
+        return []
+    failures: List[str] = []
+    for w in data.get("words", []):
+        audio = w.get("audio")
+        if not isinstance(audio, dict) or not audio.get("file"):
+            continue
+        clip = assets / audio["file"]
+        if not clip.is_file() or clip.stat().st_size == 0:
+            failures.append(f"word '{w.get('id')}': audio file missing or empty: {clip}")
+    return failures
+
+
+def audio_asset_warnings(path: pathlib.Path, data: dict) -> List[str]:
+    """For a bundled pack: clips in assets/audio that no word uses (they only add to the APK)."""
+    assets = _assets_dir(path)
+    if assets is None or not (assets / content_rules.AUDIO_DIR).is_dir():
+        return []
+    used = {w["audio"]["file"] for w in data.get("words", []) if isinstance(w.get("audio"), dict) and w["audio"].get("file")}
+    return [f"audio file not used by any word: {f}"
+            for f in sorted(p.relative_to(assets).as_posix() for p in (assets / content_rules.AUDIO_DIR).iterdir())
+            if f not in used]
+
+
 def validate_pack(path: pathlib.Path, data: dict, require_approved: bool, seen_ids: Dict[str, pathlib.Path]) -> List[str]:
     """Return a list of failure reason strings for a pack file."""
     failures: List[str] = []
@@ -172,6 +209,8 @@ def validate_pack(path: pathlib.Path, data: dict, require_approved: bool, seen_i
 
     for w in data.get("words", []):
         failures.extend(f"word '{w.get('id')}': {p}" for p in content_rules.problems(w))
+
+    failures.extend(audio_asset_problems(path, data))
 
     # No duplicate ids across all inputs
     for wid in word_ids:
@@ -240,6 +279,7 @@ def main() -> int:
             failures_count += 1
         for word in data.get("words", []):
             all_warnings.extend((str(pf), f"word '{word.get('id')}': {w}") for w in content_rules.warnings(word))
+        all_warnings.extend((str(pf), w) for w in audio_asset_warnings(pf, data))
 
     # Print results
     for path, reasons in all_failures:

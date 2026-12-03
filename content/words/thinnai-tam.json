@@ -73,5 +73,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/thinnai-tam.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ta-%E0%AE%A4%E0%AE%BF%E0%AE%A3%E0%AF%8D%E0%AE%A3%E0%AF%88.ogg",
+    "author": "Booradleyp",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modified": true
   }
 }

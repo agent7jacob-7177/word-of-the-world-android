@@ -7,6 +7,9 @@ import com.code7.wordoftheworld.AppContainer
 import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.Word
 import com.code7.wordoftheworld.data.user.UserRepository
+import com.code7.wordoftheworld.domain.PronunciationChooser
+import com.code7.wordoftheworld.domain.Voice
+import com.code7.wordoftheworld.speech.ClipPlayer
 import com.code7.wordoftheworld.speech.Pronouncer
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -31,6 +34,7 @@ class DetailViewModel(
     private val packRepository: PackRepository,
     private val userRepository: UserRepository,
     val pronouncer: Pronouncer,
+    private val clips: ClipPlayer = ClipPlayer.None,
 ) : ViewModel() {
     private val targetWordId = wordId
 
@@ -76,6 +80,28 @@ class DetailViewModel(
 
     val pronouncerReady: StateFlow<Boolean> = pronouncer.ready
 
+    /** The bundled recording, else the device voice once it can speak the language, else null (no button). */
+    val voice: StateFlow<Voice?> =
+        combine(word, pronouncer.ready) { w, ready ->
+            w?.let { word ->
+                val iso = word.language.iso6393
+                PronunciationChooser.choose(word, clips::has) { ready && pronouncer.isAvailable(iso) }
+            }
+        }.stateIn(
+            scope = viewModelScope,
+            started = SharingStarted.Eagerly,
+            initialValue = null,
+        )
+
+    fun pronounce() {
+        val w = word.value ?: return
+        when (val v = voice.value) {
+            is Voice.Recording -> clips.play(v.audio.file)
+            Voice.Synthetic -> pronouncer.speak(w.word, w.language.iso6393)
+            null -> Unit
+        }
+    }
+
     fun toggleFavorite() {
         viewModelScope.launch {
             userRepository.toggleFavorite(targetWordId)
@@ -99,5 +125,6 @@ class DetailViewModelFactory(
             packRepository = container.packRepository,
             userRepository = container.userRepository,
             pronouncer = container.pronouncer,
+            clips = container.clipPlayer,
         ) as T
 }

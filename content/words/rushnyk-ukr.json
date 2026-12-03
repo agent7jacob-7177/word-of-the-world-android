@@ -90,5 +90,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/rushnyk-ukr.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Uk-%D1%80%D1%83%D1%88%D0%BD%D0%B8%D0%BA.ogg",
+    "author": "Галя Раптова, Nicolas Vion",
+    "licence": "CC BY 3.0 us",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/us/",
+    "modified": true
   }
 }

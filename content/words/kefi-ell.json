@@ -105,5 +105,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/kefi-ell.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:EL-%CE%BA%CE%AD%CF%86%CE%B9.ogg",
+    "author": "Sarri.greek",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

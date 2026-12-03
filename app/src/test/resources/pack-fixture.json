@@ -223,6 +223,14 @@
         "checked_by": "jacob",
         "approved_by": "jacob",
         "flags": []
+      },
+      "audio": {
+        "file": "audio/saudade-por.ogg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q5146_(por)-MedK1-saudade.wav",
+        "author": "MedK1",
+        "licence": "CC0",
+        "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "modified": true
       }
     }
   ]

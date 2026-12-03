@@ -89,5 +89,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/wahala-pcm.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q33655_(pcm)-Kambai_Akau-wahala.wav",
+    "author": "Kambai Akau",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modified": true
   }
 }
