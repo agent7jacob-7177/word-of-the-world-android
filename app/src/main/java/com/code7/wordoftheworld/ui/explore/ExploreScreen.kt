@@ -2,9 +2,6 @@
 
 package com.code7.wordoftheworld.ui.explore
 
-import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.Spring
-import androidx.compose.animation.core.spring
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -18,7 +15,6 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.grid.GridCells
@@ -36,26 +32,19 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.graphicsLayer
-import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -66,16 +55,8 @@ import com.code7.wordoftheworld.data.pack.Continent
 import com.code7.wordoftheworld.ui.components.fitScale
 import com.code7.wordoftheworld.ui.components.flagEmoji
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
-import com.code7.wordoftheworld.ui.map.WorldMap
-import com.code7.wordoftheworld.ui.quiz.rememberReduceMotion
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import com.code7.wordoftheworld.ui.word.wordSharedBounds
-
-private const val PIN_SIZE_DP = 8
-private const val PIN_STAGGER_MS = 80
-private const val PIN_SCALE_MAX = 1.8f
-private const val PIN_CORNER_DP = 4
-private const val PIN_GLOW_ALPHA = 0.25f
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -195,152 +176,18 @@ private fun ExploreContent(
 ) {
     Column(modifier = Modifier.padding(horizontal = 14.dp)) {
         Spacer(Modifier.height(8.dp))
-        WorldMapSection(uiState.unlockedWords, learnedIds, onOpen)
+        ExploreMap(
+            clusters = uiState.countryClusters,
+            todayIso = uiState.todayIso,
+            unlockedCount = uiState.unlockedCount,
+            totalCount = uiState.totalCount,
+            onClusterClick = { cluster ->
+                // Until the peek and teaser sheets land (E4), an unlocked country opens its newest word.
+                uiState.unlockedWords.firstOrNull { it.countryIso == cluster.iso }?.let { onOpen(it.id) }
+            },
+        )
         Spacer(Modifier.height(12.dp))
         WordGrid(uiState.unlockedWords, learnedIds, onOpen)
-    }
-}
-
-@Composable
-private fun WorldMapSection(
-    words: List<WordEntry>,
-    learnedIds: Set<String>,
-    onOpen: (String) -> Unit,
-) {
-    val pinColorMap =
-        buildMap<String, Color> {
-            for (entry in words) {
-                val accent = ContinentPalette.of(entry.word.continent).accent
-                this[entry.word.id] = accent
-            }
-        }
-
-    val pins =
-        words
-            .mapNotNull { entry ->
-                val region = entry.word.regions.firstOrNull()
-                if (region != null) Pair(region.lat, region.lon) else null
-            }
-
-    Surface(
-        modifier =
-            Modifier
-                .fillMaxWidth()
-                .height(120.dp)
-                .clip(RoundedCornerShape(22.dp)),
-        color = mapCardColor(),
-        shape = RoundedCornerShape(22.dp),
-    ) {
-        Box(modifier = Modifier.fillMaxSize()) {
-            WorldMap(
-                highlight = emptySet(),
-                pins = pins,
-                modifier =
-                    Modifier
-                        .fillMaxWidth()
-                        .align(Alignment.Center),
-            )
-            words.forEachIndexed { index, entry ->
-                val region = entry.word.regions.firstOrNull()
-                if (region != null) {
-                    val accent = pinColorMap[entry.word.id] ?: Color.White
-                    MapPin(
-                        color = accent,
-                        learned = entry.word.id in learnedIds,
-                        index = index,
-                        onOpen = { onOpen(entry.word.id) },
-                    )
-                }
-            }
-            Text(
-                text = stringResource(R.string.explore_map_your_words),
-                style = MaterialTheme.typography.labelSmall,
-                color = mapCardLabelColor(),
-                fontWeight = FontWeight.Bold,
-                modifier =
-                    Modifier
-                        .align(Alignment.BottomStart)
-                        .padding(start = 14.dp, bottom = 10.dp),
-            )
-        }
-    }
-}
-
-@Suppress("LongMethod")
-@Composable
-private fun MapPin(
-    color: Color,
-    learned: Boolean,
-    index: Int,
-    onOpen: () -> Unit,
-) {
-    val pinDescription = stringResource(R.string.explore_map_pin)
-    val reduceMotion = rememberReduceMotion()
-    val progress =
-        remember {
-            Animatable(
-                initialValue = if (reduceMotion) 1f else 0f,
-            )
-        }
-    LaunchedEffect(index) {
-        if (!reduceMotion) {
-            kotlinx.coroutines.delay((index * PIN_STAGGER_MS).toLong())
-            progress.animateTo(
-                1f,
-                spring(
-                    dampingRatio = Spring.DampingRatioLowBouncy,
-                    stiffness = Spring.StiffnessLow,
-                ),
-            )
-        }
-    }
-
-    val pinSize = PIN_SIZE_DP.dp
-    Box(
-        modifier =
-            Modifier
-                .size(pinSize)
-                .semantics { contentDescription = pinDescription }
-                .clickable(
-                    onClick = onOpen,
-                ),
-    ) {
-        // Glow layer
-        Box(
-            modifier =
-                Modifier
-                    .matchParentSize()
-                    .background(
-                        color.copy(alpha = PIN_GLOW_ALPHA),
-                        RoundedCornerShape(PIN_CORNER_DP.dp),
-                    ).graphicsLayer {
-                        val s = progress.value * PIN_SCALE_MAX
-                        scaleX = s
-                        scaleY = s
-                        alpha = progress.value
-                    },
-        )
-        // Core layer
-        Box(
-            modifier =
-                Modifier
-                    .matchParentSize()
-                    .background(color, RoundedCornerShape(PIN_CORNER_DP.dp))
-                    .graphicsLayer {
-                        val s = progress.value * PIN_SCALE_MAX
-                        scaleX = s
-                        scaleY = s
-                        alpha = progress.value
-                    },
-        )
-        if (learned) {
-            Box(
-                modifier =
-                    Modifier
-                        .matchParentSize()
-                        .background(Color.White, RoundedCornerShape(PIN_CORNER_DP.dp)),
-            )
-        }
     }
 }
 
@@ -571,27 +418,4 @@ fun exploreViewModel(): ExploreViewModel {
 
 private object CardWord {
     const val FIT_CHARS = 11
-}
-
-/** The map sits on a dark card in both themes; inverseSurface would turn it into a bright tile in dark mode. */
-@Composable
-private fun mapCardColor(): Color {
-    val scheme = MaterialTheme.colorScheme
-    return if (scheme.surface.luminance() <
-        MapCard.DARK_LUMINANCE
-    ) {
-        scheme.surfaceContainerHigh
-    } else {
-        scheme.inverseSurface
-    }
-}
-
-@Composable
-private fun mapCardLabelColor(): Color {
-    val scheme = MaterialTheme.colorScheme
-    return if (scheme.surface.luminance() < MapCard.DARK_LUMINANCE) scheme.onSurface else scheme.inverseOnSurface
-}
-
-private object MapCard {
-    const val DARK_LUMINANCE = 0.5f
 }

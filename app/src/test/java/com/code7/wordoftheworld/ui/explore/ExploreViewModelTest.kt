@@ -704,4 +704,41 @@ class ExploreViewModelTest {
                 assertTrue("Unlocked should not exceed total", cluster.unlockedWords <= cluster.totalWords)
             }
         }
+
+    // ── Map (E3) ─────────────────────────────────────────────────────────────
+
+    @Test
+    fun todayIsoIsTodaysCountryEvenWhenSearchHidesIt() =
+        runTest {
+            // Day 1 is komorebi (Japan); a search for another word must not move the "Today" pin.
+            val vm = createViewModel(LocalDate.of(2027, 1, 1))
+            vm.setQuery("ubuntu")
+            testDispatcher.scheduler.advanceUntilIdle()
+
+            assertEquals("JP", vm.uiState.value.todayIso)
+        }
+
+    @Test
+    fun todayIsoBeforeLaunchIsTheOnlyUnlockedCountry() =
+        runTest {
+            val vm = createViewModel(LocalDate.of(2026, 12, 3))
+            testDispatcher.scheduler.advanceUntilIdle()
+
+            val state = vm.uiState.value
+            val unlocked = state.countryClusters.filter { it.unlockedWords > 0 }.map { it.iso }
+            assertEquals(listOf(state.todayIso), unlocked)
+        }
+
+    @Test
+    fun clusterCarriesItsContinentForThePinColour() =
+        runTest {
+            val vm = createViewModel(LocalDate.of(2027, 1, 1))
+            testDispatcher.scheduler.advanceUntilIdle()
+
+            val clusters =
+                vm.uiState.value.countryClusters
+                    .associateBy { it.iso }
+            assertEquals(Continent.ASIA, clusters.getValue("JP").continent)
+            assertEquals(Continent.AFRICA, clusters.getValue("ZA").continent)
+        }
 }
