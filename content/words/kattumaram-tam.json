@@ -86,5 +86,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/kattumaram-tam.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ta-%E0%AE%95%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AF%81%E0%AE%AE%E0%AE%B0%E0%AE%AE%E0%AF%8D.ogg",
+    "author": "Booradleyp",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modified": true
   }
 }

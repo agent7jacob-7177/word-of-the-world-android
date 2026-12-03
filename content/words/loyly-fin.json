@@ -80,5 +80,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/loyly-fin.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fi-l%C3%B6yly.ogg",
+    "author": "SchwaWolf",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modified": true
   }
 }

@@ -94,5 +94,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/asado-spa.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Marreromarco-asado.wav",
+    "author": "Marreromarco",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

@@ -95,5 +95,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/tsunami-jpn.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q5287_(jpn)-%E3%83%95%E3%82%A3%E3%83%AA%E3%83%94%E3%83%B3%E4%BA%BA-%E6%B4%A5%E6%B3%A2.wav",
+    "author": "フィリピン人",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modified": true
   }
 }

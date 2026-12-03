@@ -90,5 +90,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/dor-ron.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q7913_(ron)-Andreea_Teodoraa-dor.wav",
+    "author": "Andreea Teodoraa",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

@@ -90,5 +90,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/jangal-hin.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q1568_(hin)-Jkkku-%E0%A4%9C%E0%A4%82%E0%A4%97%E0%A4%B2.wav",
+    "author": "Jkkku",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modified": true
   }
 }

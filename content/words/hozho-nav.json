@@ -74,5 +74,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/hozho-nav.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nv-h%C3%B3zh%C7%AB%CC%81.ogg",
+    "author": "navajowotd.com",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modified": true
   }
 }

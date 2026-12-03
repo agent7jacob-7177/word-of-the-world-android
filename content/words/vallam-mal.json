@@ -84,5 +84,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/vallam-mal.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q36236_(mal)-Vis_M-%E0%B4%B5%E0%B4%B3%E0%B5%8D%E0%B4%B3%E0%B4%82.wav",
+    "author": "Vis M",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

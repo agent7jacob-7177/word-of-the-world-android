@@ -81,5 +81,13 @@
     "checked_by": "factcheck:gemma4-e4b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/naaltsoos-nav.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nv-naaltsoos.ogg",
+    "author": "navajowotd.com",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modified": true
   }
 }

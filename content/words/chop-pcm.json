@@ -85,5 +85,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/chop-pcm.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q33655_(pcm)-Kambai_Akau-chop.wav",
+    "author": "Kambai Akau",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modified": true
   }
 }

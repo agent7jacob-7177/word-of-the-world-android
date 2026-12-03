@@ -95,5 +95,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/poncho-spa.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q1321_(spa)-Akhram-poncho.wav",
+    "author": "Akhram",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modified": true
   }
 }

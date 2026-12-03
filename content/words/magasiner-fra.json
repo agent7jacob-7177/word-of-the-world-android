@@ -83,5 +83,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/magasiner-fra.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q150_(fra)-Poslovitch-magasiner.wav",
+    "author": "Poslovitch",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modified": true
   }
 }

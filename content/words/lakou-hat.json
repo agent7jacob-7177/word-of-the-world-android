@@ -89,5 +89,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/lakou-hat.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q33491_(hat)-Dade70-Lakou.wav",
+    "author": "Dade70",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

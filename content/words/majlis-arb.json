@@ -84,5 +84,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/majlis-arb.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ar-%D9%85%D8%AC%D9%84%D8%B3.ogg",
+    "author": "Nhaily Mustapha, Vion Nicolas",
+    "licence": "CC BY 3.0 us",
+    "licence_url": "https://creativecommons.org/licenses/by/3.0/us/",
+    "modified": true
   }
 }
