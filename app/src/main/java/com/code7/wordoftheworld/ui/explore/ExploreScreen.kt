@@ -5,6 +5,9 @@ package com.code7.wordoftheworld.ui.explore
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.gestures.Orientation
+import androidx.compose.foundation.gestures.rememberScrollableState
+import androidx.compose.foundation.gestures.scrollable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -14,32 +17,38 @@ import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
+import androidx.compose.foundation.lazy.grid.LazyGridScope
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.lazy.grid.itemsIndexed
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Clear
+import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
+import androidx.compose.material3.FilterChipDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.InputChip
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
@@ -51,6 +60,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -59,15 +70,26 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
+import androidx.compose.ui.input.nestedscroll.NestedScrollSource
+import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.code7.wordoftheworld.R
@@ -78,6 +100,7 @@ import com.code7.wordoftheworld.ui.components.flagEmoji
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import com.code7.wordoftheworld.ui.word.wordSharedBounds
+import kotlin.math.roundToInt
 
 @Composable
 fun ExploreScreen(
@@ -87,7 +110,6 @@ fun ExploreScreen(
 ) {
     // No initial value of our own: coming back, the first frame already has the words, so saved state fits.
     val uiState by viewModel.uiState.collectAsState()
-    val continents by viewModel.availableContinents.collectAsState()
     val selectedContinent by viewModel.selectedContinent.collectAsState()
     val query by viewModel.query.collectAsState()
     val learnedIds by viewModel.learnedIds.collectAsState()
@@ -98,20 +120,23 @@ fun ExploreScreen(
     var sheetLockedId by rememberSaveable { mutableStateOf<String?>(null) }
 
     Box(modifier = Modifier.fillMaxSize()) {
-        Scaffold(
-            modifier = Modifier.fillMaxSize(),
-            topBar = {
-                ExploreHeader(uiState, listMode, onOpenAtlas) {
-                    listMode = it
-                    countryFilter = null
-                }
-            },
-        ) { innerPadding ->
-            Column(modifier = Modifier.fillMaxSize().padding(innerPadding)) {
-                ExploreTopBar(query, viewModel::setQuery, continents, selectedContinent) { c ->
-                    countryFilter = null
-                    viewModel.setContinent(c.takeUnless { it == selectedContinent })
-                }
+        // The header is part of the content, so that it can scroll away; it brings its own status bar inset.
+        Scaffold(modifier = Modifier.fillMaxSize(), contentWindowInsets = WindowInsets(0)) { innerPadding ->
+            CollapsingHeader(
+                modifier = Modifier.fillMaxSize().padding(innerPadding),
+                header = {
+                    ExploreHeader(uiState, listMode, onOpenAtlas) {
+                        listMode = it
+                        countryFilter = null
+                    }
+                    ExploreSearch(query, uiState.unlockedCount, viewModel::setQuery)
+                    ContinentChips(uiState.continentProgress, selectedContinent) { c ->
+                        countryFilter = null
+                        // Tapping the selected chip again, or "All", clears the filter.
+                        viewModel.setContinent(c.takeUnless { it == selectedContinent })
+                    }
+                },
+            ) {
                 val mapState = rememberSaveableStateHolder()
                 // While searching, results take the map's place: on small phones the map and keyboard left no room.
                 if (!listMode && query.isBlank()) {
@@ -145,6 +170,67 @@ fun ExploreScreen(
             // A teaser opened from a country sheet goes back to it.
             onDismiss = { if (sheetLockedId != null) sheetLockedId = null else sheetCountry = null },
         )
+    }
+}
+
+/**
+ * [header] above [content]. When the header would take much of the height (large fonts, small phones), it
+ * scrolls away with the content and comes back once the content is at its top again. Otherwise it stays put.
+ */
+@Composable
+private fun CollapsingHeader(
+    header: @Composable () -> Unit,
+    modifier: Modifier = Modifier,
+    content: @Composable () -> Unit,
+) {
+    var offset by rememberSaveable { mutableFloatStateOf(0f) }
+    // How far the header may move up, in px; 0 while it is pinned. Set when measured.
+    val range = remember { mutableIntStateOf(0) }
+    val connection =
+        remember {
+            object : NestedScrollConnection {
+                private fun moveBy(delta: Float): Offset {
+                    val old = offset.coerceIn(-range.intValue.toFloat(), 0f)
+                    offset = (old + delta).coerceIn(-range.intValue.toFloat(), 0f)
+                    return Offset(0f, offset - old)
+                }
+
+                override fun onPreScroll(
+                    available: Offset,
+                    source: NestedScrollSource,
+                ): Offset = if (available.y < 0) moveBy(available.y) else Offset.Zero
+
+                override fun onPostScroll(
+                    consumed: Offset,
+                    available: Offset,
+                    source: NestedScrollSource,
+                ): Offset = if (available.y > 0) moveBy(available.y) else Offset.Zero
+            }
+        }
+    Layout(
+        contents = listOf(header, content),
+        // The scrollable takes drags that nothing inside takes, e.g. on the header: the map keeps its own for panning.
+        modifier =
+            modifier
+                .clipToBounds()
+                .nestedScroll(connection)
+                .scrollable(rememberScrollableState { 0f }, Orientation.Vertical),
+    ) { (headerParts, contentParts), constraints ->
+        val loose = constraints.copy(minHeight = 0, maxHeight = Constraints.Infinity)
+        val top = headerParts.map { it.measure(loose) }
+        val headerHeight = top.sumOf { it.height }
+        range.intValue = if (headerHeight > constraints.maxHeight * MAX_PINNED_HEADER) headerHeight else 0
+        val shift = offset.roundToInt().coerceIn(-range.intValue, 0)
+        val height = (constraints.maxHeight - headerHeight - shift).coerceAtLeast(0)
+        val body = contentParts.map { it.measure(constraints.copy(minHeight = 0, maxHeight = height)) }
+        layout(constraints.maxWidth, constraints.maxHeight) {
+            var y = shift
+            top.forEach {
+                it.place(0, y)
+                y += it.height
+            }
+            body.forEach { it.place(0, y) }
+        }
     }
 }
 
@@ -190,7 +276,10 @@ private fun ModeToggle(
                 shape = SegmentedButtonDefaults.itemShape(index, modes.size),
                 icon = {},
             ) {
-                Text(stringResource(label), style = MaterialTheme.typography.labelLarge)
+                // Capped too, or at large font sizes on narrow phones the toggle cuts off the title.
+                val style = MaterialTheme.typography.labelLarge
+                val scale = (MAX_TOGGLE_FONT_SCALE / LocalDensity.current.fontScale).coerceAtMost(1f)
+                Text(stringResource(label), style = style, fontSize = style.fontSize * scale, maxLines = 1)
             }
         }
     }
@@ -292,6 +381,11 @@ private data class ListContent(
     /** The continent or country the list is narrowed to, shown in the headings. */
     val scope: String?,
     val country: String?,
+    /** The search text, trimmed; null when not searching. */
+    val search: String?,
+    /** Whether the search has locked words to leave out. */
+    val someLocked: Boolean,
+    val byContinent: Boolean,
 )
 
 private fun listContent(
@@ -316,6 +410,9 @@ private fun listContent(
         todayId = uiState.todayId,
         scope = country ?: selectedContinent,
         country = country,
+        search = query.trim().ifEmpty { null },
+        someLocked = uiState.unlockedCount < uiState.totalCount,
+        byContinent = country == null && selectedContinent != null,
     )
 }
 
@@ -327,7 +424,8 @@ private fun ExploreList(
     onLocked: (String) -> Unit,
     onClearCountry: () -> Unit,
 ) {
-    if (content.unlocked.isEmpty() && content.locked.isEmpty()) {
+    // A search with no hits still says so in its result line, with the note on locked words.
+    if (content.search == null && content.unlocked.isEmpty() && content.locked.isEmpty()) {
         ExploreEmptyState()
         return
     }
@@ -341,42 +439,109 @@ private fun ExploreList(
         content.country?.let { name ->
             item(key = "country", span = { GridItemSpan(maxLineSpan) }) { CountryFilterChip(name, onClearCountry) }
         }
-        if (content.unlocked.isNotEmpty()) {
-            item(key = "unlocked", span = { GridItemSpan(maxLineSpan) }) {
-                val count = content.unlocked.size
-                SectionHeading(
-                    content.scope?.let { stringResource(R.string.explore_section_scope_unlocked, it, count) }
-                        ?: stringResource(R.string.explore_section_unlocked, count),
-                )
-            }
-            itemsIndexed(
-                content.unlocked,
-                key = { _, entry -> entry.id },
-                span = { _, entry -> GridItemSpan(if (entry.id == content.todayId) maxLineSpan else 1) },
-            ) { index, entry ->
-                WordCard(
-                    entry = entry,
-                    isLearned = entry.id in learnedIds,
-                    isToday = entry.id == content.todayId,
-                    onOpen = onOpen,
-                    // Capped: a card far down the list must not wait for all the ones above it.
-                    modifier = Modifier.staggeredEntrance(minOf(index, CardWord.MAX_STAGGER), key = entry.id),
-                )
-            }
+        content.search?.let { text ->
+            item(key = "result", span = { GridItemSpan(maxLineSpan) }) { ResultLine(content.unlocked.size, text) }
         }
-        if (content.locked.isNotEmpty()) {
-            item(key = "locked", span = { GridItemSpan(maxLineSpan) }) {
-                val count = content.locked.size
-                SectionHeading(
-                    content.scope?.let { stringResource(R.string.explore_section_scope_locked, it, count) }
-                        ?: stringResource(R.string.explore_section_locked, count),
-                    stringResource(R.string.explore_section_soonest),
-                )
-            }
-            items(content.locked, key = { it.key }) { teaser ->
-                LockedWordCard(teaser, { onLocked(it.key) })
-            }
+        unlockedSection(content, learnedIds, onOpen)
+        lockedSection(content, onLocked)
+        if (content.search != null && content.someLocked) {
+            item(key = "lockedNote", span = { GridItemSpan(maxLineSpan) }) { LockedNote() }
         }
+    }
+}
+
+private fun LazyGridScope.unlockedSection(
+    content: ListContent,
+    learnedIds: Set<String>,
+    onOpen: (String) -> Unit,
+) {
+    if (content.search == null && content.unlocked.isNotEmpty()) {
+        item(key = "unlocked", span = { GridItemSpan(maxLineSpan) }) {
+            val count = content.unlocked.size
+            SectionHeading(
+                content.scope?.let { stringResource(R.string.explore_section_scope_unlocked, it, count) }
+                    ?: stringResource(R.string.explore_section_unlocked, count),
+            )
+        }
+    }
+    if (content.unlocked.isNotEmpty()) {
+        itemsIndexed(
+            content.unlocked,
+            key = { _, entry -> entry.id },
+            span = { _, entry -> GridItemSpan(if (entry.id == content.todayId) maxLineSpan else 1) },
+        ) { index, entry ->
+            WordCard(
+                entry = entry,
+                isLearned = entry.id in learnedIds,
+                isToday = entry.id == content.todayId,
+                onOpen = onOpen,
+                // Capped: a card far down the list must not wait for all the ones above it.
+                modifier = Modifier.staggeredEntrance(minOf(index, CardWord.MAX_STAGGER), key = entry.id),
+            )
+        }
+    }
+}
+
+private fun LazyGridScope.lockedSection(
+    content: ListContent,
+    onLocked: (String) -> Unit,
+) {
+    if (content.locked.isNotEmpty()) {
+        item(key = "locked", span = { GridItemSpan(maxLineSpan) }) {
+            val count = content.locked.size
+            SectionHeading(
+                content.scope?.let { stringResource(R.string.explore_section_scope_locked, it, count) }
+                    ?: stringResource(R.string.explore_section_locked, count),
+                stringResource(
+                    if (content.byContinent) {
+                        R.string.explore_section_greyed_soonest
+                    } else {
+                        R.string.explore_section_soonest
+                    },
+                ),
+            )
+        }
+        items(content.locked, key = { it.key }) { teaser ->
+            LockedWordCard(teaser, { onLocked(it.key) })
+        }
+    }
+}
+
+/** "2 unlocked matches for “tree”". Locked words are never counted. */
+@Composable
+private fun ResultLine(
+    count: Int,
+    query: String,
+) {
+    val matches = pluralStringResource(R.plurals.explore_result_matches, count, count)
+    val line = stringResource(R.string.explore_result_for, matches, query)
+    val strong = SpanStyle(fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+    Text(
+        text =
+            buildAnnotatedString {
+                append(line)
+                val start = line.indexOf(matches)
+                if (start >= 0) addStyle(strong, start, start + matches.length)
+            },
+        style = MaterialTheme.typography.bodyMedium,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        modifier = Modifier.padding(horizontal = 4.dp, vertical = 2.dp),
+    )
+}
+
+@Composable
+private fun LockedNote() {
+    val muted = MaterialTheme.colorScheme.onSurfaceVariant
+    Row(
+        modifier = Modifier.padding(horizontal = 4.dp, vertical = 2.dp).semantics(mergeDescendants = true) {},
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        Icon(Icons.Default.Lock, null, tint = muted, modifier = Modifier.padding(top = 1.dp).size(16.dp))
+        Text(
+            stringResource(R.string.explore_search_locked_note),
+            style = MaterialTheme.typography.bodySmall,
+            color = muted,
+        )
     }
 }
 
@@ -420,105 +585,121 @@ private fun ExploreEmptyState() {
     Text(
         text = stringResource(R.string.explore_empty),
         style = MaterialTheme.typography.bodyMedium,
-        modifier = Modifier.padding(16.dp),
+        // Scrollable, so that a header which has scrolled away can still be pulled back.
+        modifier = Modifier.fillMaxWidth().verticalScroll(rememberScrollState()).padding(16.dp),
     )
 }
 
 @Composable
-private fun ExploreTopBar(
+private fun ExploreSearch(
     query: String,
+    unlockedCount: Int,
     onQueryChange: (String) -> Unit,
-    continents: List<String>,
-    selectedContinent: String?,
-    onContinentClick: (String) -> Unit,
 ) {
-    Column(
-        modifier =
-            Modifier
-                .fillMaxWidth()
-                .padding(horizontal = 16.dp, vertical = 4.dp),
-    ) {
-        // Search bar inline
-        OutlinedTextField(
-            value = query,
-            onValueChange = onQueryChange,
-            modifier =
-                Modifier
-                    .fillMaxWidth()
-                    .height(50.dp),
-            placeholder = {
-                Text(stringResource(R.string.explore_search_hint))
-            },
-            leadingIcon = {
-                Icon(
-                    Icons.Default.Search,
-                    stringResource(R.string.a11y_search),
-                )
-            },
-            trailingIcon = {
-                if (query.isNotEmpty()) {
+    // No fixed height: the field grows with the font, and a long placeholder wraps instead of being cut off.
+    OutlinedTextField(
+        value = query,
+        onValueChange = onQueryChange,
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
+        textStyle = MaterialTheme.typography.bodyMedium,
+        placeholder = {
+            Text(
+                text = pluralStringResource(R.plurals.explore_search_unlocked, unlockedCount, unlockedCount),
+                style = MaterialTheme.typography.bodyMedium,
+            )
+        },
+        leadingIcon = { Icon(Icons.Default.Search, stringResource(R.string.a11y_search)) },
+        trailingIcon =
+            if (query.isEmpty()) {
+                // No slot at all while empty, which leaves the placeholder room on narrow phones.
+                null
+            } else {
+                {
                     IconButton(onClick = { onQueryChange("") }) {
-                        Icon(
-                            Icons.Default.Clear,
-                            stringResource(R.string.a11y_clear_search),
-                        )
+                        Icon(Icons.Default.Clear, stringResource(R.string.a11y_clear_search))
                     }
                 }
             },
-            singleLine = true,
-            shape = RoundedCornerShape(25.dp),
-            colors =
-                androidx.compose.material3.OutlinedTextFieldDefaults.colors(
-                    focusedContainerColor = MaterialTheme.colorScheme.surface,
-                    unfocusedContainerColor = MaterialTheme.colorScheme.surface,
-                    disabledContainerColor = MaterialTheme.colorScheme.surface,
-                ),
-        )
-        if (continents.isNotEmpty()) {
-            LazyRow(
-                modifier = Modifier.padding(vertical = 2.dp),
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-            ) {
-                items(continents) { continent ->
-                    ContinentChip(
-                        label = continent,
-                        selected = continent == selectedContinent,
-                        onClick = onContinentClick,
-                    )
+        singleLine = true,
+        shape = RoundedCornerShape(28.dp),
+        colors =
+            OutlinedTextFieldDefaults.colors(
+                focusedContainerColor = MaterialTheme.colorScheme.surface,
+                unfocusedContainerColor = MaterialTheme.colorScheme.surface,
+                disabledContainerColor = MaterialTheme.colorScheme.surface,
+            ),
+    )
+}
+
+/** "All" and one chip per continent, largest first. Word totals show while a continent is selected. */
+@Composable
+private fun ContinentChips(
+    continents: List<ContinentProgress>,
+    selectedContinent: String?,
+    onClick: (String?) -> Unit,
+) {
+    if (continents.isEmpty()) return
+    val sorted = remember(continents) { continents.sortedByDescending { it.total } }
+    LazyRow(
+        modifier = Modifier.fillMaxWidth().padding(vertical = 2.dp),
+        contentPadding = PaddingValues(horizontal = 16.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    ) {
+        item(key = "all") {
+            FilterChip(
+                selected = selectedContinent == null,
+                onClick = { onClick(null) },
+                label = { ChipText(stringResource(R.string.explore_chip_all)) },
+                colors = chipColors(),
+            )
+        }
+        items(sorted, key = { it.continent }) { progress ->
+            val name = ExploreViewModel.label(progress.continent)
+            val selected = name == selectedContinent
+            val shortName =
+                when (progress.continent) {
+                    Continent.NORTH_AMERICA -> stringResource(R.string.explore_chip_north_america)
+                    Continent.SOUTH_AMERICA -> stringResource(R.string.explore_chip_south_america)
+                    else -> name
                 }
-            }
+            FilterChip(
+                selected = selected,
+                onClick = { onClick(name) },
+                colors = chipColors(),
+                leadingIcon = {
+                    Box(Modifier.size(9.dp).background(ContinentPalette.of(progress.continent).accent, CircleShape))
+                },
+                label = {
+                    Row(horizontalArrangement = Arrangement.spacedBy(5.dp)) {
+                        // TalkBack gets the full name.
+                        ChipText(shortName, Modifier.alignByBaseline().semantics { contentDescription = name })
+                        if (selectedContinent != null) {
+                            Text(
+                                text = progress.total.toString(),
+                                style = MaterialTheme.typography.labelSmall,
+                                modifier = Modifier.alignByBaseline(),
+                            )
+                        }
+                    }
+                },
+            )
         }
     }
 }
 
 @Composable
-private fun ContinentChip(
-    label: String,
-    selected: Boolean,
-    onClick: (String) -> Unit,
-) {
-    val continent = Continent.entries.firstOrNull { it.name == label.uppercase().replace(" ", "_") }
-    val accent = continent?.let { ContinentPalette.of(it).accent } ?: MaterialTheme.colorScheme.primary
-    val bg = if (selected) accent else Color.Transparent
-    val fg = if (selected) Color.White else MaterialTheme.colorScheme.onSurface
-
-    androidx.compose.material3.FilterChip(
-        selected = selected,
-        onClick = { onClick(label) },
-        label = {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Box(
-                    modifier =
-                        Modifier
-                            .width(9.dp)
-                            .height(9.dp)
-                            .background(bg, RoundedCornerShape(4.5.dp)),
-                )
-                Spacer(Modifier.width(6.dp))
-                Text(label, style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold, color = fg)
-            }
-        },
+private fun chipColors() =
+    FilterChipDefaults.filterChipColors(
+        selectedContainerColor = MaterialTheme.colorScheme.primaryContainer,
+        selectedLabelColor = MaterialTheme.colorScheme.onPrimaryContainer,
     )
+
+@Composable
+private fun ChipText(
+    text: String,
+    modifier: Modifier = Modifier,
+) {
+    Text(text, style = MaterialTheme.typography.labelLarge, fontWeight = FontWeight.Bold, modifier = modifier)
 }
 
 @OptIn(ExperimentalFoundationApi::class)
@@ -648,6 +829,10 @@ fun exploreViewModel(): ExploreViewModel {
 }
 
 private const val MAX_TITLE_FONT_SCALE = 1f
+private const val MAX_TOGGLE_FONT_SCALE = 1.3f
+
+/** A header taller than this share of the screen scrolls away. */
+private const val MAX_PINNED_HEADER = 0.45f
 
 internal const val EXPLORE_LIST_TAG = "exploreList"
 

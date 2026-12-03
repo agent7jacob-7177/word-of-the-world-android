@@ -140,7 +140,7 @@ class WotwNavHostTest {
         }
         composeTestRule.onNodeWithText("Explore").performClick()
         composeTestRule.waitUntil(5_000) {
-            composeTestRule.onAllNodesWithText("Search words, meanings, languages").fetchSemanticsNodes().isNotEmpty()
+            composeTestRule.onAllNodesWithText("unlocked word", substring = true).fetchSemanticsNodes().isNotEmpty()
         }
     }
 

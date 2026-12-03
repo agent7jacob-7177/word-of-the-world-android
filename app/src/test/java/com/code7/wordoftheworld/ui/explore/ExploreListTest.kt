@@ -12,6 +12,7 @@ import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.SemanticsNodeInteractionCollection
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsNotDisplayed
 import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.junit4.StateRestorationTester
@@ -27,7 +28,9 @@ import androidx.compose.ui.test.performScrollToIndex
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeDown
 import androidx.compose.ui.test.swipeLeft
+import androidx.compose.ui.test.swipeUp
 import androidx.compose.ui.unit.dp
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
@@ -150,7 +153,9 @@ class ExploreListTest {
         viewModel.setQuery("a")
         rule.waitForIdle()
 
-        rule.onNodeWithText("UNLOCKED · ", substring = true).assertExists()
+        val matches =
+            viewModel.uiState.value.unlockedWords.size
+        rule.onNodeWithText("$matches unlocked matches for “a”").assertExists()
         rule.onNodeWithText("soonest first").assertDoesNotExist()
         rule.onAllNodesWithContentDescription("locked,", substring = true).assertCountIsZero()
     }
@@ -167,7 +172,105 @@ class ExploreListTest {
 
         viewModel.setQuery("zzzzzz")
         rule.waitForIdle()
-        rule.onNodeWithText("No words found").assertExists()
+        rule.onNodeWithText("0 unlocked matches for “zzzzzz”").assertExists()
+        rule.onNodeWithText("Locked words are left out of search", substring = true).assertExists()
+    }
+
+    @Test
+    fun searchingForALockedWordFindsNothingAndNeverShowsIt() {
+        val viewModel = viewModel()
+        rule.setContent { Screen(viewModel) }
+        val next =
+            viewModel.uiState.value.lockedWords
+                .first()
+
+        viewModel.setQuery(next.meaning)
+        rule.waitForIdle()
+
+        rule.onNodeWithText("0 unlocked matches", substring = true).assertExists()
+        rule.onAllNodesWithContentDescription("locked,", substring = true).assertCountIsZero()
+    }
+
+    @Test
+    fun chipCountsShowOnlyWhileAContinentIsSelected() {
+        val viewModel = viewModel()
+        rule.setContent { Screen(viewModel) }
+        rule.onNodeWithText("Search 42 unlocked words").assertExists()
+        rule.onNodeWithText("145", useUnmergedTree = true).assertDoesNotExist()
+
+        rule.onNodeWithText("Africa").performClick()
+        rule.onNodeWithText("145", useUnmergedTree = true).assertExists()
+
+        rule.onNodeWithText("All").performClick()
+        assertNull(viewModel.selectedContinent.value)
+    }
+
+    @Test
+    fun searchGolden() {
+        val viewModel = viewModel()
+        rule.setScreenshotContent { ExploreScreen(onOpen = {}, viewModel = viewModel) }
+        rule.onNodeWithText("List").performClick()
+        viewModel.setQuery("tree")
+        rule.mainClock.advanceTimeBy(SETTLE_MS)
+        rule.capture("explore_search")
+    }
+
+    @Test
+    fun filterDarkGolden() {
+        val viewModel = viewModel()
+        rule.setScreenshotContent(darkTheme = true) { ExploreScreen(onOpen = {}, viewModel = viewModel) }
+        rule.onNodeWithText("List").performClick()
+        viewModel.setContinent("Africa")
+        rule.waitForIdle()
+        rule.onNodeWithTag(EXPLORE_LIST_TAG).performScrollToIndex(FILTER_INDEX)
+        rule.mainClock.advanceTimeBy(SETTLE_MS)
+        rule.capture("explore_filter_dark")
+    }
+
+    @Test
+    @Config(qualifiers = "w320dp-h640dp-mdpi", fontScale = 2f)
+    fun atLargeFontOnASmallPhoneTheHeaderScrollsAway() {
+        val viewModel = viewModel()
+        rule.setContent { Box(Modifier.height(SMALL_HEIGHT.dp)) { Screen(viewModel) } }
+        rule.onNodeWithText("List").performClick()
+
+        rule.onNodeWithTag(EXPLORE_LIST_TAG).performTouchInput { swipeUp() }
+        rule.waitForIdle()
+        rule.onNodeWithText("Explore").assertIsNotDisplayed()
+        val list = rule.onNodeWithTag(EXPLORE_LIST_TAG).fetchSemanticsNode()
+        assertEquals(SMALL_HEIGHT, list.size.height)
+
+        repeat(SWIPES_BACK) { rule.onNodeWithTag(EXPLORE_LIST_TAG).performTouchInput { swipeDown() } }
+        rule.waitForIdle()
+        rule.onNodeWithText("Explore").assertIsDisplayed()
+    }
+
+    @Test
+    @Config(qualifiers = "w320dp-h640dp-mdpi", fontScale = 2f)
+    fun atLargeFontDraggingTheHeaderUncoversTheNextUnlockUnderTheMap() {
+        val viewModel = viewModel()
+        rule.setContent { Box(Modifier.height(SMALL_HEIGHT.dp)) { Screen(viewModel) } }
+
+        rule.onNodeWithText("42 of 365 unlocked").performTouchInput {
+            swipeUp(startY = centerY, endY = centerY - SMALL_HEIGHT)
+        }
+        rule.waitForIdle()
+
+        rule.onNodeWithText("Explore").assertIsNotDisplayed()
+        rule.onNodeWithText("Unlocks tomorrow", substring = true).assertIsDisplayed()
+    }
+
+    @Test
+    @Config(qualifiers = "w320dp-h640dp-mdpi")
+    fun atNormalFontTheHeaderStaysPut() {
+        val viewModel = viewModel()
+        rule.setContent { Box(Modifier.height(SMALL_HEIGHT.dp)) { Screen(viewModel) } }
+        rule.onNodeWithText("List").performClick()
+
+        rule.onNodeWithTag(EXPLORE_LIST_TAG).performTouchInput { swipeUp() }
+        rule.waitForIdle()
+
+        rule.onNodeWithText("Explore").assertIsDisplayed()
     }
 
     @Test
@@ -311,6 +414,8 @@ class ExploreListTest {
 
     private companion object {
         const val GOLDEN_INDEX = 40
+        const val FILTER_INDEX = 6
+        const val SWIPES_BACK = 3
         const val CARD_WIDTH = 141
         const val MIN_PILL_HEIGHT = 24
         const val SWIPE = 200f

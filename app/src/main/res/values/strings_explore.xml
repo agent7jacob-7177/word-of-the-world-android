@@ -2,7 +2,20 @@
 <resources>
     <string name="explore_title">Explore</string>
     <string name="explore_search">Search</string>
-    <string name="explore_search_hint">Search words, meanings, languages</string>
+    <plurals name="explore_search_unlocked">
+        <item quantity="one">Search %d unlocked word</item>
+        <item quantity="other">Search %d unlocked words</item>
+    </plurals>
+    <!-- Search result line, e.g. "2 unlocked matches for “tree”". The first part is shown in bold. -->
+    <plurals name="explore_result_matches">
+        <item quantity="one">%d unlocked match</item>
+        <item quantity="other">%d unlocked matches</item>
+    </plurals>
+    <string name="explore_result_for">%1$s for “%2$s”</string>
+    <string name="explore_search_locked_note">Locked words are left out of search: their words and meanings are still hidden.</string>
+    <string name="explore_chip_all">All</string>
+    <string name="explore_chip_north_america">N. America</string>
+    <string name="explore_chip_south_america">S. America</string>
     <string name="explore_clear">Clear search</string>
     <string name="explore_continent">Continent</string>
     <string name="explore_category">Category</string>
@@ -88,5 +101,6 @@
     <string name="explore_section_scope_unlocked">%1$s · %2$d unlocked</string>
     <string name="explore_section_scope_locked">%1$s · %2$d locked</string>
     <string name="explore_section_soonest">soonest first</string>
+    <string name="explore_section_greyed_soonest">greyed, soonest first</string>
     <string name="explore_clear_country">show all countries</string>
 </resources>
