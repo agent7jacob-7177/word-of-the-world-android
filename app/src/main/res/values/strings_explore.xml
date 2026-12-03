@@ -18,4 +18,25 @@
     <string name="explore_map_your_words">Your words on the map</string>
     <string name="explore_learned_badge">learned</string>
     <string name="explore_map_pin">Word on the map</string>
+    <string name="explore_sheet_close">Close sheet</string>
+    <string name="explore_sheet_unlocked_on">Unlocked %1$s</string>
+    <string name="explore_sheet_open_word">Open word →</string>
+    <string name="explore_teaser_unlocks_in">Unlocks in</string>
+    <string name="explore_teaser_unlocks">Unlocks</string>
+    <plurals name="explore_teaser_days">
+        <item quantity="one">%d day</item>
+        <item quantity="other">%d days</item>
+    </plurals>
+    <string name="explore_teaser_note">The word, its language and meaning stay hidden until that day.</string>
+    <string name="explore_tomorrow">Tomorrow</string>
+    <plurals name="explore_in_days">
+        <item quantity="one">in %d day</item>
+        <item quantity="other">in %d days</item>
+    </plurals>
+    <string name="explore_country_title">%1$s · %2$s</string>
+    <string name="explore_country_progress">%1$d of %2$d unlocked · newest first</string>
+    <string name="explore_country_see_all">See all %1$d · %2$s</string>
+    <string name="explore_country_more_unlocked">%1$d more unlocked</string>
+    <string name="explore_country_more_locked">%1$d more locked</string>
+    <string name="explore_locked_card">%1$s, %2$s, locked, %3$s</string>
 </resources>
