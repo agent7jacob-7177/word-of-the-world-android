@@ -126,3 +126,55 @@ Accuracy matters more than code here: LLMs invent etymologies easily. So content
 - **Pro quota** → Sonnet only where local agents struggle.
 
 Documentation: build guide + content pipeline guide in `agent-notes/02_Technical_Guides/`.
+
+## 10. Explore rethink: a map of all 365 words (#337, design only, awaiting Jacob's approval)
+
+Designs: `docs/design/explore/board.jpg` (9 screens), `flow.mp4` (motion), `main.html` (source; `main.html?only=N` shows one
+screen, and each screen's CSS keyframes give the timings). The demo date is Thu 11 Feb 2027 = day 42 of the pack. All copy,
+countries and dates come from `assets/content/pack.json` and the map is `assets/map/countries.json`, projected like
+`Equirectangular.project(…, DisplayLatitudes)`. Nothing has been built yet.
+
+**Why:** Explore lists `DailyWordSelector.pastWords` only, so on day 1 it shows one card and one pin (golden
+`explore_phone.png`), which is the same as Today. Other weaknesses in the current screen: the map card is 120dp tall, and the
+`MapPin` overlay boxes are never offset, so they all stack at the card's top-left. Unselected continent chips hide their
+colour dot, and nothing gives you a reason to come back.
+
+### How each of Jacob's points is met
+| Jacob's point (2026-12-02) | Design |
+|---|---|
+| A world map of all 365 words | Screen 1. A large dark map card (330dp) drawn at 2.5× the card width, with pan and pinch. It opens centred on today's pin. There is one pin per country (103 countries, and India alone has 30 words), and a `5/30` badge appears on countries with 8 or more words. |
+| Unlocked vs locked look | Unlocked: a filled pin in the continent accent with a white ring; today's pin also pulses and carries a "Today" tag. Locked: a hollow ring. A legend shows "42 unlocked ○ 323 locked". |
+| Past and today's words open as now | Screen 2. Tapping a pin opens a peek card (continent gradient, kicker, word, meaning). "Open word →" runs the existing `wordSharedBounds` transition to the unchanged Word page. |
+| Locked pin: teaser with country and continent, word hidden, "unlocks in N days" | Screen 3. The sheet shows the flag, the country, a continent dot, shimmering placeholder bars (always 3, so they don't give away the word's length) and a countdown ring with "Unlocks in 12 days · Tue 23 Feb". It also says "The word, its language and meaning stay hidden until that day." |
+| List view toggle with locked cards | Screen 5. A Map / List segmented toggle. The list shows Unlocked (newest first, today as a wide card), then Locked (soonest first). Locked cards are grey with a dashed outline and show the flag, country, continent and a "Tomorrow" / "in N days" pill. |
+| Search and filters over unlocked words, and say which | Screen 6. **Text search covers unlocked words only.** Locked words are left out and not counted, and the placeholder reads "Search 42 unlocked words". Screen 9: **the continent filter keeps locked cards (greyed)**, because the continent is already public on the teaser. |
+| Progress / collection hook | The "42 of 365 unlocked · 32 countries" line and bar sit under the title. Tapping it opens **Your atlas** (screen 7): a ring, "32 of 103 countries", per-continent bars (Asia 16/145 … South America 2/20), "Coming this week" (flags only) and the next milestone ("50 words on Fri 19 Feb"). An "Unlocks tomorrow · 🇰🇭 Cambodia · Asia" row sits under the map. |
+| Empty-ish first-day state | Screen 8 (Fri 1 Jan 2027). Only 木漏れ日 (Japan) is lit and the other 364 pins are hollow. A one-time coach mark sits under the pin: "Every pin is one of the 365 words. One unlocks each day." Tomorrow's teaser shows Portugal · Europe. |
+| Country with many words | Screen 4 (dark). Tapping India opens a sheet: "5 of 30 unlocked", unlocked cards first, then locked teasers, and "See all 30". |
+| Light and dark | Screens 4 and 9 are dark. The map stays on a dark card in both themes (as #149 does), and every colour is a `Theme.kt` role or a `ContinentPalette` stop. |
+
+New compared with today's app: locked words, per-country clusters, pan/zoom, the peek/teaser/country sheets, the Map/List toggle, the Atlas screen, the coach mark and the next-unlock row. Unchanged: the Word page, the shared-bounds transition, the search fields (word, transliteration, meaning, language), continent chips, the "✓ learned" badge and the Passport stamps.
+
+### Open decisions (my recommendation first)
+1. **What a pin tap does.** I recommend a peek card, then "Open word" (as designed). The alternative is opening the Word page directly. Pins are close together on a pannable map, and the peek card makes a mis-tap cheap.
+2. **Teaser fields.** I recommend country, continent and unlock date only. The language would give the word away for most countries; the category is a possible extra hint.
+3. **Search vs locked words.** I recommend excluding locked words *and* not counting them, because a count like "2 locked matches for *rain*" leaks the meanings. The continent filter keeps locked cards greyed.
+4. **List order.** I recommend unlocked newest first, then locked soonest first. The alternative is one calendar-ordered list.
+5. **After day 365** (the schedule wraps): everything stays unlocked and the atlas shows "365 of 365 · complete", with no re-locking. Words added later by a pack update become locked pins by their schedule position.
+6. **Before launch** (now until 1 Jan 2027): Explore uses the same rule as Today. The unlocked set is `pastWords()` (today's word only), so it looks like screen 8.
+7. **Map fit.** I recommend 2.5× width with pan and pinch. Fitting the whole world in the card (332×133dp) makes 103 pins untappable.
+8. **What progress counts.** Explore counts *unlocked* (calendar). Passport keeps *stamped* (quiz). Learned marks keep their badge. I recommend not merging these.
+9. **Where the atlas lives.** I recommend a screen pushed from the progress line. The alternative is a third tab inside Passport.
+10. **Map/List choice.** I recommend remembering it for the session only (`rememberSaveable`) rather than a new setting.
+
+### Build tasks (one PR each; gate: `./gradlew assembleDebug lintDebug ktlintCheck detekt testDebugUnitTest verifyRoborazziDebug`)
+| # | Task | Files | Size | Done when |
+|---|---|---|---|---|
+| E1 | Calendar model: `DailyWordSelector.calendar(pack, today): List<ScheduledWord(word, dayIndex, unlockDate, unlocked)>`, with `pastWords` kept for Today | `domain/DailyWordSelector.kt`, `DailyWordSelectorTest.kt` | S | Tests cover day 1, day 42, pre-launch, day ≥ 365 (all unlocked) and pack updates |
+| E2 | `ExploreUiState`: unlocked/locked lists, country clusters (`iso`, lat/lon of the first word, unlocked/total), per-continent progress, next unlock. Text search filters unlocked words only, and the continent filter applies to both | `ui/explore/ExploreViewModel.kt`, `ExploreViewModelTest.kt` | M | VM tests for the search exclusion, filter, clusters and counts |
+| E3 | Map mode: `ExploreMap` (canvas pins drawn with the same projection as `WorldMap`, today pulse and tag, count badges, pan and pinch via `transformable`, opens centred on today, tap hit-testing within 24dp). Delete the stacked `MapPin` boxes | `ui/explore/ExploreMap.kt`, `ui/map/WorldMap.kt` (expose projection/pan), `strings_explore.xml` | L | Goldens `explore_map` (light/dark) and `explore_first_day`; each cluster is a TalkBack node ("India, 5 of 30 unlocked"); reduce motion respected |
+| E4 | Sheets: unlocked peek → `onOpen(id)`, locked teaser with countdown ring, country sheet | `ui/explore/ExploreSheets.kt` | M | Goldens `explore_peek`, `explore_locked_teaser`, `explore_country_dark`; the teaser never renders word, language or meaning (test) |
+| E5 | List mode: Map/List toggle, sections, `LockedWordCard` | `ui/explore/ExploreScreen.kt`, `ui/explore/LockedWordCard.kt` | M | Goldens `explore_list` and `explore_list_dark`; the toggle state survives rotation |
+| E6 | Search and filter copy: "Search N unlocked words", the result line, the locked note, chip counts and the dot visible when unselected | `ExploreScreen.kt`, `strings_explore.xml` | S | Goldens `explore_search` and `explore_filter_dark` |
+| E7 | Progress line + Atlas screen (ring, continent bars, coming this week, milestone) | `ui/explore/AtlasScreen.kt`, `ui/navigation/*`, `strings_explore.xml` | M | Goldens `atlas` (light/dark); navigating back returns to Explore with its state kept |
+| E8 | First-day coach mark (`exploreCoachSeen` in `SettingsRepository`) + "Unlocks tomorrow" row | `SettingsRepository.kt`, `ExploreScreen.kt` | S | The mark shows once, and "Got it" persists it (test) |
