@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Orbit W: adaptive icon foreground, inside the 66dp safe zone of the 108dp canvas -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M25.81,64.26 A30,10 -20 0,1 82.19,43.74"
+        android:strokeColor="#FFC0C5FF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:strokeAlpha="0.75" />
+    <path
+        android:pathData="M35,39 L44,69 L54,46 L64,69 L73,39"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="7.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M25.81,64.26 A30,10 -20 0,0 82.19,43.74"
+        android:strokeColor="#FFC0C5FF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M26.2962,67.5844 A5,5 0 1,0 36.2962,67.5844 A5,5 0 1,0 26.2962,67.5844 Z"
+        android:fillColor="#FFFFB59C" />
+</vector>
