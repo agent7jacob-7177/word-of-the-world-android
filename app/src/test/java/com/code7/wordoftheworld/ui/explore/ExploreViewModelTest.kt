@@ -3,6 +3,7 @@
 package com.code7.wordoftheworld.ui.explore
 
 import androidx.room.Room
+import com.code7.wordoftheworld.data.pack.Continent
 import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.user.UserRepository
@@ -558,6 +559,30 @@ class ExploreViewModelTest {
             val continents = vm.availableContinents.value
             assertTrue("Expected at least 1 continent", continents.isNotEmpty())
             assertEquals(continents, continents.sorted())
+        }
+
+    @Test
+    fun everyContinentChipFilters() =
+        runTest {
+            // Chips must use the same label the filter matches (multi-word continents broke before).
+            val vm = createViewModel(LocalDate.of(2027, 1, 3))
+            testDispatcher.scheduler.advanceUntilIdle()
+            val chips = vm.availableContinents.value
+            assertEquals(
+                chips.toSet(),
+                Continent.entries
+                    .map { ExploreViewModel.label(it) }
+                    .filter { it in chips }
+                    .toSet(),
+            )
+            for (chip in chips) {
+                vm.setContinent(chip)
+                testDispatcher.scheduler.advanceUntilIdle()
+                val state = vm.uiState.value
+                val shown = state.unlockedWords.map { it.word } + state.lockedWords.map { it.word }
+                assertTrue("chip $chip should match words", shown.isNotEmpty())
+                assertTrue("chip $chip filters", shown.all { ExploreViewModel.label(it.continent) == chip })
+            }
         }
 
     // ── Empty query ──────────────────────────────────────────────────────────

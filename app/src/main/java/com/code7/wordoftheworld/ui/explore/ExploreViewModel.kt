@@ -115,13 +115,9 @@ class ExploreViewModel(
             .map { pack ->
                 pack
                     ?.let { DailyWordSelector.calendar(it, clock()) }
-                    ?.mapNotNull { sw ->
-                        sw.word.continent.name
-                            .lowercase()
-                            .replace(
-                                '_',
-                                ' ',
-                            ).replaceFirstChar { it.titlecase(Locale.ROOT) }
+                    ?.map { sw ->
+                        // Same label the filter matches on (agent07 review fix: was "North america").
+                        label(sw.word.continent)
                     }?.distinct()
                     ?.sorted()
                     ?: emptyList()
