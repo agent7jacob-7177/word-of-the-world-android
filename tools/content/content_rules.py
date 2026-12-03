@@ -444,9 +444,39 @@ def normalize_word(word: dict, raw: dict) -> dict:
     return word
 
 
+# ── Audio ───────────────────────────────────────────────────────────────────
+
+AUDIO_DIR = "audio"
+# Licences a bundled clip may carry; the credit fields must be filled for every one of them.
+AUDIO_LICENCES = re.compile(r"^(?:CC0|Public domain|CC BY(?:-SA)? \d\.\d(?: [a-z]{2})?)$")
+AUDIO_CREDIT_FIELDS = ("file", "source_url", "author", "licence", "licence_url")
+
+
+def audio_file_for(word_id: str) -> str:
+    """Path of a word's clip, relative to the app's assets directory."""
+    return f"{AUDIO_DIR}/{word_id}.ogg"
+
+
+def audio_problems(word: dict) -> list[str]:
+    """A clip without full credit data, or with a licence the app cannot ship, makes the word invalid."""
+    audio = word.get("audio")
+    if audio is None:
+        return []
+    if not isinstance(audio, dict):
+        return ["audio: not an object"]
+    out = [f"audio: clip has no {k}" for k in AUDIO_CREDIT_FIELDS if not str(audio.get(k) or "").strip()]
+    if audio.get("file") and audio["file"] != audio_file_for(str(word.get("id"))):
+        out.append(f"audio.file is {audio['file']!r}, expected {audio_file_for(str(word.get('id')))!r}")
+    if audio.get("licence") and not AUDIO_LICENCES.match(audio["licence"]):
+        out.append(f"audio.licence not allowed: {audio['licence']!r}")
+    if not isinstance(audio.get("modified"), bool):
+        out.append("audio: clip has no modified flag")
+    return out
+
+
 def problems(word: dict) -> list[str]:
     """Rule breaches that make a word invalid. Expects the fields the schema requires; skips broken ones."""
-    out = speakers_problems(word)
+    out = speakers_problems(word) + audio_problems(word)
     if _well_formed(word.get("etymology")):
         status, reason = order_status(word)
         if status == "wrong":

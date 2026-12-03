@@ -13,6 +13,7 @@ Every content tool and the app follow this file. Change it first, then the code.
 | 4 | human/Opus review | words + review | review.status = `approved` |
 | 5 | `tools/content/validate.py` | `content/words/*.json` | exit 0/1 |
 | 6 | `tools/content/build_pack.py` | wordlist + approved words | `app/src/main/assets/content/pack.json` |
+| 7 | `tools/content/audio.py` | pack + Wikimedia Commons | `app/src/main/assets/audio/<id>.ogg`; `audio` in `content/words/<id>.json`, then step 6 again |
 
 `content/wordlist.csv` has the candidate CSV columns plus a leading `day` column (1..365, the schedule order).
 All tools are Python 3.12 stdlib + `jsonschema` (+ `pytest` for tests). Network calls send
@@ -61,8 +62,43 @@ Text is plain (templates expanded, HTML stripped), each field at most 4000 chara
 | `related_english` | array of string | may be empty |
 | `sources` | array ≥ 1 | `{ "title", "url", "license": "CC BY-SA 4.0", "revid": int }` |
 | `review` | object | `status` enum draft, checked, approved; `drafted_by`, `checked_by`, `approved_by` (string or null); `flags` (array of string; fact-check findings, plus `etymology-order-verified`) |
+| `audio` | object, optional | bundled pronunciation clip; omitted when the word has none. See Pronunciation audio |
 
 No other fields (`additionalProperties: false` everywhere).
+
+### Pronunciation audio (`audio`)
+
+```json
+"audio": {
+  "file": "audio/saudade-por.ogg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q5146_(por)-MedK1-saudade.wav",
+  "author": "MedK1",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "modified": true
+}
+```
+
+| Field | Rules |
+|---|---|
+| `file` | `audio/<id>.ogg`, relative to `app/src/main/assets/`; Ogg Opus, mono, 32 kbps |
+| `source_url` | the Wikimedia Commons file page, `https://commons.wikimedia.org/wiki/File:…` |
+| `author` | the creator to credit (for Lingua Libre files the speaker), not the uploader; not blank |
+| `licence` | `CC0`, `Public domain`, `CC BY x.y` or `CC BY-SA x.y` (optionally with a port, e.g. `CC BY 2.0 fr`); nothing else ships |
+| `licence_url` | https link to the licence deed (for `Public domain`, the Commons file page, which states why) |
+| `modified` | `true` when the clip was changed from the Commons file (normalised, trimmed, re-encoded) |
+
+All six fields are required once `audio` is present: a clip without credit data FAILs `validate.py` and
+`build_pack.py`. For the bundled pack (`assets/content/pack.json`) `validate.py` also FAILs a word whose clip file
+is missing or empty and WARNs on clips no word uses.
+
+`tools/content/audio.py` chooses the file: its name must state the word's language (Lingua Libre `LL-Q… (xxx)-`
+or a prefix such as `De-`), or Wiktionary must link it from the word's own language section; the name must be the
+word itself, not a phrase containing it; licences rank CC0/public domain, then CC BY, then CC BY-SA, Lingua Libre
+first on ties. It peak-normalises to −1 dBFS, trims leading and trailing silence below −45 dB, and encodes Ogg Opus
+32 kbps mono 48 kHz. `docs/audio/NOTICE.md` lists every clip with its credit and the change made; the CC BY-SA clips
+are offered under the same licence. The app plays the clip when the word has one and the file is in the APK,
+otherwise device TTS (labelled as a synthetic voice); it never downloads audio.
 
 ## Content rules
 
