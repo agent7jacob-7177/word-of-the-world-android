@@ -33,6 +33,9 @@ import java.util.Locale
  * @property unlockedCount total number of unlocked words.
  * @property totalCount total number of words in the pack.
  * @property unlockedCountries number of unique countries with unlocked words.
+ * @property totalCountries number of unique countries in the whole calendar.
+ * @property comingWeek locked words unlocking in the next seven days, soonest first; ignores search and filters.
+ * @property nextMilestone the next round number of unlocked words (null once all are unlocked).
  * @property todayIso the country (ISO 3166-1 alpha-2) of today's word, for the map's "Today" pin.
  */
 data class ExploreUiState(
@@ -46,6 +49,24 @@ data class ExploreUiState(
     val unlockedCountries: Int = 0,
     val filteredUnlockedCount: Int = 0,
     val todayIso: String? = null,
+    val totalCountries: Int = 0,
+    val comingWeek: List<ComingDay> = emptyList(),
+    val nextMilestone: Milestone? = null,
+) {
+    val complete: Boolean get() = totalCount > 0 && unlockedCount >= totalCount
+}
+
+/** A day of "Coming this week". Only the country is public before the unlock date. */
+data class ComingDay(
+    val date: LocalDate,
+    val countryIso: String,
+    val countryName: String,
+)
+
+/** [words] will be unlocked on [date]. */
+data class Milestone(
+    val words: Int,
+    val date: LocalDate,
 )
 
 /** A word that is still locked. */
@@ -324,7 +345,29 @@ class ExploreViewModel(
                     }.toSet()
                     .size
 
+            val comingWeek =
+                calendar
+                    .filter { !it.unlocked && !it.unlockDate.isAfter(today.plusDays(DAYS_AHEAD)) }
+                    .map { sw ->
+                        val region =
+                            sw.word.regions
+                                .firstOrNull()
+                        ComingDay(sw.unlockDate, region?.countryIso2.orEmpty(), region?.name.orEmpty())
+                    }
+
+            // Every 50 words, then the full calendar. The calendar is in day order, so entry n-1 unlocks the nth word.
+            val nextMilestone =
+                if (unlockedCount < totalCount) {
+                    val words = minOf((unlockedCount / MILESTONE_STEP + 1) * MILESTONE_STEP, totalCount)
+                    Milestone(words, calendar[words - 1].unlockDate)
+                } else {
+                    null
+                }
+
             ExploreUiState(
+                totalCountries = countryClusters.size,
+                comingWeek = comingWeek,
+                nextMilestone = nextMilestone,
                 unlockedWords = unlockedEntries,
                 lockedWords = lockedEntries,
                 countryClusters = countryClusters,
@@ -368,6 +411,9 @@ class ExploreViewModel(
     }
 
     companion object {
+        private const val DAYS_AHEAD = 7L
+        private const val MILESTONE_STEP = 50
+
         /** The pack's own spelling (the enum's @SerialName), e.g. "Europe", "nature". */
         fun label(value: Continent): String =
             kotlinx.serialization.json.Json

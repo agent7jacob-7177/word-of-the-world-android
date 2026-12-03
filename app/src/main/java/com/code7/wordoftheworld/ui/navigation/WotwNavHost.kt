@@ -35,6 +35,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.offset
+import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
@@ -49,7 +50,9 @@ import com.code7.wordoftheworld.domain.quiz.Progress
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.ui.appViewModelFactory
 import com.code7.wordoftheworld.ui.detail.DetailScreen
+import com.code7.wordoftheworld.ui.explore.AtlasScreen
 import com.code7.wordoftheworld.ui.explore.ExploreScreen
+import com.code7.wordoftheworld.ui.explore.ExploreViewModel
 import com.code7.wordoftheworld.ui.exploreViewModel
 import com.code7.wordoftheworld.ui.passport.PassportScreen
 import com.code7.wordoftheworld.ui.quiz.QuizScreen
@@ -66,6 +69,10 @@ object TodayRoute
 
 @Serializable
 object ExploreRoute
+
+/** "Your atlas", pushed from Explore's progress line. */
+@Serializable
+object AtlasRoute
 
 @Serializable
 object PassportRoute
@@ -108,8 +115,7 @@ private fun TodayDestination(
         return
     }
     val vm =
-        viewModel ?: androidx.lifecycle.viewmodel.compose
-            .viewModel<TodayViewModel>(factory = appViewModelFactory())
+        viewModel ?: viewModel<TodayViewModel>(factory = appViewModelFactory())
     val state by vm.uiState.collectAsState(TodayViewModel.TodayUiState.Loading)
     // Streak, XP and "done" are judged against the day of the word on screen.
     val date = (state as? TodayViewModel.TodayUiState.Ready)?.date ?: LocalDate.now()
@@ -170,6 +176,11 @@ fun WotwNavHost(
             ) {
                 BottomBar(navBarItems, selectedItem) { index, item ->
                     selectedItem = index
+                    // On the atlas, the Explore tab goes back to Explore; restoring would reopen the atlas.
+                    if (item.route == ExploreRoute && backStackEntry?.destination?.hasRoute<AtlasRoute>() == true) {
+                        navController.popBackStack()
+                        return@BottomBar
+                    }
                     navController.navigate(item.route) {
                         popUpTo(navController.graph.startDestinationId) { saveState = true }
                         launchSingleTop = true
@@ -225,8 +236,16 @@ private fun WotwNavGraph(
                 ExploreScreen(
                     onOpen = { navController.navigate(DetailRoute(it)) },
                     viewModel = exploreViewModel(),
+                    onOpenAtlas = { navController.navigate(AtlasRoute) { launchSingleTop = true } },
                 )
             }
+        }
+        composable<AtlasRoute> { entry ->
+            // Explore's own ViewModel: it sits below on the back stack and keeps its search and filter.
+            val explore = remember(entry) { navController.getBackStackEntry<ExploreRoute>() }
+            val viewModel = viewModel<ExploreViewModel>(viewModelStoreOwner = explore, factory = appViewModelFactory())
+            val state by viewModel.uiState.collectAsState()
+            AtlasScreen(uiState = state, onBack = { navController.popBackStack() })
         }
         composable<PassportRoute> {
             PassportScreen(onOpenWord = { navController.navigate(DetailRoute(it)) })
