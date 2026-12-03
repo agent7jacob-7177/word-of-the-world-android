@@ -123,4 +123,14 @@ class SettingsRepositoryTest {
             repository.setNotificationTime(expected)
             assertEquals(expected, repository.notificationTime.first())
         }
+
+    @Test
+    fun exploreCoachSeen_startsFalseAndPersists() =
+        runTest {
+            val store = createDataStore("settings11")
+            val repository = SettingsRepository(store)
+            assertEquals(false, repository.exploreCoachSeen.first())
+            repository.setExploreCoachSeen()
+            assertEquals(true, SettingsRepository(store).exploreCoachSeen.first())
+        }
 }

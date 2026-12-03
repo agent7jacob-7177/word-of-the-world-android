@@ -28,6 +28,7 @@ class SettingsRepository(
         private val THEME_MODE_KEY = intPreferencesKey("theme_mode")
         private val PACK_ETAG_KEY = stringPreferencesKey("pack_etag")
         private val WELCOME_SEEN_KEY = booleanPreferencesKey("welcome_seen")
+        private val EXPLORE_COACH_SEEN_KEY = booleanPreferencesKey("explore_coach_seen")
 
         fun create(context: Context): SettingsRepository = SettingsRepository(context.settingsDataStore)
     }
@@ -67,6 +68,22 @@ class SettingsRepository(
             dataStore.updateData { prefs ->
                 prefs.toMutablePreferences().also { mutable ->
                     mutable[WELCOME_SEEN_KEY] = true
+                }
+            }
+        }
+    }
+
+    /** True once Explore's first-day coach mark has been dismissed with "Got it". */
+    val exploreCoachSeen: Flow<Boolean> =
+        dataStore.data.map { prefs ->
+            prefs[EXPLORE_COACH_SEEN_KEY] ?: false
+        }
+
+    suspend fun setExploreCoachSeen() {
+        withContext(io) {
+            dataStore.updateData { prefs ->
+                prefs.toMutablePreferences().also { mutable ->
+                    mutable[EXPLORE_COACH_SEEN_KEY] = true
                 }
             }
         }

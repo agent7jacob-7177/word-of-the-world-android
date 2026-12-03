@@ -3,16 +3,19 @@ package com.code7.wordoftheworld.screenshots
 import android.content.Context
 import android.provider.Settings
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import com.code7.wordoftheworld.data.pack.AssetPackSource
 import com.code7.wordoftheworld.data.pack.PackRepository
+import com.code7.wordoftheworld.data.settings.SettingsRepository
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
 import com.code7.wordoftheworld.ui.explore.ExploreScreen
 import com.code7.wordoftheworld.ui.explore.ExploreViewModel
 import com.code7.wordoftheworld.ui.map.MapRepository
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.Json
 import org.junit.After
@@ -65,14 +68,30 @@ class ExploreMapScreenshotTest {
     fun exploreFirstDay() {
         setAnimatorScale(0f)
         composeTestRule.mainClock.autoAdvance = false
-        render("explore_first_day", FIRST_DAY, darkTheme = false, entranceMs = 0L)
+        render("explore_first_day", FIRST_DAY, darkTheme = false, entranceMs = 0L, settings = unseenCoach())
     }
+
+    /** The CI emulator's size at the largest font: the legend stacks instead of wrapping letter by letter. */
+    @Test
+    @Config(qualifiers = "w320dp-h640dp-mdpi", fontScale = 2f)
+    fun exploreSmallLargeFont() {
+        setAnimatorScale(0f)
+        composeTestRule.mainClock.autoAdvance = false
+        render("explore_small_large_font", DAY_42, darkTheme = false, entranceMs = 0L)
+    }
+
+    private fun unseenCoach() =
+        SettingsRepository(
+            PreferenceDataStoreFactory.create { File(tmp.root, "coach.preferences_pb") },
+            Dispatchers.Unconfined,
+        )
 
     private fun render(
         name: String,
         today: LocalDate,
         darkTheme: Boolean,
         entranceMs: Long = ENTRANCE_MS,
+        settings: SettingsRepository? = null,
     ) {
         val pack =
             PackRepository(
@@ -88,7 +107,11 @@ class ExploreMapScreenshotTest {
         }
         val viewModel =
             ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined), clock = { today })
-        composeTestRule.setScreenshotContent(darkTheme) { ExploreScreen(onOpen = {}, viewModel = viewModel) }
+        // Read before the first frame, so a golden never races the preferences file.
+        settings?.let { runBlocking { it.exploreCoachSeen.first() } }
+        composeTestRule.setScreenshotContent(darkTheme) {
+            ExploreScreen(onOpen = {}, viewModel = viewModel, settings = settings)
+        }
         repeat(SETTLE_FRAMES) { composeTestRule.mainClock.advanceTimeByFrame() }
         composeTestRule.mainClock.advanceTimeBy(entranceMs)
         composeTestRule.capture(name)
