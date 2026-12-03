@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Talking Globe: adaptive icon background -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0 L108,0 L108,108 L0,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0"
+                android:endX="108" android:endY="108">
+                <item android:offset="0" android:color="#FF0F7C6B" />
+                <item android:offset="1" android:color="#FF005139" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M-4,26 A34,34 0 1,0 64,26 A34,34 0 1,0 -4,26 Z"
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.08" />
+</vector>
