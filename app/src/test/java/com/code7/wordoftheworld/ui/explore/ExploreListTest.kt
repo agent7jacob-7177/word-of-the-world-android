@@ -42,7 +42,6 @@ import com.code7.wordoftheworld.data.user.WotwDatabase
 import com.code7.wordoftheworld.screenshots.capture
 import com.code7.wordoftheworld.screenshots.setScreenshotContent
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
-import com.github.takahirom.roborazzi.captureRoboImage
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import kotlinx.serialization.json.Json
@@ -233,14 +232,11 @@ class ExploreListTest {
     fun atLargeFontOnASmallPhoneTheHeaderScrollsAway() {
         val viewModel = viewModel()
         rule.setContent { Box(Modifier.height(SMALL_HEIGHT.dp)) { Screen(viewModel) } }
-        rule.onRoot().captureRoboImage("build/e6/small_2x_map.png")
         rule.onNodeWithText("List").performClick()
-        rule.onRoot().captureRoboImage("build/e6/small_2x.png")
 
         rule.onNodeWithTag(EXPLORE_LIST_TAG).performTouchInput { swipeUp() }
         rule.waitForIdle()
         rule.onNodeWithText("Explore").assertIsNotDisplayed()
-        rule.onRoot().captureRoboImage("build/e6/small_2x_scrolled.png")
         val list = rule.onNodeWithTag(EXPLORE_LIST_TAG).fetchSemanticsNode()
         assertEquals(SMALL_HEIGHT, list.size.height)
 
@@ -270,7 +266,6 @@ class ExploreListTest {
         val viewModel = viewModel()
         rule.setContent { Box(Modifier.height(SMALL_HEIGHT.dp)) { Screen(viewModel) } }
         rule.onNodeWithText("List").performClick()
-        rule.onRoot().captureRoboImage("build/e6/small_1x.png")
 
         rule.onNodeWithTag(EXPLORE_LIST_TAG).performTouchInput { swipeUp() }
         rule.waitForIdle()
