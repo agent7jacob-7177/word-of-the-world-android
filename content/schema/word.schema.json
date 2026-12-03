@@ -237,6 +237,39 @@
         }
       },
       "required": ["status", "drafted_by", "checked_by", "approved_by", "flags"]
+    },
+    "audio": {
+      "description": "Optional bundled pronunciation clip. Omit the field when the word has no clip.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "file": {
+          "type": "string",
+          "pattern": "^audio/[a-z0-9]+(-[a-z0-9]+)*\\.ogg$"
+        },
+        "source_url": {
+          "type": "string",
+          "pattern": "^https://commons\\.wikimedia\\.org/wiki/File:\\S+$"
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "pattern": "\\S"
+        },
+        "licence": {
+          "type": "string",
+          "pattern": "^(CC0|Public domain|CC BY(-SA)? [0-9]\\.[0-9]( [a-z]{2})?)$"
+        },
+        "licence_url": {
+          "type": "string",
+          "pattern": "^https://\\S+$"
+        },
+        "modified": {
+          "type": "boolean"
+        }
+      },
+      "required": ["file", "source_url", "author", "licence", "licence_url", "modified"]
     }
   },
   "required": [

@@ -91,5 +91,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/lavash-hye.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Hy-%D5%AC%D5%A1%D5%BE%D5%A1%D5%B7.ogg",
+    "author": "Azniv Stepanian (WMAM)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

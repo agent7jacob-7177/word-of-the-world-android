@@ -74,5 +74,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/mallige-kan.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q33673_(kan)-AnshulBhagwat-%E0%B2%AE%E0%B2%B2%E0%B3%8D%E0%B2%B2%E0%B2%BF%E0%B2%97%E0%B3%86.wav",
+    "author": "AnshulBhagwat",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modified": true
   }
 }

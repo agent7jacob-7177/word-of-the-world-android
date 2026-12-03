@@ -82,5 +82,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/kombinowac-pol.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q809_(pol)-Olaf-kombinowa%C4%87.wav",
+    "author": "Olaf",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modified": true
   }
 }

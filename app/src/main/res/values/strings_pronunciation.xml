@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Under the "Say it" pill: which voice the word is said in. -->
+    <string name="voice_native">Native speaker recording</string>
+    <!-- %1$s: the recording's author on Wikimedia Commons, %2$s: its licence, e.g. "CC BY-SA 4.0". -->
+    <string name="voice_credit">Recorded by %1$s · %2$s</string>
+    <string name="voice_credit_open">Open the recording on Wikimedia Commons</string>
+    <string name="voice_synthetic">Synthetic voice</string>
+</resources>

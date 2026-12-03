@@ -85,5 +85,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b; region/family metadata accepted by agent07",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/baraka-arb.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Rashed_Aljahdali-%D8%A8%D8%B1%D9%83%D8%A9.wav",
+    "author": "Rashed Aljahdali",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "modified": true
   }
 }

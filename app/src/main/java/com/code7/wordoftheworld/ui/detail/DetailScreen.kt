@@ -25,6 +25,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
+import com.code7.wordoftheworld.domain.Voice
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.share.rememberShareAction
 import com.code7.wordoftheworld.ui.detailViewModel
@@ -102,20 +103,18 @@ private fun ReadyContent(
 ) {
     val isFavorite by viewModel.isFavorite.collectAsState()
     val isLearned by viewModel.isLearned.collectAsState()
-    val pronouncerReady by viewModel.pronouncerReady.collectAsState()
+    val voice by viewModel.voice.collectAsState()
     val uriHandler = LocalUriHandler.current
     val share = rememberShareAction()
     val word = state.word
-    val iso = word.language.iso6393
-    val canSpeak =
-        remember(viewModel, pronouncerReady, iso) { pronouncerReady && viewModel.pronouncer.isAvailable(iso) }
     val actions =
         WordPageActions(
             onBack = onBack,
             onToggleFavorite = viewModel::toggleFavorite,
-            onPronounce = if (canSpeak) ({ viewModel.pronouncer.speak(word.word, iso) }) else null,
+            onPronounce = if (voice != null) viewModel::pronounce else null,
             onShare = { share(word) },
             onPractice = onPractice,
+            voice = voice ?: Voice.Synthetic,
         )
     val listState = rememberLazyListState()
     val heroOnTop by remember(listState) { derivedStateOf { listState.firstVisibleItemIndex == 0 } }

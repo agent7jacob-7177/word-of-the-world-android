@@ -96,5 +96,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/shule-swh.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sw-ke-shule.flac",
+    "author": "Waithera Were",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

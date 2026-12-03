@@ -109,5 +109,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/waldeinsamkeit-deu.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:De-Waldeinsamkeit.ogg",
+    "author": "Jeuwre",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

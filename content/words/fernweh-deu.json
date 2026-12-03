@@ -92,5 +92,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/fernweh-deu.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:De-at-Fernweh.ogg",
+    "author": "Priwo",
+    "licence": "Public domain",
+    "licence_url": "https://commons.wikimedia.org/wiki/File:De-at-Fernweh.ogg",
+    "modified": true
   }
 }

@@ -99,5 +99,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/ceebu-jen-wol.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Wo-ceebu_j%C3%ABn.ogg",
+    "author": "Mamadou Sy",
+    "licence": "CC BY 2.0 fr",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0/fr/",
+    "modified": true
   }
 }

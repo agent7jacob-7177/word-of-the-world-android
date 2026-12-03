@@ -169,6 +169,21 @@ data class Source(
     val revid: Int,
 )
 
+/** A bundled pronunciation clip and its credit (`audio` in docs/CONTENT_FORMAT.md). */
+@Serializable
+data class Audio(
+    /** Path relative to the app's assets, e.g. `audio/saudade-por.ogg`. */
+    val file: String,
+    /** The Wikimedia Commons file page. */
+    @SerialName("source_url")
+    val sourceUrl: String,
+    val author: String,
+    val licence: String,
+    @SerialName("licence_url")
+    val licenceUrl: String,
+    val modified: Boolean,
+)
+
 @Serializable
 data class Word(
     val id: String,
@@ -192,6 +207,8 @@ data class Word(
     val relatedEnglish: List<String>,
     val sources: List<Source>,
     val review: Review,
+    /** Null when the word has no bundled clip. */
+    val audio: Audio? = null,
 )
 
 @Serializable

@@ -84,5 +84,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b; region/family metadata accepted by agent07",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/sabr-arb.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Zinou2go-%D8%B5%D8%A8%D8%B1.wav",
+    "author": "Zinou2go",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modified": true
   }
 }

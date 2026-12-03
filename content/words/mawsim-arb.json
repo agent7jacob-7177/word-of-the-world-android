@@ -92,5 +92,13 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "audio": {
+    "file": "audio/mawsim-arb.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q13955_(ara)-Fjmustak-%D9%85%D9%88%D8%B3%D9%85.wav",
+    "author": "Fjmustak",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modified": true
   }
 }

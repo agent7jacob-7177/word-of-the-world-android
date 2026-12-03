@@ -5,7 +5,7 @@ A native Android app that introduces one new word from a world language each day
 ## Features
 
 - **Today screen** — word in native script, transliteration, IPA, part of speech, meaning, example sentence
-- **Pronunciation** — Text-to-Speech when the device has the language's voice; IPA always shown
+- **Pronunciation** — native-speaker recordings from Wikimedia Commons for about a third of the words, otherwise Text-to-Speech when the device has the language's voice; IPA always shown
 - **Origin timeline** — etymology stages with eras (e.g. Proto-Indo-European → Sanskrit → Hindi → English)
 - **World map** — offline map highlighting where the word is spoken
 - **Explore** — archive of past words, filter by continent or language family, search
@@ -38,3 +38,4 @@ All checks must pass before merging.
 
 - Code: MIT
 - Word content: CC BY-SA 4.0 (derived from Wiktionary / Wikipedia)
+- Pronunciation clips (`app/src/main/assets/audio/`): from Wikimedia Commons, each under its own licence (CC0, CC BY or CC BY-SA), trimmed and re-encoded; credits, licences and the changes made are in [docs/audio/NOTICE.md](docs/audio/NOTICE.md)

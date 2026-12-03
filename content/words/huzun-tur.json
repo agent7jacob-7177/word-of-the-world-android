@@ -78,5 +78,13 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "audio": {
+    "file": "audio/huzun-tur.ogg",
+    "source_url": "https://commons.wikimedia.org/wiki/File:LL-Q256_(tur)-Veravi95-h%C3%BCz%C3%BCn.wav",
+    "author": "Veravi95",
+    "licence": "CC0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "modified": true
   }
 }
