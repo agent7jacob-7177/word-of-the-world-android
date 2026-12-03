@@ -1,9 +1,15 @@
+@file:Suppress("TooManyFunctions", "LongMethod")
+
 package com.code7.wordoftheworld.ui.explore
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.code7.wordoftheworld.data.pack.Continent
 import com.code7.wordoftheworld.data.pack.PackRepository
+import com.code7.wordoftheworld.data.pack.Word
+import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.domain.DailyWordSelector
+import com.code7.wordoftheworld.domain.ScheduledWord
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -13,11 +19,83 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 import java.text.Normalizer
 import java.time.LocalDate
+import java.time.format.DateTimeFormatter
 import java.util.Locale
+
+/**
+ * Aggregated UI state for the Explore screen.
+ *
+ * @property unlockedWords unlocked words, newest first.
+ * @property lockedWords locked words, soonest first.
+ * @property countryClusters country clusters with unlock info.
+ * @property continentProgress per-continent progress.
+ * @property nextUnlock the next word to unlock (or null if all unlocked).
+ * @property unlockedCount total number of unlocked words.
+ * @property totalCount total number of words in the pack.
+ * @property unlockedCountries number of unique countries with unlocked words.
+ */
+data class ExploreUiState(
+    val unlockedWords: List<WordEntry> = emptyList(),
+    val lockedWords: List<LockedWordEntry> = emptyList(),
+    val countryClusters: List<CountryCluster> = emptyList(),
+    val continentProgress: List<ContinentProgress> = emptyList(),
+    val nextUnlock: NextUnlock? = null,
+    val unlockedCount: Int = 0,
+    val totalCount: Int = 0,
+    val unlockedCountries: Int = 0,
+    val filteredUnlockedCount: Int = 0,
+)
+
+/** A word that is still locked. */
+data class LockedWordEntry(
+    val word: Word,
+    val unlockDate: LocalDate,
+    val daysUntilUnlock: Int,
+) {
+    val id: String get() = word.id
+    val wordText: String get() = word.word
+    val meaning: String get() = word.meaning
+    val languageName: String get() = word.language.name
+    val countryName: String get() = word.regions.firstOrNull()?.name ?: ""
+    val countryIso: String get() = word.regions.firstOrNull()?.countryIso2 ?: ""
+}
+
+/** A cluster of words for a single country. */
+data class CountryCluster(
+    val iso: String,
+    val name: String,
+    val lat: Double,
+    val lon: Double,
+    val totalWords: Int,
+    val unlockedWords: Int,
+    val unlocked: Boolean,
+) {
+    val progress: Float
+        get() = if (totalWords > 0) unlockedWords.toFloat() / totalWords else 0f
+}
+
+/** Per-continent progress. */
+data class ContinentProgress(
+    val continent: Continent,
+    val unlocked: Int,
+    val total: Int,
+) {
+    val progress: Float
+        get() = if (total > 0) unlocked.toFloat() / total else 0f
+}
+
+/** The next word to unlock. */
+data class NextUnlock(
+    val word: Word,
+    val unlockDate: LocalDate,
+    val daysUntil: Int,
+    val countryName: String,
+    val continent: Continent,
+)
 
 class ExploreViewModel(
     private val packRepository: PackRepository,
-    private val userRepository: com.code7.wordoftheworld.data.user.UserRepository,
+    private val userRepository: UserRepository,
     private val clock: () -> LocalDate = { LocalDate.now() },
 ) : ViewModel() {
     private val _query = MutableStateFlow("")
@@ -32,16 +110,19 @@ class ExploreViewModel(
     private val _learnedIds = MutableStateFlow(emptySet<String>())
     val learnedIds: StateFlow<Set<String>> = _learnedIds
 
-    private val _countryCount = MutableStateFlow(0)
-    val countryCount: StateFlow<Int> = _countryCount
-
     val availableContinents: StateFlow<List<String>> =
         packRepository.pack
             .map { pack ->
                 pack
-                    ?.let { DailyWordSelector.pastWords(it, clock()) }
-                    ?.map { label(it.continent) }
-                    ?.distinct()
+                    ?.let { DailyWordSelector.calendar(it, clock()) }
+                    ?.mapNotNull { sw ->
+                        sw.word.continent.name
+                            .lowercase()
+                            .replace(
+                                '_',
+                                ' ',
+                            ).replaceFirstChar { it.titlecase(Locale.ROOT) }
+                    }?.distinct()
                     ?.sorted()
                     ?: emptyList()
             }.stateIn(
@@ -54,8 +135,8 @@ class ExploreViewModel(
         packRepository.pack
             .map { pack ->
                 pack
-                    ?.let { DailyWordSelector.pastWords(it, clock()) }
-                    ?.map { label(it.category) }
+                    ?.let { DailyWordSelector.calendar(it, clock()) }
+                    ?.map { label(it.word.category) }
                     ?.distinct()
                     ?.sorted()
                     ?: emptyList()
@@ -65,49 +146,199 @@ class ExploreViewModel(
                 initialValue = emptyList(),
             )
 
-    val words: StateFlow<List<WordEntry>> =
+    /**
+     * The full explore UI state.
+     *
+     * Search queries filter unlocked words only.
+     * Continent filter applies to both unlocked and locked words.
+     */
+    val uiState: StateFlow<ExploreUiState> =
         combine(
             packRepository.pack,
             _query,
             _selectedContinent,
             _selectedCategory,
         ) { pack, queryText, continent, category ->
-            val packValue = pack ?: return@combine emptyList()
+            val packValue = pack ?: return@combine ExploreUiState()
             val today = clock()
-            val allWords = DailyWordSelector.pastWords(packValue, today)
+            val calendar = DailyWordSelector.calendar(packValue, today)
 
+            // Build unlocked/locked lists
+            val unlockedList = calendar.filter { it.unlocked }.map { it.word }.toList()
+            val lockedList = calendar.filter { !it.unlocked }.toList()
+
+            // Search only covers unlocked words
             val q = normalize(queryText.trim())
+            val filteredUnlockedWords =
+                if (q.isNotEmpty()) {
+                    unlockedList.filter { word ->
+                        val searchable =
+                            normalize("${word.word} ${word.transliteration} ${word.meaning} ${word.language.name}")
+                        searchable.contains(q)
+                    }
+                } else {
+                    unlockedList
+                }
 
-            val filtered =
-                allWords
-                    .filter { word ->
-                        // Query filter
-                        if (q.isNotEmpty()) {
-                            val searchable =
-                                normalize(
-                                    "${word.word} ${word.transliteration} ${word.meaning} ${word.language.name}",
-                                )
-                            if (!searchable.contains(q)) return@filter false
+            // Apply continent/category filters to both unlocked and locked
+            // continentLabel is the @SerialName (e.g. "Africa"), matching what label() returns
+            val continentLabel: String? =
+                continent?.let { cont ->
+                    // cont is the UI label (e.g. "Africa"); find matching SerialName
+                    val matched =
+                        Continent.entries
+                            .firstOrNull { c -> label(c) == cont }
+                    matched?.let { label(it) }
+                }
+
+            val filteredUnlocked =
+                if (continentLabel != null || category != null) {
+                    filteredUnlockedWords.filter { word ->
+                        var matches = true
+                        if (continentLabel != null && label(word.continent) != continentLabel) {
+                            matches = false
                         }
-                        // Continent filter
-                        if (continent != null && continent != label(word.continent)) return@filter false
-                        // Category filter
-                        if (category != null && category != label(word.category)) return@filter false
-                        true
+                        if (category != null && label(word.category) != category) {
+                            matches = false
+                        }
+                        matches
+                    }
+                } else {
+                    filteredUnlockedWords
+                }
+
+            // Locked words: apply continent filter only (not search)
+            val filteredLocked =
+                if (continentLabel != null || category != null) {
+                    lockedList.filter { sw ->
+                        var matches = true
+                        if (continentLabel != null && label(sw.word.continent) != continentLabel) {
+                            matches = false
+                        }
+                        if (category != null && label(sw.word.category) != category) {
+                            matches = false
+                        }
+                        matches
+                    }
+                } else {
+                    lockedList
+                }
+
+            // Build unlocked entries (newest first = reverse calendar order)
+            val unlockedEntries =
+                filteredUnlocked
+                    .asReversed()
+                    .map { word -> WordEntry(word) }
+
+            // Build locked entries (soonest first)
+            val lockedEntries =
+                filteredLocked
+                    .sortedBy { it.unlockDate }
+                    .map { sw ->
+                        val daysUntil =
+                            java.time.temporal.ChronoUnit.DAYS
+                                .between(today, sw.unlockDate)
+                                .toInt()
+                        LockedWordEntry(sw.word, sw.unlockDate, daysUntil)
                     }
 
-            _countryCount.value =
-                filtered
-                    .mapNotNull { w -> w.regions.firstOrNull()?.countryIso2 }
-                    .toSet()
+            // Country clusters from ALL words (unlocked + locked)
+            val countryMap = mutableMapOf<String, MutableMap<String, ScheduledWord>>()
+            for (sw in calendar) {
+                val region = sw.word.regions.firstOrNull()
+                val iso = region?.countryIso2 ?: continue
+                countryMap.getOrPut(iso) { mutableMapOf() }[sw.word.id] = sw
+            }
+
+            val countryClusters =
+                countryMap
+                    .mapValues { (iso, wordsMap) ->
+                        val entries = wordsMap.values.toList()
+                        val firstEntry = entries.first()
+                        val region = firstEntry.word.regions.firstOrNull()
+                        val total = entries.size
+                        val unlockedCount = entries.count { it.unlocked }
+                        CountryCluster(
+                            iso = iso,
+                            name = region?.name ?: "",
+                            lat = region?.lat ?: 0.0,
+                            lon = region?.lon ?: 0.0,
+                            totalWords = total,
+                            unlockedWords = unlockedCount,
+                            unlocked = unlockedCount == total,
+                        )
+                    }.values
+                    .toList()
+
+            // Per-continent progress from ALL words
+            val continentStats = mutableMapOf<Continent, Pair<Int, Int>>()
+            for (sw in calendar) {
+                val key = continentStats[sw.word.continent]
+                if (key != null) {
+                    val unlocked = if (sw.unlocked) 1 else 0
+                    val total = key.second + 1
+                    continentStats[sw.word.continent] = key.first + unlocked to total
+                } else {
+                    val unlocked = if (sw.unlocked) 1 else 0
+                    continentStats[sw.word.continent] = unlocked to 1
+                }
+            }
+
+            val continentProgress =
+                continentStats
+                    .map { (continent, stats) ->
+                        ContinentProgress(continent, stats.first, stats.second)
+                    }.sortedBy { it.continent.name.lowercase() }
+
+            // Next unlock
+            val nextUnlock =
+                lockedList
+                    .minByOrNull { it.unlockDate }
+                    ?.let { sw ->
+                        val daysUntil =
+                            java.time.temporal.ChronoUnit.DAYS
+                                .between(today, sw.unlockDate)
+                                .toInt()
+                        NextUnlock(
+                            word = sw.word,
+                            unlockDate = sw.unlockDate,
+                            daysUntil = daysUntil,
+                            countryName =
+                                sw.word.regions
+                                    .firstOrNull()
+                                    ?.name ?: "",
+                            continent = sw.word.continent,
+                        )
+                    }
+
+            // Counts
+            val unlockedCount = calendar.count { it.unlocked }
+            val totalCount = calendar.size
+            val unlockedCountries =
+                calendar
+                    .filter { it.unlocked }
+                    .mapNotNull {
+                        it.word.regions
+                            .firstOrNull()
+                            ?.countryIso2
+                    }.toSet()
                     .size
 
-            filtered
-                .map { word -> WordEntry(word) }
+            ExploreUiState(
+                unlockedWords = unlockedEntries,
+                lockedWords = lockedEntries,
+                countryClusters = countryClusters,
+                continentProgress = continentProgress,
+                nextUnlock = nextUnlock,
+                unlockedCount = unlockedCount,
+                totalCount = totalCount,
+                unlockedCountries = unlockedCountries,
+                filteredUnlockedCount = filteredUnlocked.size,
+            )
         }.stateIn(
             scope = viewModelScope,
             started = SharingStarted.Eagerly,
-            initialValue = emptyList(),
+            initialValue = ExploreUiState(),
         )
 
     init {
@@ -132,7 +363,7 @@ class ExploreViewModel(
 
     companion object {
         /** The pack's own spelling (the enum's @SerialName), e.g. "Europe", "nature". */
-        fun label(value: com.code7.wordoftheworld.data.pack.Continent): String =
+        fun label(value: Continent): String =
             kotlinx.serialization.json.Json
                 .encodeToString(
                     com.code7.wordoftheworld.data.pack.Continent
@@ -155,15 +386,16 @@ class ExploreViewModel(
     }
 }
 
-/** A simple data class wrapping a [Word] for the explore list. */
+/** A simple data class wrapping a Word for the explore list. */
 data class WordEntry(
-    val word: com.code7.wordoftheworld.data.pack.Word,
+    val word: Word,
 ) {
     val id: String get() = word.id
     val wordText: String get() = word.word
     val meaning: String get() = word.meaning
     val languageName: String get() = word.language.name
     val countryName: String get() = word.regions.firstOrNull()?.name ?: ""
+    val countryIso: String get() = word.regions.firstOrNull()?.countryIso2 ?: ""
 }
 
 /** Factory for [ExploreViewModel], following the pattern of other screen factories. */
