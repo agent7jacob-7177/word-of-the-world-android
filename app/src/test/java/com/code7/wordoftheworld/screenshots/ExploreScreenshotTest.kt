@@ -5,6 +5,7 @@ import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.PackSource
+import com.code7.wordoftheworld.data.pack.launchLocalDate
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
 import com.code7.wordoftheworld.ui.explore.ExploreScreen
@@ -61,7 +62,10 @@ class ExploreScreenshotTest {
                 io = Dispatchers.Unconfined,
             )
         runBlocking { pack.load() }
-        val viewModel = ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined))
+        // A fixed date keeps the golden stable; with the real date the fixture word changes daily (task 377).
+        val launch = checkNotNull(pack.pack.value).launchLocalDate
+        val viewModel =
+            ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined), clock = { launch })
         composeTestRule.setScreenshotContent(darkTheme) { ExploreScreen(onOpen = {}, viewModel = viewModel) }
         composeTestRule.mainClock.advanceTimeBy(ENTRANCE_MS)
         composeTestRule.capture(name)

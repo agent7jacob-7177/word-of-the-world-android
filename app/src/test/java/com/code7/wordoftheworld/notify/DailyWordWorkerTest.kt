@@ -10,15 +10,18 @@ import androidx.work.testing.TestListenableWorkerBuilder
 import com.code7.wordoftheworld.AppContainer
 import com.code7.wordoftheworld.MainActivity
 import com.code7.wordoftheworld.WotwApp
+import com.code7.wordoftheworld.data.pack.Pack
 import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.domain.DailyWordSelector
 import kotlinx.coroutines.runBlocking
+import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
+import java.io.File
 import java.io.IOException
 import java.time.LocalDate
 
@@ -29,11 +32,18 @@ class DailyWordWorkerTest {
     private val manager = app.getSystemService(NotificationManager::class.java)
 
     private fun useBundledPack(source: PackSource) {
+        // A pack cached by an earlier test (or the app's own start-up load) would win over the
+        // fixture, so start from no cache and load before the worker runs (task 377).
+        File(app.filesDir, "pack-cache.json").delete()
         app.container = AppContainer(app, source)
+        runBlocking { app.container.packRepository.load() }
     }
 
-    private fun useFixturePack() =
-        useBundledPack { checkNotNull(javaClass.getResource("/pack-fixture.json")).readText() }
+    private fun fixtureText() = checkNotNull(javaClass.getResource("/pack-fixture.json")).readText()
+
+    private val fixtureJson = Json { ignoreUnknownKeys = true }
+
+    private fun useFixturePack() = useBundledPack { fixtureText() }
 
     private fun runWorker(): ListenableWorker.Result =
         runBlocking { TestListenableWorkerBuilder<DailyWordWorker>(app).build().doWork() }
@@ -45,7 +55,9 @@ class DailyWordWorkerTest {
 
         assertEquals(ListenableWorker.Result.success(), runWorker())
 
-        val pack = checkNotNull(app.container.packRepository.pack.value)
+        // Expected word from the fixture itself: the container's pack can be swapped by the app's own
+        // start-up load in a full test run, which made this test fail in CI (task 377).
+        val pack = fixtureJson.decodeFromString(Pack.serializer(), fixtureText())
         val word = DailyWordSelector.wordFor(pack, LocalDate.now())
         val notification = shadowOf(manager).allNotifications.single()
         assertEquals("Today's word: ${word.word}", notification.extras.getString("android.title"))
