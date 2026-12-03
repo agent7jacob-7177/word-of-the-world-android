@@ -15,6 +15,8 @@ import com.code7.wordoftheworld.domain.quiz.SeededQuizGenerator
 import com.code7.wordoftheworld.notify.NotificationScheduler
 import com.code7.wordoftheworld.notify.NotificationSync
 import com.code7.wordoftheworld.speech.AndroidPronouncer
+import com.code7.wordoftheworld.speech.AssetClipPlayer
+import com.code7.wordoftheworld.speech.ClipPlayer
 import com.code7.wordoftheworld.speech.Pronouncer
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.okhttp.OkHttp
@@ -41,6 +43,7 @@ class AppContainer(
     val progressRepository: ProgressRepository by lazy { RoomProgressRepository(database.progressDao()) }
     val settingsRepository by lazy { SettingsRepository.create(context) }
     val pronouncer: Pronouncer by lazy { AndroidPronouncer(context) }
+    val clipPlayer: ClipPlayer by lazy { AssetClipPlayer(context) }
     val httpClient by lazy { HttpClient(OkHttp) }
     val packUpdater by lazy {
         PackUpdater(

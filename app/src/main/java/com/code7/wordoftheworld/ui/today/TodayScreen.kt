@@ -25,9 +25,12 @@ import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
+import com.code7.wordoftheworld.domain.PronunciationChooser
+import com.code7.wordoftheworld.domain.Voice
 import com.code7.wordoftheworld.domain.quiz.Progress
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.share.rememberShareAction
+import com.code7.wordoftheworld.speech.ClipPlayer
 import com.code7.wordoftheworld.speech.Pronouncer
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import com.code7.wordoftheworld.ui.word.HeroCard
@@ -40,6 +43,7 @@ fun TodayScreen(
     onToggleFavorite: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
     pronouncer: Pronouncer? = null,
+    clipPlayer: ClipPlayer = ClipPlayer.None,
     progress: Progress = Progress(),
     dailyDone: Boolean = false,
     onPlayQuiz: (String, QuizMode) -> Unit = { _, _ -> },
@@ -57,13 +61,19 @@ fun TodayScreen(
             ReadyState(
                 uiState = uiState,
                 onToggleFavorite = { onToggleFavorite?.invoke() },
-                pronouncer = pronouncer,
+                speech = TodaySpeech(pronouncer, clipPlayer),
                 quiz = TodayQuiz(progress, dailyDone) { onPlayQuiz(uiState.word.id, QuizMode.DAILY) },
                 modifier = modifier,
             )
         }
     }
 }
+
+/** What can say today's word: the bundled clips and the device voice. */
+private data class TodaySpeech(
+    val pronouncer: Pronouncer?,
+    val clips: ClipPlayer,
+)
 
 /** The quiz and passport side of Today. */
 private data class TodayQuiz(
@@ -106,7 +116,7 @@ private fun ErrorState(
 private fun ReadyState(
     uiState: TodayViewModel.TodayUiState.Ready,
     onToggleFavorite: () -> Unit,
-    pronouncer: Pronouncer?,
+    speech: TodaySpeech,
     quiz: TodayQuiz,
     modifier: Modifier,
 ) {
@@ -120,7 +130,7 @@ private fun ReadyState(
         WordContent(
             word = word,
             onOpenSource = uriHandler::openUri,
-            hero = { TodayHero(uiState, onToggleFavorite, pronouncer) },
+            hero = { TodayHero(uiState, onToggleFavorite, speech) },
             listState = listState,
             layout =
                 WordPageLayout(
@@ -149,8 +159,9 @@ private fun ReadyState(
 private fun TodayHero(
     uiState: TodayViewModel.TodayUiState.Ready,
     onToggleFavorite: () -> Unit,
-    pronouncer: Pronouncer?,
+    speech: TodaySpeech,
 ) {
+    val (pronouncer, clips) = speech
     val share = rememberShareAction()
     val pronouncerReady = pronouncer?.ready?.collectAsState()?.value == true
     LaunchedEffect(pronouncer) {
@@ -158,13 +169,21 @@ private fun TodayHero(
     }
     val word = uiState.word
     val iso = word.language.iso6393
-    val canSpeak =
-        remember(pronouncer, pronouncerReady, iso) { pronouncerReady && pronouncer?.isAvailable(iso) == true }
+    val voice =
+        remember(speech, pronouncerReady, word) {
+            PronunciationChooser.choose(word, clips::has) { pronouncerReady && pronouncer?.isAvailable(iso) == true }
+        }
     HeroCard(
         word = word,
         isFavorite = uiState.isFavorite,
         onToggleFavorite = onToggleFavorite,
-        onPronounce = if (canSpeak) ({ pronouncer?.speak(word.word, iso) }) else null,
+        onPronounce =
+            when (voice) {
+                is Voice.Recording -> ({ clips.play(voice.audio.file) })
+                Voice.Synthetic -> ({ pronouncer?.speak(word.word, iso) })
+                null -> null
+            },
         onShare = { share(word) },
+        voice = voice ?: Voice.Synthetic,
     )
 }

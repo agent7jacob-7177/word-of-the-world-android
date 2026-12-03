@@ -24,7 +24,7 @@ never new hex colours in screens.
     - romanisation and IPA;
     - meaning at 18sp semibold;
     - italic "literally …";
-    - action row: a "Say it" pill with an animated sound wave while speaking (hidden when TTS is unavailable), plus heart (beats once when favourited) and share.
+    - action row: a "Say it" pill with an animated sound wave while speaking (hidden when the word has no bundled clip and TTS is unavailable), plus heart (beats once when favourited) and share. Under the pill, `VoiceLabel` names the voice: "Native speaker recording" with "Recorded by <author> · <licence>" (opens the Commons file page), or "Synthetic voice".
   - Sticky section tabs (Origin · Map · Culture · Facts · Sources) that scroll the list to each section and highlight the visible one.
   - Origin: etymology forms as tinted tiles that pop in, joined with "+", over the existing timeline.
   - Map card: the map pans to the country, with a pulsing pin and stat tiles (speakers, family, scripts).

@@ -9,6 +9,8 @@ import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
+import com.code7.wordoftheworld.domain.Voice
+import com.code7.wordoftheworld.speech.ClipPlayer
 import com.code7.wordoftheworld.speech.Pronouncer
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -97,13 +99,80 @@ class DetailViewModelTest {
         return java.io.BufferedReader(reader).use { it.readText() }
     }
 
-    private fun createViewModel(wordId: String): DetailViewModel =
+    private fun createViewModel(
+        wordId: String,
+        clips: ClipPlayer = ClipPlayer.None,
+    ): DetailViewModel =
         DetailViewModel(
             wordId = wordId,
             packRepository = packRepository,
             userRepository = userRepository,
             pronouncer = pronouncer,
+            clips = clips,
         )
+
+    @Test
+    fun `bundled clip is chosen even when the phone has no voice for the language`() =
+        runTest {
+            pronouncer.available = false
+            val clips = FakeClipPlayer(setOf("audio/saudade-por.ogg"))
+            val vm = createViewModel("saudade-por", clips)
+            val voice = vm.voice.value
+            assertTrue(voice is Voice.Recording)
+            assertEquals("MedK1", (voice as Voice.Recording).audio.author)
+            vm.pronounce()
+            assertEquals(listOf("audio/saudade-por.ogg"), clips.played)
+            assertEquals("", pronouncer.lastText)
+        }
+
+    @Test
+    fun `device voice is used when the word has no clip`() =
+        runTest {
+            val clips = FakeClipPlayer(setOf("audio/saudade-por.ogg"))
+            val vm = createViewModel("komorebi-jpn", clips)
+            assertNull(vm.voice.value)
+            pronouncer.readyFlow.value = true
+            assertEquals(Voice.Synthetic, vm.voice.value)
+            vm.pronounce()
+            assertEquals("木漏れ日", pronouncer.lastText)
+            assertEquals("jpn", pronouncer.lastIso)
+            assertTrue(clips.played.isEmpty())
+        }
+
+    @Test
+    fun `device voice is used when the clip is not in the APK`() =
+        runTest {
+            pronouncer.readyFlow.value = true
+            val vm = createViewModel("saudade-por", FakeClipPlayer(emptySet()))
+            assertEquals(Voice.Synthetic, vm.voice.value)
+        }
+
+    @Test
+    fun `no voice and no button without a clip or a device voice`() =
+        runTest {
+            pronouncer.readyFlow.value = true
+            pronouncer.available = false
+            val clips = FakeClipPlayer(emptySet())
+            val vm = createViewModel("saudade-por", clips)
+            assertNull(vm.voice.value)
+            vm.pronounce()
+            assertTrue(clips.played.isEmpty())
+            assertEquals("", pronouncer.lastText)
+        }
+
+    private class FakeClipPlayer(
+        private val bundled: Set<String>,
+    ) : ClipPlayer {
+        val played = mutableListOf<String>()
+
+        override fun has(file: String): Boolean = file in bundled
+
+        override fun play(file: String) {
+            played += file
+        }
+
+        override fun release() = Unit
+    }
 
     @Test
     fun `loading state when word not found`() =
@@ -203,6 +272,7 @@ class DetailViewModelTest {
         var wasWarmedUp = false
         var lastText = ""
         var lastIso = ""
+        var available = true
 
         override val ready: kotlinx.coroutines.flow.StateFlow<Boolean> = readyFlow
 
@@ -210,7 +280,7 @@ class DetailViewModelTest {
             wasWarmedUp = true
         }
 
-        override fun isAvailable(iso6393: String): Boolean = true
+        override fun isAvailable(iso6393: String): Boolean = available
 
         override fun speak(
             text: String,

@@ -10,6 +10,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.data.pack.Word
+import com.code7.wordoftheworld.domain.Voice
 import com.code7.wordoftheworld.ui.word.FactsSection
 import com.code7.wordoftheworld.ui.word.HeroCard
 import com.code7.wordoftheworld.ui.word.WordContent
@@ -83,6 +84,34 @@ class WordScreenshotTest {
     }
 
     @Test
+    fun wordPageRecordingLight() = wordPageRecording("word_phone_recording_light", darkTheme = false)
+
+    @Test
+    fun wordPageRecordingDark() = wordPageRecording("word_phone_recording_dark", darkTheme = true)
+
+    @Test
+    fun heroCardRecordingLight() =
+        heroCard(recorded(), "hero_recording_light", voice = Voice.Recording(recorded().audio!!))
+
+    @Test
+    fun heroCardRecordingDark() =
+        heroCard(recorded(), "hero_recording_dark", darkTheme = true, voice = Voice.Recording(recorded().audio!!))
+
+    /** saudade-por carries a bundled clip in the fixture. */
+    private fun recorded(): Word = fixtureWord("saudade-por")
+
+    private fun wordPageRecording(
+        name: String,
+        darkTheme: Boolean,
+    ) {
+        val word = recorded()
+        composeRule.setScreenshotContent(darkTheme) {
+            WordPage(word, topInset = 28.dp, voice = Voice.Recording(word.audio!!))
+        }
+        composeRule.capture(name)
+    }
+
+    @Test
     @Config(qualifiers = TALL)
     fun wordContentJapaneseDark() =
         wordContent(fixtureWord("komorebi-jpn"), "Japan", "word_japanese_dark", darkTheme = true)
@@ -99,6 +128,7 @@ class WordScreenshotTest {
     private fun WordPage(
         word: Word,
         topInset: Dp = 0.dp,
+        voice: Voice = Voice.Synthetic,
     ) {
         WordContent(
             word = word,
@@ -108,7 +138,7 @@ class WordScreenshotTest {
                     word = word,
                     isFavorite = true,
                     isLearned = true,
-                    actions = WordPageActions({}, {}, {}, {}, {}),
+                    actions = WordPageActions({}, {}, {}, {}, {}, voice),
                     topInset = topInset,
                 )
             },
@@ -121,6 +151,7 @@ class WordScreenshotTest {
         name: String,
         darkTheme: Boolean = false,
         direction: LayoutDirection = LayoutDirection.Ltr,
+        voice: Voice = Voice.Synthetic,
     ) {
         composeRule.setScreenshotContent(darkTheme) {
             CompositionLocalProvider(LocalLayoutDirection provides direction) {
@@ -131,6 +162,7 @@ class WordScreenshotTest {
                     onPronounce = {},
                     onShare = {},
                     modifier = Modifier.padding(16.dp),
+                    voice = voice,
                 )
             }
         }

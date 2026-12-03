@@ -12,6 +12,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.data.pack.Word
+import com.code7.wordoftheworld.domain.Voice
 import com.code7.wordoftheworld.ui.components.GradientHero
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
@@ -25,6 +26,7 @@ fun HeroCard(
     onPronounce: (() -> Unit)?,
     onShare: () -> Unit,
     modifier: Modifier = Modifier,
+    voice: Voice = Voice.Synthetic,
 ) {
     val colors = ContinentPalette.of(word.continent)
     GradientHero(colors, modifier.fillMaxWidth()) {
@@ -41,6 +43,7 @@ fun HeroCard(
                 FavoriteButton(isFavorite, onToggleFavorite)
                 ShareButton(onShare)
             }
+            if (onPronounce != null) VoiceLabel(voice, Modifier.padding(top = 4.dp, start = 4.dp))
         }
     }
 }

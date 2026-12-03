@@ -37,6 +37,7 @@ Every task owns the files listed in its issue. **Only the dependencies task edit
 | `ui/detail/WordDetailScreen.kt` + VM | `WordContent` for any id |
 | `ui/favorites/FavoritesScreen.kt` + VM | favourites list, empty state |
 | `ui/settings/SettingsScreen.kt` + VM, `ui/settings/AboutScreen.kt` | notification toggle + time picker, theme mode, About: licences (CC BY-SA 4.0 content attribution, Natural Earth public domain), app version, "Report a problem" mailto |
+| `speech/ClipPlayer.kt`, `domain/Pronunciation.kt` | `AssetClipPlayer` plays `assets/audio/<id>.ogg` (MediaPlayer; never downloads); `PronunciationChooser.choose(word, hasClip, ttsAvailable)` → `Voice.Recording(audio)` when the word's clip is bundled, else `Voice.Synthetic` when TTS can speak it, else null (button hidden). `DetailViewModel.voice` / `pronounce()` |
 | `speech/Pronouncer.kt` | `interface Pronouncer { fun isAvailable(iso639_3: String): Boolean; fun speak(text: String, iso639_3: String) }`, Android `TextToSpeech` impl with an ISO 639-3 → BCP-47 map; button hidden when unavailable |
 | `share/ShareCard.kt` | render a word card composable to a Bitmap, share PNG via `FileProvider` + `ACTION_SEND` |
 | `notify/DailyWordWorker.kt`, `notify/NotificationScheduler.kt` | WorkManager: unique periodic work at the chosen time (initial delay to next occurrence); notification "Today's word: <word> (<language>)" opening Today; Android 13+ `POST_NOTIFICATIONS` request from Settings |
