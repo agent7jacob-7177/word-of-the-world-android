@@ -43,7 +43,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -63,6 +62,7 @@ import com.code7.wordoftheworld.ui.word.wordSharedBounds
 fun ExploreScreen(
     onOpen: (String) -> Unit,
     viewModel: ExploreViewModel = exploreViewModel(),
+    onOpenAtlas: () -> Unit = {},
 ) {
     val uiState by viewModel.uiState.collectAsState(ExploreUiState())
     val continents by viewModel.availableContinents.collectAsState(emptyList())
@@ -70,33 +70,24 @@ fun ExploreScreen(
     val query by viewModel.query.collectAsState("")
     val learnedIds by viewModel.learnedIds.collectAsState(emptySet())
 
-    val nWords = uiState.unlockedCount
-    val nCountries = uiState.unlockedCountries
-
     Scaffold(
         modifier = Modifier.fillMaxSize(),
         topBar = {
-            TopAppBar(
-                title = {
-                    Column {
+            Column(modifier = Modifier.background(MaterialTheme.colorScheme.surface)) {
+                TopAppBar(
+                    title = {
                         Text(
                             text = stringResource(R.string.explore_title),
                             style = MaterialTheme.typography.headlineSmall,
                         )
-                        Text(
-                            text =
-                                pluralStringResource(R.plurals.explore_subtitle_words, nWords, nWords) + " " +
-                                    pluralStringResource(R.plurals.explore_subtitle_countries, nCountries, nCountries),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                        )
-                    }
-                },
-                colors =
-                    TopAppBarDefaults.topAppBarColors(
-                        containerColor = MaterialTheme.colorScheme.surface,
-                    ),
-            )
+                    },
+                    colors =
+                        TopAppBarDefaults.topAppBarColors(
+                            containerColor = MaterialTheme.colorScheme.surface,
+                        ),
+                )
+                if (uiState.totalCount > 0) ProgressLine(uiState, onOpenAtlas)
+            }
         },
     ) { innerPadding ->
         ExploreScreenContent(
@@ -199,6 +190,10 @@ private fun ExploreMapSection(
                 uiState.unlockedWords.firstOrNull { it.countryIso == cluster.iso }?.let { onOpen(it.id) }
             },
         )
+        uiState.nextUnlock?.let {
+            Spacer(Modifier.height(10.dp))
+            NextUnlockRow(it)
+        }
         Spacer(Modifier.height(12.dp))
     }
 }

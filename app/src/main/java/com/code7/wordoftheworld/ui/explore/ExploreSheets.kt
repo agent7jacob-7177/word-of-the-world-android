@@ -631,7 +631,7 @@ private fun Modifier.dashedOutline(color: Color): Modifier =
     }
 
 @Composable
-private fun shortDate(date: LocalDate): String {
+internal fun shortDate(date: LocalDate): String {
     val locale = LocalConfiguration.current.locales[0]
     return remember(date, locale) {
         DateTimeFormatter.ofPattern(DateFormat.getBestDateTimePattern(locale, "EEEdMMM"), locale).format(date)

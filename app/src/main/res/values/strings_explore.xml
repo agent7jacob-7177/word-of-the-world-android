@@ -1,14 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="explore_title">Explore</string>
-    <plurals name="explore_subtitle_words">
-        <item quantity="one">%d word</item>
-        <item quantity="other">%d words</item>
-    </plurals>
-    <plurals name="explore_subtitle_countries">
-        <item quantity="one">from %d country</item>
-        <item quantity="other">from %d countries</item>
-    </plurals>
     <string name="explore_search">Search</string>
     <string name="explore_search_hint">Search words, meanings, languages</string>
     <string name="explore_clear">Clear search</string>
@@ -51,4 +43,41 @@
     <string name="explore_country_more_unlocked">%1$d more unlocked</string>
     <string name="explore_country_more_locked">%1$d more locked</string>
     <string name="explore_locked_card">%1$s, %2$s, locked, %3$s</string>
+    <!-- Progress line under the Explore title, e.g. "42 of 365 unlocked · 32 countries". -->
+    <string name="explore_progress_unlocked">%1$d of %2$d unlocked</string>
+    <string name="explore_progress_complete">%1$d of %2$d · complete</string>
+    <plurals name="explore_progress_countries">
+        <item quantity="one">%d country</item>
+        <item quantity="other">%d countries</item>
+    </plurals>
+    <string name="explore_progress_open">open your atlas</string>
+    <string name="explore_next_tomorrow">Unlocks tomorrow · %1$s</string>
+    <plurals name="explore_next_in_days">
+        <item quantity="one">Unlocks in %1$d day · %2$s</item>
+        <item quantity="other">Unlocks in %1$d days · %2$s</item>
+    </plurals>
+    <!-- Flag, country, continent. -->
+    <string name="explore_next_place">%1$s %2$s · %3$s</string>
+    <string name="atlas_title">Your atlas</string>
+    <plurals name="atlas_of_words">
+        <item quantity="one">of %d word</item>
+        <item quantity="other">of %d words</item>
+    </plurals>
+    <plurals name="atlas_of_countries">
+        <item quantity="one">%1$d of %2$d country</item>
+        <item quantity="other">%1$d of %2$d countries</item>
+    </plurals>
+    <plurals name="atlas_of_continents">
+        <item quantity="one">%1$d of %2$d continent</item>
+        <item quantity="other">%1$d of %2$d continents</item>
+    </plurals>
+    <string name="atlas_by_continent">By continent</string>
+    <string name="atlas_coming_week">Coming this week</string>
+    <string name="atlas_country_only">country only</string>
+    <!-- TalkBack label for one upcoming day, e.g. "Fri 12 Feb, Cambodia, locked". -->
+    <string name="atlas_coming_day">%1$s, %2$s, locked</string>
+    <plurals name="atlas_milestone">
+        <item quantity="one">Next milestone: %1$d word on %2$s</item>
+        <item quantity="other">Next milestone: %1$d words on %2$s</item>
+    </plurals>
 </resources>
