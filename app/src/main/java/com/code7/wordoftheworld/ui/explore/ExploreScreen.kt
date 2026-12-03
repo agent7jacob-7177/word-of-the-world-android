@@ -83,12 +83,14 @@ fun ExploreScreen(
     onOpen: (String) -> Unit,
     viewModel: ExploreViewModel = exploreViewModel(),
 ) {
-    val words by viewModel.words.collectAsState(emptyList())
+    val uiState by viewModel.uiState.collectAsState(ExploreUiState())
     val continents by viewModel.availableContinents.collectAsState(emptyList())
     val selectedContinent by viewModel.selectedContinent.collectAsState(null)
     val query by viewModel.query.collectAsState("")
     val learnedIds by viewModel.learnedIds.collectAsState(emptySet())
-    val countryCount by viewModel.countryCount.collectAsState(0)
+
+    val nWords = uiState.unlockedCount
+    val nCountries = uiState.unlockedCountries
 
     Scaffold(
         modifier = Modifier.fillMaxSize(),
@@ -100,8 +102,6 @@ fun ExploreScreen(
                             text = stringResource(R.string.explore_title),
                             style = MaterialTheme.typography.headlineSmall,
                         )
-                        val nWords = words.size
-                        val nCountries = if (countryCount > 0) countryCount else words.size
                         Text(
                             text =
                                 pluralStringResource(R.plurals.explore_subtitle_words, nWords, nWords) + " " +
@@ -119,7 +119,7 @@ fun ExploreScreen(
         },
     ) { innerPadding ->
         ExploreScreenContent(
-            words = words,
+            uiState = uiState,
             learnedIds = learnedIds,
             onOpen = onOpen,
             innerPadding = innerPadding,
@@ -140,7 +140,7 @@ fun ExploreScreen(
 
 @Composable
 private fun ExploreScreenContent(
-    words: List<WordEntry>,
+    uiState: ExploreUiState,
     learnedIds: Set<String>,
     onOpen: (String) -> Unit,
     innerPadding: PaddingValues,
@@ -163,10 +163,10 @@ private fun ExploreScreenContent(
             selectedContinent = selectedContinent,
             onContinentClick = onContinentClick,
         )
-        if (words.isEmpty()) {
+        if (uiState.unlockedWords.isEmpty() && uiState.lockedWords.isEmpty()) {
             ExploreEmptyState(innerPadding)
         } else {
-            ExploreContent(words, learnedIds, onOpen)
+            ExploreContent(uiState, learnedIds, onOpen)
         }
     }
 }
@@ -189,15 +189,15 @@ private fun ExploreEmptyState(innerPadding: PaddingValues) {
 
 @Composable
 private fun ExploreContent(
-    words: List<WordEntry>,
+    uiState: ExploreUiState,
     learnedIds: Set<String>,
     onOpen: (String) -> Unit,
 ) {
     Column(modifier = Modifier.padding(horizontal = 14.dp)) {
         Spacer(Modifier.height(8.dp))
-        WorldMapSection(words, learnedIds, onOpen)
+        WorldMapSection(uiState.unlockedWords, learnedIds, onOpen)
         Spacer(Modifier.height(12.dp))
-        WordGrid(words, learnedIds, onOpen)
+        WordGrid(uiState.unlockedWords, learnedIds, onOpen)
     }
 }
 
