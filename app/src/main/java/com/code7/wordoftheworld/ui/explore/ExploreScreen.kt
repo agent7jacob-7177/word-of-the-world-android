@@ -6,6 +6,7 @@ import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.Orientation
+import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.rememberScrollableState
 import androidx.compose.foundation.gestures.scrollable
 import androidx.compose.foundation.layout.Arrangement
@@ -40,6 +41,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Clear
 import androidx.compose.material.icons.filled.Lock
 import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilterChipDefaults
@@ -54,6 +56,7 @@ import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
 import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
@@ -64,6 +67,7 @@ import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
@@ -71,11 +75,14 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.clipToBounds
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
 import androidx.compose.ui.input.nestedscroll.NestedScrollSource
 import androidx.compose.ui.input.nestedscroll.nestedScroll
+import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.Layout
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
@@ -90,16 +97,20 @@ import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.WotwApp
 import com.code7.wordoftheworld.data.pack.Continent
+import com.code7.wordoftheworld.data.settings.SettingsRepository
 import com.code7.wordoftheworld.ui.components.fitScale
 import com.code7.wordoftheworld.ui.components.flagEmoji
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import com.code7.wordoftheworld.ui.word.wordSharedBounds
+import kotlinx.coroutines.flow.emptyFlow
+import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 
 @Composable
@@ -107,12 +118,15 @@ fun ExploreScreen(
     onOpen: (String) -> Unit,
     viewModel: ExploreViewModel = exploreViewModel(),
     onOpenAtlas: () -> Unit = {},
+    // Null leaves the coach mark out.
+    settings: SettingsRepository? = appSettings(),
 ) {
     // No initial value of our own: coming back, the first frame already has the words, so saved state fits.
     val uiState by viewModel.uiState.collectAsState()
     val selectedContinent by viewModel.selectedContinent.collectAsState()
     val query by viewModel.query.collectAsState()
     val learnedIds by viewModel.learnedIds.collectAsState()
+    val dismissCoach = coachDismisser(settings)
     var listMode by rememberSaveable { mutableStateOf(false) }
     // Set by "See all" in a country sheet.
     var countryFilter by rememberSaveable { mutableStateOf<String?>(null) }
@@ -141,7 +155,7 @@ fun ExploreScreen(
                 // While searching, results take the map's place: on small phones the map and keyboard left no room.
                 if (!listMode && query.isBlank()) {
                     mapState.SaveableStateProvider("map") {
-                        ExploreMapSection(uiState, selectedContinent) { sheetCountry = it }
+                        ExploreMapSection(uiState, selectedContinent, dismissCoach) { sheetCountry = it }
                     }
                 } else {
                     ExploreList(
@@ -171,6 +185,17 @@ fun ExploreScreen(
             onDismiss = { if (sheetLockedId != null) sheetLockedId = null else sheetCountry = null },
         )
     }
+}
+
+/** Dismisses the coach mark for good, or null when it is not to be shown. */
+@Composable
+private fun coachDismisser(settings: SettingsRepository?): (() -> Unit)? {
+    // Null until read, so a mark already dismissed never flashes up.
+    val seen by remember(settings) { settings?.exploreCoachSeen ?: emptyFlow() }
+        .collectAsState(initial = null)
+    val scope = rememberCoroutineScope()
+    val dismiss: () -> Unit = { scope.launch { settings?.setExploreCoachSeen() } }
+    return dismiss.takeIf { seen == false }
 }
 
 /**
@@ -246,6 +271,8 @@ private fun ExploreHeader(
         // The title stops growing at large font sizes, so it stays on one line beside the toggle.
         val titleScale = (MAX_TITLE_FONT_SCALE / LocalDensity.current.fontScale).coerceAtMost(1f)
         TopAppBar(
+            // The app's own Scaffold already pads for the status bar.
+            windowInsets = WindowInsets(0),
             title = {
                 Text(
                     text = stringResource(R.string.explore_title),
@@ -290,6 +317,8 @@ private fun ModeToggle(
 private fun ExploreMapSection(
     uiState: ExploreUiState,
     selectedContinent: String?,
+    /** Set while the coach mark is to be shown. */
+    onDismissCoach: (() -> Unit)?,
     onCountry: (String) -> Unit,
 ) {
     if (uiState.countryClusters.isEmpty()) {
@@ -310,18 +339,124 @@ private fun ExploreMapSection(
                     .verticalScroll(rememberScrollState())
                     .padding(horizontal = 14.dp, vertical = 4.dp),
         ) {
-            ExploreMap(
-                clusters = clusters,
-                todayIso = uiState.todayIso,
-                unlockedCount = uiState.unlockedCount,
-                totalCount = uiState.totalCount,
-                onClusterClick = { onCountry(it.iso) },
-                modifier = Modifier.height(mapHeight),
-            )
+            var todayPin by remember { mutableStateOf<Offset?>(null) }
+            // Once every word is unlocked there are no hollow pins left to explain.
+            val dismiss = onDismissCoach?.takeIf { uiState.nextUnlock != null }
+            CoachOverMap(
+                pin = todayPin,
+                mapHeight = mapHeight,
+                coach = dismiss?.let { { arrow -> CoachMark(uiState.totalCount, arrow, it) } },
+            ) {
+                ExploreMap(
+                    clusters = clusters,
+                    todayIso = uiState.todayIso,
+                    unlockedCount = uiState.unlockedCount,
+                    totalCount = uiState.totalCount,
+                    onClusterClick = { onCountry(it.iso) },
+                    modifier = Modifier.height(mapHeight),
+                    onTodayPin = { todayPin = it },
+                )
+            }
             uiState.nextUnlock?.let {
                 Spacer(Modifier.height(10.dp))
                 NextUnlockRow(it)
             }
+        }
+    }
+}
+
+/**
+ * [coach] over [map], just under today's [pin] with its arrow on it. Where there is no room below the pin it
+ * moves up and drops the arrow; a mark taller than the map (large fonts) makes the page scroll instead.
+ */
+@Composable
+private fun CoachOverMap(
+    pin: Offset?,
+    mapHeight: Dp,
+    coach: (@Composable (arrowX: Float?) -> Unit)?,
+    map: @Composable () -> Unit,
+) {
+    var arrowFits by remember { mutableStateOf(false) }
+    var width by remember { mutableIntStateOf(0) }
+    val inset = with(LocalDensity.current) { Coach.sideInset.roundToPx() }
+    Layout(
+        contents =
+            listOf(map, { if (coach != null) coach(pin?.takeIf { arrowFits }?.let { it.x - inset }) }),
+    ) { (mapParts, coachParts), constraints ->
+        val base = mapParts.first().measure(constraints)
+        width = base.width
+        val mark =
+            coachParts.firstOrNull()?.measure(
+                Constraints.fixedWidth((width - inset * 2).coerceAtLeast(0)),
+            )
+        val height = mapHeight.roundToPx()
+        var top = 0
+        if (mark != null) {
+            val below = pin?.let { it.y.roundToInt() + Coach.pinGap.roundToPx() }
+            val lowest = (height - mark.height - Coach.bottomGap.roundToPx()).coerceAtLeast(0)
+            val fitsBelow = below != null && below >= 0 && below + mark.height <= height
+            top = if (fitsBelow) checkNotNull(below) else lowest
+            arrowFits = fitsBelow && checkNotNull(pin).x in 0f..width.toFloat()
+        }
+        layout(base.width, maxOf(base.height, top + (mark?.height ?: 0))) {
+            base.place(0, 0)
+            mark?.place(inset, top)
+        }
+    }
+}
+
+/** The one-time first-day hint. [arrowX] is where its arrow points, from its left edge; null for none. */
+@Composable
+private fun CoachMark(
+    totalCount: Int,
+    arrowX: Float?,
+    onDismiss: () -> Unit,
+) {
+    val color = MaterialTheme.colorScheme.primary
+    val onColor = MaterialTheme.colorScheme.onPrimary
+    Column(
+        modifier =
+            Modifier
+                .testTag(EXPLORE_COACH_TAG)
+                .drawBehind {
+                    arrowX?.let {
+                        val half = Coach.arrow.toPx()
+                        val x = it.coerceIn(half * 2, (size.width - half * 2).coerceAtLeast(half * 2))
+                        val path =
+                            Path().apply {
+                                moveTo(x - half, 0f)
+                                lineTo(x, -half)
+                                lineTo(x + half, 0f)
+                                close()
+                            }
+                        drawPath(path, color)
+                    }
+                }.background(color, RoundedCornerShape(18.dp))
+                // Taps on the mark must not reach the pins under it.
+                .pointerInput(Unit) { detectTapGestures { } }
+                .padding(start = 14.dp, end = 14.dp, top = 10.dp),
+    ) {
+        Text(
+            text = pluralStringResource(R.plurals.explore_coach_title, totalCount, totalCount),
+            style = MaterialTheme.typography.titleSmall,
+            fontWeight = FontWeight.Bold,
+            color = onColor,
+        )
+        Text(
+            text = stringResource(R.string.explore_coach_body),
+            style = MaterialTheme.typography.bodySmall,
+            color = onColor,
+            modifier = Modifier.padding(top = 3.dp),
+        )
+        TextButton(
+            onClick = onDismiss,
+            colors =
+                ButtonDefaults.textButtonColors(
+                    containerColor = onColor.copy(alpha = Coach.BUTTON_ALPHA),
+                    contentColor = onColor,
+                ),
+        ) {
+            Text(stringResource(R.string.explore_coach_dismiss), fontWeight = FontWeight.ExtraBold)
         }
     }
 }
@@ -820,6 +955,10 @@ private fun ColumnScope.CardBadges(
 }
 
 @Composable
+private fun appSettings(): SettingsRepository? =
+    (LocalContext.current.applicationContext as? WotwApp)?.container?.settingsRepository
+
+@Composable
 fun exploreViewModel(): ExploreViewModel {
     val context = LocalContext.current
     val app = context.applicationContext as WotwApp
@@ -842,6 +981,16 @@ private object MapLayout {
 
     /** The next-unlock row with its gap and the section's padding. */
     val belowMap = 74.dp
+}
+
+internal const val EXPLORE_COACH_TAG = "exploreCoach"
+
+private object Coach {
+    val sideInset = 24.dp
+    val pinGap = 15.dp
+    val bottomGap = 8.dp
+    val arrow = 8.dp
+    const val BUTTON_ALPHA = 0.18f
 }
 
 private object CardWord {

@@ -175,7 +175,12 @@ class AtlasScreenTest {
         var opened = false
         val viewModel = viewModel(day = 42)
         rule.setContent {
-            WordOfTheWorldTheme { ExploreScreen(onOpen = {}, viewModel = viewModel, onOpenAtlas = { opened = true }) }
+            WordOfTheWorldTheme {
+                ExploreScreen(onOpen = {}, viewModel = viewModel, settings = null, onOpenAtlas = {
+                    opened =
+                        true
+                })
+            }
         }
 
         rule.onNodeWithText("Unlocks tomorrow · ", substring = true).assertExists()
@@ -186,7 +191,7 @@ class AtlasScreenTest {
     @Test
     fun progressLineSaysCompleteAndHasNoNextUnlock() {
         val viewModel = viewModel(day = 366)
-        rule.setContent { WordOfTheWorldTheme { ExploreScreen(onOpen = {}, viewModel = viewModel) } }
+        rule.setContent { WordOfTheWorldTheme { ExploreScreen(onOpen = {}, viewModel = viewModel, settings = null) } }
 
         rule.onNodeWithText("365 of 365 · complete").assertExists()
         rule.onNodeWithText("Unlocks", substring = true).assertDoesNotExist()

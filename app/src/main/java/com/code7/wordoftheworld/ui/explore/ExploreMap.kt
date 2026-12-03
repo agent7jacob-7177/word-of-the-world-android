@@ -20,6 +20,7 @@ import androidx.compose.foundation.gestures.transformable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -117,6 +118,7 @@ private object ExploreMapStyle {
     val TagText = 10.sp
 
     const val BADGE_MIN_WORDS = 8
+    const val MAX_LEGEND_FONT_SCALE = 1.5f
     const val LOCKED_RING_ALPHA = 0.6f
     const val LEGEND_RING_ALPHA = 0.75f
     const val OVERLAY_ALPHA = 0.35f
@@ -221,6 +223,8 @@ fun ExploreMap(
     totalCount: Int,
     onClusterClick: (CountryCluster) -> Unit,
     modifier: Modifier = Modifier,
+    // Where today's pin is in the card, in pixels; null when it is not on the map.
+    onTodayPin: (Offset?) -> Unit = {},
 ) {
     val reduceMotion = rememberReduceMotion()
     val ordered = remember(clusters, todayIso) { drawOrder(clusters, todayIso) }
@@ -234,6 +238,8 @@ fun ExploreMap(
         view = ExploreMapView.centredOn(today?.lon, today?.lat, exploreMapBase(viewport), viewport)
         viewWidth = viewport.width
     }
+    val todayPin = today?.let { view?.toScreen(it.lon, it.lat, exploreMapBase(viewport)) }
+    LaunchedEffect(todayPin) { onTodayPin(todayPin) }
     val currentOnClick by rememberUpdatedState(onClusterClick)
     val hitRadius = with(LocalDensity.current) { ExploreMapStyle.HitRadius.toPx() }
 
@@ -370,8 +376,9 @@ private fun MapOverlays(
     val colors = mapColors()
     val lockedCount = (totalCount - unlockedCount).coerceAtLeast(0)
     BoxWithConstraints(modifier = Modifier.fillMaxSize().padding(ExploreMapStyle.OverlayPadding)) {
-        // On narrow phones the hint would cover the legend.
-        val showHint = maxWidth >= ExploreMapStyle.HintMinWidth
+        // On narrow phones and at large font sizes the hint would cover the legend.
+        val fontScale = LocalDensity.current.fontScale
+        val showHint = maxWidth >= ExploreMapStyle.HintMinWidth && fontScale <= ExploreMapStyle.MAX_LEGEND_FONT_SCALE
         OverlayChip(Modifier.align(Alignment.TopStart)) {
             Text(
                 text = pluralStringResource(R.plurals.explore_map_all_words, totalCount, totalCount),
@@ -381,7 +388,8 @@ private fun MapOverlays(
             )
         }
         OverlayChip(Modifier.align(Alignment.BottomStart)) {
-            Row(horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
+            // Each entry stays whole: the second moves under the first when they do not fit side by side.
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                 LegendEntry(stringResource(R.string.explore_map_legend_unlocked, unlockedCount), colors) {
                     Box(
                         Modifier
@@ -438,11 +446,17 @@ private fun LegendEntry(
     colors: MapColors,
     dot: @Composable () -> Unit,
 ) {
+    val style = MaterialTheme.typography.labelMedium
+    // Capped, so the legend does not grow over the map.
+    val scale = (ExploreMapStyle.MAX_LEGEND_FONT_SCALE / LocalDensity.current.fontScale).coerceAtMost(1f)
     Row(horizontalArrangement = Arrangement.spacedBy(5.dp), verticalAlignment = Alignment.CenterVertically) {
         dot()
         Text(
             text = text,
-            style = MaterialTheme.typography.labelMedium,
+            style = style,
+            fontSize = style.fontSize * scale,
+            lineHeight = style.lineHeight * scale,
+            maxLines = 1,
             fontWeight = FontWeight.SemiBold,
             color = colors.label,
         )

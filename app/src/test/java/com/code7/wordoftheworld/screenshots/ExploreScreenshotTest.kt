@@ -66,7 +66,9 @@ class ExploreScreenshotTest {
         val launch = checkNotNull(pack.pack.value).launchLocalDate
         val viewModel =
             ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined), clock = { launch })
-        composeTestRule.setScreenshotContent(darkTheme) { ExploreScreen(onOpen = {}, viewModel = viewModel) }
+        composeTestRule.setScreenshotContent(
+            darkTheme,
+        ) { ExploreScreen(onOpen = {}, viewModel = viewModel, settings = null) }
         composeTestRule.mainClock.advanceTimeBy(ENTRANCE_MS)
         composeTestRule.capture(name)
     }

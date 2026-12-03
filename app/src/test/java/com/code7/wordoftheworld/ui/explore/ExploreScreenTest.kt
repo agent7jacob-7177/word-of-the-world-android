@@ -93,6 +93,7 @@ class ExploreScreenTest {
                 ExploreScreen(
                     onOpen = onOpen,
                     viewModel = viewModel,
+                    settings = null,
                 )
             }
         }
@@ -107,6 +108,7 @@ class ExploreScreenTest {
                 ExploreScreen(
                     onOpen = { openedId = it },
                     viewModel = viewModel,
+                    settings = null,
                 )
             }
         }
@@ -121,6 +123,7 @@ class ExploreScreenTest {
                 ExploreScreen(
                     onOpen = { openedId = it },
                     viewModel = viewModel,
+                    settings = null,
                 )
             }
         }
@@ -136,6 +139,7 @@ class ExploreScreenTest {
                 ExploreScreen(
                     onOpen = onOpen,
                     viewModel = viewModel,
+                    settings = null,
                 )
             }
         }
@@ -148,7 +152,7 @@ class ExploreScreenTest {
     fun searchingHidesTheMapSoResultsFitOnSmallPhones() {
         composeTestRule.setContent {
             WordOfTheWorldTheme {
-                ExploreScreen(onOpen = {}, viewModel = viewModel)
+                ExploreScreen(onOpen = {}, viewModel = viewModel, settings = null)
             }
         }
         composeTestRule.waitForIdle()

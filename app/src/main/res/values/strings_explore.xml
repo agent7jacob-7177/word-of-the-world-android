@@ -93,6 +93,13 @@
         <item quantity="one">Next milestone: %1$d word on %2$s</item>
         <item quantity="other">Next milestone: %1$d words on %2$s</item>
     </plurals>
+    <!-- One-time coach mark over the map. -->
+    <plurals name="explore_coach_title">
+        <item quantity="one">Every pin is part of %d word.</item>
+        <item quantity="other">Every pin is one of the %d words.</item>
+    </plurals>
+    <string name="explore_coach_body">One unlocks each day. Tap a hollow pin to see when.</string>
+    <string name="explore_coach_dismiss">Got it</string>
     <string name="explore_mode_map">Map</string>
     <string name="explore_mode_list">List</string>
     <!-- List section headings, e.g. "Unlocked · 42" or, filtered, "Africa · 8 unlocked". -->

@@ -208,7 +208,7 @@ class ExploreListTest {
     @Test
     fun searchGolden() {
         val viewModel = viewModel()
-        rule.setScreenshotContent { ExploreScreen(onOpen = {}, viewModel = viewModel) }
+        rule.setScreenshotContent { ExploreScreen(onOpen = {}, viewModel = viewModel, settings = null) }
         rule.onNodeWithText("List").performClick()
         viewModel.setQuery("tree")
         rule.mainClock.advanceTimeBy(SETTLE_MS)
@@ -218,7 +218,9 @@ class ExploreListTest {
     @Test
     fun filterDarkGolden() {
         val viewModel = viewModel()
-        rule.setScreenshotContent(darkTheme = true) { ExploreScreen(onOpen = {}, viewModel = viewModel) }
+        rule.setScreenshotContent(
+            darkTheme = true,
+        ) { ExploreScreen(onOpen = {}, viewModel = viewModel, settings = null) }
         rule.onNodeWithText("List").performClick()
         viewModel.setContinent("Africa")
         rule.waitForIdle()
@@ -360,7 +362,7 @@ class ExploreListTest {
         darkTheme: Boolean,
     ) {
         val viewModel = viewModel()
-        rule.setScreenshotContent(darkTheme) { ExploreScreen(onOpen = {}, viewModel = viewModel) }
+        rule.setScreenshotContent(darkTheme) { ExploreScreen(onOpen = {}, viewModel = viewModel, settings = null) }
         rule.onNodeWithText("List").performClick()
         // Scroll so the golden shows both the last unlocked cards and the first locked ones.
         rule.onNodeWithTag(EXPLORE_LIST_TAG).performScrollToIndex(GOLDEN_INDEX)
@@ -370,7 +372,7 @@ class ExploreListTest {
 
     @Composable
     private fun Screen(viewModel: ExploreViewModel) {
-        WordOfTheWorldTheme { ExploreScreen(onOpen = { opened += it }, viewModel = viewModel) }
+        WordOfTheWorldTheme { ExploreScreen(onOpen = { opened += it }, viewModel = viewModel, settings = null) }
     }
 
     private fun openCountry(name: String) {
