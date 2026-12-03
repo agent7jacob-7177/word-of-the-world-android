@@ -80,4 +80,13 @@
         <item quantity="one">Next milestone: %1$d word on %2$s</item>
         <item quantity="other">Next milestone: %1$d words on %2$s</item>
     </plurals>
+    <string name="explore_mode_map">Map</string>
+    <string name="explore_mode_list">List</string>
+    <!-- List section headings, e.g. "Unlocked · 42" or, filtered, "Africa · 8 unlocked". -->
+    <string name="explore_section_unlocked">Unlocked · %1$d</string>
+    <string name="explore_section_locked">Locked · %1$d</string>
+    <string name="explore_section_scope_unlocked">%1$s · %2$d unlocked</string>
+    <string name="explore_section_scope_locked">%1$s · %2$d locked</string>
+    <string name="explore_section_soonest">soonest first</string>
+    <string name="explore_clear_country">show all countries</string>
 </resources>

@@ -44,14 +44,14 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.draw.drawBehind
-import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
@@ -94,9 +94,7 @@ private object Sheet {
     const val PEEK_FIT_CHARS = 10
     const val BADGE_ALPHA = 0.22f
     val corner = 28.dp
-    val cardHeight = 128.dp
     val teaserBars = listOf(64.dp, 40.dp, 52.dp)
-    val cardBars = listOf(34.dp, 22.dp)
 }
 
 /**
@@ -152,8 +150,12 @@ fun ExploreSheet(
 ) {
     BackHandler(onBack = onDismiss)
     val reduceMotion = rememberReduceMotion()
-    val enter = remember { Animatable(if (reduceMotion) 1f else 0f) }
-    LaunchedEffect(Unit) { enter.animateTo(1f, tween(Sheet.ENTER_MS)) }
+    var entered by rememberSaveable { mutableStateOf(false) }
+    val enter = remember { Animatable(if (reduceMotion || entered) 1f else 0f) }
+    LaunchedEffect(Unit) {
+        entered = true
+        enter.animateTo(1f, tween(Sheet.ENTER_MS))
+    }
     val closeLabel = stringResource(R.string.explore_sheet_close)
 
     Box(modifier = modifier.fillMaxSize(), contentAlignment = Alignment.BottomCenter) {
@@ -372,7 +374,7 @@ private fun CountdownRing(fraction: Float) {
 }
 
 @Composable
-private fun HiddenBars(
+internal fun HiddenBars(
     widths: List<androidx.compose.ui.unit.Dp>,
     barHeight: androidx.compose.ui.unit.Dp,
     modifier: Modifier = Modifier,
@@ -404,7 +406,7 @@ private fun HiddenBars(
 }
 
 @Composable
-private fun ContinentLine(continent: Continent) {
+internal fun ContinentLine(continent: Continent) {
     Row(
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp),
@@ -438,7 +440,7 @@ fun CountrySheet(
             @Composable { modifier: Modifier -> UnlockedCard(entry, onOpen, modifier) }
         } +
             country.locked.take(lockedShown).map { teaser ->
-                @Composable { modifier: Modifier -> LockedCard(teaser, onLocked, modifier) }
+                @Composable { modifier: Modifier -> LockedWordCard(teaser, onLocked, modifier) }
             }
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
         cards.chunked(2).forEach { pair ->
@@ -521,7 +523,7 @@ private fun UnlockedCard(
         modifier =
             modifier
                 .wordSharedBounds(entry.id)
-                .height(Sheet.cardHeight)
+                .height(wordCardHeight())
                 .clip(RoundedCornerShape(20.dp))
                 .background(ContinentPalette.of(entry.word.continent).brush)
                 .clickable(onClickLabel = stringResource(R.string.a11y_open_word)) { onOpen(entry.id) }
@@ -557,78 +559,6 @@ private fun UnlockedCard(
         )
     }
 }
-
-@Composable
-private fun LockedCard(
-    teaser: LockedTeaser,
-    onClick: (LockedTeaser) -> Unit,
-    modifier: Modifier = Modifier,
-) {
-    val wait =
-        if (teaser.daysUntil == 1) {
-            stringResource(R.string.explore_tomorrow)
-        } else {
-            pluralStringResource(R.plurals.explore_in_days, teaser.daysUntil, teaser.daysUntil)
-        }
-    val description =
-        stringResource(
-            R.string.explore_locked_card,
-            teaser.countryName,
-            ExploreViewModel.label(teaser.continent),
-            wait,
-        )
-    Column(
-        modifier =
-            modifier
-                .height(Sheet.cardHeight)
-                .clip(RoundedCornerShape(20.dp))
-                .background(MaterialTheme.colorScheme.surfaceContainerHighest)
-                .dashedOutline(MaterialTheme.colorScheme.outlineVariant)
-                .clickable { onClick(teaser) }
-                .semantics { contentDescription = description }
-                .padding(horizontal = 13.dp, vertical = 10.dp),
-    ) {
-        Row(modifier = Modifier.fillMaxWidth()) {
-            Text(text = flagEmoji(teaser.countryIso), fontSize = 18.sp, modifier = Modifier.weight(1f))
-            Icon(
-                Icons.Default.Lock,
-                null,
-                tint = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.size(16.dp),
-            )
-        }
-        Text(
-            text = teaser.countryName,
-            style = MaterialTheme.typography.titleSmall,
-            fontWeight = FontWeight.ExtraBold,
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis,
-        )
-        ContinentLine(teaser.continent)
-        HiddenBars(Sheet.cardBars, 9.dp, Modifier.padding(top = 6.dp))
-        Spacer(Modifier.weight(1f))
-        Text(
-            text = wait,
-            style = MaterialTheme.typography.labelSmall,
-            fontWeight = FontWeight.ExtraBold,
-            color = MaterialTheme.colorScheme.onPrimaryContainer,
-            modifier =
-                Modifier
-                    .background(MaterialTheme.colorScheme.primaryContainer, RoundedCornerShape(8.dp))
-                    .padding(horizontal = 8.dp, vertical = 2.dp),
-        )
-    }
-}
-
-private fun Modifier.dashedOutline(color: Color): Modifier =
-    drawBehind {
-        val dash = PathEffect.dashPathEffect(floatArrayOf(4.dp.toPx(), 3.dp.toPx()))
-        drawRoundRect(
-            color = color,
-            cornerRadius = CornerRadius(20.dp.toPx()),
-            style = Stroke(width = 3.dp.toPx(), pathEffect = dash),
-        )
-    }
 
 @Composable
 internal fun shortDate(date: LocalDate): String {

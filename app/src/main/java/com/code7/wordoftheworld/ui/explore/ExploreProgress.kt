@@ -4,6 +4,8 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -65,6 +67,7 @@ internal fun FillBar(
 }
 
 /** "42 of 365 unlocked · 32 countries" with its bar, under the Explore title. Opens the atlas. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 internal fun ProgressLine(
     uiState: ExploreUiState,
@@ -95,13 +98,15 @@ internal fun ProgressLine(
                 .padding(horizontal = 18.dp, vertical = 4.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(words, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold)
-            Text(
-                text = if (complete) "" else " · $countries",
-                style = MaterialTheme.typography.bodyMedium,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-                modifier = Modifier.weight(1f),
-            )
+            // Wraps as a whole at large font sizes, instead of squeezing the country count into a column.
+            FlowRow(modifier = Modifier.weight(1f)) {
+                Text(words, style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.Bold)
+                Text(
+                    text = if (complete) "" else " · $countries",
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                )
+            }
             Icon(
                 Icons.AutoMirrored.Filled.KeyboardArrowRight,
                 contentDescription = null,
