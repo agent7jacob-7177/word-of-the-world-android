@@ -19,6 +19,7 @@ import androidx.compose.foundation.gestures.rememberTransformableState
 import androidx.compose.foundation.gestures.transformable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -35,9 +36,12 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.Stable
 import androidx.compose.runtime.State
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.saveable.Saver
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -108,6 +112,7 @@ private object ExploreMapStyle {
     val OverlayPadding = 10.dp
     val LegendDot = 9.dp
     val LegendRing = 8.dp
+    val HintMinWidth = 320.dp
     val BadgeText = 9.5.sp
     val TagText = 10.sp
 
@@ -166,6 +171,12 @@ internal data class ExploreMapView(
     }
 }
 
+private val ExploreMapViewSaver =
+    Saver<ExploreMapView?, FloatArray>(
+        save = { view -> view?.let { floatArrayOf(it.zoom, it.pan.x, it.pan.y) } },
+        restore = { (zoom, x, y) -> ExploreMapView(zoom, Offset(x, y)) },
+    )
+
 private val Size.center: Offset get() = Offset(width / 2, height / 2)
 
 /**
@@ -215,9 +226,13 @@ fun ExploreMap(
     val ordered = remember(clusters, todayIso) { drawOrder(clusters, todayIso) }
     val today = ordered.lastOrNull { it.iso == todayIso }
     var viewport by remember { mutableStateOf(Size.Zero) }
-    var view by remember(today?.iso) { mutableStateOf<ExploreMapView?>(null) }
-    if (view == null && viewport != Size.Zero) {
+    // Saved, so pan and zoom are still there after Back or a visit to the list.
+    var view by rememberSaveable(today?.iso, stateSaver = ExploreMapViewSaver) { mutableStateOf(null) }
+    // The pan is in pixels, so it only holds for the width it was made at (not after rotating).
+    var viewWidth by rememberSaveable { mutableFloatStateOf(0f) }
+    if (viewport != Size.Zero && (view == null || viewWidth != viewport.width)) {
         view = ExploreMapView.centredOn(today?.lon, today?.lat, exploreMapBase(viewport), viewport)
+        viewWidth = viewport.width
     }
     val currentOnClick by rememberUpdatedState(onClusterClick)
     val hitRadius = with(LocalDensity.current) { ExploreMapStyle.HitRadius.toPx() }
@@ -354,7 +369,9 @@ private fun MapOverlays(
 ) {
     val colors = mapColors()
     val lockedCount = (totalCount - unlockedCount).coerceAtLeast(0)
-    Box(modifier = Modifier.fillMaxSize().padding(ExploreMapStyle.OverlayPadding)) {
+    BoxWithConstraints(modifier = Modifier.fillMaxSize().padding(ExploreMapStyle.OverlayPadding)) {
+        // On narrow phones the hint would cover the legend.
+        val showHint = maxWidth >= ExploreMapStyle.HintMinWidth
         OverlayChip(Modifier.align(Alignment.TopStart)) {
             Text(
                 text = pluralStringResource(R.plurals.explore_map_all_words, totalCount, totalCount),
@@ -388,13 +405,15 @@ private fun MapOverlays(
             }
         }
         // Decorative: TalkBack users move between countries instead of dragging.
-        OverlayChip(Modifier.align(Alignment.BottomEnd).clearAndSetSemantics {}) {
-            Text(
-                text = stringResource(R.string.explore_map_drag_hint),
-                style = MaterialTheme.typography.labelSmall,
-                fontWeight = FontWeight.SemiBold,
-                color = colors.label,
-            )
+        if (showHint) {
+            OverlayChip(Modifier.align(Alignment.BottomEnd).clearAndSetSemantics {}) {
+                Text(
+                    text = stringResource(R.string.explore_map_drag_hint),
+                    style = MaterialTheme.typography.labelSmall,
+                    fontWeight = FontWeight.SemiBold,
+                    color = colors.label,
+                )
+            }
         }
     }
 }

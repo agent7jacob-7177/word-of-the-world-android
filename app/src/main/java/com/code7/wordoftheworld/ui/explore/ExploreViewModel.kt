@@ -7,6 +7,7 @@ import androidx.lifecycle.viewModelScope
 import com.code7.wordoftheworld.data.pack.Continent
 import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.Word
+import com.code7.wordoftheworld.data.pack.launchLocalDate
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.domain.DailyWordSelector
 import com.code7.wordoftheworld.domain.ScheduledWord
@@ -37,6 +38,9 @@ import java.util.Locale
  * @property comingWeek locked words unlocking in the next seven days, soonest first; ignores search and filters.
  * @property nextMilestone the next round number of unlocked words (null once all are unlocked).
  * @property todayIso the country (ISO 3166-1 alpha-2) of today's word, for the map's "Today" pin.
+ * @property todayId the id of today's word.
+ * @property countryWords every country's words by ISO code, for the sheets; ignores search and filters.
+ * @property launchDate the pack's first day, for the countdown ring.
  */
 data class ExploreUiState(
     val unlockedWords: List<WordEntry> = emptyList(),
@@ -52,6 +56,9 @@ data class ExploreUiState(
     val totalCountries: Int = 0,
     val comingWeek: List<ComingDay> = emptyList(),
     val nextMilestone: Milestone? = null,
+    val todayId: String? = null,
+    val countryWords: Map<String, CountryWords> = emptyMap(),
+    val launchDate: LocalDate? = null,
 ) {
     val complete: Boolean get() = totalCount > 0 && unlockedCount >= totalCount
 }
@@ -244,11 +251,15 @@ class ExploreViewModel(
                     lockedList
                 }
 
+            // Before launch today's word is unlocked ahead of its calendar date; it has no unlock date to show.
+            val pastUnlockDates =
+                calendar.filter { !it.unlockDate.isAfter(today) }.associate { it.word.id to it.unlockDate }
+
             // Build unlocked entries (newest first = reverse calendar order)
             val unlockedEntries =
                 filteredUnlocked
                     .asReversed()
-                    .map { word -> WordEntry(word) }
+                    .map { word -> WordEntry(word, pastUnlockDates[word.id]) }
 
             // Build locked entries (soonest first)
             val lockedEntries =
@@ -290,6 +301,32 @@ class ExploreViewModel(
                         )
                     }.values
                     .toList()
+
+            val countryWords =
+                countryClusters.associate { cluster ->
+                    val words = countryMap.getValue(cluster.iso).values
+                    cluster.iso to
+                        CountryWords(
+                            iso = cluster.iso,
+                            name = cluster.name,
+                            continent = cluster.continent,
+                            unlocked =
+                                words
+                                    .filter { it.unlocked }
+                                    .asReversed()
+                                    .map { WordEntry(it.word, pastUnlockDates[it.word.id]) },
+                            locked =
+                                words
+                                    .filter { !it.unlocked }
+                                    .map { sw ->
+                                        val days =
+                                            java.time.temporal.ChronoUnit.DAYS
+                                                .between(today, sw.unlockDate)
+                                                .toInt()
+                                        LockedWordEntry(sw.word, sw.unlockDate, days).toTeaser()
+                                    },
+                        )
+                }
 
             // Per-continent progress from ALL words
             val continentStats = mutableMapOf<Continent, Pair<Int, Int>>()
@@ -364,7 +401,12 @@ class ExploreViewModel(
                     null
                 }
 
+            val todayWord = DailyWordSelector.wordFor(packValue, today)
+
             ExploreUiState(
+                todayId = todayWord.id,
+                countryWords = countryWords,
+                launchDate = packValue.launchLocalDate,
                 totalCountries = countryClusters.size,
                 comingWeek = comingWeek,
                 nextMilestone = nextMilestone,
@@ -378,8 +420,7 @@ class ExploreViewModel(
                 unlockedCountries = unlockedCountries,
                 filteredUnlockedCount = filteredUnlocked.size,
                 todayIso =
-                    DailyWordSelector
-                        .wordFor(packValue, today)
+                    todayWord
                         .regions
                         .firstOrNull()
                         ?.countryIso2,
@@ -441,6 +482,8 @@ class ExploreViewModel(
 /** A simple data class wrapping a Word for the explore list. */
 data class WordEntry(
     val word: Word,
+    /** The day it unlocked; null when that day has not come yet (before launch). */
+    val unlockDate: LocalDate? = null,
 ) {
     val id: String get() = word.id
     val wordText: String get() = word.word
