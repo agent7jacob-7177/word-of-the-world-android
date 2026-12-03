@@ -33,6 +33,7 @@ import java.util.Locale
  * @property unlockedCount total number of unlocked words.
  * @property totalCount total number of words in the pack.
  * @property unlockedCountries number of unique countries with unlocked words.
+ * @property todayIso the country (ISO 3166-1 alpha-2) of today's word, for the map's "Today" pin.
  */
 data class ExploreUiState(
     val unlockedWords: List<WordEntry> = emptyList(),
@@ -44,6 +45,7 @@ data class ExploreUiState(
     val totalCount: Int = 0,
     val unlockedCountries: Int = 0,
     val filteredUnlockedCount: Int = 0,
+    val todayIso: String? = null,
 )
 
 /** A word that is still locked. */
@@ -66,6 +68,7 @@ data class CountryCluster(
     val name: String,
     val lat: Double,
     val lon: Double,
+    val continent: Continent,
     val totalWords: Int,
     val unlockedWords: Int,
     val unlocked: Boolean,
@@ -259,6 +262,7 @@ class ExploreViewModel(
                             name = region?.name ?: "",
                             lat = region?.lat ?: 0.0,
                             lon = region?.lon ?: 0.0,
+                            continent = firstEntry.word.continent,
                             totalWords = total,
                             unlockedWords = unlockedCount,
                             unlocked = unlockedCount == total,
@@ -330,6 +334,12 @@ class ExploreViewModel(
                 totalCount = totalCount,
                 unlockedCountries = unlockedCountries,
                 filteredUnlockedCount = filteredUnlocked.size,
+                todayIso =
+                    DailyWordSelector
+                        .wordFor(packValue, today)
+                        .regions
+                        .firstOrNull()
+                        ?.countryIso2,
             )
         }.stateIn(
             scope = viewModelScope,

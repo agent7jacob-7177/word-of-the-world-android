@@ -15,9 +15,21 @@
     <string name="explore_continent">Continent</string>
     <string name="explore_category">Category</string>
     <string name="explore_empty">No words found</string>
-    <string name="explore_map_your_words">Your words on the map</string>
     <string name="explore_learned_badge">learned</string>
-    <string name="explore_map_pin">Word on the map</string>
+    <plurals name="explore_map_all_words">
+        <item quantity="one">All %d word</item>
+        <item quantity="other">All %d words</item>
+    </plurals>
+    <string name="explore_map_legend_unlocked">%d unlocked</string>
+    <string name="explore_map_legend_locked">%d locked</string>
+    <string name="explore_map_drag_hint">⟷ drag · pinch</string>
+    <string name="explore_map_today">Today</string>
+    <!-- Badge on countries with many words: unlocked/total, e.g. 5/30. -->
+    <string name="explore_map_badge">%1$d/%2$d</string>
+    <!-- TalkBack label for one country pin, e.g. "India, 5 of 30 unlocked". -->
+    <string name="explore_map_country">%1$s, %2$d of %3$d unlocked</string>
+    <string name="explore_map_country_today">%1$s, %2$d of %3$d unlocked, today\'s word</string>
+    <string name="explore_map_open_country">show words</string>
     <string name="explore_sheet_close">Close sheet</string>
     <string name="explore_sheet_unlocked_on">Unlocked %1$s</string>
     <string name="explore_sheet_open_word">Open word →</string>

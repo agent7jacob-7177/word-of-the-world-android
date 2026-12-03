@@ -36,8 +36,13 @@ import androidx.compose.ui.unit.toSize
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.data.pack.Region
 
-private object MapStyle {
+/** Shared shape of every world map in the app. */
+internal object WorldMapShape {
+    /** Width to height of the drawn world (all longitudes by [Equirectangular.DisplayLatitudes]). */
     const val ASPECT_RATIO = 2.5f
+}
+
+private object MapStyle {
     const val PULSE_START = 0.8f
     const val PULSE_GROWTH = 3f
 }
@@ -60,7 +65,7 @@ data class MapFocus(
 
 /** The parsed bundled map, or null while it is still loading. */
 @Composable
-private fun rememberWorldMapData(): State<WorldMapData?> {
+internal fun rememberWorldMapData(): State<WorldMapData?> {
     val assets = LocalContext.current.assets
     return produceState<WorldMapData?>(initialValue = null, assets) {
         value = MapRepository().load(assets)
@@ -94,21 +99,15 @@ fun WorldMap(
         modifier =
             modifier
                 .fillMaxWidth()
-                .aspectRatio(MapStyle.ASPECT_RATIO)
+                .aspectRatio(WorldMapShape.ASPECT_RATIO)
                 .onSizeChanged { size = it }
                 .semantics { contentDescription = description },
     ) {
         clipRect {
             val zoom = focus?.zoom ?: 1f
             val shift = focus?.let { panOffset(it, this.size) } ?: Offset.Zero
-            withTransform({
-                translate(shift.x, shift.y)
-                scale(zoom, zoom, pivot = Offset.Zero)
-            }) {
-                paths.forEach { (code, path) ->
-                    drawPath(path, color = if (code in highlight) highlightColor else landColor)
-                    drawPath(path, color = ringColor, style = Stroke(width = BorderWidth.toPx() / zoom))
-                }
+            drawLand(paths, zoom, shift, landColor, ringColor) { code ->
+                if (code in highlight) highlightColor else landColor
             }
             // Markers keep their size, whatever the zoom.
             pins.forEach { (lat, lon) ->
@@ -123,11 +122,49 @@ fun WorldMap(
     }
 }
 
-private fun project(
+/**
+ * Draws the country outlines built by [countryPaths], scaled by [zoom] and moved by [shift].
+ * [fill] picks each country's colour from its ISO code; [border] separates neighbours with a hairline.
+ */
+internal fun DrawScope.drawLand(
+    paths: Map<String, Path>,
+    zoom: Float,
+    shift: Offset,
+    land: Color,
+    border: Color,
+    fill: (String) -> Color = { land },
+) {
+    withTransform({
+        translate(shift.x, shift.y)
+        scale(zoom, zoom, pivot = Offset.Zero)
+    }) {
+        paths.forEach { (code, path) ->
+            drawPath(path, color = fill(code))
+            drawPath(path, color = border, style = Stroke(width = BorderWidth.toPx() / zoom))
+        }
+    }
+}
+
+/** Where ([lon], [lat]) lands on a world map drawn [size] large: the projection every map in the app shares. */
+internal fun project(
     lon: Double,
     lat: Double,
     size: Size,
 ): Offset = Equirectangular.project(lon, lat, size.width, size.height, Equirectangular.DisplayLatitudes)
+
+/**
+ * Keeps a map drawn [content] large, with its top-left corner at [pan], covering the [viewport]:
+ * no empty space shows past its edges. A map smaller than the viewport sticks to the top-left.
+ */
+internal fun clampPan(
+    pan: Offset,
+    content: Size,
+    viewport: Size,
+): Offset =
+    Offset(
+        pan.x.coerceIn(minOf(viewport.width - content.width, 0f), 0f),
+        pan.y.coerceIn(minOf(viewport.height - content.height, 0f), 0f),
+    )
 
 /** How far the zoomed map moves so that the viewed point is centred without showing space past its edges. */
 internal fun panOffset(
@@ -135,12 +172,7 @@ internal fun panOffset(
     size: Size,
 ): Offset {
     val target = project(focus.viewLon, focus.viewLat, size) * focus.zoom
-    val minX = minOf(size.width - size.width * focus.zoom, 0f)
-    val minY = minOf(size.height - size.height * focus.zoom, 0f)
-    return Offset(
-        (size.width / 2 - target.x).coerceIn(minX, 0f),
-        (size.height / 2 - target.y).coerceIn(minY, 0f),
-    )
+    return clampPan(Offset(size.width / 2 - target.x, size.height / 2 - target.y), size * focus.zoom, size)
 }
 
 private fun DrawScope.drawPin(
@@ -165,7 +197,8 @@ private fun DrawScope.drawPulse(
     )
 }
 
-private fun countryPaths(
+/** One outline path per country (keyed by ISO code), projected onto a map drawn [size] large. */
+internal fun countryPaths(
     data: WorldMapData,
     size: Size,
 ): Map<String, Path> =
@@ -173,8 +206,7 @@ private fun countryPaths(
         Path().apply {
             country.polygons.forEach { ring ->
                 ring.forEachIndexed { index, (lon, lat) ->
-                    val point =
-                        Equirectangular.project(lon, lat, size.width, size.height, Equirectangular.DisplayLatitudes)
+                    val point = project(lon, lat, size)
                     if (index == 0) moveTo(point.x, point.y) else lineTo(point.x, point.y)
                 }
                 close()

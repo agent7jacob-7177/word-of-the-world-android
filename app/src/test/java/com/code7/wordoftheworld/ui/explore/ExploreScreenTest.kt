@@ -1,7 +1,9 @@
 package com.code7.wordoftheworld.ui.explore
 
+import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.room.Room
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -139,5 +141,25 @@ class ExploreScreenTest {
         }
         // Verify the explore screen is displayed
         composeTestRule.onNodeWithText("Explore").assertIsDisplayed()
+    }
+
+    @Test
+    @Config(qualifiers = "w320dp-h640dp-mdpi")
+    fun searchingHidesTheMapSoResultsFitOnSmallPhones() {
+        composeTestRule.setContent {
+            WordOfTheWorldTheme {
+                ExploreScreen(onOpen = {}, viewModel = viewModel)
+            }
+        }
+        composeTestRule.waitForIdle()
+        composeTestRule.onAllNodesWithText("All ", substring = true).assertCountEquals(1)
+
+        viewModel.setQuery("a")
+        composeTestRule.waitForIdle()
+        composeTestRule.onAllNodesWithText("All ", substring = true).assertCountEquals(0)
+
+        viewModel.setQuery("")
+        composeTestRule.waitForIdle()
+        composeTestRule.onAllNodesWithText("All ", substring = true).assertCountEquals(1)
     }
 }
