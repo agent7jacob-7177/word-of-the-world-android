@@ -121,12 +121,14 @@ object DailyWordSelector {
 
         val daysSinceLaunch = ChronoUnit.DAYS.between(launch, today).toInt()
         val allUnlocked = daysSinceLaunch >= size
+        // Before launch only today's word is unlocked (PLAN.md section 10, decision 6; agent07 review fix).
+        val preLaunchToday = if (today.isBefore(launch)) indexFor(launch, today, size) else null
 
         val result = mutableListOf<ScheduledWord>()
         for (dayIndex in 0 until size) {
             val word = scheduleMap[dayIndex]!!
             val unlockDate = launch.plusDays(dayIndex.toLong())
-            val unlocked = allUnlocked || today >= unlockDate
+            val unlocked = allUnlocked || today >= unlockDate || dayIndex == preLaunchToday
             result.add(ScheduledWord(word, dayIndex, unlockDate, unlocked))
         }
 

@@ -270,7 +270,7 @@ class DailyWordSelectorTest {
     }
 
     @Test
-    fun `calendar pre-launch (all locked)`() {
+    fun `calendar pre-launch unlocks only today's word`() {
         val words = listOf(makeWord("a"), makeWord("b"), makeWord("c"))
         val pack = makePack(listOf("a", "b", "c"), words)
         val launch = LocalDate.of(2027, 1, 1)
@@ -279,10 +279,10 @@ class DailyWordSelectorTest {
         val cal = DailyWordSelector.calendar(pack, preLaunch)
         assertEquals(3, cal.size)
 
-        // All locked before launch
-        for (sw in cal) {
-            assertTrue("pre-launch: ${sw.dayIndex} should be locked", sw.unlocked == false)
-        }
+        // Decision 6: before launch only today's word (the one Today shows) is unlocked.
+        val todayIdx = DailyWordSelector.indexFor(launch, preLaunch, 3)
+        assertEquals(listOf(todayIdx), cal.filter { it.unlocked }.map { it.dayIndex })
+        assertEquals(DailyWordSelector.wordFor(pack, preLaunch), cal.single { it.unlocked }.word)
     }
 
     @Test
@@ -359,9 +359,9 @@ class DailyWordSelectorTest {
         val pack = makePack(listOf("x"), words)
         val launch = LocalDate.of(2027, 1, 1)
 
-        // Pre-launch: locked
+        // Pre-launch: the only word is today's word, so it is unlocked (decision 6)
         val calPre = DailyWordSelector.calendar(pack, launch.minusDays(1))
-        assertTrue("single word pre-launch should be locked", calPre[0].unlocked == false)
+        assertTrue("single word pre-launch is today's word", calPre[0].unlocked)
 
         // Launch day: unlocked
         val calLaunch = DailyWordSelector.calendar(pack, launch)
