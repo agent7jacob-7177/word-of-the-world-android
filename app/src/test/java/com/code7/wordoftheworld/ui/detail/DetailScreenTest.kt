@@ -183,16 +183,20 @@ class DetailScreenTest {
     }
 
     @Test
-    fun `pronounce button follows the speech engine`() {
+    fun `pronounce button is always there and its label follows the speech engine`() {
         val vm = createViewModel()
         composeTestRule.setContent {
             WordOfTheWorldTheme {
                 DetailScreen(wordId = "komorebi-jpn", onBack = {}, viewModel = vm)
             }
         }
-        composeTestRule.onNodeWithContentDescription("Pronounce").assertDoesNotExist()
-        pronouncer.readyFlow.value = true
         composeTestRule.onNodeWithContentDescription("Pronounce").assertExists()
+        composeTestRule.onNodeWithText("Synthetic voice").assertDoesNotExist()
+        composeTestRule.onNodeWithContentDescription("Pronounce").performClick()
+        composeTestRule.onNodeWithText("No voice for Japanese on this phone.").assertExists()
+        pronouncer.readyFlow.value = true
+        composeTestRule.onNodeWithText("Synthetic voice").assertExists()
+        composeTestRule.onNodeWithText("No voice for Japanese on this phone.").assertDoesNotExist()
     }
 
     @Suppress("EmptyFunctionBlock")

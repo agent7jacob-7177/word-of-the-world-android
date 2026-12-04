@@ -134,7 +134,7 @@ class DetailViewModelTest {
         runTest {
             val clips = FakeClipPlayer(setOf("audio/saudade-por.ogg"))
             val vm = createViewModel("komorebi-jpn", clips)
-            assertNull(vm.voice.value)
+            assertEquals(Voice.Missing, vm.voice.value)
             pronouncer.readyFlow.value = true
             assertEquals(Voice.Synthetic, vm.voice.value)
             vm.pronounce()
@@ -152,13 +152,13 @@ class DetailViewModelTest {
         }
 
     @Test
-    fun `no voice and no button without a clip or a device voice`() =
+    fun `missing voice says nothing without a clip or a device voice`() =
         runTest {
             pronouncer.readyFlow.value = true
             pronouncer.available = false
             val clips = FakeClipPlayer(emptySet())
             val vm = createViewModel("saudade-por", clips)
-            assertNull(vm.voice.value)
+            assertEquals(Voice.Missing, vm.voice.value)
             vm.pronounce()
             assertTrue(clips.played.isEmpty())
             assertEquals("", pronouncer.lastText)

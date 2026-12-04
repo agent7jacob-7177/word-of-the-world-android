@@ -181,9 +181,9 @@ private fun TodayHero(
             when (voice) {
                 is Voice.Recording -> ({ clips.play(voice.audio.file) })
                 Voice.Synthetic -> ({ pronouncer?.speak(word.word, iso) })
-                null -> null
+                Voice.Missing -> ({})
             },
         onShare = { share(word) },
-        voice = voice ?: Voice.Synthetic,
+        voice = voice,
     )
 }

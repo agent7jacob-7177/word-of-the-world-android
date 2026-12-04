@@ -49,8 +49,8 @@ class PronunciationChooserTest {
     }
 
     @Test
-    fun `nothing when neither is available`() {
-        assertNull(PronunciationChooser.choose(withoutClip, bundled::contains) { false })
-        assertNull(PronunciationChooser.choose(withClip, { false }) { false })
+    fun `missing voice when neither is available`() {
+        assertEquals(Voice.Missing, PronunciationChooser.choose(withoutClip, bundled::contains) { false })
+        assertEquals(Voice.Missing, PronunciationChooser.choose(withClip, { false }) { false })
     }
 }

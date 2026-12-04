@@ -111,10 +111,10 @@ private fun ReadyContent(
         WordPageActions(
             onBack = onBack,
             onToggleFavorite = viewModel::toggleFavorite,
-            onPronounce = if (voice != null) viewModel::pronounce else null,
+            onPronounce = viewModel::pronounce,
             onShare = { share(word) },
             onPractice = onPractice,
-            voice = voice ?: Voice.Synthetic,
+            voice = voice ?: Voice.Missing,
         )
     val listState = rememberLazyListState()
     val heroOnTop by remember(listState) { derivedStateOf { listState.firstVisibleItemIndex == 0 } }
