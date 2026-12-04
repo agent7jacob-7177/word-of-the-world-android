@@ -34,6 +34,11 @@ internal fun VoiceLabel(
 ) {
     val dim = Color.White.copy(alpha = Label.ALPHA)
     when (voice) {
+        // Nothing to credit; ListenNote explains the missing voice once the button is tapped.
+        Voice.Missing -> {
+            Unit
+        }
+
         Voice.Synthetic -> {
             Text(
                 stringResource(R.string.voice_synthetic),

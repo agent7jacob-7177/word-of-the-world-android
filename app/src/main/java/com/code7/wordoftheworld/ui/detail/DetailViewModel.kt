@@ -80,7 +80,10 @@ class DetailViewModel(
 
     val pronouncerReady: StateFlow<Boolean> = pronouncer.ready
 
-    /** The bundled recording, else the device voice once it can speak the language, else null (no button). */
+    /**
+     * The bundled recording, else the device voice once it can speak the language, else [Voice.Missing] (the button
+     * then explains how to add a voice). Null only until the word has loaded.
+     */
     val voice: StateFlow<Voice?> =
         combine(word, pronouncer.ready) { w, ready ->
             w?.let { word ->
@@ -98,7 +101,7 @@ class DetailViewModel(
         when (val v = voice.value) {
             is Voice.Recording -> clips.play(v.audio.file)
             Voice.Synthetic -> pronouncer.speak(w.word, w.language.iso6393)
-            null -> Unit
+            Voice.Missing, null -> Unit
         }
     }
 

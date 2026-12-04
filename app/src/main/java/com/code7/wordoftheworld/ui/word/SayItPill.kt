@@ -75,13 +75,17 @@ internal fun estimatedSpeechMs(text: String): Long =
     (Wave.BASE_SPEECH_MS + Wave.SPEECH_MS_PER_CHAR * text.length)
         .coerceIn(Wave.MIN_SPEECH_MS, Wave.MAX_SPEECH_MS)
 
-/** White "Say it" pill; its sound wave moves while the word is being spoken. */
+/**
+ * White "Say it" pill; its sound wave moves while the word is being spoken. With [speaks] false (no voice on the
+ * phone) a tap calls [onPronounce] but the wave stays still.
+ */
 @Composable
 internal fun SayItPill(
     spokenText: String,
     accent: Color,
     onPronounce: () -> Unit,
     modifier: Modifier = Modifier,
+    speaks: Boolean = true,
 ) {
     var taps by remember { mutableIntStateOf(0) }
     var speaking by remember { mutableStateOf(false) }
@@ -95,7 +99,7 @@ internal fun SayItPill(
     val description = stringResource(R.string.pronounce)
     Surface(
         onClick = {
-            taps++
+            if (speaks) taps++
             onPronounce()
         },
         modifier = modifier.heightIn(min = 48.dp).semantics { contentDescription = description },

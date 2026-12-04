@@ -4,6 +4,13 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
+    <!-- Lets the Listen button check that the text-to-speech settings screen exists before offering it. -->
+    <queries>
+        <intent>
+            <action android:name="com.android.settings.TTS_SETTINGS" />
+        </intent>
+    </queries>
+
     <application
         android:name=".WotwApp"
         android:allowBackup="true"

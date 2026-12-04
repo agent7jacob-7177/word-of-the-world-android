@@ -43,7 +43,7 @@ private object PageHero {
 data class WordPageActions(
     val onBack: () -> Unit,
     val onToggleFavorite: () -> Unit,
-    /** Null hides the pronounce button. */
+    /** Null hides the pronounce button (previews and tests); the app always passes one. */
     val onPronounce: (() -> Unit)?,
     val onShare: () -> Unit,
     val onPractice: () -> Unit,
@@ -78,9 +78,16 @@ fun WordPageHero(
         ) {
             TopButtons(isFavorite, actions)
             HeroText(word, Modifier.padding(top = 26.dp, start = 4.dp, end = 4.dp))
-            actions.onPronounce?.let {
-                SayItPill(word.word, colors.end, it, Modifier.padding(top = 18.dp))
-                VoiceLabel(actions.voice, Modifier.padding(top = 4.dp, start = 4.dp))
+            actions.onPronounce?.let { onPronounce ->
+                val listen = rememberListenState(word.id, actions.voice)
+                SayItPill(
+                    word.word,
+                    colors.end,
+                    { listen.listen(onPronounce) },
+                    Modifier.padding(top = 18.dp),
+                    listen.speaks,
+                )
+                ListenNote(actions.voice, listen, word.language.name, Modifier.padding(top = 4.dp, start = 4.dp))
             }
             StatChips(word, isLearned, Modifier.padding(top = 18.dp))
             PracticeCard(actions.onPractice, Modifier.padding(top = 22.dp))
