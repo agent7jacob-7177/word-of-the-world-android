@@ -69,6 +69,8 @@
         <item quantity="one">Unlocks in %1$d day · %2$s</item>
         <item quantity="other">Unlocks in %1$d days · %2$s</item>
     </plurals>
+    <!-- Under the next-unlock row before launch, when the calendar's first word is still days away. -->
+    <string name="explore_next_before_launch">Until launch, only today\'s word is unlocked, as a preview.</string>
     <!-- Flag, country, continent. -->
     <string name="explore_next_place">%1$s %2$s · %3$s</string>
     <string name="atlas_title">Your atlas</string>
