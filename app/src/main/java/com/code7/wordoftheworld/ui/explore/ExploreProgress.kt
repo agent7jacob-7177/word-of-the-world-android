@@ -173,8 +173,20 @@ internal fun NextUnlockRow(next: NextUnlock) {
                 style = MaterialTheme.typography.bodyMedium,
                 fontWeight = FontWeight.Bold,
             )
+            if (next.beforeLaunch) PreviewNote()
         }
     }
+}
+
+/** Today's word is already unlocked before launch (PLAN.md section 10, decision 6); this says why. */
+@Composable
+private fun PreviewNote() {
+    Text(
+        text = stringResource(R.string.explore_next_before_launch),
+        style = MaterialTheme.typography.labelSmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant,
+        modifier = Modifier.padding(top = 2.dp),
+    )
 }
 
 @Composable

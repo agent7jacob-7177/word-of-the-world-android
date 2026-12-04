@@ -13,6 +13,7 @@ import androidx.compose.material.icons.filled.Public
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.filled.Today
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
@@ -29,6 +30,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.layout
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
@@ -298,17 +300,29 @@ internal fun Modifier.extendUnderStatusBar(inset: Dp): Modifier =
         }
     }
 
+private object BottomBarStyle {
+    /** Tab labels stop growing here, so "Explore" and "Settings" stay on one line on a 320dp phone. */
+    const val MAX_LABEL_FONT_SCALE = 1.3f
+}
+
 @Composable
 private fun BottomBar(
     items: List<NavItem>,
     selectedItem: Int,
     onSelect: (Int, NavItem) -> Unit,
 ) {
+    val labelStyle = MaterialTheme.typography.labelMedium
+    val scale = (BottomBarStyle.MAX_LABEL_FONT_SCALE / LocalDensity.current.fontScale).coerceAtMost(1f)
+    val cappedStyle =
+        labelStyle.copy(
+            fontSize = labelStyle.fontSize * scale,
+            lineHeight = labelStyle.lineHeight * scale,
+        )
     NavigationBar {
         items.forEachIndexed { index, item ->
             NavigationBarItem(
                 icon = { Icon(item.icon, stringResource(item.label)) },
-                label = { Text(stringResource(item.label)) },
+                label = { Text(stringResource(item.label), style = cappedStyle, maxLines = 1) },
                 selected = selectedItem == index,
                 onClick = { onSelect(index, item) },
                 modifier = if (item.index == 3) Modifier.testTag("settings_nav") else Modifier,

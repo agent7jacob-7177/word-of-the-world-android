@@ -115,13 +115,19 @@ data class ContinentProgress(
         get() = if (total > 0) unlocked.toFloat() / total else 0f
 }
 
-/** The next word to unlock. */
+/**
+ * The next word to unlock.
+ *
+ * @property beforeLaunch true before the launch date: today's word is already unlocked as a preview
+ *   (PLAN.md section 10, decision 6), and this is the first word of the calendar, on launch day.
+ */
 data class NextUnlock(
     val word: Word,
     val unlockDate: LocalDate,
     val daysUntil: Int,
     val countryName: String,
     val continent: Continent,
+    val beforeLaunch: Boolean = false,
 )
 
 class ExploreViewModel(
@@ -366,6 +372,7 @@ class ExploreViewModel(
                                     .firstOrNull()
                                     ?.name ?: "",
                             continent = sw.word.continent,
+                            beforeLaunch = today.isBefore(packValue.launchLocalDate),
                         )
                     }
 
