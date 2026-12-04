@@ -9,21 +9,20 @@ import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.settings.SettingsRepository
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
+import com.code7.wordoftheworld.testing.MainDispatcherRule
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.test.UnconfinedTestDispatcher
-import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
-import kotlinx.coroutines.test.setMain
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -43,9 +42,11 @@ class FavoritesViewModelTest {
     private lateinit var packRepository: PackRepository
     private lateinit var context: android.content.Context
 
+    @get:Rule
+    val main = MainDispatcherRule()
+
     @Before
     fun setUp() {
-        Dispatchers.setMain(UnconfinedTestDispatcher())
         context =
             ApplicationProvider.getApplicationContext<android.content.Context>()
         WorkManagerTestInitHelper.initializeTestWorkManager(
@@ -81,7 +82,8 @@ class FavoritesViewModelTest {
 
     @After
     fun tearDown() {
-        Dispatchers.resetMain()
+        // Stop the ViewModels' database collectors before the database closes.
+        main.clearViewModels()
         database.close()
         tmpDir.deleteRecursively()
     }
@@ -96,9 +98,11 @@ class FavoritesViewModelTest {
     }
 
     private fun createViewModel(): FavoritesViewModel =
-        FavoritesViewModel(
-            packRepository = packRepository,
-            userRepository = userRepository,
+        main.track(
+            FavoritesViewModel(
+                packRepository = packRepository,
+                userRepository = userRepository,
+            ),
         )
 
     @Test

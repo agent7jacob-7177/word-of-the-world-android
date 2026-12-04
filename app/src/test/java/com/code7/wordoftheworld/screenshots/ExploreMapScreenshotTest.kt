@@ -11,6 +11,7 @@ import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.settings.SettingsRepository
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
+import com.code7.wordoftheworld.testing.ViewModelClearingRule
 import com.code7.wordoftheworld.ui.explore.ExploreScreen
 import com.code7.wordoftheworld.ui.explore.ExploreViewModel
 import com.code7.wordoftheworld.ui.map.MapRepository
@@ -43,6 +44,10 @@ class ExploreMapScreenshotTest {
     @get:Rule
     val tmp = TemporaryFolder()
 
+    // Inner to tmp, so ViewModels are cleared before their files go away.
+    @get:Rule(order = 1)
+    val viewModels = ViewModelClearingRule()
+
     private val context = ApplicationProvider.getApplicationContext<Context>()
 
     private val database =
@@ -53,6 +58,8 @@ class ExploreMapScreenshotTest {
 
     @After
     fun tearDown() {
+        // Stop the ViewModel's database collectors before the database closes.
+        viewModels.clearViewModels()
         database.close()
         setAnimatorScale(1f)
     }
@@ -106,7 +113,9 @@ class ExploreMapScreenshotTest {
             MapRepository().load(context.assets)
         }
         val viewModel =
-            ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined), clock = { today })
+            viewModels.track(
+                ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined), clock = { today }),
+            )
         // Read before the first frame, so a golden never races the preferences file.
         settings?.let { runBlocking { it.exploreCoachSeen.first() } }
         composeTestRule.setScreenshotContent(darkTheme) {

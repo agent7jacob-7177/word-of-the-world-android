@@ -12,15 +12,13 @@ import com.code7.wordoftheworld.data.user.WotwDatabase
 import com.code7.wordoftheworld.domain.Voice
 import com.code7.wordoftheworld.speech.ClipPlayer
 import com.code7.wordoftheworld.speech.Pronouncer
+import com.code7.wordoftheworld.testing.MainDispatcherRule
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
-import kotlinx.coroutines.test.UnconfinedTestDispatcher
-import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
-import kotlinx.coroutines.test.setMain
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -29,6 +27,7 @@ import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -46,9 +45,11 @@ class DetailViewModelTest {
     private lateinit var packRepository: PackRepository
     private lateinit var pronouncer: FakePronouncer
 
+    @get:Rule
+    val main = MainDispatcherRule()
+
     @Before
     fun setUp() {
-        Dispatchers.setMain(UnconfinedTestDispatcher())
         val context =
             ApplicationProvider.getApplicationContext<android.content.Context>()
         WorkManagerTestInitHelper.initializeTestWorkManager(
@@ -85,7 +86,8 @@ class DetailViewModelTest {
 
     @After
     fun tearDown() {
-        Dispatchers.resetMain()
+        // Stop the ViewModels' database collectors before the database closes.
+        main.clearViewModels()
         database.close()
         tmpDir.deleteRecursively()
     }
@@ -103,12 +105,14 @@ class DetailViewModelTest {
         wordId: String,
         clips: ClipPlayer = ClipPlayer.None,
     ): DetailViewModel =
-        DetailViewModel(
-            wordId = wordId,
-            packRepository = packRepository,
-            userRepository = userRepository,
-            pronouncer = pronouncer,
-            clips = clips,
+        main.track(
+            DetailViewModel(
+                wordId = wordId,
+                packRepository = packRepository,
+                userRepository = userRepository,
+                pronouncer = pronouncer,
+                clips = clips,
+            ),
         )
 
     @Test

@@ -5,51 +5,44 @@ import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.domain.quiz.InMemoryProgressRepository
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.domain.quiz.QuizOutcome
+import com.code7.wordoftheworld.testing.MainDispatcherRule
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.ExperimentalCoroutinesApi
-import kotlinx.coroutines.test.UnconfinedTestDispatcher
-import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
-import kotlinx.coroutines.test.setMain
 import kotlinx.serialization.json.Json
-import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
-import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.rules.TemporaryFolder
 import java.io.File
 import java.time.LocalDate
 
-@OptIn(ExperimentalCoroutinesApi::class)
 class PassportViewModelTest {
     @get:Rule
     val tmp = TemporaryFolder()
 
+    @get:Rule(order = 1)
+    val main = MainDispatcherRule()
+
     private val progress = InMemoryProgressRepository()
     private val day = LocalDate.parse("2027-01-02")
-
-    @Before
-    fun setUp() = Dispatchers.setMain(UnconfinedTestDispatcher())
-
-    @After
-    fun tearDown() = Dispatchers.resetMain()
 
     private fun viewModel(
         pack: String = checkNotNull(javaClass.classLoader?.getResource("pack-fixture.json")).readText(),
         today: () -> LocalDate = { day },
-    ) = PassportViewModel(
-        PackRepository(
-            PackSource { pack },
-            File(tmp.root, "pack.json"),
-            Json { ignoreUnknownKeys = true },
-            Dispatchers.Unconfined,
+    ) = main.track(
+        PassportViewModel(
+            PackRepository(
+                PackSource { pack },
+                File(tmp.root, "pack.json"),
+                Json { ignoreUnknownKeys = true },
+                Dispatchers.Unconfined,
+            ),
+            progress,
+            today,
         ),
-        progress,
-        today,
     )
 
     private suspend fun daily(

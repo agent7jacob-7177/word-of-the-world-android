@@ -17,6 +17,7 @@ import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.domain.quiz.QuizRound
+import com.code7.wordoftheworld.testing.ViewModelClearingRule
 import com.code7.wordoftheworld.ui.map.MapRepository
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import kotlinx.coroutines.Dispatchers
@@ -45,6 +46,10 @@ class QuizReduceMotionTest {
 
     @get:Rule
     val tmp = TemporaryFolder()
+
+    // Inner to tmp, so ViewModels are cleared before their files go away.
+    @get:Rule(order = 1)
+    val viewModels = ViewModelClearingRule()
 
     @Before
     fun loadMap() {
@@ -148,13 +153,15 @@ class QuizReduceMotionTest {
         if (reduceMotion) turnAnimationsOff()
         compose.mainClock.autoAdvance = false
         val viewModel =
-            QuizViewModel(
-                wordId = FixtureIds.WORD_ID,
-                mode = QuizMode.DAILY,
-                packRepository = fixturePackRepository(tmp.root, Dispatchers.Unconfined),
-                generator = FakeQuizGenerator(rounds.toList()),
-                progress = RecordingProgress(),
-                today = { Today },
+            viewModels.track(
+                QuizViewModel(
+                    wordId = FixtureIds.WORD_ID,
+                    mode = QuizMode.DAILY,
+                    packRepository = fixturePackRepository(tmp.root, Dispatchers.Unconfined),
+                    generator = FakeQuizGenerator(rounds.toList()),
+                    progress = RecordingProgress(),
+                    today = { Today },
+                ),
             )
         compose.waitUntil(TIMEOUT_MS) { viewModel.uiState.value is QuizUiState.Playing }
         compose.setContent {

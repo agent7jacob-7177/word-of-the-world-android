@@ -3,17 +3,13 @@ package com.code7.wordoftheworld.ui.quiz
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.domain.quiz.QuizOutcome
-import kotlinx.coroutines.Dispatchers
+import com.code7.wordoftheworld.testing.MainDispatcherRule
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.StandardTestDispatcher
-import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
-import kotlinx.coroutines.test.setMain
-import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
-import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.rules.TemporaryFolder
@@ -27,27 +23,26 @@ class QuizViewModelTest {
     @get:Rule
     val tmp = TemporaryFolder()
 
-    private val dispatcher = StandardTestDispatcher()
+    @get:Rule(order = 1)
+    val main = MainDispatcherRule(StandardTestDispatcher())
+
+    private val dispatcher = main.dispatcher
     private val progress = RecordingProgress()
-
-    @Before
-    fun setUp() = Dispatchers.setMain(dispatcher)
-
-    @After
-    fun tearDown() = Dispatchers.resetMain()
 
     private fun viewModel(
         mode: QuizMode = QuizMode.DAILY,
         wordId: String = FixtureIds.WORD_ID,
     ): QuizViewModel {
         val vm =
-            QuizViewModel(
-                wordId = wordId,
-                mode = mode,
-                packRepository = fixturePackRepository(tmp.root, dispatcher),
-                generator = FakeQuizGenerator(),
-                progress = progress,
-                today = { Today },
+            main.track(
+                QuizViewModel(
+                    wordId = wordId,
+                    mode = mode,
+                    packRepository = fixturePackRepository(tmp.root, dispatcher),
+                    generator = FakeQuizGenerator(),
+                    progress = progress,
+                    today = { Today },
+                ),
             )
         dispatcher.scheduler.advanceUntilIdle()
         return vm
@@ -68,13 +63,15 @@ class QuizViewModelTest {
     @Test
     fun `starts loading and then plays the first round`() {
         val vm =
-            QuizViewModel(
-                FixtureIds.WORD_ID,
-                QuizMode.DAILY,
-                fixturePackRepository(tmp.root, dispatcher),
-                FakeQuizGenerator(),
-                progress,
-            ) { Today }
+            main.track(
+                QuizViewModel(
+                    FixtureIds.WORD_ID,
+                    QuizMode.DAILY,
+                    fixturePackRepository(tmp.root, dispatcher),
+                    FakeQuizGenerator(),
+                    progress,
+                ) { Today },
+            )
         assertEquals(QuizUiState.Loading, vm.uiState.value)
 
         dispatcher.scheduler.advanceUntilIdle()

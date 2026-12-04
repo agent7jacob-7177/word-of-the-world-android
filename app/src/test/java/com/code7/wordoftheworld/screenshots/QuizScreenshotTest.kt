@@ -12,6 +12,7 @@ import com.code7.wordoftheworld.data.user.LearnedEntity
 import com.code7.wordoftheworld.data.user.UserDao
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.domain.quiz.QuizRound
+import com.code7.wordoftheworld.testing.ViewModelClearingRule
 import com.code7.wordoftheworld.ui.favorites.FavoritesScreen
 import com.code7.wordoftheworld.ui.favorites.FavoritesViewModel
 import com.code7.wordoftheworld.ui.map.MapRepository
@@ -53,6 +54,10 @@ class QuizScreenshotTest {
 
     @get:Rule
     val tmp = TemporaryFolder()
+
+    // Inner to tmp, so ViewModels are cleared before their files go away.
+    @get:Rule(order = 1)
+    val viewModels = ViewModelClearingRule()
 
     @Before
     fun settle() {
@@ -149,7 +154,9 @@ class QuizScreenshotTest {
     }
 
     private fun favoritesViewModel(packs: PackRepository) =
-        FavoritesViewModel(packs, UserRepository(FixedFavorites(listOf("komorebi-jpn", "ubuntu-zul"))))
+        viewModels.track(
+            FavoritesViewModel(packs, UserRepository(FixedFavorites(listOf("komorebi-jpn", "ubuntu-zul")))),
+        )
 
     /** Two saved words, without a database whose background queries a capture would have to wait for. */
     private class FixedFavorites(

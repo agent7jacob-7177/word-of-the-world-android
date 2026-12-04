@@ -12,14 +12,9 @@ import com.code7.wordoftheworld.data.settings.ThemeMode
 import com.code7.wordoftheworld.domain.DailyWordSelector
 import com.code7.wordoftheworld.domain.quiz.InMemoryProgressRepository
 import com.code7.wordoftheworld.domain.quiz.Progress
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.ExperimentalCoroutinesApi
+import com.code7.wordoftheworld.testing.MainDispatcherRule
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
-import kotlinx.coroutines.test.UnconfinedTestDispatcher
-import kotlinx.coroutines.test.resetMain
-import kotlinx.coroutines.test.setMain
-import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
@@ -31,10 +26,13 @@ import java.io.File
 import java.time.LocalDate
 import java.time.LocalTime
 
-@OptIn(ExperimentalCoroutinesApi::class)
 class SettingsViewModelTest {
     @get:Rule
     val tmp = TemporaryFolder()
+
+    // Inner to tmp, so the ViewModel is cleared before its DataStore file is deleted.
+    @get:Rule(order = 1)
+    val main = MainDispatcherRule()
 
     private lateinit var settingsRepository: SettingsRepository
     private lateinit var progressRepository: InMemoryProgressRepository
@@ -43,7 +41,6 @@ class SettingsViewModelTest {
 
     @Before
     fun setUp() {
-        Dispatchers.setMain(UnconfinedTestDispatcher())
         val settingsFile = File(tmp.root, "settings.preferences_pb")
         settingsRepository =
             SettingsRepository(
@@ -59,17 +56,13 @@ class SettingsViewModelTest {
                 io = kotlinx.coroutines.Dispatchers.IO,
             )
         viewModel =
-            SettingsViewModel(
-                settingsRepository,
-                progressRepository,
-                packRepository,
+            main.track(
+                SettingsViewModel(
+                    settingsRepository,
+                    progressRepository,
+                    packRepository,
+                ),
             )
-    }
-
-    @After
-    fun tearDown() {
-        // Clear any active flows before restoring Main dispatcher
-        Dispatchers.resetMain()
     }
 
     @Test
