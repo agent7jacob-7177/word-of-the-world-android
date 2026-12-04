@@ -41,6 +41,7 @@ import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
 import com.code7.wordoftheworld.screenshots.capture
 import com.code7.wordoftheworld.screenshots.setScreenshotContent
+import com.code7.wordoftheworld.testing.ViewModelClearingRule
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
@@ -71,6 +72,10 @@ class ExploreListTest {
     @get:Rule
     val tmp = TemporaryFolder()
 
+    // Inner to tmp, so ViewModels are cleared before their files go away.
+    @get:Rule(order = 1)
+    val viewModels = ViewModelClearingRule()
+
     private val context = ApplicationProvider.getApplicationContext<Context>()
 
     private val database =
@@ -82,7 +87,11 @@ class ExploreListTest {
     private val opened = mutableListOf<String>()
 
     @After
-    fun tearDown() = database.close()
+    fun tearDown() {
+        // Stop the ViewModels' database collectors before the database closes.
+        viewModels.clearViewModels()
+        database.close()
+    }
 
     @Test
     fun listGolden() = golden("explore_list", darkTheme = false)
@@ -411,7 +420,9 @@ class ExploreListTest {
                 io = Dispatchers.Unconfined,
             )
         runBlocking { pack.load() }
-        return ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined), clock = { today })
+        return viewModels.track(
+            ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined), clock = { today }),
+        )
     }
 
     private companion object {

@@ -11,12 +11,9 @@ import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
+import com.code7.wordoftheworld.testing.MainDispatcherRule
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.ExperimentalCoroutinesApi
-import kotlinx.coroutines.test.UnconfinedTestDispatcher
-import kotlinx.coroutines.test.resetMain
-import kotlinx.coroutines.test.setMain
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Before
@@ -29,12 +26,14 @@ import java.io.BufferedReader
 import java.io.File
 import java.io.InputStreamReader
 
-@OptIn(ExperimentalCoroutinesApi::class)
 @RunWith(AndroidJUnit4::class)
 @Config(sdk = [35])
 class ExploreScreenTest {
     @get:Rule
     val composeTestRule = createComposeRule()
+
+    @get:Rule(order = 1)
+    val main = MainDispatcherRule()
 
     private val json = Json { ignoreUnknownKeys = true }
     private lateinit var tmpDir: File
@@ -45,7 +44,6 @@ class ExploreScreenTest {
 
     @Before
     fun setUp() {
-        Dispatchers.setMain(UnconfinedTestDispatcher())
         tmpDir =
             java.io.File
                 .createTempFile("explore_screen_test_", "")
@@ -65,12 +63,13 @@ class ExploreScreenTest {
                 io = Dispatchers.Unconfined,
             )
         kotlinx.coroutines.runBlocking { packRepository.load() }
-        viewModel = ExploreViewModel(packRepository, userRepository)
+        viewModel = main.track(ExploreViewModel(packRepository, userRepository))
     }
 
     @After
     fun tearDown() {
-        Dispatchers.resetMain()
+        // Stop the ViewModel's database collectors before the database closes.
+        main.clearViewModels()
         database.close()
         tmpDir.deleteRecursively()
     }

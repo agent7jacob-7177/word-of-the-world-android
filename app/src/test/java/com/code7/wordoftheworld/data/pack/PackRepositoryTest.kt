@@ -1,9 +1,8 @@
 package com.code7.wordoftheworld.data.pack
 
-import kotlinx.coroutines.Dispatchers
+import com.code7.wordoftheworld.testing.MainDispatcherRule
 import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.runTest
-import kotlinx.coroutines.test.setMain
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -11,12 +10,16 @@ import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import java.io.File
 
 class PackRepositoryTest {
     private val json = Json { ignoreUnknownKeys = true }
     private lateinit var tmpDir: File
+
+    @get:Rule
+    val main = MainDispatcherRule(StandardTestDispatcher())
 
     private val bundledJson =
         """
@@ -97,7 +100,6 @@ class PackRepositoryTest {
                 .createTempFile("repo_test_", "")
                 .apply { delete() }
                 .also { it.mkdir() }
-        Dispatchers.setMain(StandardTestDispatcher())
     }
 
     @After

@@ -8,6 +8,7 @@ import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.pack.launchLocalDate
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
+import com.code7.wordoftheworld.testing.ViewModelClearingRule
 import com.code7.wordoftheworld.ui.explore.ExploreScreen
 import com.code7.wordoftheworld.ui.explore.ExploreViewModel
 import kotlinx.coroutines.Dispatchers
@@ -34,6 +35,10 @@ class ExploreScreenshotTest {
     @get:Rule
     val tmp = TemporaryFolder()
 
+    // Inner to tmp, so ViewModels are cleared before their files go away.
+    @get:Rule(order = 1)
+    val viewModels = ViewModelClearingRule()
+
     private val database =
         Room
             .inMemoryDatabaseBuilder(ApplicationProvider.getApplicationContext(), WotwDatabase::class.java)
@@ -41,7 +46,11 @@ class ExploreScreenshotTest {
             .build()
 
     @After
-    fun tearDown() = database.close()
+    fun tearDown() {
+        // Stop the ViewModel's database collectors before the database closes.
+        viewModels.clearViewModels()
+        database.close()
+    }
 
     @Test
     fun explore() = render("explore_phone", darkTheme = false)
@@ -65,7 +74,9 @@ class ExploreScreenshotTest {
         // A fixed date keeps the golden stable; with the real date the fixture word changes daily (task 377).
         val launch = checkNotNull(pack.pack.value).launchLocalDate
         val viewModel =
-            ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined), clock = { launch })
+            viewModels.track(
+                ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined), clock = { launch }),
+            )
         composeTestRule.setScreenshotContent(
             darkTheme,
         ) { ExploreScreen(onOpen = {}, viewModel = viewModel, settings = null) }

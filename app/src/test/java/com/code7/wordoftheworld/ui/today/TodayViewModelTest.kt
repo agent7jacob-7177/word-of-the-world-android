@@ -4,12 +4,9 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.user.UserRepository
-import kotlinx.coroutines.Dispatchers
+import com.code7.wordoftheworld.testing.MainDispatcherRule
 import kotlinx.coroutines.test.StandardTestDispatcher
-import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
-import kotlinx.coroutines.test.setMain
-import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Before
 import org.junit.Test
@@ -32,19 +29,16 @@ class TodayViewModelTest {
     @get:org.junit.Rule
     val tmp = org.junit.rules.TemporaryFolder()
 
-    private val testDispatcher = StandardTestDispatcher()
+    @get:org.junit.Rule(order = 1)
+    val main = MainDispatcherRule(StandardTestDispatcher())
+
+    private val testDispatcher = main.dispatcher
 
     @Before
     fun setUp() {
-        Dispatchers.setMain(testDispatcher)
         fakeUserDao = FakeUserDao()
         packRepository =
             PackRepository(fixtureSource, java.io.File(tmp.root, "pack.json"), json, testDispatcher)
-    }
-
-    @After
-    fun tearDown() {
-        Dispatchers.resetMain()
     }
 
     @Test
@@ -61,10 +55,12 @@ class TodayViewModelTest {
             // Create ViewModel with already-loaded pack
             val clock = { LocalDate.parse("2027-01-02") }
             val vm =
-                TodayViewModel(
-                    packRepository,
-                    UserRepository(fakeUserDao, testDispatcher),
-                    clock,
+                main.track(
+                    TodayViewModel(
+                        packRepository,
+                        UserRepository(fakeUserDao, testDispatcher),
+                        clock,
+                    ),
                 )
             // Advance all coroutines including init block
             testDispatcher.scheduler.advanceUntilIdle()
@@ -93,10 +89,12 @@ class TodayViewModelTest {
 
             val clock = { LocalDate.parse("2027-01-01") }
             val vm =
-                TodayViewModel(
-                    packRepository,
-                    UserRepository(fakeUserDao, testDispatcher),
-                    clock,
+                main.track(
+                    TodayViewModel(
+                        packRepository,
+                        UserRepository(fakeUserDao, testDispatcher),
+                        clock,
+                    ),
                 )
             testDispatcher.scheduler.advanceUntilIdle()
             val state1 = vm.uiState.value

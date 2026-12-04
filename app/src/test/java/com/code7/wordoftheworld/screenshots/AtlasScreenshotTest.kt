@@ -7,14 +7,11 @@ import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
+import com.code7.wordoftheworld.testing.MainDispatcherRule
 import com.code7.wordoftheworld.ui.explore.AtlasScreen
 import com.code7.wordoftheworld.ui.explore.ExploreViewModel
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.runBlocking
-import kotlinx.coroutines.test.UnconfinedTestDispatcher
-import kotlinx.coroutines.test.resetMain
-import kotlinx.coroutines.test.setMain
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Before
@@ -28,7 +25,6 @@ import java.io.File
 import java.time.LocalDate
 
 /** Goldens of "Your atlas" (task 384) from the bundled pack on the mockups' day 42. */
-@OptIn(ExperimentalCoroutinesApi::class)
 @RunWith(RobolectricTestRunner::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [35], qualifiers = "w411dp-h891dp-xxhdpi")
@@ -36,11 +32,13 @@ class AtlasScreenshotTest {
     @get:Rule
     val rule = createComposeRule()
 
+    @get:Rule(order = 1)
+    val main = MainDispatcherRule()
+
     private lateinit var database: WotwDatabase
 
     @Before
     fun setUp() {
-        Dispatchers.setMain(UnconfinedTestDispatcher())
         database =
             Room
                 .inMemoryDatabaseBuilder(ApplicationProvider.getApplicationContext(), WotwDatabase::class.java)
@@ -50,7 +48,8 @@ class AtlasScreenshotTest {
 
     @After
     fun tearDown() {
-        Dispatchers.resetMain()
+        // Stop the ViewModel's database collectors before the database closes.
+        main.clearViewModels()
         database.close()
     }
 
@@ -73,7 +72,9 @@ class AtlasScreenshotTest {
             )
         runBlocking { pack.load() }
         val viewModel =
-            ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined), clock = { DAY_42 })
+            main.track(
+                ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined), clock = { DAY_42 }),
+            )
         val state = viewModel.uiState.value
         rule.setScreenshotContent(darkTheme) { AtlasScreen(state, onBack = {}) }
         rule.capture(name)

@@ -4,7 +4,6 @@ import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
-import androidx.lifecycle.viewModelScope
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import com.code7.wordoftheworld.data.pack.Pack
@@ -12,14 +11,10 @@ import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
+import com.code7.wordoftheworld.testing.MainDispatcherRule
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.ExperimentalCoroutinesApi
-import kotlinx.coroutines.cancel
 import kotlinx.coroutines.runBlocking
-import kotlinx.coroutines.test.UnconfinedTestDispatcher
-import kotlinx.coroutines.test.resetMain
-import kotlinx.coroutines.test.setMain
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -34,19 +29,20 @@ import java.io.File
 import java.time.LocalDate
 
 /** Progress line, next-unlock row and atlas (task 384), on the bundled 365-word pack. */
-@OptIn(ExperimentalCoroutinesApi::class)
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "w411dp-h891dp")
 class AtlasScreenTest {
     @get:Rule
     val rule = createComposeRule()
 
+    @get:Rule(order = 1)
+    val main = MainDispatcherRule()
+
     private lateinit var database: WotwDatabase
     private lateinit var pack: PackRepository
 
     @Before
     fun setUp() {
-        Dispatchers.setMain(UnconfinedTestDispatcher())
         database =
             Room
                 .inMemoryDatabaseBuilder(ApplicationProvider.getApplicationContext(), WotwDatabase::class.java)
@@ -62,20 +58,17 @@ class AtlasScreenTest {
         runBlocking { pack.load() }
     }
 
-    private val viewModels = mutableListOf<ExploreViewModel>()
-
     @After
     fun tearDown() {
         // Stop their database collectors before the database closes.
-        viewModels.forEach { it.viewModelScope.cancel() }
-        Dispatchers.resetMain()
+        main.clearViewModels()
         database.close()
     }
 
     private fun viewModel(day: Long) =
         ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined)) {
             LAUNCH.plusDays(day - 1)
-        }.also { viewModels += it }
+        }.let(main::track)
 
     private fun showAtlas(
         state: ExploreUiState,

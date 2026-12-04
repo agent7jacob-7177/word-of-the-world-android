@@ -8,13 +8,11 @@ import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
+import com.code7.wordoftheworld.testing.MainDispatcherRule
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.test.UnconfinedTestDispatcher
-import kotlinx.coroutines.test.resetMain
 import kotlinx.coroutines.test.runTest
-import kotlinx.coroutines.test.setMain
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.withTimeout
 import kotlinx.serialization.json.Json
@@ -23,6 +21,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
 import org.junit.Before
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
@@ -40,11 +39,14 @@ class ExploreViewModelTest {
     private lateinit var tmpDir: File
     private lateinit var packRepository: PackRepository
     private lateinit var userRepository: UserRepository
-    private val testDispatcher = UnconfinedTestDispatcher()
+    private lateinit var database: WotwDatabase
+
+    @get:Rule
+    val main = MainDispatcherRule()
+    private val testDispatcher = main.dispatcher
 
     @Before
     fun setUp() {
-        Dispatchers.setMain(testDispatcher)
         tmpDir =
             java.io.File
                 .createTempFile("explore_vm_test_", "")
@@ -63,13 +65,15 @@ class ExploreViewModelTest {
         val context =
             androidx.test.core.app.ApplicationProvider
                 .getApplicationContext<android.content.Context>()
-        val database = Room.inMemoryDatabaseBuilder(context, WotwDatabase::class.java).allowMainThreadQueries().build()
+        database = Room.inMemoryDatabaseBuilder(context, WotwDatabase::class.java).allowMainThreadQueries().build()
         userRepository = UserRepository(database.userDao(), Dispatchers.Unconfined)
     }
 
     @After
     fun tearDown() {
-        Dispatchers.resetMain()
+        // Stop the ViewModels' database collectors before the database closes.
+        main.clearViewModels()
+        database.close()
         tmpDir.deleteRecursively()
     }
 
@@ -83,7 +87,7 @@ class ExploreViewModelTest {
     }
 
     private fun createViewModel(clockDate: LocalDate = LocalDate.now()): ExploreViewModel =
-        ExploreViewModel(packRepository, userRepository) { clockDate }
+        main.track(ExploreViewModel(packRepository, userRepository) { clockDate })
 
     // ── Search exclusion: search only covers unlocked words ──────────────────
 

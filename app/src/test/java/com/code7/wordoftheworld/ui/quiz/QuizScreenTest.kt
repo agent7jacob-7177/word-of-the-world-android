@@ -24,6 +24,7 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.domain.quiz.QuizRound
 import com.code7.wordoftheworld.domain.quiz.Statement
+import com.code7.wordoftheworld.testing.ViewModelClearingRule
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import kotlinx.coroutines.Dispatchers
 import org.junit.Assert.assertEquals
@@ -45,19 +46,25 @@ class QuizScreenTest {
     @get:Rule
     val tmp = TemporaryFolder()
 
+    // Inner to tmp, so ViewModels are cleared before their files go away.
+    @get:Rule(order = 1)
+    val viewModels = ViewModelClearingRule()
+
     private lateinit var viewModel: QuizViewModel
     private val progress = RecordingProgress()
     private var closed = false
 
     private fun start(vararg rounds: QuizRound) {
         viewModel =
-            QuizViewModel(
-                wordId = FixtureIds.WORD_ID,
-                mode = QuizMode.DAILY,
-                packRepository = fixturePackRepository(tmp.root, Dispatchers.Unconfined),
-                generator = FakeQuizGenerator(rounds.toList()),
-                progress = progress,
-                today = { Today },
+            viewModels.track(
+                QuizViewModel(
+                    wordId = FixtureIds.WORD_ID,
+                    mode = QuizMode.DAILY,
+                    packRepository = fixturePackRepository(tmp.root, Dispatchers.Unconfined),
+                    generator = FakeQuizGenerator(rounds.toList()),
+                    progress = progress,
+                    today = { Today },
+                ),
             )
         composeTestRule.setContent {
             val state by viewModel.uiState.collectAsState()

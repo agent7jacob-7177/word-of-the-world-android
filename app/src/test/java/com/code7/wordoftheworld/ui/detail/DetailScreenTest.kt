@@ -18,15 +18,13 @@ import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.speech.Pronouncer
+import com.code7.wordoftheworld.testing.MainDispatcherRule
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import com.code7.wordoftheworld.ui.word.WordPageKeys
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.test.UnconfinedTestDispatcher
-import kotlinx.coroutines.test.resetMain
-import kotlinx.coroutines.test.setMain
 import kotlinx.coroutines.withTimeout
 import kotlinx.serialization.json.Json
 import org.junit.After
@@ -49,6 +47,9 @@ class DetailScreenTest {
     @get:Rule
     val composeTestRule = createComposeRule()
 
+    @get:Rule(order = 1)
+    val main = MainDispatcherRule()
+
     private val json = Json { ignoreUnknownKeys = true }
     private lateinit var tmpDir: File
     private lateinit var database: WotwDatabase
@@ -58,7 +59,6 @@ class DetailScreenTest {
 
     @Before
     fun setUp() {
-        Dispatchers.setMain(UnconfinedTestDispatcher())
         tmpDir =
             java.io.File
                 .createTempFile("detail_screen_test_", "")
@@ -83,7 +83,8 @@ class DetailScreenTest {
 
     @After
     fun tearDown() {
-        Dispatchers.resetMain()
+        // Stop the ViewModels' database collectors before the database closes.
+        main.clearViewModels()
         database.close()
         tmpDir.deleteRecursively()
     }
@@ -98,11 +99,13 @@ class DetailScreenTest {
     }
 
     private fun createViewModel(): DetailViewModel =
-        DetailViewModel(
-            wordId = "komorebi-jpn",
-            packRepository = packRepository,
-            userRepository = userRepository,
-            pronouncer = pronouncer,
+        main.track(
+            DetailViewModel(
+                wordId = "komorebi-jpn",
+                packRepository = packRepository,
+                userRepository = userRepository,
+                pronouncer = pronouncer,
+            ),
         )
 
     @Test
