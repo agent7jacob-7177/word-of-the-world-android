@@ -23,8 +23,8 @@
     {
       "country_iso2": "GB",
       "name": "Cornwall",
-      "lat": 53.9,
-      "lon": -2.9
+      "lat": 50.4,
+      "lon": -4.9
     }
   ],
   "continent": "Europe",
@@ -73,12 +73,6 @@
       "url": "https://en.wikipedia.org/wiki/Cornish language",
       "license": "CC BY-SA 4.0",
       "revid": 1384599992
-    },
-    {
-      "title": "Wikipedia — Meur ras",
-      "url": "https://en.wikipedia.org/wiki/Meur ras",
-      "license": "CC BY-SA 4.0",
-      "revid": 0
     }
   ],
   "review": {

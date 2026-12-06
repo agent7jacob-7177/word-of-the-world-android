@@ -4,8 +4,8 @@
   "transliteration": "vemod",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "melancholy, sadness (calm, often wistful sadness)",
-  "literal_meaning": "woe mood",
+  "meaning": "Melancholy, sadness (a calm, often wistful sadness).",
+  "literal_meaning": "woe + mood",
   "example": null,
   "language": {
     "name": "Swedish",
@@ -41,42 +41,38 @@
       "form": "wēmōt",
       "language": "Middle Low German",
       "era": "unknown",
-      "note": "The source word from which Swedish vemod was borrowed."
+      "note": "Also the source of German Wehmut."
     },
     {
       "stage": 2,
-      "form": "ve",
+      "form": "vemod",
       "language": "Swedish",
       "era": "unknown",
-      "note": "Meaning 'woe', the first morpheme of the compound."
-    },
-    {
-      "stage": 3,
-      "form": "mod",
-      "language": "Swedish",
-      "era": "unknown",
-      "note": "Meaning 'mood', the second morpheme of the compound."
+      "note": "Analysable as ve (“woe”) + mod (“mood”)."
     }
   ],
-  "culture": "Vemod is a Swedish noun that captures a specific emotional state described as calm, often wistful sadness or melancholy. The word is analyzable as a compound of ve, meaning 'woe', and mod, meaning 'mood'. This structure reflects a linguistic tendency to describe internal emotional states through concrete concepts of distress and mental disposition. Swedish is a North Germanic language spoken predominantly in Sweden and parts of Finland, where it holds co-official status. It evolved from Old Norse and remains largely mutually intelligible with Norwegian and Danish, although mutual intelligibility varies by dialect. Standard Swedish was established in the 19th century and serves as the national language for the majority of Swedes.",
+  "culture": "Vemod is the Swedish word for melancholy or sadness, especially a calm, often wistful sadness. It comes from Middle Low German wēmōt, which also gave German Wehmut, and in Swedish it can be analysed as ve, “woe”, plus mod, “mood”; Old English had a similar compound, wéamód, meaning “angry, wrathful”. Swedish is a North Germanic language spoken mainly in Sweden and parts of Finland, with at least 10 million native speakers. Like the other Nordic languages it descends from Old Norse, and it is largely mutually intelligible with Norwegian and Danish.",
   "facts": [
     {
-      "text": "Swedish is a North Germanic language from the Indo-European language family, spoken predominantly in Sweden and parts of Finland.",
-      "source_url": "https://en.wikipedia.org/wiki/Swedish language"
-    },
-    {
-      "text": "It has at least 10 million native speakers, making it the fourth most spoken Germanic language.",
-      "source_url": "https://en.wikipedia.org/wiki/Swedish language"
-    },
-    {
-      "text": "Swedish vemod is analysable as ve ('woe') + mod ('mood').",
+      "text": "Swedish vemod comes from Middle Low German wēmōt, which is also the source of German Wehmut.",
       "source_url": "https://en.wiktionary.org/wiki/vemod#Swedish"
+    },
+    {
+      "text": "Swedish vemod is analysable as ve (“woe”) + mod (“mood”).",
+      "source_url": "https://en.wiktionary.org/wiki/vemod#Swedish"
+    },
+    {
+      "text": "Swedish has at least 10 million native speakers, making it the fourth most spoken Germanic language.",
+      "source_url": "https://en.wikipedia.org/wiki/Swedish language"
+    },
+    {
+      "text": "Swedish is the most widely spoken second language in Finland and has co-official status there.",
+      "source_url": "https://en.wikipedia.org/wiki/Swedish language"
     }
   ],
   "related_english": [
     "melancholy",
-    "sadness",
-    "woe"
+    "sadness"
   ],
   "sources": [
     {
@@ -96,7 +92,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "rāhui",
   "ipa": "/ˈraːhui/ [ˈɾɑːhʉi]",
   "part_of_speech": "noun",
-  "meaning": "restriction of access to a place (as a form of taboo); bundle; flock, herd, mob, swarm, cluster",
+  "meaning": "A restriction of access to a place, as a form of taboo.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -16,7 +16,7 @@
       "Eastern Polynesian"
     ],
     "script": "Latin",
-    "speakers_approx": "about 190,000"
+    "speakers_approx": "about 50,000"
   },
   "regions": [
     {
@@ -32,49 +32,41 @@
     {
       "stage": 1,
       "form": "*lafu",
-      "language": "Proto-Polynesian",
+      "language": "Proto-Nuclear Polynesian",
       "era": "unknown",
-      "note": "Meaning “group of animals or birds”, the ultimate source of the Proto-Nuclear Polynesian form."
+      "note": "Meaning “prohibit”; the source took a suffixed form of it."
     },
     {
       "stage": 2,
-      "form": "*lafu",
-      "language": "Proto-Nuclear Polynesian",
-      "era": "unknown",
-      "note": "Ancestral form meaning “prohibit”, also linked to a suffixed form of Proto-Polynesian *lafu meaning “group of animals or birds”."
-    },
-    {
-      "stage": 3,
       "form": "*rafui",
       "language": "Proto-Eastern Polynesian",
       "era": "unknown",
-      "note": "Source of the modern word, derived from a suffixed form of Proto-Nuclear Polynesian *lafu meaning “prohibit”."
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "rāhui",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "The senses “bundle” and “flock” have a separate etymology, from Proto-Polynesian *lafu (“group of animals or birds”)."
     }
   ],
-  "culture": "In Māori culture, rāhui is a traditional device for separating people from tapu (sacred or restricted) things, often imposed after a death to pollute land, water, or people. It serves as a conservation measure or a means of social and political control, marked by visible signs like a pou rāhui (post). Initiated by someone of rank and lifted by a tohunga (expert) with karakia (prayers), it allows areas to recover. Today, the concept extends to modern stewardship (kaitiakitanga), with authorities in New Zealand, the Cook Islands, and French Polynesia using rāhui to restrict access to resources like fishing grounds to protect ecosystems.",
+  "culture": "Rāhui is a Māori word for a restriction of access to a place, a form of tapu. Traditionally a rāhui was placed on an area, resource or stretch of water as a conservation measure or as a means of social and political control. Death pollutes land, water and people through tapu, and a rāhui separates people from tapu things. It is marked by a visible sign, such as a post called a pou rāhui, is initiated by someone of rank, and is placed and lifted with karakia by a tohunga. Today rāhui are imposed in New Zealand by government ministries, and similar bans exist in the Cook Islands and French Polynesia.",
   "facts": [
     {
-      "text": "A rāhui is traditionally placed on an area, resource, or stretch of water as a conservation measure or for social and political control, often to separate people from tapu things after a death.",
+      "text": "A rāhui is marked by a visible sign, such as a post called a pou rāhui, and is lifted after an agreed lapse of time.",
       "source_url": "https://en.wiktionary.org/wiki/rāhui#Māori"
     },
     {
-      "text": "Among Polynesians, a rāhui is a form of tapu restricting access to or use of an area or resource by local guarding authorities in the spirit of stewardship.",
+      "text": "In New Zealand, rāhui are imposed by the Ministry of Fisheries under the 1996 Fisheries Act, a role since taken over by the Ministry for Primary Industries.",
       "source_url": "https://en.wikipedia.org/wiki/Rāhui"
     },
     {
-      "text": "In New Zealand, a rāhui can be imposed by the Ministry of Fisheries under the 1996 Fisheries Act, a role now taken over by the Ministry for Primary Industries.",
+      "text": "In the Cook Islands, raʻui have been put in place by the National Environment Service; in French Polynesia, communities have set up rāhui marine management systems since the 2010s.",
       "source_url": "https://en.wikipedia.org/wiki/Rāhui"
-    },
-    {
-      "text": "The 2018 New Zealand census reported that about 190,000 people, or 4% of the population, could hold an everyday conversation in Māori.",
-      "source_url": "https://en.wikipedia.org/wiki/Māori language"
     }
   ],
-  "related_english": [
-    "taboo",
-    "restriction",
-    "stewardship"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — rāhui",
@@ -99,7 +91,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

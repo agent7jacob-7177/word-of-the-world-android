@@ -16,7 +16,7 @@
       "Malay"
     ],
     "script": "Latin",
-    "speakers_approx": "about 290 million"
+    "speakers_approx": "about 80 million"
   },
   "regions": [
     {
@@ -34,52 +34,54 @@
       "form": "*ruuŋ",
       "language": "Proto-Mon-Khmer",
       "era": "unknown",
-      "note": "Meaning 'unpartitioned building'."
+      "note": "Meaning “unpartitioned building”; probably the ultimate source."
     },
     {
       "stage": 2,
       "form": "waruṅ",
       "language": "Old Javanese",
       "era": "unknown",
-      "note": "Meaning 'temporary lodging-place'."
+      "note": "Meaning “temporary lodging-place”."
     },
     {
       "stage": 3,
       "form": "warung",
       "language": "Javanese",
       "era": "unknown",
-      "note": "Meaning 'small shop, food stall'."
+      "note": "Meaning “small shop, food stall”."
     },
     {
       "stage": 4,
       "form": "warung",
       "language": "Malay",
       "era": "unknown",
-      "note": "Inherited form."
+      "note": ""
     },
     {
       "stage": 5,
       "form": "warung",
       "language": "Indonesian",
       "era": "unknown",
-      "note": "Modern usage."
+      "note": "Inherited from Malay."
     }
   ],
-  "culture": "The warung is an essential part of daily life in Indonesia, serving as a small neighborhood convenience shop or eatery. Traditionally, these businesses are family-owned and run by family members, often women. While the term is sometimes used by tourists to refer specifically to modest Indonesian eateries, for most Indonesians it denotes a small retail space, frequently located in a front room or booth of a family home. Traditional structures are made from wood, bamboo, or woven thatch, while more permanent versions use bricks and concrete. Some modern iterations include portable stalls made from tin, zinc, or fiberglass, and tent-based warungs covered with canvas or plastic sheeting.",
+  "culture": "A warung (old spelling waroeng or warong) is a small, traditionally family-owned business in Indonesia: a small shop, eatery or café. Warungs are an essential part of daily life there. Among foreign visitors and people abroad the word has shifted towards a modest Indonesian eatery or a shop selling Indonesian goods, but for most Indonesians it still means a small neighbourhood convenience shop, often a front room or booth in a family's home. Traditionally a warung is run by family members, mostly women. Traditional warungs are built of wood, bamboo or woven thatch; more permanent ones are brick and concrete stalls attached to the home, and a warung tenda is a portable stall under a tent of canvas, tarp or plastic sheeting.",
   "facts": [
     {
-      "text": "A warung is a type of small, traditionally family-owned business, such as a small retail shop, eatery, or café, in Indonesia.",
+      "text": "Before the modern spelling, warung was written waroeng or warong.",
       "source_url": "https://en.wikipedia.org/wiki/Warung"
     },
     {
-      "text": "For the majority of Indonesians, a warung refers to a small, neighborhood convenience shop, often a front room or booth in a family's home.",
+      "text": "On Bali and elsewhere, tourist-serving businesses add the word warung to their name to show that they are Indonesian in nature.",
       "source_url": "https://en.wikipedia.org/wiki/Warung"
+    },
+    {
+      "text": "The word goes back to Old Javanese waruṅ, “temporary lodging-place”, and probably ultimately to Proto-Mon-Khmer *ruuŋ, “unpartitioned building”.",
+      "source_url": "https://en.wiktionary.org/wiki/warung#Indonesian"
     }
   ],
   "related_english": [
-    "small shop",
-    "food stall",
-    "eatery"
+    "warung"
   ],
   "sources": [
     {
@@ -105,8 +107,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "warung",

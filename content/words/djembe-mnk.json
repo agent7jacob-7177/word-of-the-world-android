@@ -20,16 +20,16 @@
   },
   "regions": [
     {
-      "country_iso2": "GN",
-      "name": "Guinea-Bissau",
-      "lat": 10.4,
-      "lon": -11.1
-    },
-    {
       "country_iso2": "SN",
       "name": "Senegal",
       "lat": 14.4,
       "lon": -14.5
+    },
+    {
+      "country_iso2": "GW",
+      "name": "Guinea-Bissau",
+      "lat": 11.8,
+      "lon": -15.2
     },
     {
       "country_iso2": "GM",
@@ -43,49 +43,54 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "djé",
+      "form": "djé + bé",
       "language": "Bambara",
       "era": "unknown",
-      "note": "The verb for \"gather\"."
+      "note": "“djé” is the verb for “gather” and “bé” means “peace”, as in the saying “Anke djé, anke bé” (“everyone gather together in peace”)."
     },
     {
       "stage": 2,
-      "form": "bé",
-      "language": "Bambara",
-      "era": "unknown",
-      "note": "Translates as \"peace\"."
-    },
-    {
-      "stage": 3,
       "form": "jembe",
       "language": "Mandinka",
       "era": "unknown",
-      "note": "Derived from the Bambara words, entering French as djembé."
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "djembé",
+      "language": "French",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 4,
+      "form": "djembe",
+      "language": "English",
+      "era": "unknown",
+      "note": ""
     }
   ],
-  "culture": "The djembe is a rope-tuned, skin-covered goblet drum from the Sabar family, originally from Senegal and widely used in West Africa. Its name is linked to the Bambara saying \"Anke djé, anke bé,\" meaning \"everyone gather together in peace,\" which defines the instrument's purpose of bringing people together. Traditionally carved from hardwood with a goatskin head, the drum is very loud and versatile, capable of producing a wide variety of sounds. While skilled drummers can make the djembe \"talk\" to tell emotional stories, it is not used for signaling. Historically, the djembe and its accompanying dunun drums were played only by men, while women typically played other ensemble instruments like the shekere or karignan. This gender division remains common in West Africa, where female djembe players are still rare.",
+  "culture": "The djembe (also jembe) is a rope-tuned, skin-covered goblet drum played with bare hands, from the Sabar family and originally from Senegal; it is widely used in West Africa. According to the Bambara people in Mali, its name comes from the saying “Anke djé, anke bé”, “everyone gather together in peace”, which defines the drum's purpose. Its body is carved from hardwood and its head is usually goatskin. The drum is very loud and can produce a wide variety of sounds; the Mandinka say a skilled drummer “can make the djembe talk”, telling an emotional story. Traditionally only men play the djembe and the dunun drums that accompany it, while women usually play instruments such as the shekere and karignan.",
   "facts": [
     {
-      "text": "The djembe is a rope-tuned, skin-covered goblet drum played with bare hands from the Sabar family, originally from Senegal.",
+      "text": "A djembe usually measures 30–38 cm across and 58–63 cm high, and a medium-size one carved from a traditional wood weighs around 9 kg.",
       "source_url": "https://en.wikipedia.org/wiki/Djembe"
     },
     {
-      "text": "According to the Bambara people in Mali, the name comes from the saying \"Anke djé, anke bé,\" which translates to \"everyone gather together in peace\" and defines the drum's purpose.",
+      "text": "The Malinké never used the djembe as a signalling drum.",
       "source_url": "https://en.wikipedia.org/wiki/Djembe"
     },
     {
-      "text": "The Mandinka language is spoken by the Mandinka people of northern Guinea-Bissau, the Casamance region of Senegal, and The Gambia, where it is one of the principal languages.",
+      "text": "English took the word from French djembé, which comes from Mandinka jembe.",
+      "source_url": "https://en.wiktionary.org/wiki/djembe#English"
+    },
+    {
+      "text": "Mandinka is spoken by the Mandinka people of northern Guinea-Bissau, the Casamance region of Senegal, and The Gambia, where it is one of the principal languages.",
       "source_url": "https://en.wikipedia.org/wiki/Mandinka language"
-    },
-    {
-      "text": "Traditionally, the djembe is played only by men, while other percussion instruments in the ensemble, such as the shekere and karignan, are usually played by women.",
-      "source_url": "https://en.wikipedia.org/wiki/Djembe"
     }
   ],
   "related_english": [
-    "drum",
-    "percussion",
-    "goblet drum"
+    "djembe"
   ],
   "sources": [
     {
@@ -111,8 +116,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "djembe",

@@ -31,10 +31,10 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "παρ",
+      "form": "pār",
       "language": "Latin",
       "era": "unknown",
-      "note": "The ultimate origin is the Latin word pār."
+      "note": ""
     },
     {
       "stage": 2,
@@ -54,23 +54,23 @@
       "stage": 4,
       "form": "παρέα",
       "language": "Greek",
-      "era": "modern",
-      "note": "The modern Greek word for a company of friends or fellowship."
+      "era": "unknown",
+      "note": ""
     }
   ],
-  "culture": "The Greek word παρέα (parea) refers to a company of friends, fellowship, or a party. It reflects the social importance of gathering with friends in Greek culture. The word is borrowed from Ladino, which in turn derives from Late Latin pariculus, a diminutive of Latin pār, meaning equal or pair. This etymology connects the modern Greek concept of friendship and social grouping to its Latin roots, similar to the Spanish word pareja meaning couple. Greek is an Indo-European language with a long history, spoken by at least 13.5 million people in Greece, Cyprus, and other regions.",
+  "culture": "Παρέα (paréa) is the Greek word for a company of friends, a fellowship or a party. Greek borrowed it from Ladino parea, which goes back to Late Latin pariculus, a diminutive of Latin pār. Spanish pareja, \"couple\", is a comparable word. Greek is an Indo-European language that forms its own Hellenic branch, with the longest documented history of any Indo-European language: at least 3,400 years of written records. In its modern form it is the official language of Greece and Cyprus and is spoken by at least 13.5 million people in Greece, Cyprus, Italy, Albania, Turkey and the Greek diaspora.",
   "facts": [
     {
-      "text": "Greek is an Indo-European language, constituting an independent Hellenic branch within the Indo-European language family.",
-      "source_url": "https://en.wikipedia.org/wiki/Greek language"
-    },
-    {
-      "text": "It is spoken by at least 13.5 million people today in Greece, Cyprus, Italy, Albania, Turkey, and the many other countries of the Greek diaspora.",
-      "source_url": "https://en.wikipedia.org/wiki/Greek language"
-    },
-    {
-      "text": "The word παρέα comes from Ladino parea, ultimately from Late Latin pariculus, diminutive of Latin pār.",
+      "text": "The word παρέα comes from Ladino parea, ultimately from Late Latin pariculus, a diminutive of Latin pār.",
       "source_url": "https://en.wiktionary.org/wiki/παρέα#Greek"
+    },
+    {
+      "text": "Wiktionary compares παρέα with Spanish pareja, \"couple\".",
+      "source_url": "https://en.wiktionary.org/wiki/παρέα#Greek"
+    },
+    {
+      "text": "Greek has the longest documented history of any Indo-European language, spanning at least 3,400 years of written records.",
+      "source_url": "https://en.wikipedia.org/wiki/Greek language"
     }
   ],
   "related_english": [
@@ -96,7 +96,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

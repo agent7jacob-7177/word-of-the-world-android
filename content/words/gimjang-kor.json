@@ -4,7 +4,7 @@
   "transliteration": "gimjang",
   "ipa": "[kimd͡ʑa̠ŋ]",
   "part_of_speech": "noun",
-  "meaning": "The traditional process of preparation and preservation of kimchi; alternatively, the kimchi in such process",
+  "meaning": "The traditional process of preparing and preserving kimchi for the winter.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -36,32 +36,35 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "침장",
+      "form": "침장 (沈藏)",
       "language": "Korean",
       "era": "unknown",
-      "note": "From 침장 (chimjang, “soaking and preserving [vegetables]”), via association with or hypercorrection similar to that seen in the development of 김치 (gimchi)."
+      "note": "Chimjang, 'soaking and preserving [vegetables]'."
+    },
+    {
+      "stage": 2,
+      "form": "김장",
+      "language": "Korean",
+      "era": "unknown",
+      "note": "Via association with, or a hypercorrection like that seen in, 김치 (gimchi)."
     }
   ],
-  "culture": "Gimjang is the traditional process of preparing and preserving kimchi for the winter. During summer, kimchi is made fresh from seasonal vegetables. However, for one month starting from the tenth month of the year, people prepare large quantities of kimchi that will last throughout the winter. This practice is culturally significant enough to have been listed as a UNESCO Intangible Cultural Heritage in December 2013 and designated as the 133rd Korean Intangible Cultural Property.",
+  "culture": "김장 (gimjang) is the traditional process of preparing and preserving kimchi, a spicy Korean fermented vegetable dish, for the winter. During the summer months kimchi is made fresh from seasonal vegetables, but for one month, starting from the tenth month of the year, people prepare large quantities of kimchi that will last throughout the winter. The word can also mean the kimchi made this way, and the planting of napa cabbage and radish for kimchi-making. It comes from chimjang, 'soaking and preserving [vegetables]', reshaped in the same way as the word 김치 (gimchi). Gimjang was listed as UNESCO Intangible Cultural Heritage in December 2013.",
   "facts": [
     {
-      "text": "Gimjang is the traditional process of preparation and preservation of kimchi, a spicy Korean fermented vegetable dish, in the wintertime.",
-      "source_url": "https://en.wikipedia.org/wiki/Gimjang"
+      "text": "김장 comes from 침장 (chimjang), 'soaking and preserving [vegetables]', reshaped by association with the word 김치 (gimchi).",
+      "source_url": "https://en.wiktionary.org/wiki/김장#Korean"
     },
     {
       "text": "For one month, starting from the tenth month of the year, people prepare large quantities of kimchi that will last throughout the winter.",
       "source_url": "https://en.wikipedia.org/wiki/Gimjang"
     },
     {
-      "text": "Gimjang was listed as a UNESCO Intangible Cultural Heritage in December 2013 and the 133rd Korean Intangible Cultural Property.",
+      "text": "Gimjang was listed as a UNESCO Intangible Cultural Heritage in December 2013 and as the 133rd Korean Intangible Cultural Property.",
       "source_url": "https://en.wikipedia.org/wiki/Gimjang"
     }
   ],
-  "related_english": [
-    "kimchi-making",
-    "kimchi preparation",
-    "kimchi preservation"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — 김장",
@@ -86,7 +89,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

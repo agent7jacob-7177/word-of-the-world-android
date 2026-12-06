@@ -4,7 +4,7 @@
   "transliteration": "wüin",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "the liquid substance H2O",
+  "meaning": "Water, in the Wayuu language.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -12,7 +12,9 @@
     "native_name": "Wayuunaiki",
     "iso639_3": "guc",
     "family_path": [
-      "Arawakan"
+      "Arawakan",
+      "Northern",
+      "Ta-Arawakan"
     ],
     "script": "Latin",
     "speakers_approx": "about 400,000"
@@ -42,7 +44,7 @@
       "note": "Likely cognate with Baniwa óoni, Ignaciano uni, and Wapishana wɨnɨ, all meaning 'water'."
     }
   ],
-  "culture": "The word wüin means water in Wayuu, a language spoken by Indigenous people in northwestern Venezuela and northeastern Colombia on the Guajira Peninsula. Water is treasured in this dry homeland, reflecting the environmental context of the region. The language is the most widely spoken Arawakan language, with approximately 400,000 speakers. Estimates suggest around 300,000 speakers in Venezuela and 120,000 in Colombia, representing a significant portion of the ethnic population in these areas.",
+  "culture": "Wüin is the Wayuu word for water. Wiktionary notes that it is likely cognate with the words for water in other Arawakan languages: Baniwa óoni, Ignaciano uni and Wapishana wɨnɨ. Wayuu, called Wayuunaiki by its speakers and also known as Guajiro, is the most widely spoken Arawakan language. It is spoken by Indigenous Wayuu people in northwestern Venezuela and northeastern Colombia, on the Guajira Peninsula and around Lake Maracaibo. There were an estimated 300,000 speakers in Venezuela in 2012 and another 120,000 in Colombia in 2008, approximately half of the Wayuu ethnic population in each country.",
   "facts": [
     {
       "text": "Wayuu (Wayuunaiki) is the most widely-spoken Arawakan language, spoken by 400,000 Indigenous Wayuu people in northwestern Venezuela and northeastern Colombia on the Guajira Peninsula and surrounding Lake Maracaibo.",
@@ -53,7 +55,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Wayuu language"
     },
     {
-      "text": "The word wüin means water in Wayuu and is likely cognate with Baniwa óoni, Ignaciano uni, and Wapishana wɨnɨ.",
+      "text": "The Wayuu word wüin is likely cognate with Baniwa óoni, Ignaciano uni, and Wapishana wɨnɨ, all meaning 'water'.",
       "source_url": "https://en.wiktionary.org/wiki/wüin#Wayuu"
     }
   ],
@@ -78,7 +80,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

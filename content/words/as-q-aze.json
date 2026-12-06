@@ -4,7 +4,7 @@
   "transliteration": "aşıq",
   "ipa": "[ɑˈʃɯx]",
   "part_of_speech": "noun",
-  "meaning": "ashugh, mystic bard, balladeer, troubadour; knucklebones (children's game); button (fastener)",
+  "meaning": "An ashugh: a mystic bard, balladeer or troubadour.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -13,6 +13,7 @@
     "iso639_3": "aze",
     "family_path": [
       "Turkic",
+      "Common Turkic",
       "Oghuz"
     ],
     "script": "Latin",
@@ -31,51 +32,38 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "عَاشِق",
+      "form": "عَاشِق (ʕāšiq)",
       "language": "Arabic",
       "era": "unknown",
-      "note": "From Arabic عَاشِق (ʕāšiq). Doublet of aşiq."
+      "note": "The Arabic word Azerbaijani borrowed for the bard sense."
     },
     {
       "stage": 2,
-      "form": "*alʦuk",
-      "language": "Proto-Turkic",
-      "era": "unknown",
-      "note": "From Proto-Turkic *alʦuk."
-    },
-    {
-      "stage": 3,
       "form": "aşıq",
       "language": "Azerbaijani",
       "era": "unknown",
-      "note": "Borrowed from Arabic, referring to a mystic bard or troubadour."
-    },
-    {
-      "stage": 4,
-      "form": "aşıq",
-      "language": "Azerbaijani",
-      "era": "unknown",
-      "note": "Derived from Proto-Turkic *alʦuk, referring to knucklebones or a button."
+      "note": "From Arabic; a doublet of aşiq. A separate aşıq (knucklebones; button) comes from Proto-Turkic *alʦuk."
     }
   ],
-  "culture": "The term aşıq belongs to the Azerbaijani language, a Turkic language from the Oghuz sub-branch spoken primarily by the Azerbaijani people in the Azerbaijan region of Iran and the Republic of Azerbaijan. The language is divided into South Azerbaijani, spoken by Iranian Azerbaijanis, and North Azerbaijani, spoken in the Republic of Azerbaijan and Russia. While mutually intelligible, they differ in phonology, lexicon, and script; North Azerbaijani uses the Latin script since 1991, whereas South Azerbaijani uses the Perso-Arabic script. The word aşıq itself has two distinct etymological roots: one from Arabic referring to a mystic bard or troubadour, and another from Proto-Turkic referring to knucklebones or a button fastener in the Ujar region.",
+  "culture": "Aşıq is the Azerbaijani word for an ashugh: a mystic bard, balladeer or troubadour. In this sense it comes from Arabic عَاشِق (ʕāšiq) and is a doublet of the Azerbaijani word aşiq. A separate word spelled the same way, from Proto-Turkic *alʦuk, means knucklebones, the children's game, and in the Ujar dialect a button. Azerbaijani is a Turkic language of the Oghuz sub-branch, spoken primarily by the Azerbaijani people of the Republic of Azerbaijan and the Azerbaijan region of Iran. North Azerbaijani has used the Latin script since 1991, while South Azerbaijani uses the Perso-Arabic script.",
   "facts": [
     {
-      "text": "Azerbaijani is a Turkic language from the Oghuz sub-branch, spoken primarily by the Azerbaijani people in Iran and the Republic of Azerbaijan.",
-      "source_url": "https://en.wikipedia.org/wiki/Azerbaijani language"
-    },
-    {
-      "text": "The standardized form of North Azerbaijani is based on the Shirvani dialect, while South Azerbaijani uses a variety of regional dialects.",
-      "source_url": "https://en.wikipedia.org/wiki/Azerbaijani language"
-    },
-    {
-      "text": "The word aşıq comes from Arabic ʕāšiq and is a doublet of aşiq, while another sense derives from Proto-Turkic *alʦuk.",
+      "text": "Aşıq, “mystic bard”, comes from Arabic عَاشِق (ʕāšiq) and is a doublet of Azerbaijani aşiq.",
       "source_url": "https://en.wiktionary.org/wiki/aşıq#Azerbaijani"
+    },
+    {
+      "text": "A different Azerbaijani aşıq, from Proto-Turkic *alʦuk, means knucklebones (a children's game), and in the Ujar dialect a button.",
+      "source_url": "https://en.wiktionary.org/wiki/aşıq#Azerbaijani"
+    },
+    {
+      "text": "Azerbaijani is closely related to Turkmen, Turkish, Gagauz and Qashqai, and is mutually intelligible with each of them to varying degrees.",
+      "source_url": "https://en.wikipedia.org/wiki/Azerbaijani language"
     }
   ],
   "related_english": [
     "ashugh",
-    "mystic bard",
+    "bard",
+    "balladeer",
     "troubadour"
   ],
   "sources": [
@@ -96,7 +84,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

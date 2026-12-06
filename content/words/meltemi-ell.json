@@ -4,7 +4,7 @@
   "transliteration": "meltémi",
   "ipa": "/melˈte.mi/",
   "part_of_speech": "noun",
-  "meaning": "meltemi, etesian (a dry, northerly, Aegean, seasonal wind)",
+  "meaning": "The meltemi or etesian: the strong, dry north wind of the Aegean Sea, blowing from about mid-May to mid-September.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -31,42 +31,37 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "ملتم",
+      "form": "ملتم (meltem)",
       "language": "Ottoman Turkish",
       "era": "unknown",
-      "note": "The Greek word μελτέμι is borrowed from Ottoman Turkish meltem."
+      "note": ""
     },
     {
+      "stage": 2,
       "form": "μελτέμι",
       "language": "Greek",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": "From Ottoman Turkish ملتم (meltem)."
     }
   ],
-  "culture": "The word μελτέμι refers to a specific meteorological phenomenon: a dry, northerly wind that blows seasonally in the Aegean Sea. This wind is a characteristic feature of the Greek summer climate, influencing daily life and maritime activities in the region. The term reflects the close relationship between the Greek language and the local environment, capturing a distinct weather pattern that is well-known to residents and visitors alike. The word's origin in Ottoman Turkish highlights the historical linguistic exchanges in the Eastern Mediterranean, where maritime and meteorological terms often traveled across languages and cultures.",
+  "culture": "Μελτέμι (meltémi) is the Greek name of the etesians, the strong, dry north winds of the Aegean Sea, which blow from about mid-May to mid-September. They are strongest in the afternoon and often die down at night, but can last for days. Because they rise in clear weather without warning and can reach force 7–8, they are dangerous to sailors and can stop inter-island ferries, though leisure sailors often like their steady wind. Wiktionary traces the Greek word to Ottoman Turkish ملتم (meltem); the Etesian article says the Turkish and Modern Greek names are probably a loan from Italian mal tempo, 'bad weather'.",
   "facts": [
     {
-      "text": "The Greek word μελτέμι means meltemi or etesian, which is a dry, northerly, Aegean, seasonal wind.",
+      "text": "Philip II of Macedon timed his military operations so that southern fleets, which could sail north only slowly against the etesian winds, could not reach him.",
+      "source_url": "https://en.wikipedia.org/wiki/Etesian"
+    },
+    {
+      "text": "Though the meltemi is sometimes called a monsoon wind, it is dry and has no opposite wind in winter.",
+      "source_url": "https://en.wikipedia.org/wiki/Etesian"
+    },
+    {
+      "text": "Μελτέμι comes from Ottoman Turkish ملتم (meltem).",
       "source_url": "https://en.wiktionary.org/wiki/μελτέμι#Greek"
-    },
-    {
-      "text": "The word μελτέμι is borrowed from Ottoman Turkish ملتم (meltem).",
-      "source_url": "https://en.wiktionary.org/wiki/μελτέμι#Greek"
-    },
-    {
-      "text": "Greek is an Indo-European language spoken by at least 13.5 million people in Greece, Cyprus, Italy, Albania, Turkey, and other countries of the Greek diaspora.",
-      "source_url": "https://en.wikipedia.org/wiki/Greek language"
-    },
-    {
-      "text": "Greek is the official language of Greece and Cyprus and one of the 24 official languages of the European Union.",
-      "source_url": "https://en.wikipedia.org/wiki/Greek language"
     }
   ],
   "related_english": [
     "meltemi",
-    "etesian wind",
-    "northerly wind"
+    "etesian"
   ],
   "sources": [
     {
@@ -80,13 +75,19 @@
       "url": "https://en.wikipedia.org/wiki/Greek language",
       "license": "CC BY-SA 4.0",
       "revid": 1389466758
+    },
+    {
+      "title": "Wikipedia — Etesian",
+      "url": "https://en.wikipedia.org/wiki/Etesian",
+      "license": "CC BY-SA 4.0",
+      "revid": 1378184207
     }
   ],
   "review": {
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

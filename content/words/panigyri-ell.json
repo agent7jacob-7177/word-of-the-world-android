@@ -4,7 +4,7 @@
   "transliteration": "panigýri",
   "ipa": "/paniˈʝiɾi/",
   "part_of_speech": "noun",
-  "meaning": "A village saint's-day feast with dancing",
+  "meaning": "A saint's day or feast day, especially in a rural setting, with prayers, food, song and dancing.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -31,32 +31,37 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "πανήγυρις",
+      "form": "πανήγυρις (panḗguris)",
       "language": "Ancient Greek",
       "era": "unknown",
       "note": "Meaning 'gathering of people'."
+    },
+    {
+      "stage": 2,
+      "form": "πανηγύρι",
+      "language": "Greek",
+      "era": "unknown",
+      "note": ""
     }
   ],
-  "culture": "The word πανηγύρι refers to a traditional village saint's-day celebration in Greece, characterized by communal prayers, food, song, and dancing. These events serve as important social gatherings in rural settings, fostering community bonds through shared festivities. The term also extends to describe village fairs or fetes featuring agricultural and homemade goods, as well as figuratively to denote any lively celebration or, humorously, a quarrel. This concept reflects the enduring importance of religious and communal festivals in Greek cultural life.",
+  "culture": "Πανηγύρι (panigýri) is the Greek word for a saint's day or feast day, especially in a rural setting, celebrated with prayers, food, song and dancing. By extension it also means a village fair or fete with food, song and dancing, or a market fair selling agricultural and homemade goods and crafts; figuratively it can mean merrymaking, and humorously a quarrel or row. It comes from Ancient Greek πανήγυρις (panḗguris), 'gathering of people'. Greek forms an independent Hellenic branch of the Indo-European family and has the longest documented history of any Indo-European language, with at least 3,400 years of written records.",
   "facts": [
     {
-      "text": "The Greek word πανηγύρι originates from the Ancient Greek πανήγυρις, meaning 'gathering of people'.",
+      "text": "πανηγύρι comes from Ancient Greek πανήγυρις (panḗguris), meaning 'gathering of people'.",
       "source_url": "https://en.wiktionary.org/wiki/πανηγύρι#Greek"
     },
     {
-      "text": "Greek is spoken by at least 13.5 million people today in Greece, Cyprus, Italy, Albania, Turkey, and other countries of the Greek diaspora.",
-      "source_url": "https://en.wikipedia.org/wiki/Greek language"
+      "text": "Used humorously, πανηγύρι can also mean a quarrel, row or rumpus.",
+      "source_url": "https://en.wiktionary.org/wiki/πανηγύρι#Greek"
     },
     {
-      "text": "The Greek language holds an important place in history, being the language in which many foundational texts in science and philosophy were originally composed.",
+      "text": "Greek has the longest documented history of any Indo-European language, spanning at least 3,400 years of written records.",
       "source_url": "https://en.wikipedia.org/wiki/Greek language"
     }
   ],
   "related_english": [
     "saint's day",
-    "feast day",
-    "village fair",
-    "festivities"
+    "feast day"
   ],
   "sources": [
     {
@@ -76,7 +81,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

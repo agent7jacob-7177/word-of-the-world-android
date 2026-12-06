@@ -4,7 +4,7 @@
   "transliteration": "bojagi",
   "ipa": "[po̞d͡ʑa̠ɡi]",
   "part_of_speech": "noun",
-  "meaning": "traditional Korean wrapping cloth",
+  "meaning": "A traditional Korean wrapping cloth.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -36,7 +36,7 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "褓",
+      "form": "褓 (pawX)",
       "language": "Middle Chinese",
       "era": "unknown",
       "note": "Meaning 'swaddling clothes'."
@@ -56,7 +56,7 @@
       "note": "Diminutive form of 보."
     }
   ],
-  "culture": "Bojagi are traditional Korean wrapping cloths, typically square and made from materials like silk or ramie. They serve multiple purposes, including gift wrapping, use in weddings, and participation in Buddhist rites. The craft includes specific variations: embroidered bojagi are called subo, while patchwork or scrap versions are known as jogakbo. In contemporary times, bojagi are recognized as a traditional art form, frequently featured in museums and inspiring modern reinterpretations. The creation of these cloths reflects a cultural value of resourcefulness and aesthetic beauty derived from wrapping and presenting objects with care.",
+  "culture": "Bojagi (보자기) is a traditional Korean wrapping cloth. The word is a diminutive of 보 (bo), 'cloth used to wrap things', which comes from Middle Chinese 褓, 'swaddling clothes'. Bojagi are typically square and can be made from a variety of materials, though silk or ramie are common. Embroidered bojagi are known as subo, while patchwork or scrap bojagi are known as jogakbo. They have many uses, including as gift wrapping, in weddings and in Buddhist rites. More recently they have been recognised as a traditional art form, often featured in museums and inspiring modern reinterpretations.",
   "facts": [
     {
       "text": "A bojagi is a traditional Korean wrapping cloth, typically square and made from silk or ramie.",
@@ -67,14 +67,17 @@
       "source_url": "https://en.wikipedia.org/wiki/Bojagi"
     },
     {
-      "text": "Bojagi have many uses, including as gift wrapping, in weddings, and in Buddhist rites.",
+      "text": "The word 보자기 is a diminutive of 보 (bo, 'cloth used to wrap things'), from Middle Chinese 褓 ('swaddling clothes').",
+      "source_url": "https://en.wiktionary.org/wiki/보자기#Korean"
+    },
+    {
+      "text": "Bojagi have many uses, including as gift wrapping, in weddings, and in Buddhist rites, and are now also recognized as a traditional art form.",
       "source_url": "https://en.wikipedia.org/wiki/Bojagi"
     }
   ],
   "related_english": [
-    "wrapping cloth",
-    "gift wrap",
-    "patchwork cloth"
+    "bojagi",
+    "wrapping cloth"
   ],
   "sources": [
     {
@@ -100,8 +103,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "bojagi",

@@ -42,36 +42,32 @@
       "form": "fervo",
       "language": "Portuguese",
       "era": "unknown",
-      "note": "A metathesized form of ferver."
+      "note": "A deverbal noun from ferver."
     },
     {
       "stage": 3,
       "form": "frevo",
       "language": "Portuguese",
       "era": "unknown",
-      "note": "A deverbal from fervo."
+      "note": "From a metathesized form of fervo."
     }
   ],
-  "culture": "Frevo is a dance and musical style originating from Recife, Pernambuco, Brazil, traditionally associated with Brazilian Carnival. The word is said to come from frever, a variant of the Portuguese word ferver (to boil), implying that the sound of the music makes listeners and dancers feel as if they are boiling on the ground. In 2012, UNESCO declared frevo as Intangible Cultural Heritage under the title \"Frevo, performing arts of the Carnival of Recife\". The term is used for both the frevo music and the frevo dance, reflecting its central role in the cultural expression of the region.",
+  "culture": "Frevo is a dance and musical style originating from Recife, Pernambuco, Brazil, traditionally associated with Brazilian Carnival. It has a fast tempo and quasi-acrobatic movements, and dancers typically carry small, colourful umbrellas. The word comes from a metathesized form of fervo, from ferver, “to boil”; it is said that the sound of the frevo makes listeners and dancers feel as if they are boiling on the ground. The word is used for both the frevo music and the frevo dance. In 2012 UNESCO declared it Intangible Cultural Heritage under the title \"Frevo, performing arts of the Carnival of Recife\".",
   "facts": [
     {
-      "text": "Frevo is a dance and musical style originating from Recife, Pernambuco, Brazil, traditionally associated with Brazilian Carnival.",
+      "text": "Frevo comes from a metathesized form of fervo, a noun from the verb ferver, “to boil”.",
+      "source_url": "https://en.wiktionary.org/wiki/frevo#Portuguese"
+    },
+    {
+      "text": "It is said that the sound of the frevo makes listeners and dancers feel as if they are boiling on the ground.",
       "source_url": "https://en.wikipedia.org/wiki/Frevo"
     },
     {
-      "text": "The word frevo is said to come from frever, a variant of the Portuguese word ferver (to boil).",
-      "source_url": "https://en.wikipedia.org/wiki/Frevo"
-    },
-    {
-      "text": "It was declared as Intangible Cultural Heritage by UNESCO in 2012, under the title \"Frevo, performing arts of the Carnival of Recife\".",
+      "text": "Frevo was declared Intangible Cultural Heritage by UNESCO in 2012, under the title \"Frevo, performing arts of the Carnival of Recife\".",
       "source_url": "https://en.wikipedia.org/wiki/Frevo"
     }
   ],
-  "related_english": [
-    "carnival",
-    "dance",
-    "music"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — frevo",
@@ -96,8 +92,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "frevo",

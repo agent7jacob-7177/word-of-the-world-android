@@ -4,7 +4,7 @@
   "transliteration": "camanchaca",
   "ipa": "/kamanˈt͡ʃaka/",
   "part_of_speech": "noun",
-  "meaning": "A dense marine stratocumulus cloud bank or fog that forms on the Chilean coast near the Atacama Desert and moves inland, or a similar fog in Peru called garúa.",
+  "meaning": "A marine stratocumulus cloud bank that forms on the Chilean coast near the Atacama Desert and moves inland as a dense fog.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -18,7 +18,7 @@
       "Ibero-Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 520 million"
+    "speakers_approx": "over 520 million"
   },
   "regions": [
     {
@@ -36,7 +36,7 @@
       "form": "kamanchaka",
       "language": "Aymara",
       "era": "unknown",
-      "note": "Meaning 'darkness', this is the source from which the Spanish word was borrowed."
+      "note": "Meaning “darkness”."
     },
     {
       "form": "camanchaca",
@@ -46,7 +46,7 @@
       "stage": 2
     }
   ],
-  "culture": "The word camanchaca refers to a specific meteorological phenomenon in South America: dense marine stratocumulus clouds that form along the coast of Chile near the Atacama Desert, the driest desert on Earth. These clouds move inland, creating a thick fog that does not produce rain because the moisture droplets are too fine, measuring between 1 and 40 microns across. In Peru, a similar fog is known as garúa, while in Angola it is called cacimbo. The term highlights the unique climatic conditions of the region, where coastal fog provides moisture in an otherwise arid environment. The Spanish word is a direct borrowing from Aymara, reflecting the indigenous linguistic heritage of the Andean region.",
+  "culture": "Camanchaca is the Spanish name, borrowed from Aymara kamanchaka (\"darkness\"), for the marine stratocumulus cloud banks that form on the Chilean coast, close to the Atacama Desert, the driest desert on Earth, and move inland. On the side of the mountains where these cloud banks form, the camanchaca is a dense fog that does not produce rain: the moisture that makes up the cloud measures between 1 and 40 microns across, too fine to form rain droplets. A similar fog is called garúa in Peru and cacimbo in Angola. Spanish, a Romance language, has more than 520 million native speakers, mainly in the Americas and Spain.",
   "facts": [
     {
       "text": "Camanchacas are marine stratocumulus cloud banks that form on the Chilean coast, proximal to the Earth's driest desert, the Atacama Desert, and move inland.",
@@ -57,14 +57,16 @@
       "source_url": "https://en.wikipedia.org/wiki/Camanchaca"
     },
     {
-      "text": "The Spanish word camanchaca is borrowed from Aymara kamanchaka, meaning 'darkness'.",
+      "text": "In Peru, a fog similar to the camanchaca is called garúa, and in Angola cacimbo.",
+      "source_url": "https://en.wikipedia.org/wiki/Camanchaca"
+    },
+    {
+      "text": "The Spanish word camanchaca is borrowed from Aymara kamanchaka, meaning \"darkness\".",
       "source_url": "https://en.wiktionary.org/wiki/camanchaca#Spanish"
     }
   ],
   "related_english": [
-    "fog",
-    "marine stratocumulus",
-    "coastal fog"
+    "camanchaca"
   ],
   "sources": [
     {
@@ -90,7 +92,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

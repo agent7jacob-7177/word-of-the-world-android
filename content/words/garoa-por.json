@@ -4,7 +4,7 @@
   "transliteration": "garoa",
   "ipa": "/ɡaˈɾo.ɐ/",
   "part_of_speech": "noun",
-  "meaning": "drizzle (light rain); third-person singular present indicative of garoar",
+  "meaning": "Drizzle; light rain (in Brazil).",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -32,35 +32,24 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "garoar",
-      "language": "Portuguese",
-      "era": "unknown",
-      "note": ""
-    },
-    {
-      "stage": 2,
       "form": "garoa",
       "language": "Portuguese",
       "era": "unknown",
-      "note": ""
+      "note": "Wiktionary does not yet give an etymology for this word."
     }
   ],
-  "culture": "The word garoa belongs to Portuguese, a Western Romance language from the Indo-European family spoken by approximately 267 million native speakers. It is the official language of eight countries, including Portugal and Brazil, and is co-official in Macau and Equatorial Guinea. The language evolved from Vulgar Latin dialects in the medieval Kingdom of Galicia and the County of Portugal, retaining some Celtic phonology. Portuguese features a rich system of nasal vowels and complex consonant variations, with significant dialectal variation between European and Brazilian varieties. Speakers are known as Lusophone.",
+  "culture": "Garoa is the Brazilian Portuguese word for drizzle, a light rain. The same spelling is also a form of the verb garoar, “it drizzles” (third-person singular present). In Brazil the word is pronounced /ɡaˈɾo.ɐ/, and in Portugal /ɡɐˈɾo.ɐ/, an example of the variation between the two primary standardized varieties of Portuguese, European and Brazilian, each with numerous regional accents. Portuguese is a Western Romance language with approximately 267 million native speakers and the most widely spoken language in the Southern Hemisphere; it is the official language of eight countries, among them Brazil and Portugal.",
   "facts": [
     {
-      "text": "Garoa is used in Brazil to mean drizzle or light rain.",
+      "text": "In Brazil, garoa means drizzle, or light rain; garoa is also the third-person singular present form of the verb garoar.",
       "source_url": "https://en.wiktionary.org/wiki/garoa#Portuguese"
     },
     {
-      "text": "Portuguese is a Western Romance language from the Indo-European language family with approximately 267 million native speakers.",
+      "text": "Portuguese is the most widely spoken language in the Southern Hemisphere.",
       "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
     },
     {
-      "text": "Portuguese is the official language of eight countries: Portugal, Brazil, Angola, Mozambique, Cape Verde, Guinea-Bissau, São Tomé and Príncipe, and Timor-Leste.",
-      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
-    },
-    {
-      "text": "The language evolved from several dialects of Vulgar Latin in the medieval Kingdom of Galicia and the County of Portugal.",
+      "text": "Portuguese has two primary standardized varieties, European Portuguese and Brazilian Portuguese, each with numerous regional accents and subdialects.",
       "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
     }
   ],
@@ -86,9 +75,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": [
-      "etymology-order-verified"
-    ]
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": []
   }
 }

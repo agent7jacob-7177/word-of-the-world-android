@@ -22,8 +22,8 @@
     {
       "country_iso2": "CA",
       "name": "Canada",
-      "lat": 61.5,
-      "lon": -98.1
+      "lat": 45.0,
+      "lon": -63.0
     }
   ],
   "continent": "North America",
@@ -34,25 +34,39 @@
       "form": "tepaqan",
       "language": "Mi'kmaq",
       "era": "unknown",
-      "note": "An Algonquian word, probably Mi'kmaq tepaqan or Abenaki dabôgan, from which the English word derives via French."
+      "note": "Probably this Algonquian word, or Abenaki dabôgan, influenced by similar words in other Eastern Canadian Algonquian languages."
+    },
+    {
+      "stage": 2,
+      "form": "tabaganne",
+      "language": "French",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "toboggan",
+      "language": "English",
+      "era": "unknown",
+      "note": "The noun is attested since 1829, the verb since 1846."
     }
   ],
-  "culture": "The word toboggan entered English through Canadian French, originating from an Algonquian source likely to be Mi'kmaq tepaqan. In North America, the toboggan is a traditional form of cargo transport used by Indigenous peoples such as the Innu, Cree, and Ojibwe, sometimes part of a dog train. It is a simple sled with no runners or skis, allowing the bottom to ride directly on the snow. This design distinguishes it from most other sleds or sleighs. The term has also expanded in English to refer to a knit wool cap, known as a toboggan cap, designed for warmth during winter activities.",
+  "culture": "Toboggan is the English name, taken from French tabaganne, for a long sled without runners whose front end curls upwards; the French word comes from an Algonquian word, probably Mi'kmaq tepaqan. A toboggan is used for winter fun on snow and is also a traditional way of carrying cargo among the Innu, Cree and Ojibwe of North America, sometimes pulled by dogs. Unlike most sleds, its bottom rides directly on the snow. Mi'kmaq, natively Miꞌkmawiꞌsimk or Lnuismk, is an Eastern Algonquian language spoken by nearly 11,000 Mi'kmaq in Canada and the United States.",
   "facts": [
     {
-      "text": "The noun toboggan is attested in English since 1829, deriving from French tabaganne, which comes from an Algonquian word, probably Mi'kmaq tepaqan.",
+      "text": "In the Southern US a toboggan can also be a knit cap, a sense recorded since 1929 and short for “toboggan cap”, a cap for wearing while tobogganing.",
       "source_url": "https://en.wiktionary.org/wiki/toboggan#English"
     },
     {
-      "text": "A toboggan is a simple sled used in snowy winter recreation and as a traditional form of cargo transport by the Innu, Cree and Ojibwe of North America.",
+      "text": "At Tangalooma in Australia, toboggans made from Masonite boards are used to ride down steep sand dunes at up to 40 km/h.",
       "source_url": "https://en.wikipedia.org/wiki/Toboggan"
+    },
+    {
+      "text": "The name Mi'kmaq is a plural word meaning “my friends”; the singular is mi'km.",
+      "source_url": "https://en.wikipedia.org/wiki/Miꞌkmaq language"
     }
   ],
-  "related_english": [
-    "sled",
-    "sleigh",
-    "toboggan cap"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — toboggan",
@@ -77,7 +91,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

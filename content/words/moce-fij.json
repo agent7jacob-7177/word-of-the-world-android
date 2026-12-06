@@ -4,7 +4,7 @@
   "transliteration": "moce",
   "ipa": null,
   "part_of_speech": "interjection",
-  "meaning": "good night, farewell or goodbye",
+  "meaning": "Good night, farewell or goodbye.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -16,7 +16,7 @@
       "Malayo-Polynesian"
     ],
     "script": "Latin",
-    "speakers_approx": "about 450,000"
+    "speakers_approx": "350,000–450,000"
   },
   "regions": [
     {
@@ -34,35 +34,39 @@
       "form": "*moce",
       "language": "Proto-Central Pacific",
       "era": "unknown",
-      "note": "Reconstructed ancestor form."
+      "note": "Itself from Proto-Oceanic; compare Tongan mohe, Māori moe."
     },
     {
       "stage": 2,
       "form": "moce",
       "language": "Fijian",
       "era": "unknown",
-      "note": "Modern Fijian word derived from Proto-Central Pacific."
+      "note": ""
     }
   ],
-  "culture": "In Fijian, the word moce serves a triple function, covering the concepts of sleep, saying good night, and bidding farewell. This linguistic overlap reflects a cultural connection between the state of rest and the social act of parting. Fijian (Na vosa vaka-Viti) is an Austronesian language spoken by ethnic Fijians in Fiji, where it holds the status of a national language alongside English and Fiji Hindi. The language is part of the Malayo-Polynesian family and is characterized by a verb–object–subject (VOS) word order. Standard Fijian is based on the Bau dialect, an East Fijian variety, while pidginized forms are used by other communities on the islands.",
+  "culture": "Moce is a Fijian word said as good night, farewell or goodbye. As a verb, the same word means \"to sleep\". It comes from Proto-Central Pacific *moce, and Wiktionary compares Tongan mohe and Māori moe. Fijian (Na vosa vaka-Viti) is an Austronesian language of the Malayo-Polynesian family, spoken by some 350,000–450,000 ethnic Fijians as a native language. In the 2013 constitution, Fijian, referred to as iTaukei, is a national language of Fiji along with English and Fiji Hindi. Standard Fijian is based on the Bau dialect, an East Fijian language.",
   "facts": [
     {
-      "text": "Fijian (Na vosa vaka-Viti) is an Austronesian language spoken by some 350,000–450,000 ethnic Fijians as a native language.",
-      "source_url": "https://en.wikipedia.org/wiki/Fijian language"
+      "text": "Besides good night, farewell or goodbye, moce also means \"to sleep\".",
+      "source_url": "https://en.wiktionary.org/wiki/moce#Fijian"
+    },
+    {
+      "text": "Moce comes from Proto-Central Pacific *moce; Wiktionary compares Tongan mohe and Māori moe.",
+      "source_url": "https://en.wiktionary.org/wiki/moce#Fijian"
     },
     {
       "text": "In the 2013 constitution, Fijian (referred to as iTaukei) is a national language of Fiji, along with English and Fiji Hindi.",
       "source_url": "https://en.wikipedia.org/wiki/Fijian language"
     },
     {
-      "text": "The word moce means good night, farewell or goodbye, and also means to sleep.",
-      "source_url": "https://en.wiktionary.org/wiki/moce#Fijian"
+      "text": "Fijian is a VOS language, and Standard Fijian is based on the Bau dialect, which is an East Fijian language.",
+      "source_url": "https://en.wikipedia.org/wiki/Fijian language"
     }
   ],
   "related_english": [
     "good night",
     "farewell",
-    "sleep"
+    "goodbye"
   ],
   "sources": [
     {
@@ -82,7 +86,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, targeted fixes by Claude Opus, not fully spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

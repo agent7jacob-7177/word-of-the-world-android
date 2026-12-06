@@ -3,8 +3,8 @@
   "word": "মিষ্টি",
   "transliteration": "miṣṭi",
   "ipa": "/miʃʈi/",
-  "part_of_speech": "adjective",
-  "meaning": "sweet; sweets; confections; sweetmeats",
+  "part_of_speech": "noun",
+  "meaning": "Sweets; confections; sweetmeats.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -19,7 +19,7 @@
       "Bengali–Assamese"
     ],
     "script": "Bengali",
-    "speakers_approx": "about 242 million"
+    "speakers_approx": "over 242 million"
   },
   "regions": [
     {
@@ -34,43 +34,42 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "মৃষ্ট (mṛṣṭa)",
+      "form": "मृष्ट (mṛṣṭa)",
       "language": "Sanskrit",
       "era": "unknown",
-      "note": "Meaning 'polished', this is the earlier form from which the Sanskrit word मिष्ट was derived."
+      "note": "An earlier Sanskrit form meaning “polished”."
     },
     {
       "stage": 2,
       "form": "मिष्ट (miṣṭa)",
       "language": "Sanskrit",
       "era": "unknown",
-      "note": "The immediate source borrowed into Bengali, meaning 'sweet' or 'polished'."
+      "note": "Bengali borrowed the word from this Sanskrit form."
     },
     {
       "stage": 3,
       "form": "মিষ্টি",
       "language": "Bengali",
       "era": "unknown",
-      "note": "The modern Bengali word borrowed from Sanskrit, meaning 'sweet' or 'sweets'."
+      "note": "Used as the adjective “sweet” and as a noun for sweets and confections."
     }
   ],
-  "culture": "In Bengali culture, মিষ্টি (misti) refers to both the adjective 'sweet' and the noun for sweets or confections. These traditional sweets are an integral part of social rituals and celebrations. As noted in the category description, sweets are a significant gift that Bengalis bring when sharing good news, symbolizing joy and prosperity. The term encompasses a wide variety of confections, reflecting the rich culinary traditions of the Bengal region, which includes both Bangladesh and the Indian states of West Bengal, Tripura, and parts of Assam. The preparation and exchange of মিষ্টি serve as a tangible expression of hospitality and communal bonding.",
+  "culture": "মিষ্টি (miṣṭi) is the Bengali word for sweets, confections and sweetmeats; the same word is also the adjective “sweet”. It was borrowed from Sanskrit मिष्ट (miṣṭa), which comes from an earlier form मृष्ट (mṛṣṭa) meaning “polished”. Bengali also has several related words from the same source, among them মিঠা (miṭha) and মিটা (miṭa). Bengali is an Indo-Aryan language spoken by the Bengali people of the Bengal region, which covers Bangladesh and India's West Bengal, and it is the official, national and most widely spoken language of Bangladesh.",
   "facts": [
     {
-      "text": "Bengali is primarily spoken by the Bengali people in the Bengal region, including Bangladesh and India's West Bengal, with over 242 million native speakers.",
+      "text": "The word মিষ্টি is borrowed from Sanskrit मिष्ट (miṣṭa), which comes from the earlier form मृष्ट (mṛṣṭa), meaning “polished”.",
+      "source_url": "https://en.wiktionary.org/wiki/মিষ্টি#Bengali"
+    },
+    {
+      "text": "মিষ্টি is a doublet of মাখা (makha), মাখন (makhon), মাজা (maja), মিটা (miṭa) and মিঠা (miṭha).",
+      "source_url": "https://en.wiktionary.org/wiki/মিষ্টি#Bengali"
+    },
+    {
+      "text": "With over 242 million native speakers, Bengali is the sixth most spoken native language in the world.",
       "source_url": "https://en.wikipedia.org/wiki/Bengali language"
-    },
-    {
-      "text": "The word মিষ্টি is borrowed from Sanskrit मिष्ट (miṣṭa), which itself comes from the earlier form मृष्ट (mṛṣṭa) meaning 'polished'.",
-      "source_url": "https://en.wiktionary.org/wiki/মিষ্টি#Bengali"
-    },
-    {
-      "text": "Sweets, referred to as মিষ্টি, are a gift that Bengalis bring with good news.",
-      "source_url": "https://en.wiktionary.org/wiki/মিষ্টি#Bengali"
     }
   ],
   "related_english": [
-    "sweet",
     "sweets",
     "confections",
     "sweetmeats"
@@ -93,7 +92,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

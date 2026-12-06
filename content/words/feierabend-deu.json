@@ -5,7 +5,7 @@
   "ipa": "/ˈfaɪ̯ərˌaːbənt/",
   "part_of_speech": "noun",
   "meaning": "Quitting time, hometime; the workday's end and the evening following it, used for relaxation or leisure.",
-  "literal_meaning": "celebration evening",
+  "literal_meaning": "celebration + evening",
   "example": null,
   "language": {
     "name": "German",
@@ -44,41 +44,30 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "Feier",
-      "language": "German",
-      "era": "unknown",
-      "note": "Meaning 'celebration'."
-    },
-    {
-      "stage": 2,
-      "form": "Abend",
-      "language": "German",
-      "era": "unknown",
-      "note": "Meaning 'evening'."
-    },
-    {
-      "stage": 3,
       "form": "Feierabend",
       "language": "German",
-      "era": "16th century",
-      "note": "Compound of Feier and Abend, taking on its current meaning of the end of the workday."
+      "era": "unknown",
+      "note": "From Feier (“celebration”) or feiern (“to celebrate”) + Abend (“evening”). Once “evening before a holiday”, it took on its current meaning in the 16th century."
     }
   ],
-  "culture": "Feierabend refers to the time after work when one can relax. The term combines 'Feier' (celebration) and 'Abend' (evening), reflecting a cultural view of the evening as a time for celebration or leisure after the labor of the day. Originally related to Vorabend (eve), the word shifted to its modern sense in the 16th century. It is a significant concept in German-speaking countries, marking the boundary between professional duties and personal time.",
+  "culture": "Feierabend is the German word for quitting time: the end of the workday and the evening that follows it, used for relaxation or leisure. It is made from Feier (“celebration”), or the verb feiern (“to celebrate”), plus Abend (“evening”). The word first meant the evening before a holiday, an eve, a sense related to Vorabend (“evening before”) that is now obsolete; it took on its current meaning in the 16th century. German is a West Germanic language with nearly 100 million native speakers, the majority and official language of Germany, Austria, Switzerland and Liechtenstein.",
   "facts": [
     {
-      "text": "Feierabend is derived from Feier (celebration) and Abend (evening), or feiern (to celebrate) and Abend (evening).",
+      "text": "Feierabend is formed from Feier (“celebration”) + Abend (“evening”), or from the verb feiern (“to celebrate”) + Abend.",
       "source_url": "https://en.wiktionary.org/wiki/Feierabend#German"
     },
     {
-      "text": "The word originally meant the evening before a holiday but took on its current meaning of quitting time and leisure in the 16th century.",
+      "text": "Feierabend once meant the evening before a holiday; it took on its current meaning of quitting time in the 16th century.",
       "source_url": "https://en.wiktionary.org/wiki/Feierabend#German"
+    },
+    {
+      "text": "German is the most spoken native language within the European Union.",
+      "source_url": "https://en.wikipedia.org/wiki/German language"
     }
   ],
   "related_english": [
     "quitting time",
-    "hometime",
-    "end of the workday"
+    "hometime"
   ],
   "sources": [
     {
@@ -98,7 +87,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "Ohrwurm",
   "ipa": "/ˈoːrˌvʊrm/",
   "part_of_speech": "noun",
-  "meaning": "earwig (any insect of the order Dermaptera); (informal) earworm (a tune that pops up in one's memory all of the time)",
+  "meaning": "(informal) An earworm: a tune that pops up in one's memory all of the time.",
   "literal_meaning": "ear worm",
   "example": null,
   "language": {
@@ -32,41 +32,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "Ohr",
+      "form": "Ohr + Wurm",
       "language": "German",
       "era": "unknown",
-      "note": "Meaning 'ear'."
+      "note": "Ohr (“ear”) + Wurm (“worm”). First the earwig, once used to treat ear diseases; the name was later wrongly explained as “worm that enters the ear”."
     },
     {
       "stage": 2,
-      "form": "Wurm",
+      "form": "Ohrwurm",
       "language": "German",
       "era": "unknown",
-      "note": "Meaning 'worm'."
+      "note": ""
     }
   ],
-  "culture": "The German word Ohrwurm literally translates to 'ear worm'. Historically, this referred to the earwig insect, based on an ancient belief that dried and ground Dermaptera were used to treat ear diseases, leading to the Late Latin name auricula. Later, the name was erroneously explained as a 'worm that enters the ear'. This compound also appears in cognates across other languages, such as Dutch oorworm, English earwig, and Danish ørentvist. In modern usage, the term has been adopted into English as a calque to describe the psychological phenomenon of a catchy tune stuck in one's head, known as an earworm or involuntary musical imagery.",
+  "culture": "Ohrwurm, literally “ear worm”, is the informal German word for a tune that keeps popping up in one's memory. It joins Ohr, “ear”, and Wurm, “worm”, and its first meaning is the earwig. In ancient times dried and ground earwigs were used to treat ear diseases, which gave the Late Latin name auricula; later the name was wrongly explained as a “worm that enters the ear”. English earworm is a calque of the German word, first known in Desmond Bagley's 1978 novel Flyaway, where the author points out its German origin. An earworm, also called stuck song syndrome, is a catchy piece of music that keeps occupying the mind after it has stopped playing.",
   "facts": [
     {
-      "text": "The word Ohrwurm is a compound of Ohr (ear) and Wurm (worm).",
-      "source_url": "https://en.wiktionary.org/wiki/Ohrwurm#German"
-    },
-    {
-      "text": "The English word earworm is a calque from the German Ohrwurm.",
+      "text": "The English word earworm is a calque of German Ohrwurm; its earliest known English use is in Desmond Bagley's 1978 novel Flyaway.",
       "source_url": "https://en.wikipedia.org/wiki/Earworm"
     },
     {
-      "text": "German is a West Germanic language mainly spoken in Western and Central Europe, with over 130 million total speakers.",
-      "source_url": "https://en.wikipedia.org/wiki/German language"
+      "text": "Ohrwurm also means the earwig; in ancient times dried and ground earwigs were used to treat ear diseases.",
+      "source_url": "https://en.wiktionary.org/wiki/Ohrwurm#German"
     },
     {
-      "text": "An earworm is a catchy piece of music or saying that continuously occupies a person's mind, also described as involuntary musical imagery.",
+      "text": "Earworms are considered a common type of involuntary cognition, and are distinct from palinacousis, a rare condition caused by damage to the brain's temporal lobe.",
       "source_url": "https://en.wikipedia.org/wiki/Earworm"
     }
   ],
   "related_english": [
-    "earworm",
-    "earwig"
+    "earworm"
   ],
   "sources": [
     {
@@ -92,7 +87,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

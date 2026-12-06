@@ -13,8 +13,9 @@
     "iso639_3": "zul",
     "family_path": [
       "Niger-Congo",
-      "Atlantic-Congo",
-      "Bantu"
+      "Atlantic–Congo",
+      "Bantu",
+      "Nguni"
     ],
     "script": "Latin",
     "speakers_approx": "about 13.56 million"
@@ -35,18 +36,22 @@
       "form": "vuvuzela",
       "language": "Zulu",
       "era": "unknown",
-      "note": "Borrowed from Zulu vuvuzela (“to make a vu vu noise”), from the /vuː/ sound the horns make."
+      "note": "'To make a vu vu noise', from the /vuː/ sound the horns make; borrowed into English as vuvuzela."
     }
   ],
-  "culture": "The vuvuzela is a plastic horn that produces a loud monotone note, typically around B♭ 3. It is commonly used at football matches in South Africa and has become a symbol of South African football, with stadiums filled with its sound. The horn's high volume, reaching 120 dB(A) at one metre, has led to controversy and permanent bans in several sports organizations due to the risk of hearing loss. The device gained global attention during the 2009 FIFA Confederations Cup and the 2010 FIFA World Cup hosted by South Africa.",
+  "culture": "The vuvuzela is a horn with an inexpensive injection-moulded plastic shell about 65 centimetres long, which produces a loud monotone note, typically around the first B♭ below middle C. Its name is borrowed from Zulu vuvuzela, 'to make a vu vu noise', after the sound the horns make. The vuvuzela is commonly used at football matches in South Africa and has become a symbol of South African football. The intensity of its sound caught the attention of the global football community during the 2009 FIFA Confederations Cup, ahead of South Africa hosting the 2010 FIFA World Cup. At one metre it reaches 120 dB(A), the threshold of pain, and several sports organisations and facilities have banned it permanently.",
   "facts": [
     {
-      "text": "The vuvuzela is a horn with an inexpensive injection-moulded plastic shell about 65 centimetres long, which produces a loud monotone note typically around B♭ 3.",
+      "text": "Some vuvuzelas are made in two parts to make storage easier, a design that also allows the pitch to be varied.",
       "source_url": "https://en.wikipedia.org/wiki/Vuvuzela"
     },
     {
-      "text": "The word vuvuzela is borrowed from Zulu, where it means to make a vu vu noise, derived from the /vuː/ sound the horns make.",
+      "text": "The word vuvuzela is borrowed from Zulu, where it means 'to make a vu vu noise', from the /vuː/ sound the horns make.",
       "source_url": "https://en.wiktionary.org/wiki/vuvuzela#English"
+    },
+    {
+      "text": "A vuvuzela can reach 120 dB(A), the threshold of pain, at one metre, and close-range exposure can cause permanent hearing loss for unprotected ears.",
+      "source_url": "https://en.wikipedia.org/wiki/Vuvuzela"
     }
   ],
   "related_english": [
@@ -76,7 +81,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

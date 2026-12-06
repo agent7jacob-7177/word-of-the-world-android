@@ -4,7 +4,7 @@
   "transliteration": "mausam",
   "ipa": "/mɔː.səm/",
   "part_of_speech": "noun",
-  "meaning": "season, weather, appropriate time, opportune time",
+  "meaning": "The weather.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -34,45 +34,39 @@
       "form": "مَوْسِم (mawsim)",
       "language": "Arabic",
       "era": "unknown",
-      "note": "Borrowed from Classical Persian مَوْسِم (mawsim), from Arabic مَوْسِم (mawsim)."
+      "note": ""
     },
     {
       "stage": 2,
       "form": "مَوْسِم (mawsim)",
       "language": "Classical Persian",
       "era": "unknown",
-      "note": "Cognate of English monsoon."
+      "note": ""
     },
     {
       "stage": 3,
       "form": "मौसम",
       "language": "Hindi",
       "era": "unknown",
-      "note": "Doublet of मानसून (mānsūn), an English borrowing."
+      "note": "Borrowed from Classical Persian. Cognate of English monsoon; doublet of मानसून (mānsūn), an English borrowing."
     }
   ],
-  "culture": "The word मौसम (mausam) belongs to Hindi, an Indo-Aryan language of the Indo-European family written in the Devanagari script. It serves as an official language of India and, alongside English, functions as a lingua franca across much of North, Central, East, Western, and Northeast India. Modern Standard Hindi is mutually intelligible with standard Urdu, forming the broader Hindustani base. The term is linguistically connected to other regional languages such as Bengali, Gujarati, Marathi, and Punjabi, and is a cognate of the English word 'monsoon'.",
+  "culture": "Mausam (मौसम) is the Hindi word for weather, and also for a season or an appropriate, opportune time. It was borrowed from Classical Persian mawsim, which comes from Arabic mawsim, and it is a cognate of the English word monsoon. Hindi also has मानसून (mānsūn), borrowed from English, so the two words are doublets. Similar words exist in Bengali (mōuśum), Gujarati and Marathi (mosam) and Punjabi (mausam). Hindi is an Indo-Aryan language written in the Devanagari script; it is an official language of India and, alongside English, a lingua franca across much of the country.",
   "facts": [
     {
-      "text": "Hindi is an Indo-Aryan language written in the Devanagari script and serves as a lingua franca across much of India alongside English.",
-      "source_url": "https://en.wikipedia.org/wiki/Hindi"
-    },
-    {
-      "text": "Hindi is the fourth-most-spoken first language in the world, after Mandarin, Spanish, and English.",
-      "source_url": "https://en.wikipedia.org/wiki/Hindi"
-    },
-    {
-      "text": "The Hindi word मौसम is borrowed from Classical Persian مَوْسِم, which itself comes from Arabic مَوْسِم.",
+      "text": "Mausam is a cognate of English “monsoon” and a doublet of मानसून (mānsūn), the Hindi word borrowed from English.",
       "source_url": "https://en.wiktionary.org/wiki/मौसम#Hindi"
     },
     {
-      "text": "The word is a cognate of the English word 'monsoon' and a doublet of मानसून (mānsūn).",
+      "text": "Besides weather, mausam can mean a season, or an appropriate or opportune time.",
       "source_url": "https://en.wiktionary.org/wiki/मौसम#Hindi"
+    },
+    {
+      "text": "Hindi is the fourth-most-spoken first language in the world, after Mandarin, Spanish and English.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
     }
   ],
   "related_english": [
-    "monsoon",
-    "season",
     "weather"
   ],
   "sources": [
@@ -93,7 +87,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

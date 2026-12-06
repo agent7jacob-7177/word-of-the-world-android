@@ -4,7 +4,7 @@
   "transliteration": "mashkiki",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "medicine, drug",
+  "meaning": "Medicine; a drug.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -12,10 +12,12 @@
     "native_name": "Ojibwemowin",
     "iso639_3": "oji",
     "family_path": [
-      "Algonquian"
+      "Algic",
+      "Algonquian",
+      "Ojibwe-Potawatomi"
     ],
     "script": "Latin",
-    "speakers_approx": "unknown"
+    "speakers_approx": "about 50,000"
   },
   "regions": [
     {
@@ -42,28 +44,31 @@
       "note": "Meaning 'grass, herb, medicine'."
     },
     {
+      "stage": 2,
       "form": "mashkiki",
       "language": "Ojibwe",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": "Cognate with Menominee maskīhkiw ('medicine'), Fox mashishki ('herb') and Cree maskihkiy ('herb, medicine')."
     }
   ],
-  "culture": "Ojibwemowin is an indigenous language of North America belonging to the Algonquian family. It is spoken across Canada and the United States, with dialects ranging from Algonquin in the east to Southwestern Ojibwe in the west. The language is considered relatively healthy, with active immersion schools in Wisconsin and Minnesota teaching children exclusively in Ojibwe. The word mashkiki reflects the deep connection between the language and the natural world, deriving from a Proto-Algonquian root for grass and herbs, highlighting the traditional importance of medicinal plants in Ojibwe culture.",
+  "culture": "Mashkiki is the Ojibwe word for medicine or a drug. It comes from Proto-Algonquian *maškixkyiwi, which meant grass, herb or medicine, and related words in other Algonquian languages keep those senses: Menominee maskīhkiw means medicine, Fox mashishki means herb, and Cree maskihkiy means herb or medicine. Ojibwe, also called Ojibwemowin or Anishinaabemowin, is an indigenous Algonquian language spoken in Canada from southwestern Quebec to Saskatchewan and in the United States from Michigan to Minnesota. It is considered a relatively healthy indigenous language; the Waadookodaading school in Hayward, Wisconsin, teaches children in Ojibwe only.",
   "facts": [
     {
-      "text": "Mashkiki means medicine or drug and is derived from Proto-Algonquian *maškixkyiwi, meaning grass, herb, or medicine.",
+      "text": "Mashkiki comes from Proto-Algonquian *maškixkyiwi, “grass, herb, medicine”.",
       "source_url": "https://en.wiktionary.org/wiki/mashkiki#Ojibwe"
     },
     {
-      "text": "Cognates of mashkiki include Menominee maskīhkiw, Fox mashishki, and Cree maskihkiy.",
+      "text": "Cognates of mashkiki include Menominee maskīhkiw (“medicine”), Fox mashishki (“herb”) and Cree maskihkiy (“herb, medicine”).",
       "source_url": "https://en.wiktionary.org/wiki/mashkiki#Ojibwe"
+    },
+    {
+      "text": "Taken together, the Ojibwe dialects are the second most commonly spoken First Nations language in Canada, after Cree.",
+      "source_url": "https://en.wikipedia.org/wiki/Ojibwe language"
     }
   ],
   "related_english": [
     "medicine",
-    "drug",
-    "herb"
+    "drug"
   ],
   "sources": [
     {
@@ -83,7 +88,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

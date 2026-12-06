@@ -4,7 +4,7 @@
   "transliteration": "palusami",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "coconut pudding wrapped in leaves",
+  "meaning": "A coconut pudding wrapped in leaves.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -33,49 +33,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "palu",
+      "form": "palu + sami",
       "language": "Samoan",
       "era": "unknown",
-      "note": ""
+      "note": "From palu + sami; the source gives no glosses for the parts."
     },
     {
       "stage": 2,
-      "form": "sami",
-      "language": "Samoan",
-      "era": "unknown",
-      "note": ""
-    },
-    {
-      "stage": 3,
       "form": "palusami",
       "language": "Samoan",
       "era": "unknown",
-      "note": "A compound of palu and sami."
+      "note": ""
     }
   ],
-  "culture": "Palusami is a traditional dish found throughout Polynesia, where it is known by various names such as lūʻau, laulau, and rourou. The dish is based on taro leaves, which serve as the primary ingredient. While taro is globally recognized as a root vegetable, its leaves and stems are edible and form the base of this recipe. Traditionally vegetarian, the dish often includes coconut milk, and later variations may incorporate meat or seafood. The texture can range from a thick soup to a dense cake, reflecting the diverse culinary adaptations across the Pacific region.",
+  "culture": "Palusami is the Samoan word for a coconut pudding wrapped in leaves; Wiktionary gives it as formed from palu and sami. Palusami is one of a group of related dishes found throughout Polynesia, among them lūʻau, laulau, rourou and fāfā, all based on taro leaves as a primary ingredient. Taro is known worldwide as a root vegetable, but its leaves with stems can be eaten as well. The base recipe of these dishes is vegetarian; most often coconut milk was added, and later meat or seafood, and the texture ranges from a thick soup to a dense cake. Samoan is a Polynesian language spoken by Samoans of the Samoan Islands.",
   "facts": [
     {
-      "text": "Palusami is a coconut pudding wrapped in leaves, derived from the Samoan words palu and sami.",
-      "source_url": "https://en.wiktionary.org/wiki/palusami#Samoan"
-    },
-    {
-      "text": "Samoan is a Polynesian language spoken by Samoans of the Samoan Islands, with official status in Samoa and American Samoa alongside English.",
-      "source_url": "https://en.wikipedia.org/wiki/Samoan language"
-    },
-    {
-      "text": "Palusami is one of several related Polynesian dishes, including lūʻau and laulau, that use taro leaves as a primary ingredient.",
+      "text": "Palusami, lūʻau, laulau, rourou and fāfā are related Polynesian dishes based on taro leaves as a primary ingredient.",
       "source_url": "https://en.wikipedia.org/wiki/Lūʻau (food)"
     },
     {
-      "text": "The total number of Samoan speakers worldwide was estimated at 510,000 in 2015, with significant populations in New Zealand, Australia, and the United States.",
+      "text": "The base recipe of these taro-leaf dishes is vegetarian; most often coconut milk was added, and later meat or seafood.",
+      "source_url": "https://en.wikipedia.org/wiki/Lūʻau (food)"
+    },
+    {
+      "text": "Samoan is an official language, alongside English, in both Samoa and American Samoa.",
       "source_url": "https://en.wikipedia.org/wiki/Samoan language"
     }
   ],
   "related_english": [
-    "coconut pudding",
-    "taro leaves",
-    "Polynesian cuisine"
+    "coconut pudding"
   ],
   "sources": [
     {
@@ -101,7 +88,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

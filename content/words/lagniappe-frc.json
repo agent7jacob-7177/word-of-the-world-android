@@ -14,6 +14,7 @@
     "family_path": [
       "Indo-European",
       "Romance",
+      "Oïl",
       "French"
     ],
     "script": "Latin",
@@ -32,57 +33,46 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "yapay",
-      "language": "Quechua",
-      "era": "unknown",
-      "note": "Meaning 'to add, to increase'."
-    },
-    {
-      "stage": 2,
       "form": "yapa",
       "language": "Quechua",
       "era": "unknown",
-      "note": "Meaning 'addition, increase, supplement'."
+      "note": "'Addition, increase, supplement'; compare yapay ('to add, to increase')."
     },
     {
-      "stage": 3,
+      "stage": 2,
       "form": "la ñapa",
       "language": "Spanish",
       "era": "unknown",
-      "note": "A variant of yapa, meaning 'small gift or additional quantity given to a valued customer'."
+      "note": "A variant of yapa ('small gift or additional quantity given to a valued customer')."
     },
     {
-      "stage": 4,
+      "stage": 3,
       "form": "lagniappe",
       "language": "Louisiana French",
       "era": "unknown",
-      "note": "Adapted from Spanish la ñapa."
+      "note": "Borrowed into English as lagniappe, used chiefly in Louisiana, Mississippi, and Trinidad and Tobago."
     }
   ],
-  "culture": "The word lagniappe reflects the linguistic history of Louisiana, where French, Spanish, and Native American languages intersected. It entered English via Louisiana French, which adapted the Quechua word yapa brought into New Orleans by Spanish Creoles. Today, it is chiefly used in Louisiana, Mississippi, and Trinidad and Tobago to describe an extra or unexpected gift. The term highlights the region's unique cultural blend, where a simple commercial transaction can include a gesture of goodwill rooted in centuries of cross-cultural exchange. Louisiana French itself is spoken across ethnic lines by Cajuns, Creoles, and various Native American groups, making the word a marker of this inclusive regional identity.",
+  "culture": "A lagniappe is a small gift given to a customer by a merchant at the time of a purchase, such as a 13th doughnut on the purchase of a dozen, and more generally any extra or unexpected benefit. The word entered English from Louisiana French, which adapted a Quechua word, yapa, 'something added', brought into New Orleans by the Spanish Creoles. In English it is used chiefly in Louisiana, Mississippi, and Trinidad and Tobago. Louisiana French is the variety of French spoken traditionally by French Louisianians in former colonial Lower Louisiana, and over the centuries it has taken in words of African, Spanish, Native American and English origin. Today it is used mainly in the southern parishes of Louisiana.",
   "facts": [
     {
-      "text": "Lagniappe is an extra or unexpected gift or benefit, such as that given to customers when they purchase something.",
-      "source_url": "https://en.wiktionary.org/wiki/lagniappe#English"
-    },
-    {
-      "text": "The word entered English from Louisiana French, adapting a Quechua word, yapa, that was brought into New Orleans by Spanish Creoles.",
+      "text": "A typical lagniappe is a 13th doughnut given on the purchase of a dozen.",
       "source_url": "https://en.wikipedia.org/wiki/Lagniappe"
     },
     {
-      "text": "Louisiana French is primarily used in the state of Louisiana, specifically in its southern parishes, and is mutually intelligible with other French dialects.",
+      "text": "The word goes back through Louisiana French and Spanish la ñapa to Quechua yapa, 'addition, increase, supplement'.",
+      "source_url": "https://en.wiktionary.org/wiki/lagniappe#English"
+    },
+    {
+      "text": "Louisiana French has incorporated words of African, Spanish, Native American and English origin, sometimes giving it features found only in Louisiana.",
       "source_url": "https://en.wikipedia.org/wiki/Louisiana French"
     },
     {
-      "text": "As of 2023, there were roughly 120,000 French speakers in Louisiana, including about 20,000 Cajun French.",
+      "text": "As of 2023, The Advocate roughly estimated 120,000 French speakers in Louisiana, down from roughly a million in the 1960s.",
       "source_url": "https://en.wikipedia.org/wiki/Louisiana French"
     }
   ],
-  "related_english": [
-    "bonus",
-    "extra",
-    "gift"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — lagniappe",
@@ -107,8 +97,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "lagniappe",

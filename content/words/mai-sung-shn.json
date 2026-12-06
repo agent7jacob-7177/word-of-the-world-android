@@ -4,15 +4,16 @@
   "transliteration": "mai sung",
   "ipa": "/maɰ˩.sʰuŋ˨˦/",
   "part_of_speech": "interjection",
-  "meaning": "hello, used as a greeting; to be progressive, advanced (as in status, well-being)",
+  "meaning": "Hello, used as a greeting.",
   "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Shan",
-    "native_name": "Shan",
+    "native_name": "ၵႂၢမ်းတႆး",
     "iso639_3": "shn",
     "family_path": [
-      "Kra–Dai"
+      "Kra–Dai",
+      "Tai"
     ],
     "script": "Myanmar",
     "speakers_approx": "about 4.7 million"
@@ -30,23 +31,27 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "မႂ်ႇ",
+      "form": "မႂ်ႇ (màue) + သုင် (sǔng)",
       "language": "Shan",
       "era": "unknown",
-      "note": "The first component of the compound."
+      "note": ""
     },
     {
       "stage": 2,
-      "form": "သုင်",
+      "form": "မႂ်ႇသုင်",
       "language": "Shan",
       "era": "unknown",
-      "note": "The second component of the compound."
+      "note": ""
     }
   ],
-  "culture": "The Shan greeting မႂ်ႇသုင် (mai sung) carries a wish for the addressee to experience newness and rising, reflecting values of progress and improved well-being. Shan is a Kra–Dai language related to Thai, spoken primarily in Shan State, Myanmar, with smaller communities in Thailand, Laos, and other neighboring regions. The language features five tones plus a sixth for emphasis, distinguishing it from Thai despite their relationship. Many speakers use local dialects alongside the language of trading partners, highlighting the region's diverse linguistic landscape.",
+  "culture": "Mai sung (မႂ်ႇသုင်) is a Shan word used as a greeting, \"hello\". As a verb it also means to be progressive or advanced, as in status or well-being. It is a compound of မႂ်ႇ (màue) and သုင် (sǔng). Shan is the native language of the Shan people and is mostly spoken in Shan State, Myanmar, and also in pockets of other parts of Myanmar, Northern Thailand, Yunnan, Laos, Cambodia and Vietnam. It belongs to the Kra–Dai family and is related to Thai; it has five tones, which do not correspond exactly to Thai tones, plus a sixth tone used for emphasis. In other Tai languages it is called Tai Yai or Tai Long.",
   "facts": [
     {
-      "text": "Shan is the native language of the Shan people and is mostly spoken in Shan State, Myanmar.",
+      "text": "Besides being a greeting, မႂ်ႇသုင် also means to be progressive or advanced, as in status or well-being.",
+      "source_url": "https://en.wiktionary.org/wiki/မႂ်ႇသုင်#Shan"
+    },
+    {
+      "text": "Shan has five tones, which do not correspond exactly to Thai tones, plus a sixth tone used for emphasis.",
       "source_url": "https://en.wikipedia.org/wiki/Shan language"
     },
     {
@@ -54,18 +59,12 @@
       "source_url": "https://en.wikipedia.org/wiki/Shan language"
     },
     {
-      "text": "Shan is a member of the Kra–Dai language family and is related to Thai.",
+      "text": "Shan is called Tai Yai or Tai Long in other Tai languages.",
       "source_url": "https://en.wikipedia.org/wiki/Shan language"
-    },
-    {
-      "text": "The word မႂ်ႇသုင် is used as a greeting and means to be progressive or advanced in status and well-being.",
-      "source_url": "https://en.wiktionary.org/wiki/မႂ်ႇသုင်#Shan"
     }
   ],
   "related_english": [
-    "hello",
-    "progressive",
-    "advanced"
+    "hello"
   ],
   "sources": [
     {
@@ -85,7 +84,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

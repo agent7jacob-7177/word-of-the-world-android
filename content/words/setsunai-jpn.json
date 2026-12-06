@@ -4,8 +4,8 @@
   "transliteration": "setsunai",
   "ipa": "[se̞t͡sɨna̠i]",
   "part_of_speech": "adjective",
-  "meaning": "poignantly sad; filling one with great sadness",
-  "literal_meaning": "urgent, pressing, close + adjectivizing suffix",
+  "meaning": "Poignantly sad; filling one with great sadness.",
+  "literal_meaning": "setsu 'urgent, pressing, close' + -nai (adjective suffix)",
   "example": null,
   "language": {
     "name": "Japanese",
@@ -30,34 +30,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "切 (せつ) (setsu)",
+      "form": "切 (setsu) + ない (-nai)",
       "language": "Japanese",
       "era": "unknown",
-      "note": "The kanji 切 means 'urgent, pressing, close'."
+      "note": "setsu 'urgent, pressing, close' + -nai, an adjectivizing suffix."
     },
     {
       "stage": 2,
-      "form": "ない (-nai)",
+      "form": "切ない",
       "language": "Japanese",
       "era": "unknown",
-      "note": "An adjectivizing suffix."
+      "note": ""
     }
   ],
-  "culture": "The word setsunai describes a specific type of emotional pain that is often characterized as a tight, aching sadness. It is not merely a general feeling of sorrow but connotes a sense of poignancy or oppression that fills the speaker with great sadness. This term is part of the Japanese lexicon's nuanced vocabulary for emotions, reflecting the language's capacity to distinguish subtle variations in affective states. Japanese is an agglutinative language spoken primarily in Japan, where it serves as the national language for approximately 123 million people. The writing system combines Chinese characters (kanji) with syllabaries (hiragana and katakana), allowing for the precise expression of such complex emotional concepts.",
+  "culture": "Setsunai (切ない) is a Japanese adjective meaning poignantly sad, filling one with great sadness; it can also mean suffocating or oppressive. It is formed from 切 (setsu), 'urgent, pressing, close', and the adjectivizing suffix ない (-nai). Like other Japanese adjectives, it is conjugated. Japanese is the principal language of the Japonic family, with around 123 million speakers, primarily in Japan, the only country where it is the national language. It is written with kanji combined with two syllabaries, hiragana and katakana.",
   "facts": [
     {
-      "text": "Setsunai is defined as poignantly sad or filling one with great sadness.",
+      "text": "Setsunai is formed from 切 (setsu, 'urgent, pressing, close') and the adjectivizing suffix ない (-nai).",
       "source_url": "https://en.wiktionary.org/wiki/切ない#Japanese"
     },
     {
-      "text": "The word is etymologically derived from the kanji 切 (setsu), meaning urgent or pressing, combined with the adjectivizing suffix ない (-nai).",
+      "text": "Besides 'poignantly sad', setsunai can also mean suffocating or oppressive.",
       "source_url": "https://en.wiktionary.org/wiki/切ない#Japanese"
+    },
+    {
+      "text": "Japanese adjectives are conjugated, as are verbs, which change primarily for tense and voice but not person.",
+      "source_url": "https://en.wikipedia.org/wiki/Japanese language"
     }
   ],
   "related_english": [
-    "poignantly sad",
-    "aching sadness",
-    "oppressive"
+    "sad"
   ],
   "sources": [
     {
@@ -77,7 +79,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

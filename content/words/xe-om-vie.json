@@ -4,7 +4,7 @@
   "transliteration": "xe ôm",
   "ipa": "[sɛ˧˧ ʔom˧˧]",
   "part_of_speech": "noun",
-  "meaning": "a motorcycle taxi",
+  "meaning": "A motorcycle taxi, chiefly in Northern Vietnam.",
   "literal_meaning": "hugging vehicle",
   "example": null,
   "language": {
@@ -13,10 +13,11 @@
     "iso639_3": "vie",
     "family_path": [
       "Austroasiatic",
-      "Vietic"
+      "Vietic",
+      "Viet–Mường"
     ],
     "script": "Latin",
-    "speakers_approx": "about 97 million"
+    "speakers_approx": "about 86 million"
   },
   "regions": [
     {
@@ -31,31 +32,27 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "xe",
+      "form": "xe + ôm",
       "language": "Vietnamese",
       "era": "unknown",
-      "note": "Vehicle"
+      "note": "xe ('vehicle') + ôm ('to hug; to embrace')."
     },
     {
       "stage": 2,
-      "form": "ôm",
+      "form": "xe ôm",
       "language": "Vietnamese",
       "era": "unknown",
-      "note": "To hug; to embrace"
+      "note": "Supposedly so called because you would hug the rider so you won't fall."
     }
   ],
-  "culture": "The term xe ôm refers to a motorcycle taxi service, particularly common in Northern Vietnam. The name literally translates to \"hugging vehicle,\" reflecting the close physical proximity between the passenger and the driver, as the passenger holds onto the rider to maintain balance and safety while traveling. This mode of transport is a ubiquitous part of daily life in Vietnamese cities, offering a flexible and often more affordable alternative to other forms of public transport. The word highlights the practical and intimate nature of urban mobility in Vietnam, where motorbikes are a primary means of getting around.",
+  "culture": "Xe ôm is a Vietnamese word for a motorcycle taxi, used chiefly in Northern Vietnam. It joins xe, “vehicle”, and ôm, “to hug; to embrace”: the taxi is supposedly called this because the passenger would hug the rider so as not to fall. Vietnamese is an Austroasiatic language of the Vietic subgroup and the official language of Vietnam, spoken natively by around 86 million people. Like many words in the language, xe ôm is built by compounding: Vietnamese morphemes are mostly single syllables, and many longer words come from compounding and reduplication. It is written in a Latin-based alphabet, chữ Quốc ngữ.",
   "facts": [
     {
-      "text": "Xe ôm is a motorcycle taxi, chiefly used in Northern Vietnam.",
+      "text": "Xe ôm joins xe (“vehicle”) and ôm (“to hug; to embrace”), supposedly because you would hug the rider so you won't fall.",
       "source_url": "https://en.wiktionary.org/wiki/xe ôm#Vietnamese"
     },
     {
-      "text": "The word xe ôm is a compound of xe (vehicle) and ôm (to hug; to embrace), supposedly called so because you would hug the rider so you won't fall.",
-      "source_url": "https://en.wiktionary.org/wiki/xe ôm#Vietnamese"
-    },
-    {
-      "text": "Vietnamese is an Austroasiatic language primarily spoken throughout Vietnam where it is the official language.",
+      "text": "Vietnamese morphemes and words are mostly single syllables; many longer words come from compounding and reduplication.",
       "source_url": "https://en.wikipedia.org/wiki/Vietnamese language"
     },
     {
@@ -64,8 +61,7 @@
     }
   ],
   "related_english": [
-    "motorcycle taxi",
-    "hugging vehicle"
+    "motorcycle taxi"
   ],
   "sources": [
     {
@@ -85,7 +81,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

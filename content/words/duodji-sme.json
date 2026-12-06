@@ -18,7 +18,7 @@
       "Central"
     ],
     "script": "Latin",
-    "speakers_approx": "unknown"
+    "speakers_approx": "about 25,000"
   },
   "regions": [
     {
@@ -48,30 +48,33 @@
       "form": "*tuojē",
       "language": "Proto-Sami",
       "era": "unknown",
-      "note": "The word derives from the Proto-Sami root *tuojē."
+      "note": ""
     },
     {
+      "stage": 2,
       "form": "duodji",
       "language": "Northern Sami",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": ""
     }
   ],
-  "culture": "Duodji refers to traditional Sami handicrafts that are primarily functional and were historically made for everyday work environments. Items include knives, cases, women's bags, wooden cups, and articles of clothing. While utility is the main purpose, duodji items may also incorporate artistic elements. This craft represents a significant aspect of Sami cultural heritage, blending practicality with aesthetic expression.",
+  "culture": "Duodji is the Northern Sami word for Sami handicraft, a traditional cultural craft of the Sami. Examples include knives, cases, women's bags, wooden cups and articles of clothing. Duodji items are intended to be primarily functional and were made to be used in an everyday work environment, but they may also incorporate artistic elements. The word comes from Proto-Sami *tuojē. Northern Sámi, or davvisámegiella, is the most widely spoken of all the Sámi languages, with about 25,000 speakers; it is spoken in the northern parts of Norway, Sweden and Finland.",
   "facts": [
     {
-      "text": "Duodji is a traditional cultural Sami handicraft that includes items such as knives, cases, women's bags, wooden cups, and articles of clothing.",
+      "text": "Examples of duodji include knives, cases, women's bags, wooden cups, and articles of clothing.",
       "source_url": "https://en.wikipedia.org/wiki/Duodji"
     },
     {
       "text": "Duodji items are intended to be primarily functional and were made to be used in an everyday work environment, but may also incorporate artistic elements.",
       "source_url": "https://en.wikipedia.org/wiki/Duodji"
+    },
+    {
+      "text": "Northern Sámi is the most widely spoken of all Sámi languages, spoken in the northern parts of Norway, Sweden and Finland.",
+      "source_url": "https://en.wikipedia.org/wiki/Northern Sámi"
     }
   ],
   "related_english": [
-    "Sami handicraft",
-    "traditional craft"
+    "Sami handicraft"
   ],
   "sources": [
     {
@@ -97,7 +100,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]
@@ -106,7 +109,7 @@
     "word": "duodji",
     "url": "https://en.wiktionary.org/wiki/duodji#English",
     "revid": 87679178,
-    "example": "She admired the intricate duodji patterns carved into the wooden handle of her daily knife.",
-    "example_from": "draft:qwen3.6-35b-a3b"
+    "example": "At the market she bought a piece of duodji, a carved wooden cup.",
+    "example_from": "written"
   }
 }

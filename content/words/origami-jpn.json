@@ -30,37 +30,37 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "折り (ori)",
+      "form": "折り (ori) + 紙 (gami)",
       "language": "Japanese",
       "era": "unknown",
-      "note": "Stem form of 折(お)る (oru, “to fold”)."
+      "note": "折り (ori) is the stem form of 折る (oru, “to fold”); 紙 (gami) is the rendaku form of 紙 (kami, “paper”)."
     },
     {
       "stage": 2,
-      "form": "紙 (gami)",
+      "form": "折り紙",
       "language": "Japanese",
       "era": "unknown",
-      "note": "Rendaku form of 紙(かみ) (kami, “paper”)."
+      "note": ""
     }
   ],
-  "culture": "Origami is the traditional Japanese art of folding paper into two- and three-dimensional forms. The term specifically refers to the recreational practice, distinct from ceremonial origami known as origata. Traditional Japanese origami, practiced since the Edo period (1603–1868), often involved less strict conventions regarding paper shape, sometimes allowing cuts or nonsquare starting sheets. While the word has Japanese roots, the practice itself is universal. The best-known model is the Japanese paper crane, created from a square sheet of paper through folding and sculpting techniques without cuts, glue, or markings.",
+  "culture": "Origami (折り紙) is the Japanese word for the art of paper folding, formed from ori, \"fold\", and kami, \"paper\". It names both the technique and the two- and three-dimensional forms it produces. The goal is to turn a flat square sheet into a finished sculpture, and modern folders generally avoid cuts, glue or markings; designs with cuts are called kirigami. Traditional Japanese origami, practised since the Edo period (1603–1868), was less strict and sometimes cut the paper or started from nonsquare shapes. In Japan, ceremonial folding is called origata, and only recreational folding is generally recognised as origami. The best-known model is the Japanese paper crane.",
   "facts": [
-    {
-      "text": "Origami is the art and technique of folding paper, referring to the two- and three-dimensional forms created in the process.",
-      "source_url": "https://en.wikipedia.org/wiki/Origami"
-    },
     {
       "text": "The word origami is a compound of ori (fold) and kami (paper).",
       "source_url": "https://en.wiktionary.org/wiki/折り紙#Japanese"
     },
     {
-      "text": "Traditional Japanese origami has been practiced since the Edo period (1603–1868).",
+      "text": "The best-known origami model is the Japanese paper crane.",
+      "source_url": "https://en.wikipedia.org/wiki/Origami"
+    },
+    {
+      "text": "Origami principles are also used in stents, packaging and other engineering, and the word describes folded structures like DNA in the biological sciences.",
       "source_url": "https://en.wikipedia.org/wiki/Origami"
     }
   ],
   "related_english": [
-    "paper folding",
-    "paper craft"
+    "origami",
+    "paper folding"
   ],
   "sources": [
     {
@@ -86,7 +86,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

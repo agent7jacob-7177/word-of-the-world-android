@@ -4,7 +4,7 @@
   "transliteration": "marsii",
   "ipa": "[marˈsi]",
   "part_of_speech": "interjection",
-  "meaning": "A polite expression of gratitude or thanks",
+  "meaning": "Thank you; an expression of thanks.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -12,9 +12,7 @@
     "native_name": "Michif",
     "iso639_3": "crg",
     "family_path": [
-      "Mixed language",
-      "Cree",
-      "French"
+      "Mixed language"
     ],
     "script": "Latin",
     "speakers_approx": "about 1,800"
@@ -35,34 +33,33 @@
       "form": "merci",
       "language": "Canadian French",
       "era": "unknown",
-      "note": "The word marsii is derived from the Canadian French word merci."
+      "note": ""
     },
     {
       "form": "marsii",
       "language": "Michif",
       "era": "unknown",
-      "note": "",
+      "note": "From Canadian French.",
       "stage": 2
     }
   ],
-  "culture": "Michif is a mixed language spoken by the Métis people of Canada and the United States, who are descendants of First Nations peoples (mainly Cree, Nakota, and Ojibwe) and European fur trade workers (mainly French). The language emerged in the early 19th century as a result of intermarriage between voyageurs and Indigenous women, combining predominantly Catholic French culture with First Nations culture. Michif is unusual among mixed languages because it incorporates complex elements from its source languages rather than forming a simplified grammar. Noun phrases, including lexical gender and adjective agreement, are derived from Métis French, while verb phrases retain the polysynthetic structure of Plains Cree. The word marsii reflects this linguistic heritage, borrowing directly from French to express gratitude within a community that historically bridged two distinct cultural worlds.",
+  "culture": "Marsii is the Michif for 'thank you', from Canadian French merci. Michif is one of the languages of the Métis people of Canada and the United States, descendants of First Nations peoples (mainly Cree, Nakota and Ojibwe) and fur trade workers of mainly French ancestry. Voyageurs and Indigenous women began intermarrying as early as the 1780s, and Michif emerged in the early 19th century as a mixed language. In general its noun phrases come from Métis French, a variety of Canadian French, while its verbs come from a southern variety of Plains Cree; unusually for a mixed language, it kept complex elements of both.",
   "facts": [
     {
-      "text": "Michif is one of the languages of the Métis people of Canada and the United States, who are the descendants of First Nations and fur trade workers of European ancestry.",
+      "text": "The Michif word marsii comes from Canadian French merci.",
+      "source_url": "https://en.wiktionary.org/wiki/marsii#Michif"
+    },
+    {
+      "text": "Michif noun phrases generally come from Métis French, while its verb phrases come from a southern variety of Plains Cree.",
       "source_url": "https://en.wikipedia.org/wiki/Michif"
     },
     {
       "text": "Michif emerged in the early 19th century as a mixed language and adopted a consistent character between about 1820 and 1840.",
       "source_url": "https://en.wikipedia.org/wiki/Michif"
-    },
-    {
-      "text": "The word marsii is derived from Canadian French merci.",
-      "source_url": "https://en.wiktionary.org/wiki/marsii#Michif"
     }
   ],
   "related_english": [
-    "thank you",
-    "merci"
+    "thank you"
   ],
   "sources": [
     {
@@ -82,7 +79,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

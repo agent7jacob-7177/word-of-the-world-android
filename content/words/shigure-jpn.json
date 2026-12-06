@@ -4,7 +4,7 @@
   "transliteration": "shigure",
   "ipa": "[ɕiɡɯ̟ɾe̞]",
   "part_of_speech": "noun",
-  "meaning": "a rain shower in late summer, autumn, or winter",
+  "meaning": "A rain shower in late summer, autumn, or winter.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -30,34 +30,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "時雨",
+      "form": "時雨る (shiguru)",
       "language": "Old Japanese",
       "era": "unknown",
-      "note": "The stem or continuative form of the classical verb 時雨る (shiguru), meaning 'to rain a shower'."
+      "note": "Classical verb 'to rain a shower'; the noun is its stem (continuative) form."
     },
     {
       "stage": 2,
       "form": "時雨",
-      "language": "Middle Chinese",
+      "language": "Japanese",
       "era": "unknown",
-      "note": "Orthographic borrowing from Chinese 時雨 (shíyǔ)."
+      "note": "The spelling is an orthographic borrowing from Chinese 時雨 (shíyǔ)."
     }
   ],
-  "culture": "In Japanese poetry, 時雨 (shigure) functions as a kigo, or seasonal word. Originally, it referred specifically to rain showers in late autumn to early winter. Over time, its usage expanded to include late summer and the entire autumn season, a shift attested between the compilation of the Kokin Wakashū and the Kin'yō Wakashū. In modern usage, the term primarily denotes winter rain showers. The word is also used figuratively to describe shedding tears and appears in the names of various traditional foods, such as shigurekan (a red bean confection) and shigureni (a method of preserving seafood or meat).",
+  "culture": "時雨 (shigure) is a Japanese word for a passing rain shower in late summer, autumn or winter. It comes from Old Japanese, as the stem form of the classical verb shiguru, 'to rain a shower', and is written with characters borrowed from Chinese 時雨 (shíyǔ). As a kigo, a seasonal word in poetry, it originally meant rain showers of late autumn to early winter; the extension to late summer and the whole of autumn is attested only between the compilation of the Kokin Wakashū and the Kin'yō Wakashū. Today shigure primarily means winter rain showers. Figuratively it can mean shedding tears, and it is short for foods such as shigurekan, a red bean confection, and shigureni, a way of preserving seafood or meat with soy sauce and ginger.",
   "facts": [
     {
-      "text": "The word 時雨 (shigure) is derived from the stem form of the classical verb 時雨る (shiguru), meaning 'to rain a shower'.",
+      "text": "As a kigo (seasonal word) in poetry, 時雨 originally referred to rain showers in late autumn to early winter; today it primarily refers to winter rain showers.",
       "source_url": "https://en.wiktionary.org/wiki/時雨#Japanese"
     },
     {
-      "text": "In Japanese poetry, 時雨 is a kigo (seasonal word) that originally referred to rain showers in late autumn to early winter.",
+      "text": "The word is the stem form of the classical verb 時雨る (shiguru), 'to rain a shower'; its spelling is borrowed from Chinese 時雨 (shíyǔ).",
+      "source_url": "https://en.wiktionary.org/wiki/時雨#Japanese"
+    },
+    {
+      "text": "Shigure hamaguri, clams cooked with soy sauce in the shigureni method, is a specialty of Kuwana in Mie Prefecture.",
       "source_url": "https://en.wiktionary.org/wiki/時雨#Japanese"
     }
   ],
   "related_english": [
-    "rain shower",
-    "late autumn rain",
-    "winter rain"
+    "rain shower"
   ],
   "sources": [
     {
@@ -77,7 +79,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

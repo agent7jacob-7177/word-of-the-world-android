@@ -12,10 +12,11 @@
     "native_name": "Türkçe",
     "iso639_3": "tur",
     "family_path": [
-      "Turkic"
+      "Turkic",
+      "Oghuz"
     ],
     "script": "Latin",
-    "speakers_approx": "about 90 million"
+    "speakers_approx": "about 85 million"
   },
   "regions": [
     {
@@ -36,41 +37,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "dolmak",
+      "form": "dolmak + -muş",
       "language": "Turkish",
       "era": "unknown",
-      "note": "The verb meaning 'to fill up'."
+      "note": "dolmak (“to fill up”) + -muş."
     },
     {
       "stage": 2,
-      "form": "-muş",
-      "language": "Turkish",
-      "era": "unknown",
-      "note": "The suffix forming the past participle."
-    },
-    {
-      "stage": 3,
       "form": "dolmuş",
       "language": "Turkish",
       "era": "unknown",
-      "note": "The modern word, named because the vehicle departs when filled with passengers."
+      "note": "Named so because the vehicle departs when filled with passengers."
     }
   ],
-  "culture": "The word dolmuş refers to a common form of public transport in Turkey and Northern Cyprus. It describes a shared minibus or share taxi that operates on set routes within and between cities. The name is derived from the Turkish verb dolmak, meaning 'to fill up', combined with the suffix -muş. This etymology reflects the operational practice where the vehicle departs only when it is filled with passengers. Turkish is the national language of Turkey and one of the official languages of Cyprus, spoken by approximately 90 million people. It is the most widely spoken Turkic language and features a Latin script, vowel harmony, and a subject-object-verb word order.",
+  "culture": "Dolmuş is the Turkish name for a shared minibus. In Turkey and Northern Cyprus a dolmuş is a share taxi that runs set routes within and between cities. The word comes from the verb dolmak, “to fill up”, with the suffix -muş, and the vehicle is named so because it departs when it is filled with passengers. Turkish is the most widely spoken of the Turkic languages, with around 90 million speakers. It is the national language of Turkey and one of the two official languages of Cyprus, and it is written in a Latin-based alphabet that replaced the Perso-Arabic Ottoman Turkish alphabet in 1928.",
   "facts": [
     {
-      "text": "In Turkey and Northern Cyprus, a dolmuş is a share taxi that runs set routes within and between cities.",
+      "text": "A dolmuş is named for the way it works: from dolmak, “to fill up”, because the vehicle departs once it is filled with passengers.",
+      "source_url": "https://en.wiktionary.org/wiki/dolmuş#Turkish"
+    },
+    {
+      "text": "In Turkey and Northern Cyprus, a dolmuş runs set routes both within and between cities.",
       "source_url": "https://en.wikipedia.org/wiki/Dolmuş"
     },
     {
-      "text": "The word dolmuş is named so because the vehicle departs when filled with passengers, derived from dolmak ('to fill up') and the suffix -muş.",
-      "source_url": "https://en.wiktionary.org/wiki/dolmuş#Turkish"
+      "text": "In 1928, as one of Atatürk's reforms, the Perso-Arabic Ottoman Turkish alphabet was replaced with the Latin-based Turkish alphabet.",
+      "source_url": "https://en.wikipedia.org/wiki/Turkish language"
     }
   ],
   "related_english": [
-    "dolmus",
-    "shared minibus",
-    "share taxi"
+    "dolmus"
   ],
   "sources": [
     {
@@ -96,7 +92,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

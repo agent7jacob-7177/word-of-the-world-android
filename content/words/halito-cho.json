@@ -4,7 +4,7 @@
   "transliteration": "halito",
   "ipa": null,
   "part_of_speech": "interjection",
-  "meaning": "A greeting used to say hello",
+  "meaning": "Hello; a greeting.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -33,25 +33,25 @@
       "form": "hello",
       "language": "English",
       "era": "unknown",
-      "note": "Borrowed from English."
+      "note": ""
     },
     {
+      "stage": 2,
       "form": "halito",
       "language": "Choctaw",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": "From English hello."
     }
   ],
-  "culture": "The word halito demonstrates the dynamic nature of the Choctaw language, which is spoken by the Choctaw people, an Indigenous group of the Southeastern Woodlands in the United States. As a member of the Muskogean family, Choctaw has a rich history of interaction with other languages. The adoption of halito as a greeting shows how the language incorporates external influences while maintaining its distinct identity within the Muskogean family, closely related to Chickasaw. The Choctaw Nation of Oklahoma has worked to preserve and promote the language, publishing resources such as the New Choctaw dictionary in 2016 to support speakers and learners.",
+  "culture": "Halito is the Choctaw word for 'hello'. Wiktionary gives its origin as English hello. Choctaw, Chahta anumpa in the language itself, is spoken by the Choctaw, an Indigenous people of the Southeastern Woodlands of the United States, in an area reaching from southeastern Oklahoma to east-central Mississippi and into Louisiana and Tennessee. It belongs to the Muskogean language family and is a separate but closely related language to Chickasaw. The Choctaw Nation of Oklahoma published the New Choctaw dictionary in 2016.",
   "facts": [
     {
-      "text": "The Choctaw language (Chahta anumpa) is spoken by the Choctaw, an Indigenous people of the Southeastern Woodlands, US, and is a member of the Muskogean language family.",
-      "source_url": "https://en.wikipedia.org/wiki/Choctaw language"
+      "text": "Halito comes from English hello.",
+      "source_url": "https://en.wiktionary.org/wiki/halito#Choctaw"
     },
     {
-      "text": "The word halito is borrowed from English hello.",
-      "source_url": "https://en.wiktionary.org/wiki/halito#Choctaw"
+      "text": "Choctaw is a member of the Muskogean language family and is a separate but closely related language to Chickasaw.",
+      "source_url": "https://en.wikipedia.org/wiki/Choctaw language"
     },
     {
       "text": "The Choctaw Nation of Oklahoma published the New Choctaw dictionary in 2016.",
@@ -79,7 +79,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

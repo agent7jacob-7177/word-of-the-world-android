@@ -4,7 +4,7 @@
   "transliteration": "fiaca",
   "ipa": "/ˈfjaka/",
   "part_of_speech": "noun",
-  "meaning": "boredom, apathy, can't-be-bothered attitude; ravenousness; idler, bum",
+  "meaning": "Boredom, apathy; a can't-be-bothered attitude. Informal.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -18,7 +18,7 @@
       "Ibero-Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 640 million"
+    "speakers_approx": "over 520 million"
   },
   "regions": [
     {
@@ -33,21 +33,28 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "fiaca",
+      "form": "fiacca",
       "language": "Italian",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 2,
+      "form": "fiaca",
+      "language": "Spanish",
       "era": "unknown",
       "note": "Borrowed from Italian fiacca."
     }
   ],
-  "culture": "The word fiaca captures a specific cultural sentiment found across several Latin American countries, including Mexico, Puerto Rico, Bolivia, Chile, Paraguay, Argentina, and Uruguay. In most of these regions, it describes a state of boredom, apathy, or a 'can't-be-bothered' attitude, reflecting a common colloquial expression for laziness or lack of motivation. In Uruguay, however, the term takes on a different meaning, referring to ravenousness or extreme hunger. In Bolivia, Paraguay, and Argentina, it can also refer to an idler or a bum. This variation highlights how Spanish dialects evolve distinct meanings for borrowed or shared terms depending on local usage.",
+  "culture": "Fiaca is an informal Spanish word for boredom, apathy or a can't-be-bothered attitude, used in that sense in Mexico, Puerto Rico, Bolivia, Chile, Paraguay and Argentina. It is borrowed from Italian fiacca. The word has other regional senses too: in Uruguay it colloquially means ravenousness, and in Bolivia, Paraguay and Argentina it can also mean an idler or a bum. Spanish is a Romance language that evolved from the Vulgar Latin of the Iberian Peninsula. It has more than 520 million native speakers, mainly in the Americas and Spain, and is the official language of 21 countries.",
   "facts": [
     {
       "text": "Fiaca is borrowed from Italian fiacca.",
       "source_url": "https://en.wiktionary.org/wiki/fiaca#Spanish"
     },
     {
-      "text": "Spanish is a global language with more than 640 million speakers total, including second-language speakers and learners.",
-      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+      "text": "In Uruguay, fiaca colloquially means ravenousness; in Bolivia, Paraguay and Argentina it can also mean an idler or a bum.",
+      "source_url": "https://en.wiktionary.org/wiki/fiaca#Spanish"
     },
     {
       "text": "Spanish is the official language of 21 countries, as well as one of the six official languages of the United Nations.",
@@ -56,8 +63,7 @@
   ],
   "related_english": [
     "boredom",
-    "apathy",
-    "idler"
+    "apathy"
   ],
   "sources": [
     {
@@ -77,7 +83,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

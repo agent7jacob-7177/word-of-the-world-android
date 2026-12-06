@@ -4,7 +4,7 @@
   "transliteration": "kaskazi",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "The north monsoon wind; also the north wind, or the north.",
+  "meaning": "The north monsoon wind.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -44,23 +44,22 @@
       "stage": 2
     }
   ],
-  "culture": "Kaskazi is the Swahili name for the north monsoon wind, and by extension for the north wind and for the north itself. It was borrowed from Arabic kaws qayẓ, literally \"headwind of heat\". It is one of many Arabic loans: about 40% of Swahili vocabulary comes from Arabic, from the era of contact between Arab traders and the Bantu inhabitants of the East African coast, when Swahili also emerged as a lingua franca. Swahili is originally the language of the Swahili people of the coast and islands of Tanzania, Kenya and Mozambique.",
+  "culture": "Kaskazi is the Swahili name for the north monsoon wind; the same word can also mean the north wind, or simply the north. It was borrowed from Arabic kaws qayẓ, literally “headwind of heat”. It is one of many Arabic loans: about 40% of Swahili vocabulary comes from Arabic, including the name of the language itself, from a word meaning “of the coasts”. Swahili, or Kiswahili, is a Bantu language originally spoken by the Swahili people of the coast and islands of Tanzania, Kenya and Mozambique, and is today a lingua franca of the African Great Lakes region and East and Southern Africa.",
   "facts": [
     {
-      "text": "Kaskazi is borrowed from Arabic كَوْس قَيْظ, literally meaning “headwind of heat”.",
+      "text": "Kaskazi is borrowed from Arabic كَوْس قَيْظ (kaws qayẓ), literally meaning “headwind of heat”.",
       "source_url": "https://en.wiktionary.org/wiki/kaskazi#Swahili"
     },
     {
-      "text": "Swahili is a Bantu language originally spoken by the Swahili people in Tanzania, Kenya, and Mozambique.",
-      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+      "text": "Besides the north monsoon, kaskazi can mean the north wind, or the north.",
+      "source_url": "https://en.wiktionary.org/wiki/kaskazi#Swahili"
     },
     {
-      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords from the era of contact between Arab slave traders and Bantu inhabitants.",
+      "text": "In 2022 the United Nations declared 7 July Swahili Language Day, the date Julius Nyerere adopted Swahili as a unifying language for Tanganyika's independence struggle.",
       "source_url": "https://en.wikipedia.org/wiki/Swahili"
     }
   ],
   "related_english": [
-    "north wind",
     "north monsoon"
   ],
   "sources": [
@@ -81,7 +80,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, targeted fixes by Claude Opus, not fully spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

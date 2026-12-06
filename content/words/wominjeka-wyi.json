@@ -4,8 +4,8 @@
   "transliteration": "wominjeka",
   "ipa": null,
   "part_of_speech": "interjection",
-  "meaning": "Welcome; come with a purpose; kind reception",
-  "literal_meaning": "come with a purpose",
+  "meaning": "Welcome (a kind reception).",
+  "literal_meaning": "come + I'm asking you + purpose",
   "example": null,
   "language": {
     "name": "Woiwurrung",
@@ -32,27 +32,20 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "womin",
+      "form": "womin + -dji + ka",
       "language": "Woiwurrung",
       "era": "unknown",
-      "note": "Meaning 'come'."
+      "note": "From womin ('come') + -dji ('I'm asking you') + ka ('purpose')."
     },
     {
       "stage": 2,
-      "form": "-dji",
+      "form": "wominjeka",
       "language": "Woiwurrung",
       "era": "unknown",
-      "note": "Meaning 'I'm asking you'."
-    },
-    {
-      "stage": 3,
-      "form": "ka",
-      "language": "Woiwurrung",
-      "era": "unknown",
-      "note": "Meaning 'purpose'."
+      "note": "Cognate with Daungwurrung wumindjika."
     }
   ],
-  "culture": "Wominjeka is a Woiwurrung word used to welcome someone. The term literally translates to 'come with a purpose', reflecting a linguistic structure that combines the act of coming, a request or inquiry, and the notion of purpose. Woiwurrung is an Aboriginal language of the Kulin nation, historically spoken in the Yarra River basin in Central Victoria, Australia. It is often portrayed as distinct from Taungurung, though the two were mutually intelligible. The word serves as a cultural bridge, offering insight into how greetings can encode complex social intentions beyond simple acknowledgment.",
+  "culture": "Wominjeka is a Woiwurrung word meaning 'welcome'. Wiktionary also gives the sense 'come with a purpose', and explains the word as built from womin ('come'), -dji ('I'm asking you') and ka ('purpose'); the related Daungwurrung word is wumindjika. Woiwurrung and Taungurung are Aboriginal languages of the Kulin nation of Central Victoria, Australia. Woiwurrung was spoken by the Woiwurrung and related peoples in the Yarra River basin, and Taungurung north of the Great Dividing Range in the Goulburn River Valley. They are often portrayed as distinct languages, but they were mutually intelligible.",
   "facts": [
     {
       "text": "Wominjeka is composed of womin (come), -dji (I'm asking you), and ka (purpose).",
@@ -63,13 +56,12 @@
       "source_url": "https://en.wikipedia.org/wiki/Woiwurrung–Taungurung language"
     },
     {
-      "text": "Woiwurrung and Taungurung were mutually intelligible Aboriginal languages of the Kulin nation.",
+      "text": "Woiwurrung and Taungurung are often portrayed as distinct languages, but they were mutually intelligible.",
       "source_url": "https://en.wikipedia.org/wiki/Woiwurrung–Taungurung language"
     }
   ],
   "related_english": [
-    "welcome",
-    "come with a purpose"
+    "welcome"
   ],
   "sources": [
     {
@@ -89,7 +81,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "Stammtisch",
   "ipa": "/ˈʃtamˌtɪʃ/",
   "part_of_speech": "noun",
-  "meaning": "regulars' table; a group of people gathering at such a table",
+  "meaning": "A regulars' table: the table reserved for a group of regulars who meet there.",
   "literal_meaning": "trunk table",
   "example": null,
   "language": {
@@ -32,30 +32,27 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "Stamm",
+      "form": "Stamm + Tisch",
       "language": "German",
       "era": "unknown",
-      "note": "Meaning 'trunk' or 'stem'."
+      "note": "From Stamm ('trunk, stem') + Tisch ('table')."
     },
     {
       "stage": 2,
-      "form": "Tisch",
-      "language": "German",
-      "era": "unknown",
-      "note": "Meaning 'table'."
-    },
-    {
-      "stage": 3,
       "form": "Stammtisch",
       "language": "German",
       "era": "unknown",
-      "note": "Compound of Stamm and Tisch."
+      "note": ""
     }
   ],
-  "culture": "A Stammtisch refers to both the reserved table and the group of regulars who meet there. Traditionally marked with an elaborate sign, it serves as a friendly, informal gathering place rather than a structured meeting. Historically, these gatherings were often all-male affairs involving socializing, card playing, and discussions on political or philosophical topics. The concept has influenced the German language through compounds like Stammtischpolitik, which describes simplified political discourse, and Stammtischniveau, referring to a superficial level of social discussion.",
+  "culture": "Stammtisch, German for 'regulars' table', is built from Stamm ('trunk, stem') and Tisch ('table'). It names both the usually large, often round table and the informal group of regulars who meet around it on a regular basis. A Stammtisch is not a structured meeting but a friendly get-together, and the table is traditionally marked with a somewhat elaborate sign reserving it for regulars. Historically it was an all-male affair that might involve socialising, card games such as Skat or Schafkopf, and often political or philosophical discussion. The words Stammtischpolitik and Stammtischniveau describe the simplified nature of such talk and are used metaphorically for simplified political and social discussion.",
   "facts": [
     {
-      "text": "A Stammtisch is an informal group meeting held on a regular basis, and also the usually large, often round table around which the group meets.",
+      "text": "Traditionally, the Stammtisch is marked with a somewhat elaborate sign reserving it for regulars.",
+      "source_url": "https://en.wikipedia.org/wiki/Stammtisch"
+    },
+    {
+      "text": "Historically, a Stammtisch was an all-male affair that might involve socialising, card playing (such as Skat or Schafkopf), and often political or philosophical discussions.",
       "source_url": "https://en.wikipedia.org/wiki/Stammtisch"
     },
     {
@@ -65,7 +62,7 @@
   ],
   "related_english": [
     "regulars' table",
-    "Stammtisch politics"
+    "stammtisch"
   ],
   "sources": [
     {
@@ -91,7 +88,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

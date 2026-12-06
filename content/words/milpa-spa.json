@@ -4,8 +4,8 @@
   "transliteration": "milpa",
   "ipa": "/ˈmilpa/",
   "part_of_speech": "noun",
-  "meaning": "A cornfield or agricultural field used for growing food crops, particularly maize, beans, and squash, in Central America and Mesoamerica.",
-  "literal_meaning": null,
+  "meaning": "A cornfield (in Central America).",
+  "literal_meaning": "cultivated land + in, on",
   "example": null,
   "language": {
     "name": "Spanish",
@@ -18,7 +18,7 @@
       "Ibero-Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 640 million"
+    "speakers_approx": "over 520 million"
   },
   "regions": [
     {
@@ -33,52 +33,40 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "mīlli",
-      "language": "Classical Nahuatl",
-      "era": "unknown",
-      "note": "Borrowed from Classical Nahuatl mīlpan, from mīlli (“cultivated land”) + the locative pan (“in; on”)."
-    },
-    {
-      "stage": 2,
-      "form": "pan",
-      "language": "Classical Nahuatl",
-      "era": "unknown",
-      "note": "Locative meaning \"in; on\"."
-    },
-    {
-      "stage": 3,
       "form": "mīlpan",
       "language": "Classical Nahuatl",
       "era": "unknown",
-      "note": "Compound of mīlli and pan."
+      "note": "From mīlli (“cultivated land”) + the locative pan (“in; on”)."
     },
     {
-      "stage": 4,
+      "stage": 2,
       "form": "milpa",
       "language": "Spanish",
       "era": "unknown",
       "note": "Borrowed from Classical Nahuatl mīlpan."
     }
   ],
-  "culture": "The term milpa refers to a traditional agricultural system used throughout Mesoamerica, particularly in the Yucatán Peninsula. It involves growing maize, beans, and squash together in a single field, a method developed by the Maya and other indigenous peoples. The system supports soil conservation through a cycle of cultivation and fallow periods. Beyond agriculture, milpa represents a sociocultural construct that binds family and community, holding significant religious and social importance in Mesoamerican societies.",
+  "culture": "Milpa is the Central American Spanish word for a cornfield, borrowed from Classical Nahuatl mīlpan (mīlli, “cultivated land”, + pan, “in, on”). In agriculture, a milpa is a field for growing food crops and a crop-growing system used throughout Mesoamerica, especially in the Yucatán Peninsula. Based on the agronomy of the Maya and other Mesoamerican peoples, it produces mainly maize, beans and squash, crops that are nutritionally and environmentally complementary. Its land-conservation cycle is two years of cultivation and eight years of lying fallow. In El Salvador and Guatemala, milpa refers to the harvested maize crop and the field for cultivation.",
   "facts": [
     {
-      "text": "In Spanish, milpa is defined as a cornfield, specifically in the context of Central America.",
+      "text": "The Spanish word milpa is borrowed from Classical Nahuatl mīlpan, from mīlli (“cultivated land”) and the locative pan (“in; on”).",
       "source_url": "https://en.wiktionary.org/wiki/milpa#Spanish"
     },
     {
-      "text": "The Spanish word milpa is borrowed from Classical Nahuatl mīlpan, which combines mīlli (cultivated land) and pan (in; on).",
-      "source_url": "https://en.wiktionary.org/wiki/milpa#Spanish"
+      "text": "Milpa crops are nutritionally complementary: maize lacks the amino acids lysine and tryptophan, beans have both, and squashes provide an array of vitamins.",
+      "source_url": "https://en.wikipedia.org/wiki/Milpa"
     },
     {
-      "text": "A milpa is a field where farmers plant crops like maize, beans, and squash, which are nutritionally and environmentally complementary.",
+      "text": "In the Mexican states of Jalisco and Michoacán, in central Mexico and in Guanacaste Province, Costa Rica, milpa denotes a single corn plant.",
+      "source_url": "https://en.wikipedia.org/wiki/Milpa"
+    },
+    {
+      "text": "The city of Milpitas, California, takes its name from milpa followed by the Spanish feminine diminutive plural suffix -itas.",
       "source_url": "https://en.wikipedia.org/wiki/Milpa"
     }
   ],
   "related_english": [
-    "cornfield",
-    "maize field",
-    "polyculture"
+    "cornfield"
   ],
   "sources": [
     {
@@ -104,7 +92,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

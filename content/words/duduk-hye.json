@@ -4,7 +4,7 @@
   "transliteration": "duduk",
   "ipa": "/duˈduk/ [dudúk]",
   "part_of_speech": "noun",
-  "meaning": "A double reed woodwind instrument made of apricot wood originating from Armenia",
+  "meaning": "A duduk: a double reed woodwind instrument made of apricot wood, originating from Armenia.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -15,7 +15,7 @@
       "Indo-European"
     ],
     "script": "Armenian",
-    "speakers_approx": "about 7 million"
+    "speakers_approx": "about 5.3 million"
   },
   "regions": [
     {
@@ -33,42 +33,37 @@
       "form": "düdük",
       "language": "Azerbaijani",
       "era": "unknown",
-      "note": "The source word from Azerbaijani."
+      "note": "Wiktionary gives two parallel sources: Azerbaijani düdük and Ottoman Turkish دودوك (düdük)."
     },
     {
       "stage": 2,
-      "form": "düdük",
-      "language": "Ottoman Turkish",
-      "era": "unknown",
-      "note": "The intermediate source word from Ottoman Turkish."
-    },
-    {
-      "stage": 3,
       "form": "դուդուկ",
       "language": "Armenian",
       "era": "unknown",
-      "note": "The modern Armenian word borrowed from Azerbaijani and Ottoman Turkish."
+      "note": ""
     }
   ],
-  "culture": "The Armenian duduk is a double reed woodwind instrument traditionally crafted from apricot wood. It is known for its distinct sound, which is often described as richer and more haunting than that of the oboe or bassoon, producing a tone closer to the English horn. The instrument is typically played in pairs, with one musician playing the melody while the second provides a steady drone. In 2005, UNESCO proclaimed the Armenian duduk and its music as a Masterpiece of the Intangible Heritage of Humanity, recognizing its cultural significance. Variations of the instrument are found throughout the Caucasus, the Balkans, and the Middle East, and its music has been featured in various Hollywood films.",
+  "culture": "Դուդուկ (duduk) is the Armenian name of a double reed woodwind instrument made of apricot wood, originating from Armenia; it is also called tsiranapogh, “apricot-made wind instrument”. It is commonly played in pairs: one player plays the melody while the second plays a steady drone called dum, and together they make a richer, more haunting sound. Its unflattened reed and cylindrical body give a sound closer to the English horn than to the oboe or bassoon. Variations appear throughout the Caucasus, the Balkans and the Middle East. The word comes from Azerbaijani düdük and Ottoman Turkish düdük.",
   "facts": [
     {
-      "text": "The Armenian duduk is a double reed woodwind instrument made of apricot wood.",
+      "text": "The duduk is also called tsiranapogh (ծիրանափող), meaning 'apricot-made wind instrument'.",
       "source_url": "https://en.wikipedia.org/wiki/Duduk"
     },
     {
-      "text": "UNESCO proclaimed the Armenian duduk and its music as a Masterpiece of the Intangible Heritage of Humanity in 2005.",
+      "text": "UNESCO proclaimed the Armenian duduk and its music a Masterpiece of the Intangible Heritage of Humanity in 2005 and inscribed it in 2008.",
       "source_url": "https://en.wikipedia.org/wiki/Duduk"
     },
     {
-      "text": "The word duduk is borrowed from Azerbaijani düdük and Ottoman Turkish düdük.",
+      "text": "Unlike other double reed instruments such as the oboe or shawm, the duduk has a very large reed for its size.",
+      "source_url": "https://en.wikipedia.org/wiki/Duduk"
+    },
+    {
+      "text": "The Armenian word դուդուկ comes from Azerbaijani düdük and Ottoman Turkish دودوك (düdük).",
       "source_url": "https://en.wiktionary.org/wiki/դուդուկ#Armenian"
     }
   ],
   "related_english": [
-    "duduk",
-    "apricot pipe",
-    "double reed instrument"
+    "duduk"
   ],
   "sources": [
     {
@@ -94,7 +89,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

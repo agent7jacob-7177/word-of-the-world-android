@@ -9,7 +9,7 @@
   "example": null,
   "language": {
     "name": "Classical Nahuatl",
-    "native_name": "Classical Nahuatl",
+    "native_name": "Nāhuatlāhtōlli",
     "iso639_3": "nci",
     "family_path": [
       "Uto-Aztecan",
@@ -31,42 +31,31 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "tēma",
+      "form": "tēma + calli",
       "language": "Classical Nahuatl",
       "era": "unknown",
-      "note": "Meaning 'to pour, bathe by pouring'."
+      "note": "tēma (“to pour, bathe by pouring”) + calli (“house, structure”)."
     },
     {
       "stage": 2,
-      "form": "calli",
-      "language": "Classical Nahuatl",
-      "era": "unknown",
-      "note": "Meaning 'house, structure'."
-    },
-    {
-      "stage": 3,
       "form": "temazcalli",
       "language": "Classical Nahuatl",
       "era": "unknown",
-      "note": "A compound of tēma and calli, referring to a sweat lodge or sweat bath."
+      "note": ""
     }
   ],
-  "culture": "The term temazcalli originates from Classical Nahuatl, the language spoken in the Valley of Mexico and central Mexico as a lingua franca during the time of the 16th-century Spanish conquest of the Aztec Empire. It is also known as Codical Nahuatl when referring to variants employed in Mesoamerican codices through the Aztec script, or Colonial Nahuatl when written in post-conquest documents in the Latin alphabet. The word describes a type of sweat lodge that originated with indigenous peoples in Mesoamerica. Although Classical Nahuatl is classified as an extinct language, it survived through written sources transcribed by Nahua peoples and Spaniards. The concept of the temazcal remains a significant part of the cultural heritage of the region, reflecting the linguistic and architectural history of the area.",
+  "culture": "Temazcalli is the Classical Nahuatl word for a sweat lodge or sweat bath, formed from tēma, \"to pour, bathe by pouring\", and calli, \"house, structure\". It is the source of temazcal, the name of a type of sweat lodge that originated with indigenous peoples in Mesoamerica; Wikipedia gives its sense as \"house of heat\". Classical Nahuatl, also called Aztec, is a set of variants of Nahuatl that served as a lingua franca in the Valley of Mexico and central Mexico at the time of the 16th-century Spanish conquest of the Aztec Empire. It is classified as extinct, but it survives in many written sources transcribed by Nahua peoples and Spaniards in the Latin script.",
   "facts": [
-    {
-      "text": "Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire.",
-      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
-    },
-    {
-      "text": "The term temazcalli comes from the Nahuatl language, either from the words teme (to bathe) and calli (house), or from the word temāzcalli (house of heat).",
-      "source_url": "https://en.wikipedia.org/wiki/Temazcal"
-    },
     {
       "text": "A temazcal is a type of sweat lodge which originated with indigenous peoples in Mesoamerica.",
       "source_url": "https://en.wikipedia.org/wiki/Temazcal"
     },
     {
-      "text": "Classical Nahuatl has survived through a multitude of written sources transcribed by Nahua peoples and Spaniards in the Latin script.",
+      "text": "The term temazcal comes from Nahuatl, either from teme (to bathe) and calli (house), or from temāzcalli (house of heat).",
+      "source_url": "https://en.wikipedia.org/wiki/Temazcal"
+    },
+    {
+      "text": "Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire.",
       "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
     }
   ],
@@ -99,7 +88,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "nón lá",
   "ipa": "[nɔn˧˦ laː˧˦]",
   "part_of_speech": "noun",
-  "meaning": "Asian conical hat",
+  "meaning": "An Asian conical hat.",
   "literal_meaning": "leaf hat",
   "example": null,
   "language": {
@@ -13,10 +13,11 @@
     "iso639_3": "vie",
     "family_path": [
       "Austroasiatic",
-      "Vietic"
+      "Vietic",
+      "Viet–Mường"
     ],
     "script": "Latin",
-    "speakers_approx": "about 97 million"
+    "speakers_approx": "about 86 million"
   },
   "regions": [
     {
@@ -31,41 +32,35 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "nón",
+      "form": "nón + lá",
       "language": "Vietnamese",
       "era": "unknown",
-      "note": "Meaning 'conical hat'."
+      "note": "nón ('conical hat') + lá ('leaf')."
     },
     {
       "stage": 2,
-      "form": "lá",
+      "form": "nón lá",
       "language": "Vietnamese",
       "era": "unknown",
-      "note": "Meaning 'leaf'."
+      "note": ""
     }
   ],
-  "culture": "The nón lá, or 'leaf hat', is a traditional Vietnamese headwear used to shield the face from the sun and rain. It mainly refers to cones with pointed tips and has been worn since ancient times to protect against Vietnam's tropical monsoon climate. While often stereotypically portrayed as synonymous with Vietnam, similar conical hats are found across many Asian societies and are associated with rice-farming peasantries. They were independently created by peasants across thousands of miles as a tool for surviving long hours in flooded fields. Today, traditional hat-making villages exist in locations such as Đồng Di, Dạ Lê, and Chuông.",
+  "culture": "Nón lá, literally “leaf hat”, is the Vietnamese conical hat, worn to shield the face from the sun and rain; it is also called nón tơi. The name once covered many types of hats in Vietnam but now mainly means cones with pointed tips. The word joins nón, “conical hat”, and lá, “leaf”, and in chữ Nôm it was written 𥶄蘿. Such hats have been worn since ancient times against the sun and rain of Vietnam's tropical monsoon climate. Conical hats are found across many Asian societies and are often associated with rice farming. Vietnam has a number of traditional hat-making villages, including Đồng Di, Dạ Lê, Trường Giang, Phủ Cam and Chuông.",
   "facts": [
     {
-      "text": "The nón lá is a type of Vietnamese headwear used to shield the face from the sun and rain, mainly referring to cones with pointed tips.",
+      "text": "Nón lá joins nón (“conical hat”) and lá (“leaf”).",
+      "source_url": "https://en.wiktionary.org/wiki/nón lá#Vietnamese"
+    },
+    {
+      "text": "Nón lá was once a common name for many types of hats in Vietnam, but now it mainly refers to cones with pointed tips.",
       "source_url": "https://en.wikipedia.org/wiki/Nón lá"
     },
     {
-      "text": "Vietnamese is an Austroasiatic language primarily spoken throughout Vietnam where it is the official language, belonging to the Vietic subgroup.",
-      "source_url": "https://en.wikipedia.org/wiki/Vietnamese language"
-    },
-    {
-      "text": "Vietnamese is spoken natively by around 86 million people, and as a second language by 11 million people.",
-      "source_url": "https://en.wikipedia.org/wiki/Vietnamese language"
-    },
-    {
-      "text": "The word nón lá literally translates to 'leaf hat', composed of nón meaning 'conical hat' and lá meaning 'leaf'.",
-      "source_url": "https://en.wiktionary.org/wiki/nón lá#Vietnamese"
+      "text": "Traditional hat-making villages in Vietnam include Đồng Di (Phú Vang), Dạ Lê (Hương Thủy), Trường Giang (Nông Cống), Phủ Cam (Huế) and Chuông (Thanh Oai, Hanoi).",
+      "source_url": "https://en.wikipedia.org/wiki/Nón lá"
     }
   ],
   "related_english": [
-    "conical hat",
-    "leaf hat",
     "Asian conical hat"
   ],
   "sources": [
@@ -92,7 +87,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

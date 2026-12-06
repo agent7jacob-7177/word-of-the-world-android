@@ -4,7 +4,7 @@
   "transliteration": "etxe",
   "ipa": "/et͡ʃe/",
   "part_of_speech": "noun",
-  "meaning": "house, home, building, place where an activity takes place, family, lineage",
+  "meaning": "A house; a home.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -26,9 +26,9 @@
     },
     {
       "country_iso2": "FR",
-      "name": "France",
-      "lat": 42.5,
-      "lon": -2.9
+      "name": "French Basque Country",
+      "lat": 43.3,
+      "lon": -1.1
     }
   ],
   "continent": "Europe",
@@ -39,25 +39,45 @@
       "form": "*etse",
       "language": "Proto-Basque",
       "era": "unknown",
-      "note": "The original attested form is etse, derived from the Proto-Basque reconstruction *etse."
+      "note": ""
+    },
+    {
+      "stage": 2,
+      "form": "etse",
+      "language": "Basque",
+      "era": "unknown",
+      "note": "The form in which the word was originally attested."
+    },
+    {
+      "stage": 3,
+      "form": "etxe",
+      "language": "Basque",
+      "era": "unknown",
+      "note": ""
     }
   ],
-  "culture": "The word etxe is central to Basque identity, referring not just to a physical structure but to the family lineage and home. It is significant enough that the family house often gives people their surnames. Basque is a language isolate, meaning it has no known relation to any other language, and is the only surviving language of Paleo-European origin. It is spoken in the Basque Country, a region straddling the westernmost Pyrenees in southwestern France and northern Spain. The language was suppressed during Francoist Spain but has seen a revival through standardized education and publishing efforts.",
+  "culture": "Etxe is the Basque word for a house or a home. It can also mean a building or a place where an activity takes place, usually in compounds, and a family or lineage. It was originally attested as etse, from Proto-Basque *etse. Basque, euskara, is spoken by Basques and other residents of the Basque Country, a region that straddles the westernmost Pyrenees in southwestern France and northern Spain. It is Europe's only known language isolate, with no relation to any other known language, and the only surviving language of Paleo-European origin. Basque has about 806,000 speakers, most of them in the Spanish part of the Basque Country.",
   "facts": [
     {
-      "text": "The word etxe denotes a house, home, or building, and is also used to mean family or lineage.",
+      "text": "Etxe was originally attested as etse, from Proto-Basque *etse.",
       "source_url": "https://en.wiktionary.org/wiki/etxe#Basque"
     },
     {
-      "text": "The family house that gives people their surnames is a key cultural concept associated with the word etxe.",
+      "text": "Besides house and home, etxe can mean a family or lineage, or a building or place where an activity takes place, usually in compounds.",
       "source_url": "https://en.wiktionary.org/wiki/etxe#Basque"
+    },
+    {
+      "text": "Basque is Europe's only known language isolate and the only surviving language of Paleo-European origin.",
+      "source_url": "https://en.wikipedia.org/wiki/Basque language"
+    },
+    {
+      "text": "Of Basque's 806,000 speakers, 93.7% (756,000) are in the Spanish area of the Basque Country and 6.3% (51,000) in the French portion.",
+      "source_url": "https://en.wikipedia.org/wiki/Basque language"
     }
   ],
   "related_english": [
     "house",
-    "home",
-    "family",
-    "lineage"
+    "home"
   ],
   "sources": [
     {
@@ -77,7 +97,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

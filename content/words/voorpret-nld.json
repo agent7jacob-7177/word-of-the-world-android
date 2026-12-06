@@ -4,7 +4,7 @@
   "transliteration": "voorpret",
   "ipa": "/ˈvoːr.prɛt/",
   "part_of_speech": "noun",
-  "meaning": "joy or pleasure ahead and in anticipation of the actual fun event",
+  "meaning": "Joy or pleasure ahead of, and in anticipation of, the actual fun event.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -17,7 +17,7 @@
       "West Germanic"
     ],
     "script": "Latin",
-    "speakers_approx": "about 30 million"
+    "speakers_approx": "about 25 million"
   },
   "regions": [
     {
@@ -32,35 +32,28 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "voor",
+      "form": "voorpret",
       "language": "Dutch",
       "era": "unknown",
-      "note": "From voor + pret."
-    },
-    {
-      "stage": 2,
-      "form": "pret",
-      "language": "Dutch",
-      "era": "unknown",
-      "note": ""
+      "note": "A compound: from voor + pret."
     }
   ],
-  "culture": "Voorpret is a Dutch word, belonging to the West Germanic language family. Dutch is spoken by approximately 25 million people as a first language and 5 million as a second language, primarily in the Netherlands and Flanders. It is the third most spoken Germanic language and was an official language of South Africa until 1925. Dutch is closely related to German and English, sharing features like the survival of grammatical genders and the use of modal particles, while having largely abandoned the subjunctive mood. The vocabulary is mostly Germanic with some Romance loans.",
+  "culture": "Voorpret is the Dutch word for joy or pleasure felt ahead of a fun event, in anticipation of the event itself. Wiktionary gives it as a compound of voor and pret. Dutch is a West Germanic language spoken by about 25 million people as a first language and 5 million as a second language. It is the native language of most of the population of the Netherlands and Flanders, and in South America of the majority of the population of Suriname. Dutch is one of the closest relatives of both German and English, and is colloquially said to be “roughly in between” them.",
   "facts": [
     {
-      "text": "The word voorpret is defined as joy or pleasure ahead and in anticipation of the actual fun event.",
+      "text": "The Dutch word voorpret is a compound formed from voor + pret.",
       "source_url": "https://en.wiktionary.org/wiki/voorpret#Dutch"
     },
     {
-      "text": "The etymology of voorpret is from voor + pret.",
-      "source_url": "https://en.wiktionary.org/wiki/voorpret#Dutch"
+      "text": "Dutch is the third most spoken Germanic language.",
+      "source_url": "https://en.wikipedia.org/wiki/Dutch language"
+    },
+    {
+      "text": "About a fifth of the Indonesian language can be traced to Dutch, including many loan words.",
+      "source_url": "https://en.wikipedia.org/wiki/Dutch language"
     }
   ],
-  "related_english": [
-    "anticipation",
-    "pre-fun",
-    "hype"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — voorpret",
@@ -79,7 +72,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

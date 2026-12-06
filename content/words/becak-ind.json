@@ -16,7 +16,7 @@
       "Malayic"
     ],
     "script": "Latin",
-    "speakers_approx": "about 290 million"
+    "speakers_approx": "about 80 million"
   },
   "regions": [
     {
@@ -31,42 +31,38 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "馬車 / 马车",
+      "form": "馬車 / 马车 (bé-chhia)",
       "language": "Hokkien",
       "era": "unknown",
-      "note": "Meaning 'horse-drawn carriage', this Hokkien term is the ultimate source of the word."
+      "note": "Meaning “horse-drawn carriage”."
     },
     {
       "stage": 2,
       "form": "beca",
       "language": "Indonesian",
       "era": "unknown",
-      "note": "An earlier form of the word in Indonesian, displaced by the current spelling."
+      "note": "The earlier form, from Hokkien. Compare Malay beca."
     },
     {
       "stage": 3,
       "form": "becak",
       "language": "Indonesian",
-      "era": "modern",
-      "note": "The current standard Indonesian form, also compared to the Malay variant beca."
+      "era": "unknown",
+      "note": "Displaced the earlier beca."
     }
   ],
-  "culture": "The word becak refers to a cycle rickshaw, a small-scale means of local transport that is human-powered by pedaling. In Indonesia, this vehicle is a common sight in urban areas, serving as a vital link in local transportation networks. The term itself is a loanword from Hokkien, reflecting the historical influence of Chinese traders and communities in the region. While the original Hokkien term meant 'horse-drawn carriage', the Indonesian becak is a tricycle designed to carry passengers on a for-hire basis. This linguistic adaptation highlights how Indonesian has absorbed and transformed foreign concepts to fit local needs and phonetic rules, creating a distinct term for a mode of transport that remains integral to daily life in the archipelago.",
+  "culture": "Becak is the Indonesian word for a cycle rickshaw, velotaxi or trishaw. It displaced the earlier form beca, which came from Hokkien bé-chhia, \"horse-drawn carriage\"; Malay has beca. The cycle rickshaw is a small-scale means of local transport: a tricycle built to carry passengers for hire and powered by pedalling, unlike the classic rickshaw pulled by a person on foot or the motorized auto rickshaw. Other names for it include pedicab, bike taxi, cyclo and trishaw. Indonesian, the official and national language of Indonesia, is a standardized variety of Malay, and its vocabulary has been influenced by foreign languages including Chinese.",
   "facts": [
     {
-      "text": "Indonesian is the official and national language of Indonesia, used as a lingua franca in the multilingual Indonesian archipelago.",
-      "source_url": "https://en.wikipedia.org/wiki/Indonesian language"
+      "text": "Becak displaced the earlier Indonesian form beca, from Hokkien 馬車 (bé-chhia, “horse-drawn carriage”).",
+      "source_url": "https://en.wiktionary.org/wiki/becak#Indonesian"
     },
     {
-      "text": "According to Indonesia's 2025 Intercensal Population Survey, 98.12% of Indonesians are fluent in Indonesian, making it the largest language by number of speakers in Southeast Asia.",
-      "source_url": "https://en.wikipedia.org/wiki/Indonesian language"
-    },
-    {
-      "text": "The cycle rickshaw, also known as becak, is a human-powered tricycle designed to carry passengers on a for-hire basis.",
+      "text": "The cycle rickshaw is human-powered by pedaling, in contrast to the classic rickshaw, pulled by a person on foot, and distinct from the motorized auto rickshaw.",
       "source_url": "https://en.wikipedia.org/wiki/Cycle rickshaw"
     },
     {
-      "text": "The Indonesian vocabulary has been significantly influenced by foreign languages, including Chinese, which contributed the Hokkien term for horse-drawn carriage that evolved into becak.",
+      "text": "According to Indonesia's 2025 Intercensal Population Survey, 98.12% of Indonesians are fluent in Indonesian, making it the largest language by number of speakers in Southeast Asia.",
       "source_url": "https://en.wikipedia.org/wiki/Indonesian language"
     }
   ],
@@ -100,7 +96,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

@@ -4,7 +4,7 @@
   "transliteration": "bayou",
   "ipa": "/ˈbaɪ.(j)uː/",
   "part_of_speech": "noun",
-  "meaning": "A slow-moving, often stagnant creek or river; a swamp or marshy body of water.",
+  "meaning": "A slow-moving, often stagnant creek or river.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -50,19 +50,23 @@
       "note": "Borrowed from Louisiana French."
     }
   ],
-  "culture": "The word bayou entered English via Louisiana French, originating from the Choctaw word bayuk. Choctaw is a Muskogean language spoken by the Choctaw people, Indigenous to the Southeastern Woodlands of the United States. The term is used almost exclusively to refer to slow-moving, often stagnant bodies of water in Louisiana and adjoining areas such as southern Mississippi, Alabama, eastern Texas, Arkansas, and Florida. These waterways are typically found in flat, low-lying regions like the Mississippi River Delta and are characterized by brackish water that supports diverse aquatic life, including crawfish, catfish, and alligators.",
+  "culture": "Bayou entered English from Louisiana French bayou, which took it from the Choctaw word bayuk, “a creek”. In English it is used almost exclusively for bodies of water in Louisiana and adjoining areas, including southern Mississippi, Alabama, eastern Texas, Arkansas and Florida. A bayou is typically found in a flat, low-lying area and may be an extremely slow-moving stream, a marshy lake or a wetland. Many bayous are home to crawfish, catfish, frogs, turtles and American alligators, and bald cypress tends to be one of the dominant trees. Choctaw, the source language, is a Muskogean language of the Choctaw people, an Indigenous people of the Southeastern Woodlands.",
   "facts": [
     {
       "text": "The English word bayou was borrowed from Louisiana French, which in turn took it from the Choctaw word bayuk, meaning 'a creek'.",
       "source_url": "https://en.wiktionary.org/wiki/bayou#English"
     },
     {
-      "text": "In the Southern United States, a bayou is a body of water typically found in flat, low-lying areas, often serving as an anabranch or minor braid of a braided channel that is slower than the main stem.",
+      "text": "A bayou is often an anabranch or minor braid of a braided channel that is slower than the main stem, usually becoming boggy and stagnant.",
+      "source_url": "https://en.wikipedia.org/wiki/Bayou"
+    },
+    {
+      "text": "Bayous are commonly found in the Gulf Coast region of the southern United States, especially in the Mississippi River Delta, and typically contain brackish water highly conducive to fish life and plankton.",
       "source_url": "https://en.wikipedia.org/wiki/Bayou"
     }
   ],
   "related_english": [
-    "bogue"
+    "creek"
   ],
   "sources": [
     {
@@ -88,8 +92,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "bayou",

@@ -4,7 +4,7 @@
   "transliteration": "dùthchas",
   "ipa": "/ˈt̪uːxəs̪/",
   "part_of_speech": "noun",
-  "meaning": "place of birth; heredity (relating to country, territory, native customs)",
+  "meaning": "Heredity, relating to country, territory and native customs.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -14,10 +14,11 @@
     "family_path": [
       "Indo-European",
       "Celtic",
+      "Insular Celtic",
       "Goidelic"
     ],
     "script": "Latin",
-    "speakers_approx": "about 130,000"
+    "speakers_approx": "unknown"
   },
   "regions": [
     {
@@ -32,38 +33,29 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "dùth",
-      "language": "Scottish Gaelic",
-      "era": "unknown",
-      "note": "Related to dùth and dùthaich."
-    },
-    {
-      "stage": 2,
       "form": "dùthchas",
       "language": "Scottish Gaelic",
       "era": "unknown",
-      "note": ""
+      "note": "Related to dùth and dùthaich."
     }
   ],
-  "culture": "The word dùthchas reflects a concept of belonging that ties people to a place by inheritance, relating to country, territory, and native customs. Scottish Gaelic is a Celtic language native to the Gaels of Scotland, belonging to the Goidelic branch alongside Irish and Manx. It developed out of Old Irish and became a distinct spoken language in the 13th century. While most of modern Scotland was once Gaelic-speaking, the 2022 census recorded approximately 130,161 people with some skills in Gaelic. The language is classed as an indigenous language under the European Charter for Regional or Minority Languages, and the Gaelic Language (Scotland) Act 2005 established Bòrd na Gàidhlig to support its development.",
+  "culture": "Dùthchas is a Scottish Gaelic word for heredity in the sense that relates to country, territory and native customs; it can also mean a place of birth. Wiktionary relates it to the words dùth and dùthaich. Scottish Gaelic is a Celtic language native to the Gaels of Scotland. Like Irish and Manx, it developed out of Old Irish, and it became a distinct spoken language sometime in the 13th century. Most of modern Scotland was once Gaelic-speaking, as Gaelic place names show. In the 2022 census, 69,701 people in Scotland reported speaking it, and with the Scottish Languages Act 2025 it became an official language of Scotland, alongside Scots.",
   "facts": [
     {
-      "text": "Scottish Gaelic is a Celtic language native to the Gaels of Scotland, belonging to the Goidelic branch of Celtic.",
-      "source_url": "https://en.wikipedia.org/wiki/Scottish Gaelic"
-    },
-    {
-      "text": "In the 2022 census of Scotland, it was found that 2.5% of the Scottish population had some skills in Gaelic, or 130,161 persons.",
-      "source_url": "https://en.wikipedia.org/wiki/Scottish Gaelic"
-    },
-    {
-      "text": "Dùthchas relates to heredity concerning country, territory, and native customs.",
+      "text": "Besides heredity, dùthchas can also mean a place of birth; Wiktionary relates it to dùth and dùthaich.",
       "source_url": "https://en.wiktionary.org/wiki/dùthchas#Scottish Gaelic"
+    },
+    {
+      "text": "Most of modern Scotland was once Gaelic-speaking, as evidenced especially by Gaelic-language place names.",
+      "source_url": "https://en.wikipedia.org/wiki/Scottish Gaelic"
+    },
+    {
+      "text": "In the 2022 census of Scotland, 69,701 people reported speaking Gaelic, and a further 46,404 understood it but did not speak, read or write it.",
+      "source_url": "https://en.wikipedia.org/wiki/Scottish Gaelic"
     }
   ],
   "related_english": [
-    "place of birth",
-    "heredity",
-    "native customs"
+    "heredity"
   ],
   "sources": [
     {
@@ -83,9 +75,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, targeted fixes by Claude Opus, not fully spot-checked (task 165)",
-    "flags": [
-      "etymology-order-verified"
-    ]
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": []
   }
 }

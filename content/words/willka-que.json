@@ -4,7 +4,7 @@
   "transliteration": "willka",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "Sun; also holy or sacred, a deity, or a grandchild.",
+  "meaning": "A grandchild.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -43,25 +43,23 @@
       "note": "Borrowed from Aymara."
     }
   ],
-  "culture": "Willka is a Quechua word with a wide spread of meanings: grandchild; holy, sacred or dangerous; a deity or divinity; and the sun. Quechua borrowed it from Aymara, where willka means \"Sun\". The word is also known from a name: Pablo Zárate Willka, an indigenous Bolivian caudillo also called Willka (\"sun\" in Aymara), led one of the largest indigenous rebellions in the history of Bolivia and sought land reform for the Aymara and other indigenous communities.",
+  "culture": "Willka is a Quechua word for a grandchild. The same word can also mean holy, sacred or dangerous; a deity or divinity; and the sun. Quechua borrowed it from Aymara, where willka means “Sun”. Quechua, called Runa simi (“people's language”) in Southern Quechua, is a language family that originated in central Peru and spread to other countries of the Andes, including Bolivia. It is the most widely spoken pre-Columbian language family of the Americas, with an estimated 8–10 million speakers in 2004, and it was the primary language family of the Inca Empire.",
   "facts": [
     {
-      "text": "Willka is a Quechua word meaning grandchild, holy, sacred, dangerous, deity, divinity, or sun.",
+      "text": "Besides “grandchild”, willka can mean holy, sacred or dangerous, a deity or divinity, and the sun.",
       "source_url": "https://en.wiktionary.org/wiki/willka#Quechua"
     },
     {
-      "text": "The Quechua language family is the most widely spoken pre-Columbian language family of the Americas, with an estimated 8–10 million speakers.",
-      "source_url": "https://en.wikipedia.org/wiki/Quechuan languages"
+      "text": "Quechua borrowed willka from Aymara, where it means “Sun”.",
+      "source_url": "https://en.wiktionary.org/wiki/willka#Quechua"
     },
     {
-      "text": "Pablo Zárate Willka was an indigenous Bolivian caudillo who led one of the largest indigenous rebellions in the history of Bolivia.",
-      "source_url": "https://en.wikipedia.org/wiki/Willka"
+      "text": "As the Kichwa language, Quechua is the second most-spoken language of Ecuador, after Spanish.",
+      "source_url": "https://en.wikipedia.org/wiki/Quechuan languages"
     }
   ],
   "related_english": [
-    "sun",
-    "grandchild",
-    "sacred"
+    "grandchild"
   ],
   "sources": [
     {
@@ -75,19 +73,13 @@
       "url": "https://en.wikipedia.org/wiki/Quechuan languages",
       "license": "CC BY-SA 4.0",
       "revid": 1389331726
-    },
-    {
-      "title": "Wikipedia — Willka",
-      "url": "https://en.wikipedia.org/wiki/Willka",
-      "license": "CC BY-SA 4.0",
-      "revid": 1325841814
     }
   ],
   "review": {
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, targeted fixes by Claude Opus, not fully spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

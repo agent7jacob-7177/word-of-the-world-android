@@ -4,7 +4,7 @@
   "transliteration": "chuño",
   "ipa": "/ˈt͡ʃuɲo/",
   "part_of_speech": "noun",
-  "meaning": "freeze-dried potato; potato starch",
+  "meaning": "Freeze-dried potato (South America).",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -18,26 +18,20 @@
       "Ibero-Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 520 million"
+    "speakers_approx": "over 520 million"
   },
   "regions": [
-    {
-      "country_iso2": "ES",
-      "name": "Spain",
-      "lat": 40.3,
-      "lon": -3.6
-    },
-    {
-      "country_iso2": "MX",
-      "name": "Mexico",
-      "lat": 23.9,
-      "lon": -102.6
-    },
     {
       "country_iso2": "BO",
       "name": "Bolivia",
       "lat": -16.7,
       "lon": -64.6
+    },
+    {
+      "country_iso2": "PE",
+      "name": "Peru",
+      "lat": -9.2,
+      "lon": -75.0
     }
   ],
   "continent": "South America",
@@ -48,34 +42,33 @@
       "form": "ch'uñu",
       "language": "Quechua",
       "era": "unknown",
-      "note": "The Spanish word chuño is borrowed from Quechua ch'uñu, meaning 'frozen potato' or 'wrinkled'."
+      "note": "Meaning 'frozen potato' ('wrinkled' in the dialects of the Junín Region)."
     },
     {
+      "stage": 2,
       "form": "chuño",
       "language": "Spanish",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": "Borrowed from Quechua ch'uñu."
     }
   ],
-  "culture": "Chuño is a traditional preserved potato product made by Quechua and Aymara communities in Bolivia and Peru. The traditional process takes five days, involving exposure to the very low night temperatures of the Andean Altiplano to freeze the potatoes, followed by intense daytime sunlight. This method utilizes bitter, frost-resistant potato varieties. The word chuño entered Spanish from Quechua, reflecting the deep agricultural heritage of the Andes. It is known across various South American countries, including Chile and Northwest Argentina, highlighting the regional importance of this preservation technique.",
+  "culture": "Chuño is the South American Spanish word for freeze-dried potato, borrowed from Quechua ch'uñu, 'frozen potato'. It names a preserved potato product traditionally made by Quechua and Aymara communities of Bolivia and Peru and known in other parts of South America, including Chile and Northwest Argentina. The traditional process takes five days: a bitter, frost-resistant variety of potato is left out in the very low night temperatures of the Andean Altiplano to freeze, and then exposed to the intense sunlight of the day. In the dialects of Peru's Junín Region, the Quechua word means 'wrinkled'.",
   "facts": [
     {
       "text": "Chuño is a preserved potato product traditionally made by Quechua and Aymara communities of Bolivia and Peru.",
       "source_url": "https://en.wikipedia.org/wiki/Chuño"
     },
     {
-      "text": "The traditional process involves exposing potatoes to very low night temperatures of the Andean Altiplano to freeze them, and subsequently exposing them to intense sunlight during the day.",
+      "text": "It is a five-day process using a bitter, frost-resistant variety of potato, frozen by the very low night temperatures of the Andean Altiplano and then exposed to intense daytime sunlight.",
       "source_url": "https://en.wikipedia.org/wiki/Chuño"
     },
     {
-      "text": "The Spanish word chuño is borrowed from Quechua ch'uñu.",
-      "source_url": "https://en.wiktionary.org/wiki/chuño#Spanish"
+      "text": "The word comes from Quechua ch'uñu, meaning 'frozen potato' ('wrinkled' in the dialects of the Junín Region).",
+      "source_url": "https://en.wikipedia.org/wiki/Chuño"
     }
   ],
   "related_english": [
-    "freeze-dried potato",
-    "potato starch"
+    "freeze-dried potato"
   ],
   "sources": [
     {
@@ -101,7 +94,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

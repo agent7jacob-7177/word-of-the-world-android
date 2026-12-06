@@ -4,15 +4,17 @@
   "transliteration": "sabi",
   "ipa": "/sà.bi/",
   "part_of_speech": "verb",
-  "meaning": "to know or to understand",
+  "meaning": "The verb “to know”.",
   "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Nigerian Pidgin",
-    "native_name": "Nigerian Pidgin",
+    "native_name": "Naijá",
     "iso639_3": "pcm",
     "family_path": [
-      "English-based creole"
+      "English-African Creole",
+      "Guinea Coast Creole English",
+      "West African Pidgin English"
     ],
     "script": "Latin",
     "speakers_approx": "about 4.65 million"
@@ -33,7 +35,7 @@
       "form": "saber",
       "language": "Portuguese",
       "era": "unknown",
-      "note": "The Nigerian Pidgin word sabi is borrowed from the Portuguese verb saber."
+      "note": "Nigerian Pidgin borrowed sabi from this Portuguese verb."
     },
     {
       "form": "sabi",
@@ -43,24 +45,23 @@
       "stage": 2
     }
   ],
-  "culture": "Nigerian Pidgin, also known as Naijá, serves as a vital lingua franca across Nigeria, facilitating communication among diverse ethnic groups. It emerged during the 17th and 18th centuries through contact between colonizing Britons and African slavers involved in the Atlantic slave trade. As an English-based creole, it has become the speech form with the widest geographical coverage and the largest number of speakers in Nigeria, aside from English. Variations of this language are also spoken across West and Central Africa in countries such as Benin, Ghana, and Cameroon. The word sabi exemplifies the linguistic blending characteristic of the region, deriving from Portuguese while functioning within an English-based framework.",
+  "culture": "Sabi is the Nigerian Pidgin verb “to know”, borrowed from Portuguese saber. Nigerian Pidgin, also known simply as Pidgin, Broken, or Naijá in scholarship, is an English-based creole spoken as a lingua franca across Nigeria. It came into existence during the 17th and 18th centuries through contact during the Atlantic slave trade, and it has become the speech form with the widest geographical coverage and largest number of speakers in Nigeria besides English. Speakers may switch between a dialect and a decreolised acrolect depending on the social setting, and variations of it are also spoken in Benin, Ghana and Cameroon.",
   "facts": [
     {
-      "text": "Nigerian Pidgin is an English-based creole language spoken as a lingua franca across Nigeria.",
-      "source_url": "https://en.wikipedia.org/wiki/Nigerian Pidgin"
-    },
-    {
-      "text": "The word sabi in Nigerian Pidgin means to know and is borrowed from the Portuguese word saber.",
+      "text": "The Nigerian Pidgin word sabi, “to know”, is borrowed from the Portuguese verb saber.",
       "source_url": "https://en.wiktionary.org/wiki/sabi#Nigerian Pidgin"
     },
     {
-      "text": "Nigerian Pidgin came into existence during the 17th and 18th centuries as a result of contact between colonizing Britons and African slavers involved in the Atlantic slave trade.",
+      "text": "Nigerian Pidgin has become the speech form with the widest geographical coverage and largest amount of speakers in Nigeria besides English.",
+      "source_url": "https://en.wikipedia.org/wiki/Nigerian Pidgin"
+    },
+    {
+      "text": "Nigerian Pidgin is the largest of the various varieties of West African/Guinea coast creoles.",
       "source_url": "https://en.wikipedia.org/wiki/Nigerian Pidgin"
     }
   ],
   "related_english": [
-    "know",
-    "understand"
+    "know"
   ],
   "sources": [
     {
@@ -80,7 +81,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

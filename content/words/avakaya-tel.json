@@ -4,7 +4,7 @@
   "transliteration": "āvakāya",
   "ipa": "/aːʋakaːja/",
   "part_of_speech": "noun",
-  "meaning": "mango-pickle made with mustard seeds, oil, etc.",
+  "meaning": "A mango pickle made with mustard seeds, oil and other ingredients.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -24,8 +24,8 @@
     {
       "country_iso2": "IN",
       "name": "India",
-      "lat": 22.9,
-      "lon": 79.6
+      "lat": 16.5,
+      "lon": 79.5
     }
   ],
   "continent": "Asia",
@@ -33,41 +33,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "ఆవ",
+      "form": "ఆవ + కాయ",
       "language": "Telugu",
       "era": "unknown",
-      "note": "From ఆవ (āva)."
+      "note": "āva + kāya."
     },
     {
       "stage": 2,
-      "form": "కాయ",
+      "form": "ఆవకాయ",
       "language": "Telugu",
       "era": "unknown",
-      "note": "From కాయ (kāya)."
+      "note": ""
     }
   ],
-  "culture": "The word ఆవకాయ (āvakāya) is a Telugu term used in the Indian states of Andhra Pradesh and Telangana, where Telugu is the official language. Telugu is a classical Dravidian language with a recorded history of at least 2,000 years and is the most widely spoken member of the Dravidian family, spoken by about 100 million people. It has an unbroken literary tradition of over a thousand years and served as a court language for dynasties like the Vijayanagara Empire and Qutb Shahis. The language is also spoken by diaspora communities in countries such as the United States, Australia, and South Africa.",
+  "culture": "ఆవకాయ (āvakāya) is the Telugu word for a mango pickle made with mustard seeds, oil and other ingredients. It is a compound of ఆవ (āva) and కాయ (kāya). Telugu is a Dravidian language native to the Indian states of Andhra Pradesh and Telangana, where it is also the official language. It is a classical language with a recorded history of at least 2,000 years, and, spoken by about 100 million people, it is the most widely spoken member of the Dravidian family. Telugu has an unbroken literary tradition of over a thousand years and served as the court language of several dynasties, including the Kakatiyas, the Vijayanagara Empire and the Qutb Shahis.",
   "facts": [
     {
-      "text": "Telugu is a Dravidian language native to the Indian states of Andhra Pradesh and Telangana, where it is also the official language.",
-      "source_url": "https://en.wikipedia.org/wiki/Telugu language"
+      "text": "ఆవకాయ is formed from ఆవ (āva) + కాయ (kāya).",
+      "source_url": "https://en.wiktionary.org/wiki/ఆవకాయ#Telugu"
     },
     {
       "text": "Telugu is the most widely spoken member of the Dravidian language family, spoken by about 100 million people.",
       "source_url": "https://en.wikipedia.org/wiki/Telugu language"
     },
     {
-      "text": "Telugu has an unbroken, prolific, and diverse literary tradition of over a thousand years.",
+      "text": "The earliest Telugu words appear in Prakrit inscriptions from about the 4th century BCE, found in Bhattiprolu, Andhra Pradesh.",
       "source_url": "https://en.wikipedia.org/wiki/Telugu language"
-    },
-    {
-      "text": "ఆవకాయ is a mango-pickle made with mustard seeds, oil, etc.",
-      "source_url": "https://en.wiktionary.org/wiki/ఆవకాయ#Telugu"
     }
   ],
   "related_english": [
-    "mango pickle",
-    "mustard pickle"
+    "mango pickle"
   ],
   "sources": [
     {
@@ -87,7 +82,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

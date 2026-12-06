@@ -4,7 +4,7 @@
   "transliteration": "bachata",
   "ipa": "/baˈt͡ʃata/",
   "part_of_speech": "noun",
-  "meaning": "party; a genre of music that evolved in the Dominican Republic",
+  "meaning": "A genre of music that evolved in the Dominican Republic in the 20th century.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -18,7 +18,7 @@
       "Ibero-Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 640 million"
+    "speakers_approx": "over 520 million"
   },
   "regions": [
     {
@@ -36,27 +36,27 @@
       "form": "cumbancha",
       "language": "Spanish",
       "era": "unknown",
-      "note": "A word meaning 'fiesta' or 'merrymaking', which served as the base for an augmentative form."
+      "note": "Meaning “fiesta, merrymaking”."
     },
     {
       "stage": 2,
       "form": "cumbanchata",
       "language": "Spanish",
       "era": "unknown",
-      "note": "An augmentative form of cumbancha, meaning a large party or merrymaking event."
+      "note": "Augmentative of cumbancha."
     },
     {
       "stage": 3,
       "form": "bachata",
       "language": "Spanish",
       "era": "unknown",
-      "note": "A shortening of cumbanchata, originally referring to a party in the Antilles."
+      "note": "Shortening of cumbanchata."
     }
   ],
-  "culture": "The word bachata originally referred to a party or merrymaking in the Antilles, derived from the augmentative form of cumbancha. In the 20th century, the term was adopted to name a genre of music and dance that evolved in the Dominican Republic. This musical style blends European, mainly Spanish, indigenous Taino, and African elements, reflecting the cultural diversity of the region. Initially known as amargue, meaning 'bitterness' or 'bitter music', the genre later adopted the more neutral term bachata. The music and its associated dance have grown from traditional roots using nylon string guitars to modern styles incorporating electric guitars and urban influences, becoming one of the most popular Latin music styles internationally.",
+  "culture": "Bachata is the name of a genre of music that evolved in the Dominican Republic in the 20th century, and of the dance that grew with it. The word is a shortening of cumbanchata, the augmentative of cumbancha (\"fiesta, merrymaking\"), and in the Antilles bachata can also simply mean a party. The genre was first called amargue (\"bitterness\", \"bitter music\") until the mood-neutral term bachata became popular. It contains European (mainly Spanish), indigenous Taino and African musical elements. In the 1990s its instrumentation changed from the nylon string Spanish guitar and maracas to the electric steel string guitar and guira, and urban styles in the 21st century made it an international phenomenon; today it is one of the most popular styles of Latin music.",
   "facts": [
     {
-      "text": "Bachata is a genre of music that evolved in the Dominican Republic in the 20th century, containing elements of European, indigenous Taino, and African musical traditions.",
+      "text": "The first recognised bachata recording was \"Borracho de amor\", composed by José Manuel Calderón in 1962.",
       "source_url": "https://en.wikipedia.org/wiki/Bachata_(music)"
     },
     {
@@ -64,14 +64,16 @@
       "source_url": "https://en.wikipedia.org/wiki/Bachata_(music)"
     },
     {
-      "text": "The term bachata in Spanish originally meant 'party' or 'merrymaking' in the Antilles, derived as a shortening of cumbanchata.",
+      "text": "The word bachata is a shortening of cumbanchata, the augmentative of cumbancha (\"fiesta, merrymaking\"); in the Antilles it can also mean a party.",
       "source_url": "https://en.wiktionary.org/wiki/bachata#Spanish"
+    },
+    {
+      "text": "In the 1990s bachata's instrumentation changed from the nylon string Spanish guitar and maracas of traditional bachata to the electric steel string and guira of modern bachata.",
+      "source_url": "https://en.wikipedia.org/wiki/Bachata_(music)"
     }
   ],
   "related_english": [
-    "party",
-    "merrymaking",
-    "bitter music"
+    "bachata"
   ],
   "sources": [
     {
@@ -97,8 +99,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "bachata",

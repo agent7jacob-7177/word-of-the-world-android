@@ -22,8 +22,8 @@
     {
       "country_iso2": "AU",
       "name": "Australia",
-      "lat": -25.7,
-      "lon": 134.5
+      "lat": -30.0,
+      "lon": 149.5
     }
   ],
   "continent": "Oceania",
@@ -34,30 +34,37 @@
       "form": "bilbi",
       "language": "Gamilaraay",
       "era": "unknown",
-      "note": "The source word from which English borrowed the term."
+      "note": ""
     },
     {
+      "stage": 2,
       "form": "bilby",
-      "language": "Gamilaraay",
+      "language": "English",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": "Borrowed from Gamilaraay."
     }
   ],
-  "culture": "The word bilby originates from the Gamilaraay language, spoken by the Gamilaraay people in south-eastern Australia. While the English word refers to the greater bilby, a vulnerable marsupial, the term preserves the indigenous name for the animal. The Gamilaraay language is considered endangered but has seen a slight increase in speakers, growing from 87 to 105 between the 2011 and 2016 Australian Censuses. The language is taught in some schools, and thousands of Australians identify as Gamilaraay, helping to maintain the connection between the people, their language, and the native wildlife they have inhabited for generations.",
+  "culture": "Bilby is the English name, borrowed from Gamilaraay bilbi, for an Australian desert marsupial with distinctive large ears, about the size of a rabbit. Bilbies, also called rabbit-bandicoots, form the genus Macrotis. At the time of European colonisation of Australia there were two species: the lesser bilby became extinct in the 1950s, while the greater bilby survives but is listed as a vulnerable species. Gamilaraay, or Kamilaroi, is a Pama–Nyungan language of the Wiradhuric subgroup and the traditional language of the Gamilaraay people of south-eastern Australia. It has been noted as endangered, but thousands of Australians identify as Gamilaraay and the language is taught in some schools.",
   "facts": [
     {
       "text": "The English word bilby was borrowed from the Gamilaraay word bilbi.",
       "source_url": "https://en.wiktionary.org/wiki/bilby#English"
     },
     {
-      "text": "The greater bilby survives but remains endangered, currently listed as a vulnerable species.",
+      "text": "The greater bilby is on average 55 cm long, not counting a tail of about 29 cm; its long, pointy nose and very long ears explain its nickname, rabbit-bandicoot.",
       "source_url": "https://en.wikipedia.org/wiki/Macrotis"
+    },
+    {
+      "text": "The lesser bilby became extinct in the 1950s; the greater bilby survives and is listed as a vulnerable species.",
+      "source_url": "https://en.wikipedia.org/wiki/Macrotis"
+    },
+    {
+      "text": "The number of Gamilaraay speakers grew from 87 in the 2011 Australian Census to 105 in the 2016 Census.",
+      "source_url": "https://en.wikipedia.org/wiki/Gamilaraay language"
     }
   ],
   "related_english": [
-    "rabbit-bandicoot",
-    "desert marsupial"
+    "rabbit-bandicoot"
   ],
   "sources": [
     {
@@ -83,7 +90,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

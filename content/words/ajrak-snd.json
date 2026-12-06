@@ -4,7 +4,7 @@
   "transliteration": "ajrak",
   "ipa": "[əd͡ʒ(ɪ).ɾək]",
   "part_of_speech": "noun",
-  "meaning": "A unique form of textile block-printing found primarily among the Sindhi diaspora and in the Sindh region of Pakistan, and in the Gujarat and Rajasthan states of India.",
+  "meaning": "A form of textile block printing found mainly in Sindh, Pakistan, and in the Gujarat and Rajasthan states of India.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -12,10 +12,12 @@
     "native_name": "سِنڌِي",
     "iso639_3": "snd",
     "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
       "Indo-Aryan"
     ],
     "script": "Perso-Arabic, Devanagari",
-    "speakers_approx": "about 36.7 million"
+    "speakers_approx": "about 38 million"
   },
   "regions": [
     {
@@ -36,32 +38,32 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "Classical Persian",
-      "language": "Classical Persian",
+      "form": "اجرڪ",
+      "language": "Sindhi",
       "era": "unknown",
-      "note": "Borrowed from Classical Persian."
+      "note": "Borrowed from Classical Persian; Wiktionary does not give the Persian form."
     }
   ],
-  "culture": "Ajrak is a unique form of textile block-printing found primarily among the Sindhi diaspora and in the Sindh region of Pakistan, and in the Gujarat and Rajasthan states of India. In South Punjab, a Saraiki ajrak variation can be found. Ajrak textiles like shawls or dresses display special designs and patterns made using block printing with stamps. Ajrak is a symbol of Sindhi culture and traditions. Ajrak prints are famous in the neighboring area of Hyderabad, Sindh.",
+  "culture": "Ajrak (اجرڪ) is a form of textile block printing found primarily among the Sindhi diaspora and in the Sindh region of Pakistan, and in the Gujarat and Rajasthan states of India, where the Kutch district even has a village named Ajrakhpur. Ajrak textiles such as shawls or dresses display special designs and patterns printed with stamps. Ajrak is a symbol of Sindhi culture and traditions, and its prints are famous around Hyderabad, Sindh; in South Punjab a Saraiki variation is found. The Sindhi word was borrowed from Classical Persian. Sindhi is an Indo-Aryan language and the official language of the Pakistani province of Sindh.",
   "facts": [
     {
-      "text": "Ajrak is a unique form of textile block-printing found primarily among the Sindhi diaspora and in the Sindh region of Pakistan, and in the Gujarat and Rajasthan states of India.",
+      "text": "Ajrak is a symbol of Sindhi culture and traditions, and ajrak prints are famous in the area of Hyderabad, Sindh.",
       "source_url": "https://en.wikipedia.org/wiki/Ajrak"
     },
     {
-      "text": "Ajrak is a symbol of Sindhi culture and traditions. Ajrak prints are famous in the neighboring area of Hyderabad, Sindh.",
+      "text": "Ajrak textiles like shawls or dresses display special designs and patterns made using block printing with stamps.",
       "source_url": "https://en.wikipedia.org/wiki/Ajrak"
     },
     {
-      "text": "In South Punjab the Saraiki ajrak variation can be found.",
+      "text": "There is a village called Ajrakhpur in the Kutch district of Gujarat, India.",
       "source_url": "https://en.wikipedia.org/wiki/Ajrak"
+    },
+    {
+      "text": "Sindhi is written in the Perso-Arabic script in Pakistan, and in both the Perso-Arabic and Devanagari scripts in India.",
+      "source_url": "https://en.wikipedia.org/wiki/Sindhi language"
     }
   ],
-  "related_english": [
-    "block-printed cloth",
-    "indigo dye",
-    "madder dye"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — اجرڪ",
@@ -86,7 +88,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

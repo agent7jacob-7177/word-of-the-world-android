@@ -4,7 +4,7 @@
   "transliteration": "bihu",
   "ipa": "/bi.ɦu/",
   "part_of_speech": "noun",
-  "meaning": "A cultural festival unique to the Indian state of Assam, or the associated dance and folk songs",
+  "meaning": "Bihu, a cultural festival of the Indian state of Assam, held in three forms during the year.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -34,17 +34,28 @@
       "form": "ৱিষু (viṣu)",
       "language": "Sanskrit",
       "era": "unknown",
-      "note": "Inherited from Sanskrit ৱিষু (viṣu) or ৱিষুৱ (viṣuva)."
+      "note": "Or from Sanskrit ৱিষুৱ (viṣuva); the source gives both."
+    },
+    {
+      "stage": 2,
+      "form": "বিহু",
+      "language": "Assamese",
+      "era": "unknown",
+      "note": "Inherited from Sanskrit."
     }
   ],
-  "culture": "The term বিহু (bihu) refers to a cultural festival unique to the Indian state of Assam, comprising three distinct celebrations: Rongali Bihu in April, Kongali Bihu in October or November, and Bhogali Bihu in January. These festivals represent an intricate admixture of Tibeto-Birman, Austroasiatic, and Indo-Aryan traditions, reflecting contributions from all communities in Assam. Rongali Bihu marks the Assamese New Year and spring sowing, Kongali Bihu focuses on crop protection and is more sombre, and Bhogali Bihu is a harvest festival featuring community feasts. Celebrated by all Assamese people regardless of religion or caste, the festivals involve music, dancing, and specific rituals like hanging pots or wearing flower garlands. The term also extends to the associated Bihu dance and folk songs.",
+  "culture": "বিহু (bihu) is the Assamese name of Bihu, an important cultural festival unique to the Indian state of Assam, inherited from Sanskrit viṣu or viṣuva. There are three Bihus: Rongali or Bohag Bihu in April, Kongali or Kati Bihu in October or November, and Bhogali or Magh Bihu in January. Rongali Bihu, the most important, coincides with the Assamese New Year and is a sowing festival celebrated with feasts, music and dancing; Kati Bihu is the sombre, thrifty one, associated with crop protection; Bhogali Bihu is a harvest festival with community feasts. The festivals mix Tibeto-Burman, Austroasiatic and Indo-Aryan traditions, and today they are celebrated by all Assamese people irrespective of religion, caste or creed. The term Bihu is also used for the Bihu dance and Bihu folk songs.",
   "facts": [
     {
-      "text": "Bihu is an important cultural festival unique to the Indian state of Assam, consisting of three types: Rongali, Kongali, and Bhogali Bihu.",
+      "text": "Bihu is of three types: Rongali or Bohag Bihu in April, Kongali or Kati Bihu in October or November, and Bhogali or Magh Bihu in January.",
       "source_url": "https://en.wikipedia.org/wiki/Bihu"
     },
     {
       "text": "The festivals present an admixture of Tibeto-Birman, Austroasiatic and Indo-Aryan traditions entwined so intricately that it is impossible to separate them.",
+      "source_url": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "text": "At Rongali Bihu some people hang brass, copper or silver pots on poles in front of their house, while children wear flower garlands and greet the new year.",
       "source_url": "https://en.wikipedia.org/wiki/Bihu"
     },
     {
@@ -53,8 +64,7 @@
     }
   ],
   "related_english": [
-    "Bihu",
-    "equinox"
+    "Bihu"
   ],
   "sources": [
     {
@@ -80,7 +90,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

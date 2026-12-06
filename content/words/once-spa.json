@@ -2,9 +2,9 @@
   "id": "once-spa",
   "word": "once",
   "transliteration": "once",
-  "ipa": "/ˈonθe/",
-  "part_of_speech": "adjective",
-  "meaning": "eleven; (Latin America) elevenses, snack (bread with tea or coffee)",
+  "ipa": "/ˈonse/",
+  "part_of_speech": "noun",
+  "meaning": "(Latin America) A snack of bread with tea or coffee; elevenses.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -18,15 +18,9 @@
       "Ibero-Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 640 million"
+    "speakers_approx": "over 520 million"
   },
   "regions": [
-    {
-      "country_iso2": "ES",
-      "name": "Spain",
-      "lat": 40.3,
-      "lon": -3.6
-    },
     {
       "country_iso2": "CL",
       "name": "Chile",
@@ -42,43 +36,39 @@
       "form": "ūndecim",
       "language": "Latin",
       "era": "unknown",
-      "note": "Inherited from Old Spanish onze, ondze, from Latin ūndecim."
+      "note": "The Latin number eleven."
     },
     {
       "stage": 2,
-      "form": "onze",
+      "form": "onze, ondze",
       "language": "Old Spanish",
       "era": "unknown",
-      "note": ""
+      "note": "Inherited from Latin ūndecim."
     },
     {
       "stage": 3,
-      "form": "ondze",
-      "language": "Old Spanish",
-      "era": "unknown",
-      "note": ""
-    },
-    {
-      "stage": 4,
       "form": "once",
       "language": "Spanish",
       "era": "unknown",
-      "note": ""
+      "note": "The snack sense comes from snacks typically being taken at 11 am."
     }
   ],
-  "culture": "In Latin America, the word once carries a secondary meaning beyond the number eleven, referring to elevenses, which is a snack typically consisting of bread served with tea or coffee. This culinary usage is directly linked to the traditional daily schedule where snacks were commonly taken at 11 am. The term thus bridges the numerical concept of time with a specific social and dietary habit prevalent in the region.",
+  "culture": "Once is the Spanish word for the number eleven, and in Latin America it also names a snack of bread with tea or coffee, a kind of elevenses. Wiktionary explains the snack sense by the hour: snacks were typically taken at 11 am. The number itself is inherited from Old Spanish onze or ondze, from Latin ūndecim. In Latin America the word is pronounced /ˈonse/, while in Spain it is /ˈonθe/. Spanish is a Romance language with more than 520 million native speakers, mainly in the Americas and Spain, and it is the official language of 21 countries.",
   "facts": [
     {
-      "text": "The word once is inherited from Old Spanish onze or ondze, which comes from the Latin word ūndecim.",
+      "text": "The snack called once in Latin America takes its name from the number eleven, because snacks were typically taken at 11 am.",
       "source_url": "https://en.wiktionary.org/wiki/once#Spanish"
     },
     {
-      "text": "In Latin America, once can refer to elevenses, a snack typically taken at 11 am.",
+      "text": "The Spanish number once is inherited from Old Spanish onze or ondze, which comes from Latin ūndecim.",
       "source_url": "https://en.wiktionary.org/wiki/once#Spanish"
+    },
+    {
+      "text": "Spanish is the world's second-most spoken native language after Mandarin Chinese.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
     }
   ],
   "related_english": [
-    "eleven",
     "elevenses",
     "snack"
   ],
@@ -100,7 +90,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

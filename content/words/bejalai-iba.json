@@ -17,14 +17,14 @@
       "Malayic"
     ],
     "script": "Latin",
-    "speakers_approx": "unknown"
+    "speakers_approx": "about 2.45 million"
   },
   "regions": [
     {
       "country_iso2": "MY",
       "name": "Malaysia",
-      "lat": 3.7,
-      "lon": 109.7
+      "lat": 2.5,
+      "lon": 113.0
     },
     {
       "country_iso2": "BN",

@@ -4,7 +4,7 @@
   "transliteration": "druk",
   "ipa": "/ʈuk̚˩/",
   "part_of_speech": "noun",
-  "meaning": "dragon; Bhutan",
+  "meaning": "Dragon, as in the druk, the thunder dragon.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -16,7 +16,7 @@
       "Tibetic"
     ],
     "script": "Tibetan",
-    "speakers_approx": "about 640,000"
+    "speakers_approx": "about 171,000"
   },
   "regions": [
     {
@@ -44,29 +44,27 @@
       "stage": 2
     }
   ],
-  "culture": "The word druk refers to the thunder dragon, a central figure in Bhutanese mythology and a national symbol. The druk appears on the flag of Bhutan, holding jewels that represent wealth. In Dzongkha, the country itself is called Druk Yul, meaning \"Land of Druk,\" and the monarch is titled Druk Gyalpo, or \"Thunder Dragon King.\" The term is also used in the national anthem, Druk tsendhen, which translates to \"Kingdom of Druk.\" The thunder dragon was adopted as an emblem by the Drukpa Lineage, a Buddhist sect that spread from Tibet to Bhutan. According to tradition, the sect's founder named a monastery Drug-Ralung after hearing thunder, which was seen as the roar of the dragon, leading to the region being known as the Land of Thunder.",
+  "culture": "Druk (འབྲུག) is the Dzongkha word for dragon. The Druk is the \"thunder dragon\" of Tibetan and Bhutanese mythology and a Bhutanese national symbol: a druk appears on the flag of Bhutan, holding jewels to represent wealth. In Dzongkha, Bhutan is called Druk Yul, \"Land of Druk\", and in slang the word alone can mean Bhutan, a clipping of the country's name. Bhutanese leaders are called Druk Gyalpo, \"Thunder Dragon Kings\", and the national anthem, Druk tsendhen, translates as \"Kingdom of Druk\". The druk was adopted as an emblem by the Drukpa Lineage, which spread from Tibet to Bhutan. Tradition says a violent storm broke when its founder began building Ralung Monastery; thunder is seen as the dragon's roar, so he named it Drug-Ralung. Dzongkha is the official and national language of Bhutan.",
   "facts": [
     {
-      "text": "The druk is the thunder dragon of Tibetan and Bhutanese mythology and serves as a Bhutanese national symbol.",
+      "text": "The Druk is the \"thunder dragon\" of Tibetan and Bhutanese mythology and a Bhutanese national symbol; a druk appears on the flag of Bhutan, holding jewels to represent wealth.",
       "source_url": "https://en.wikipedia.org/wiki/Druk"
     },
     {
-      "text": "Dzongkha is the official and national language of Bhutan, spoken primarily by the Bhutanese people.",
-      "source_url": "https://en.wikipedia.org/wiki/Dzongkha"
-    },
-    {
-      "text": "In Dzongkha, Bhutan is called Druk Yul, meaning \"Land of Druk,\" and Bhutanese leaders are called Druk Gyalpo, meaning \"Thunder Dragon Kings.\"",
+      "text": "In Dzongkha, Bhutan is called Druk Yul, \"Land of Druk\", and Bhutanese leaders are called Druk Gyalpo, \"Thunder Dragon Kings\".",
       "source_url": "https://en.wikipedia.org/wiki/Druk"
     },
     {
-      "text": "The word dzongkha means \"the language of the fortress,\" derived from dzong meaning \"fortress\" and kha meaning \"language.\"",
+      "text": "During the Bhutanese mock election in 2007, all four mock parties were called the Druk [colour] Party.",
+      "source_url": "https://en.wikipedia.org/wiki/Druk"
+    },
+    {
+      "text": "As of 2013, Dzongkha had 171,080 native speakers and about 640,000 total speakers.",
       "source_url": "https://en.wikipedia.org/wiki/Dzongkha"
     }
   ],
   "related_english": [
-    "thunder",
-    "dragon",
-    "Bhutan"
+    "dragon"
   ],
   "sources": [
     {
@@ -92,7 +90,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

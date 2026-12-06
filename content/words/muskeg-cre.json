@@ -12,7 +12,9 @@
     "native_name": "Cree",
     "iso639_3": "cre",
     "family_path": [
-      "Algonquian"
+      "Algic",
+      "Algonquian",
+      "Cree-Montagnais-Naskapi"
     ],
     "script": "Latin",
     "speakers_approx": "about 86,475"
@@ -33,17 +35,24 @@
       "form": "maskēk",
       "language": "Cree",
       "era": "unknown",
-      "note": "Meaning \"low-lying marsh\"."
+      "note": "Meaning 'low-lying marsh'; Wiktionary spells it maskek."
+    },
+    {
+      "stage": 2,
+      "form": "muskeg",
+      "language": "English",
+      "era": "unknown",
+      "note": "Used especially in Canada."
     }
   ],
-  "culture": "The term muskeg is a standard term in Canada and Alaska for a peat-forming ecosystem found in northern climates, particularly in Arctic and boreal areas. It is approximately synonymous with bog or peatland. The word entered common usage in these regions because of its Cree origin, maskēk (ᒪᐢᑫᐠ), which translates to \"low-lying marsh\". Muskeg consists of organic material in various states of decomposition, ranging from intact sphagnum moss to highly decomposed humus, with water tables near the surface. This spongy wet terrain can form on sloping ground because the sphagnum moss can hold fifteen to thirty times its own weight in water. These patches serve as ideal habitats for beavers, pitcher plants, and agaric mushrooms.",
+  "culture": "Muskeg is a standard term in Canada and Alaska for a peat-forming ecosystem found in several northern climates, most commonly in Arctic and boreal areas. It is approximately synonymous with bog or peatland. The term became common in these areas because it is of Cree origin, from maskēk, meaning 'low-lying marsh'; the Ojibwe word is mashkiig. Muskeg consists of organic material in various states of decomposition, ranging from fairly intact sphagnum moss to highly decomposed humus, and the water table tends to be near the surface. Because the sphagnum moss can hold fifteen to thirty times its own weight in water, spongy wet muskeg can also form on sloping ground. Muskeg patches are ideal habitats for beavers, pitcher plants and agaric mushrooms.",
   "facts": [
     {
-      "text": "Muskeg is a peat-forming ecosystem found in several northern climates, most commonly in Arctic and boreal areas.",
+      "text": "Muskeg is called mashkiig in Ojibwe, and in French fondrière de mousse, literally 'moss bog'.",
       "source_url": "https://en.wikipedia.org/wiki/Muskeg"
     },
     {
-      "text": "The term became common in Canada and Alaska because it is of Cree origin, maskēk (ᒪᐢᑫᐠ) meaning \"low-lying marsh\".",
+      "text": "The term became common in Canada and Alaska because it is of Cree origin, maskēk, meaning 'low-lying marsh'.",
       "source_url": "https://en.wikipedia.org/wiki/Muskeg"
     },
     {
@@ -53,8 +62,7 @@
   ],
   "related_english": [
     "bog",
-    "peatland",
-    "moss bog"
+    "peatland"
   ],
   "sources": [
     {
@@ -80,8 +88,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "muskeg",

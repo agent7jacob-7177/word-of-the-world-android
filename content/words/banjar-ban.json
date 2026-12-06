@@ -4,7 +4,7 @@
   "transliteration": "banjar",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "A Balinese village council made up of married men",
+  "meaning": "A Balinese village council made up of married men.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -13,7 +13,8 @@
     "iso639_3": "ban",
     "family_path": [
       "Austronesian",
-      "Bali-Sasak-Sumbawa"
+      "Malayo-Polynesian",
+      "Bali–Sasak–Sumbawa"
     ],
     "script": "Balinese script, Latin",
     "speakers_approx": "about 3.3 million"
@@ -22,8 +23,8 @@
     {
       "country_iso2": "ID",
       "name": "Indonesia",
-      "lat": -2.2,
-      "lon": 117.4
+      "lat": -8.4,
+      "lon": 115.2
     }
   ],
   "continent": "Asia",
@@ -31,51 +32,29 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "bañjar",
-      "language": "Old Javanese",
-      "era": "unknown",
-      "note": "Cognate of Javanese banjar (“row; house”), Old Javanese bañjar (“row”), Malay banjar (“row”)."
-    },
-    {
-      "stage": 2,
-      "form": "banjar",
-      "language": "Javanese",
-      "era": "unknown",
-      "note": "Meaning 'row; house'."
-    },
-    {
-      "stage": 3,
-      "form": "banjar",
-      "language": "Malay",
-      "era": "unknown",
-      "note": ""
-    },
-    {
-      "stage": 4,
       "form": "banjar",
       "language": "Balinese",
       "era": "unknown",
-      "note": "Meaning 'row' or 'village council'."
+      "note": "Cognate of Javanese banjar ('row; house'), Old Javanese bañjar ('row') and Malay banjar ('row')."
     }
   ],
-  "culture": "The term banjar refers to a Balinese village council composed of married men. This cultural context is tied to the Balinese language, an Austronesian tongue spoken primarily by the Balinese people on the Indonesian island of Bali, as well as in Nusa Penida, western Lombok, and eastern Java. While the 2000 census recorded 3.3 million speakers, daily usage is lower. Most Balinese speakers also use Indonesian for official and commercial purposes.",
+  "culture": "Banjar is the Balinese word for a village council made up of married men. The word is related to Javanese banjar, meaning 'row' or 'house', and to Old Javanese bañjar and Malay banjar, both meaning 'row'. Balinese is an Austronesian language spoken primarily by the Balinese people on the Indonesian island of Bali, as well as Nusa Penida, western Lombok and eastern Java. The 2000 national census recorded 3.3 million speakers, though the Bali Cultural Agency estimated in 2011 that under 1 million people still use the language in daily life. Most speakers also use Indonesian for official and commercial purposes.",
   "facts": [
     {
-      "text": "The banjar is a Balinese village council made up of married men.",
+      "text": "Balinese banjar is a cognate of Javanese banjar ('row; house') and of Old Javanese and Malay words meaning 'row'.",
       "source_url": "https://en.wiktionary.org/wiki/banjar#Balinese"
     },
     {
-      "text": "Balinese is an Austronesian language spoken primarily by the Balinese people on the Indonesian island of Bali, as well as Nusa Penida, western Lombok, and eastern Java.",
+      "text": "The higher registers of Balinese borrow extensively from Javanese, and Kawi, an old form of classical Javanese, is used in Bali as a religious and ceremonial language.",
       "source_url": "https://en.wikipedia.org/wiki/Balinese language"
     },
     {
-      "text": "The 2000 national census recorded 3.3 million people speakers of Balinese.",
+      "text": "The 2000 national census recorded 3.3 million speakers of Balinese, but in 2011 the Bali Cultural Agency estimated that under 1 million people still use it in daily life.",
       "source_url": "https://en.wikipedia.org/wiki/Balinese language"
     }
   ],
   "related_english": [
-    "village council",
-    "neighbourhood council"
+    "village council"
   ],
   "sources": [
     {
@@ -95,7 +74,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

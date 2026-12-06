@@ -4,7 +4,7 @@
   "transliteration": "xodó",
   "ipa": "/ʃoˈdɔ/",
   "part_of_speech": "noun",
-  "meaning": "affection; an object or person of affection; gossip",
+  "meaning": "An object or person of affection (Brazil, informal).",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -35,25 +35,25 @@
       "form": "xodó",
       "language": "Portuguese",
       "era": "unknown",
-      "note": "Sound-symbolic."
+      "note": "Sound-symbolic, according to Wiktionary."
     }
   ],
-  "culture": "The word xodó is used in Brazilian Portuguese to refer to a person or thing that is the object of great affection, often implying a sweet or cherished favorite. It is categorized under emotion and is noted for capturing the concept of the person or thing you are sweetest on. The term is informal and reflects the expressive nature of Brazilian Portuguese, where sound-symbolic words can convey intimate feelings of fondness or attachment without needing complex phrasing.",
+  "culture": "Xodó is an informal Brazilian Portuguese word for an object or person of affection; it can also mean affection itself, and, uncommonly, gossip. Wiktionary describes its origin as sound-symbolic. In the Northeast of Brazil it is pronounced with an open first vowel. Portuguese, português in the language itself, is a Western Romance language with approximately 267 million native speakers, the fifth-most spoken native language in the world and the most widely spoken language in the Southern Hemisphere. It has two main standardized varieties, European and Brazilian Portuguese, each with numerous regional accents and subdialects.",
   "facts": [
     {
-      "text": "Portuguese is a Western Romance language from the Indo-European language family with approximately 267 million native speakers.",
+      "text": "Xodó is an informal Brazilian word whose origin Wiktionary describes as sound-symbolic.",
+      "source_url": "https://en.wiktionary.org/wiki/xodó#Portuguese"
+    },
+    {
+      "text": "Portuguese is the fifth-most spoken native language in the world and the most widely spoken language in the Southern Hemisphere.",
       "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
     },
     {
-      "text": "Xodó is an informal term in Brazilian Portuguese meaning affection, an object or person of affection, or sometimes gossip.",
-      "source_url": "https://en.wiktionary.org/wiki/xodó#Portuguese"
+      "text": "Portuguese grammar has several unique features, such as the future subjunctive and the personal infinitive.",
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
     }
   ],
-  "related_english": [
-    "affection",
-    "darling",
-    "sweetheart"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — xodó",
@@ -72,7 +72,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

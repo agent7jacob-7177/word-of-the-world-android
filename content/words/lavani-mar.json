@@ -4,7 +4,7 @@
   "transliteration": "lāvaṇī",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "A form of music and dance.",
+  "meaning": "A genre of song and dance from Maharashtra, performed to the beat of the dholki drum.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -38,11 +38,11 @@
       "note": "Verbal noun of लावणे (lāvṇe)."
     }
   ],
-  "culture": "लावणी (lāvaṇī) is the Marathi name for a form of music and dance, known in English as lavani. The word is a verbal noun of the verb लावणे (lāvṇe). Marathi is an Indo-Aryan language spoken mainly by the Marathi people in the Indian state of Maharashtra, where it is the official language, and it is also widely spoken in Goa. It is one of the 22 scheduled languages of India, has some of the oldest literature of all modern Indian languages, and was designated a classical language by the Government of India in October 2024.",
+  "culture": "लावणी (lāvaṇī), lavani in English, is a genre of music popular in Maharashtra that combines traditional song and dance, performed to the beats of the dholki, a percussion instrument. It is known for its powerful rhythm, and its songs are sung at a quick tempo. In Maharashtra and southern Madhya Pradesh it is performed by women wearing nine-yard sarees, called lugade. The word is a verbal noun of the Marathi verb लावणे (lāvṇe). Marathi is the official language of Maharashtra and one of the 22 scheduled languages of India.",
   "facts": [
     {
-      "text": "In Marathi, लावणी names a form of music and dance.",
-      "source_url": "https://en.wiktionary.org/wiki/लावणी#Marathi"
+      "text": "Lavani has contributed substantially to the development of Marathi folk theatre.",
+      "source_url": "https://en.wikipedia.org/wiki/Lavani"
     },
     {
       "text": "Lavani is a verbal noun derived from the verb लावणे (lāvṇe).",
@@ -50,9 +50,7 @@
     }
   ],
   "related_english": [
-    "lavani",
-    "dance",
-    "music"
+    "lavani"
   ],
   "sources": [
     {
@@ -66,6 +64,12 @@
       "url": "https://en.wikipedia.org/wiki/Marathi language",
       "license": "CC BY-SA 4.0",
       "revid": 1388812200
+    },
+    {
+      "title": "Wikipedia — Lavani",
+      "url": "https://en.wikipedia.org/wiki/Lavani",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383170725
     }
   ],
   "review": {

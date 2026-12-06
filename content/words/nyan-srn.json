@@ -4,7 +4,7 @@
   "transliteration": "nyan",
   "ipa": null,
   "part_of_speech": "verb",
-  "meaning": "to eat; to celebrate; food",
+  "meaning": "To eat (with or without an object).",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -12,8 +12,9 @@
     "native_name": "Sranantongo",
     "iso639_3": "srn",
     "family_path": [
-      "Creole",
-      "English-based"
+      "English Creole",
+      "Atlantic",
+      "Suriname"
     ],
     "script": "Latin",
     "speakers_approx": "about 519,600"
@@ -41,28 +42,26 @@
       "form": "nyan",
       "language": "Sranan Tongo",
       "era": "unknown",
-      "note": "Derived from one or several West-African languages, which trace back to the Proto-Bantu root."
+      "note": "From one or several West African languages, ultimately from Proto-Bantu *nɲàmà. Compare Jamaican Creole nyam."
     }
   ],
-  "culture": "Sranan Tongo, also known as Taki-Taki, is an English-based creole language spoken in Suriname, South America. It serves as an unofficial national language and a lingua franca for the country's diverse population. The language developed among Afro-Surinamese people, including enslaved Africans from Central and West Africa, after contact with English planters in the mid-17th century. Although the Dutch took over the territory in 1667, they maintained the local language as a means of communication. Consequently, Sranan Tongo incorporates influences from Dutch, Portuguese, and various African languages, distinguishing it from other English-based Afro-Caribbean creoles. The word 'nyan' reflects these West African roots, linking the concept of eating to the linguistic heritage of the region.",
+  "culture": "Nyan is the Sranan Tongo verb “to eat”; it can also mean “food”, and idiomatically “to celebrate”. Wiktionary traces it to one or several West African languages, ultimately from Proto-Bantu *nɲàmà, and compares Jamaican Creole nyam. Sranan Tongo (“Surinamese tongue”), also called Taki-Taki or Surinamese Creole, is an English-based creole of Suriname and the first or second language for 519,600 Surinamese. It developed among enslaved Africans from Central and West Africa after contact with English planters from 1651 to 1667, and the Dutch, who took over in 1667, kept it as a lingua franca.",
   "facts": [
     {
-      "text": "Sranan Tongo is an English-based creole language from Suriname, where it is the first or second language for 519,600 Surinamese people.",
-      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
-    },
-    {
-      "text": "Sranan Tongo developed among Afro-Surinamese, enslaved Africans from Central and West Africa, after contact with English planters and indentured workers from 1651 to 1667.",
-      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
-    },
-    {
-      "text": "The etymology of nyan traces back to one or several West-African languages, ultimately from Proto-Bantu *nɲàmà.",
+      "text": "Sranan Tongo nyan comes from one or several West African languages, ultimately from Proto-Bantu *nɲàmà; compare Jamaican Creole nyam.",
       "source_url": "https://en.wiktionary.org/wiki/nyan#Sranan Tongo"
+    },
+    {
+      "text": "Besides “to eat”, nyan can mean “food”, and idiomatically “to celebrate”.",
+      "source_url": "https://en.wiktionary.org/wiki/nyan#Sranan Tongo"
+    },
+    {
+      "text": "Sranan Tongo is considered both an unofficial national language and a lingua franca of Suriname, and it is also spoken in the Netherlands.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
     }
   ],
   "related_english": [
-    "eat",
-    "celebrate",
-    "food"
+    "eat"
   ],
   "sources": [
     {
@@ -82,7 +81,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

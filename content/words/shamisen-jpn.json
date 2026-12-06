@@ -30,34 +30,27 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "三線 (sanshin)",
-      "language": "Okinawan",
+      "form": "蛇皮線 (jabisen)",
+      "language": "Japanese",
       "era": "unknown",
-      "note": "The instrument derives from the Okinawan sanshin."
+      "note": "Literally 'snakeskin strings', after the snakeskin-covered soundbox of the Okinawan sanshin, from which the instrument derives."
     },
     {
       "stage": 2,
-      "form": "蛇皮線 (jabisen)",
-      "language": "Japanese",
-      "era": "Eiroku era (1558–1570)",
-      "note": "Originally called jabisen, literally 'snakeskin strings', for the snakeskin covering the soundbox."
-    },
-    {
-      "stage": 3,
       "form": "蛇味線 (jamisen)",
       "language": "Japanese",
       "era": "unknown",
       "note": "The reading shifted to jamisen, replacing the character for skin (皮) with taste (味) for phonetic reasons."
     },
     {
-      "stage": 4,
+      "stage": 3,
       "form": "三味線 (shamisen)",
       "language": "Japanese",
       "era": "1580",
-      "note": "Changed to shamisen, replacing the snake character (蛇) with three (三) for semantic reasons. First cited in a text from 1580."
+      "note": "蛇 (snake) replaced by 三 (three) for semantic reasons. First cited in a text from 1580."
     }
   ],
-  "culture": "The shamisen is a three-stringed traditional Japanese musical instrument derived from the Chinese sanxian. It is played with a plectrum called a bachi. The construction varies depending on the genre: instruments for kabuki have thin necks for agile playing, while those for puppet plays and folk songs have longer, thicker necks for robust music. The name means 'three strings'. In Western Japanese dialects and Edo period sources, it is written and pronounced as samisen. The reading jamisen is used as a suffix in compounds like tsugaru-jamisen.",
+  "culture": "Shamisen (三味線), also called samisen or sangen, all meaning 'three strings', is a three-stringed traditional Japanese musical instrument, played by plucking with a plectrum called a bachi. The instrument derives from the Okinawan sanshin, whose soundbox is covered in snakeskin, so in Japanese it was first called jabisen, 'snakeskin strings'. It was imported into the Sakai area of Osaka during the Eiroku era (1558–1570) and later given its square soundbox by biwa luthiers. The name shifted to jamisen and then shamisen, first cited in 1580. Kabuki shamisen have a thin neck for agile playing; those for puppet plays and folk songs have a longer, thicker neck.",
   "facts": [
     {
       "text": "The shamisen is a three-stringed traditional Japanese musical instrument derived from the Chinese instrument sanxian.",
@@ -73,9 +66,7 @@
     }
   ],
   "related_english": [
-    "sangen",
-    "sanshin",
-    "sanxian"
+    "shamisen"
   ],
   "sources": [
     {
@@ -101,8 +92,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "shamisen",

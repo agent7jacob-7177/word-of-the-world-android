@@ -4,12 +4,12 @@
   "transliteration": "bayanihan",
   "ipa": "/bajaˈnihan/",
   "part_of_speech": "noun",
-  "meaning": "communal altruistic cooperation; mutual aid; cooperative endeavor (especially in a community project)",
+  "meaning": "Communal altruistic cooperation; mutual aid; cooperative endeavor (especially in a community project).",
   "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Tagalog",
-    "native_name": "Tagalog",
+    "native_name": "Wikang Tagalog",
     "iso639_3": "tgl",
     "family_path": [
       "Austronesian"
@@ -30,41 +30,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "bayani",
+      "form": "bayani + -han",
       "language": "Tagalog",
       "era": "unknown",
-      "note": "Derived from the root 'bayani' combined with the suffix '-han'."
+      "note": "From bayani + -han."
     },
     {
       "stage": 2,
-      "form": "-han",
-      "language": "Tagalog",
-      "era": "unknown",
-      "note": ""
-    },
-    {
-      "stage": 3,
       "form": "bayanihan",
       "language": "Tagalog",
       "era": "unknown",
-      "note": "The modern compound formed by adding the suffix to the root."
+      "note": ""
     }
   ],
-  "culture": "Bayanihan is a Tagalog term. Tagalog is an Austronesian language spoken as a first language by the ethnic Tagalog people, who constitute a quarter of the Philippines' population. The language is closely related to other Philippine languages like Bikol, Bisayan, Ilocano, Kapampangan, and Pangasinan. Its standardized form, Filipino, serves as the national language of the Philippines alongside English. Tagalog is an agglutinative, pitch-accent, syllable-timed language with nine basic parts of speech.",
+  "culture": "Bayanihan is a Tagalog noun for communal altruistic cooperation, mutual aid, or a cooperative endeavor, especially in a community project. It is formed from bayani with the suffix -han. English has also taken the word over from Tagalog. Tagalog is an Austronesian language spoken as a first language by the ethnic Tagalog people, who make up a quarter of the population of the Philippines, and as a second language by the majority. Its standardized form, Filipino, is the national language of the Philippines and one of its two official languages, alongside English.",
   "facts": [
     {
-      "text": "Bayanihan is defined as communal altruistic cooperation, mutual aid, or a cooperative endeavor, especially in a community project.",
+      "text": "Bayanihan is formed from bayani + the suffix -han.",
       "source_url": "https://en.wiktionary.org/wiki/bayanihan#Tagalog"
     },
     {
-      "text": "The word is derived from the root 'bayani' combined with the suffix '-han'.",
-      "source_url": "https://en.wiktionary.org/wiki/bayanihan#Tagalog"
+      "text": "Tagalog is spoken as a first language by the ethnic Tagalog people, who make up a quarter of the population of the Philippines, and as a second language by the majority.",
+      "source_url": "https://en.wikipedia.org/wiki/Tagalog language"
+    },
+    {
+      "text": "Filipino, the standardized and codified form of Tagalog, is the national language of the Philippines and one of its two official languages, alongside English.",
+      "source_url": "https://en.wikipedia.org/wiki/Tagalog language"
     }
   ],
   "related_english": [
-    "communal cooperation",
-    "mutual aid",
-    "community spirit"
+    "mutual aid"
   ],
   "sources": [
     {
@@ -84,7 +79,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

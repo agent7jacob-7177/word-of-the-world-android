@@ -9,7 +9,7 @@
   "example": null,
   "language": {
     "name": "Kazakh",
-    "native_name": "Қазақша",
+    "native_name": "қазақша",
     "iso639_3": "kaz",
     "family_path": [
       "Turkic",
@@ -34,31 +34,34 @@
       "form": "*bagïrsuk",
       "language": "Proto-Turkic",
       "era": "unknown",
-      "note": "Meaning 'entrails', this is the reconstructed ancestor form."
+      "note": "Meaning \"entrails\"."
     },
     {
       "stage": 2,
       "form": "бауырсақ",
       "language": "Kazakh",
       "era": "unknown",
-      "note": "The modern Kazakh word for a traditional fried dough food, derived from the Proto-Turkic root."
+      "note": ""
     }
   ],
-  "culture": "Bauryaq (bauyrsaq) refers to boortsog, a traditional fried dough food found across the cuisines of Central Asia, Mongolia, and the Middle East. In Kazakh culture, these puffs of fried dough are significant culinary items prepared for guests and feasts. The word is part of a broader Turkic lexical family, with cognates appearing in languages such as Kyrgyz, Uzbek, and Turkish, reflecting shared culinary and linguistic heritage across the region. The food item itself is a staple of hospitality in these cultures.",
+  "culture": "Бауырсақ (bauyrsaq) is the Kazakh word for boortsog, or baursak, a fried dough food found in the cuisines of Central Asia, Idel-Ural, Mongolia and the Middle East. The word comes from Proto-Turkic *bagïrsuk, \"entrails\", and is related to Kazakh бауыр (bawır), cognate with Old Turkic baɣïr, \"liver\". Its cognates include Kyrgyz боорсок (boorsok), Uzbek boʻgʻirsoq, Tatar бавырсак and Mongolian боорцог (boorcog), and the Russian baursak comes from an inter-Turkic form bavursak. Kazakh is a Turkic language of the Kipchak branch, the official language of Kazakhstan.",
   "facts": [
     {
-      "text": "Bauryaq is a traditional fried dough food found in the cuisines of Central Asia, Idel-Ural, Mongolia, and the Middle East.",
+      "text": "Boortsog, also spelled baursak or bauyrsaq, is a fried dough food found in the cuisines of Central Asia, Idel-Ural, Mongolia and the Middle East.",
       "source_url": "https://en.wikipedia.org/wiki/Boortsog"
     },
     {
-      "text": "The Kazakh word is derived from Proto-Turkic *bagïrsuk, meaning 'entrails', and is cognate with Old Turkic baɣïrsuq.",
+      "text": "The Kazakh word comes from Proto-Turkic *bagïrsuk, \"entrails\", and is cognate with Old Turkic baɣïrsuq, \"intestines, entrails\".",
+      "source_url": "https://en.wiktionary.org/wiki/бауырсақ#Kazakh"
+    },
+    {
+      "text": "The Russian baursak, a type of fried dough, is derived from the inter-Turkic form bavursak.",
       "source_url": "https://en.wiktionary.org/wiki/бауырсақ#Kazakh"
     }
   ],
   "related_english": [
     "boortsog",
-    "baursak",
-    "fried dough"
+    "baursak"
   ],
   "sources": [
     {
@@ -84,7 +87,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

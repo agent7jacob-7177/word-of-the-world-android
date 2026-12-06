@@ -166,6 +166,15 @@ class TestFetchWikipedia(unittest.TestCase):
         result = fetch.fetch_wikipedia_word("NonExistentWord12345", "test")
         self.assertIsNone(result)
 
+    @patch("fetch.time.sleep", lambda s: None)
+    def test_wikipedia_word_null_when_api_marks_page_missing(self) -> None:
+        # The real API answers a missing title with a "-1" page whose "missing" value is an empty string.
+        def missing_urlopen(req: object, timeout: int = 20) -> _FakeResponse:
+            return _FakeResponse({"query": {"pages": {"-1": {"ns": 0, "title": "Hlonipha (philosophy)", "missing": ""}}}})
+
+        with patch("fetch.urllib.request.urlopen", missing_urlopen):
+            self.assertIsNone(fetch.fetch_wikipedia_word("hlonipha", "hlonipha"))
+
 
 class TestTruncate(unittest.TestCase):
     """Test text truncation."""

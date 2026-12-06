@@ -36,40 +36,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "판",
+      "form": "판 (pan) + 소리 (sori)",
       "language": "Korean",
       "era": "unknown",
-      "note": "The word pan, which can mean 'a situation where many people are gathered' or 'a song composed of varying tones'."
+      "note": "Sori means \"sound\"; pan has several meanings, and scholars disagree which was intended when the term was coined."
     },
     {
       "stage": 2,
-      "form": "소리",
-      "language": "Korean",
-      "era": "unknown",
-      "note": "The word sori, meaning 'sound'."
-    },
-    {
-      "stage": 3,
       "form": "판소리",
       "language": "Korean",
       "era": "unknown",
-      "note": "The modern compound word pansori."
+      "note": ""
     }
   ],
-  "culture": "Pansori is a traditional Korean genre of musical storytelling performed by a singer and a drummer. It was originally a form of folk entertainment for the lower classes but was embraced by the Korean elite during the 19th century. In the late 20th century, the sorrowful 'Western style' of pansori overtook the vigorous 'Eastern style', leading to it being called the 'sound of han'. Pansori has been designated as Korea's National Intangible Cultural Heritage No. 5 since 1964 and was registered as a UNESCO Masterpiece of the Oral and Intangible Heritage of Humanity in 2003. Today, South Korean public and government support recognizes many pansori singers as 'living national treasures of Korea'.",
+  "culture": "Pansori is a Korean genre of musical storytelling performed by a singer and a drummer, who plays a buk drum. The word joins pan and sori, \"sound\"; pan can mean \"a situation where many people are gathered\" or \"a song composed of varying tones\", and scholars disagree which was meant. Originally a form of folk entertainment for the lower classes, pansori was embraced by the Korean elite during the 19th century. In the late 20th century the sorrowful \"Western style\" overtook the vigorous \"Eastern style\", and pansori began to be called the \"sound of han\". It has been Korea's National Intangible Cultural Heritage No. 5 since 1964, and South Korea recognises many pansori singers as \"living national treasures of Korea\".",
   "facts": [
     {
-      "text": "Pansori is a Korean genre of musical storytelling performed by a singer and a drummer.",
+      "text": "On November 7, 2003, pansori was registered as a UNESCO Masterpiece of the Oral and Intangible Heritage of Humanity.",
       "source_url": "https://en.wikipedia.org/wiki/Pansori"
     },
     {
       "text": "Pansori has been designated as Korea's National Intangible Cultural Heritage No. 5 since 1964.",
       "source_url": "https://en.wikipedia.org/wiki/Pansori"
+    },
+    {
+      "text": "All surviving pansori epics end happily, but contemporary pansori often stops before a happy ending because excerpt performances are popular.",
+      "source_url": "https://en.wikipedia.org/wiki/Pansori"
     }
   ],
   "related_english": [
-    "musical storytelling",
-    "Korean folk music"
+    "pansori"
   ],
   "sources": [
     {
@@ -95,7 +91,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

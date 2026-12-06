@@ -9,7 +9,7 @@
   "example": null,
   "language": {
     "name": "Norwegian Bokmål",
-    "native_name": "Bokmål",
+    "native_name": "bokmål",
     "iso639_3": "nob",
     "family_path": [
       "Indo-European",
@@ -35,35 +35,33 @@
       "form": "dugnaðr",
       "language": "Old Norse",
       "era": "unknown",
-      "note": "Meaning 'help', related to duge."
+      "note": "Meaning “help”."
     },
     {
       "stage": 2,
       "form": "dugnad",
       "language": "Norwegian Bokmål",
       "era": "unknown",
-      "note": "Modern form derived from Old Norse dugnaðr."
+      "note": "Related to duge."
     }
   ],
-  "culture": "Dugnad refers to unpaid, voluntary, and orchestrated community work in Norway. This concept reflects a cultural value of collective effort and neighborly cooperation. The term is central to Norwegian social life, where community members come together to perform tasks for the benefit of the group without financial compensation. It highlights the importance of shared responsibility and mutual aid in Norwegian society.",
+  "culture": "Dugnad is the Norwegian Bokmål word for unpaid, voluntary, orchestrated community work. It comes from Old Norse dugnaðr, \"help\", and is related to duge. Bokmål is one of the two official written standards for Norwegian, alongside Nynorsk, and by far the most used: around 90% of the population of Norway has adopted it. It is a Norwegianised variety of written Danish. Its first orthography was officially adopted in 1907 under the name Riksmål, and the name Bokmål, literally \"book-tongue\", was officially adopted in 1929.",
   "facts": [
     {
-      "text": "Dugnad is defined as unpaid voluntary, orchestrated community work.",
+      "text": "The word dugnad comes from Old Norse dugnaðr, meaning help, and is related to duge.",
       "source_url": "https://en.wiktionary.org/wiki/dugnad#Norwegian Bokmål"
     },
     {
-      "text": "Bokmål is one of the official written standards for the Norwegian language, adopted by around 90% of the population in Norway.",
+      "text": "Bokmål is by far the most used written form of Norwegian today, adopted by around 90% of the population in Norway.",
       "source_url": "https://en.wikipedia.org/wiki/Bokmål"
     },
     {
-      "text": "The word dugnad comes from Old Norse dugnaðr, meaning help.",
-      "source_url": "https://en.wiktionary.org/wiki/dugnad#Norwegian Bokmål"
+      "text": "The name Bokmål was officially adopted in 1929, after a proposal to call the written language Dano-Norwegian lost by a single vote in the Lagting.",
+      "source_url": "https://en.wikipedia.org/wiki/Bokmål"
     }
   ],
   "related_english": [
-    "community work",
-    "volunteering",
-    "mutual aid"
+    "community work"
   ],
   "sources": [
     {
@@ -83,7 +81,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

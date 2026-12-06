@@ -4,7 +4,7 @@
   "transliteration": "ḥakawātī",
   "ipa": "/ħa.ka.waː.tiː/",
   "part_of_speech": "noun",
-  "meaning": "popular storyteller",
+  "meaning": "A popular storyteller.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -14,10 +14,11 @@
     "family_path": [
       "Afroasiatic",
       "Semitic",
+      "West Semitic",
       "Central Semitic"
     ],
     "script": "Arabic",
-    "speakers_approx": "about 380 million"
+    "speakers_approx": "about 411 million"
   },
   "regions": [
     {
@@ -35,21 +36,17 @@
       "form": "حكواتي",
       "language": "Arabic",
       "era": "unknown",
-      "note": "A noun derived from the root meaning to tell stories or narrate, referring to a popular storyteller."
+      "note": ""
     }
   ],
-  "culture": "The term ḥakawātī refers to a popular storyteller, a figure historically significant in Arab culture, particularly in coffee houses. This role represents an oral tradition of narrative performance that has been part of the social fabric in the Arab world. Arabic itself is a Central Semitic language of the Afroasiatic family, spoken primarily across the Arab world. It holds the status of the third-most widespread official language globally and serves as the liturgical language of Islam for around two billion Muslims. The language is written in the Arabic alphabet, an abjad script read from right to left, and is recognized as one of the six official languages of the United Nations.",
+  "culture": "Ḥakawātī (حكواتي) is the Arabic word for a popular storyteller. Arabic is a Central Semitic language of the Afroasiatic family, spoken primarily in the Arab world. It is the third-most widespread official language after English and French, one of the six official languages of the United Nations, and the liturgical language of Islam. During the Middle Ages Arabic was a major vehicle of culture and learning, especially in science, mathematics and philosophy, and many European languages borrowed words from it. It is written with the Arabic alphabet, an abjad read from right to left.",
   "facts": [
     {
-      "text": "The word ḥakawātī means 'popular storyteller' in Arabic.",
+      "text": "The Arabic word ḥakawātī (حكواتي) means a popular storyteller.",
       "source_url": "https://en.wiktionary.org/wiki/حكواتي#Arabic"
     },
     {
-      "text": "Arabic is a Central Semitic language of the Afroasiatic language family spoken primarily in the Arab world.",
-      "source_url": "https://en.wikipedia.org/wiki/Arabic"
-    },
-    {
-      "text": "Arabic is spoken by as many as 380 million speakers, both native and non-native, in the Arab world.",
+      "text": "During the Middle Ages, Arabic was a major vehicle of culture and learning, especially in science, mathematics and philosophy, and many European languages borrowed words from it.",
       "source_url": "https://en.wikipedia.org/wiki/Arabic"
     },
     {
@@ -58,9 +55,7 @@
     }
   ],
   "related_english": [
-    "storyteller",
-    "narrator",
-    "teller of tales"
+    "storyteller"
   ],
   "sources": [
     {
@@ -80,7 +75,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

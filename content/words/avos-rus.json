@@ -3,21 +3,22 @@
   "word": "авось",
   "transliteration": "avos'",
   "ipa": "[ɐˈvosʲ]",
-  "part_of_speech": "adverb",
-  "meaning": "perhaps, maybe, possibly; blind trust in divine providence or sheer luck",
+  "part_of_speech": "noun",
+  "meaning": "Blind faith in sheer luck; counting on a miracle.",
   "literal_meaning": "but here",
   "example": null,
   "language": {
     "name": "Russian",
-    "native_name": "русский язык",
+    "native_name": "русский",
     "iso639_3": "rus",
     "family_path": [
       "Indo-European",
       "Balto-Slavic",
+      "Slavic",
       "East Slavic"
     ],
     "script": "Cyrillic",
-    "speakers_approx": "over 210 million"
+    "speakers_approx": "about 145 million"
   },
   "regions": [
     {
@@ -32,43 +33,43 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "а (a, “but”) + осе (ose, “here”)",
+      "form": "а (a) + осе (ose)",
       "language": "Old East Slavic",
       "era": "unknown",
-      "note": "A compound of the conjunction 'but' and the adverb 'here', forming the Old East Slavic word авосе (avose)."
+      "note": "'but' + 'here'."
     },
     {
       "stage": 2,
+      "form": "авосе (avose)",
+      "language": "Old East Slavic",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
       "form": "авось",
       "language": "Russian",
       "era": "unknown",
-      "note": "The modern Russian form inherited from Old East Slavic."
+      "note": "Inherited from Old East Slavic авосе."
     }
   ],
-  "culture": "The Russian word avos' (авось) describes a specific philosophy of behavior or attitude where a person ignores possible problems or hassles and expects or hopes for no negative results. It reflects an attitude that treats life as unpredictable and holds that the best one can do is count on luck or serendipity. This concept is often translated as 'blind trust in divine providence' or 'faith in sheer luck.' It captures a cultural nuance of relying on chance rather than planning, distinguishing it from simple uncertainty by implying a hopeful resignation to fate.",
+  "culture": "Авось (avos') is a colloquial Russian word. As an adverb it means perhaps, maybe, or might yet, with low certainty; as a noun it names blind faith in sheer luck, counting on a miracle. The Russian avos' describes a philosophy of behaviour, or attitude, of a person who ignores possible problems or hassles and at the same time expects or hopes for no negative results or consequences. It treats life as unpredictable and holds that the best one can do is count on luck. The word is inherited from Old East Slavic авосе (avose), from а, “but”, and осе, “here”.",
   "facts": [
     {
-      "text": "The Russian avos' describes a philosophy of behavior, or attitude, of a person who ignores possible problems or hassles and, at the same time, expects or hopes for no negative results or consequences.",
+      "text": "Avos' is inherited from Old East Slavic авосе (avose), from а (a, “but”) and осе (ose, “here”).",
+      "source_url": "https://en.wiktionary.org/wiki/авось#Russian"
+    },
+    {
+      "text": "Avos' describes the attitude of a person who ignores possible problems or hassles and, at the same time, expects or hopes for no negative results or consequences.",
       "source_url": "https://en.wikipedia.org/wiki/Russian avos'"
     },
     {
-      "text": "It is an attitude that treats life as unpredictable and holds that the best one can do is count on luck.",
-      "source_url": "https://en.wikipedia.org/wiki/Russian avos'"
-    },
-    {
-      "text": "Russian is an East Slavic language belonging to the Balto-Slavic branch of the Indo-European language family.",
-      "source_url": "https://en.wikipedia.org/wiki/Russian language"
-    },
-    {
-      "text": "Russian has over 210 million total speakers worldwide.",
-      "source_url": "https://en.wikipedia.org/wiki/Russian language"
+      "text": "As a colloquial adverb, авось means perhaps, maybe, or might yet, with low certainty.",
+      "source_url": "https://en.wiktionary.org/wiki/авось#Russian"
     }
   ],
   "related_english": [
-    "perhaps",
-    "maybe",
-    "blind faith",
-    "serendipity"
+    "blind faith"
   ],
   "sources": [
     {
@@ -94,7 +95,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

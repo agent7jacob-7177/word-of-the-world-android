@@ -4,18 +4,19 @@
   "transliteration": "pecan",
   "ipa": "/piːˈkɑːn/",
   "part_of_speech": "noun",
-  "meaning": "A type of edible nut from a hickory tree native to the Southern United States and northern Mexico",
+  "meaning": "The edible nut of the pecan tree, a species of hickory native to the Southern United States and northern Mexico.",
   "literal_meaning": null,
   "example": null,
   "language": {
-    "name": "Miami (Illinois)",
+    "name": "Miami–Illinois",
     "native_name": "myaamia",
     "iso639_3": "mia",
     "family_path": [
+      "Algic",
       "Algonquian"
     ],
     "script": "Latin",
-    "speakers_approx": "about 500"
+    "speakers_approx": "unknown"
   },
   "regions": [
     {
@@ -31,33 +32,33 @@
     {
       "stage": 1,
       "form": "pakani",
-      "language": "Miami (Illinois)",
+      "language": "Miami–Illinois",
       "era": "unknown",
-      "note": "An Algonquian word, perhaps from Miami (Illinois), meaning 'nut' or 'walnut'."
+      "note": "An Algonquian word, perhaps Miami (Illinois) pakani; compare Cree pakan ('hard nut')."
     },
     {
       "stage": 2,
-      "form": "paccan",
+      "form": "pacane",
       "language": "French",
       "era": "unknown",
-      "note": "An early French spelling of the word borrowed from the Algonquian term."
+      "note": ""
     },
     {
       "stage": 3,
       "form": "pecan",
       "language": "English",
       "era": "unknown",
-      "note": "The modern English word borrowed from French pacane."
+      "note": "Borrowed from French pacane and at first spelt paccan."
     }
   ],
-  "culture": "The word pecan entered English via French, which borrowed it from an Algonquian source, likely Miami (Illinois) pakani. The Miami–Illinois language, spoken historically by the Miami and Wea peoples in the Mississippi River valley, is now being revived by the Myaamia Nation of Oklahoma and the Miami Nation of Indians of Indiana. As of 2016, around 500 members use the language regularly. The pecan itself is a hickory species native to the Southern United States and northern Mexico, cultivated primarily in states like Georgia, Texas, and Louisiana. It is the state nut of Alabama, Arkansas, California, Texas, and Louisiana, and the state tree of Texas.",
+  "culture": "Pecan is the English word borrowed from French pacane, and at first spelt paccan; the French word comes from an Algonquian word, perhaps Miami–Illinois pakani. It names the pecan (Carya illinoinensis), a species of hickory native to the Southern United States and northern Mexico in the region of the Mississippi River, and its edible nut, used as a snack and in recipes such as praline candy and pecan pie. Miami–Illinois, myaamia in the language itself, is an Algonquian language historically spoken in Illinois, Missouri, Indiana, western Ohio and along the Mississippi River. Its last native speaker died in the 1960s, but the Myaamia Nation of Oklahoma and the Miami Nation of Indians of Indiana are working to revive it.",
   "facts": [
     {
-      "text": "The French word for pecan derives from an Algonquian word, perhaps Miami (Illinois) pakani.",
+      "text": "English pecan was borrowed from French pacane, which derives from an Algonquian word, perhaps Miami (Illinois) pakani.",
       "source_url": "https://en.wiktionary.org/wiki/pecan#English"
     },
     {
-      "text": "The pecan is a species of hickory native to the Southern United States and northern Mexico in the region of the Mississippi River.",
+      "text": "The pecan tree is cultivated for its seed primarily in the U.S. states of Georgia, New Mexico, Texas and Louisiana, and in Mexico.",
       "source_url": "https://en.wikipedia.org/wiki/Pecan"
     },
     {
@@ -69,11 +70,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Pecan"
     }
   ],
-  "related_english": [
-    "hickory",
-    "nut",
-    "praline"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — pecan",
@@ -98,7 +95,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

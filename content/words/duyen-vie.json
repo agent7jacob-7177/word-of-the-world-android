@@ -3,8 +3,8 @@
   "word": "duyên",
   "transliteration": "duyên",
   "ipa": "[zwiən˧˧]",
-  "part_of_speech": "adjective",
-  "meaning": "charming, graceful; spiritual thread that binds people, animals, and things that are fated to come together",
+  "part_of_speech": "noun",
+  "meaning": "The spiritual thread that binds people, animals, and things that are fated to come together.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -16,7 +16,7 @@
       "Vietic"
     ],
     "script": "Latin",
-    "speakers_approx": "about 97 million"
+    "speakers_approx": "about 86 million"
   },
   "regions": [
     {
@@ -34,25 +34,33 @@
       "form": "緣",
       "language": "Middle Chinese",
       "era": "unknown",
-      "note": "Sino-Vietnamese word from 緣 (“hem, fate”)."
+      "note": "Meaning 'hem, fate'."
+    },
+    {
+      "stage": 2,
+      "form": "duyên",
+      "language": "Vietnamese",
+      "era": "unknown",
+      "note": "A Sino-Vietnamese word, part of the vocabulary borrowed from Middle Chinese."
     }
   ],
-  "culture": "The word duyên represents a concept central to Vietnamese social and romantic life: the spiritual thread that binds people, animals, and things that are fated to come together. It specifically denotes the fate to meet a romantic partner, implying a connection that transcends mere chance. This concept is deeply embedded in the language's Sino-Vietnamese vocabulary, which makes up a significant part of the lexicon and is used for abstract or formal concepts. Vietnamese, an isolating and tonal language, uses this term to describe not just physical charm or tact, but a deeper, destined affinity between individuals.",
+  "culture": "Duyên is a Vietnamese word for the spiritual thread that binds people, animals, and things that are fated to come together; more specifically, it can mean the fate to meet a romantic partner. As an adjective it also means charming or graceful, and as a noun tact, charm or grace. It is a Sino-Vietnamese word from 緣, 'hem, fate'. Borrowings from Middle Chinese, known as Sino-Vietnamese vocabulary, make up a significant and important part of the Vietnamese lexicon. Vietnamese is the official language of Vietnam and is spoken natively by around 86 million people.",
   "facts": [
     {
-      "text": "Duyên is a Sino-Vietnamese word derived from the character 緣, meaning hem or fate.",
+      "text": "Duyên is a Sino-Vietnamese word from the Chinese character 緣, meaning 'hem, fate'.",
       "source_url": "https://en.wiktionary.org/wiki/duyên#Vietnamese"
     },
     {
-      "text": "In Vietnamese, duyên refers to the spiritual thread that binds people, animals, and things that are fated to come together, specifically the fate to meet a romantic partner.",
+      "text": "More specifically, duyên can mean the fate to meet a romantic partner; the same word also means charming or graceful.",
       "source_url": "https://en.wiktionary.org/wiki/duyên#Vietnamese"
+    },
+    {
+      "text": "Vietnamese is spoken natively by around 86 million people and as a second language by 11 million.",
+      "source_url": "https://en.wikipedia.org/wiki/Vietnamese language"
     }
   ],
   "related_english": [
-    "fate",
-    "destiny",
-    "charm",
-    "grace"
+    "fate"
   ],
   "sources": [
     {
@@ -72,7 +80,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

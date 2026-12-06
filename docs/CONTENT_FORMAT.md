@@ -62,7 +62,7 @@ Text is plain (templates expanded, HTML stripped), each field at most 4000 chara
 | `culture` | string | 200–900 chars |
 | `facts` | array 2–4 | `{ "text": "≤ 280 chars", "source_url": "https://..." }`, every URL must be one of `sources[].url` |
 | `related_english` | array of string | may be empty |
-| `sources` | array ≥ 1 | `{ "title", "url", "license": "CC BY-SA 4.0", "revid": int }` |
+| `sources` | array ≥ 1 | `{ "title", "url", "license": "CC BY-SA 4.0", "revid": int ≥ 1 }` (a page that was really fetched; the fetcher returns no page for a missing title) |
 | `review` | object | `status` enum draft, checked, approved; `drafted_by`, `checked_by`, `approved_by` (string or null); `flags` (array of string; fact-check findings, plus `etymology-order-verified`) |
 | `audio` | object, optional | bundled pronunciation clip; omitted when the word has none. See Pronunciation audio |
 | `english` | object, optional | the word is also used in English; omitted when it is not. See English usage |

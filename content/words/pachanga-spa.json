@@ -4,7 +4,7 @@
   "transliteration": "pachanga",
   "ipa": "/paˈt͡ʃanɡa/",
   "part_of_speech": "noun",
-  "meaning": "A lively style of Cuban music and dance; a party or bash; a pick-up game in sports",
+  "meaning": "A lively style of Cuban music and dance, a mixture of son montuno and merengue.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -18,7 +18,7 @@
       "Ibero-Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 640 million"
+    "speakers_approx": "over 520 million"
   },
   "regions": [
     {
@@ -33,39 +33,28 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "pa'",
+      "form": "pachanga",
       "language": "Spanish",
       "era": "unknown",
-      "note": "Meaning 'for'."
-    },
-    {
-      "stage": 2,
-      "form": "Changó",
-      "language": "Yoruba",
-      "era": "unknown",
-      "note": "The Yoruba God of dance."
+      "note": "Likely a compound of pa' ('for') + Changó ('the Yoruba God of dance')."
     }
   ],
-  "culture": "Pachanga originated in Cuba during the 1950s and played a significant role in the evolution of Caribbean music. It is described as a mixture of son montuno and merengue, featuring a festive, lively style with jocular and mischievous lyrics. The genre is considered a prominent contributor to the eventual rise of salsa and is an offshoot of music played by charangas. With a notably stronger down-beat than Cha-Cha, Pachanga experienced massive popularity across the Caribbean and was brought to the United States by Cuban immigrants after World War II, influencing Latin culture in the US for decades.",
+  "culture": "Pachanga is a genre of Cuban music, described as a mixture of son montuno and merengue, with an accompanying signature style of dance. It has a festive, lively style and is marked by jocular, mischievous lyrics. Pachanga originated in Cuba in the 1950s as an offshoot of the music played by charangas, and it is considered a prominent contributor to the eventual rise of salsa. Very similar in sound to cha-cha but with a notably stronger down-beat, it was once massively popular across the Caribbean and was brought to the United States by Cuban immigrants after World War II. The word is likely a compound of pa', 'for', and Changó, the Yoruba god of dance. In much of Latin America it also means a party.",
   "facts": [
     {
-      "text": "Pachanga is a genre of music described as a mixture of son montuno and merengue, originating in Cuba in the 1950s.",
+      "text": "Pachanga is very similar in sound to cha-cha but has a notably stronger down-beat.",
       "source_url": "https://en.wikipedia.org/wiki/Pachanga"
     },
     {
-      "text": "The word is likely a compound of pa' (for) and Changó (the Yoruba God of dance).",
+      "text": "The word is likely a compound of pa' ('for') and Changó, the Yoruba god of dance.",
       "source_url": "https://en.wiktionary.org/wiki/pachanga#Spanish"
     },
     {
-      "text": "Spanish is a global language with more than 640 million speakers total, mainly in the Americas and Spain.",
-      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+      "text": "Besides the music, pachanga means a party or bash in Mexico, Central America, the Caribbean and parts of South America, and a pick-up game of football or basketball in Bolivia.",
+      "source_url": "https://en.wiktionary.org/wiki/pachanga#Spanish"
     }
   ],
-  "related_english": [
-    "party",
-    "bash",
-    "pick-up game"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — pachanga",
@@ -90,14 +79,14 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {
     "word": "pachanga",
     "url": "https://en.wiktionary.org/wiki/pachanga#English",
     "revid": 90629525,
-    "example": "We started a lively pachanga in the park, laughing as we played a spontaneous game of tag.",
-    "example_from": "draft:qwen3.6-35b-a3b"
+    "example": "The band struck up a pachanga and the whole room started dancing.",
+    "example_from": "written"
   }
 }
