@@ -1,0 +1,101 @@
+{
+  "id": "anansi-srn",
+  "word": "anansi",
+  "transliteration": "anansi",
+  "ipa": "/aˈnansi/",
+  "part_of_speech": "noun",
+  "meaning": "spider; (idiomatic, figuratively) pins and needles, state of being asleep (said of limbs)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sranan Tongo",
+    "native_name": "Sranantongo",
+    "iso639_3": "srn",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 519,600"
+  },
+  "regions": [
+    {
+      "country_iso2": "SR",
+      "name": "Suriname",
+      "lat": 4.1,
+      "lon": -55.9
+    }
+  ],
+  "continent": "South America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "anse",
+      "language": "Akan",
+      "era": "unknown",
+      "note": "From Akan, Twi Akan, and Awutu ananse meaning spider."
+    },
+    {
+      "stage": 2,
+      "form": "ànãnzi",
+      "language": "Abron",
+      "era": "unknown",
+      "note": "From Abron ànãnzi meaning spider."
+    },
+    {
+      "stage": 3,
+      "form": "anansi",
+      "language": "Sranan Tongo",
+      "era": "unknown",
+      "note": "Adopted into Sranan Tongo, with comparison to Maroon Spirit Language nãsi."
+    }
+  ],
+  "culture": "Anansi is a prominent figure in Akan religion and folklore, originating from the Akan people of present-day southern Ghana. He is a trickster character associated with stories, wisdom, knowledge, wit, and cunning, often depicted as a spider. His tales were spread to the Americas via the Atlantic slave trade, influencing West African, African-American, and Caribbean folklore. In Sranan Tongo, the word retains this connection to the trickster, reflecting the cultural heritage of Afro-Surinamese speakers who developed the language among enslaved Africans from Central and West Africa. The term is used both literally for the animal and idiomatically to describe the sensation of pins and needles or being asleep.",
+  "facts": [
+    {
+      "text": "Sranan Tongo is an English-based creole language from Suriname, spoken by 519,600 people as a first or second language.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    },
+    {
+      "text": "Anansi is a character in Akan folklore associated with stories, wisdom, knowledge, wit, and trickery, most commonly depicted as a spider.",
+      "source_url": "https://en.wikipedia.org/wiki/Anansi"
+    },
+    {
+      "text": "The word anansi in Sranan Tongo comes from Akan, Twi Akan, Awutu ananse, and Abron ànãnzi, all meaning spider.",
+      "source_url": "https://en.wiktionary.org/wiki/anansi#Sranan Tongo"
+    }
+  ],
+  "related_english": [
+    "spider",
+    "pins and needles",
+    "Anansi"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — anansi",
+      "url": "https://en.wiktionary.org/wiki/anansi#Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 93555238
+    },
+    {
+      "title": "Wikipedia — Sranan Tongo",
+      "url": "https://en.wikipedia.org/wiki/Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387903545
+    },
+    {
+      "title": "Wikipedia — Anansi",
+      "url": "https://en.wikipedia.org/wiki/Anansi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388629735
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "kayal-mal",
+  "word": "കായൽ",
+  "transliteration": "kāyal",
+  "ipa": "/kaːjɐl/",
+  "part_of_speech": "noun",
+  "meaning": "lake, lagoon, backwaters",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malayalam",
+    "native_name": "മലയാളം",
+    "iso639_3": "mal",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Malayalam",
+    "speakers_approx": "about 37 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "khāa",
+      "language": "Prakrit",
+      "era": "unknown",
+      "note": "The Prakrit form khāa is the source of the Malayalam word."
+    },
+    {
+      "stage": 2,
+      "form": "khāta",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "The Prakrit form is borrowed from the Sanskrit word khāta."
+    },
+    {
+      "stage": 3,
+      "form": "കായുക",
+      "language": "Malayalam",
+      "era": "unknown",
+      "note": "The word is also derived from the Malayalam verb kāyuka."
+    }
+  ],
+  "culture": "The word kayal refers to the distinctive lagoons and backwaters found in the Indian state of Kerala. These water bodies are a defining geographical feature of the region, where Malayalam is the primary language. The language is spoken by the Malayali people, who are native to Kerala and the union territories of Lakshadweep and Puducherry. Malayalam holds official status in these regions and is classified as one of India's classical languages. The backwaters associated with the term kayal are significant to the local landscape and are noted as an interesting aspect of travel in the region.",
+  "facts": [
+    {
+      "text": "Malayalam is a Dravidian language primarily spoken by the Malayali people, native to the Indian state of Kerala and the union territories of Lakshadweep and Puducherry.",
+      "source_url": "https://en.wikipedia.org/wiki/Malayalam"
+    },
+    {
+      "text": "The word kayal means lake, lagoon, or backwaters in Malayalam.",
+      "source_url": "https://en.wiktionary.org/wiki/കായൽ#Malayalam"
+    },
+    {
+      "text": "Malayalam is one of 22 scheduled languages and one of 11 classical languages of India, with official status in Kerala, Lakshadweep, and Puducherry.",
+      "source_url": "https://en.wikipedia.org/wiki/Malayalam"
+    }
+  ],
+  "related_english": [
+    "lake",
+    "lagoon",
+    "backwaters"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — കായൽ",
+      "url": "https://en.wiktionary.org/wiki/കായൽ#Malayalam",
+      "license": "CC BY-SA 4.0",
+      "revid": 90768341
+    },
+    {
+      "title": "Wikipedia — Malayalam",
+      "url": "https://en.wikipedia.org/wiki/Malayalam",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389775707
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

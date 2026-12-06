@@ -1,0 +1,89 @@
+{
+  "id": "ahu-rap",
+  "word": "ahu",
+  "transliteration": "ahu",
+  "ipa": "/ˈa.hu/",
+  "part_of_speech": "noun",
+  "meaning": "stone platform under a statue, especially a mo'ai",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Rapa Nui",
+    "native_name": "Rapa Nui",
+    "iso639_3": "rap",
+    "family_path": [
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 800"
+  },
+  "regions": [
+    {
+      "country_iso2": "CL",
+      "name": "Chile",
+      "lat": -39.0,
+      "lon": -71.5
+    }
+  ],
+  "continent": "Oceania",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*qafu",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "Meaning 'heap'."
+    },
+    {
+      "stage": 2,
+      "form": "ahu",
+      "language": "Rapa Nui",
+      "era": "unknown",
+      "note": "Modern descendant of Proto-Polynesian *qafu."
+    }
+  ],
+  "culture": "The word ahu refers to the stone platforms built on Easter Island, also known as Rapa Nui, which are part of the island's renowned cultural heritage. These platforms support the famous moai statues, which are central to the history and identity of the Rapa Nui people. The language itself, Rapa Nui, is an Eastern Polynesian language spoken on the island, a special territory of Chile. While many adult speakers also speak Spanish, the language remains a vital part of the local culture, though it is considered a minority language with a declining number of fluent speakers among the younger generation.",
+  "facts": [
+    {
+      "text": "Ahu is a stone platform under a statue, especially a mo'ai.",
+      "source_url": "https://en.wiktionary.org/wiki/ahu#Rapa Nui"
+    },
+    {
+      "text": "Rapa Nui is an Eastern Polynesian language spoken on Easter Island, also known as Rapa Nui.",
+      "source_url": "https://en.wikipedia.org/wiki/Rapa Nui language"
+    },
+    {
+      "text": "In 2008, the number of fluent speakers of Rapa Nui was reported as low as 800.",
+      "source_url": "https://en.wikipedia.org/wiki/Rapa Nui language"
+    }
+  ],
+  "related_english": [
+    "stone platform",
+    "altar",
+    "heap"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ahu",
+      "url": "https://en.wiktionary.org/wiki/ahu#Rapa Nui",
+      "license": "CC BY-SA 4.0",
+      "revid": 93881437
+    },
+    {
+      "title": "Wikipedia — Rapa Nui language",
+      "url": "https://en.wikipedia.org/wiki/Rapa Nui language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389112446
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

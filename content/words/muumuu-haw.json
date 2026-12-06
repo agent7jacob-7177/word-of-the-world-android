@@ -1,0 +1,83 @@
+{
+  "id": "muumuu-haw",
+  "word": "muʻumuʻu",
+  "transliteration": "muʻumuʻu",
+  "ipa": "/ˌmu.ʔuˈmu.ʔu/",
+  "part_of_speech": "noun",
+  "meaning": "loose-fitting dress",
+  "literal_meaning": "cut off",
+  "example": null,
+  "language": {
+    "name": "Hawaiian",
+    "native_name": "ʻōlelo Hawaiʻi",
+    "iso639_3": "haw",
+    "family_path": [
+      "Austronesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 300"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "Hawaiʻi",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "Oceania",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "to be cut off",
+      "language": "Hawaiian",
+      "era": "unknown",
+      "note": "Derived from the verb sense 'to be cut off', likely because the garment is a shorter version of the floor-length holoku or Mother Hubbard dress."
+    }
+  ],
+  "culture": "The muʻumuʻu is a loose dress of Hawaiian origin, related to the Mother Hubbard dress introduced by Christian missionaries in Polynesia. Within the category of fashion known as aloha wear, the muʻumuʻu is often brilliantly colored with floral patterns of Polynesian motifs. In Hawaiʻi, muʻumuʻus are no longer as widely worn as an aloha shirt, but continue to be a popular dress for social gatherings, church, and festivals such as the Merrie Monarch hula competition. The name reflects its design as a 'cut off' version of the traditional floor-length dress.",
+  "facts": [
+    {
+      "text": "The muʻumuʻu is a loose dress of Hawaiian origin, related to the Mother Hubbard dress introduced by Christian missionaries in Polynesia.",
+      "source_url": "https://en.wikipedia.org/wiki/Mu'umu'u"
+    },
+    {
+      "text": "The noun sense 'loose-fitting dress' is derived from the verb sense 'to be cut off', probably because the garment is a short-sleeved and often calf-length version of the floor-length holoku or Mother Hubbard dress.",
+      "source_url": "https://en.wiktionary.org/wiki/muʻumuʻu#Hawaiian"
+    }
+  ],
+  "related_english": [
+    "muumuu",
+    "aloha wear",
+    "Mother Hubbard dress"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — muʻumuʻu",
+      "url": "https://en.wiktionary.org/wiki/muʻumuʻu#Hawaiian",
+      "license": "CC BY-SA 4.0",
+      "revid": 94639998
+    },
+    {
+      "title": "Wikipedia — Hawaiian language",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385298190
+    },
+    {
+      "title": "Wikipedia — Mu'umu'u",
+      "url": "https://en.wikipedia.org/wiki/Mu'umu'u",
+      "license": "CC BY-SA 4.0",
+      "revid": 1375860497
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

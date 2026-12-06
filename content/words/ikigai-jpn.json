@@ -1,0 +1,89 @@
+{
+  "id": "ikigai-jpn",
+  "word": "生き甲斐",
+  "transliteration": "ikigai",
+  "ipa": "[ikʲiɡa̠i]",
+  "part_of_speech": "noun",
+  "meaning": "A reason for living; one's purpose; raison d'être.",
+  "literal_meaning": "a reason for being",
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "生きる (ikiru)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "Meaning 'to live, to exist'."
+    },
+    {
+      "stage": 2,
+      "form": "甲斐 (kai)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "Meaning 'worth, value'. The kai changes to gai as an instance of rendaku (連濁)."
+    }
+  ],
+  "culture": "Ikigai is a Japanese concept defining the meaning of an individual's life, often described as a reason for being or a source of motivation. It is characterized by a sense of accomplishment and fulfillment derived from pursuing one's passions. These activities are perceived as spontaneous and undertaken willingly, making them personal and dependent on one's inner self rather than imposed externally. Psychologist Katsuya Inoue classifies ikigai into social forms accepted by society, non-social aspects like faith, and anti-social motivations arising from dark emotions. The concept emphasizes personal value and meaning in life.",
+  "facts": [
+    {
+      "text": "Ikigai is a Japanese concept of an individual's definition of the meaning of their life.",
+      "source_url": "https://en.wikipedia.org/wiki/Ikigai"
+    },
+    {
+      "text": "Feeling ikigai is usually the sense of accomplishment and fulfillment that follows when people pursue their passions.",
+      "source_url": "https://en.wikipedia.org/wiki/Ikigai"
+    }
+  ],
+  "related_english": [
+    "reason for living",
+    "purpose",
+    "raison d'être"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 生き甲斐",
+      "url": "https://en.wiktionary.org/wiki/生き甲斐#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92248532
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389775378
+    },
+    {
+      "title": "Wikipedia — Ikigai",
+      "url": "https://en.wikipedia.org/wiki/Ikigai",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383591393
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

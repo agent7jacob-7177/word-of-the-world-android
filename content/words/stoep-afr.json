@@ -1,0 +1,100 @@
+{
+  "id": "stoep-afr",
+  "word": "stoep",
+  "transliteration": "stoep",
+  "ipa": "/stup/",
+  "part_of_speech": "noun",
+  "meaning": "stoep, stoop, raised platform or veranda in front of a house",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Afrikaans",
+    "native_name": "Afrikaans",
+    "iso639_3": "afr",
+    "family_path": [
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "stoep",
+      "language": "Middle Dutch",
+      "era": "unknown",
+      "note": "The word is derived from Middle Dutch stoep."
+    },
+    {
+      "stage": 2,
+      "form": "stoep",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "It entered Afrikaans from Dutch stoep."
+    },
+    {
+      "form": "stoep",
+      "language": "Afrikaans",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "The word stoep refers to a raised platform or veranda in front of a house. In the context of Afrikaans culture, this architectural feature serves as a transitional space between the private interior of the home and the public street. It is a place where residents can observe their surroundings and engage with the community, reflecting a social aspect of domestic life in South Africa. The term highlights the influence of Dutch linguistic heritage on Afrikaans, as the vocabulary is largely of Dutch origin, while the specific cultural practice of using such platforms for social observation is adapted to the local environment.",
+  "facts": [
+    {
+      "text": "Afrikaans is a West Germanic language spoken in South Africa, Namibia, and to a lesser extent Botswana, Zambia, Zimbabwe, and also in Argentina, where a group in Sarmiento speaks a Patagonian dialect, and among the South African diaspora.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "By 2022, Afrikaans was spoken by an estimated 6.3 million people, representing 10.6% of the population in South Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "An estimated 90 to 95% of Afrikaans vocabulary is of Dutch origin.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "The word stoep in Afrikaans means a stoep, stoop, raised platform or veranda in front of a house.",
+      "source_url": "https://en.wiktionary.org/wiki/stoep#Afrikaans"
+    }
+  ],
+  "related_english": [
+    "stoop",
+    "veranda",
+    "raised platform"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — stoep",
+      "url": "https://en.wiktionary.org/wiki/stoep#Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 93724954
+    },
+    {
+      "title": "Wikipedia — Afrikaans",
+      "url": "https://en.wikipedia.org/wiki/Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387606588
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

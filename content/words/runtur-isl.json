@@ -1,0 +1,84 @@
+{
+  "id": "runtur-isl",
+  "word": "rúntur",
+  "transliteration": "rúntur",
+  "ipa": "[ˈrun̥tʏr]",
+  "part_of_speech": "noun",
+  "meaning": "Driving around without an exact destination as a social activity or for personal enjoyment; cruising; a route encircling a town's center which people enjoy driving or walking during evenings",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Icelandic",
+    "native_name": "íslenska",
+    "iso639_3": "isl",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "North Germanic",
+      "West Scandinavian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 390,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "IS",
+      "name": "Iceland",
+      "lat": 65.1,
+      "lon": -18.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "rúntur",
+      "language": "Danish",
+      "era": "unknown",
+      "note": "Borrowed from Danish rundt (“around”), as the word referred to a route encircling Reykjavík's center."
+    }
+  ],
+  "culture": "The term rúntur originates from Danish rundt, meaning 'around', and historically described a specific route encircling Reykjavík's center. In modern usage, it denotes the act of driving or walking around a town's center during the evenings for enjoyment. This reflects a cultural practice of leisurely evening movement within urban spaces. The word belongs to Icelandic, a North Germanic language spoken by approximately 390,000 people, primarily in Iceland. Icelandic is a West Scandinavian language, closely related to Faroese and western Norwegian dialects, but distinct from Danish, Norwegian, and Swedish. It is known for being more conservative than other Germanic languages, retaining a four-case synthetic grammar and a wide assortment of irregular declensions. The language maintains a policy of coining new terms based on older Icelandic words rather than borrowing loanwords.",
+  "facts": [
+    {
+      "text": "Rúntur is borrowed from the Danish word rundt, meaning 'around', and originally referred to a route encircling Reykjavík's center.",
+      "source_url": "https://en.wiktionary.org/wiki/rúntur#Icelandic"
+    },
+    {
+      "text": "Icelandic is a North Germanic language spoken by about 390,000 people, the vast majority of whom live in Iceland, where it is the national language.",
+      "source_url": "https://en.wikipedia.org/wiki/Icelandic language"
+    },
+    {
+      "text": "The Icelandic language is more conservative than most other Germanic languages, retaining a four-case synthetic grammar and distinguishing itself by a wide assortment of irregular declensions.",
+      "source_url": "https://en.wikipedia.org/wiki/Icelandic language"
+    }
+  ],
+  "related_english": [
+    "cruising",
+    "drive",
+    "ride",
+    "route"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — rúntur",
+      "url": "https://en.wiktionary.org/wiki/rúntur#Icelandic",
+      "license": "CC BY-SA 4.0",
+      "revid": 91480511
+    },
+    {
+      "title": "Wikipedia — Icelandic language",
+      "url": "https://en.wikipedia.org/wiki/Icelandic language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389388732
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

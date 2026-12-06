@@ -1,0 +1,101 @@
+{
+  "id": "mausam-hin",
+  "word": "मौसम",
+  "transliteration": "mausam",
+  "ipa": "/mɔː.səm/",
+  "part_of_speech": "noun",
+  "meaning": "season, weather, appropriate time, opportune time",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "iso639_3": "hin",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 345 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "مَوْسِم (mawsim)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Classical Persian مَوْسِم (mawsim), from Arabic مَوْسِم (mawsim)."
+    },
+    {
+      "stage": 2,
+      "form": "مَوْسِم (mawsim)",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "Cognate of English monsoon."
+    },
+    {
+      "stage": 3,
+      "form": "मौसम",
+      "language": "Hindi",
+      "era": "unknown",
+      "note": "Doublet of मानसून (mānsūn), an English borrowing."
+    }
+  ],
+  "culture": "The word मौसम (mausam) belongs to Hindi, an Indo-Aryan language of the Indo-European family written in the Devanagari script. It serves as an official language of India and, alongside English, functions as a lingua franca across much of North, Central, East, Western, and Northeast India. Modern Standard Hindi is mutually intelligible with standard Urdu, forming the broader Hindustani base. The term is linguistically connected to other regional languages such as Bengali, Gujarati, Marathi, and Punjabi, and is a cognate of the English word 'monsoon'.",
+  "facts": [
+    {
+      "text": "Hindi is an Indo-Aryan language written in the Devanagari script and serves as a lingua franca across much of India alongside English.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    },
+    {
+      "text": "Hindi is the fourth-most-spoken first language in the world, after Mandarin, Spanish, and English.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    },
+    {
+      "text": "The Hindi word मौसम is borrowed from Classical Persian مَوْسِم, which itself comes from Arabic مَوْسِم.",
+      "source_url": "https://en.wiktionary.org/wiki/मौसम#Hindi"
+    },
+    {
+      "text": "The word is a cognate of the English word 'monsoon' and a doublet of मानसून (mānsūn).",
+      "source_url": "https://en.wiktionary.org/wiki/मौसम#Hindi"
+    }
+  ],
+  "related_english": [
+    "monsoon",
+    "season",
+    "weather"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — मौसम",
+      "url": "https://en.wiktionary.org/wiki/मौसम#Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 91051263
+    },
+    {
+      "title": "Wikipedia — Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389697318
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

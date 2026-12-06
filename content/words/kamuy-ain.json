@@ -1,0 +1,101 @@
+{
+  "id": "kamuy-ain",
+  "word": "カムイ",
+  "transliteration": "kamuy",
+  "ipa": "/ka.múj/",
+  "part_of_speech": "noun",
+  "meaning": "a spirit, supernatural manifestation, god or demon; any animal deemed important for the Ainu",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Ainu",
+    "native_name": "アイヌ",
+    "iso639_3": "ain",
+    "family_path": [
+      "Ainu"
+    ],
+    "script": "Japanese",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kamuy",
+      "language": "Proto-Ainu",
+      "era": "unknown",
+      "note": "Reconstructed form meaning 'god'."
+    },
+    {
+      "stage": 2,
+      "form": "kamiy",
+      "language": "Old Japanese",
+      "era": "unknown",
+      "note": "Possible source meaning 'god'."
+    },
+    {
+      "stage": 3,
+      "form": "kamuy",
+      "language": "Ainu",
+      "era": "unknown",
+      "note": "Modern Ainu word for spirit or god."
+    }
+  ],
+  "culture": "In Ainu cosmology, the concept of kamuy extends beyond deities to include any being or object that possesses spiritual energy. This worldview parallels aspects of Japanese cosmology, where the boundary between the divine and the natural world is porous. Animals such as bears, owls, and seals, as well as natural phenomena like fire and weather, are considered kamuy because they are integral to the daily life and survival of the Ainu people. These spiritual entities are central to Ainu mythology, with stories and rituals passed down through oral traditions. Chants and performances dedicated to the kamuy were historically conducted during sacred rituals to honor these spirits and maintain harmony with the natural world.",
+  "facts": [
+    {
+      "text": "A kamuy is a spiritual or divine being in Ainu mythology, denoting a supernatural entity composed of or possessing spiritual energy.",
+      "source_url": "https://en.wikipedia.org/wiki/Kamuy"
+    },
+    {
+      "text": "In the Ainu cosmology, any being or object may become or be a kamuy, particularly animals and living beings important to their routine.",
+      "source_url": "https://en.wiktionary.org/wiki/カムイ#Ainu"
+    },
+    {
+      "text": "The stories of the kamuy were portrayed in chants and performances, which were often performed during sacred rituals.",
+      "source_url": "https://en.wikipedia.org/wiki/Kamuy"
+    }
+  ],
+  "related_english": [
+    "spirit",
+    "god",
+    "demon",
+    "supernatural manifestation"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — カムイ",
+      "url": "https://en.wiktionary.org/wiki/カムイ#Ainu",
+      "license": "CC BY-SA 4.0",
+      "revid": 94638030
+    },
+    {
+      "title": "Wikipedia — Ainu language",
+      "url": "https://en.wikipedia.org/wiki/Ainu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389641593
+    },
+    {
+      "title": "Wikipedia — Kamuy",
+      "url": "https://en.wikipedia.org/wiki/Kamuy",
+      "license": "CC BY-SA 4.0",
+      "revid": 1345947480
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

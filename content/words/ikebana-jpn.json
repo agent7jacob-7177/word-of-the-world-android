@@ -1,0 +1,106 @@
+{
+  "id": "ikebana-jpn",
+  "word": "生け花",
+  "transliteration": "ikebana",
+  "ipa": "[ike̞ba̠na̠]",
+  "part_of_speech": "noun",
+  "meaning": "flower arrangement; the discipline of flower arrangement",
+  "literal_meaning": "enlivened flowers",
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "生ける (ikeru)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "The verb meaning 'to make something live' or 'to make something come alive'."
+    },
+    {
+      "stage": 2,
+      "form": "生け (ike)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "The continuative or stem form (ren'yōkei) of the verb 生ける."
+    },
+    {
+      "stage": 3,
+      "form": "花 (hana)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "The noun meaning 'flower', which changes to 'bana' due to rendaku."
+    },
+    {
+      "stage": 4,
+      "form": "生け花 (ikebana)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "A compound of the stem 生け and the noun 花, with rendaku applied to the second element."
+    }
+  ],
+  "culture": "Ikebana is the traditional Japanese art of flower arrangement, also known as kadō or 'the way of flowers'. Its origins trace back to ancient customs of erecting evergreen trees and decorating them with flowers as yorishiro to invite gods. Later, these arrangements were used to adorn the tokonoma, or alcove, of traditional Japanese homes. Ikebana is recognized as one of the three classical Japanese arts of refinement, alongside kōdō (incense appreciation) and chadō (the tea ceremony). The word literally translates to 'enlivened flowers', reflecting the practice of making flowers appear alive through arrangement.",
+  "facts": [
+    {
+      "text": "Ikebana is the Japanese art of flower arrangement, also known as kadō.",
+      "source_url": "https://en.wikipedia.org/wiki/Ikebana"
+    },
+    {
+      "text": "The word ikebana is a compound of the verb stem ike ('making something come alive') and hana ('flower'), with rendaku changing hana to bana.",
+      "source_url": "https://en.wiktionary.org/wiki/生け花#Japanese"
+    },
+    {
+      "text": "Ikebana is counted as one of the three classical Japanese arts of refinement, along with kōdō and chadō.",
+      "source_url": "https://en.wikipedia.org/wiki/Ikebana"
+    }
+  ],
+  "related_english": [
+    "flower arrangement",
+    "kadō"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 生け花",
+      "url": "https://en.wiktionary.org/wiki/生け花#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92246890
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389775378
+    },
+    {
+      "title": "Wikipedia — Ikebana",
+      "url": "https://en.wikipedia.org/wiki/Ikebana",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388923769
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

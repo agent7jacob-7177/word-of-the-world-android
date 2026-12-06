@@ -1,0 +1,98 @@
+{
+  "id": "duppy-jam",
+  "word": "duppy",
+  "transliteration": "duppy",
+  "ipa": "/ˈdʌpɪ/",
+  "part_of_speech": "noun",
+  "meaning": "ghost; an evil spirit; poltergeist",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Jamaican Creole",
+    "native_name": "Jamaican Creole",
+    "iso639_3": "jam",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 3.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JM",
+      "name": "Jamaica",
+      "lat": 18.1,
+      "lon": -77.3
+    }
+  ],
+  "continent": "North America",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "dupe",
+      "language": "Bube",
+      "era": "unknown",
+      "note": "Possibly derived from Bube dupe meaning 'ghost'."
+    },
+    {
+      "stage": 2,
+      "form": "adɔpe",
+      "language": "Akan",
+      "era": "unknown",
+      "note": "Possibly derived from Akan adɔpe."
+    }
+  ],
+  "culture": "The word duppy is a key term in Jamaican Creole, referring to a ghost or evil spirit. It originates from African languages, specifically possibly Bube or Akan. In Caribbean folklore, duppies are malevolent spirits that bring misfortune, often haunting people at night. The concept is central to storytelling in Jamaica and other Caribbean islands like Barbados and The Bahamas. In Multicultural London English, the word has been adopted to mean 'to kill' someone or something. Jamaican Creole, where duppy is used, is spoken primarily in Jamaica and among the diaspora, with significant communities in the UK, US, and Canada.",
+  "facts": [
+    {
+      "text": "Duppy is a word of African origin commonly used in various Caribbean Islands, including The Bahamas, Barbados and Jamaica, meaning ghost or spirit.",
+      "source_url": "https://en.wikipedia.org/wiki/Duppy"
+    },
+    {
+      "text": "Duppies are generally regarded as malevolent spirits who bring misfortune and woe on those they set upon, and they are said to mostly come out and haunt people at night.",
+      "source_url": "https://en.wikipedia.org/wiki/Duppy"
+    },
+    {
+      "text": "Jamaican Creole is a Caribbean English-based creole language with substantial admixture from predominantly West African languages, spoken primarily in Jamaica and among the Jamaican diaspora.",
+      "source_url": "https://en.wikipedia.org/wiki/Jamaican Patois"
+    },
+    {
+      "text": "The word duppy is sometimes spelled duffy and is both singular and plural.",
+      "source_url": "https://en.wikipedia.org/wiki/Duppy"
+    }
+  ],
+  "related_english": [
+    "ghost",
+    "spirit",
+    "poltergeist"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — duppy",
+      "url": "https://en.wiktionary.org/wiki/duppy#Jamaican Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 93691113
+    },
+    {
+      "title": "Wikipedia — Jamaican Patois",
+      "url": "https://en.wikipedia.org/wiki/Jamaican Patois",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387146458
+    },
+    {
+      "title": "Wikipedia — Duppy",
+      "url": "https://en.wikipedia.org/wiki/Duppy",
+      "license": "CC BY-SA 4.0",
+      "revid": 1312244388
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

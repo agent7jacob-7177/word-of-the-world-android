@@ -1,0 +1,109 @@
+{
+  "id": "chhit-tho-nan",
+  "word": "𨑨迌",
+  "transliteration": "chhit-thô",
+  "ipa": "/t͡sʰit̚³²⁻⁴ tʰɤ²³/",
+  "part_of_speech": "verb",
+  "meaning": "to play; to have a good time; to have fun; to spend time socially to hang out (with friends, etc.)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hokkien",
+    "native_name": "Hokkien",
+    "iso639_3": "nan",
+    "family_path": [
+      "Sinitic",
+      "Chinese"
+    ],
+    "script": "Han",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "TW",
+      "name": "Taiwan",
+      "lat": 23.7,
+      "lon": 121.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "客佻",
+      "language": "Eastern Min",
+      "era": "unknown",
+      "note": "Related to Eastern Min 客佻 (káh-dièu)."
+    },
+    {
+      "stage": 2,
+      "form": "躑躅",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "Possibly related to 躑躅 (OC *deɡ doɡ)."
+    },
+    {
+      "stage": 3,
+      "form": "躊躇",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "Possibly related to 躊躇 (OC *du da)."
+    },
+    {
+      "stage": 4,
+      "form": "踟躕",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "Possibly related to 踟躕 (OC *de do)."
+    },
+    {
+      "stage": 5,
+      "form": "彳亍",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "Possibly related to 彳亍 (OC *tʰeɡ toɡs/tʰoɡ)."
+    }
+  ],
+  "culture": "𨑨迌 is a term used in Southern Min varieties, including Hokkien and Teochew. In Taiwanese Hokkien, it specifically refers to playing, having fun, or socializing. The word is also used in broader Hokkien contexts to describe consorting with prostitutes, huddling around, or dealing with underworld figures. In Mainland China Hokkien, it can mean practicing or studying intensively. Hokkien is a variety of Chinese from the Southern Min branch, native to the Minnan region in Fujian province and Taiwan. It is widely spoken in the overseas Chinese diaspora across Southeast Asia, where it historically served as a lingua franca due to Hokkien sailors' prominence in maritime trade networks since the Ming dynasty. Despite dialectal variations, speakers are held together by ethnolinguistic identity, and the language has influenced local languages in its sprachraum.",
+  "facts": [
+    {
+      "text": "The word 𨑨迌 is used in Taiwanese Hokkien to mean to play, have fun, or hang out with friends.",
+      "source_url": "https://en.wiktionary.org/wiki/𨑨迌#Chinese"
+    },
+    {
+      "text": "Hokkien is a variety of Chinese from the Southern Min branch, native to the Minnan region in Fujian province and widely spoken in Taiwan and across maritime Southeast Asia.",
+      "source_url": "https://en.wikipedia.org/wiki/Hokkien"
+    },
+    {
+      "text": "In maritime Southeast Asia, Hokkien historically served as the lingua franca amongst overseas Chinese communities due to the prominence of Hokkien sailors in the Nanyang maritime trade networks since the Ming dynasty.",
+      "source_url": "https://en.wikipedia.org/wiki/Hokkien"
+    }
+  ],
+  "related_english": [
+    "to hang out",
+    "to play",
+    "to have fun"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 𨑨迌",
+      "url": "https://en.wiktionary.org/wiki/𨑨迌#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 96080563
+    },
+    {
+      "title": "Wikipedia — Hokkien",
+      "url": "https://en.wikipedia.org/wiki/Hokkien",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387139975
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

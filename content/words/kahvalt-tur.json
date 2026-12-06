@@ -1,0 +1,102 @@
+{
+  "id": "kahvalt-tur",
+  "word": "kahvaltı",
+  "transliteration": "kahvaltı",
+  "ipa": "/kah.vaɫˈtɯ/",
+  "part_of_speech": "noun",
+  "meaning": "breakfast (first meal of the day)",
+  "literal_meaning": "under coffee",
+  "example": null,
+  "language": {
+    "name": "Turkish",
+    "native_name": "Türkçe",
+    "iso639_3": "tur",
+    "family_path": [
+      "Turkic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 90 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TR",
+      "name": "Turkey",
+      "lat": 39.1,
+      "lon": 35.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kahve altı",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "Food taken before coffee; especially breakfast or lunch"
+    },
+    {
+      "stage": 2,
+      "form": "kahve",
+      "language": "Turkish",
+      "era": "unknown",
+      "note": "Coffee"
+    },
+    {
+      "stage": 3,
+      "form": "alt",
+      "language": "Turkish",
+      "era": "unknown",
+      "note": "Under, lower, below"
+    },
+    {
+      "stage": 4,
+      "form": "kahvaltı",
+      "language": "Turkish",
+      "era": "unknown",
+      "note": "Modern form with possessive suffix"
+    }
+  ],
+  "culture": "Kahvaltı refers to the traditional breakfast of Turkey, characterized by a wide variety of small dishes served together. The table typically includes cheeses, olives, vegetables, local breads, eggs, börek, and sweet pastries like baklava, accompanied by hot Turkish tea. This meal is considered one of the most elaborate and social breakfast traditions in the world, celebrated for its diversity and abundance. It is often a social event that brings individuals together, frequently extending for several hours during weekends and holidays. In the 21st century, Turkish breakfast has gained widespread global popularity through tourism, social media, and the Turkish diaspora.",
+  "facts": [
+    {
+      "text": "Turkish breakfast is considered one of the most elaborate and social breakfast traditions in the world, celebrated for its diversity, abundance, and the act of bringing individuals together.",
+      "source_url": "https://en.wikipedia.org/wiki/Turkish_breakfast"
+    },
+    {
+      "text": "The word kahvaltı literally means 'under coffee' or 'before coffee'.",
+      "source_url": "https://en.wiktionary.org/wiki/kahvaltı#Turkish"
+    }
+  ],
+  "related_english": [
+    "breakfast",
+    "before coffee"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kahvaltı",
+      "url": "https://en.wiktionary.org/wiki/kahvaltı#Turkish",
+      "license": "CC BY-SA 4.0",
+      "revid": 92192637
+    },
+    {
+      "title": "Wikipedia — Turkish language",
+      "url": "https://en.wikipedia.org/wiki/Turkish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388113903
+    },
+    {
+      "title": "Wikipedia — Turkish breakfast",
+      "url": "https://en.wikipedia.org/wiki/Turkish_breakfast",
+      "license": "CC BY-SA 4.0",
+      "revid": 1373586299
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

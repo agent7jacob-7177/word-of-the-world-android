@@ -1,0 +1,99 @@
+{
+  "id": "matariki-mri",
+  "word": "Matariki",
+  "transliteration": "Matariki",
+  "ipa": "/ˈmatariki/ [ˈmɐtɐɾiki]",
+  "part_of_speech": "noun",
+  "meaning": "The Pleiades star cluster; the season in late May or early June when this cluster first rises, treated as the beginning of the new year by the Māori.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mri",
+    "family_path": [
+      "Austronesian",
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 190,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -41.7,
+      "lon": 172.7
+    }
+  ],
+  "continent": "Oceania",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*mataliki",
+      "language": "Proto-Eastern Oceanic",
+      "era": "unknown",
+      "note": "From Proto-Eastern Polynesian *mataliki."
+    },
+    {
+      "stage": 2,
+      "form": "*mataliki",
+      "language": "Proto-Eastern Polynesian",
+      "era": "unknown",
+      "note": "One folk etymology claims it represents ngā mata o te ariki o Tāwhirimātea, meaning \"the eyes of the [wind] god Tāwhirimātea\"."
+    },
+    {
+      "stage": 3,
+      "form": "Matariki",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "Cognate with Hawaiian makahiki."
+    }
+  ],
+  "culture": "In Māori culture, Matariki refers to the Pleiades star cluster and marks the beginning of the new year in the Māori lunar calendar. Historically, the celebration occurred during the last quarter of the moon in the lunar month of Pipiri, around June. Ceremonies involved viewing the stars to forecast the coming year, mourning the deceased from the past year, and offering food to replenish the stars. While celebration declined in the 20th century, it revived in the early 1990s. In 2022, Matariki was first celebrated as an official public holiday in New Zealand.",
+  "facts": [
+    {
+      "text": "Matariki is the Pleiades star cluster and a celebration of its first rising in late June or early July, marking the beginning of the new year in the Māori lunar calendar.",
+      "source_url": "https://en.wikipedia.org/wiki/Matariki"
+    },
+    {
+      "text": "Matariki was first celebrated as an official public holiday in New Zealand on 24 June 2022.",
+      "source_url": "https://en.wikipedia.org/wiki/Matariki"
+    }
+  ],
+  "related_english": [
+    "Pleiades",
+    "star cluster",
+    "Māori new year"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Matariki",
+      "url": "https://en.wiktionary.org/wiki/Matariki#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 91806149
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389305506
+    },
+    {
+      "title": "Wikipedia — Matariki",
+      "url": "https://en.wikipedia.org/wiki/Matariki",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387694517
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

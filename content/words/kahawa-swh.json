@@ -1,0 +1,110 @@
+{
+  "id": "kahawa-swh",
+  "word": "kahawa",
+  "transliteration": "kahawa",
+  "ipa": "/kɑˈhɑ.wɑ/",
+  "part_of_speech": "noun",
+  "meaning": "coffee (drink)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    },
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3,
+      "lon": 34.8
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -17.2,
+      "lon": 35.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "qahwa",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Arabic قَهْوَة (qahwa)."
+    },
+    {
+      "form": "kahawa",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word kahawa entered Swahili through historical contact between Arab traders and Bantu inhabitants along the East African coast. This linguistic exchange occurred during the period when Swahili emerged as a lingua franca in the region. Approximately 40% of Swahili vocabulary consists of Arabic loanwords, reflecting this long-standing cultural and commercial interaction. The term is used to refer to the coffee drink, which is a significant part of daily life and social customs in East Africa.",
+  "facts": [
+    {
+      "text": "Swahili is a Bantu language originally spoken by the Swahili people, found primarily in Tanzania, Kenya, and Mozambique along the East African coast.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, including the name of the language itself.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "The Arabic loanwords in Swahili date from the era of contact between Arab slave traders and the Bantu inhabitants of the east coast of Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "Estimates of the number of Swahili speakers, including both native and second-language speakers, generally range from 40 million to 200 million.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    }
+  ],
+  "related_english": [
+    "coffee"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kahawa",
+      "url": "https://en.wiktionary.org/wiki/kahawa#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 93498964
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    },
+    {
+      "title": "Wikipedia — Kahawa",
+      "url": "https://en.wikipedia.org/wiki/Kahawa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383060431
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

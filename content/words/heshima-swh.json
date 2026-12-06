@@ -1,0 +1,102 @@
+{
+  "id": "heshima-swh",
+  "word": "heshima",
+  "transliteration": "heshima",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "honour, dignity, respect",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3,
+      "lon": 34.8
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -17.2,
+      "lon": 35.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ḥišma",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Arabic حِشْمَة (ḥišma)."
+    },
+    {
+      "form": "heshima",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Swahili, also known as Kiswahili, is a Bantu language primarily spoken along the East African coast and adjacent littoral islands in Tanzania, Kenya, and Mozambique. The language has a rich history of contact with Arab, Portuguese, English, and German speakers, resulting in significant loanwords, particularly from Arabic, which accounts for about 40% of its vocabulary. Swahili serves as a lingua franca in the African Great Lakes region and East and Southern Africa. It is an official language of the East African Community and a working language of the African Union and the Southern African Development Community. The United Nations designated July 7 as Swahili Language Day to commemorate its role in Tanganyikan independence struggles.",
+  "facts": [
+    {
+      "text": "Swahili is a Bantu language originally spoken by the Swahili people, primarily in Tanzania, Kenya, and Mozambique.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, dating from the era of contact between Arab slave traders and Bantu inhabitants.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "Heshima is borrowed from Arabic حِشْمَة (ḥišma) and means honour, dignity, or respect.",
+      "source_url": "https://en.wiktionary.org/wiki/heshima#Swahili"
+    }
+  ],
+  "related_english": [
+    "honour",
+    "dignity",
+    "respect"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — heshima",
+      "url": "https://en.wiktionary.org/wiki/heshima#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 95661794
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

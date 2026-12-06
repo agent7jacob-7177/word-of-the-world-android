@@ -1,0 +1,107 @@
+{
+  "id": "hayl-arb",
+  "word": "هيل",
+  "transliteration": "hayl",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "cardamom; also a verbal noun of hāla meaning piled sand or the act of piling and dumping",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Arabic",
+    "native_name": "العربية",
+    "iso639_3": "arb",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Central Semitic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 380 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SA",
+      "name": "Saudi Arabia",
+      "lat": 24.1,
+      "lon": 44.5
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*ēlV-",
+      "language": "Proto-South Dravidian",
+      "era": "unknown",
+      "note": "Meaning 'cardamom'."
+    },
+    {
+      "stage": 2,
+      "form": "एला",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Borrowed from a South Dravidian language."
+    },
+    {
+      "stage": 3,
+      "form": "هیل",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "Borrowed from Sanskrit."
+    },
+    {
+      "stage": 4,
+      "form": "هيل",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Classical Persian."
+    }
+  ],
+  "culture": "The word hayl refers to cardamom, a spice with deep cultural significance in the Arab world, particularly in traditional coffee ceremonies. According to etymological notes, the term is linked to the root meaning 'pouring' and 'pile'. This reflects the custom of placing cardamom pods in coffee pots, where they pile up at the spout as the coffee is poured through them. Cardamom is widely used in Arabic cuisine and hospitality, and its presence in coffee is a common gesture of welcome. The word itself entered Arabic via Persian and Sanskrit, showing the long history of linguistic exchange across regions. Arabic is spoken by hundreds of millions across the Arab world and is one of the UN's official languages.",
+  "facts": [
+    {
+      "text": "The Arabic word hayl (هيل) means cardamom and is borrowed from Classical Persian هیل, which in turn comes from Sanskrit एला.",
+      "source_url": "https://en.wiktionary.org/wiki/هيل#Arabic"
+    },
+    {
+      "text": "The etymology of hayl is linked to the root ه ي ل, meaning 'pouring' and 'pile', reflecting the Arab custom of piling cardamom pods at the spout of a coffee pot.",
+      "source_url": "https://en.wiktionary.org/wiki/هيل#Arabic"
+    },
+    {
+      "text": "Arabic is spoken by as many as 380 million native and non-native speakers in the Arab world, making it the fifth-most spoken language globally.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    },
+    {
+      "text": "Arabic is one of the six official languages of the United Nations and the liturgical language of Islam, serving around two billion Muslims worldwide.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    }
+  ],
+  "related_english": [
+    "cardamom"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — هيل",
+      "url": "https://en.wiktionary.org/wiki/هيل#Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 89730450
+    },
+    {
+      "title": "Wikipedia — Arabic",
+      "url": "https://en.wikipedia.org/wiki/Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389410083
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "unsupported: regions: Saudi Arabia"
+    ]
+  }
+}

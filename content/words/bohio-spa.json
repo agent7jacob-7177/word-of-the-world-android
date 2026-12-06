@@ -1,0 +1,103 @@
+{
+  "id": "bohio-spa",
+  "word": "bohío",
+  "transliteration": "bohío",
+  "ipa": "/boˈio/",
+  "part_of_speech": "noun",
+  "meaning": "a traditional thatched hut",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Latino-Faliscan",
+      "Latin",
+      "Romance",
+      "Italo-Western",
+      "Western Romance",
+      "Ibero-Romance",
+      "West Iberian",
+      "Castilian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 520 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CU",
+      "name": "Cuba",
+      "lat": 21.6,
+      "lon": -79.0
+    }
+  ],
+  "continent": "North America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bohi",
+      "language": "Taíno",
+      "era": "unknown",
+      "note": "Derived from Taíno *bohi."
+    },
+    {
+      "form": "bohío",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word bohío refers to a traditional thatched hut, a structure historically associated with the Taíno people of the Caribbean. Its presence in Spanish highlights the linguistic legacy of indigenous cultures in the Americas, particularly in regions like Cuba where the term remains in use. The adoption of this Taíno-derived word into Spanish vocabulary reflects the historical contact between Spanish colonizers and the indigenous populations of the Caribbean. It serves as a linguistic reminder of the pre-Columbian history of the region and the enduring influence of Taíno culture on local language and material culture.",
+  "facts": [
+    {
+      "text": "The Spanish word bohío is derived from the Taíno word *bohi.",
+      "source_url": "https://en.wiktionary.org/wiki/bohío#Spanish"
+    },
+    {
+      "text": "Spanish is a Romance language that evolved from Vulgar Latin spoken on the Iberian Peninsula, originating in the Kingdom of Castile.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+    },
+    {
+      "text": "Spanish is the world's second-most spoken native language after Mandarin Chinese and has more than 520 million native speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+    }
+  ],
+  "related_english": [
+    "hut",
+    "thatched house"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bohío",
+      "url": "https://en.wiktionary.org/wiki/bohío#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93026250
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified",
+      "unsupported: meaning: a traditional thatched hut",
+      "unsupported: culture: The word bohío refers to a traditional thatched hut, a structure historically as",
+      "unsupported: culture: Its presence in Spanish highlights the linguistic legacy of indigenous cultures ",
+      "unsupported: culture: The adoption of this Taíno-derived word into Spanish vocabulary reflects the his",
+      "unsupported: culture: It serves as a linguistic reminder of the pre-Columbian history of the region an",
+      "unsupported: regions: Cuba"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "godhuli-hin",
+  "word": "गोधूलि",
+  "transliteration": "godhūli",
+  "ipa": "/ɡoː.d̪ʱuː.liː/",
+  "part_of_speech": "noun",
+  "meaning": "dusk; twilight, evening twilight",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "iso639_3": "hin",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 345 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "गोधूलि",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Borrowed from Sanskrit गोधूलि (godhūli)."
+    },
+    {
+      "form": "गोधूलि",
+      "language": "Hindi",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word godhūli belongs to Modern Standard Hindi, an Indo-Aryan language of the Indo-European family written in the Devanagari script. It serves as a lingua franca across much of North, Central, East, Western, and Northeast India, excluding South India. Hindi is an official language in ten states and six union territories, and is one of the 22 scheduled languages of the Republic of India. It is mutually intelligible with standard Urdu, forming the common base known as Hindi–Urdu or Hindustani. Hindi is the fourth-most-spoken first language globally and the fastest-growing language in India.",
+  "facts": [
+    {
+      "text": "The Hindi word godhūli means dusk or evening twilight.",
+      "source_url": "https://en.wiktionary.org/wiki/गोधूलि#Hindi"
+    },
+    {
+      "text": "Hindi is an Indo-Aryan language written in the Devanagari script and is an official language of India.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    },
+    {
+      "text": "Hindi is the fourth-most-spoken first language in the world and the fastest-growing language of India.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    }
+  ],
+  "related_english": [
+    "dusk",
+    "twilight",
+    "evening twilight"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — गोधूलि",
+      "url": "https://en.wiktionary.org/wiki/गोधूलि#Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 91340412
+    },
+    {
+      "title": "Wikipedia — Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389697318
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

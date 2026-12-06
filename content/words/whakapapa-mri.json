@@ -1,0 +1,97 @@
+{
+  "id": "whakapapa-mri",
+  "word": "whakapapa",
+  "transliteration": "whakapapa",
+  "ipa": "/ɸakaˈpapa/ [fɐkɐˈpɐpɐ]",
+  "part_of_speech": "noun",
+  "meaning": "Genealogy, genealogical table, descent, lineage.",
+  "literal_meaning": "layering",
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mri",
+    "family_path": [
+      "Austronesian",
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 190,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -41.7,
+      "lon": 172.7
+    }
+  ],
+  "continent": "Oceania",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "papa",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "Meaning 'flat and broad; a layer'."
+    },
+    {
+      "stage": 2,
+      "form": "whaka-",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "Causative prefix."
+    },
+    {
+      "stage": 3,
+      "form": "whakapapa",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "Compound meaning 'to lay one upon another, to layer', later broadened to genealogy."
+    }
+  ],
+  "culture": "In Māori culture, whakapapa is a foundational concept that links individuals to their ancestors, the land, and their tribal groupings. It is considered one of the greatest taonga, or cultural treasures, of the Māori people. The recitation of whakapapa is not merely a linear tracing of generations but also involves lateral connections, allowing experts to place oneself in a wider context and affirm one's identity and mana. This practice is integral to Māori performing arts and oral traditions, including karakia, whaikōrero, and waiata, serving as a vital means of preserving history and social structure.",
+  "facts": [
+    {
+      "text": "Whakapapa is a form of genealogy in Māori culture that links individuals to land and tribal groupings, proclaiming identity and mana.",
+      "source_url": "https://en.wikipedia.org/wiki/Whakapapa"
+    },
+    {
+      "text": "Whakapapa is derived from the causative prefix whaka- and papa, meaning 'flat and broad; a layer', with a semantic broadening similar to the Malay word lapisan.",
+      "source_url": "https://en.wiktionary.org/wiki/whakapapa#Māori"
+    }
+  ],
+  "related_english": [
+    "genealogy",
+    "lineage",
+    "descent"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — whakapapa",
+      "url": "https://en.wiktionary.org/wiki/whakapapa#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 93589920
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389305506
+    },
+    {
+      "title": "Wikipedia — Whakapapa",
+      "url": "https://en.wikipedia.org/wiki/Whakapapa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387111244
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

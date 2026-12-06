@@ -1,0 +1,104 @@
+{
+  "id": "feierabend-deu",
+  "word": "Feierabend",
+  "transliteration": "Feierabend",
+  "ipa": "/ˈfaɪ̯ərˌaːbənt/",
+  "part_of_speech": "noun",
+  "meaning": "Quitting time, hometime; the workday's end and the evening following it, used for relaxation or leisure.",
+  "literal_meaning": "celebration evening",
+  "example": null,
+  "language": {
+    "name": "German",
+    "native_name": "Deutsch",
+    "iso639_3": "deu",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 95 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DE",
+      "name": "Germany",
+      "lat": 51.1,
+      "lon": 10.3
+    },
+    {
+      "country_iso2": "AT",
+      "name": "Austria",
+      "lat": 47.6,
+      "lon": 14.1
+    },
+    {
+      "country_iso2": "CH",
+      "name": "Switzerland",
+      "lat": 46.8,
+      "lon": 8.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Feier",
+      "language": "German",
+      "era": "unknown",
+      "note": "Meaning 'celebration'."
+    },
+    {
+      "stage": 2,
+      "form": "Abend",
+      "language": "German",
+      "era": "unknown",
+      "note": "Meaning 'evening'."
+    },
+    {
+      "stage": 3,
+      "form": "Feierabend",
+      "language": "German",
+      "era": "16th century",
+      "note": "Compound of Feier and Abend, taking on its current meaning of the end of the workday."
+    }
+  ],
+  "culture": "Feierabend refers to the time after work when one can relax. The term combines 'Feier' (celebration) and 'Abend' (evening), reflecting a cultural view of the evening as a time for celebration or leisure after the labor of the day. Originally related to Vorabend (eve), the word shifted to its modern sense in the 16th century. It is a significant concept in German-speaking countries, marking the boundary between professional duties and personal time.",
+  "facts": [
+    {
+      "text": "Feierabend is derived from Feier (celebration) and Abend (evening), or feiern (to celebrate) and Abend (evening).",
+      "source_url": "https://en.wiktionary.org/wiki/Feierabend#German"
+    },
+    {
+      "text": "The word originally meant the evening before a holiday but took on its current meaning of quitting time and leisure in the 16th century.",
+      "source_url": "https://en.wiktionary.org/wiki/Feierabend#German"
+    }
+  ],
+  "related_english": [
+    "quitting time",
+    "hometime",
+    "end of the workday"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Feierabend",
+      "url": "https://en.wiktionary.org/wiki/Feierabend#German",
+      "license": "CC BY-SA 4.0",
+      "revid": 92700359
+    },
+    {
+      "title": "Wikipedia — German language",
+      "url": "https://en.wikipedia.org/wiki/German language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388632188
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

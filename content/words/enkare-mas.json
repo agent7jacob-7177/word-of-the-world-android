@@ -1,0 +1,91 @@
+{
+  "id": "enkare-mas",
+  "word": "enkare",
+  "transliteration": "enkare",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "water, river",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Maasai",
+    "native_name": "ɔl Maa",
+    "iso639_3": "mas",
+    "family_path": [
+      "Nilotic",
+      "Eastern Nilotic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    },
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3,
+      "lon": 34.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*-k₃ar-ɛ",
+      "language": "Proto-Nilotic",
+      "era": "unknown",
+      "note": "Inherited from Proto-Nilotic *-k₃ar-ɛ (“river, water”)."
+    },
+    {
+      "form": "enkare",
+      "language": "Maasai",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The Maasai language, also known as Maa or ɔl Maa, is an Eastern Nilotic language spoken by approximately 1.5 million people in Southern Kenya and Northern Tanzania. The term \"Maa\" refers to both the language and the culture, while \"Maasai\" specifically denotes the people who speak it. This language is closely related to other Maa varieties, including Samburu, Chamus, and Parakuyu. Historically, the Maasai, Samburu, il-Chamus, and Parakuyu peoples are related and all refer to their language as ɔl Maa.",
+  "facts": [
+    {
+      "text": "The word enkare means water or river.",
+      "source_url": "https://en.wiktionary.org/wiki/enkare#Maasai"
+    },
+    {
+      "text": "The word enkare is inherited from Proto-Nilotic *-k₃ar-ɛ meaning 'river, water'.",
+      "source_url": "https://en.wiktionary.org/wiki/enkare#Maasai"
+    }
+  ],
+  "related_english": [
+    "water",
+    "river"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — enkare",
+      "url": "https://en.wiktionary.org/wiki/enkare#Maasai",
+      "license": "CC BY-SA 4.0",
+      "revid": 89714293
+    },
+    {
+      "title": "Wikipedia — Maasai language",
+      "url": "https://en.wikipedia.org/wiki/Maasai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1379481778
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

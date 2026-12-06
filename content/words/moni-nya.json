@@ -1,0 +1,96 @@
+{
+  "id": "moni-nya",
+  "word": "moni",
+  "transliteration": "moni",
+  "ipa": "/ˈmó.ni/",
+  "part_of_speech": "interjection",
+  "meaning": "A greeting used to say hello.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Chichewa",
+    "native_name": "Chichewa",
+    "iso639_3": "nya",
+    "family_path": [
+      "Niger-Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MW",
+      "name": "Malawi",
+      "lat": -13.2,
+      "lon": 34.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "morning",
+      "language": "English",
+      "era": "unknown",
+      "note": "Unknown; possibilities include English morning (short for good morning), or a worn-down form of kuona ('to see') or moyoni ('life to you')."
+    },
+    {
+      "stage": 2,
+      "form": "kuona",
+      "language": "Chichewa",
+      "era": "unknown",
+      "note": "Possibly a worn-down form meaning 'to see'."
+    },
+    {
+      "stage": 3,
+      "form": "moyoni",
+      "language": "Chichewa",
+      "era": "unknown",
+      "note": "Possibly a worn-down form meaning 'life to you'."
+    }
+  ],
+  "culture": "Chichewa, also known as Chewa, is a Bantu language spoken by approximately 7 million people in Malawi, Eastern Zambia, and the Tete province of Mozambique. In Malawi, the name was officially changed from Chinyanja to Chichewa in 1968 at the insistence of President Hastings Kamuzu Banda, and it remains the most commonly used name today. The language belongs to the Guthrie Zone N group, sharing ties with Tumbuka, Sena, and Nsenga. Historically, only Chewa and Tumbuka served as official languages alongside English in government and schools. However, Tumbuka lost its official status in 1968 due to a 'one nation, one language' policy, leading to its removal from curricula and media until multi-party democracy returned in 1994.",
+  "facts": [
+    {
+      "text": "The etymology of moni is unknown, with possibilities including English morning (short for good morning), or a worn-down form of kuona ('to see') or moyoni ('life to you').",
+      "source_url": "https://en.wiktionary.org/wiki/moni#Chichewa"
+    },
+    {
+      "text": "Moni is defined as a greeting meaning hello in Chichewa.",
+      "source_url": "https://en.wiktionary.org/wiki/moni#Chichewa"
+    }
+  ],
+  "related_english": [
+    "hello",
+    "good morning"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — moni",
+      "url": "https://en.wiktionary.org/wiki/moni#Chichewa",
+      "license": "CC BY-SA 4.0",
+      "revid": 96136740
+    },
+    {
+      "title": "Wikipedia — Chewa language",
+      "url": "https://en.wikipedia.org/wiki/Chewa language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376712434
+    },
+    {
+      "title": "Wikipedia — Moni",
+      "url": "https://en.wikipedia.org/wiki/Moni",
+      "license": "CC BY-SA 4.0",
+      "revid": 1358351706
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

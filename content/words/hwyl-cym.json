@@ -1,0 +1,115 @@
+{
+  "id": "hwyl-cym",
+  "word": "hwyl",
+  "transliteration": "hwyl",
+  "ipa": "/huːɨ̯l/",
+  "part_of_speech": "noun",
+  "meaning": "sail; mood; journey, route, progress, success; fun; fervour, ecstatic inspiration; goodbye",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Welsh",
+    "native_name": "Cymraeg",
+    "iso639_3": "cym",
+    "family_path": [
+      "Celtic",
+      "Brittonic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 845,200"
+  },
+  "regions": [
+    {
+      "country_iso2": "GB",
+      "name": "Wales",
+      "lat": 53.9,
+      "lon": -2.9
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*seglą",
+      "language": "Proto-Germanic",
+      "era": "unknown",
+      "note": "Meaning 'sail'."
+    },
+    {
+      "stage": 2,
+      "form": "segl",
+      "language": "Old Norse",
+      "era": "unknown",
+      "note": "Cognate with Old English seġl."
+    },
+    {
+      "stage": 3,
+      "form": "huil",
+      "language": "Old Welsh",
+      "era": "unknown",
+      "note": "Early form of the word."
+    },
+    {
+      "stage": 4,
+      "form": "hwyl",
+      "language": "Middle Welsh",
+      "era": "unknown",
+      "note": "Intermediate form."
+    },
+    {
+      "stage": 5,
+      "form": "hwyl",
+      "language": "Welsh",
+      "era": "modern",
+      "note": "Modern word with extended meanings including mood and fun, possibly influenced by gŵyl."
+    }
+  ],
+  "culture": "The Welsh word hwyl is notable for its semantic range, connecting the physical concept of a ship's sail to abstract ideas of mood, fun, and fervour. Originally referring to a sail, the term evolved to describe successful progress or a journey, likely metaphorically linking the movement of a ship to personal advancement. In Welsh culture, hwyl also captures a specific type of ecstatic inspiration, particularly associated with Nonconformist preachers, reflecting the historical influence of religious revivalism. Additionally, the word serves as a casual farewell, similar to 'goodbye'. This polysemy illustrates how Welsh vocabulary can intertwine maritime history, social interaction, and emotional expression within a single term.",
+  "facts": [
+    {
+      "text": "Welsh is a Celtic language of the Brittonic subgroup native to the Welsh people, spoken natively in Wales by about 18% of the population.",
+      "source_url": "https://en.wikipedia.org/wiki/Welsh language"
+    },
+    {
+      "text": "According to survey data from June 2026, an estimated 845,200 people aged three or over in Wales could speak Welsh.",
+      "source_url": "https://en.wikipedia.org/wiki/Welsh language"
+    },
+    {
+      "text": "The word hwyl derives from Middle Welsh hwyl, which comes from Old Welsh huil, ultimately from Proto-Germanic *seglą meaning 'sail'.",
+      "source_url": "https://en.wiktionary.org/wiki/hwyl#Welsh"
+    },
+    {
+      "text": "Hwyl is used in Welsh to mean mood, fun, fervour, and as a form of goodbye, with some meanings possibly influenced by the word gŵyl (holiday, feast).",
+      "source_url": "https://en.wiktionary.org/wiki/hwyl#Welsh"
+    }
+  ],
+  "related_english": [
+    "sail",
+    "mood",
+    "fun",
+    "fervour",
+    "goodbye"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — hwyl",
+      "url": "https://en.wiktionary.org/wiki/hwyl#Welsh",
+      "license": "CC BY-SA 4.0",
+      "revid": 93458048
+    },
+    {
+      "title": "Wikipedia — Welsh language",
+      "url": "https://en.wikipedia.org/wiki/Welsh language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389595534
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

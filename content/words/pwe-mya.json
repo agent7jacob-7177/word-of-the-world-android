@@ -1,0 +1,83 @@
+{
+  "id": "pwe-mya",
+  "word": "ပွဲ",
+  "transliteration": "pwè",
+  "ipa": "/pwɛ́/",
+  "part_of_speech": "noun",
+  "meaning": "public function; communal event; mass celebration; festival",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Burmese",
+    "native_name": "မြန်မာဘာသာ",
+    "iso639_3": "mya",
+    "family_path": [
+      "Sino-Tibetan",
+      "Tibeto-Burman",
+      "Lolo-Burmese"
+    ],
+    "script": "Myanmar",
+    "speakers_approx": "about 42.9 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MM",
+      "name": "Myanmar",
+      "lat": 21.0,
+      "lon": 96.5
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ပွဲ",
+      "language": "Burmese",
+      "era": "unknown",
+      "note": "Uncertain etymology; suggested by Benedict to be a Pali borrowing, though no source word is given."
+    }
+  ],
+  "culture": "In Myanmar, the word ပွဲ (pwè) refers to a broad range of public occasions, from communal festivals and mass celebrations to public performances and even specific dishes in a meal. Burmese is the official language and lingua franca of the country, spoken by the majority of the population as a first or second language. It is a tonal, pitch-register, and syllable-timed language belonging to the Lolo-Burmese grouping of the Sino-Tibetan family. The language uses the Burmese script, which descends from a Brahmic script, and is one of only four Tibeto-Burman languages with an old written tradition. Public events described by this term are central to social life, reflecting the communal nature of Burmese culture.",
+  "facts": [
+    {
+      "text": "Burmese is a tonal, pitch-register, and syllable-timed language, largely monosyllabic and agglutinative with a subject–object–verb word order.",
+      "source_url": "https://en.wikipedia.org/wiki/Burmese language"
+    },
+    {
+      "text": "Burmese is one of four Tibeto-Burman languages with an old written tradition, the other three being Tibetan, Meitei, and Newar.",
+      "source_url": "https://en.wikipedia.org/wiki/Burmese language"
+    },
+    {
+      "text": "The word ပွဲ means public function, communal event, mass celebration, festival, or public entertainment.",
+      "source_url": "https://en.wiktionary.org/wiki/ပွဲ#Burmese"
+    }
+  ],
+  "related_english": [
+    "festival",
+    "celebration",
+    "public function",
+    "fair"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ပွဲ",
+      "url": "https://en.wiktionary.org/wiki/ပွဲ#Burmese",
+      "license": "CC BY-SA 4.0",
+      "revid": 87518657
+    },
+    {
+      "title": "Wikipedia — Burmese language",
+      "url": "https://en.wikipedia.org/wiki/Burmese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388204808
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "okapi-mxh",
+  "word": "okapi",
+  "transliteration": "okapi",
+  "ipa": "/ə(ʊ)ˈkɑːpi/",
+  "part_of_speech": "noun",
+  "meaning": "A ruminant found in the rainforests of the Congo, related to the giraffe but with a much shorter neck, a reddish-brown coat, and zebra-like stripes on the hindquarters.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mbuba",
+    "native_name": "Mbuba",
+    "iso639_3": "mxh",
+    "family_path": [
+      "Niger-Congo"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "CD",
+      "name": "Democratic Republic of the Congo",
+      "lat": -2.9,
+      "lon": 23.6
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "okapi",
+      "language": "Mbuba",
+      "era": "unknown",
+      "note": "The word was borrowed into English from Mvuba okapi."
+    }
+  ],
+  "culture": "The word okapi originates from the Mbuba language, spoken in the Democratic Republic of the Congo. It refers to a unique mammal endemic to the northeast region of the country, also known as the forest giraffe or zebra giraffe. Although it has striped markings reminiscent of zebras, it is most closely related to the giraffe, being one of only two living members of the family Giraffidae. The okapi inhabits canopy forests at elevations of 500–1,500 meters. It is classified as endangered due to threats such as habitat loss from logging and human settlement, as well as illegal mining and hunting. The Okapi Conservation Project was established in 1987 to protect these populations.",
+  "facts": [
+    {
+      "text": "The okapi (Okapia johnstoni) is an artiodactyl mammal endemic to the northeast Democratic Republic of the Congo.",
+      "source_url": "https://en.wikipedia.org/wiki/Okapi"
+    },
+    {
+      "text": "The okapi is classified as endangered on the IUCN Red List, with major threats including habitat loss and illegal mining.",
+      "source_url": "https://en.wikipedia.org/wiki/Okapi"
+    },
+    {
+      "text": "The word okapi was borrowed into English from Mvuba okapi.",
+      "source_url": "https://en.wiktionary.org/wiki/okapi#English"
+    }
+  ],
+  "related_english": [
+    "forest giraffe",
+    "zebra giraffe"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — okapi",
+      "url": "https://en.wiktionary.org/wiki/okapi#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 95553558
+    },
+    {
+      "title": "Wikipedia — Mbuba language",
+      "url": "https://en.wikipedia.org/wiki/Mbuba language",
+      "license": "CC BY-SA 4.0",
+      "revid": 0
+    },
+    {
+      "title": "Wikipedia — Okapi",
+      "url": "https://en.wikipedia.org/wiki/Okapi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389119103
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "unsupported: language.family_path[0]: Niger-Congo"
+    ]
+  }
+}

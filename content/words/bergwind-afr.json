@@ -1,0 +1,101 @@
+{
+  "id": "bergwind-afr",
+  "word": "bergwind",
+  "transliteration": "bergwind",
+  "ipa": "/ˈbɛrχ.vənt/",
+  "part_of_speech": "noun",
+  "meaning": "A bergwind.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Afrikaans",
+    "native_name": "Afrikaans",
+    "iso639_3": "afr",
+    "family_path": [
+      "West Germanic",
+      "Dutch"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "berg",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "From Dutch bergwind."
+    },
+    {
+      "stage": 2,
+      "form": "wind",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "Equivalent to berg + wind."
+    },
+    {
+      "stage": 3,
+      "form": "bergwind",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "Compound of berg and wind"
+    },
+    {
+      "stage": 4,
+      "form": "bergwind",
+      "language": "Afrikaans",
+      "era": "late 19th century",
+      "note": "Borrowed from Dutch"
+    }
+  ],
+  "culture": "Afrikaans is a West Germanic language spoken primarily in South Africa and Namibia, with smaller communities in Botswana, Zambia, Zimbabwe, Argentina, and among the diaspora in Australia, New Zealand, North America, and the United Kingdom. It emerged in the late 19th century as a fusion of Dutch dialects, mainly Hollandic and Zeelandic, brought by Dutch settlers since the 17th century, and Dutch-based creole languages spoken by Khoisan, Nguni, and Coloured peoples. As one of South Africa's 12 official languages, it is the third most spoken home language. By 2022, it was spoken by an estimated 6.3 million people, representing 10.6% of the population. Although it has adopted words from German, Malay, and Khoisan languages, approximately 90 to 95% of its vocabulary remains of Dutch origin, maintaining a high degree of mutual intelligibility with Dutch, particularly in written form.",
+  "facts": [
+    {
+      "text": "The word is derived from Dutch bergwind, equivalent to berg plus wind.",
+      "source_url": "https://en.wiktionary.org/wiki/bergwind#Afrikaans"
+    },
+    {
+      "text": "Afrikaans is spoken in South Africa, Namibia, and to a lesser extent Botswana, Zambia, Zimbabwe, Argentina, and among the diaspora.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "In 2022, Afrikaans was spoken by an estimated 6.3 million people, representing 10.6% of South Africa's population.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    }
+  ],
+  "related_english": [
+    "mountain wind",
+    "berg wind"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bergwind",
+      "url": "https://en.wiktionary.org/wiki/bergwind#Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 89424108
+    },
+    {
+      "title": "Wikipedia — Afrikaans",
+      "url": "https://en.wikipedia.org/wiki/Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387606588
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

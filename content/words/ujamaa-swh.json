@@ -1,0 +1,111 @@
+{
+  "id": "ujamaa-swh",
+  "word": "ujamaa",
+  "transliteration": "ujamaa",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "brotherhood; socialism",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3,
+      "lon": 34.8
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "jamaa",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "From u- (“-ness”) + jamaa (“family”)."
+    },
+    {
+      "stage": 2,
+      "form": "u-",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "The prefix indicating '-ness' or a state of being."
+    },
+    {
+      "stage": 3,
+      "form": "ujamaa",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "The modern word formed by combining the prefix and root, meaning brotherhood or familyhood."
+    }
+  ],
+  "culture": "Ujamaa is a socialist ideology that formed the basis of Julius Nyerere's social and economic development policies in Tanzania after it gained independence from the United Kingdom in 1961. More broadly, the term may mean cooperative economics, defined as local people cooperating with each other to provide for the essentials of living, or building and maintaining businesses to profit from them together. In 1965, activist Maulana Karenga adopted the idea of ujamaa as one of seven principles (Nguzo Saba), which became the focus of the new holiday Kwanzaa a year later. Swahili, the language in which this term originates, is a Bantu language originally spoken by the Swahili people primarily in Tanzania, Kenya, and Mozambique. It serves as a lingua franca in the East African region and is one of the working languages of the African Union.",
+  "facts": [
+    {
+      "text": "Ujamaa is a socialist ideology that formed the basis of Julius Nyerere's social and economic development policies in Tanzania after it gained independence from the United Kingdom in 1961.",
+      "source_url": "https://en.wikipedia.org/wiki/Ujamaa"
+    },
+    {
+      "text": "Swahili is a Bantu language originally spoken by the Swahili people, who are found primarily in Tanzania, Kenya, and Mozambique along the East African coast.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "Estimates of the number of Swahili speakers, including both native and second-language speakers, generally range from 40 million to 200 million.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "Activist Maulana Karenga adopted the idea of ujamaa as one of seven principles (Nguzo Saba) in 1965, which formed the focus of the new holiday Kwanzaa a year later.",
+      "source_url": "https://en.wikipedia.org/wiki/Ujamaa"
+    }
+  ],
+  "related_english": [
+    "brotherhood",
+    "socialism",
+    "cooperative economics"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ujamaa",
+      "url": "https://en.wiktionary.org/wiki/ujamaa#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 94575680
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    },
+    {
+      "title": "Wikipedia — Ujamaa",
+      "url": "https://en.wikipedia.org/wiki/Ujamaa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383333299
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

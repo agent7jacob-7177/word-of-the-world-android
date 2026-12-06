@@ -1,0 +1,103 @@
+{
+  "id": "nandu-spa",
+  "word": "ñandú",
+  "transliteration": "ñandú",
+  "ipa": "/ɲanˈdu/",
+  "part_of_speech": "noun",
+  "meaning": "American ostrich, rhea, nandu",
+  "literal_meaning": "big spider",
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "UY",
+      "name": "Uruguay",
+      "lat": -32.8,
+      "lon": -56.0
+    }
+  ],
+  "continent": "South America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ñandu guasu",
+      "language": "Paraguayan Guarani",
+      "era": "unknown",
+      "note": "Literally 'big spider', referring to the similarity between the rhea's hair and that of hairy spiders of the Amazon Basin."
+    },
+    {
+      "stage": 2,
+      "form": "ñandú",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Borrowed from Paraguayan Guarani."
+    }
+  ],
+  "culture": "The Spanish word ñandú is a direct borrowing from Paraguayan Guarani, reflecting the linguistic contact between Spanish and indigenous languages in South America. The term literally translates to 'big spider', a name likely derived from the visual similarity between the rhea's feathers and the hairy spiders found in the Amazon Basin. This etymology highlights how local fauna influenced vocabulary in the region. The rhea itself is a significant South American ratite, a flightless bird related to ostriches and emus. It is a popular livestock and pet, often kept on farms and ranches across North and South America as well as Europe. The word serves as a linguistic bridge, preserving indigenous naming conventions within the Spanish lexicon.",
+  "facts": [
+    {
+      "text": "The Spanish word ñandú is borrowed from Paraguayan Guarani ñandu guasu, literally meaning 'big spider'.",
+      "source_url": "https://en.wiktionary.org/wiki/ñandú#Spanish"
+    },
+    {
+      "text": "Spanish is a Romance language that evolved from Vulgar Latin and is spoken by more than 640 million people total.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+    },
+    {
+      "text": "The rhea, also known as the ñandú, is a South American ratite distantly related to ostriches and emus.",
+      "source_url": "https://en.wikipedia.org/wiki/Rhea (bird)"
+    },
+    {
+      "text": "Rheas are fairly popular livestock and pets, regularly kept and bred on farms and ranches mainly in North and South America and Europe.",
+      "source_url": "https://en.wikipedia.org/wiki/Rhea (bird)"
+    }
+  ],
+  "related_english": [
+    "rhea",
+    "American ostrich",
+    "nandu"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ñandú",
+      "url": "https://en.wiktionary.org/wiki/ñandú#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95631948
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    },
+    {
+      "title": "Wikipedia — Rhea (bird)",
+      "url": "https://en.wikipedia.org/wiki/Rhea (bird)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385979167
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified",
+      "unsupported: regions: Uruguay"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "leil-ekk",
+  "word": "leil",
+  "transliteration": "leil",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "steam or vapour created from water being thrown on a hot surface; heat; soul, spirit; life, life-force",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Estonian",
+    "native_name": "eesti keel",
+    "iso639_3": "ekk",
+    "family_path": [
+      "Uralic",
+      "Finnic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1.1 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "EE",
+      "name": "Estonia",
+      "lat": 58.6,
+      "lon": 25.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*lewle",
+      "language": "Proto-Finno-Ugric",
+      "era": "unknown",
+      "note": "Meaning 'spirit, soul'."
+    },
+    {
+      "stage": 2,
+      "form": "*leülü",
+      "language": "Proto-Finnic",
+      "era": "unknown",
+      "note": "Derived from Proto-Finno-Ugric *lewle."
+    },
+    {
+      "stage": 3,
+      "form": "leil",
+      "language": "Estonian",
+      "era": "unknown",
+      "note": "Modern Estonian word derived from Proto-Finnic *leülü."
+    }
+  ],
+  "culture": "In Estonia, the concept of leil is central to the traditional sauna culture, where steam is created by throwing water onto hot stones. This practice is not merely about hygiene but is deeply tied to the word's historical meaning of 'spirit' or 'soul'. The etymology traces back to Proto-Finno-Ugric roots meaning 'spirit, soul', reflecting an ancient connection between physical heat and spiritual vitality. Today, leil represents both the physical sensation of sauna steam and the broader cultural value placed on health and well-being through bathing traditions.",
+  "facts": [
+    {
+      "text": "The word leil comes from Proto-Finnic *leülü, which originates from Proto-Finno-Ugric *lewle meaning 'spirit, soul'.",
+      "source_url": "https://en.wiktionary.org/wiki/leil#Estonian"
+    },
+    {
+      "text": "Leil refers to steam or vapour created from water being thrown on a hot surface, as well as heat, soul, spirit, or life-force.",
+      "source_url": "https://en.wiktionary.org/wiki/leil#Estonian"
+    }
+  ],
+  "related_english": [
+    "steam",
+    "sauna",
+    "vapor"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — leil",
+      "url": "https://en.wiktionary.org/wiki/leil#Estonian",
+      "license": "CC BY-SA 4.0",
+      "revid": 84840955
+    },
+    {
+      "title": "Wikipedia — Estonian language",
+      "url": "https://en.wikipedia.org/wiki/Estonian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388436836
+    },
+    {
+      "title": "Wikipedia — Leil",
+      "url": "https://en.wikipedia.org/wiki/Leil",
+      "license": "CC BY-SA 4.0",
+      "revid": 1321568470
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

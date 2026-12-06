@@ -1,0 +1,114 @@
+{
+  "id": "balafon-mnk",
+  "word": "balafon",
+  "transliteration": "balafon",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A wooden-keyed percussion idiophone of West Africa that is struck with two padded sticks.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mandinka",
+    "native_name": "Mandinka kaŋo",
+    "iso639_3": "mnk",
+    "family_path": [
+      "Mande",
+      "Manding"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 2.1 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GN",
+      "name": "Guinea",
+      "lat": 10.4,
+      "lon": -11.1
+    },
+    {
+      "country_iso2": "SN",
+      "name": "Senegal",
+      "lat": 14.4,
+      "lon": -14.5
+    },
+    {
+      "country_iso2": "GM",
+      "name": "The Gambia",
+      "lat": 13.5,
+      "lon": -15.4
+    },
+    {
+      "country_iso2": "GW",
+      "name": "Guinea-Bissau",
+      "lat": 12.0,
+      "lon": -15.1
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "balafoŋo",
+      "language": "Mandinka",
+      "era": "unknown",
+      "note": "The English word is derived from the Mandinka term balafoŋo."
+    },
+    {
+      "form": "balafon",
+      "language": "Mandinka",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The balafon is a gourd-resonated xylophone closely associated with the Mandinka people, particularly the Guinean branch of the ethnic group, as well as neighboring Mandé, Bwaba, Bobo, Senoufo, and Gur peoples across West Africa. Its name likely combines the Mandinka word bála with fóo, meaning 'to say' or 'method of saying', or potentially the Greek root phono. This instrument represents a significant cultural artifact in the region, serving as a wooden-keyed percussion idiophone struck with padded sticks.",
+  "facts": [
+    {
+      "text": "The balafon is a gourd-resonated xylophone, a type of struck idiophone.",
+      "source_url": "https://en.wikipedia.org/wiki/Balafon"
+    },
+    {
+      "text": "The common name balafon is likely a European coinage combining its Mandinka name bála with the word fóo meaning 'to say / method of saying' or the Greek root phono.",
+      "source_url": "https://en.wikipedia.org/wiki/Balafon"
+    },
+    {
+      "text": "The balafon is closely associated with the Mandinka ethnic group but is now found across West Africa from Guinea, Burkina Faso, and Mali.",
+      "source_url": "https://en.wikipedia.org/wiki/Balafon"
+    }
+  ],
+  "related_english": [
+    "xylophone",
+    "idiophone",
+    "percussion"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — balafon",
+      "url": "https://en.wiktionary.org/wiki/balafon#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 94547248
+    },
+    {
+      "title": "Wikipedia — Mandinka language",
+      "url": "https://en.wikipedia.org/wiki/Mandinka language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385125906
+    },
+    {
+      "title": "Wikipedia — Balafon",
+      "url": "https://en.wikipedia.org/wiki/Balafon",
+      "license": "CC BY-SA 4.0",
+      "revid": 1373655721
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

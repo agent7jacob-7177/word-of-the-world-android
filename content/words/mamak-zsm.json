@@ -1,0 +1,90 @@
+{
+  "id": "mamak-zsm",
+  "word": "mamak",
+  "transliteration": "mamak",
+  "ipa": "/ˈmamak/ [ˈma.maʔ]",
+  "part_of_speech": "noun",
+  "meaning": "a maternal uncle or elder brother; the male head of a household; a Tamil Muslim; a roadside stall or restaurant that sells Muslim Tamil or Malay cuisine",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malay",
+    "native_name": "Bahasa Melayu",
+    "iso639_3": "zsm",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin, Jawi",
+    "speakers_approx": "about 90 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MY",
+      "name": "Malaysia",
+      "lat": 3.7,
+      "lon": 109.7
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*ama-h",
+      "language": "Proto-Austronesian",
+      "era": "unknown",
+      "note": "Borrowed from Tamil மாமா (māmā). Compare Telugu மாம (māma)."
+    },
+    {
+      "stage": 2,
+      "form": "māma",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Borrowed from Sanskrit मामा (māmā). Compare Hindi मामा (māmā), Marathi मामा (māmā)."
+    },
+    {
+      "stage": 3,
+      "form": "māmā",
+      "language": "Tamil",
+      "era": "unknown",
+      "note": "Inherited from Proto-Malayic *mama(ʔ), from Proto-Austronesian *ama-h. Compare Temuan mamak, Kerinci mamak, Kubu mamok, Tagalog mama."
+    }
+  ],
+  "culture": "The term mamak belongs to the Malay language, an Austronesian pluricentric macrolanguage native to Maritime Southeast Asia and the Malay Peninsula. It is an official language in Brunei, Malaysia, and Singapore, and serves as the unifying language in Indonesia. Malay is spoken by approximately 80 million people as a first language. Within this linguistic context, mamak refers to a roadside stall or restaurant selling Muslim Tamil or Malay cuisine, as well as to Tamil Muslims, reflecting the diverse ethnic and culinary landscape of the region.",
+  "facts": [
+    {
+      "text": "The word mamak is defined as a roadside stall or restaurant that sells Muslim Tamil or Malay cuisine.",
+      "source_url": "https://en.wiktionary.org/wiki/mamak#Malay"
+    },
+    {
+      "text": "The etymology of mamak includes inheritance from Proto-Malayic *mama(ʔ), from Proto-Austronesian *ama-h.",
+      "source_url": "https://en.wiktionary.org/wiki/mamak#Malay"
+    }
+  ],
+  "related_english": [
+    "maternal uncle",
+    "Tamil Muslim",
+    "roadside stall"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mamak",
+      "url": "https://en.wiktionary.org/wiki/mamak#Malay",
+      "license": "CC BY-SA 4.0",
+      "revid": 96173155
+    },
+    {
+      "title": "Wikipedia — Malay language",
+      "url": "https://en.wikipedia.org/wiki/Malay language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389400934
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "fohn-deu",
+  "word": "Föhn",
+  "transliteration": "Föhn",
+  "ipa": "/føːn/",
+  "part_of_speech": "noun",
+  "meaning": "A warm, dry downslope wind in the lee of a mountain range; a hair dryer",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "German",
+    "native_name": "Deutsch",
+    "iso639_3": "deu",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 95 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DE",
+      "name": "Germany",
+      "lat": 51.1,
+      "lon": 10.3
+    },
+    {
+      "country_iso2": "AT",
+      "name": "Austria",
+      "lat": 47.6,
+      "lon": 14.1
+    },
+    {
+      "country_iso2": "CH",
+      "name": "Switzerland",
+      "lat": 46.8,
+      "lon": 8.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Favōnius",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "A Roman wind god, also meaning 'west wind'."
+    },
+    {
+      "stage": 2,
+      "form": "favōnius",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "Meaning 'west wind', from which Vulgar Latin faōnius was an alteration."
+    },
+    {
+      "stage": 3,
+      "form": "faōnius",
+      "language": "Vulgar Latin",
+      "era": "unknown",
+      "note": "An alteration of Latin favōnius."
+    },
+    {
+      "stage": 4,
+      "form": "phonno",
+      "language": "Old High German",
+      "era": "unknown",
+      "note": "The Old High German ancestor of the modern word."
+    },
+    {
+      "stage": 5,
+      "form": "Föhn",
+      "language": "German",
+      "era": "modern",
+      "note": "The modern German word for the warm wind or a hair dryer."
+    }
+  ],
+  "culture": "The word Föhn refers to a specific meteorological phenomenon: a warm, dry downslope wind that occurs on the leeward side of mountains. In regions like Switzerland, southern Germany, and Austria, this wind significantly influences the local climate, raising temperatures by up to 14 °C in just a few hours. This effect allows for a warmer climate in these areas despite their latitude, as moist winds from the Mediterranean blow over the Alps. The term is deeply embedded in the daily lives of people in these Alpine regions, where the arrival of the Föhn is a notable weather event. Additionally, the word has acquired a secondary meaning in modern German for a hair dryer, a usage that has been influenced by the trademark Fön, which remains in use as an alternative spelling for this household appliance.",
+  "facts": [
+    {
+      "text": "A Foehn is a type of dry, relatively warm downslope wind in the lee of a mountain range, resulting from the adiabatic warming of air that has dropped most of its moisture on windward slopes.",
+      "source_url": "https://en.wikipedia.org/wiki/Foehn wind"
+    },
+    {
+      "text": "Foehn winds can raise temperatures by as much as 14 °C (25 °F) in just a matter of hours, contributing to a warmer climate in Switzerland, southern Germany, and Austria.",
+      "source_url": "https://en.wikipedia.org/wiki/Foehn wind"
+    },
+    {
+      "text": "German is a West Germanic language from the Indo-European language family, mainly spoken in Western and Central Europe, with over 130 million total speakers as of 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/German language"
+    },
+    {
+      "text": "The normal plural of Föhn is Föhne, though the plural Föhns is quite often heard in the vernacular.",
+      "source_url": "https://en.wiktionary.org/wiki/Föhn#German"
+    }
+  ],
+  "related_english": [
+    "foehn",
+    "chinook",
+    "hair dryer"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Föhn",
+      "url": "https://en.wiktionary.org/wiki/Föhn#German",
+      "license": "CC BY-SA 4.0",
+      "revid": 92804906
+    },
+    {
+      "title": "Wikipedia — German language",
+      "url": "https://en.wikipedia.org/wiki/German language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388632188
+    },
+    {
+      "title": "Wikipedia — Foehn wind",
+      "url": "https://en.wikipedia.org/wiki/Foehn wind",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383427140
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "duodji-sme",
+  "word": "duodji",
+  "transliteration": "duodji",
+  "ipa": "/ˈtuo̯ɟɟiː/",
+  "part_of_speech": "noun",
+  "meaning": "Sami handicraft",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Northern Sami",
+    "native_name": "davvisámegiella",
+    "iso639_3": "sme",
+    "family_path": [
+      "Uralic",
+      "Sámi",
+      "Western",
+      "Central"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "NO",
+      "name": "Norway",
+      "lat": 69.2,
+      "lon": 15.5
+    },
+    {
+      "country_iso2": "SE",
+      "name": "Sweden",
+      "lat": 62.8,
+      "lon": 16.6
+    },
+    {
+      "country_iso2": "FI",
+      "name": "Finland",
+      "lat": 64.5,
+      "lon": 26.2
+    }
+  ],
+  "continent": "Europe",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*tuojē",
+      "language": "Proto-Sami",
+      "era": "unknown",
+      "note": "The word derives from the Proto-Sami root *tuojē."
+    },
+    {
+      "form": "duodji",
+      "language": "Northern Sami",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Duodji refers to traditional Sami handicrafts that are primarily functional and were historically made for everyday work environments. Items include knives, cases, women's bags, wooden cups, and articles of clothing. While utility is the main purpose, duodji items may also incorporate artistic elements. This craft represents a significant aspect of Sami cultural heritage, blending practicality with aesthetic expression.",
+  "facts": [
+    {
+      "text": "Duodji is a traditional cultural Sami handicraft that includes items such as knives, cases, women's bags, wooden cups, and articles of clothing.",
+      "source_url": "https://en.wikipedia.org/wiki/Duodji"
+    },
+    {
+      "text": "Duodji items are intended to be primarily functional and were made to be used in an everyday work environment, but may also incorporate artistic elements.",
+      "source_url": "https://en.wikipedia.org/wiki/Duodji"
+    }
+  ],
+  "related_english": [
+    "Sami handicraft",
+    "traditional craft"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — duodji",
+      "url": "https://en.wiktionary.org/wiki/duodji#Northern Sami",
+      "license": "CC BY-SA 4.0",
+      "revid": 87679178
+    },
+    {
+      "title": "Wikipedia — Northern Sámi",
+      "url": "https://en.wikipedia.org/wiki/Northern Sámi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386496070
+    },
+    {
+      "title": "Wikipedia — Duodji",
+      "url": "https://en.wikipedia.org/wiki/Duodji",
+      "license": "CC BY-SA 4.0",
+      "revid": 1375185593
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

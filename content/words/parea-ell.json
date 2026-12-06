@@ -1,0 +1,102 @@
+{
+  "id": "parea-ell",
+  "word": "παρέα",
+  "transliteration": "paréa",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "company of friends, fellowship, party",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Greek",
+    "native_name": "ελληνικά",
+    "iso639_3": "ell",
+    "family_path": [
+      "Indo-European",
+      "Hellenic"
+    ],
+    "script": "Greek",
+    "speakers_approx": "about 13.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GR",
+      "name": "Greece",
+      "lat": 39.1,
+      "lon": 22.7
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "παρ",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "The ultimate origin is the Latin word pār."
+    },
+    {
+      "stage": 2,
+      "form": "pariculus",
+      "language": "Late Latin",
+      "era": "unknown",
+      "note": "A diminutive of Latin pār."
+    },
+    {
+      "stage": 3,
+      "form": "parea",
+      "language": "Ladino",
+      "era": "unknown",
+      "note": "The immediate source of the Greek word."
+    },
+    {
+      "stage": 4,
+      "form": "παρέα",
+      "language": "Greek",
+      "era": "modern",
+      "note": "The modern Greek word for a company of friends or fellowship."
+    }
+  ],
+  "culture": "The Greek word παρέα (parea) refers to a company of friends, fellowship, or a party. It reflects the social importance of gathering with friends in Greek culture. The word is borrowed from Ladino, which in turn derives from Late Latin pariculus, a diminutive of Latin pār, meaning equal or pair. This etymology connects the modern Greek concept of friendship and social grouping to its Latin roots, similar to the Spanish word pareja meaning couple. Greek is an Indo-European language with a long history, spoken by at least 13.5 million people in Greece, Cyprus, and other regions.",
+  "facts": [
+    {
+      "text": "Greek is an Indo-European language, constituting an independent Hellenic branch within the Indo-European language family.",
+      "source_url": "https://en.wikipedia.org/wiki/Greek language"
+    },
+    {
+      "text": "It is spoken by at least 13.5 million people today in Greece, Cyprus, Italy, Albania, Turkey, and the many other countries of the Greek diaspora.",
+      "source_url": "https://en.wikipedia.org/wiki/Greek language"
+    },
+    {
+      "text": "The word παρέα comes from Ladino parea, ultimately from Late Latin pariculus, diminutive of Latin pār.",
+      "source_url": "https://en.wiktionary.org/wiki/παρέα#Greek"
+    }
+  ],
+  "related_english": [
+    "company of friends",
+    "fellowship",
+    "party"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — παρέα",
+      "url": "https://en.wiktionary.org/wiki/παρέα#Greek",
+      "license": "CC BY-SA 4.0",
+      "revid": 88510825
+    },
+    {
+      "title": "Wikipedia — Greek language",
+      "url": "https://en.wikipedia.org/wiki/Greek language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389466758
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

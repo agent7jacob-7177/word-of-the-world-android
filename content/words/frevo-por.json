@@ -1,0 +1,102 @@
+{
+  "id": "frevo-por",
+  "word": "frevo",
+  "transliteration": "frevo",
+  "ipa": "/ˈfɾe.vu/",
+  "part_of_speech": "noun",
+  "meaning": "A style of dance and music originated in Pernambuco, Brazil, characterized by a fast tempo and quasi-acrobatic movements, typically with small and colorful umbrellas and associated with carnival.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ferver",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "To boil."
+    },
+    {
+      "stage": 2,
+      "form": "fervo",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "A metathesized form of ferver."
+    },
+    {
+      "stage": 3,
+      "form": "frevo",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "A deverbal from fervo."
+    }
+  ],
+  "culture": "Frevo is a dance and musical style originating from Recife, Pernambuco, Brazil, traditionally associated with Brazilian Carnival. The word is said to come from frever, a variant of the Portuguese word ferver (to boil), implying that the sound of the music makes listeners and dancers feel as if they are boiling on the ground. In 2012, UNESCO declared frevo as Intangible Cultural Heritage under the title \"Frevo, performing arts of the Carnival of Recife\". The term is used for both the frevo music and the frevo dance, reflecting its central role in the cultural expression of the region.",
+  "facts": [
+    {
+      "text": "Frevo is a dance and musical style originating from Recife, Pernambuco, Brazil, traditionally associated with Brazilian Carnival.",
+      "source_url": "https://en.wikipedia.org/wiki/Frevo"
+    },
+    {
+      "text": "The word frevo is said to come from frever, a variant of the Portuguese word ferver (to boil).",
+      "source_url": "https://en.wikipedia.org/wiki/Frevo"
+    },
+    {
+      "text": "It was declared as Intangible Cultural Heritage by UNESCO in 2012, under the title \"Frevo, performing arts of the Carnival of Recife\".",
+      "source_url": "https://en.wikipedia.org/wiki/Frevo"
+    }
+  ],
+  "related_english": [
+    "carnival",
+    "dance",
+    "music"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — frevo",
+      "url": "https://en.wiktionary.org/wiki/frevo#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 94556106
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    },
+    {
+      "title": "Wikipedia — Frevo",
+      "url": "https://en.wikipedia.org/wiki/Frevo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1341699142
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

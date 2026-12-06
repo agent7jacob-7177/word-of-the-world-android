@@ -1,0 +1,88 @@
+{
+  "id": "lakaz-mfe",
+  "word": "lakaz",
+  "transliteration": "lakaz",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a building for human habitation",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mauritian Creole",
+    "native_name": "kreol morisien",
+    "iso639_3": "mfe",
+    "family_path": [
+      "Creole",
+      "French-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MU",
+      "name": "Mauritius",
+      "lat": -20.28,
+      "lon": 57.55
+    }
+  ],
+  "continent": "Africa",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "casa",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "The word is derived from the Portuguese word for house."
+    },
+    {
+      "form": "lakaz",
+      "language": "Mauritian Creole",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Mauritian Creole, also known as Morisien, serves as the lingua franca of the Republic of Mauritius. It is a French-based creole that has gradually replaced ancestral languages for most of the population, becoming the primary home language across diverse ethnic groups including Indian, African, European, and Chinese origins. While English is used for administration and education, and French for media, speakers typically use Mauritian Creole at home. The language incorporates words from enslaved people and indentured servants from Africa and Asia, reflecting the country's diverse cultural legacy.",
+  "facts": [
+    {
+      "text": "Mauritian Creole is the lingua franca of the Republic of Mauritius, which gained independence from the United Kingdom in 1968.",
+      "source_url": "https://en.wikipedia.org/wiki/Mauritian Creole"
+    },
+    {
+      "text": "Around 1.3 million people speak Mauritian Creole, which has become the primary home language of the country despite the population's numerous ethnic origins.",
+      "source_url": "https://en.wikipedia.org/wiki/Mauritian Creole"
+    },
+    {
+      "text": "The word lakaz comes from the Portuguese word casa, and is comparable to the Haitian Creole word kay.",
+      "source_url": "https://en.wiktionary.org/wiki/lakaz#Mauritian Creole"
+    }
+  ],
+  "related_english": [
+    "house"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lakaz",
+      "url": "https://en.wiktionary.org/wiki/lakaz#Mauritian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 92534483
+    },
+    {
+      "title": "Wikipedia — Mauritian Creole",
+      "url": "https://en.wikipedia.org/wiki/Mauritian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387148757
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

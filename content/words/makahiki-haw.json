@@ -1,0 +1,101 @@
+{
+  "id": "makahiki-haw",
+  "word": "makahiki",
+  "transliteration": "makahiki",
+  "ipa": "/ma.kaˈhi.ki/",
+  "part_of_speech": "noun",
+  "meaning": "a year; a four-month festival in ancient Hawai'i which lasted from approximately October to February, during which time there were sports and religious activities and war was taboo",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hawaiian",
+    "native_name": "ʻōlelo Hawaiʻi",
+    "iso639_3": "haw",
+    "family_path": [
+      "Austronesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 300"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "Oceania",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*matafiti",
+      "language": "Proto-Eastern Polynesian",
+      "era": "unknown",
+      "note": "Ancestral form of the word."
+    },
+    {
+      "stage": 2,
+      "form": "*matasiti",
+      "language": "Proto-Eastern Polynesian",
+      "era": "unknown",
+      "note": "Alternative ancestral form."
+    },
+    {
+      "stage": 3,
+      "form": "makahiki",
+      "language": "Hawaiian",
+      "era": "unknown",
+      "note": "Modern Hawaiian word, cognate with Māori Matariki."
+    }
+  ],
+  "culture": "The Makahiki season was an ancient Hawaiian New Year festival honoring the god Lono. It lasted four consecutive lunar months, approximately from October through February, serving as a time for rest, feasting, and strengthening communal bonds. During this period, labor was prohibited, and warfare was forbidden to ensure the new crops would not be adversely affected. Commoners stopped work to practice sports, dance, and make offerings to their chiefs. Today, the tradition is celebrated through the Aloha Festivals, which honor this historic period of peace and renewal.",
+  "facts": [
+    {
+      "text": "The Makahiki season is the ancient Hawaiian New Year festival, in honor of the god Lono of the Hawaiian religion.",
+      "source_url": "https://en.wikipedia.org/wiki/Makahiki"
+    },
+    {
+      "text": "During the Makahiki season warfare was forbidden which was used as a ritually inscribed means to assure that nothing would adversely affect the new crops.",
+      "source_url": "https://en.wikipedia.org/wiki/Makahiki"
+    },
+    {
+      "text": "The word makahiki is cognate with the Māori word Matariki.",
+      "source_url": "https://en.wiktionary.org/wiki/makahiki#Hawaiian"
+    }
+  ],
+  "related_english": [
+    "year",
+    "festival",
+    "Matariki"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — makahiki",
+      "url": "https://en.wiktionary.org/wiki/makahiki#Hawaiian",
+      "license": "CC BY-SA 4.0",
+      "revid": 90337331
+    },
+    {
+      "title": "Wikipedia — Hawaiian language",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385298190
+    },
+    {
+      "title": "Wikipedia — Makahiki",
+      "url": "https://en.wikipedia.org/wiki/Makahiki",
+      "license": "CC BY-SA 4.0",
+      "revid": 1365939730
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

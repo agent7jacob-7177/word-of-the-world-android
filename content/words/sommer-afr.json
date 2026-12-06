@@ -1,0 +1,88 @@
+{
+  "id": "sommer-afr",
+  "word": "sommer",
+  "transliteration": "sommer",
+  "ipa": "/ˈsɔ.mər/",
+  "part_of_speech": "adverb",
+  "meaning": "just, no more than",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Afrikaans",
+    "native_name": "Afrikaans",
+    "iso639_3": "afr",
+    "family_path": [
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "zomaar",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "The Afrikaans word is derived from the Dutch word zomaar, involving vowel reduction."
+    },
+    {
+      "form": "sommer",
+      "language": "Afrikaans",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Afrikaans is a West Germanic language that emerged in the late 19th century as a fusion of Dutch dialects, primarily Hollandic and Zeelandic, spoken by settlers since the 17th century. It also incorporated elements from Dutch-based creole languages spoken by Khoisan, Nguni, and Coloured peoples. Today, it is one of the 12 official languages of South Africa and is spoken by approximately 10.6% of the population, estimated at 6.3 million people. The language is also present in Namibia, Botswana, Zambia, Zimbabwe, and Argentina, where a Patagonian dialect is spoken. While Afrikaans has adopted vocabulary from German, Malay, and Khoisan languages, the vast majority of its lexicon remains of Dutch origin, and it maintains a high degree of mutual intelligibility with Dutch, particularly in written form.",
+  "facts": [
+    {
+      "text": "Afrikaans is the third most spoken home language in South Africa, with an estimated 6.3 million speakers as of 2022.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "The word sommer in Afrikaans is derived from the Dutch word zomaar, with vowel reduction.",
+      "source_url": "https://en.wiktionary.org/wiki/sommer#Afrikaans"
+    },
+    {
+      "text": "Afrikaans emerged during the late 19th century as a fusion of Dutch dialects and Dutch-based creole languages spoken by Khoisan, Nguni, and Coloured peoples.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    }
+  ],
+  "related_english": [
+    "just",
+    "no more than"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — sommer",
+      "url": "https://en.wiktionary.org/wiki/sommer#Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 91973150
+    },
+    {
+      "title": "Wikipedia — Afrikaans",
+      "url": "https://en.wikipedia.org/wiki/Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387606588
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

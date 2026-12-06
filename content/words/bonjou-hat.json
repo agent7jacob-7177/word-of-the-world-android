@@ -1,0 +1,92 @@
+{
+  "id": "bonjou-hat",
+  "word": "bonjou",
+  "transliteration": "bonjou",
+  "ipa": "/bɔ̃ʒu/",
+  "part_of_speech": "interjection",
+  "meaning": "hello (interjection)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Haitian Creole",
+    "native_name": "kreyòl ayisyen",
+    "iso639_3": "hat",
+    "family_path": [
+      "French Creole",
+      "Circum-Caribbean French"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 13 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HT",
+      "name": "Haiti",
+      "lat": 18.9,
+      "lon": -72.7
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bonjour",
+      "language": "French",
+      "era": "unknown",
+      "note": "The word bonjou is derived directly from the French word bonjour, meaning hello."
+    },
+    {
+      "form": "bonjou",
+      "language": "Haitian Creole",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Haitian Creole, or kreyòl ayisyen, is one of the two official languages of Haiti, serving as the native language for the vast majority of the population. It emerged from contact between French settlers and enslaved Africans during the 17th and 18th centuries in the French colony of Saint-Domingue. While its vocabulary largely derives from 18th-century French, its grammar reflects West African Volta–Congo influences, particularly from Fongbe and Igbo languages. Historically, the use of Haitian Creole in education and government was contentious, with French being the sole language of instruction and official communication until the late 20th century. Today, it is the most widely spoken creole language in the world and is spoken by the Haitian diaspora across the Caribbean, North America, and beyond.",
+  "facts": [
+    {
+      "text": "Haitian Creole is spoken by over 13 million people worldwide, primarily Haitian citizens and the Haitian diaspora.",
+      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
+    },
+    {
+      "text": "It is one of the two official languages of Haiti, where it is the native language of the vast majority of the population.",
+      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
+    },
+    {
+      "text": "The language emerged from contact between French settlers and enslaved Africans during the Atlantic slave trade in the 17th and 18th centuries.",
+      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
+    },
+    {
+      "text": "Haitian Creole is the most widely spoken creole language in the world.",
+      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
+    }
+  ],
+  "related_english": [
+    "hello"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bonjou",
+      "url": "https://en.wiktionary.org/wiki/bonjou#Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 94176384
+    },
+    {
+      "title": "Wikipedia — Haitian Creole",
+      "url": "https://en.wikipedia.org/wiki/Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389419983
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

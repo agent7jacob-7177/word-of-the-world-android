@@ -1,0 +1,98 @@
+{
+  "id": "camanchaca-spa",
+  "word": "camanchaca",
+  "transliteration": "camanchaca",
+  "ipa": "/kamanˈt͡ʃaka/",
+  "part_of_speech": "noun",
+  "meaning": "A dense marine stratocumulus cloud bank or fog that forms on the Chilean coast near the Atacama Desert and moves inland, or a similar fog in Peru called garúa.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 520 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CL",
+      "name": "Chile",
+      "lat": -39.0,
+      "lon": -71.5
+    }
+  ],
+  "continent": "South America",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kamanchaka",
+      "language": "Aymara",
+      "era": "unknown",
+      "note": "Meaning 'darkness', this is the source from which the Spanish word was borrowed."
+    },
+    {
+      "form": "camanchaca",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word camanchaca refers to a specific meteorological phenomenon in South America: dense marine stratocumulus clouds that form along the coast of Chile near the Atacama Desert, the driest desert on Earth. These clouds move inland, creating a thick fog that does not produce rain because the moisture droplets are too fine, measuring between 1 and 40 microns across. In Peru, a similar fog is known as garúa, while in Angola it is called cacimbo. The term highlights the unique climatic conditions of the region, where coastal fog provides moisture in an otherwise arid environment. The Spanish word is a direct borrowing from Aymara, reflecting the indigenous linguistic heritage of the Andean region.",
+  "facts": [
+    {
+      "text": "Camanchacas are marine stratocumulus cloud banks that form on the Chilean coast, proximal to the Earth's driest desert, the Atacama Desert, and move inland.",
+      "source_url": "https://en.wikipedia.org/wiki/Camanchaca"
+    },
+    {
+      "text": "The moisture that makes up the cloud measure between 1 and 40 microns across, too fine to form rain droplets.",
+      "source_url": "https://en.wikipedia.org/wiki/Camanchaca"
+    },
+    {
+      "text": "The Spanish word camanchaca is borrowed from Aymara kamanchaka, meaning 'darkness'.",
+      "source_url": "https://en.wiktionary.org/wiki/camanchaca#Spanish"
+    }
+  ],
+  "related_english": [
+    "fog",
+    "marine stratocumulus",
+    "coastal fog"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — camanchaca",
+      "url": "https://en.wiktionary.org/wiki/camanchaca#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93026352
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    },
+    {
+      "title": "Wikipedia — Camanchaca",
+      "url": "https://en.wikipedia.org/wiki/Camanchaca",
+      "license": "CC BY-SA 4.0",
+      "revid": 1316786214
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

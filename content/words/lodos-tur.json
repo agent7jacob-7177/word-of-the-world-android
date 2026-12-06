@@ -1,0 +1,97 @@
+{
+  "id": "lodos-tur",
+  "word": "lodos",
+  "transliteration": "lodos",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "wind from the Southwest",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Turkish",
+    "native_name": "Türkçe",
+    "iso639_3": "tur",
+    "family_path": [
+      "Turkic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 90 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TR",
+      "name": "Turkey",
+      "lat": 39.1,
+      "lon": 35.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "νότος (nótos)",
+      "language": "Ancient Greek",
+      "era": "unknown",
+      "note": "Meaning 'wind from the South'."
+    },
+    {
+      "stage": 2,
+      "form": "lodos",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "Borrowed from Ancient Greek."
+    },
+    {
+      "stage": 3,
+      "form": "lodos",
+      "language": "Turkish",
+      "era": "modern",
+      "note": "Modern Turkish form."
+    }
+  ],
+  "culture": "The word lodos refers to a strong south-westerly wind that can predominate episodically in the Aegean Sea, Marmara Sea, and the Mediterranean coast of Turkey throughout the year. This wind is known for frequently raising high seas and potentially causing violent westerly squalls. The term originates from the Greek word 'Notus', which originally meant 'southern wind'. In Turkish culture, the lodos is a significant meteorological phenomenon, often associated with dramatic weather changes in coastal regions.",
+  "facts": [
+    {
+      "text": "The lodos is a strong south-westerly wind that may predominate episodically in the Aegean Sea and Marmara Sea as well as the Mediterranean coast of Turkey all year round.",
+      "source_url": "https://en.wikipedia.org/wiki/Lodos"
+    },
+    {
+      "text": "The word lodos comes from the Greek word 'Notus' and originally means 'southern wind'.",
+      "source_url": "https://en.wikipedia.org/wiki/Lodos"
+    }
+  ],
+  "related_english": [
+    "southwest wind",
+    "southern wind"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lodos",
+      "url": "https://en.wiktionary.org/wiki/lodos#Turkish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95663591
+    },
+    {
+      "title": "Wikipedia — Turkish language",
+      "url": "https://en.wikipedia.org/wiki/Turkish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388113903
+    },
+    {
+      "title": "Wikipedia — Lodos",
+      "url": "https://en.wikipedia.org/wiki/Lodos",
+      "license": "CC BY-SA 4.0",
+      "revid": 1270343432
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

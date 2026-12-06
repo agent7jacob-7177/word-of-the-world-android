@@ -1,0 +1,100 @@
+{
+  "id": "seva-pan",
+  "word": "ਸੇਵਾ",
+  "transliteration": "sevā",
+  "ipa": "[ˈseː.ʋäː]",
+  "part_of_speech": "noun",
+  "meaning": "service, worship, duty; devotion; (Sikhism) seva",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Punjabi",
+    "native_name": "ਪੰਜਾਬੀ",
+    "iso639_3": "pan",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan",
+      "Northwestern"
+    ],
+    "script": "Gurmukhi",
+    "speakers_approx": "about 156 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    },
+    {
+      "country_iso2": "PK",
+      "name": "Pakistan",
+      "lat": 30.0,
+      "lon": 69.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "सेवा",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Learned borrowing from Sanskrit sevā."
+    },
+    {
+      "form": "ਸੇਵਾ",
+      "language": "Punjabi",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "In Punjabi and broader South Asian contexts, the concept of seva refers to selfless service performed without expectation of reward. It is a significant spiritual practice in Sikhism, where it manifests as langar (community kitchen service), and in Hinduism as bhandara. In Jainism, seva is viewed as an internal discipline that cultivates humility and moral refinement rather than personal merit. The term reflects a cultural value of dedication to others and benefitting society, with roots in Sanskrit. This concept of selfless service has cultural overlap across multiple faiths in the region, including South Asian Islam and Christianity.",
+  "facts": [
+    {
+      "text": "Sevā is a Sanskrit term meaning 'selfless and meaningful service' that exists in Hinduism, Jainism, and Sikhism.",
+      "source_url": "https://en.wikipedia.org/wiki/Sevā"
+    },
+    {
+      "text": "In Jainism, service is regarded as an internal discipline that cultivates humility, detachment, and moral refinement rather than personal merit or reward.",
+      "source_url": "https://en.wikipedia.org/wiki/Sevā"
+    }
+  ],
+  "related_english": [
+    "service",
+    "devotion",
+    "selfless service"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ਸੇਵਾ",
+      "url": "https://en.wiktionary.org/wiki/ਸੇਵਾ#Punjabi",
+      "license": "CC BY-SA 4.0",
+      "revid": 87537940
+    },
+    {
+      "title": "Wikipedia — Punjabi language",
+      "url": "https://en.wikipedia.org/wiki/Punjabi language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389760363
+    },
+    {
+      "title": "Wikipedia — Sevā",
+      "url": "https://en.wikipedia.org/wiki/Sevā",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388241767
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "bilum-tpi",
+  "word": "bilum",
+  "transliteration": "bilum",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "bag (made of net)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tok Pisin",
+    "native_name": "Tok Pisin",
+    "iso639_3": "tpi",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PG",
+      "name": "Papua New Guinea",
+      "lat": -6.5,
+      "lon": 145.3
+    }
+  ],
+  "continent": "Oceania",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bilum",
+      "language": "Tolai",
+      "era": "unknown",
+      "note": "Borrowed from the Tolai language."
+    }
+  ],
+  "culture": "The bilum is a traditional looped string bag used across Papua New Guinea to carry food, shopping, and babies. In Tok Pisin, the language spoken throughout the country, the word bilum refers to this net bag. Tok Pisin serves as a widely used lingua franca and one of the official languages of Papua New Guinea, helping to unite diverse linguistic groups. The term reflects the practical and cultural importance of these handmade bags in daily life and community interactions.",
+  "facts": [
+    {
+      "text": "The word bilum in Tok Pisin comes from Tolai.",
+      "source_url": "https://en.wiktionary.org/wiki/bilum#Tok Pisin"
+    },
+    {
+      "text": "The bilum is a looped string bag that carries food, shopping and babies.",
+      "source_url": "https://en.wiktionary.org/wiki/bilum#Tok Pisin"
+    }
+  ],
+  "related_english": [
+    "string bag",
+    "net bag"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bilum",
+      "url": "https://en.wiktionary.org/wiki/bilum#Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 90680645
+    },
+    {
+      "title": "Wikipedia — Tok Pisin",
+      "url": "https://en.wikipedia.org/wiki/Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126358
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

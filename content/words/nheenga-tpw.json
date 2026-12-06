@@ -1,0 +1,86 @@
+{
+  "id": "nheenga-tpw",
+  "word": "nhe'enga",
+  "transliteration": "nhe'enga",
+  "ipa": "/jeˈʔeŋa/",
+  "part_of_speech": "noun",
+  "meaning": "word, speech, language, message, opinion, answer, or animal cry",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Old Tupi",
+    "native_name": "Old Tupi",
+    "iso639_3": "tpw",
+    "family_path": [
+      "Tupian",
+      "Tupi–Guarani"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "nhe'eng",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "From nhe'eng (“to speak”) + -a."
+    },
+    {
+      "stage": 2,
+      "form": "nhe'enga",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Old Tupi, also known as Classical Tupi, was a classical Tupian language spoken by the Indigenous Tupi people of Brazil, primarily along the coastal regions of South and Southeast Brazil. It served as a lingua franca during the early colonial period, used by both Europeans and Amerindians. The language holds significant historical importance for Brazil, contributing to the cultural and spiritual formation of the country. Many Brazilian city names, such as Pindamonhangaba and Ubatuba, as well as names for plants and animals, originate from Old Tupi. Although the language was suppressed and nearly driven to extinction, its sole living descendant is the Nheengatu language.",
+  "facts": [
+    {
+      "text": "Old Tupi was spoken by the Indigenous Tupi people of Brazil who inhabited coastal regions in South and Southeast Brazil.",
+      "source_url": "https://en.wikipedia.org/wiki/Tupi language"
+    },
+    {
+      "text": "In the early colonial period, Tupi was used as a lingua franca throughout Brazil by Europeans and Amerindians.",
+      "source_url": "https://en.wikipedia.org/wiki/Tupi language"
+    }
+  ],
+  "related_english": [
+    "speech",
+    "language",
+    "word"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — nhe'enga",
+      "url": "https://en.wiktionary.org/wiki/nhe'enga#Old Tupi",
+      "license": "CC BY-SA 4.0",
+      "revid": 95451107
+    },
+    {
+      "title": "Wikipedia — Tupi language",
+      "url": "https://en.wikipedia.org/wiki/Tupi language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388034558
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

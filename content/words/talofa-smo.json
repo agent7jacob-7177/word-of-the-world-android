@@ -1,0 +1,103 @@
+{
+  "id": "talofa-smo",
+  "word": "talofa",
+  "transliteration": "talofa",
+  "ipa": null,
+  "part_of_speech": "interjection",
+  "meaning": "A standard greeting or salutation used to say hello in the Samoan language",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Samoan",
+    "native_name": "Gagana faʻa Sāmoa",
+    "iso639_3": "smo",
+    "family_path": [
+      "Austronesian",
+      "Oceanic",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 510,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "WS",
+      "name": "Samoa",
+      "lat": -13.76,
+      "lon": -172.1
+    },
+    {
+      "country_iso2": "US",
+      "name": "American Samoa",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*qarofa",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "The reconstructed ancestor form from which the modern word derives."
+    },
+    {
+      "form": "talofa",
+      "language": "Samoan",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Talofa is a fundamental salutation in the Samoan language, serving as a primary greeting across the Samoan Islands. The term reflects the cultural importance of hospitality and connection within Polynesian societies. Its usage extends beyond Samoa to other Pacific regions, including Tuvalu and Lifou in New Caledonia, where it was introduced by Samoan teachers of the London Missionary Society in the 19th century. This spread highlights the historical influence of Samoan speakers and missionaries in the Pacific. The word is closely related to other Polynesian greetings, such as aloha in Hawaiian and kia ora in Māori, illustrating shared linguistic heritage among these island cultures.",
+  "facts": [
+    {
+      "text": "Talofa is a salutation or greeting in the Samoan language of the Samoan Islands.",
+      "source_url": "https://en.wikipedia.org/wiki/Talofa"
+    },
+    {
+      "text": "The word talofa is derived from the Proto-Polynesian *qarofa.",
+      "source_url": "https://en.wiktionary.org/wiki/talofa#Samoan"
+    },
+    {
+      "text": "The word talofa was brought to Lifou in New Caledonia by Samoan teachers of the London Missionary Society who converted the population from 1841.",
+      "source_url": "https://en.wikipedia.org/wiki/Talofa"
+    }
+  ],
+  "related_english": [
+    "hello",
+    "greetings",
+    "salutation"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — talofa",
+      "url": "https://en.wiktionary.org/wiki/talofa#Samoan",
+      "license": "CC BY-SA 4.0",
+      "revid": 90929868
+    },
+    {
+      "title": "Wikipedia — Samoan language",
+      "url": "https://en.wikipedia.org/wiki/Samoan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386871224
+    },
+    {
+      "title": "Wikipedia — Talofa",
+      "url": "https://en.wikipedia.org/wiki/Talofa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1219876650
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "injera-tir",
+  "word": "injera",
+  "transliteration": "injera",
+  "ipa": "/ɪnˈd͡ʒɛɹə/",
+  "part_of_speech": "noun",
+  "meaning": "A sour fermented pancake-like flatbread with a slightly spongy texture, traditionally made of teff flour.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tigrinya",
+    "native_name": "ትግርኛ",
+    "iso639_3": "tir",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic"
+    ],
+    "script": "Ge'ez script",
+    "speakers_approx": "about 9.9 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ER",
+      "name": "Eritrea",
+      "lat": 15.4,
+      "lon": 38.7
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "እንጀራ",
+      "language": "Tigrinya",
+      "era": "unknown",
+      "note": "The English word is borrowed from Tigrinya (or Amharic), where it refers to the flatbread."
+    }
+  ],
+  "culture": "Injera is a staple food in Ethiopia and is central to the dining process in Amhara society, serving a role similar to bread or rice in other parts of the world. It is a sour fermented flatbread with a slightly spongy texture, traditionally made from teff flour. In Ethiopian culture, injera is not only food but also serves as the plate itself, with various stews and dishes placed on top. It is typically stored in a traditional basket called a mesob. The word 'injera' is also known as 'taita' in Tigrinya.",
+  "facts": [
+    {
+      "text": "Injera is a sour fermented pancake-like flatbread with a slightly spongy texture, traditionally made of teff flour.",
+      "source_url": "https://en.wikipedia.org/wiki/Injera"
+    },
+    {
+      "text": "Injera is central to the dining process in Amhara society, like bread or rice is elsewhere in parts of the world, and is usually stored in a mesob.",
+      "source_url": "https://en.wikipedia.org/wiki/Injera"
+    }
+  ],
+  "related_english": [
+    "flatbread",
+    "teff",
+    "mesob"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — injera",
+      "url": "https://en.wiktionary.org/wiki/injera#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 94559331
+    },
+    {
+      "title": "Wikipedia — Tigrinya language",
+      "url": "https://en.wikipedia.org/wiki/Tigrinya language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388688866
+    },
+    {
+      "title": "Wikipedia — Injera",
+      "url": "https://en.wikipedia.org/wiki/Injera",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389656007
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

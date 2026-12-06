@@ -1,0 +1,96 @@
+{
+  "id": "powwow-wam",
+  "word": "powwow",
+  "transliteration": "powwow",
+  "ipa": "/ˈpaʊ(ˌ)waʊ/",
+  "part_of_speech": "noun",
+  "meaning": "A gathering with dances held by many Native American and Canadian First Nations communities; originally a ritual conducted by a Native American shaman.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Massachusett",
+    "native_name": "Wôpanâak",
+    "iso639_3": "wam",
+    "family_path": [
+      "Algic",
+      "Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 505"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*pawe·wa",
+      "language": "Proto-Algonquian",
+      "era": "unknown",
+      "note": "Meaning 'one who dreams'."
+    },
+    {
+      "stage": 2,
+      "form": "pauwau",
+      "language": "Massachusett",
+      "era": "unknown",
+      "note": "Meaning 'he uses divination; he practices magic or sorcery'."
+    },
+    {
+      "stage": 3,
+      "form": "powwow",
+      "language": "English",
+      "era": "17th century",
+      "note": "Borrowed from Eastern Algonquian languages, originally referring to a shaman or ritual, later extended to general gatherings."
+    }
+  ],
+  "culture": "The term powwow originates from Eastern Algonquian languages, specifically Massachusett or Narragansett, where it referred to a shaman or healer practicing divination. In modern usage, it denotes a gathering involving dances, singing, and socializing among Native American and Canadian First Nations communities. These events can be private or public, lasting from a single day to a week, and often feature competitive dancing with monetary prizes. The word has entered mainstream American English to describe any meeting, but this usage is considered offensive by some Native Americans as it appropriates the cultural significance of Indigenous gatherings. The revitalization of the Massachusett language, also known as Wôpanâak, began in 1993 through the Wôpanâak Language Reclamation Project, aiming to restore the language to Wampanoag communities.",
+  "facts": [
+    {
+      "text": "A powwow is a gathering with dances held by many Native American and Canadian First Nations communities, inaugurated in 1923, offering an opportunity for Indigenous people to socialize, dance, sing, and honor their cultures.",
+      "source_url": "https://en.wikipedia.org/wiki/Powwow"
+    },
+    {
+      "text": "Uses of the term powwow to denote a short, private conference or meeting are generally regarded as offensive instances of cultural appropriation, as they draw on the term’s association with Indigenous American cultural gatherings.",
+      "source_url": "https://en.wiktionary.org/wiki/powwow#English"
+    }
+  ],
+  "related_english": [
+    "pow wow",
+    "pow-wow"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — powwow",
+      "url": "https://en.wiktionary.org/wiki/powwow#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 95671157
+    },
+    {
+      "title": "Wikipedia — Massachusett language",
+      "url": "https://en.wikipedia.org/wiki/Massachusett language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1380647782
+    },
+    {
+      "title": "Wikipedia — Powwow",
+      "url": "https://en.wikipedia.org/wiki/Powwow",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376846424
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "fado-por",
+  "word": "fado",
+  "transliteration": "fado",
+  "ipa": "/ˈfa.du/",
+  "part_of_speech": "noun",
+  "meaning": "fate; a Portuguese music genre",
+  "literal_meaning": "destiny, fate",
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PT",
+      "name": "Portugal",
+      "lat": 39.6,
+      "lon": -8.1
+    },
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "fatum",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "Inherited from Latin fātum, meaning 'destiny' or 'fate'."
+    }
+  ],
+  "culture": "Fado is a music genre with origins in the 1820s in Lisbon, Portugal, though its roots may be older. It is characterized by mournful tunes and lyrics, often dealing with the sea, the life of the poor, and a sense of resignation, fate, and melancholy. The concept is closely linked to the Portuguese word saudade, which signifies a feeling of longing or loss. Historically associated with the urban and maritime proletariat, including sailors and dock workers, fado was added to the UNESCO Intangible Cultural Heritage Lists in 2011. It remains a popular and renowned musical tradition in Portugal.",
+  "facts": [
+    {
+      "text": "Fado is a music genre that can be traced to the 1820s in Lisbon, Portugal, and is characterized by mournful tunes and lyrics often about the sea or the life of the poor.",
+      "source_url": "https://en.wikipedia.org/wiki/Fado"
+    },
+    {
+      "text": "The word fado derives from the Latin fātum, meaning 'destiny' or 'fate'.",
+      "source_url": "https://en.wiktionary.org/wiki/fado#Portuguese"
+    },
+    {
+      "text": "In 2011, fado was added to the UNESCO Intangible Cultural Heritage Lists.",
+      "source_url": "https://en.wikipedia.org/wiki/Fado"
+    }
+  ],
+  "related_english": [
+    "fate",
+    "destiny",
+    "saudade"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — fado",
+      "url": "https://en.wiktionary.org/wiki/fado#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 96162283
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    },
+    {
+      "title": "Wikipedia — Fado",
+      "url": "https://en.wikipedia.org/wiki/Fado",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384199200
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

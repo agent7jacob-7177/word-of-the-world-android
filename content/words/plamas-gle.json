@@ -1,0 +1,86 @@
+{
+  "id": "plamas-gle",
+  "word": "plámás",
+  "transliteration": "plámás",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "act of flattering, flattery; soft talk, cajolery",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Irish",
+    "native_name": "Gaeilge",
+    "iso639_3": "gle",
+    "family_path": [
+      "Indo-European",
+      "Celtic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "IE",
+      "name": "Ireland",
+      "lat": 53.2,
+      "lon": -8.0
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "blanc-manger",
+      "language": "Anglo-Norman",
+      "era": "unknown",
+      "note": "A custard-like dish, which evolved in meaning similarly to 'flummery'."
+    },
+    {
+      "stage": 2,
+      "form": "plámás",
+      "language": "Irish",
+      "era": "unknown",
+      "note": "Borrowed from Anglo-Norman blanc-manger, shifting from a dessert to a term for flattery."
+    }
+  ],
+  "culture": "The Irish word plámás illustrates how loanwords can undergo significant semantic shifts over time. Borrowed from the Anglo-Norman term for a sweet custard dish, blanc-manger, the word in Irish came to mean flattery or soft talk. This evolution parallels that of the English word flummery, which originally described a food but later acquired the meaning of insincere praise. The entry highlights the cultural exchange between Anglo-Norman and Irish speakers, showing how culinary terms can metaphorically extend to describe social interactions and speech.",
+  "facts": [
+    {
+      "text": "Plámás is an Irish noun meaning flattery, soft talk, or cajolery.",
+      "source_url": "https://en.wiktionary.org/wiki/plámás#Irish"
+    },
+    {
+      "text": "The word is derived from the Anglo-Norman blanc-manger, which referred to a blancmange dessert.",
+      "source_url": "https://en.wiktionary.org/wiki/plámás#Irish"
+    }
+  ],
+  "related_english": [
+    "flummery",
+    "blancmange",
+    "flattery"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — plámás",
+      "url": "https://en.wiktionary.org/wiki/plámás#Irish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93347597
+    },
+    {
+      "title": "Wikipedia — Irish language",
+      "url": "https://en.wikipedia.org/wiki/Irish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389240103
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

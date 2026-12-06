@@ -1,0 +1,98 @@
+{
+  "id": "hlonipha-zul",
+  "word": "hlonipha",
+  "transliteration": "hlonipha",
+  "ipa": "/ɬoníːpʰa/",
+  "part_of_speech": "verb",
+  "meaning": "to respect, to honour; to act respectfully; to use avoidance speech",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Zulu",
+    "native_name": "isiZulu",
+    "iso639_3": "zul",
+    "family_path": [
+      "Niger-Congo",
+      "Atlantic-Congo",
+      "Bantu",
+      "Southern Bantu",
+      "Nguni"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 13.56 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "amahloni",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "The root noun meaning respect or shame."
+    },
+    {
+      "stage": 2,
+      "form": "-pha",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "A verbal suffix."
+    },
+    {
+      "stage": 3,
+      "form": "hlonipha",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "The modern verb formed by combining the root and the suffix."
+    }
+  ],
+  "culture": "Hlonipha is a central concept in Zulu culture, referring to a system of respect and avoidance speech. It involves speaking respectfully and avoiding certain words, particularly those that might be considered disrespectful or taboo. This practice is deeply embedded in social interactions, reflecting the value placed on respect within Zulu society. The term encompasses not just verbal avoidance but also respectful behavior and honor. It is a key aspect of Zulu identity and social cohesion.",
+  "facts": [
+    {
+      "text": "Hlonipha is a Zulu word meaning to respect, to honour, to act respectfully, or to use avoidance speech.",
+      "source_url": "https://en.wiktionary.org/wiki/hlonipha#Zulu"
+    },
+    {
+      "text": "Zulu, also known by its endonym isiZulu, is a Southern Bantu language of the Nguni branch spoken in Southern Africa with about 13.56 million native speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Zulu language"
+    },
+    {
+      "text": "Zulu is the most widely spoken home language in South Africa, understood by over 50% of the population, and became one of South Africa's 12 official languages in 1994.",
+      "source_url": "https://en.wikipedia.org/wiki/Zulu language"
+    }
+  ],
+  "related_english": [
+    "respect",
+    "honour",
+    "avoidance speech"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — hlonipha",
+      "url": "https://en.wiktionary.org/wiki/hlonipha#Zulu",
+      "license": "CC BY-SA 4.0",
+      "revid": 72081286
+    },
+    {
+      "title": "Wikipedia — Zulu language",
+      "url": "https://en.wikipedia.org/wiki/Zulu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388379739
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

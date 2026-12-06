@@ -1,0 +1,84 @@
+{
+  "id": "umunthu-nya",
+  "word": "umunthu",
+  "transliteration": "umunthu",
+  "ipa": "/uˈmu.ⁿtʰú/",
+  "part_of_speech": "noun",
+  "meaning": "humanity, humanness, ubuntu",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Chichewa",
+    "native_name": "Chichewa",
+    "iso639_3": "nya",
+    "family_path": [
+      "Niger-Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MW",
+      "name": "Malawi",
+      "lat": -13.2,
+      "lon": 34.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "u-",
+      "language": "Chichewa",
+      "era": "unknown",
+      "note": "From u- + munthu."
+    },
+    {
+      "stage": 2,
+      "form": "munthu",
+      "language": "Chichewa",
+      "era": "unknown",
+      "note": "Root meaning person or human."
+    }
+  ],
+  "culture": "Chichewa is the endonym for the Chewa language, a Bantu tongue spoken in Malawi, Zambia, and Mozambique. In Malawi, the name was officially changed from Chinyanja to Chichewa in 1968 at the insistence of President Hastings Kamuzu Banda. It remains the name most commonly used in Malawi today. Historically, Chewa and Tumbuka were the only local official languages alongside English. However, Tumbuka lost its official status in 1968 due to Banda's \"one nation, one language\" policy, leading to its removal from schools and media until multi-party democracy returned in 1994.",
+  "facts": [
+    {
+      "text": "The word umunthu means humanity, humanness, or ubuntu.",
+      "source_url": "https://en.wiktionary.org/wiki/umunthu#Chichewa"
+    },
+    {
+      "text": "The etymology of umunthu is from the prefix u- combined with the root munthu.",
+      "source_url": "https://en.wiktionary.org/wiki/umunthu#Chichewa"
+    }
+  ],
+  "related_english": [
+    "humanity",
+    "humanness",
+    "ubuntu"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — umunthu",
+      "url": "https://en.wiktionary.org/wiki/umunthu#Chichewa",
+      "license": "CC BY-SA 4.0",
+      "revid": 58767036
+    },
+    {
+      "title": "Wikipedia — Chewa language",
+      "url": "https://en.wikipedia.org/wiki/Chewa language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376712434
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

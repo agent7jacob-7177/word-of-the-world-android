@@ -1,0 +1,105 @@
+{
+  "id": "imbizo-xho",
+  "word": "imbizo",
+  "transliteration": "imbizo",
+  "ipa": "[íᵐb̥i̤᷈ːz̥o̤]",
+  "part_of_speech": "noun",
+  "meaning": "a meeting or gathering",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Xhosa",
+    "native_name": "isiXhosa",
+    "iso639_3": "xho",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    },
+    {
+      "country_iso2": "ZW",
+      "name": "Zimbabwe",
+      "lat": -18.9,
+      "lon": 29.8
+    },
+    {
+      "country_iso2": "LS",
+      "name": "Lesotho",
+      "lat": -29.6,
+      "lon": 28.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "in-",
+      "language": "Xhosa",
+      "era": "unknown",
+      "note": "From in- + -biza + -o."
+    },
+    {
+      "stage": 2,
+      "form": "-biza",
+      "language": "Xhosa",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "-o",
+      "language": "Xhosa",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Xhosa, also known by its endonym isiXhosa, is a Bantu language indigenous to Southern Africa and serves as one of the official languages of South Africa and Zimbabwe. It is spoken as a first language by approximately 8 million people, with significant usage as a second language in the Eastern Cape, Western Cape, Northern Cape, and Gauteng provinces of South Africa, as well as in parts of Zimbabwe and Lesotho. The language is notable for having perhaps the heaviest functional load of click consonants in a Bantu language, with one count finding that 10% of basic vocabulary items contained a click. This linguistic feature ties it closely to other Nguni languages in the region.",
+  "facts": [
+    {
+      "text": "Xhosa is a Bantu language indigenous to Southern Africa and one of the official languages of South Africa and Zimbabwe.",
+      "source_url": "https://en.wikipedia.org/wiki/Xhosa language"
+    },
+    {
+      "text": "Xhosa is spoken as a first language by approximately 8 million people, particularly in the Eastern Cape, Western Cape, Northern Cape, and Gauteng provinces of South Africa, as well as in parts of Zimbabwe and Lesotho.",
+      "source_url": "https://en.wikipedia.org/wiki/Xhosa language"
+    },
+    {
+      "text": "The word imbizo means 'meeting' and is derived from the prefix in-, the root -biza, and the suffix -o.",
+      "source_url": "https://en.wiktionary.org/wiki/imbizo#Xhosa"
+    }
+  ],
+  "related_english": [
+    "meeting",
+    "gathering"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — imbizo",
+      "url": "https://en.wiktionary.org/wiki/imbizo#Xhosa",
+      "license": "CC BY-SA 4.0",
+      "revid": 89962154
+    },
+    {
+      "title": "Wikipedia — Xhosa language",
+      "url": "https://en.wikipedia.org/wiki/Xhosa language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389632221
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

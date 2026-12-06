@@ -1,0 +1,101 @@
+{
+  "id": "hiapo-niu",
+  "word": "hiapo",
+  "transliteration": "hiapo",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "tapa (a type of bark cloth)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Niuean",
+    "native_name": "ko e vagahau Niuē",
+    "iso639_3": "niu",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Polynesian",
+      "Tongic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "NU",
+      "name": "Niue",
+      "lat": -19.05,
+      "lon": -169.87
+    }
+  ],
+  "continent": "Oceania",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*tapa",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "The Niuean word hiapo derives from the reconstructed Proto-Polynesian word *tapa."
+    },
+    {
+      "form": "hiapo",
+      "language": "Niuean",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Niuean is a Polynesian language belonging to the Tongic subgroup, closely related to Tongan and distantly to Māori, Samoan, and Hawaiian. The word hiapo refers to tapa, a type of bark cloth. In Niuean culture, the production of painted bark cloth is a significant craft tradition. The term is also noted in Hawaiian contexts where it means 'first-born son', highlighting the shared Polynesian linguistic heritage across the region.",
+  "facts": [
+    {
+      "text": "Niuean is a Polynesian language belonging to the Malayo-Polynesian subgroup of the Austronesian languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Niuean language"
+    },
+    {
+      "text": "Niuean is most closely related to Tongan, and together they form the Tongic subgroup of the Polynesian languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Niuean language"
+    },
+    {
+      "text": "The Niuean word hiapo means tapa, derived from Proto-Polynesian *tapa.",
+      "source_url": "https://en.wiktionary.org/wiki/hiapo#Niuean"
+    },
+    {
+      "text": "In Hawaiian, the name Hiapo means first-born son.",
+      "source_url": "https://en.wikipedia.org/wiki/Hiapo"
+    }
+  ],
+  "related_english": [
+    "tapa",
+    "bark cloth"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — hiapo",
+      "url": "https://en.wiktionary.org/wiki/hiapo#Niuean",
+      "license": "CC BY-SA 4.0",
+      "revid": 90873963
+    },
+    {
+      "title": "Wikipedia — Niuean language",
+      "url": "https://en.wikipedia.org/wiki/Niuean language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1379703227
+    },
+    {
+      "title": "Wikipedia — Hiapo",
+      "url": "https://en.wikipedia.org/wiki/Hiapo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1369935241
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "zol-apd",
+  "word": "زول",
+  "transliteration": "zōl",
+  "ipa": "/zoːl/",
+  "part_of_speech": "noun",
+  "meaning": "man (human being); man (adult male), guy; male friend",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sudanese Arabic",
+    "native_name": "دارجى",
+    "iso639_3": "apd",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Arabic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 41 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SD",
+      "name": "Sudan",
+      "lat": 16.0,
+      "lon": 29.9
+    }
+  ],
+  "continent": "Africa",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "زَوْل",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Inherited from Arabic زَوْل (zawl)."
+    },
+    {
+      "form": "زول",
+      "language": "Sudanese Arabic",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Sudanese Arabic, also known locally as Common Sudanese or Darji, is a highly diverse group of Arabic varieties spoken across Sudan, as well as parts of Egypt, Eritrea, and Ethiopia. It evolved from Arabic brought by migrants after the 7th-century Treaty of Baqt and coexisted with indigenous languages like Nubian and Beja. The dialect retains archaic features, such as pronouncing ج as a voiced palatal stop, and shows influences from Nubian, Fur, and Nilotic languages. While not used in formal writing, it is widely used in social media, cinema, and poetry genres like dobeyt and halamanteesh. The variety spoken in urban centers like Khartoum is often considered the standard due to its prestige and widespread use.",
+  "facts": [
+    {
+      "text": "Sudanese Arabic is highly diverse, with every region and almost every tribe having its own brand of Arabic.",
+      "source_url": "https://en.wikipedia.org/wiki/Sudanese Arabic"
+    },
+    {
+      "text": "The word زول (zōl) means man, adult male, guy, or male friend in Sudanese Arabic.",
+      "source_url": "https://en.wiktionary.org/wiki/زول#Sudanese Arabic"
+    },
+    {
+      "text": "Sudanese Arabic retains archaic pronunciation patterns, such as pronouncing the letter ج as a voiced palatal stop.",
+      "source_url": "https://en.wikipedia.org/wiki/Sudanese Arabic"
+    }
+  ],
+  "related_english": [
+    "man",
+    "guy",
+    "male friend"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — زول",
+      "url": "https://en.wiktionary.org/wiki/زول#Sudanese Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 93326360
+    },
+    {
+      "title": "Wikipedia — Sudanese Arabic",
+      "url": "https://en.wikipedia.org/wiki/Sudanese Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385885709
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

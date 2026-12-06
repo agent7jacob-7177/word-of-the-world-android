@@ -1,0 +1,102 @@
+{
+  "id": "apu-que",
+  "word": "apu",
+  "transliteration": "apu",
+  "ipa": "/ˈa.pʊ/",
+  "part_of_speech": "noun",
+  "meaning": "an earthly guardian deity, represented by a mountain or which lives atop a mountain",
+  "literal_meaning": "lord",
+  "example": null,
+  "language": {
+    "name": "Quechua",
+    "native_name": "Runa simi",
+    "iso639_3": "que",
+    "family_path": [
+      "Quechuan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PE",
+      "name": "Peru",
+      "lat": -9.2,
+      "lon": -74.4
+    },
+    {
+      "country_iso2": "BO",
+      "name": "Bolivia",
+      "lat": -16.7,
+      "lon": -64.6
+    },
+    {
+      "country_iso2": "EC",
+      "name": "Ecuador",
+      "lat": -1.5,
+      "lon": -78.4
+    }
+  ],
+  "continent": "South America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*apu",
+      "language": "Proto-Quechuan",
+      "era": "unknown",
+      "note": "The word derives from the reconstructed Proto-Quechuan form *apu."
+    }
+  ],
+  "culture": "In the traditional religion and mythology of the Andean civilizations of Peru and Bolivia, apu are the spirits of certain mountains and volcanoes that protect local people. The term literally means 'lord' or 'sacred mountain'. Depending on the region and language, these deities may also be called awkillu, wamani, machula, achachila, mallku, or si-pong. Apu are considered a type of wak'a, which refers to material manifestations of the divine that can include temples, shrines, sculptures, natural landforms, and other objects. While some researchers view sacred mountains as the dwelling place of powerful deities and ancestors, others contend that the apu are the actual mountains themselves.",
+  "facts": [
+    {
+      "text": "Apu are the spirits of certain mountains and volcanoes that protect local people in the traditional religion and mythology of the Andean civilizations of Peru and Bolivia.",
+      "source_url": "https://en.wikipedia.org/wiki/Apu_(god)"
+    },
+    {
+      "text": "Quechua is an indigenous language family that originated in central Peru and is the most widely spoken pre-Columbian language family of the Americas.",
+      "source_url": "https://en.wikipedia.org/wiki/Quechuan languages"
+    },
+    {
+      "text": "Apu are one type of wak'a, which refer to material manifestations of the divine, including temples, shrines, sculptures, natural landforms, and other material objects.",
+      "source_url": "https://en.wikipedia.org/wiki/Apu_(god)"
+    },
+    {
+      "text": "The word apu derives from the Proto-Quechuan *apu.",
+      "source_url": "https://en.wiktionary.org/wiki/apu#Quechua"
+    }
+  ],
+  "related_english": [
+    "lord",
+    "guardian deity",
+    "sacred mountain"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — apu",
+      "url": "https://en.wiktionary.org/wiki/apu#Quechua",
+      "license": "CC BY-SA 4.0",
+      "revid": 96128545
+    },
+    {
+      "title": "Wikipedia — Quechuan languages",
+      "url": "https://en.wikipedia.org/wiki/Quechuan languages",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389331726
+    },
+    {
+      "title": "Wikipedia — Apu (god)",
+      "url": "https://en.wikipedia.org/wiki/Apu_(god)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386511207
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "choykhona-tgk",
+  "word": "чойхона",
+  "transliteration": "choykhona",
+  "ipa": "/t͡ʃojxona/",
+  "part_of_speech": "noun",
+  "meaning": "A teahouse.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tajik",
+    "native_name": "тоҷикӣ",
+    "iso639_3": "tgk",
+    "family_path": [
+      "Indo-European",
+      "Iranian"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 10.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TJ",
+      "name": "Tajikistan",
+      "lat": 38.6,
+      "lon": 71.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "چَای‌خَانَه",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "Inherited from Classical Persian چَای‌خَانَه (čāy-xāna)."
+    },
+    {
+      "stage": 2,
+      "form": "чой",
+      "language": "Tajik",
+      "era": "unknown",
+      "note": "Surface analysis: чой (čoy, “tea”) + хона (xona, “house”)."
+    }
+  ],
+  "culture": "Tajik, also known as Tajiki Persian, is spoken in Tajikistan and Uzbekistan by ethnic Tajiks. It is one of the two official languages of Tajikistan, alongside Russian. The standard language is based on north-western dialects from the region of Samarqand. Tajik retains numerous archaic elements lost elsewhere in the Persophone world, partly due to geographical isolation in Central Asia mountains.",
+  "facts": [
+    {
+      "text": "Tajik is spoken in Tajikistan and Uzbekistan by ethnic Tajiks and is one of the two official languages of Tajikistan.",
+      "source_url": "https://en.wikipedia.org/wiki/Tajik language"
+    },
+    {
+      "text": "The standard Tajik language is based on the north-western dialects of the region of the old major city of Samarqand.",
+      "source_url": "https://en.wikipedia.org/wiki/Tajik language"
+    },
+    {
+      "text": "Tajik retains numerous archaic elements in its vocabulary, pronunciation, and grammar lost elsewhere in the Persophone world.",
+      "source_url": "https://en.wikipedia.org/wiki/Tajik language"
+    }
+  ],
+  "related_english": [
+    "teahouse",
+    "tea house"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — чойхона",
+      "url": "https://en.wiktionary.org/wiki/чойхона#Tajik",
+      "license": "CC BY-SA 4.0",
+      "revid": 93428431
+    },
+    {
+      "title": "Wikipedia — Tajik language",
+      "url": "https://en.wikipedia.org/wiki/Tajik language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386631710
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

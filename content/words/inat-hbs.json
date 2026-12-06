@@ -1,0 +1,96 @@
+{
+  "id": "inat-hbs",
+  "word": "inat",
+  "transliteration": "inat",
+  "ipa": "/ǐnaːt/",
+  "part_of_speech": "noun",
+  "meaning": "spite, obstinacy",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Serbo-Croatian",
+    "native_name": "srpskohrvatski",
+    "iso639_3": "hbs",
+    "family_path": [
+      "Indo-European",
+      "Slavic",
+      "South Slavic"
+    ],
+    "script": "Latin, Cyrillic",
+    "speakers_approx": "about 17 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "RS",
+      "name": "Serbia",
+      "lat": 44.2,
+      "lon": 20.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "عِنَاد (ʕinād)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Ottoman Turkish عناد (inad, inat), from Arabic عِنَاد (ʕinād)."
+    },
+    {
+      "stage": 2,
+      "form": "enad",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "inat",
+      "language": "Serbo-Croatian",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Serbo-Croatian, also known as BCMS, is a Western South Slavic language spoken in Serbia, Croatia, Bosnia and Herzegovina, and Montenegro. It is a pluricentric language with four mutually intelligible standard varieties. The region's history, marked by the Ottoman Empire's expansion, created a complex dialectal and religious mosaic. Shtokavian became the dominant supradialect. Historically, Bosniaks, Croats, and Serbs lived side by side under foreign rule, though they differ in religion and cultural spheres. The language served as the lingua franca of Yugoslavia before its breakup led to distinct standard varieties. It features a simple phonology, complex inflection with seven cases, and can be written in Latin or Cyrillic scripts.",
+  "facts": [
+    {
+      "text": "The word inat is a Serbo-Croatian noun defined as 'spite, obstinacy', borrowed from Ottoman Turkish عناد (inad, inat), which comes from Arabic عِنَاد (ʕinād).",
+      "source_url": "https://en.wiktionary.org/wiki/inat#Serbo-Croatian"
+    },
+    {
+      "text": "Serbo-Croatian is a Western South Slavic language and the primary language of Serbia, Croatia, Bosnia and Herzegovina, and Montenegro, with four mutually intelligible standard varieties.",
+      "source_url": "https://en.wikipedia.org/wiki/Serbo-Croatian"
+    },
+    {
+      "text": "The western Balkans' turbulent history, particularly due to the expansion of the Ottoman Empire, led to a complex dialectal and religious mosaic in the region.",
+      "source_url": "https://en.wikipedia.org/wiki/Serbo-Croatian"
+    }
+  ],
+  "related_english": [
+    "spite",
+    "obstinacy",
+    "defiance"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — inat",
+      "url": "https://en.wiktionary.org/wiki/inat#Serbo-Croatian",
+      "license": "CC BY-SA 4.0",
+      "revid": 93002790
+    },
+    {
+      "title": "Wikipedia — Serbo-Croatian",
+      "url": "https://en.wikipedia.org/wiki/Serbo-Croatian",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387824446
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

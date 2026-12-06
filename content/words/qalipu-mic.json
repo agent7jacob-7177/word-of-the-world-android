@@ -1,0 +1,85 @@
+{
+  "id": "qalipu-mic",
+  "word": "qalipu",
+  "transliteration": "qalipu",
+  "ipa": "/xa.li.pu/",
+  "part_of_speech": "noun",
+  "meaning": "caribou (noun)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mi'kmaq",
+    "native_name": "Miꞌkmawiꞌsimk",
+    "iso639_3": "mic",
+    "family_path": [
+      "Algonquian",
+      "Eastern Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 7,140"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 61.5,
+      "lon": -98.1
+    }
+  ],
+  "continent": "North America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*maka·lipowa",
+      "language": "Proto-Algonquian",
+      "era": "unknown",
+      "note": "Meaning 'caribou; it shovels snow'."
+    },
+    {
+      "form": "qalipu",
+      "language": "Mi'kmaq",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The Mi'kmaq language, also known as Miꞌkmawiꞌsimk, is an Eastern Algonquian Indigenous language spoken by nearly 11,000 Miꞌkmaq people in Canada and the United States. The term Miꞌkmaq itself is a plural word meaning 'my friends', reflecting a social structure based on kinship and community. The etymology of qalipu traces back to Proto-Algonquian *maka·lipowa, which literally describes the animal's behavior of shoveling or pawing snow, highlighting a descriptive approach to naming wildlife based on observable actions.",
+  "facts": [
+    {
+      "text": "Qalipu means caribou and is derived from Proto-Algonquian *maka·lipowa meaning 'caribou; it shovels snow'.",
+      "source_url": "https://en.wiktionary.org/wiki/qalipu#Mi'kmaq"
+    },
+    {
+      "text": "The pronunciation of qalipu is /xa.li.pu/ and is realized as [xalibu].",
+      "source_url": "https://en.wiktionary.org/wiki/qalipu#Mi'kmaq"
+    }
+  ],
+  "related_english": [
+    "caribou",
+    "reindeer"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — qalipu",
+      "url": "https://en.wiktionary.org/wiki/qalipu#Mi'kmaq",
+      "license": "CC BY-SA 4.0",
+      "revid": 90110348
+    },
+    {
+      "title": "Wikipedia — Miꞌkmaq language",
+      "url": "https://en.wikipedia.org/wiki/Miꞌkmaq language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384973582
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

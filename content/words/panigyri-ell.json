@@ -1,0 +1,82 @@
+{
+  "id": "panigyri-ell",
+  "word": "πανηγύρι",
+  "transliteration": "panigýri",
+  "ipa": "/paniˈʝiɾi/",
+  "part_of_speech": "noun",
+  "meaning": "A village saint's-day feast with dancing",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Greek",
+    "native_name": "ελληνικά",
+    "iso639_3": "ell",
+    "family_path": [
+      "Indo-European",
+      "Hellenic"
+    ],
+    "script": "Greek",
+    "speakers_approx": "about 13.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GR",
+      "name": "Greece",
+      "lat": 39.1,
+      "lon": 22.7
+    }
+  ],
+  "continent": "Europe",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "πανήγυρις",
+      "language": "Ancient Greek",
+      "era": "unknown",
+      "note": "Meaning 'gathering of people'."
+    }
+  ],
+  "culture": "The word πανηγύρι refers to a traditional village saint's-day celebration in Greece, characterized by communal prayers, food, song, and dancing. These events serve as important social gatherings in rural settings, fostering community bonds through shared festivities. The term also extends to describe village fairs or fetes featuring agricultural and homemade goods, as well as figuratively to denote any lively celebration or, humorously, a quarrel. This concept reflects the enduring importance of religious and communal festivals in Greek cultural life.",
+  "facts": [
+    {
+      "text": "The Greek word πανηγύρι originates from the Ancient Greek πανήγυρις, meaning 'gathering of people'.",
+      "source_url": "https://en.wiktionary.org/wiki/πανηγύρι#Greek"
+    },
+    {
+      "text": "Greek is spoken by at least 13.5 million people today in Greece, Cyprus, Italy, Albania, Turkey, and other countries of the Greek diaspora.",
+      "source_url": "https://en.wikipedia.org/wiki/Greek language"
+    },
+    {
+      "text": "The Greek language holds an important place in history, being the language in which many foundational texts in science and philosophy were originally composed.",
+      "source_url": "https://en.wikipedia.org/wiki/Greek language"
+    }
+  ],
+  "related_english": [
+    "saint's day",
+    "feast day",
+    "village fair",
+    "festivities"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — πανηγύρι",
+      "url": "https://en.wiktionary.org/wiki/πανηγύρι#Greek",
+      "license": "CC BY-SA 4.0",
+      "revid": 88096274
+    },
+    {
+      "title": "Wikipedia — Greek language",
+      "url": "https://en.wikipedia.org/wiki/Greek language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389466758
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

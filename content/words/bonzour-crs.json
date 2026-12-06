@@ -1,0 +1,93 @@
+{
+  "id": "bonzour-crs",
+  "word": "bonzour",
+  "transliteration": "bonzour",
+  "ipa": null,
+  "part_of_speech": "interjection",
+  "meaning": "hello; good morning",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Seychellois Creole",
+    "native_name": "Kreol",
+    "iso639_3": "crs",
+    "family_path": [
+      "Creole",
+      "French-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 127,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "SC",
+      "name": "Seychelles",
+      "lat": -4.68,
+      "lon": 55.49
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bonjour",
+      "language": "French",
+      "era": "unknown",
+      "note": "The Seychellois Creole word bonzour is derived from the French word bonjour."
+    },
+    {
+      "form": "bonzour",
+      "language": "Seychellois Creole",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Seychellois Creole, also known as Kreol or Seselwa, is a French-based creole language spoken by the Seychelles Creole people in the Seychelles. It holds the status of one of the national languages of the country. The word bonzour serves as a standard greeting, reflecting the language's French origins while functioning within the distinct linguistic identity of the Seychelles.",
+  "facts": [
+    {
+      "text": "Seychellois Creole is a French-based creole language spoken by the Seychelles Creole people of the Seychelles.",
+      "source_url": "https://en.wikipedia.org/wiki/Seychellois Creole"
+    },
+    {
+      "text": "Seychellois Creole is one of the national languages of the Seychelles.",
+      "source_url": "https://en.wikipedia.org/wiki/Seychellois Creole"
+    },
+    {
+      "text": "The word bonzour in Seychellois Creole means hello or good morning.",
+      "source_url": "https://en.wiktionary.org/wiki/bonzour#Seychellois Creole"
+    },
+    {
+      "text": "The etymology of bonzour is from French bonjour.",
+      "source_url": "https://en.wiktionary.org/wiki/bonzour#Seychellois Creole"
+    }
+  ],
+  "related_english": [
+    "hello",
+    "good morning"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bonzour",
+      "url": "https://en.wiktionary.org/wiki/bonzour#Seychellois Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 80222933
+    },
+    {
+      "title": "Wikipedia — Seychellois Creole",
+      "url": "https://en.wikipedia.org/wiki/Seychellois Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382893762
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

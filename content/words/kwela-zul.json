@@ -1,0 +1,92 @@
+{
+  "id": "kwela-zul",
+  "word": "kwela",
+  "transliteration": "kwela",
+  "ipa": null,
+  "part_of_speech": "verb",
+  "meaning": "to get up or arise",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Zulu",
+    "native_name": "isiZulu",
+    "iso639_3": "zul",
+    "family_path": [
+      "Niger-Congo",
+      "Atlantic-Congo",
+      "Benue-Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 13.56 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "-khwéla",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "A verb meaning 'get up'."
+    },
+    {
+      "form": "kwela",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The term kwela originates from the Zulu word for 'get up'. In the context of South African township culture, it also referred to police vans, known as 'kwela-kwela'. This dual meaning created a layered significance: it served as an invitation to join the dance while simultaneously acting as a warning. Young men playing pennywhistles on street corners often acted as lookouts, using the term to alert those in illegal drinking dens to the arrival of police. This musical genre, characterized by the pennywhistle and jazz-inspired rhythms, brought South African music to international prominence in the 1950s, influencing Western music and modern South African jazz.",
+  "facts": [
+    {
+      "text": "The term kwela is derived from the Zulu word for 'get up'.",
+      "source_url": "https://en.wiktionary.org/wiki/kwela#English"
+    },
+    {
+      "text": "In township slang, kwela also referred to police vans, known as 'kwela-kwela'.",
+      "source_url": "https://en.wiktionary.org/wiki/kwela#English"
+    }
+  ],
+  "related_english": [
+    "get up"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kwela",
+      "url": "https://en.wiktionary.org/wiki/kwela#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 89962332
+    },
+    {
+      "title": "Wikipedia — Zulu language",
+      "url": "https://en.wikipedia.org/wiki/Zulu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388379739
+    },
+    {
+      "title": "Wikipedia — Kwela",
+      "url": "https://en.wikipedia.org/wiki/Kwela",
+      "license": "CC BY-SA 4.0",
+      "revid": 1368883958
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

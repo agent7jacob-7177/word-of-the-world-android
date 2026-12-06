@@ -1,0 +1,98 @@
+{
+  "id": "non-la-vie",
+  "word": "nón lá",
+  "transliteration": "nón lá",
+  "ipa": "[nɔn˧˦ laː˧˦]",
+  "part_of_speech": "noun",
+  "meaning": "Asian conical hat",
+  "literal_meaning": "leaf hat",
+  "example": null,
+  "language": {
+    "name": "Vietnamese",
+    "native_name": "tiếng Việt",
+    "iso639_3": "vie",
+    "family_path": [
+      "Austroasiatic",
+      "Vietic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 97 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VN",
+      "name": "Vietnam",
+      "lat": 16.7,
+      "lon": 106.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "nón",
+      "language": "Vietnamese",
+      "era": "unknown",
+      "note": "Meaning 'conical hat'."
+    },
+    {
+      "stage": 2,
+      "form": "lá",
+      "language": "Vietnamese",
+      "era": "unknown",
+      "note": "Meaning 'leaf'."
+    }
+  ],
+  "culture": "The nón lá, or 'leaf hat', is a traditional Vietnamese headwear used to shield the face from the sun and rain. It mainly refers to cones with pointed tips and has been worn since ancient times to protect against Vietnam's tropical monsoon climate. While often stereotypically portrayed as synonymous with Vietnam, similar conical hats are found across many Asian societies and are associated with rice-farming peasantries. They were independently created by peasants across thousands of miles as a tool for surviving long hours in flooded fields. Today, traditional hat-making villages exist in locations such as Đồng Di, Dạ Lê, and Chuông.",
+  "facts": [
+    {
+      "text": "The nón lá is a type of Vietnamese headwear used to shield the face from the sun and rain, mainly referring to cones with pointed tips.",
+      "source_url": "https://en.wikipedia.org/wiki/Nón lá"
+    },
+    {
+      "text": "Vietnamese is an Austroasiatic language primarily spoken throughout Vietnam where it is the official language, belonging to the Vietic subgroup.",
+      "source_url": "https://en.wikipedia.org/wiki/Vietnamese language"
+    },
+    {
+      "text": "Vietnamese is spoken natively by around 86 million people, and as a second language by 11 million people.",
+      "source_url": "https://en.wikipedia.org/wiki/Vietnamese language"
+    },
+    {
+      "text": "The word nón lá literally translates to 'leaf hat', composed of nón meaning 'conical hat' and lá meaning 'leaf'.",
+      "source_url": "https://en.wiktionary.org/wiki/nón lá#Vietnamese"
+    }
+  ],
+  "related_english": [
+    "conical hat",
+    "leaf hat",
+    "Asian conical hat"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — nón lá",
+      "url": "https://en.wiktionary.org/wiki/nón lá#Vietnamese",
+      "license": "CC BY-SA 4.0",
+      "revid": 87825907
+    },
+    {
+      "title": "Wikipedia — Vietnamese language",
+      "url": "https://en.wikipedia.org/wiki/Vietnamese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386811019
+    },
+    {
+      "title": "Wikipedia — Nón lá",
+      "url": "https://en.wikipedia.org/wiki/Nón lá",
+      "license": "CC BY-SA 4.0",
+      "revid": 1369756811
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

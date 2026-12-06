@@ -1,0 +1,98 @@
+{
+  "id": "vallenato-spa",
+  "word": "vallenato",
+  "transliteration": "vallenato",
+  "ipa": "/baʝeˈnato/",
+  "part_of_speech": "noun",
+  "meaning": "A popular folk music genre from Colombia, primarily from its Caribbean region; also refers to people from the city where this genre originated.",
+  "literal_meaning": "born in the valley",
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CO",
+      "name": "Colombia",
+      "lat": 3.9,
+      "lon": -73.1
+    }
+  ],
+  "continent": "South America",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "valle",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "The root word for 'valley'."
+    },
+    {
+      "stage": 2,
+      "form": "vallenato",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Derived from 'valle', literally meaning 'born in the valley'."
+    }
+  ],
+  "culture": "Vallenato is a popular folk music genre from Colombia, primarily originating in the Caribbean region. The name literally means 'born in the valley', referring to the valley located between the Sierra Nevada de Santa Marta and the Serranía de Perijá in north-east Colombia. The term also applies to the people from Valledupar, the city where the genre originated, which is named after the 'Valley of Upar'. In 2006, vallenato and cumbia were added as categories in the Latin Grammy Awards. UNESCO recognizes Colombia's traditional vallenato music as Intangible Cultural Heritage in Need of Urgent Safeguarding.",
+  "facts": [
+    {
+      "text": "Vallenato is a popular folk music genre from Colombia, primarily coming from its Caribbean region.",
+      "source_url": "https://en.wikipedia.org/wiki/Vallenato"
+    },
+    {
+      "text": "The name vallenato literally means 'born in the valley', referring to the valley between the Sierra Nevada de Santa Marta and the Serranía de Perijá in north-east Colombia.",
+      "source_url": "https://en.wikipedia.org/wiki/Vallenato"
+    },
+    {
+      "text": "Colombia's traditional vallenato music is Intangible Cultural Heritage in Need of Urgent Safeguarding, according to UNESCO.",
+      "source_url": "https://en.wikipedia.org/wiki/Vallenato"
+    }
+  ],
+  "related_english": [
+    "vallenato",
+    "folk music",
+    "Colombian music"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — vallenato",
+      "url": "https://en.wiktionary.org/wiki/vallenato#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 94577049
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    },
+    {
+      "title": "Wikipedia — Vallenato",
+      "url": "https://en.wikipedia.org/wiki/Vallenato",
+      "license": "CC BY-SA 4.0",
+      "revid": 1328294545
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

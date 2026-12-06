@@ -1,0 +1,98 @@
+{
+  "id": "biltong-afr",
+  "word": "biltong",
+  "transliteration": "biltong",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A form of air-dried, cured meat originating in Southern Africa, typically made from beef or game.",
+  "literal_meaning": "rump tongue",
+  "example": null,
+  "language": {
+    "name": "Afrikaans",
+    "native_name": "Afrikaans",
+    "iso639_3": "afr",
+    "family_path": [
+      "Indo-European",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bil",
+      "language": "Afrikaans",
+      "era": "unknown",
+      "note": "Meaning 'hindquarter' or 'buttock'."
+    },
+    {
+      "stage": 2,
+      "form": "tong",
+      "language": "Afrikaans",
+      "era": "unknown",
+      "note": "Meaning 'tongue' or 'strip'."
+    }
+  ],
+  "culture": "Biltong is a traditional Southern African food product made from air-dried, cured meat. The term originates from Afrikaans, combining 'bil' (hindquarter) and 'tong' (strip or tongue), referring to the cut of meat used. It is distinct from beef jerky in that it is air-dried rather than heated, resulting in a unique texture and flavor. Various meats are used, including beef and game such as ostrich or kudu. The word reflects the linguistic heritage of Afrikaans, which emerged in South Africa as a fusion of Dutch dialects and creole languages spoken by indigenous and settler communities.",
+  "facts": [
+    {
+      "text": "Biltong is a form of air-dried, cured meat which originated in Southern Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Biltong"
+    },
+    {
+      "text": "The word 'biltong' is from the Afrikaans bil ('buttock') and tong ('strip' or 'tongue').",
+      "source_url": "https://en.wikipedia.org/wiki/Biltong"
+    },
+    {
+      "text": "Afrikaans is spoken in South Africa, Namibia, and to a lesser extent in other countries, and emerged during the late 19th century as a fusion of Dutch dialects and creole languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "By 2022, Afrikaans was spoken by an estimated 6.3 million people in South Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    }
+  ],
+  "related_english": [
+    "dried meat",
+    "cured meat",
+    "air-dried meat"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — biltong",
+      "url": "https://en.wiktionary.org/wiki/biltong#Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 94547904
+    },
+    {
+      "title": "Wikipedia — Afrikaans",
+      "url": "https://en.wikipedia.org/wiki/Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387606588
+    },
+    {
+      "title": "Wikipedia — Biltong",
+      "url": "https://en.wikipedia.org/wiki/Biltong",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383595072
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

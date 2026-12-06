@@ -1,0 +1,98 @@
+{
+  "id": "fady-mlg",
+  "word": "fady",
+  "transliteration": "fady",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "taboo, fady",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malagasy",
+    "native_name": "Malagasy",
+    "iso639_3": "mlg",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 25 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MG",
+      "name": "Madagascar",
+      "lat": -19.4,
+      "lon": 46.7
+    }
+  ],
+  "continent": "Africa",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*paliSi",
+      "language": "Proto-Austronesian",
+      "era": "unknown",
+      "note": "The ancestor form from which the modern word is derived."
+    },
+    {
+      "form": "fady",
+      "language": "Malagasy",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "In Malagasy culture, fady refers to a wide range of cultural prohibitions or taboos that regulate daily life. These taboos can apply to people, places, actions, or objects and vary significantly by region, village, or even individual family within Madagascar. They are believed to be enforced by supernatural powers and are closely connected to Malagasy ancestor worship. While some fady are held nationwide, others are local, and their observance may vary, particularly in areas where Christianity is prevalent. Breaking a fady is considered serious, as it is thought to endanger the community's spiritual balance, leading to the offender being shunned as unclean. The concept is integral to Malagasy identity, influencing social conduct and even language; for instance, the word for 'please' or 'excuse me' is azafady, literally meaning 'may it not be fady of me'.",
+  "facts": [
+    {
+      "text": "Fady are cultural prohibitions or taboos in Malagasy culture that may apply to people, places, actions, or objects.",
+      "source_url": "https://en.wikipedia.org/wiki/Fady_(taboo)"
+    },
+    {
+      "text": "The taboos are believed to be enforced by supernatural powers and are particularly connected with Malagasy ancestor worship.",
+      "source_url": "https://en.wikipedia.org/wiki/Fady_(taboo)"
+    },
+    {
+      "text": "The word fady is a descendant of the Proto-Austronesian *paliSi.",
+      "source_url": "https://en.wikipedia.org/wiki/Fady_(taboo)"
+    },
+    {
+      "text": "Malagasy is an Austronesian language spoken by around 25 million people in Madagascar and the Comoros.",
+      "source_url": "https://en.wikipedia.org/wiki/Malagasy language"
+    }
+  ],
+  "related_english": [
+    "taboo",
+    "prohibition"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — fady",
+      "url": "https://en.wiktionary.org/wiki/fady#Malagasy",
+      "license": "CC BY-SA 4.0",
+      "revid": 93693349
+    },
+    {
+      "title": "Wikipedia — Malagasy language",
+      "url": "https://en.wikipedia.org/wiki/Malagasy language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389844646
+    },
+    {
+      "title": "Wikipedia — Fady (taboo)",
+      "url": "https://en.wikipedia.org/wiki/Fady_(taboo)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1372860627
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

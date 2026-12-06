@@ -1,0 +1,86 @@
+{
+  "id": "muskeg-cre",
+  "word": "muskeg",
+  "transliteration": "muskeg",
+  "ipa": "/ˈmʌskɛɡ/",
+  "part_of_speech": "noun",
+  "meaning": "A terrain composed of peat bog with tussocky meadow and woody vegetation including spruce.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Cree",
+    "native_name": "Cree",
+    "iso639_3": "cre",
+    "family_path": [
+      "Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 86,475"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 61.5,
+      "lon": -98.1
+    }
+  ],
+  "continent": "North America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "maskēk",
+      "language": "Cree",
+      "era": "unknown",
+      "note": "Meaning \"low-lying marsh\"."
+    }
+  ],
+  "culture": "The term muskeg is a standard term in Canada and Alaska for a peat-forming ecosystem found in northern climates, particularly in Arctic and boreal areas. It is approximately synonymous with bog or peatland. The word entered common usage in these regions because of its Cree origin, maskēk (ᒪᐢᑫᐠ), which translates to \"low-lying marsh\". Muskeg consists of organic material in various states of decomposition, ranging from intact sphagnum moss to highly decomposed humus, with water tables near the surface. This spongy wet terrain can form on sloping ground because the sphagnum moss can hold fifteen to thirty times its own weight in water. These patches serve as ideal habitats for beavers, pitcher plants, and agaric mushrooms.",
+  "facts": [
+    {
+      "text": "Muskeg is a peat-forming ecosystem found in several northern climates, most commonly in Arctic and boreal areas.",
+      "source_url": "https://en.wikipedia.org/wiki/Muskeg"
+    },
+    {
+      "text": "The term became common in Canada and Alaska because it is of Cree origin, maskēk (ᒪᐢᑫᐠ) meaning \"low-lying marsh\".",
+      "source_url": "https://en.wikipedia.org/wiki/Muskeg"
+    },
+    {
+      "text": "The sphagnum moss forming muskeg can hold fifteen to thirty times its own weight in water, allowing the spongy wet terrain to form on sloping ground.",
+      "source_url": "https://en.wikipedia.org/wiki/Muskeg"
+    }
+  ],
+  "related_english": [
+    "bog",
+    "peatland",
+    "moss bog"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — muskeg",
+      "url": "https://en.wiktionary.org/wiki/muskeg#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 92143973
+    },
+    {
+      "title": "Wikipedia — Cree language",
+      "url": "https://en.wikipedia.org/wiki/Cree language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389812697
+    },
+    {
+      "title": "Wikipedia — Muskeg",
+      "url": "https://en.wikipedia.org/wiki/Muskeg",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383064299
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

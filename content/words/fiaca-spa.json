@@ -1,0 +1,83 @@
+{
+  "id": "fiaca-spa",
+  "word": "fiaca",
+  "transliteration": "fiaca",
+  "ipa": "/ˈfjaka/",
+  "part_of_speech": "noun",
+  "meaning": "boredom, apathy, can't-be-bothered attitude; ravenousness; idler, bum",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "AR",
+      "name": "Argentina",
+      "lat": -35.4,
+      "lon": -65.2
+    }
+  ],
+  "continent": "South America",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "fiaca",
+      "language": "Italian",
+      "era": "unknown",
+      "note": "Borrowed from Italian fiacca."
+    }
+  ],
+  "culture": "The word fiaca captures a specific cultural sentiment found across several Latin American countries, including Mexico, Puerto Rico, Bolivia, Chile, Paraguay, Argentina, and Uruguay. In most of these regions, it describes a state of boredom, apathy, or a 'can't-be-bothered' attitude, reflecting a common colloquial expression for laziness or lack of motivation. In Uruguay, however, the term takes on a different meaning, referring to ravenousness or extreme hunger. In Bolivia, Paraguay, and Argentina, it can also refer to an idler or a bum. This variation highlights how Spanish dialects evolve distinct meanings for borrowed or shared terms depending on local usage.",
+  "facts": [
+    {
+      "text": "Fiaca is borrowed from Italian fiacca.",
+      "source_url": "https://en.wiktionary.org/wiki/fiaca#Spanish"
+    },
+    {
+      "text": "Spanish is a global language with more than 640 million speakers total, including second-language speakers and learners.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+    },
+    {
+      "text": "Spanish is the official language of 21 countries, as well as one of the six official languages of the United Nations.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+    }
+  ],
+  "related_english": [
+    "boredom",
+    "apathy",
+    "idler"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — fiaca",
+      "url": "https://en.wiktionary.org/wiki/fiaca#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 91532835
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

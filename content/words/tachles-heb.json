@@ -1,0 +1,92 @@
+{
+  "id": "tachles-heb",
+  "word": "תכלס",
+  "transliteration": "tachles",
+  "ipa": null,
+  "part_of_speech": "adverb",
+  "meaning": "unexpectedly true, actually; directly, straight to the point; actually!, true that!",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hebrew",
+    "native_name": "עברית",
+    "iso639_3": "heb",
+    "family_path": [
+      "Afroasiatic",
+      "Northwest Semitic",
+      "Canaanite"
+    ],
+    "script": "Hebrew",
+    "speakers_approx": "about 20 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IL",
+      "name": "Israel",
+      "lat": 31.5,
+      "lon": 35.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "תַּכְלִית",
+      "language": "Hebrew",
+      "era": "unknown",
+      "note": "Meaning 'purpose, aim', this is the original Hebrew form from which the Yiddish word was borrowed."
+    },
+    {
+      "stage": 2,
+      "form": "תּכלית",
+      "language": "Yiddish",
+      "era": "unknown",
+      "note": "Meaning 'goal', this form was borrowed from Hebrew and later re-borrowed into modern Hebrew as תכלס."
+    },
+    {
+      "stage": 3,
+      "form": "תכלס",
+      "language": "Hebrew",
+      "era": "unknown",
+      "note": "The modern colloquial form, borrowed back from Yiddish."
+    }
+  ],
+  "culture": "The word תכלס (tachles) is a staple of modern Israeli colloquial speech, reflecting a cultural value placed on directness and efficiency. Its etymology reveals a complex linguistic history: it originated in Biblical Hebrew as תַּכְלִית (takhlít), meaning 'purpose' or 'aim', before being borrowed into Yiddish as תּכלית (takhles), meaning 'goal'. In the 19th and 20th centuries, Hebrew underwent a massive revival, transforming from a primarily liturgical language into the spoken tongue of the Yishuv and later the State of Israel. During this process, many words were re-borrowed from European languages, including Yiddish, often with slight phonological shifts. תכלס exemplifies this dynamic layering of ancient roots and modern influences, serving as a linguistic bridge between ancient Semitic roots and contemporary Jewish diaspora speech.",
+  "facts": [
+    {
+      "text": "The Hebrew word תכלס is a colloquial term used to mean 'actually', 'directly', or 'straight to the point'.",
+      "source_url": "https://en.wiktionary.org/wiki/תכלס#Hebrew"
+    },
+    {
+      "text": "The word תכלס was borrowed from Yiddish תּכלית, which itself had been borrowed from the original Hebrew תַּכְלִית.",
+      "source_url": "https://en.wiktionary.org/wiki/תכלס#Hebrew"
+    }
+  ],
+  "related_english": [
+    "actually",
+    "to the point",
+    "goal"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — תכלס",
+      "url": "https://en.wiktionary.org/wiki/תכלס#Hebrew",
+      "license": "CC BY-SA 4.0",
+      "revid": 86453235
+    },
+    {
+      "title": "Wikipedia — Hebrew language",
+      "url": "https://en.wikipedia.org/wiki/Hebrew language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387893428
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

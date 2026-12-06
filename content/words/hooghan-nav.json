@@ -1,0 +1,90 @@
+{
+  "id": "hooghan-nav",
+  "word": "hooghan",
+  "transliteration": "hooghan",
+  "ipa": "/hòːɣɑ̀n/",
+  "part_of_speech": "noun",
+  "meaning": "dwelling, home, hogan",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Navajo",
+    "native_name": "Diné bizaad",
+    "iso639_3": "nav",
+    "family_path": [
+      "Na-Dené",
+      "Southern Athabaskan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 170,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ho-",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "Deictic pronoun denoting space or area."
+    },
+    {
+      "stage": 2,
+      "form": "-ghan",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "Verb stem meaning to live or reside."
+    }
+  ],
+  "culture": "The word hooghan refers to the traditional dwelling of the Navajo people, known in English as a hogan. These structures are built with walls and a roof of timber, often covered with packed earth and stone, and may feature internal support posts. Hogans vary in shape, including round, cone-shaped, multi-sided, or square designs. Traditionally, the door of a hogan faces east to welcome the rising sun. While some older hogans continue to serve as dwellings or are maintained for ceremonial purposes, new constructions are rarely intended as family homes today. The concept is central to Navajo material culture and spiritual life, reflecting a deep connection to the land and traditional building practices.",
+  "facts": [
+    {
+      "text": "A hogan is the primary, traditional dwelling of the Navajo people, featuring walls and a roof of timber covered with packed earth and stone.",
+      "source_url": "https://en.wikipedia.org/wiki/Hogan"
+    },
+    {
+      "text": "The door of a traditional hogan faces east to welcome the rising sun.",
+      "source_url": "https://en.wikipedia.org/wiki/Hogan"
+    }
+  ],
+  "related_english": [
+    "hogan",
+    "dwelling",
+    "home"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — hooghan",
+      "url": "https://en.wiktionary.org/wiki/hooghan#Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 92543330
+    },
+    {
+      "title": "Wikipedia — Navajo language",
+      "url": "https://en.wikipedia.org/wiki/Navajo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386907143
+    },
+    {
+      "title": "Wikipedia — Hogan",
+      "url": "https://en.wikipedia.org/wiki/Hogan",
+      "license": "CC BY-SA 4.0",
+      "revid": 1337171332
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

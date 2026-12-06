@@ -1,0 +1,95 @@
+{
+  "id": "willka-que",
+  "word": "willka",
+  "transliteration": "willka",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "grandchild; holy, sacred, dangerous; deity, divinity; sun",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Quechua",
+    "native_name": "Runa simi",
+    "iso639_3": "que",
+    "family_path": [
+      "Quechuan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 7.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BO",
+      "name": "Bolivia",
+      "lat": -16.7,
+      "lon": -64.6
+    }
+  ],
+  "continent": "South America",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "willka",
+      "language": "Aymara",
+      "era": "unknown",
+      "note": "Meaning 'Sun'."
+    },
+    {
+      "stage": 2,
+      "form": "willka",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "Borrowed from Aymara."
+    }
+  ],
+  "culture": "The word willka appears in the name of Pablo Zárate Willka, an indigenous Bolivian caudillo who led one of the largest indigenous rebellions in Bolivia's history. His name, meaning 'sun' in Aymara, reflects the cultural significance of the term. Willka supported federalism and defended indigenous autonomy, leading a resistance against the latifundium system that sought to turn indigenous peoples into a slave class. He formed an alliance with federalists to fight for land reform for the Aymara and other indigenous communities, demonstrating the political power of indigenous leadership in the altiplano region during the late 19th and early 20th centuries.",
+  "facts": [
+    {
+      "text": "Willka is a Quechua word meaning grandchild, holy, sacred, dangerous, deity, divinity, or sun.",
+      "source_url": "https://en.wiktionary.org/wiki/willka#Quechua"
+    },
+    {
+      "text": "The Quechua language family is the most widely spoken pre-Columbian language family of the Americas, with an estimated 8–10 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Quechuan languages"
+    },
+    {
+      "text": "Pablo Zárate Willka was an indigenous Bolivian caudillo who led one of the largest indigenous rebellions in the history of Bolivia.",
+      "source_url": "https://en.wikipedia.org/wiki/Willka"
+    }
+  ],
+  "related_english": [
+    "sun",
+    "grandchild",
+    "sacred"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — willka",
+      "url": "https://en.wiktionary.org/wiki/willka#Quechua",
+      "license": "CC BY-SA 4.0",
+      "revid": 82853589
+    },
+    {
+      "title": "Wikipedia — Quechuan languages",
+      "url": "https://en.wikipedia.org/wiki/Quechuan languages",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389331726
+    },
+    {
+      "title": "Wikipedia — Willka",
+      "url": "https://en.wikipedia.org/wiki/Willka",
+      "license": "CC BY-SA 4.0",
+      "revid": 1325841814
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

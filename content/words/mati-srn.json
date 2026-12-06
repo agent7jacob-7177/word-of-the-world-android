@@ -1,0 +1,92 @@
+{
+  "id": "mati-srn",
+  "word": "mati",
+  "transliteration": "mati",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "friend, mate, buddy; (slang, euphemistic) woman in a lesbian relationship",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sranan Tongo",
+    "native_name": "Sranantongo",
+    "iso639_3": "srn",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 519,600"
+  },
+  "regions": [
+    {
+      "country_iso2": "SR",
+      "name": "Suriname",
+      "lat": 4.1,
+      "lon": -55.9
+    }
+  ],
+  "continent": "South America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "maat",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "Source word borrowed from Dutch."
+    },
+    {
+      "stage": 2,
+      "form": "mate",
+      "language": "English",
+      "era": "unknown",
+      "note": "Alternative source word borrowed from English."
+    }
+  ],
+  "culture": "Sranan Tongo, also known as Taki-Taki or Surinamese Creole, is an English-based creole language spoken in Suriname, South America. It serves as an unofficial national language and a lingua franca for approximately 519,600 people. The language developed among Afro-Surinamese communities, particularly enslaved Africans from Central and West Africa, after contact with English planters between 1651 and 1667. When the Dutch took over the territory in 1667, they maintained the local language as a lingua franca, leading to significant Dutch and African influences that distinguish it from other English-based Afro-Caribbean creoles. Portuguese influences are also present. Today, it is spoken in Suriname, the Netherlands, and across the Surinamese diaspora.",
+  "facts": [
+    {
+      "text": "Sranan Tongo is an English-based creole language from Suriname, where it is the first or second language for 519,600 Surinamese people.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    },
+    {
+      "text": "The word mati is borrowed from Dutch maat and/or English mate.",
+      "source_url": "https://en.wiktionary.org/wiki/mati#Sranan Tongo"
+    },
+    {
+      "text": "Sranan Tongo developed among Afro-Surinamese, enslaved Africans from Central and West Africa, after contact with English planters and indentured workers from 1651 to 1667.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    },
+    {
+      "text": "The Dutch colonists took over the territory in 1667 and decided to maintain the local language as a lingua franca.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    }
+  ],
+  "related_english": [
+    "friend",
+    "mate",
+    "buddy"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mati",
+      "url": "https://en.wiktionary.org/wiki/mati#Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 95679996
+    },
+    {
+      "title": "Wikipedia — Sranan Tongo",
+      "url": "https://en.wikipedia.org/wiki/Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387903545
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

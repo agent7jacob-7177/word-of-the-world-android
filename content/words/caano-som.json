@@ -1,0 +1,79 @@
+{
+  "id": "caano-som",
+  "word": "caano",
+  "transliteration": "caano",
+  "ipa": "[ʡ͜ʢɑ̄ɑ̀ˈnɔ́]",
+  "part_of_speech": "noun",
+  "meaning": "milk (noun)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Somali",
+    "native_name": "Af Soomaali",
+    "iso639_3": "som",
+    "family_path": [
+      "Afroasiatic",
+      "Cushitic"
+    ],
+    "script": "Latin, Arabic, Osmanya, Kaddare, Borama",
+    "speakers_approx": "about 24 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SO",
+      "name": "Somalia",
+      "lat": 4.8,
+      "lon": 45.7
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "caano",
+      "language": "Somali",
+      "era": "unknown",
+      "note": "Cognate with Maay aané, Garre aane, Rendille h'aanu, Jiiddu uuné, Baiso eeno, Daasanach eenu, El Molo enu, Oromo aannan, Orma aaneni, Konso aanna, Afar can, Saho xan. Related to candho."
+    }
+  ],
+  "culture": "As a Cushitic language belonging to the Afroasiatic family, Somali is spoken primarily in Greater Somalia and by the Somali diaspora. It serves as an official language in Somalia, Somaliland, and Ethiopia, and as a national language in Djibouti. The language is officially written with the Somali Latin alphabet, though Arabic and indigenous scripts like Osmanya are also used informally.",
+  "facts": [
+    {
+      "text": "Somali is a Cushitic language belonging to the wider Afroasiatic language family.",
+      "source_url": "https://en.wikipedia.org/wiki/Somali language"
+    },
+    {
+      "text": "Somali is spoken primarily in Greater Somalia, and the Somali diaspora as a mother tongue.",
+      "source_url": "https://en.wikipedia.org/wiki/Somali language"
+    },
+    {
+      "text": "The language is officially written with the Somali Latin alphabet, although an Arabic alphabet and several indigenous scripts (Osmanya, Kaddare and Borama) are used informally.",
+      "source_url": "https://en.wikipedia.org/wiki/Somali language"
+    }
+  ],
+  "related_english": [
+    "milk"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — caano",
+      "url": "https://en.wiktionary.org/wiki/caano#Somali",
+      "license": "CC BY-SA 4.0",
+      "revid": 91557663
+    },
+    {
+      "title": "Wikipedia — Somali language",
+      "url": "https://en.wikipedia.org/wiki/Somali language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389063654
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

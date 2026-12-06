@@ -1,0 +1,92 @@
+{
+  "id": "dengo-por",
+  "word": "dengo",
+  "transliteration": "dengo",
+  "ipa": "/ˈdẽ.ɡu/",
+  "part_of_speech": "noun",
+  "meaning": "tantrum (childish display of bad temper); a display of sadness or loneliness in order to receive affection",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ndenge",
+      "language": "Kimbundu",
+      "era": "unknown",
+      "note": "An alteration of dengue, from Kimbundu ndenge."
+    },
+    {
+      "stage": 2,
+      "form": "dengue",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "dengo",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "The word dengo is used in Brazilian Portuguese to describe a tantrum or a display of sadness or loneliness intended to receive affection. This term reflects the specific cultural and linguistic context of Brazilian Portuguese, one of the two primary standardized varieties of the language alongside European Portuguese. Portuguese is a Western Romance language with approximately 267 million native speakers, serving as the official language of eight countries including Brazil. Its vocabulary includes numerous loanwords from African languages, such as Kimbundu, resulting from historical contact based on colonization. The existence of dengo illustrates how Brazilian Portuguese retains specific vocabulary for emotional expressions that may not have direct equivalents in other languages, highlighting the influence of African linguistic roots on the language's development.",
+  "facts": [
+    {
+      "text": "Dengo is an alteration of the word dengue, which itself comes from the Kimbundu word ndenge.",
+      "source_url": "https://en.wiktionary.org/wiki/dengo#Portuguese"
+    },
+    {
+      "text": "In Brazilian Portuguese, dengo refers to a tantrum or a display of bad temper, as well as a display of sadness or loneliness intended to receive affection.",
+      "source_url": "https://en.wiktionary.org/wiki/dengo#Portuguese"
+    }
+  ],
+  "related_english": [
+    "tantrum",
+    "coaxing",
+    "affection-seeking"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — dengo",
+      "url": "https://en.wiktionary.org/wiki/dengo#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 93958494
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

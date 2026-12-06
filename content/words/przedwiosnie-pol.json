@@ -1,0 +1,107 @@
+{
+  "id": "przedwiosnie-pol",
+  "word": "przedwiośnie",
+  "transliteration": "przedwiośnie",
+  "ipa": "/pʂɛdˈvjɔɕ.ɲɛ/",
+  "part_of_speech": "noun",
+  "meaning": "early spring (supplementary season between winter and spring, exclusive to temperate climate)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Polish",
+    "native_name": "polski",
+    "iso639_3": "pol",
+    "family_path": [
+      "Indo-European",
+      "West Slavic",
+      "Lechitic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 39.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PL",
+      "name": "Poland",
+      "lat": 52.1,
+      "lon": 19.3
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "wiosna",
+      "language": "Polish",
+      "era": "unknown",
+      "note": "From przed- + wiosna + -e."
+    },
+    {
+      "stage": 2,
+      "form": "przed-",
+      "language": "Polish",
+      "era": "unknown",
+      "note": "Compare German Vorfrühling."
+    },
+    {
+      "stage": 3,
+      "form": "-e",
+      "language": "Polish",
+      "era": "unknown",
+      "note": "The suffix forming the noun."
+    },
+    {
+      "stage": 4,
+      "form": "przedwiośnie",
+      "language": "Polish",
+      "era": "unknown",
+      "note": "The modern compound word."
+    }
+  ],
+  "culture": "Polish (język polski) is a West Slavic language of the Lechitic subgroup within the Indo-European family, primarily spoken in Poland where it serves as the official language. It is written in a Latin script with nine additions to the basic 26-letter alphabet, including nasal vowels denoted by an ogonek. In 2024, there were over 39.7 million native speakers. Historically a lingua franca in Central and Eastern Europe, Polish is most closely related to Slovak and Czech but differs in pronunciation and grammar. It has been influenced by Latin, Romance, and Germanic languages, contributing many loanwords.",
+  "facts": [
+    {
+      "text": "Polish is a West Slavic language of the Lechitic subgroup within the Indo-European language family.",
+      "source_url": "https://en.wikipedia.org/wiki/Polish language"
+    },
+    {
+      "text": "In 2024, there were over 39.7 million Polish native speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Polish language"
+    },
+    {
+      "text": "The traditional 32-letter Polish alphabet has nine additions to the basic 26-letter Latin alphabet, including nasal vowels denoted by an ogonek.",
+      "source_url": "https://en.wikipedia.org/wiki/Polish language"
+    },
+    {
+      "text": "The word przedwiośnie is formed from the prefix przed-, the root wiosna, and the suffix -e.",
+      "source_url": "https://en.wiktionary.org/wiki/przedwiośnie#Polish"
+    }
+  ],
+  "related_english": [
+    "early spring",
+    "thaw",
+    "muddy season"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — przedwiośnie",
+      "url": "https://en.wiktionary.org/wiki/przedwiośnie#Polish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95560467
+    },
+    {
+      "title": "Wikipedia — Polish language",
+      "url": "https://en.wikipedia.org/wiki/Polish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388009782
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

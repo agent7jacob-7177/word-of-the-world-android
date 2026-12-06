@@ -1,0 +1,92 @@
+{
+  "id": "huayno-spa",
+  "word": "huayno",
+  "transliteration": "huayno",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A genre of popular Andean music and dance",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PE",
+      "name": "Peru",
+      "lat": -9.2,
+      "lon": -74.4
+    }
+  ],
+  "continent": "South America",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "wayñu",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "The source word from which Spanish borrowed the term."
+    },
+    {
+      "stage": 2,
+      "form": "huayno",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "The modern Spanish borrowing of the Quechua word."
+    }
+  ],
+  "culture": "Huayno is a genre of popular Andean music and dance, particularly common in Peru, western Bolivia, northwest Argentina, and northern Chile. It is especially popular among indigenous peoples, such as the Quechua people. The genre's history dates back to colonial Peru, emerging as a combination of traditional rural folk music and popular urban dance music. Some elements originate from the music of the pre-Columbian Andes, particularly within the territory of the former Inca Empire. The style features high-pitched vocals accompanied by instruments like the quena (flute), harp, siku (panpipe), accordion, and charango. A distinctive characteristic of huayno is its rhythm, where the first beat is stressed and followed by two short beats.",
+  "facts": [
+    {
+      "text": "Huayno is a genre of popular Andean music and dance, especially common in Peru, western Bolivia, northwest Argentina, and northern Chile.",
+      "source_url": "https://en.wikipedia.org/wiki/Huayno"
+    },
+    {
+      "text": "The history of Huayno dates back to colonial Peru as a combination of traditional rural folk music and popular urban dance music.",
+      "source_url": "https://en.wikipedia.org/wiki/Huayno"
+    }
+  ],
+  "related_english": [
+    "huayno"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — huayno",
+      "url": "https://en.wiktionary.org/wiki/huayno#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 92712940
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    },
+    {
+      "title": "Wikipedia — Huayno",
+      "url": "https://en.wikipedia.org/wiki/Huayno",
+      "license": "CC BY-SA 4.0",
+      "revid": 1360678818
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

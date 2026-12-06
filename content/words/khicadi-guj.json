@@ -1,0 +1,101 @@
+{
+  "id": "khicadi-guj",
+  "word": "ખીચડી",
+  "transliteration": "khicaḍī",
+  "ipa": "/ˈkʰit͡ʃ.ɽi/",
+  "part_of_speech": "noun",
+  "meaning": "A dish known as khichdi, typically consisting of rice and lentils cooked together.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Gujarati",
+    "native_name": "ગુજરાતી",
+    "iso639_3": "guj",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan",
+      "Western Indo-Aryan",
+      "Gujarati"
+    ],
+    "script": "Gujarati",
+    "speakers_approx": "about 57 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "खिच्चा (khiccā)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Inherited from Prakrit khicca + Middle Indo-Aryan suffixes, from Sanskrit khiccā."
+    },
+    {
+      "stage": 2,
+      "form": "khicca + -ḍa- + -ikā-",
+      "language": "Middle Indo-Aryan",
+      "era": "unknown",
+      "note": "Cognate with Bengali khicuṛi, Hindustani khicṛī, and Odia khecuḍi."
+    },
+    {
+      "stage": 3,
+      "form": "ખીચડી",
+      "language": "Gujarati",
+      "era": "unknown",
+      "note": "The modern Gujarati word, inherited from the Prakrit form."
+    }
+  ],
+  "culture": "The word ખીચડી (khicadi) belongs to the Gujarati language, an Indo-European language of the Indo-Aryan branch native to the Indian state of Gujarat. Gujarati is descended from Old Gujarati and is the official language of Gujarat, as well as one of the 22 scheduled languages of India. As of 2011, it was the sixth most widely spoken language in India by native speakers, with 55.5 million speakers. The language is also spoken by migrants in South Asia, such as in Mumbai and Pakistan, and by diaspora communities in North America, Europe, and Africa. The term reflects shared culinary vocabulary across the region, with cognates found in neighboring languages like Bengali, Hindustani, and Odia.",
+  "facts": [
+    {
+      "text": "Gujarati is an Indo-European language of the Indo-Aryan branch native to the Indian state of Gujarat and spoken predominantly by the Gujarati people.",
+      "source_url": "https://en.wikipedia.org/wiki/Gujarati language"
+    },
+    {
+      "text": "As of 2011, Gujarati is spoken by 55.5 million speakers, which amounts to about 4.5% of the total Indian population.",
+      "source_url": "https://en.wikipedia.org/wiki/Gujarati language"
+    },
+    {
+      "text": "The word khicadi is inherited from Prakrit khicca combined with Middle Indo-Aryan suffixes, ultimately from Sanskrit khiccā.",
+      "source_url": "https://en.wiktionary.org/wiki/ખીચડી#Gujarati"
+    }
+  ],
+  "related_english": [
+    "khichdi",
+    "rice and lentils",
+    "comfort dish"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ખીચડી",
+      "url": "https://en.wiktionary.org/wiki/ખીચડી#Gujarati",
+      "license": "CC BY-SA 4.0",
+      "revid": 87779953
+    },
+    {
+      "title": "Wikipedia — Gujarati language",
+      "url": "https://en.wikipedia.org/wiki/Gujarati language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387255464
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "unsupported: meaning: A dish known as khichdi, typically consisting of rice and lentils cooked togethe",
+      "unsupported: culture: The term reflects shared culinary vocabulary across the region, with cognates fo"
+    ]
+  }
+}

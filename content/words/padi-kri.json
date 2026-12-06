@@ -1,0 +1,94 @@
+{
+  "id": "padi-kri",
+  "word": "padi",
+  "transliteration": "padi",
+  "ipa": "/pà.dí/",
+  "part_of_speech": "noun",
+  "meaning": "A close friend or companion",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Krio",
+    "native_name": "Krio",
+    "iso639_3": "kri",
+    "family_path": [
+      "English-based creole"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "SL",
+      "name": "Sierra Leone",
+      "lat": 8.5,
+      "lon": -11.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pard",
+      "language": "English",
+      "era": "unknown",
+      "note": "Source for 'partner'."
+    },
+    {
+      "stage": 2,
+      "form": "paddy",
+      "language": "English",
+      "era": "unknown",
+      "note": "Source for 'labourer's assistant or workmate'."
+    },
+    {
+      "stage": 3,
+      "form": "padi",
+      "language": "Krio",
+      "era": "unknown",
+      "note": "Modern Krio word formed from English 'pard' or 'paddy' with the suffix -y."
+    }
+  ],
+  "culture": "Krio serves as the lingua franca of Sierra Leone, spoken by 96 percent of the population. It originated as a contact language between British colonizers and African slave traders during the transatlantic slave trade. The language unites diverse ethnic groups, facilitating trade and social interaction across the nation. While English remains the official language, Krio is the primary mode of communication for Sierra Leoneans both domestically and abroad, and it has heavily influenced Sierra Leonean English. It is the native language of the Krio people, a community of approximately 104,311 descendants of freed slaves from the West Indies, the United States, and the British Empire.",
+  "facts": [
+    {
+      "text": "Krio is an English-based creole language that functions as the lingua franca throughout Sierra Leone.",
+      "source_url": "https://en.wikipedia.org/wiki/Krio language"
+    },
+    {
+      "text": "The word padi derives from the English words 'pard' (meaning partner) or 'paddy' (meaning labourer's assistant or workmate).",
+      "source_url": "https://en.wiktionary.org/wiki/padi#Krio"
+    },
+    {
+      "text": "Krio is spoken by 96 percent of Sierra Leone's population and unites different ethnic groups in trade and social interaction.",
+      "source_url": "https://en.wikipedia.org/wiki/Krio language"
+    }
+  ],
+  "related_english": [
+    "friend",
+    "partner",
+    "workmate"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — padi",
+      "url": "https://en.wiktionary.org/wiki/padi#Krio",
+      "license": "CC BY-SA 4.0",
+      "revid": 93486797
+    },
+    {
+      "title": "Wikipedia — Krio language",
+      "url": "https://en.wikipedia.org/wiki/Krio language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387119394
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

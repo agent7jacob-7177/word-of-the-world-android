@@ -1,0 +1,79 @@
+{
+  "id": "oron-evn",
+  "word": "орон",
+  "transliteration": "oron",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "deer (noun)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Evenki",
+    "native_name": "Evenki",
+    "iso639_3": "evn",
+    "family_path": [
+      "Tungusic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 62.0,
+      "lon": 96.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*oran",
+      "language": "Proto-Tungusic",
+      "era": "unknown",
+      "note": "The word derives from the Proto-Tungusic root *oran, which is also compared with the Even word оран (oran)."
+    }
+  ],
+  "culture": "The Evenki language is the largest member of the northern group of Tungusic languages and is spoken by the Evenki or Ewenki people in Russia and China. The language varies considerably among its dialects, which are divided into northern, southern, and eastern groups. A written language was created for Evenkis in the Soviet Union in 1931, first using a Latin alphabet and later a Cyrillic one. In China, Evenki is written experimentally in the Mongolian script. The language is generally considered endangered, with Russian influence being overwhelming in many areas.",
+  "facts": [
+    {
+      "text": "Evenki is the largest member of the northern group of Tungusic languages, a group which also includes Even, Negidal, and the more closely related Oroqen language.",
+      "source_url": "https://en.wikipedia.org/wiki/Evenki language"
+    },
+    {
+      "text": "A written language was created for Evenkis in the Soviet Union in 1931, first using a Latin alphabet, and from 1937 a Cyrillic one.",
+      "source_url": "https://en.wikipedia.org/wiki/Evenki language"
+    },
+    {
+      "text": "The Evenki language varies considerably among its dialects, which are divided into three large groups: the northern, the southern and the eastern dialects.",
+      "source_url": "https://en.wikipedia.org/wiki/Evenki language"
+    }
+  ],
+  "related_english": [
+    "deer",
+    "reindeer"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — орон",
+      "url": "https://en.wiktionary.org/wiki/орон#Evenki",
+      "license": "CC BY-SA 4.0",
+      "revid": 94671823
+    },
+    {
+      "title": "Wikipedia — Evenki language",
+      "url": "https://en.wikipedia.org/wiki/Evenki language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382931733
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

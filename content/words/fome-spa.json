@@ -1,0 +1,89 @@
+{
+  "id": "fome-spa",
+  "word": "fome",
+  "transliteration": "fome",
+  "ipa": "/ˈfome/",
+  "part_of_speech": "adjective",
+  "meaning": "boring, unfunny, lame, uncool, dull, stale",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CL",
+      "name": "Chile",
+      "lat": -39.0,
+      "lon": -71.5
+    }
+  ],
+  "continent": "South America",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "fuma",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "Meaning 'slow, heavy'."
+    }
+  ],
+  "culture": "The word fome is used in Chilean Spanish to describe something that is boring, unfunny, or uncool. It is considered a colloquial term within the country. The term is believed to have been borrowed from the Quechua language, where the source word fuma means slow or heavy. Spanish is a global language with over 520 million native speakers, primarily in the Americas and Spain, and is the official language of 21 countries. It evolved from Vulgar Latin in the Kingdom of Castile in north-central Spain.",
+  "facts": [
+    {
+      "text": "In Chilean Spanish, fome is a colloquial adjective meaning boring, unfunny, lame, uncool, dull, or stale.",
+      "source_url": "https://en.wiktionary.org/wiki/fome#Spanish"
+    },
+    {
+      "text": "The word is possibly borrowed from Quechua fuma, which means slow or heavy.",
+      "source_url": "https://en.wiktionary.org/wiki/fome#Spanish"
+    },
+    {
+      "text": "Spanish is a Romance language that evolved from Vulgar Latin spoken on the Iberian Peninsula, originating in the Kingdom of Castile.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+    },
+    {
+      "text": "Spanish is the world's second-most spoken native language after Mandarin Chinese and has more than 640 million speakers total.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+    }
+  ],
+  "related_english": [
+    "boring",
+    "unfunny",
+    "lame",
+    "uncool",
+    "dull"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — fome",
+      "url": "https://en.wiktionary.org/wiki/fome#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93027935
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "halito-cho",
+  "word": "halito",
+  "transliteration": "halito",
+  "ipa": null,
+  "part_of_speech": "interjection",
+  "meaning": "A greeting used to say hello",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Choctaw",
+    "native_name": "Chahta anumpa",
+    "iso639_3": "cho",
+    "family_path": [
+      "Muskogean"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 9,600"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "hello",
+      "language": "English",
+      "era": "unknown",
+      "note": "Borrowed from English."
+    },
+    {
+      "form": "halito",
+      "language": "Choctaw",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word halito demonstrates the dynamic nature of the Choctaw language, which is spoken by the Choctaw people, an Indigenous group of the Southeastern Woodlands in the United States. As a member of the Muskogean family, Choctaw has a rich history of interaction with other languages. The adoption of halito as a greeting shows how the language incorporates external influences while maintaining its distinct identity within the Muskogean family, closely related to Chickasaw. The Choctaw Nation of Oklahoma has worked to preserve and promote the language, publishing resources such as the New Choctaw dictionary in 2016 to support speakers and learners.",
+  "facts": [
+    {
+      "text": "The Choctaw language (Chahta anumpa) is spoken by the Choctaw, an Indigenous people of the Southeastern Woodlands, US, and is a member of the Muskogean language family.",
+      "source_url": "https://en.wikipedia.org/wiki/Choctaw language"
+    },
+    {
+      "text": "The word halito is borrowed from English hello.",
+      "source_url": "https://en.wiktionary.org/wiki/halito#Choctaw"
+    },
+    {
+      "text": "The Choctaw Nation of Oklahoma published the New Choctaw dictionary in 2016.",
+      "source_url": "https://en.wikipedia.org/wiki/Choctaw language"
+    }
+  ],
+  "related_english": [
+    "hello"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — halito",
+      "url": "https://en.wiktionary.org/wiki/halito#Choctaw",
+      "license": "CC BY-SA 4.0",
+      "revid": 81069574
+    },
+    {
+      "title": "Wikipedia — Choctaw language",
+      "url": "https://en.wikipedia.org/wiki/Choctaw language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388774156
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

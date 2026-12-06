@@ -1,0 +1,92 @@
+{
+  "id": "ajrak-snd",
+  "word": "اجرڪ",
+  "transliteration": "ajrak",
+  "ipa": "[əd͡ʒ(ɪ).ɾək]",
+  "part_of_speech": "noun",
+  "meaning": "A unique form of textile block-printing found primarily among the Sindhi diaspora and in the Sindh region of Pakistan, and in the Gujarat and Rajasthan states of India.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sindhi",
+    "native_name": "سِنڌِي",
+    "iso639_3": "snd",
+    "family_path": [
+      "Indo-Aryan"
+    ],
+    "script": "Perso-Arabic, Devanagari",
+    "speakers_approx": "about 36.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PK",
+      "name": "Pakistan",
+      "lat": 30.0,
+      "lon": 69.4
+    },
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Classical Persian",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "Borrowed from Classical Persian."
+    }
+  ],
+  "culture": "Ajrak is a unique form of textile block-printing found primarily among the Sindhi diaspora and in the Sindh region of Pakistan, and in the Gujarat and Rajasthan states of India. In South Punjab, a Saraiki ajrak variation can be found. Ajrak textiles like shawls or dresses display special designs and patterns made using block printing with stamps. Ajrak is a symbol of Sindhi culture and traditions. Ajrak prints are famous in the neighboring area of Hyderabad, Sindh.",
+  "facts": [
+    {
+      "text": "Ajrak is a unique form of textile block-printing found primarily among the Sindhi diaspora and in the Sindh region of Pakistan, and in the Gujarat and Rajasthan states of India.",
+      "source_url": "https://en.wikipedia.org/wiki/Ajrak"
+    },
+    {
+      "text": "Ajrak is a symbol of Sindhi culture and traditions. Ajrak prints are famous in the neighboring area of Hyderabad, Sindh.",
+      "source_url": "https://en.wikipedia.org/wiki/Ajrak"
+    },
+    {
+      "text": "In South Punjab the Saraiki ajrak variation can be found.",
+      "source_url": "https://en.wikipedia.org/wiki/Ajrak"
+    }
+  ],
+  "related_english": [
+    "block-printed cloth",
+    "indigo dye",
+    "madder dye"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — اجرڪ",
+      "url": "https://en.wiktionary.org/wiki/اجرڪ#Sindhi",
+      "license": "CC BY-SA 4.0",
+      "revid": 91121425
+    },
+    {
+      "title": "Wikipedia — Sindhi language",
+      "url": "https://en.wikipedia.org/wiki/Sindhi language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389870299
+    },
+    {
+      "title": "Wikipedia — Ajrak",
+      "url": "https://en.wikipedia.org/wiki/Ajrak",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387658218
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

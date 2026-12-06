@@ -1,0 +1,104 @@
+{
+  "id": "lokum-tur",
+  "word": "lokum",
+  "transliteration": "lokum",
+  "ipa": "/ɫoˈkum/",
+  "part_of_speech": "noun",
+  "meaning": "Turkish delight",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Turkish",
+    "native_name": "Türkçe",
+    "iso639_3": "tur",
+    "family_path": [
+      "Turkic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 90 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TR",
+      "name": "Turkey",
+      "lat": 39.1,
+      "lon": 35.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "رَاحَة الْحُلْقُوم (rāḥa(t) al-ḥulqūm)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Meaning 'throat comfort', this phrase is the ultimate origin of the term."
+    },
+    {
+      "stage": 2,
+      "form": "لوقوم (lokum)",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "An adaptation of the Arabic phrase into Ottoman Turkish."
+    },
+    {
+      "stage": 3,
+      "form": "lokum",
+      "language": "Turkish",
+      "era": "unknown",
+      "note": "The modern Turkish form, retaining the meaning of the confection."
+    }
+  ],
+  "culture": "Lokum is a confection based on a gel of starch and sugar, widely known as Turkish delight. Premium varieties contain chopped dates, pistachios, hazelnuts, or walnuts, while traditional flavors include rosewater, mastic gum, or bergamot orange. The name traces back to the Arabic phrase rāḥa(t) al-ḥulqūm, meaning 'throat comfort'. Turkish, the language of origin, is the most widely spoken Turkic language with around 90 million speakers. It is the national language of Turkey and an official language of Cyprus. The language uses a Latin script, having replaced the Perso-Arabic Ottoman alphabet in 1928.",
+  "facts": [
+    {
+      "text": "Turkish delight, or lokum, is a confection based on a gel of starch and sugar, often flavored with rosewater, mastic gum, or bergamot orange.",
+      "source_url": "https://en.wikipedia.org/wiki/Turkish delight"
+    },
+    {
+      "text": "The word lokum comes from Ottoman Turkish, which borrowed it from the Arabic phrase rāḥa(t) al-ḥulqūm, meaning 'throat comfort'.",
+      "source_url": "https://en.wiktionary.org/wiki/lokum#Turkish"
+    },
+    {
+      "text": "Turkish is the most widely spoken of the Turkic languages, with around 90 million speakers, and is the national language of Turkey.",
+      "source_url": "https://en.wikipedia.org/wiki/Turkish language"
+    },
+    {
+      "text": "In 1928, the Perso-Arabic script-based Ottoman Turkish alphabet was replaced with the Latin script-based Turkish alphabet.",
+      "source_url": "https://en.wikipedia.org/wiki/Turkish language"
+    }
+  ],
+  "related_english": [
+    "Turkish delight"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lokum",
+      "url": "https://en.wiktionary.org/wiki/lokum#Turkish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95546174
+    },
+    {
+      "title": "Wikipedia — Turkish language",
+      "url": "https://en.wikipedia.org/wiki/Turkish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388113903
+    },
+    {
+      "title": "Wikipedia — Turkish delight",
+      "url": "https://en.wikipedia.org/wiki/Turkish delight",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387779394
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

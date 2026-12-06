@@ -1,0 +1,94 @@
+{
+  "id": "garoa-por",
+  "word": "garoa",
+  "transliteration": "garoa",
+  "ipa": "/ɡaˈɾo.ɐ/",
+  "part_of_speech": "noun",
+  "meaning": "drizzle (light rain); third-person singular present indicative of garoar",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "garoar",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 2,
+      "form": "garoa",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "The word garoa belongs to Portuguese, a Western Romance language from the Indo-European family spoken by approximately 267 million native speakers. It is the official language of eight countries, including Portugal and Brazil, and is co-official in Macau and Equatorial Guinea. The language evolved from Vulgar Latin dialects in the medieval Kingdom of Galicia and the County of Portugal, retaining some Celtic phonology. Portuguese features a rich system of nasal vowels and complex consonant variations, with significant dialectal variation between European and Brazilian varieties. Speakers are known as Lusophone.",
+  "facts": [
+    {
+      "text": "Garoa is used in Brazil to mean drizzle or light rain.",
+      "source_url": "https://en.wiktionary.org/wiki/garoa#Portuguese"
+    },
+    {
+      "text": "Portuguese is a Western Romance language from the Indo-European language family with approximately 267 million native speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
+    },
+    {
+      "text": "Portuguese is the official language of eight countries: Portugal, Brazil, Angola, Mozambique, Cape Verde, Guinea-Bissau, São Tomé and Príncipe, and Timor-Leste.",
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
+    },
+    {
+      "text": "The language evolved from several dialects of Vulgar Latin in the medieval Kingdom of Galicia and the County of Portugal.",
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
+    }
+  ],
+  "related_english": [
+    "drizzle",
+    "light rain"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — garoa",
+      "url": "https://en.wiktionary.org/wiki/garoa#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 93753852
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

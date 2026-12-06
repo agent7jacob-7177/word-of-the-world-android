@@ -1,0 +1,88 @@
+{
+  "id": "hanami-jpn",
+  "word": "花見",
+  "transliteration": "hanami",
+  "ipa": "[ha̠na̠mʲi]",
+  "part_of_speech": "noun",
+  "meaning": "flower viewing: more specifically, involves large groups of people picnicking in parks when the sakura (cherry blossoms) are in bloom in the spring",
+  "literal_meaning": "flower viewing",
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "花",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "The word for flower."
+    },
+    {
+      "stage": 2,
+      "form": "見",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "The word for seeing or viewing."
+    }
+  ],
+  "culture": "Hanami is a traditional Japanese custom centered on the enjoyment of the transient beauty of flowers, particularly the cherry blossoms (sakura). This practice involves gathering in parks for outdoor parties beneath the trees, both during the day and at night, a nighttime variation known as yozakura. The blossoms appear across Japan from late March to early May, with an earlier bloom in Okinawa, and their short lifespan of one to two weeks is tracked by the Japan Meteorological Agency's blossom forecast. While modern hanami often features lively gatherings, an older form called umemi focuses on plum blossoms and is popular among older generations for its calmer atmosphere. The term can also be replaced by the Sino-Japanese kan'ō in festival contexts.",
+  "facts": [
+    {
+      "text": "Hanami is the Japanese traditional custom of enjoying the transient beauty of flowers, which almost always means those of the cherry or, less frequently, plum trees.",
+      "source_url": "https://en.wikipedia.org/wiki/Hanami"
+    },
+    {
+      "text": "The blossom forecast is announced each year by the Japan Meteorological Agency and watched carefully by those planning hanami, as the blossoms only last a week or two.",
+      "source_url": "https://en.wikipedia.org/wiki/Hanami"
+    }
+  ],
+  "related_english": [
+    "flower viewing",
+    "cherry blossom viewing"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 花見",
+      "url": "https://en.wiktionary.org/wiki/花見#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92162616
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389775378
+    },
+    {
+      "title": "Wikipedia — Hanami",
+      "url": "https://en.wikipedia.org/wiki/Hanami",
+      "license": "CC BY-SA 4.0",
+      "revid": 1378645711
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

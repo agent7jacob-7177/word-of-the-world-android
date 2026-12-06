@@ -1,0 +1,95 @@
+{
+  "id": "japa-pcm",
+  "word": "japa",
+  "transliteration": "japa",
+  "ipa": "/d͡ʒá.k͡pā/",
+  "part_of_speech": "verb",
+  "meaning": "to relocate; to emigrate",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Nigerian Pidgin",
+    "native_name": "Naijá",
+    "iso639_3": "pcm",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 4.65 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NG",
+      "name": "Nigeria",
+      "lat": 9.5,
+      "lon": 8.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "jápa",
+      "language": "Yoruba",
+      "era": "unknown",
+      "note": "Borrowed from Yoruba jápa."
+    },
+    {
+      "form": "japa",
+      "language": "Nigerian Pidgin",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Nigerian Pidgin, also known as Naijá, is an English-based creole language that serves as a lingua franca across Nigeria. It emerged during the 17th and 18th centuries through contact between colonizing Britons and African slavers involved in the Atlantic slave trade. The language has become the speech form with the widest geographical coverage and the largest number of speakers in Nigeria, aside from English. It is part of the West African/Guinea coast creole group and is spoken in various forms across West and Central Africa, including in Benin, Ghana, and Cameroon. The term 'japa' reflects the dynamic nature of the language, borrowing directly from Yoruba to describe the act of relocating or emigrating.",
+  "facts": [
+    {
+      "text": "Nigerian Pidgin is an English-based creole language spoken as a lingua franca across Nigeria.",
+      "source_url": "https://en.wikipedia.org/wiki/Nigerian Pidgin"
+    },
+    {
+      "text": "The word 'japa' in Nigerian Pidgin means to relocate or to emigrate.",
+      "source_url": "https://en.wiktionary.org/wiki/japa#Nigerian Pidgin"
+    },
+    {
+      "text": "The term 'japa' is borrowed from the Yoruba word 'jápa'.",
+      "source_url": "https://en.wiktionary.org/wiki/japa#Nigerian Pidgin"
+    }
+  ],
+  "related_english": [
+    "relocate",
+    "emigrate"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — japa",
+      "url": "https://en.wiktionary.org/wiki/japa#Nigerian Pidgin",
+      "license": "CC BY-SA 4.0",
+      "revid": 95540783
+    },
+    {
+      "title": "Wikipedia — Nigerian Pidgin",
+      "url": "https://en.wikipedia.org/wiki/Nigerian Pidgin",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388416617
+    },
+    {
+      "title": "Wikipedia — Japa",
+      "url": "https://en.wikipedia.org/wiki/Japa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1360940871
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

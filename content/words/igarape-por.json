@@ -1,0 +1,99 @@
+{
+  "id": "igarape-por",
+  "word": "igarapé",
+  "transliteration": "igarapé",
+  "ipa": "/i.ɡa.ɾaˈpɛ/",
+  "part_of_speech": "noun",
+  "meaning": "a watercourse in the Amazon rainforest; brook, stream (small river)",
+  "literal_meaning": "canoe path",
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ygara",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "Meaning 'canoe'."
+    },
+    {
+      "stage": 2,
+      "form": "pé",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "Meaning 'route'."
+    },
+    {
+      "stage": 3,
+      "form": "ygarapé",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "A compound of ygara and pé, meaning 'canoe route'."
+    },
+    {
+      "stage": 4,
+      "form": "igarapé",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Borrowed from Old Tupi ygarapé."
+    }
+  ],
+  "culture": "The word igarapé is a loanword from the Old Tupi language, reflecting the deep historical contact between Portuguese colonizers and Indigenous peoples in Brazil. It specifically denotes a watercourse in the Amazon rainforest, highlighting the importance of these small rivers and streams in the geography and daily life of the region. As Portuguese expanded across the Southern Hemisphere, it absorbed numerous loanwords from Amerindian languages, particularly in Brazil, to describe local flora, fauna, and geographical features. This linguistic borrowing underscores the significant cultural and environmental influence of Indigenous communities on the Portuguese language in South America.",
+  "facts": [
+    {
+      "text": "Igarapé is a watercourse in the Amazon rainforest, literally meaning 'canoe path' derived from Old Tupi.",
+      "source_url": "https://en.wiktionary.org/wiki/igarapé#Portuguese"
+    },
+    {
+      "text": "The word is used in North Brazil to refer to a brook or stream.",
+      "source_url": "https://en.wiktionary.org/wiki/igarapé#Portuguese"
+    }
+  ],
+  "related_english": [
+    "brook",
+    "stream",
+    "watercourse"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — igarapé",
+      "url": "https://en.wiktionary.org/wiki/igarapé#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 93364692
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

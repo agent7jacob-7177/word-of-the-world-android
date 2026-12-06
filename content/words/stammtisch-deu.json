@@ -1,0 +1,97 @@
+{
+  "id": "stammtisch-deu",
+  "word": "Stammtisch",
+  "transliteration": "Stammtisch",
+  "ipa": "/ˈʃtamˌtɪʃ/",
+  "part_of_speech": "noun",
+  "meaning": "regulars' table; a group of people gathering at such a table",
+  "literal_meaning": "trunk table",
+  "example": null,
+  "language": {
+    "name": "German",
+    "native_name": "Deutsch",
+    "iso639_3": "deu",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 95 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DE",
+      "name": "Germany",
+      "lat": 51.1,
+      "lon": 10.3
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Stamm",
+      "language": "German",
+      "era": "unknown",
+      "note": "Meaning 'trunk' or 'stem'."
+    },
+    {
+      "stage": 2,
+      "form": "Tisch",
+      "language": "German",
+      "era": "unknown",
+      "note": "Meaning 'table'."
+    },
+    {
+      "stage": 3,
+      "form": "Stammtisch",
+      "language": "German",
+      "era": "unknown",
+      "note": "Compound of Stamm and Tisch."
+    }
+  ],
+  "culture": "A Stammtisch refers to both the reserved table and the group of regulars who meet there. Traditionally marked with an elaborate sign, it serves as a friendly, informal gathering place rather than a structured meeting. Historically, these gatherings were often all-male affairs involving socializing, card playing, and discussions on political or philosophical topics. The concept has influenced the German language through compounds like Stammtischpolitik, which describes simplified political discourse, and Stammtischniveau, referring to a superficial level of social discussion.",
+  "facts": [
+    {
+      "text": "A Stammtisch is an informal group meeting held on a regular basis, and also the usually large, often round table around which the group meets.",
+      "source_url": "https://en.wikipedia.org/wiki/Stammtisch"
+    },
+    {
+      "text": "The words Stammtischpolitik and Stammtischniveau describe the simplified nature of Stammtisch discussions, and have an established metaphorical usage in describing simplified political and social discussions.",
+      "source_url": "https://en.wikipedia.org/wiki/Stammtisch"
+    }
+  ],
+  "related_english": [
+    "regulars' table",
+    "Stammtisch politics"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Stammtisch",
+      "url": "https://en.wiktionary.org/wiki/Stammtisch#German",
+      "license": "CC BY-SA 4.0",
+      "revid": 93673874
+    },
+    {
+      "title": "Wikipedia — German language",
+      "url": "https://en.wikipedia.org/wiki/German language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388632188
+    },
+    {
+      "title": "Wikipedia — Stammtisch",
+      "url": "https://en.wikipedia.org/wiki/Stammtisch",
+      "license": "CC BY-SA 4.0",
+      "revid": 1325723150
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

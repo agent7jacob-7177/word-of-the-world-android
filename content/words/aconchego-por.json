@@ -1,0 +1,85 @@
+{
+  "id": "aconchego-por",
+  "word": "aconchego",
+  "transliteration": "aconchego",
+  "ipa": "/a.kõˈʃe.ɡu/",
+  "part_of_speech": "noun",
+  "meaning": "cosiness (state or quality of being cosy)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "aconchego",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Deverbal from aconchegar."
+    }
+  ],
+  "culture": "The word aconchego belongs to the Portuguese language, a Western Romance language from the Indo-European family. With approximately 267 million native speakers, it is the fifth-most spoken native language globally and the most widely spoken in the Southern Hemisphere. It is the official language of eight countries, including Portugal and Brazil, and is co-official in Macau and Equatorial Guinea. Speakers are known as Lusophone. The language evolved from Vulgar Latin dialects in the medieval Kingdom of Galicia and the County of Portugal, retaining some Celtic phonology. Its vocabulary includes loanwords from Celtic, Germanic, Arabic, African, Amerindian, and Asian languages, reflecting historical contact through wars, trade, and colonization. Two primary standardized varieties exist: European Portuguese and Brazilian Portuguese.",
+  "facts": [
+    {
+      "text": "Portuguese is a Western Romance language with approximately 267 million native speakers, making it the fifth-most spoken native language in the world.",
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
+    },
+    {
+      "text": "It is the official language of eight countries: Portugal, Brazil, Angola, Mozambique, Cape Verde, Guinea-Bissau, São Tomé and Príncipe, and Timor-Leste.",
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
+    },
+    {
+      "text": "The word aconchego is a deverbal form derived from the verb aconchegar.",
+      "source_url": "https://en.wiktionary.org/wiki/aconchego#Portuguese"
+    },
+    {
+      "text": "Portuguese is part of the Ibero-Romance group, evolving from Vulgar Latin dialects in the medieval Kingdom of Galicia and the County of Portugal.",
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
+    }
+  ],
+  "related_english": [
+    "cosiness",
+    "comfort"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — aconchego",
+      "url": "https://en.wiktionary.org/wiki/aconchego#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 91233824
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

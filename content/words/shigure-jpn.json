@@ -1,0 +1,83 @@
+{
+  "id": "shigure-jpn",
+  "word": "時雨",
+  "transliteration": "shigure",
+  "ipa": "[ɕiɡɯ̟ɾe̞]",
+  "part_of_speech": "noun",
+  "meaning": "a rain shower in late summer, autumn, or winter",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "時雨",
+      "language": "Old Japanese",
+      "era": "unknown",
+      "note": "The stem or continuative form of the classical verb 時雨る (shiguru), meaning 'to rain a shower'."
+    },
+    {
+      "stage": 2,
+      "form": "時雨",
+      "language": "Middle Chinese",
+      "era": "unknown",
+      "note": "Orthographic borrowing from Chinese 時雨 (shíyǔ)."
+    }
+  ],
+  "culture": "In Japanese poetry, 時雨 (shigure) functions as a kigo, or seasonal word. Originally, it referred specifically to rain showers in late autumn to early winter. Over time, its usage expanded to include late summer and the entire autumn season, a shift attested between the compilation of the Kokin Wakashū and the Kin'yō Wakashū. In modern usage, the term primarily denotes winter rain showers. The word is also used figuratively to describe shedding tears and appears in the names of various traditional foods, such as shigurekan (a red bean confection) and shigureni (a method of preserving seafood or meat).",
+  "facts": [
+    {
+      "text": "The word 時雨 (shigure) is derived from the stem form of the classical verb 時雨る (shiguru), meaning 'to rain a shower'.",
+      "source_url": "https://en.wiktionary.org/wiki/時雨#Japanese"
+    },
+    {
+      "text": "In Japanese poetry, 時雨 is a kigo (seasonal word) that originally referred to rain showers in late autumn to early winter.",
+      "source_url": "https://en.wiktionary.org/wiki/時雨#Japanese"
+    }
+  ],
+  "related_english": [
+    "rain shower",
+    "late autumn rain",
+    "winter rain"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 時雨",
+      "url": "https://en.wiktionary.org/wiki/時雨#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95771850
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389775378
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

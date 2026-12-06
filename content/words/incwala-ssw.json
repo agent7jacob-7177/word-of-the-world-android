@@ -1,0 +1,91 @@
+{
+  "id": "incwala-ssw",
+  "word": "incwala",
+  "transliteration": "incwala",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "The main ritual of kingship in the Kingdom of Eswatini; the first-fruits ceremony of the Swazi year",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swazi",
+    "native_name": "siSwati",
+    "iso639_3": "ssw",
+    "family_path": [
+      "Niger-Congo",
+      "Atlantic-Congo",
+      "Benue-Congo",
+      "Bantu",
+      "Nguni"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 2.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SZ",
+      "name": "Eswatini",
+      "lat": -26.5,
+      "lon": 31.4
+    },
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "incwala",
+      "language": "Swazi",
+      "era": "unknown",
+      "note": "The Wiktionary entry states that the etymology is missing or incomplete."
+    }
+  ],
+  "culture": "Incwala is the main ritual of kingship in the Kingdom of Eswatini, serving as a national event that takes place during the summer solstice. The ceremony is central to Swazi culture, with the King of Eswatini as the main participant; the ritual does not occur if there is no king. It spans about a month, beginning with the small incwala (incwala lencane) and culminating in the big incwala (incwala lenkhulu). Key activities such as lusekwane, kuhlamahlama, and umdvutjulwa mark this age-old tradition. Unlike other ceremonies convened by local chiefs, Incwala is a national event held under the authority of the King and the Queen Mother.",
+  "facts": [
+    {
+      "text": "Incwala is the main ritual of kingship in the Kingdom of Eswatini and is a national event that takes place during the summer solstice.",
+      "source_url": "https://en.wikipedia.org/wiki/Incwala"
+    },
+    {
+      "text": "The main participant in incwala is the King of Eswatini; when there is no king there is no incwala.",
+      "source_url": "https://en.wikipedia.org/wiki/Incwala"
+    }
+  ],
+  "related_english": [
+    "first-fruits ceremony",
+    "kingship ritual"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — incwala",
+      "url": "https://en.wiktionary.org/wiki/incwala#Swazi",
+      "license": "CC BY-SA 4.0",
+      "revid": 87792549
+    },
+    {
+      "title": "Wikipedia — Swazi language",
+      "url": "https://en.wikipedia.org/wiki/Swazi language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1375364681
+    },
+    {
+      "title": "Wikipedia — Incwala",
+      "url": "https://en.wikipedia.org/wiki/Incwala",
+      "license": "CC BY-SA 4.0",
+      "revid": 1342455470
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

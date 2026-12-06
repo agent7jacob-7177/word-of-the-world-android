@@ -1,0 +1,78 @@
+{
+  "id": "duyen-vie",
+  "word": "duyên",
+  "transliteration": "duyên",
+  "ipa": "[zwiən˧˧]",
+  "part_of_speech": "adjective",
+  "meaning": "charming, graceful; spiritual thread that binds people, animals, and things that are fated to come together",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Vietnamese",
+    "native_name": "tiếng Việt",
+    "iso639_3": "vie",
+    "family_path": [
+      "Austroasiatic",
+      "Vietic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 97 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VN",
+      "name": "Vietnam",
+      "lat": 16.7,
+      "lon": 106.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "緣",
+      "language": "Middle Chinese",
+      "era": "unknown",
+      "note": "Sino-Vietnamese word from 緣 (“hem, fate”)."
+    }
+  ],
+  "culture": "The word duyên represents a concept central to Vietnamese social and romantic life: the spiritual thread that binds people, animals, and things that are fated to come together. It specifically denotes the fate to meet a romantic partner, implying a connection that transcends mere chance. This concept is deeply embedded in the language's Sino-Vietnamese vocabulary, which makes up a significant part of the lexicon and is used for abstract or formal concepts. Vietnamese, an isolating and tonal language, uses this term to describe not just physical charm or tact, but a deeper, destined affinity between individuals.",
+  "facts": [
+    {
+      "text": "Duyên is a Sino-Vietnamese word derived from the character 緣, meaning hem or fate.",
+      "source_url": "https://en.wiktionary.org/wiki/duyên#Vietnamese"
+    },
+    {
+      "text": "In Vietnamese, duyên refers to the spiritual thread that binds people, animals, and things that are fated to come together, specifically the fate to meet a romantic partner.",
+      "source_url": "https://en.wiktionary.org/wiki/duyên#Vietnamese"
+    }
+  ],
+  "related_english": [
+    "fate",
+    "destiny",
+    "charm",
+    "grace"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — duyên",
+      "url": "https://en.wiktionary.org/wiki/duyên#Vietnamese",
+      "license": "CC BY-SA 4.0",
+      "revid": 93574955
+    },
+    {
+      "title": "Wikipedia — Vietnamese language",
+      "url": "https://en.wikipedia.org/wiki/Vietnamese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386811019
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "nunsseolmi-kor",
+  "word": "눈썰미",
+  "transliteration": "nunsseolmi",
+  "ipa": "[nuns͈ʌ̹ɭmi]",
+  "part_of_speech": "noun",
+  "meaning": "keen eye for learning; quick intuition; ability to learn something just by seeing it a few times",
+  "literal_meaning": "eye wisdom",
+  "example": null,
+  "language": {
+    "name": "Korean",
+    "native_name": "한국어",
+    "iso639_3": "kor",
+    "family_path": [
+      "Koreanic"
+    ],
+    "script": "Hangul",
+    "speakers_approx": "about 81 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KR",
+      "name": "South Korea",
+      "lat": 36.4,
+      "lon": 127.8
+    },
+    {
+      "country_iso2": "KP",
+      "name": "North Korea",
+      "lat": 40.1,
+      "lon": 127.2
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "selmuy",
+      "language": "Middle Korean",
+      "era": "unknown",
+      "note": "Middle Korean word for wisdom."
+    },
+    {
+      "stage": 2,
+      "form": "nun",
+      "language": "Korean",
+      "era": "unknown",
+      "note": "Modern Korean word for eye."
+    },
+    {
+      "stage": 3,
+      "form": "눈썰미",
+      "language": "Korean",
+      "era": "unknown",
+      "note": "Modern compound of eye and wisdom."
+    }
+  ],
+  "culture": "The word nunsseolmi literally translates to 'eye wisdom' or 'eye discernment'. It reflects a cultural emphasis on observational learning and intuition, suggesting that the ability to learn quickly by watching others is a valued trait. Korean society places importance on social hierarchy and context, which influences communication styles. The language uses honorifics to indicate the formality of a situation, reflecting the social hierarchy from which the language originates. The Hangul alphabet, developed in the 15th century, is the primary script used today, replacing earlier systems like Hanja. Korean is spoken by approximately 81 million people, primarily in North and South Korea, with minority speakers in China, Russia, and Central Asia.",
+  "facts": [
+    {
+      "text": "The word nunsseolmi is composed of nun (eye) and Middle Korean selmuy (wisdom), describing the ability to learn by seeing.",
+      "source_url": "https://en.wiktionary.org/wiki/눈썰미#Korean"
+    },
+    {
+      "text": "Korean is a Koreanic language native to Korea, spoken by the majority of the language's 81 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Korean language"
+    },
+    {
+      "text": "The hierarchy of Korean society deeply influences the language, leading to a system of speech levels and honorifics indicative of formality.",
+      "source_url": "https://en.wikipedia.org/wiki/Korean language"
+    },
+    {
+      "text": "Modern Korean is written in the Hangul alphabet, an alphabet system developed during the 15th century.",
+      "source_url": "https://en.wikipedia.org/wiki/Korean language"
+    }
+  ],
+  "related_english": [
+    "keen eye",
+    "quick intuition",
+    "observational learning"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 눈썰미",
+      "url": "https://en.wiktionary.org/wiki/눈썰미#Korean",
+      "license": "CC BY-SA 4.0",
+      "revid": 64525751
+    },
+    {
+      "title": "Wikipedia — Korean language",
+      "url": "https://en.wikipedia.org/wiki/Korean language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389871023
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "kete-mri",
+  "word": "kete",
+  "transliteration": "kete",
+  "ipa": "/ˈkete/ [ˈkɛtɛ]",
+  "part_of_speech": "noun",
+  "meaning": "A traditional basket woven from flax",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mri",
+    "family_path": [
+      "Austronesian",
+      "Polynesian",
+      "Oceanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 50,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -41.7,
+      "lon": 172.7
+    }
+  ],
+  "continent": "Oceania",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kete",
+      "language": "Proto-Oceanic",
+      "era": "unknown",
+      "note": "Ancestral form meaning 'basket'."
+    },
+    {
+      "stage": 2,
+      "form": "kete",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "Inherited word for basket."
+    }
+  ],
+  "culture": "Kete are traditional baskets made and used by New Zealand's Māori people. They are traditionally woven from the leaves of New Zealand flax called harakeke and have two handles at the top. Other materials are sometimes used, including sedge grass or the leaves of the nikau palm and cabbage tree. Modern designs may also use dyed materials. Some kete, known as kete whakairo, or 'patterned bag', feature intricate geometric patterns, while more everyday baskets are known as kete mahi or simply kete. In Māori culture, the language is considered to be among the greatest of all taonga, or cultural treasures.",
+  "facts": [
+    {
+      "text": "Kete are traditional baskets made and used by New Zealand's Māori people, traditionally woven from the leaves of New Zealand flax called harakeke.",
+      "source_url": "https://en.wikipedia.org/wiki/Kete_(basket)"
+    },
+    {
+      "text": "The Māori Language Act 1987 gave the language recognition as one of New Zealand's official languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    },
+    {
+      "text": "The word kete is inherited from Proto-Oceanic *kete meaning basket.",
+      "source_url": "https://en.wiktionary.org/wiki/kete#Māori"
+    },
+    {
+      "text": "As of 2015, around 50,000 people can speak the Māori language 'well'.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    }
+  ],
+  "related_english": [
+    "basket"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kete",
+      "url": "https://en.wiktionary.org/wiki/kete#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 92333339
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389305506
+    },
+    {
+      "title": "Wikipedia — Kete (basket)",
+      "url": "https://en.wikipedia.org/wiki/Kete_(basket)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387513025
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

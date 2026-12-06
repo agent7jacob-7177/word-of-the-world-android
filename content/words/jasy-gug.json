@@ -1,0 +1,97 @@
+{
+  "id": "jasy-gug",
+  "word": "jasy",
+  "transliteration": "jasy",
+  "ipa": "/jaˈsɨ/",
+  "part_of_speech": "noun",
+  "meaning": "moon, satellite, month, menstruation",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Paraguayan Guarani",
+    "native_name": "avañe'ẽ",
+    "iso639_3": "gug",
+    "family_path": [
+      "Tupian",
+      "Tupi–Guarani"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PY",
+      "name": "Paraguay",
+      "lat": -23.2,
+      "lon": -58.4
+    }
+  ],
+  "continent": "South America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*watɨ",
+      "language": "Proto-Tupian",
+      "era": "unknown",
+      "note": "The ultimate source of the word, reconstructed as *watɨ."
+    },
+    {
+      "stage": 2,
+      "form": "*jat͡ʃɨ",
+      "language": "Proto-Tupi-Guarani",
+      "era": "unknown",
+      "note": "An intermediate stage in the development of the word, reconstructed as *jat͡ʃɨ."
+    },
+    {
+      "stage": 3,
+      "form": "jasy",
+      "language": "Paraguayan Guarani",
+      "era": "unknown",
+      "note": "The modern form derived from the Proto-Tupi-Guarani ancestor."
+    }
+  ],
+  "culture": "Guarani is one of the two official languages of Paraguay, spoken by the majority of the population. It is unique in the Western Hemisphere for maintaining its traditional status alongside a European colonial language, Spanish, without undergoing significant language shift. More than four million people speak Guarani across the region, including many monolingual speakers in rural areas. The word jasy illustrates the close connection between natural cycles and timekeeping in the language, as it covers the concepts of the moon, the month, and menstruation, reflecting how indigenous communities historically linked celestial observations with biological rhythms.",
+  "facts": [
+    {
+      "text": "Guarani is one of the two official languages of Paraguay, where it is spoken by the majority of the population.",
+      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
+    },
+    {
+      "text": "Paraguayans have maintained their traditional language while also adopting Spanish, a phenomenon that is unique among American languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
+    },
+    {
+      "text": "The word jasy means moon, satellite, month, and menstruation in Paraguayan Guarani.",
+      "source_url": "https://en.wiktionary.org/wiki/jasy#Paraguayan Guarani"
+    }
+  ],
+  "related_english": [
+    "moon",
+    "month",
+    "satellite"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — jasy",
+      "url": "https://en.wiktionary.org/wiki/jasy#Paraguayan Guarani",
+      "license": "CC BY-SA 4.0",
+      "revid": 95438561
+    },
+    {
+      "title": "Wikipedia — Guarani language",
+      "url": "https://en.wikipedia.org/wiki/Guarani language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388867790
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

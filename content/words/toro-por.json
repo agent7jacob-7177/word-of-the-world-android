@@ -1,0 +1,86 @@
+{
+  "id": "toro-por",
+  "word": "toró",
+  "transliteration": "toró",
+  "ipa": "/toˈɾɔ/",
+  "part_of_speech": "noun",
+  "meaning": "heavy rain",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tororoma",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "The source word from which Portuguese toró is derived."
+    },
+    {
+      "form": "toró",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word toró is a colloquial term used in Brazil to describe a sudden, heavy downpour. It originates from Old Tupi, an indigenous language of South America, reflecting the significant influence of Amerindian languages on Portuguese vocabulary due to historical contact. Portuguese has retained numerous loanwords from Celtic, Germanic, Arabic, African, Amerindian, and Asian languages, resulting from wars, trade, and colonization. The presence of toró in Brazilian Portuguese highlights the linguistic legacy of the Tupi people, whose contributions remain part of the everyday speech in the region.",
+  "facts": [
+    {
+      "text": "The Portuguese word toró is derived from Old Tupi tororoma.",
+      "source_url": "https://en.wiktionary.org/wiki/toró#Portuguese"
+    },
+    {
+      "text": "In Brazil, toró is used colloquially to mean heavy rain.",
+      "source_url": "https://en.wiktionary.org/wiki/toró#Portuguese"
+    }
+  ],
+  "related_english": [
+    "heavy rain",
+    "downpour"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — toró",
+      "url": "https://en.wiktionary.org/wiki/toró#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 93021886
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

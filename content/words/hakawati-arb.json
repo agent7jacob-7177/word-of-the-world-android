@@ -1,0 +1,86 @@
+{
+  "id": "hakawati-arb",
+  "word": "حكواتي",
+  "transliteration": "ḥakawātī",
+  "ipa": "/ħa.ka.waː.tiː/",
+  "part_of_speech": "noun",
+  "meaning": "popular storyteller",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Arabic",
+    "native_name": "العربية",
+    "iso639_3": "arb",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Central Semitic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 380 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SY",
+      "name": "Syria",
+      "lat": 35.0,
+      "lon": 38.5
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "حكواتي",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "A noun derived from the root meaning to tell stories or narrate, referring to a popular storyteller."
+    }
+  ],
+  "culture": "The term ḥakawātī refers to a popular storyteller, a figure historically significant in Arab culture, particularly in coffee houses. This role represents an oral tradition of narrative performance that has been part of the social fabric in the Arab world. Arabic itself is a Central Semitic language of the Afroasiatic family, spoken primarily across the Arab world. It holds the status of the third-most widespread official language globally and serves as the liturgical language of Islam for around two billion Muslims. The language is written in the Arabic alphabet, an abjad script read from right to left, and is recognized as one of the six official languages of the United Nations.",
+  "facts": [
+    {
+      "text": "The word ḥakawātī means 'popular storyteller' in Arabic.",
+      "source_url": "https://en.wiktionary.org/wiki/حكواتي#Arabic"
+    },
+    {
+      "text": "Arabic is a Central Semitic language of the Afroasiatic language family spoken primarily in the Arab world.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    },
+    {
+      "text": "Arabic is spoken by as many as 380 million speakers, both native and non-native, in the Arab world.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    },
+    {
+      "text": "Arabic is written with the Arabic alphabet, an abjad script that is written from right to left.",
+      "source_url": "https://en.wikipedia.org/wiki/Arabic"
+    }
+  ],
+  "related_english": [
+    "storyteller",
+    "narrator",
+    "teller of tales"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — حكواتي",
+      "url": "https://en.wiktionary.org/wiki/حكواتي#Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 93324932
+    },
+    {
+      "title": "Wikipedia — Arabic",
+      "url": "https://en.wikipedia.org/wiki/Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389410083
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

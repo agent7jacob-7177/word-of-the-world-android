@@ -1,0 +1,94 @@
+{
+  "id": "mitote-spa",
+  "word": "mitote",
+  "transliteration": "mitote",
+  "ipa": "/miˈtote/",
+  "part_of_speech": "noun",
+  "meaning": "indigenous dance of Mexico; party, celebration; uproar, disturbance; annoying or uncomfortable action, initiative, proposal or idea",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Latino-Faliscan",
+      "Latin",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 23.9,
+      "lon": -102.6
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "mihtotih",
+      "language": "Classical Nahuatl",
+      "era": "unknown",
+      "note": "Meaning 'he/she danced'."
+    },
+    {
+      "form": "mitote",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word mitote originates from Classical Nahuatl, reflecting the deep historical influence of indigenous languages on Spanish vocabulary, particularly in Mexico. In Mexican Spanish, the term has evolved to describe not only an indigenous dance but also a lively party or celebration. It is also commonly used to refer to an uproar, disturbance, or an annoying and uncomfortable action or proposal. This semantic shift illustrates how Spanish in the Americas absorbed and adapted indigenous concepts to describe social gatherings and chaotic situations.",
+  "facts": [
+    {
+      "text": "Mitote is borrowed from Classical Nahuatl mihtotih, meaning 'he/she danced'.",
+      "source_url": "https://en.wiktionary.org/wiki/mitote#Spanish"
+    },
+    {
+      "text": "Spanish is a global language with more than 640 million speakers total, including second-language speakers and learners.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+    },
+    {
+      "text": "The country with the largest population of native Spanish speakers is Mexico, with about 130 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+    }
+  ],
+  "related_english": [
+    "party",
+    "celebration",
+    "uproar"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mitote",
+      "url": "https://en.wiktionary.org/wiki/mitote#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 91266208
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "kashi-guc",
+  "word": "kashi",
+  "transliteration": "kashi",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "moon (noun)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Wayuu",
+    "native_name": "Wayuunaiki",
+    "iso639_3": "guc",
+    "family_path": [
+      "Arawakan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 400,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "CO",
+      "name": "Colombia",
+      "lat": 3.9,
+      "lon": -73.1
+    },
+    {
+      "country_iso2": "VE",
+      "name": "Venezuela",
+      "lat": 7.2,
+      "lon": -66.2
+    }
+  ],
+  "continent": "South America",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kahɨtʰi",
+      "language": "Proto-Arawak",
+      "era": "unknown",
+      "note": "The reconstructed ancestor form from which the modern word is derived."
+    },
+    {
+      "form": "kashi",
+      "language": "Wayuu",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Wayuu is the most widely spoken Arawakan language, used by Indigenous Wayuu people in northwestern Venezuela and northeastern Colombia on the Guajira Peninsula and around Lake Maracaibo. The language, known natively as Wayuunaiki, has approximately 400,000 speakers, with significant populations in both Venezuela and Colombia. While some sources suggest a mixed Wayuu-Spanish language is replacing Wayuunaiki in both countries, other linguistic research has found no information to support this claim.",
+  "facts": [
+    {
+      "text": "Wayuu (Wayuunaiki) is the most widely-spoken Arawakan language, spoken by 400,000 Indigenous Wayuu people in northwestern Venezuela and northeastern Colombia.",
+      "source_url": "https://en.wikipedia.org/wiki/Wayuu language"
+    },
+    {
+      "text": "The word kashi means 'moon' in the Wayuu language.",
+      "source_url": "https://en.wiktionary.org/wiki/kashi#Wayuu"
+    },
+    {
+      "text": "Kashi is derived from the Proto-Arawak form *kahɨtʰi.",
+      "source_url": "https://en.wiktionary.org/wiki/kashi#Wayuu"
+    }
+  ],
+  "related_english": [
+    "moon"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kashi",
+      "url": "https://en.wiktionary.org/wiki/kashi#Wayuu",
+      "license": "CC BY-SA 4.0",
+      "revid": 93023712
+    },
+    {
+      "title": "Wikipedia — Wayuu language",
+      "url": "https://en.wikipedia.org/wiki/Wayuu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382582229
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

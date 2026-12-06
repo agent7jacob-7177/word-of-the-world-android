@@ -1,0 +1,101 @@
+{
+  "id": "isibongo-zul",
+  "word": "isibongo",
+  "transliteration": "isibongo",
+  "ipa": "/isíɓoːnɡo/",
+  "part_of_speech": "noun",
+  "meaning": "A surname derived from the verb meaning to praise.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Zulu",
+    "native_name": "isiZulu",
+    "iso639_3": "zul",
+    "family_path": [
+      "Niger-Congo",
+      "Atlantic-Congo",
+      "Benue-Congo",
+      "Bantu",
+      "Southern Bantu",
+      "Nguni"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 13.56 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "isi-",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "A prefix."
+    },
+    {
+      "stage": 2,
+      "form": "-bonga",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "A verb meaning to praise."
+    },
+    {
+      "stage": 3,
+      "form": "-o",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "A suffix."
+    }
+  ],
+  "culture": "The word isibongo is used as a surname in Zulu culture. It is derived from the verb -bonga, which means to praise. This etymology reflects the cultural significance of praise and recognition within Zulu society, where surnames can carry historical or descriptive meanings related to family lineage or notable attributes. Zulu is a Southern Bantu language of the Nguni branch, spoken primarily in the province of KwaZulu-Natal in South Africa. It is the most widely spoken home language in South Africa, understood by over 50% of the population, and became one of the country's official languages in 1994. The language is written using the Latin alphabet.",
+  "facts": [
+    {
+      "text": "Isibongo is a surname in the Zulu language.",
+      "source_url": "https://en.wiktionary.org/wiki/isibongo#Zulu"
+    },
+    {
+      "text": "The word isibongo is formed from the prefix isi-, the verb -bonga (to praise), and the suffix -o.",
+      "source_url": "https://en.wiktionary.org/wiki/isibongo#Zulu"
+    },
+    {
+      "text": "Zulu, also known by its endonym isiZulu, is a Southern Bantu language of the Nguni branch spoken in Southern Africa with about 13.56 million native speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Zulu language"
+    },
+    {
+      "text": "Zulu is the most widely spoken home language in South Africa (24% of the population) and became one of South Africa's 12 official languages in 1994.",
+      "source_url": "https://en.wikipedia.org/wiki/Zulu language"
+    }
+  ],
+  "related_english": [
+    "praise"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — isibongo",
+      "url": "https://en.wiktionary.org/wiki/isibongo#Zulu",
+      "license": "CC BY-SA 4.0",
+      "revid": 89962276
+    },
+    {
+      "title": "Wikipedia — Zulu language",
+      "url": "https://en.wikipedia.org/wiki/Zulu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388379739
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

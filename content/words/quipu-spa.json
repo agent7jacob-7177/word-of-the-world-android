@@ -1,0 +1,95 @@
+{
+  "id": "quipu-spa",
+  "word": "quipu",
+  "transliteration": "quipu",
+  "ipa": "/ˈkipu/",
+  "part_of_speech": "noun",
+  "meaning": "A record-keeping device fashioned from knotted cords, historically used by the Inca Empire.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 520 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    },
+    {
+      "country_iso2": "PE",
+      "name": "Peru",
+      "lat": -9.2,
+      "lon": -74.4
+    }
+  ],
+  "continent": "South America",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "khipu",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "From Cusco-Collao Quechua khipu meaning 'knot'."
+    }
+  ],
+  "culture": "The word quipu entered Spanish from Quechua, reflecting the deep historical influence of Andean cultures on the Spanish language, particularly in regions like Peru. Quipus were sophisticated record-keeping devices used by the Inca Empire to store numerical and categorical data using knotted cords. After the Spanish conquest, these indigenous systems were largely replaced by European writing, though some were adapted for colonial administration or ecclesiastical use. Today, quipus remain significant cultural artifacts in Andean villages, representing a unique pre-Columbian technology for information storage that contrasts with alphabetic writing systems.",
+  "facts": [
+    {
+      "text": "Quipu is a record-keeping device fashioned from knotted cords, historically used by various cultures in the central Andes of South America, most prominently by the Inca Empire.",
+      "source_url": "https://en.wikipedia.org/wiki/Quipu"
+    },
+    {
+      "text": "The Inca used knots tied in a decimal positional system to store numbers and other values in quipu cords, which could contain categorized information based on dimensions like color, order, and number.",
+      "source_url": "https://en.wikipedia.org/wiki/Quipu"
+    },
+    {
+      "text": "The Spanish word quipu is derived from the Cusco-Collao Quechua word khipu, which means 'knot'.",
+      "source_url": "https://en.wiktionary.org/wiki/quipu#Spanish"
+    }
+  ],
+  "related_english": [
+    "khipu",
+    "knotted cord",
+    "record-keeping device"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — quipu",
+      "url": "https://en.wiktionary.org/wiki/quipu#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95922607
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    },
+    {
+      "title": "Wikipedia — Quipu",
+      "url": "https://en.wikipedia.org/wiki/Quipu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387332407
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

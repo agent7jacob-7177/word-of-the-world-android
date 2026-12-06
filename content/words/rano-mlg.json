@@ -1,0 +1,92 @@
+{
+  "id": "rano-mlg",
+  "word": "rano",
+  "transliteration": "rano",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "Water, the clear liquid essential for life",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malagasy",
+    "native_name": "Malagasy",
+    "iso639_3": "mlg",
+    "family_path": [
+      "Austronesian",
+      "Barito"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 25 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MG",
+      "name": "Madagascar",
+      "lat": -19.4,
+      "lon": 46.7
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*danaw",
+      "language": "Proto-Austronesian",
+      "era": "unknown",
+      "note": "The word derives from the Proto-Austronesian root *danaw."
+    },
+    {
+      "form": "rano",
+      "language": "Malagasy",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Malagasy is the westernmost Austronesian language, spoken primarily in Madagascar. Its origins trace back to speakers from the Sunda Islands who settled on the island around the 5th century AD or between the 7th and 13th centuries. The language is part of the Barito group and is most closely related to Maʼanyan, spoken on Borneo. Standard Malagasy, based on the Merina dialect, is an official language of Madagascar alongside French. The vocabulary includes loanwords from Malay, Bantu, and Arabic, reflecting centuries of trade and settlement. The language is written in the Latin script, introduced in the early 19th century, replacing the earlier Sorabe script derived from Arabic.",
+  "facts": [
+    {
+      "text": "Malagasy is an Austronesian language and dialect continuum spoken in Madagascar.",
+      "source_url": "https://en.wikipedia.org/wiki/Malagasy language"
+    },
+    {
+      "text": "The word rano comes from Proto-Austronesian *danaw.",
+      "source_url": "https://en.wiktionary.org/wiki/rano#Malagasy"
+    },
+    {
+      "text": "Malagasy is spoken by around 25 million people in Madagascar and the Comoros.",
+      "source_url": "https://en.wikipedia.org/wiki/Malagasy language"
+    },
+    {
+      "text": "Standard Malagasy is one of two official languages of Madagascar alongside French.",
+      "source_url": "https://en.wikipedia.org/wiki/Malagasy language"
+    }
+  ],
+  "related_english": [
+    "water"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — rano",
+      "url": "https://en.wiktionary.org/wiki/rano#Malagasy",
+      "license": "CC BY-SA 4.0",
+      "revid": 95878005
+    },
+    {
+      "title": "Wikipedia — Malagasy language",
+      "url": "https://en.wikipedia.org/wiki/Malagasy language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389844646
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "fogolar-fur",
+  "word": "fogolâr",
+  "transliteration": "fogolâr",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "hearth, fireplace",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Friulian",
+    "native_name": "furlan",
+    "iso639_3": "fur",
+    "family_path": [
+      "Rhaeto-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 600,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "IT",
+      "name": "Italy",
+      "lat": 42.8,
+      "lon": 12.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "focus",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "The ultimate source of the term."
+    },
+    {
+      "stage": 2,
+      "form": "foculāris",
+      "language": "Late Latin",
+      "era": "unknown",
+      "note": "A derived form from Latin focus."
+    },
+    {
+      "stage": 3,
+      "form": "fogolâr",
+      "language": "Friulian",
+      "era": "unknown",
+      "note": "The modern Friulian word derived from Late Latin foculāris."
+    }
+  ],
+  "culture": "The word fogolâr refers to the hearth or fireplace, a central feature in traditional Friulian homes. The concept highlights the importance of the open hearth in the daily life and architecture of the region. Friulian is a Romance language belonging to the Rhaeto-Romance family, spoken in the historical region of Friuli in northeastern Italy. The language has a rich literary history, with documents attested from the 11th century and poetry dating back to 1300. It has diverged from its roots under the influence of surrounding languages such as German, Italian, Venetian, and Slovene. Today, it is spoken by approximately 600,000 people, most of whom are also fluent in Italian.",
+  "facts": [
+    {
+      "text": "The word fogolâr is derived from Late Latin foculāris, which comes from Latin focus.",
+      "source_url": "https://en.wiktionary.org/wiki/fogolâr#Friulian"
+    },
+    {
+      "text": "The term is related to Venetan fogołaro and Italian focolare.",
+      "source_url": "https://en.wiktionary.org/wiki/fogolâr#Friulian"
+    }
+  ],
+  "related_english": [
+    "hearth",
+    "fireplace"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — fogolâr",
+      "url": "https://en.wiktionary.org/wiki/fogolâr#Friulian",
+      "license": "CC BY-SA 4.0",
+      "revid": 88499157
+    },
+    {
+      "title": "Wikipedia — Friulian language",
+      "url": "https://en.wikipedia.org/wiki/Friulian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387238674
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

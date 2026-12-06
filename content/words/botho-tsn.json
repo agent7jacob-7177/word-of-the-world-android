@@ -1,0 +1,103 @@
+{
+  "id": "botho-tsn",
+  "word": "botho",
+  "transliteration": "botho",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "humanity, mankind",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tswana",
+    "native_name": "Setswana",
+    "iso639_3": "tsn",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BW",
+      "name": "Botswana",
+      "lat": -22.1,
+      "lon": 23.8
+    },
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    },
+    {
+      "country_iso2": "ZW",
+      "name": "Zimbabwe",
+      "lat": -18.9,
+      "lon": 29.8
+    },
+    {
+      "country_iso2": "NA",
+      "name": "Namibia",
+      "lat": -22.1,
+      "lon": 17.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*bʊ̀ntʊ̀",
+      "language": "Proto-Bantu",
+      "era": "unknown",
+      "note": "Inherited from Proto-Bantu *bʊ̀ntʊ̀."
+    },
+    {
+      "form": "botho",
+      "language": "Tswana",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Botho is a central concept in Tswana culture and serves as a national principle in Botswana. It translates to humanity or mankind and embodies the value of humaneness. The term is deeply connected to the social fabric of the Tswana people, who are found primarily in the North West province of South Africa and in Botswana, where the language functions as a lingua franca. The concept reflects the communal values and ethical standards that define relationships within these communities, emphasizing the dignity and interconnectedness of people.",
+  "facts": [
+    {
+      "text": "Botho is defined as humanity or mankind in the Tswana language.",
+      "source_url": "https://en.wiktionary.org/wiki/botho#Tswana"
+    },
+    {
+      "text": "The word botho is categorized under philosophy and represents humaneness, which is described as a national principle of Botswana.",
+      "source_url": "https://en.wiktionary.org/wiki/botho#Tswana"
+    }
+  ],
+  "related_english": [
+    "humanity",
+    "mankind",
+    "humaneness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — botho",
+      "url": "https://en.wiktionary.org/wiki/botho#Tswana",
+      "license": "CC BY-SA 4.0",
+      "revid": 85568467
+    },
+    {
+      "title": "Wikipedia — Tswana language",
+      "url": "https://en.wikipedia.org/wiki/Tswana language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389374430
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

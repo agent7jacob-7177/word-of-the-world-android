@@ -1,0 +1,78 @@
+{
+  "id": "saman-mnc",
+  "word": "ᠰᠠᠮᠠᠨ",
+  "transliteration": "saman",
+  "ipa": "[sä.män]",
+  "part_of_speech": "noun",
+  "meaning": "A spiritual practitioner or intermediary in Tungusic cultures, often involved in healing and rituals.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Manchu",
+    "native_name": "ᠮᠠᠨᠵᡠ ᡤᡳᠰᡠᠨ",
+    "iso639_3": "mnc",
+    "family_path": [
+      "Tungusic"
+    ],
+    "script": "Mongolian",
+    "speakers_approx": "about 20"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*samān",
+      "language": "Proto-Tungusic",
+      "era": "unknown",
+      "note": "Meaning 'shaman', this is the reconstructed ancestor form from which the Manchu word is derived."
+    }
+  ],
+  "culture": "Manchu is a critically endangered Tungusic language native to Manchuria in Northeast China. It held the status of national language during the Qing dynasty (1644–1912), providing historians with unique sources of information not found in Chinese texts. Although most Manchus today speak Mandarin, the language remains significant for its historical value and is taught through government programs. The Manchu script is vertically written and derived from the Mongolian script, which itself traces back to Aramaic via Sogdian and Uyghur. The word 'saman' is notable as the likely source of the English word 'shaman'.",
+  "facts": [
+    {
+      "text": "Manchu was the national language of the Qing dynasty (1644–1912) of China.",
+      "source_url": "https://en.wikipedia.org/wiki/Manchu language"
+    },
+    {
+      "text": "The Manchu script is vertically written and taken from the Mongolian script.",
+      "source_url": "https://en.wikipedia.org/wiki/Manchu language"
+    },
+    {
+      "text": "The word saman is the likely source of the English word 'shaman'.",
+      "source_url": "https://en.wiktionary.org/wiki/ᠰᠠᠮᠠᠨ#Manchu"
+    }
+  ],
+  "related_english": [
+    "shaman"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ᠰᠠᠮᠠᠨ",
+      "url": "https://en.wiktionary.org/wiki/ᠰᠠᠮᠠᠨ#Manchu",
+      "license": "CC BY-SA 4.0",
+      "revid": 96028909
+    },
+    {
+      "title": "Wikipedia — Manchu language",
+      "url": "https://en.wikipedia.org/wiki/Manchu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389861491
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

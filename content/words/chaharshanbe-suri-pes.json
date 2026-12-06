@@ -1,0 +1,98 @@
+{
+  "id": "chaharshanbe-suri-pes",
+  "word": "چهارشنبه‌سوری",
+  "transliteration": "chahârshanbe-suri",
+  "ipa": "/t͡ʃa.haːr.ʃan.ba.suː.ˈriː/",
+  "part_of_speech": "noun",
+  "meaning": "Chaharshanbe Suri, an Iranian festival of the fire dance celebrated on the eve of the last Wednesday of the year, also the first festivity of Nowruz",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Persian",
+    "native_name": "فارسی",
+    "iso639_3": "pes",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian",
+      "Western Iranian"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 91 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IR",
+      "name": "Iran",
+      "lat": 32.5,
+      "lon": 54.3
+    },
+    {
+      "country_iso2": "AF",
+      "name": "Afghanistan",
+      "lat": 33.9,
+      "lon": 66.1
+    },
+    {
+      "country_iso2": "TJ",
+      "name": "Tajikistan",
+      "lat": 38.6,
+      "lon": 71.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "چهارشنبه (čahāršanba / čahâršanbe)",
+      "language": "Persian",
+      "era": "unknown",
+      "note": "Meaning \"Wednesday\"."
+    },
+    {
+      "stage": 2,
+      "form": "سوری (sūrī / suri)",
+      "language": "Persian",
+      "era": "unknown",
+      "note": "Meaning either \"festive\" or more plausibly \"red, scarlet,\" referring to the fire or the \"ruddiness\" supposedly obtained by jumping over it."
+    }
+  ],
+  "culture": "Chaharshanbe Suri is an Iranian festival involving a fire dance, celebrated on the eve of the last Wednesday of the year and marking the first festivity of Nowruz. The term combines words for Wednesday and red or festive, referencing the fire itself or the good health and ripeness associated with jumping over it. Persian is a pluricentric language spoken in Iran, Afghanistan, and Tajikistan, with approximately 130 million speakers worldwide. It is written in the Persian alphabet in Iran and Afghanistan, and the Tajik alphabet in Tajikistan. The language has a rich literary history, including works like the Shahnameh and poetry by Rumi and Hafez.",
+  "facts": [
+    {
+      "text": "Chaharshanbe Suri is an Iranian festival of the fire dance celebrated on the eve of the last Wednesday of the year, also the first festivity of Nowruz.",
+      "source_url": "https://en.wiktionary.org/wiki/چهارشنبه‌سوری#Persian"
+    },
+    {
+      "text": "The word is composed of fourshanbe (Wednesday) and suri (red or festive), referring to the fire or the ruddiness obtained by jumping over it.",
+      "source_url": "https://en.wiktionary.org/wiki/چهارشنبه‌سوری#Persian"
+    }
+  ],
+  "related_english": [
+    "Chaharshanbe Suri",
+    "Nowruz",
+    "fire festival"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — چهارشنبه‌سوری",
+      "url": "https://en.wiktionary.org/wiki/چهارشنبه‌سوری#Persian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92244862
+    },
+    {
+      "title": "Wikipedia — Persian language",
+      "url": "https://en.wikipedia.org/wiki/Persian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388701550
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "posidelki-rus",
+  "word": "посиделки",
+  "transliteration": "posidelki",
+  "ipa": "[pəsʲɪˈdʲeɫkʲɪ]",
+  "part_of_speech": "noun",
+  "meaning": "village gathering, sit-round gathering",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Russian",
+    "native_name": "русский язык",
+    "iso639_3": "rus",
+    "family_path": [
+      "Indo-European",
+      "Balto-Slavic",
+      "East Slavic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 210 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 62.0,
+      "lon": 96.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "посидеть",
+      "language": "Russian",
+      "era": "unknown",
+      "note": "The word derives from the verb посидеть (posidetʹ)."
+    }
+  ],
+  "culture": "The term posidelki refers to a traditional village gathering or sit-round, reflecting the communal social structures of rural Russian life. These gatherings were essential for social interaction, mutual aid, and the preservation of local customs in agrarian communities. The word highlights the importance of prolonged, informal social interaction in Russian culture, where staying for a long time to converse and share company is a valued practice. Such gatherings served as a mechanism for maintaining community bonds and transmitting oral traditions among villagers.",
+  "facts": [
+    {
+      "text": "Posidelki is a colloquial term for a village gathering or sit-round gathering.",
+      "source_url": "https://en.wiktionary.org/wiki/посиделки#Russian"
+    },
+    {
+      "text": "Russian is an East Slavic language belonging to the Balto-Slavic branch of the Indo-European language family and is the native language of the Russian people.",
+      "source_url": "https://en.wikipedia.org/wiki/Russian language"
+    },
+    {
+      "text": "Russian has over 210 million total speakers worldwide and is the most spoken native language in Europe.",
+      "source_url": "https://en.wikipedia.org/wiki/Russian language"
+    }
+  ],
+  "related_english": [
+    "sit-round",
+    "gathering"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — посиделки",
+      "url": "https://en.wiktionary.org/wiki/посиделки#Russian",
+      "license": "CC BY-SA 4.0",
+      "revid": 84996437
+    },
+    {
+      "title": "Wikipedia — Russian language",
+      "url": "https://en.wikipedia.org/wiki/Russian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389769639
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

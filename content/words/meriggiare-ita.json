@@ -1,0 +1,86 @@
+{
+  "id": "meriggiare-ita",
+  "word": "meriggiare",
+  "transliteration": "meriggiare",
+  "ipa": null,
+  "part_of_speech": "verb",
+  "meaning": "to rest in the shade (in the afternoon); to take a siesta",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Italian",
+    "native_name": "italiano",
+    "iso639_3": "ita",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 85 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IT",
+      "name": "Italy",
+      "lat": 42.8,
+      "lon": 12.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "merīdiāre",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "Inherited from Latin merīdiāre."
+    },
+    {
+      "form": "meriggiare",
+      "language": "Italian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Italian is a Romance language of the Indo-European family and a standardised form of literary Florentine Tuscan. Along with Sardinian, it is considered the least differentiated Romance language from Latin. It is spoken by between 68 and 85 million people, including approximately 64 million native speakers. Italian is an official language in Italy, San Marino, Switzerland, and Vatican City, with minority status in several European countries and Brazil. It is also widely spoken in Malta and Albania. The language is a major European language, serving as a working language for the Council of Europe and the Holy See.",
+  "facts": [
+    {
+      "text": "Meriggiare is an intransitive verb meaning to rest in the shade in the afternoon or to take a siesta.",
+      "source_url": "https://en.wiktionary.org/wiki/meriggiare#Italian"
+    },
+    {
+      "text": "The word is inherited from the Latin verb merīdiāre.",
+      "source_url": "https://en.wiktionary.org/wiki/meriggiare#Italian"
+    }
+  ],
+  "related_english": [
+    "to rest in the shade",
+    "to take a siesta"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — meriggiare",
+      "url": "https://en.wiktionary.org/wiki/meriggiare#Italian",
+      "license": "CC BY-SA 4.0",
+      "revid": 90616924
+    },
+    {
+      "title": "Wikipedia — Italian language",
+      "url": "https://en.wikipedia.org/wiki/Italian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387543320
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

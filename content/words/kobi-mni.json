@@ -1,0 +1,102 @@
+{
+  "id": "kobi-mni",
+  "word": "ꯀꯣꯕꯤ",
+  "transliteration": "kobi",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "cabbage; beetle",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Manipuri",
+    "native_name": "ꯃꯩꯇꯩꯂꯣꯟ",
+    "iso639_3": "mni",
+    "family_path": [
+      "Tibeto-Burman"
+    ],
+    "script": "Meetei Mayek",
+    "speakers_approx": "about 1.76 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "caulis",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "Meaning 'stalk, stem'."
+    },
+    {
+      "stage": 2,
+      "form": "couve",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Meaning 'cabbage'."
+    },
+    {
+      "stage": 3,
+      "form": "কবি",
+      "language": "Assamese",
+      "era": "unknown",
+      "note": "Borrowed from Portuguese."
+    },
+    {
+      "stage": 4,
+      "form": "ꯀꯣꯕꯤ",
+      "language": "Manipuri",
+      "era": "unknown",
+      "note": "Borrowed from Assamese."
+    }
+  ],
+  "culture": "Meitei, also known as Manipuri, is a Tibeto-Burman language spoken in northeast India. It is the official language of Manipur and an additional official language in four districts of Assam. Meitei is one of the constitutionally scheduled official languages of the Indian Republic and the most widely spoken Tibeto-Burman language in India. It is recognized by Sahitya Akademi as an advanced literary language. Meitei is the only Sino-Tibetan language in India with a literary tradition established before colonial times. The Imphal dialect serves as the standard form, used in administration, education, and media. The language has over 1.7 million native speakers in India.",
+  "facts": [
+    {
+      "text": "Meitei is the most widely-spoken Tibeto-Burman language of India and the third most widely spoken language of northeast India after Assamese and Bengali.",
+      "source_url": "https://en.wikipedia.org/wiki/Meitei language"
+    },
+    {
+      "text": "Meitei is the only non-tribal Indian language in the Sino–Tibetan language family and the only Sino-Tibetan language of India whose literary tradition was established before colonial times.",
+      "source_url": "https://en.wikipedia.org/wiki/Meitei language"
+    },
+    {
+      "text": "The word ꯀꯣꯕꯤ (kobi) is borrowed from Assamese কবি, which itself comes from the Portuguese word couve meaning cabbage, ultimately derived from the Latin caulis meaning stalk or stem.",
+      "source_url": "https://en.wiktionary.org/wiki/ꯀꯣꯕꯤ#Manipuri"
+    }
+  ],
+  "related_english": [
+    "cabbage",
+    "beetle"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ꯀꯣꯕꯤ",
+      "url": "https://en.wiktionary.org/wiki/ꯀꯣꯕꯤ#Manipuri",
+      "license": "CC BY-SA 4.0",
+      "revid": 78264004
+    },
+    {
+      "title": "Wikipedia — Meitei language",
+      "url": "https://en.wikipedia.org/wiki/Meitei language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387722407
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

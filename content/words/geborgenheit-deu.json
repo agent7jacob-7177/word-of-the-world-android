@@ -1,0 +1,105 @@
+{
+  "id": "geborgenheit-deu",
+  "word": "Geborgenheit",
+  "transliteration": "Geborgenheit",
+  "ipa": "[ɡəˈbɔʁɡn̩haɪ̯t]",
+  "part_of_speech": "noun",
+  "meaning": "The state of having a sense of security and well-being.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "German",
+    "native_name": "Deutsch",
+    "iso639_3": "deu",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 95 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DE",
+      "name": "Germany",
+      "lat": 51.1,
+      "lon": 10.3
+    },
+    {
+      "country_iso2": "AT",
+      "name": "Austria",
+      "lat": 47.6,
+      "lon": 14.1
+    },
+    {
+      "country_iso2": "CH",
+      "name": "Switzerland",
+      "lat": 46.8,
+      "lon": 8.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "geborgen",
+      "language": "German",
+      "era": "unknown",
+      "note": "Derived from the root adjective 'geborgen' combined with the suffix '-heit'."
+    },
+    {
+      "stage": 2,
+      "form": "heit",
+      "language": "German",
+      "era": "unknown",
+      "note": "The suffix forming abstract nouns."
+    }
+  ],
+  "culture": "Geborgenheit is a German term belonging to the West Germanic language family, which is part of the Indo-European languages. German is mainly spoken in Western and Central Europe and serves as the majority or official language in Germany, Austria, Switzerland, and Liechtenstein. It is also an official language in Luxembourg and Belgium, and recognized in Namibia. With nearly 100 million native speakers and over 130 million total speakers as of 2024, German is the most spoken native language in the European Union. The language has been influential in philosophy, theology, science, and technology, ranking second in scientific usage and third on websites. German-speaking countries rank fifth in annual book publications, accounting for one-tenth of all global books.",
+  "facts": [
+    {
+      "text": "Geborgenheit is defined as the state of having a sense of security and well-being.",
+      "source_url": "https://en.wiktionary.org/wiki/Geborgenheit#German"
+    },
+    {
+      "text": "German is a West Germanic language from the Indo-European language family, mainly spoken in Western and Central Europe.",
+      "source_url": "https://en.wikipedia.org/wiki/German language"
+    },
+    {
+      "text": "German is the majority and official (or co-official) language in Germany, Austria, Switzerland, and Liechtenstein.",
+      "source_url": "https://en.wikipedia.org/wiki/German language"
+    },
+    {
+      "text": "There are nearly 100 million native speakers and over 130 million total speakers of German as of 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/German language"
+    }
+  ],
+  "related_english": [
+    "security",
+    "well-being",
+    "safety"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Geborgenheit",
+      "url": "https://en.wiktionary.org/wiki/Geborgenheit#German",
+      "license": "CC BY-SA 4.0",
+      "revid": 90687241
+    },
+    {
+      "title": "Wikipedia — German language",
+      "url": "https://en.wikipedia.org/wiki/German language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388632188
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

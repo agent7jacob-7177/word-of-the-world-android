@@ -1,0 +1,107 @@
+{
+  "id": "shamisen-jpn",
+  "word": "三味線",
+  "transliteration": "shamisen",
+  "ipa": "[ɕa̠mʲisẽ̞ɴ]",
+  "part_of_speech": "noun",
+  "meaning": "a Japanese stringed instrument played by plucking, vaguely similar to a banjo",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "三線 (sanshin)",
+      "language": "Okinawan",
+      "era": "unknown",
+      "note": "The instrument derives from the Okinawan sanshin."
+    },
+    {
+      "stage": 2,
+      "form": "蛇皮線 (jabisen)",
+      "language": "Japanese",
+      "era": "Eiroku era (1558–1570)",
+      "note": "Originally called jabisen, literally 'snakeskin strings', for the snakeskin covering the soundbox."
+    },
+    {
+      "stage": 3,
+      "form": "蛇味線 (jamisen)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "The reading shifted to jamisen, replacing the character for skin (皮) with taste (味) for phonetic reasons."
+    },
+    {
+      "stage": 4,
+      "form": "三味線 (shamisen)",
+      "language": "Japanese",
+      "era": "1580",
+      "note": "Changed to shamisen, replacing the snake character (蛇) with three (三) for semantic reasons. First cited in a text from 1580."
+    }
+  ],
+  "culture": "The shamisen is a three-stringed traditional Japanese musical instrument derived from the Chinese sanxian. It is played with a plectrum called a bachi. The construction varies depending on the genre: instruments for kabuki have thin necks for agile playing, while those for puppet plays and folk songs have longer, thicker necks for robust music. The name means 'three strings'. In Western Japanese dialects and Edo period sources, it is written and pronounced as samisen. The reading jamisen is used as a suffix in compounds like tsugaru-jamisen.",
+  "facts": [
+    {
+      "text": "The shamisen is a three-stringed traditional Japanese musical instrument derived from the Chinese instrument sanxian.",
+      "source_url": "https://en.wikipedia.org/wiki/Shamisen"
+    },
+    {
+      "text": "The instrument derives from the Okinawan sanshin and was originally called jabisen ('snakeskin strings') in Japanese.",
+      "source_url": "https://en.wiktionary.org/wiki/三味線#Japanese"
+    },
+    {
+      "text": "The shamisen reading is first cited to a text from 1580.",
+      "source_url": "https://en.wiktionary.org/wiki/三味線#Japanese"
+    }
+  ],
+  "related_english": [
+    "sangen",
+    "sanshin",
+    "sanxian"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 三味線",
+      "url": "https://en.wiktionary.org/wiki/三味線#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 96029727
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389775378
+    },
+    {
+      "title": "Wikipedia — Shamisen",
+      "url": "https://en.wikipedia.org/wiki/Shamisen",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387509868
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

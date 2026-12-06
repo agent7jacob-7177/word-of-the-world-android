@@ -1,0 +1,102 @@
+{
+  "id": "xochitl-nci",
+  "word": "xochitl",
+  "transliteration": "xōchitl",
+  "ipa": "/ˈʃoː.tʃit͡ɬ/",
+  "part_of_speech": "noun",
+  "meaning": "flower; a day sign",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Classical Nahuatl",
+    "native_name": "Classical Nahuatl",
+    "iso639_3": "nci",
+    "family_path": [
+      "Uto-Aztecan",
+      "Nahuan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 23.9,
+      "lon": -102.6
+    }
+  ],
+  "continent": "North America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*soci-ta",
+      "language": "Proto-Uto-Aztecan",
+      "era": "unknown",
+      "note": "From Proto-Nahuan *šoočɨ-tl."
+    },
+    {
+      "stage": 2,
+      "form": "*šoočɨ-tl",
+      "language": "Proto-Nahuan",
+      "era": "unknown",
+      "note": "From Proto-Uto-Aztecan *soci-ta."
+    },
+    {
+      "form": "xochitl",
+      "language": "Classical Nahuatl",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "Xochitl is the Nahuatl word for flower, which serves as the basis for the Westernised name Xóchitl. This unisex given name is somewhat common in Mexico and among Chicanos, having been a common Nahuatl name for hundreds of years. Historical records include an early-16th century census of the Aztec people in Huitzillan and Quauchichinollan, where it ranked as the tenth most common name for boys. Other names derived from this root include Xōchipepe (flower gatherer) and Ēlōxōchitl (magnolia).",
+  "facts": [
+    {
+      "text": "Xóchitl is the Westernised version of the Nahuatl word xōchitl, meaning flower, and is a unisex given name common in Mexico and among Chicanos.",
+      "source_url": "https://en.wikipedia.org/wiki/Xóchitl"
+    },
+    {
+      "text": "In an early-16th century census of the Aztec people in Huitzillan and Quauchichinollan, Xochitl was the tenth most common name among boys.",
+      "source_url": "https://en.wikipedia.org/wiki/Xóchitl"
+    },
+    {
+      "text": "Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca during the 16th-century Spanish conquest of the Aztec Empire.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
+    }
+  ],
+  "related_english": [
+    "flower",
+    "xochitl"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — xochitl",
+      "url": "https://en.wiktionary.org/wiki/xochitl#Classical Nahuatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 88380733
+    },
+    {
+      "title": "Wikipedia — Classical Nahuatl",
+      "url": "https://en.wikipedia.org/wiki/Classical Nahuatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389533689
+    },
+    {
+      "title": "Wikipedia — Xóchitl",
+      "url": "https://en.wikipedia.org/wiki/Xóchitl",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383328722
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

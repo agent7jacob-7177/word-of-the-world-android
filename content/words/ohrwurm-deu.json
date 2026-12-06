@@ -1,0 +1,98 @@
+{
+  "id": "ohrwurm-deu",
+  "word": "Ohrwurm",
+  "transliteration": "Ohrwurm",
+  "ipa": "/ˈoːrˌvʊrm/",
+  "part_of_speech": "noun",
+  "meaning": "earwig (any insect of the order Dermaptera); (informal) earworm (a tune that pops up in one's memory all of the time)",
+  "literal_meaning": "ear worm",
+  "example": null,
+  "language": {
+    "name": "German",
+    "native_name": "Deutsch",
+    "iso639_3": "deu",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 95 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DE",
+      "name": "Germany",
+      "lat": 51.1,
+      "lon": 10.3
+    }
+  ],
+  "continent": "Europe",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Ohr",
+      "language": "German",
+      "era": "unknown",
+      "note": "Meaning 'ear'."
+    },
+    {
+      "stage": 2,
+      "form": "Wurm",
+      "language": "German",
+      "era": "unknown",
+      "note": "Meaning 'worm'."
+    }
+  ],
+  "culture": "The German word Ohrwurm literally translates to 'ear worm'. Historically, this referred to the earwig insect, based on an ancient belief that dried and ground Dermaptera were used to treat ear diseases, leading to the Late Latin name auricula. Later, the name was erroneously explained as a 'worm that enters the ear'. This compound also appears in cognates across other languages, such as Dutch oorworm, English earwig, and Danish ørentvist. In modern usage, the term has been adopted into English as a calque to describe the psychological phenomenon of a catchy tune stuck in one's head, known as an earworm or involuntary musical imagery.",
+  "facts": [
+    {
+      "text": "The word Ohrwurm is a compound of Ohr (ear) and Wurm (worm).",
+      "source_url": "https://en.wiktionary.org/wiki/Ohrwurm#German"
+    },
+    {
+      "text": "The English word earworm is a calque from the German Ohrwurm.",
+      "source_url": "https://en.wikipedia.org/wiki/Earworm"
+    },
+    {
+      "text": "German is a West Germanic language mainly spoken in Western and Central Europe, with over 130 million total speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/German language"
+    },
+    {
+      "text": "An earworm is a catchy piece of music or saying that continuously occupies a person's mind, also described as involuntary musical imagery.",
+      "source_url": "https://en.wikipedia.org/wiki/Earworm"
+    }
+  ],
+  "related_english": [
+    "earworm",
+    "earwig"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Ohrwurm",
+      "url": "https://en.wiktionary.org/wiki/Ohrwurm#German",
+      "license": "CC BY-SA 4.0",
+      "revid": 93672873
+    },
+    {
+      "title": "Wikipedia — German language",
+      "url": "https://en.wikipedia.org/wiki/German language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388632188
+    },
+    {
+      "title": "Wikipedia — Earworm",
+      "url": "https://en.wikipedia.org/wiki/Earworm",
+      "license": "CC BY-SA 4.0",
+      "revid": 1379642311
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

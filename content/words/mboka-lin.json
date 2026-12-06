@@ -1,0 +1,95 @@
+{
+  "id": "mboka-lin",
+  "word": "mboka",
+  "transliteration": "mboka",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "village, city",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Lingala",
+    "native_name": "Lingála",
+    "iso639_3": "lin",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 21 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CD",
+      "name": "Democratic Republic of the Congo",
+      "lat": -2.9,
+      "lon": 23.6
+    },
+    {
+      "country_iso2": "CG",
+      "name": "Republic of the Congo",
+      "lat": -0.8,
+      "lon": 15.1
+    }
+  ],
+  "continent": "Africa",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "mboka",
+      "language": "Bangi",
+      "era": "unknown",
+      "note": "Borrowed from Bangi mboka."
+    },
+    {
+      "form": "mboka",
+      "language": "Lingala",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo, particularly in their capitals, Kinshasa and Brazzaville. It serves as a trade language in neighboring Angola and the Central African Republic due to emigration. The language has approximately 20 million native speakers and is used by another 20 million as a second language, totaling about 40 million speakers. Significant portions of the Congolese diaspora in countries such as Belgium, France, and the United States also speak Lingala.",
+  "facts": [
+    {
+      "text": "Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo.",
+      "source_url": "https://en.wikipedia.org/wiki/Lingala"
+    },
+    {
+      "text": "The word mboka means village or city in Lingala and was borrowed from Bangi.",
+      "source_url": "https://en.wiktionary.org/wiki/mboka#Lingala"
+    },
+    {
+      "text": "Lingala has 20 million native speakers and is used by another 20 million as a second language, for an approximate total of 40 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Lingala"
+    }
+  ],
+  "related_english": [
+    "village",
+    "city",
+    "homeland"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mboka",
+      "url": "https://en.wiktionary.org/wiki/mboka#Lingala",
+      "license": "CC BY-SA 4.0",
+      "revid": 95132274
+    },
+    {
+      "title": "Wikipedia — Lingala",
+      "url": "https://en.wikipedia.org/wiki/Lingala",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382787277
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

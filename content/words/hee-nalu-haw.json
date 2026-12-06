@@ -1,0 +1,76 @@
+{
+  "id": "hee-nalu-haw",
+  "word": "heʻe nalu",
+  "transliteration": "heʻe nalu",
+  "ipa": "/ˈhe.ʔe ˈna.lu/",
+  "part_of_speech": "noun",
+  "meaning": "surf riding, surfing",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hawaiian",
+    "native_name": "ʻŌlelo Hawaiʻi",
+    "iso639_3": "haw",
+    "family_path": [
+      "Austronesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 300"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "Oceania",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "seʻegalu",
+      "language": "Samoan",
+      "era": "unknown",
+      "note": "Compare Samoan seʻegalu (“surf riding”)."
+    }
+  ],
+  "culture": "Hawaiian is a critically endangered Polynesian language of the Austronesian family, native to the Hawaiian Islands. It is an official language of the U.S. state of Hawaiʻi alongside English. The language faced severe suppression after the 1896 Act 57 banned its use in public schools, a ban that lasted 91 years. Revitalization efforts, including Pūnana Leo immersion preschools established in 1984, have helped increase speaker numbers, though UNESCO still classifies it as critically endangered.",
+  "facts": [
+    {
+      "text": "Heʻe nalu is a Hawaiian term meaning surf riding or surfing.",
+      "source_url": "https://en.wiktionary.org/wiki/heʻe nalu#Hawaiian"
+    },
+    {
+      "text": "The etymology of heʻe nalu compares it to the Samoan word seʻegalu, which also means surf riding.",
+      "source_url": "https://en.wiktionary.org/wiki/heʻe nalu#Hawaiian"
+    }
+  ],
+  "related_english": [
+    "surf riding",
+    "surfing"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — heʻe nalu",
+      "url": "https://en.wiktionary.org/wiki/heʻe nalu#Hawaiian",
+      "license": "CC BY-SA 4.0",
+      "revid": 91661239
+    },
+    {
+      "title": "Wikipedia — Hawaiian language",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385298190
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

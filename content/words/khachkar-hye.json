@@ -1,0 +1,99 @@
+{
+  "id": "khachkar-hye",
+  "word": "խաչքար",
+  "transliteration": "khachkar",
+  "ipa": "/χɑt͡ʃʰˈkʰɑɾ/ [χɑt͡ʃʰkʰɑ́ɾ]",
+  "part_of_speech": "noun",
+  "meaning": "A carved, memorial stele bearing a cross, characteristic of medieval Christian Armenian art.",
+  "literal_meaning": "cross-stone",
+  "example": null,
+  "language": {
+    "name": "Armenian",
+    "native_name": "հայերեն",
+    "iso639_3": "hye",
+    "family_path": [
+      "Indo-European"
+    ],
+    "script": "Armenian",
+    "speakers_approx": "about 6 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "AM",
+      "name": "Armenia",
+      "lat": 40.2,
+      "lon": 45.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "խաչ",
+      "language": "Armenian",
+      "era": "unknown",
+      "note": "Meaning 'cross'."
+    },
+    {
+      "stage": 2,
+      "form": "քար",
+      "language": "Armenian",
+      "era": "unknown",
+      "note": "Meaning 'stone'."
+    },
+    {
+      "stage": 3,
+      "form": "խաչքար",
+      "language": "Armenian",
+      "era": "unknown",
+      "note": "A compound of 'cross' and 'stone', referring to the carved memorial stele."
+    }
+  ],
+  "culture": "The word խաչքար (khachkar) refers to a carved memorial stele that is a distinctive feature of medieval Christian Armenian art. These stones typically bear a cross and often include additional decorative motifs such as rosettes, interlaces, and botanical designs. The craftsmanship and symbolism of khachkars are so significant to Armenian cultural heritage that they were inscribed on the UNESCO list of Intangible Cultural Heritage in 2010. This recognition highlights the enduring importance of these artistic monuments in Armenian history and identity.",
+  "facts": [
+    {
+      "text": "A khachkar is a carved, memorial stele bearing a cross, and often with additional motifs such as rosettes, interlaces, and botanical motifs.",
+      "source_url": "https://en.wikipedia.org/wiki/Khachkar"
+    },
+    {
+      "text": "Khachkars are characteristic of medieval Christian Armenian art.",
+      "source_url": "https://en.wikipedia.org/wiki/Khachkar"
+    },
+    {
+      "text": "Since 2010, khachkars, their symbolism and craftsmanship are inscribed in the UNESCO list of Intangible Cultural Heritage.",
+      "source_url": "https://en.wikipedia.org/wiki/Khachkar"
+    }
+  ],
+  "related_english": [
+    "cross-stone",
+    "Armenian cross-stone"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — խաչքար",
+      "url": "https://en.wiktionary.org/wiki/խաչքար#Armenian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92402697
+    },
+    {
+      "title": "Wikipedia — Armenian language",
+      "url": "https://en.wikipedia.org/wiki/Armenian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389592003
+    },
+    {
+      "title": "Wikipedia — Khachkar",
+      "url": "https://en.wikipedia.org/wiki/Khachkar",
+      "license": "CC BY-SA 4.0",
+      "revid": 1375736065
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "id": "huzuni-swh",
+  "word": "huzuni",
+  "transliteration": "huzuni",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "sadness, grief, sorrow",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3,
+      "lon": 34.8
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -17.2,
+      "lon": 35.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "حُزْن (ḥuzn)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "The Swahili word huzuni is borrowed from the Arabic word ḥuzn."
+    },
+    {
+      "form": "huzuni",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Swahili, also known as Kiswahili, is a Bantu language spoken primarily along the East African coast and adjacent islands in Tanzania, Kenya, and Mozambique. It serves as a lingua franca in the African Great Lakes region and East and Southern Africa. The language has a significant number of loanwords from Arabic, Portuguese, English, and German, reflecting its history as a trade language. The Arabic loanwords date from the era of contact between Arab traders and Bantu inhabitants. Swahili is an official language in the East African Community and a working language of the African Union. The United Nations designated July 7 as Swahili Language Day to commemorate its adoption as a unifying language during Tanganyika's independence struggles.",
+  "facts": [
+    {
+      "text": "Swahili is a Bantu language originally spoken by the Swahili people, found primarily in Tanzania, Kenya, and Mozambique.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, which date from the era of contact between Arab slave traders and the Bantu inhabitants of the east coast of Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "The word huzuni is borrowed from Arabic ḥuzn.",
+      "source_url": "https://en.wiktionary.org/wiki/huzuni#Swahili"
+    }
+  ],
+  "related_english": [
+    "sadness",
+    "grief",
+    "sorrow"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — huzuni",
+      "url": "https://en.wiktionary.org/wiki/huzuni#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 93552494
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

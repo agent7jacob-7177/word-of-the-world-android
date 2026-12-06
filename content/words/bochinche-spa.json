@@ -1,0 +1,94 @@
+{
+  "id": "bochinche-spa",
+  "word": "bochinche",
+  "transliteration": "bochinche",
+  "ipa": "/boˈt͡ʃint͡ʃe/",
+  "part_of_speech": "noun",
+  "meaning": "Gossip, particularly malicious; a social gathering; a tumultuous situation; a mouthful of masticated food",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PA",
+      "name": "Panama",
+      "lat": 8.5,
+      "lon": -80.1
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "buche",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Derived from buche."
+    },
+    {
+      "stage": 2,
+      "form": "bochincho",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Intermediate form bochincho meaning 'a sip'."
+    },
+    {
+      "stage": 3,
+      "form": "bochinche",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Modern form bochinche."
+    }
+  ],
+  "culture": "The term bochinche is used in Spanish, a Romance language descended from Vulgar Latin spoken on the Iberian Peninsula. It evolved in the Kingdom of Castile and is now spoken by over 520 million native speakers globally, primarily in the Americas and Spain. The word exhibits regional semantic variation: in the Dominican Republic, Panama, Puerto Rico, and Nicaragua, it denotes malicious gossip intended to defame or amuse. In Venezuela and Uruguay, it refers to a lively social gathering. Additionally, it can describe a riotous situation or a mouthful of chewed food, reflecting the diverse usage of Spanish across different communities.",
+  "facts": [
+    {
+      "text": "In the Dominican Republic, Panama, Puerto Rico, and Nicaragua, bochinche refers to gossip, particularly malicious gossip spread deliberately to defame the victim and amuse others.",
+      "source_url": "https://en.wiktionary.org/wiki/bochinche#Spanish"
+    },
+    {
+      "text": "In Venezuela and Uruguay, bochinche means a social gathering, particularly a lively one.",
+      "source_url": "https://en.wiktionary.org/wiki/bochinche#Spanish"
+    }
+  ],
+  "related_english": [
+    "gossip",
+    "rumor",
+    "commotion",
+    "social gathering"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bochinche",
+      "url": "https://en.wiktionary.org/wiki/bochinche#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93014718
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

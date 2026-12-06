@@ -1,0 +1,93 @@
+{
+  "id": "pindaiba-por",
+  "word": "pindaíba",
+  "transliteration": "pindaíba",
+  "ipa": "/pĩ.daˈi.bɐ/",
+  "part_of_speech": "noun",
+  "meaning": "rope made of the ibira coconut tree; tree of the species Duguetia lanceolata; (Brazil, informal) scarcity of money, especially a temporary poverty",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    },
+    {
+      "country_iso2": "PT",
+      "name": "Portugal",
+      "lat": 39.6,
+      "lon": -8.1
+    }
+  ],
+  "continent": "South America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pinda'yba",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "Meaning 'fishing rod'."
+    },
+    {
+      "form": "pindaíba",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word pindaíba illustrates the significant influence of Indigenous languages on Portuguese vocabulary, particularly in Brazil. Borrowed from Old Tupi, where it meant 'fishing rod', the term has undergone a semantic shift to refer to a rope made from the ibira coconut tree and, in informal Brazilian Portuguese, to a temporary scarcity of money. This evolution reflects the historical contact between Portuguese speakers and Indigenous peoples, where practical tools and materials were adopted into the language. Portuguese itself is a Western Romance language with roots in Vulgar Latin, but its vocabulary includes numerous loanwords from Celtic, Germanic, Arabic, African, Amerindian, and Asian languages, resulting from centuries of trade, colonization, and cultural exchange.",
+  "facts": [
+    {
+      "text": "Pindaíba is borrowed from Old Tupi pinda'yba, meaning 'fishing rod'.",
+      "source_url": "https://en.wiktionary.org/wiki/pindaíba#Portuguese"
+    },
+    {
+      "text": "In Brazilian Portuguese, pindaíba is used informally to describe a scarcity of money, especially a temporary poverty.",
+      "source_url": "https://en.wiktionary.org/wiki/pindaíba#Portuguese"
+    }
+  ],
+  "related_english": [
+    "scarcity of money",
+    "temporary poverty",
+    "fishing rod"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pindaíba",
+      "url": "https://en.wiktionary.org/wiki/pindaíba#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92284504
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

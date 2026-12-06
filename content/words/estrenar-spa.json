@@ -1,0 +1,88 @@
+{
+  "id": "estrenar-spa",
+  "word": "estrenar",
+  "transliteration": "estrenar",
+  "ipa": "/estɾeˈnaɾ/",
+  "part_of_speech": "verb",
+  "meaning": "to use for the first time; to wear for the first time; to premiere",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    }
+  ],
+  "continent": "Europe",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "estrena",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "A noun meaning 'gift'."
+    },
+    {
+      "stage": 2,
+      "form": "estrenar",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Formed from 'estrena' plus the verb suffix '-ar'."
+    }
+  ],
+  "culture": "The verb estrenar is central to the social ritual of giving gifts, particularly during holidays and celebrations in Spanish-speaking cultures. It derives from estrena, a traditional gift given to mark the beginning of a new year or a special occasion. Using a new item for the first time, such as wearing new clothes or using a new device, is often associated with a sense of novelty and celebration. This linguistic connection highlights the cultural value placed on new beginnings and the sharing of gifts within family and community gatherings across Spain and Latin America.",
+  "facts": [
+    {
+      "text": "Estrenar means to use or wear something for the very first time, or to premiere a performance.",
+      "source_url": "https://en.wiktionary.org/wiki/estrenar#Spanish"
+    },
+    {
+      "text": "The word is derived from estrena, meaning 'gift', combined with the suffix -ar.",
+      "source_url": "https://en.wiktionary.org/wiki/estrenar#Spanish"
+    }
+  ],
+  "related_english": [
+    "to premiere",
+    "to debut",
+    "to break in"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — estrenar",
+      "url": "https://en.wiktionary.org/wiki/estrenar#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93692718
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "naadaa-nav",
+  "word": "naadą́ą́ʼ",
+  "transliteration": "naadą́ą́ʼ",
+  "ipa": "/nɑ̀ːtɑ̃́ːʔ/",
+  "part_of_speech": "noun",
+  "meaning": "corn, maize",
+  "literal_meaning": "enemy's food",
+  "example": null,
+  "language": {
+    "name": "Navajo",
+    "native_name": "Diné bizaad",
+    "iso639_3": "nav",
+    "family_path": [
+      "Na-Dené",
+      "Southern Athabaskan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 170,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "anaaʼ",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "Meaning 'alien, enemy'."
+    },
+    {
+      "stage": 2,
+      "form": "dą́ą́ʼ",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "Meaning 'food'."
+    },
+    {
+      "stage": 3,
+      "form": "naadą́ą́ʼ",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "A compound of anaaʼ and dą́ą́ʼ, literally 'enemy's food', referring to the introduction of corn into the Navajo diet from Pueblo peoples."
+    }
+  ],
+  "culture": "The word naadą́ą́ʼ reflects a specific historical interaction between the Navajo people and their Pueblo neighbors. It literally translates to 'enemy's food', a term that arose when corn was introduced into the Navajo diet from Pueblo peoples. This period was marked by conflict between the two groups, and the term encapsulates the complex relationship involving both hostility and the adoption of agricultural practices. Today, the word serves as a linguistic reminder of this era, preserving the memory of how corn became a staple in Navajo culture despite the tensions of the time. The language itself, Navajo, is a Southern Athabaskan language spoken primarily in the Southwestern United States, particularly within the Navajo Nation.",
+  "facts": [
+    {
+      "text": "Navajo is spoken primarily in the Southwestern United States, especially in the Navajo Nation, and is the most widely spoken Native American language north of the Mexico–United States border.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    },
+    {
+      "text": "The word naadą́ą́ʼ literally means 'enemy's food', referring to the introduction of corn into the Navajo diet from Pueblo peoples, with whom early Navajos were often in conflict.",
+      "source_url": "https://en.wiktionary.org/wiki/naadą́ą́ʼ#Navajo"
+    },
+    {
+      "text": "Navajo has a fairly large phonemic inventory, including several consonants not found in English, and its orthography is based on the Latin script developed in the late 1930s.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    },
+    {
+      "text": "During World War II, Navajo speakers developed a code for sending secret messages, with code talkers' contributions widely credited with saving many lives and winning decisive battles.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    }
+  ],
+  "related_english": [
+    "corn",
+    "maize"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — naadą́ą́ʼ",
+      "url": "https://en.wiktionary.org/wiki/naadą́ą́ʼ#Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 91512126
+    },
+    {
+      "title": "Wikipedia — Navajo language",
+      "url": "https://en.wikipedia.org/wiki/Navajo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386907143
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

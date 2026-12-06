@@ -1,0 +1,94 @@
+{
+  "id": "aman-kab",
+  "word": "aman",
+  "transliteration": "aman",
+  "ipa": "/aman/",
+  "part_of_speech": "noun",
+  "meaning": "water (noun)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kabyle",
+    "native_name": "Taqbaylit",
+    "iso639_3": "kab",
+    "family_path": [
+      "Afroasiatic",
+      "Berber",
+      "Northern",
+      "Atlas–Kabyle"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "DZ",
+      "name": "Algeria",
+      "lat": 28.2,
+      "lon": 2.6
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*ama-n",
+      "language": "Proto-Berber",
+      "era": "unknown",
+      "note": "Inherited from the Proto-Berber root *ama-n."
+    },
+    {
+      "form": "aman",
+      "language": "Kabyle",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Kabyle, also known as Kabylian, is a Berber language belonging to the Afroasiatic family. It is spoken by the Kabyle people primarily in the Kabylia region of north and northeast Algeria. The language is part of the Northern Berber branch, specifically the Atlas–Kabyle group. Estimating the number of speakers is difficult due to contested figures; a 2004 estimate suggested that 9.4% of Algeria's population spoke Kabyle. Additionally, the diaspora community has been estimated to have around one million speakers. The native name for the language is Taqbaylit.",
+  "facts": [
+    {
+      "text": "Kabyle is a Berber language of the Afroasiatic language family spoken by the Kabyle people in the north and northeast of Algeria.",
+      "source_url": "https://en.wikipedia.org/wiki/Kabyle language"
+    },
+    {
+      "text": "The word aman means water in Kabyle and is inherited from Proto-Berber *ama-n.",
+      "source_url": "https://en.wiktionary.org/wiki/aman#Kabyle"
+    },
+    {
+      "text": "A 2004 estimate indicated that 9.4% of the Algerian population spoke Kabyle, with the diaspora speakers estimated at one million.",
+      "source_url": "https://en.wikipedia.org/wiki/Kabyle language"
+    },
+    {
+      "text": "Kabyle is spoken primarily in Kabylia, a region in north and northeast Algeria.",
+      "source_url": "https://en.wikipedia.org/wiki/Kabyle language"
+    }
+  ],
+  "related_english": [
+    "water"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — aman",
+      "url": "https://en.wiktionary.org/wiki/aman#Kabyle",
+      "license": "CC BY-SA 4.0",
+      "revid": 95986899
+    },
+    {
+      "title": "Wikipedia — Kabyle language",
+      "url": "https://en.wikipedia.org/wiki/Kabyle language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388809433
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

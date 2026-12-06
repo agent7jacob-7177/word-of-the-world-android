@@ -1,0 +1,96 @@
+{
+  "id": "masika-swh",
+  "word": "masika",
+  "transliteration": "masika",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "spring (season); heavy rainfall",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3,
+      "lon": 34.8
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -17.2,
+      "lon": 35.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "masika",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "Inherited from Proto-Bantu."
+    }
+  ],
+  "culture": "Swahili, also known as Kiswahili, is a Bantu language spoken primarily along the East African coast and adjacent islands in Tanzania, Kenya, and Mozambique. It serves as a lingua franca across the African Great Lakes region and East and Southern Africa. The language has a rich history of borrowing, with approximately 40% of its vocabulary consisting of Arabic loanwords, alongside significant influences from Portuguese, English, and German. These linguistic features reflect centuries of contact between Bantu inhabitants and Arab, European, and other traders. Swahili is an official language of the East African Community and a working language of the African Union. In 2022, the United Nations designated July 7 as Swahili Language Day, commemorating Julius Nyerere's adoption of the language as a unifying force during Tanganyika's independence struggle.",
+  "facts": [
+    {
+      "text": "Swahili is a Bantu language of the Atlantic–Congo language family, originally spoken by the Swahili people found primarily in Tanzania, Kenya, and Mozambique.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, including the name of the language itself, which derives from an Arabic word meaning 'of the coasts'.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "In 2022, the United Nations declared Swahili Language Day as 7 July to commemorate the date that Julius Nyerere adopted Swahili as a unifying language for Tanganyikan independence struggles.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "The word masika in Swahili refers to the spring season and heavy rainfall.",
+      "source_url": "https://en.wiktionary.org/wiki/masika#Swahili"
+    }
+  ],
+  "related_english": [
+    "spring",
+    "rainy season"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — masika",
+      "url": "https://en.wiktionary.org/wiki/masika#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 91973493
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

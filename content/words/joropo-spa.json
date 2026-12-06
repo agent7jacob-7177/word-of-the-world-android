@@ -1,0 +1,89 @@
+{
+  "id": "joropo-spa",
+  "word": "joropo",
+  "transliteration": "joropo",
+  "ipa": "/xoˈɾopo/",
+  "part_of_speech": "noun",
+  "meaning": "A musical style and dance originating in the Llanos of Colombia and Venezuela; formerly meant 'a party'",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VE",
+      "name": "Venezuela",
+      "lat": 7.2,
+      "lon": -66.2
+    }
+  ],
+  "continent": "South America",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "joropo",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "The Wiktionary entry states that the etymology is missing or incomplete."
+    }
+  ],
+  "culture": "The joropo is a fundamental genre of Venezuelan música criolla and represents the most popular folk rhythm in the country. It originated 300 years ago in the Llanos (plains) of Colombia and Venezuela, blending African, European, and Native South American influences. In 1882, it was officially recognized as Venezuela's national dance and music. The term historically referred to a party, but in the 18th century, llaneros began using it to describe the dance itself, replacing the word 'fandango'. A well-known song, 'Alma Llanera' by Pedro Elias Gutierrez, is considered the unofficial national anthem of Venezuela. In 2025, UNESCO inscribed Venezuelan joropo on the Representative List of the Intangible Cultural Heritage of Humanity.",
+  "facts": [
+    {
+      "text": "The joropo is a musical style and dance that originated in the Llanos of Colombia and Venezuela 300 years ago, featuring African, European, and Native South American influences.",
+      "source_url": "https://en.wikipedia.org/wiki/Joropo"
+    },
+    {
+      "text": "In 1882, the joropo became Venezuela's national dance and music, and it is considered the most popular folk rhythm in the country.",
+      "source_url": "https://en.wikipedia.org/wiki/Joropo"
+    },
+    {
+      "text": "In the 18th century, llaneros started using the word joropo instead of fandango to refer to the party and dance.",
+      "source_url": "https://en.wikipedia.org/wiki/Joropo"
+    }
+  ],
+  "related_english": [
+    "folk dance",
+    "plains music",
+    "Venezuelan culture"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — joropo",
+      "url": "https://en.wiktionary.org/wiki/joropo#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 94559925
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    },
+    {
+      "title": "Wikipedia — Joropo",
+      "url": "https://en.wikipedia.org/wiki/Joropo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1366199517
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

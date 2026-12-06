@@ -1,0 +1,109 @@
+{
+  "id": "chuno-spa",
+  "word": "chuño",
+  "transliteration": "chuño",
+  "ipa": "/ˈt͡ʃuɲo/",
+  "part_of_speech": "noun",
+  "meaning": "freeze-dried potato; potato starch",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 520 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    },
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 23.9,
+      "lon": -102.6
+    },
+    {
+      "country_iso2": "BO",
+      "name": "Bolivia",
+      "lat": -16.7,
+      "lon": -64.6
+    }
+  ],
+  "continent": "South America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ch'uñu",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "The Spanish word chuño is borrowed from Quechua ch'uñu, meaning 'frozen potato' or 'wrinkled'."
+    },
+    {
+      "form": "chuño",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Chuño is a traditional preserved potato product made by Quechua and Aymara communities in Bolivia and Peru. The traditional process takes five days, involving exposure to the very low night temperatures of the Andean Altiplano to freeze the potatoes, followed by intense daytime sunlight. This method utilizes bitter, frost-resistant potato varieties. The word chuño entered Spanish from Quechua, reflecting the deep agricultural heritage of the Andes. It is known across various South American countries, including Chile and Northwest Argentina, highlighting the regional importance of this preservation technique.",
+  "facts": [
+    {
+      "text": "Chuño is a preserved potato product traditionally made by Quechua and Aymara communities of Bolivia and Peru.",
+      "source_url": "https://en.wikipedia.org/wiki/Chuño"
+    },
+    {
+      "text": "The traditional process involves exposing potatoes to very low night temperatures of the Andean Altiplano to freeze them, and subsequently exposing them to intense sunlight during the day.",
+      "source_url": "https://en.wikipedia.org/wiki/Chuño"
+    },
+    {
+      "text": "The Spanish word chuño is borrowed from Quechua ch'uñu.",
+      "source_url": "https://en.wiktionary.org/wiki/chuño#Spanish"
+    }
+  ],
+  "related_english": [
+    "freeze-dried potato",
+    "potato starch"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — chuño",
+      "url": "https://en.wiktionary.org/wiki/chuño#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 91260053
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    },
+    {
+      "title": "Wikipedia — Chuño",
+      "url": "https://en.wikipedia.org/wiki/Chuño",
+      "license": "CC BY-SA 4.0",
+      "revid": 1291805889
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

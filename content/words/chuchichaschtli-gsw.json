@@ -1,0 +1,97 @@
+{
+  "id": "chuchichaschtli-gsw",
+  "word": "Chuchichäschtli",
+  "transliteration": "Chuchichäschtli",
+  "ipa": "/ˈxʊxːiˌxæʃtli/",
+  "part_of_speech": "noun",
+  "meaning": "kitchen cupboard",
+  "literal_meaning": "little kitchen cupboard",
+  "example": null,
+  "language": {
+    "name": "Alemannic German",
+    "native_name": "Alemannisch",
+    "iso639_3": "gsw",
+    "family_path": [
+      "Germanic",
+      "High German"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "CH",
+      "name": "Switzerland",
+      "lat": 46.8,
+      "lon": 8.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Chaschte",
+      "language": "Alemannic German",
+      "era": "unknown",
+      "note": "Meaning 'cupboard' or 'closet'."
+    },
+    {
+      "stage": 2,
+      "form": "Chäschtli",
+      "language": "Alemannic German",
+      "era": "unknown",
+      "note": "Diminutive form of Chaschte."
+    },
+    {
+      "stage": 3,
+      "form": "Chuchi",
+      "language": "Alemannic German",
+      "era": "unknown",
+      "note": "Meaning 'kitchen'."
+    },
+    {
+      "stage": 4,
+      "form": "Chuchichäschtli",
+      "language": "Alemannic German",
+      "era": "unknown",
+      "note": "Compound of Chuchi and Chäschtli."
+    }
+  ],
+  "culture": "Chuchichäschtli is a Swiss German word that has gained fame beyond its literal meaning as a kitchen cupboard. It is widely known as a tongue twister and shibboleth, used to test whether someone is a native speaker of Swiss German. The word is almost never used in everyday conversation to refer to actual furniture; instead, it serves as a cultural marker of linguistic identity. Its repetitive consonant structure makes it difficult for non-native speakers to pronounce correctly, turning it into a playful challenge. This usage highlights the importance of dialect proficiency in Swiss culture, where regional language variations are a significant part of social interaction and personal identity.",
+  "facts": [
+    {
+      "text": "Chuchichäschtli is a Swiss German word that means 'kitchen cupboard'.",
+      "source_url": "https://en.wiktionary.org/wiki/Chuchichäschtli#Alemannic German"
+    },
+    {
+      "text": "The word is almost never used except as a tongue twister and shibboleth.",
+      "source_url": "https://en.wiktionary.org/wiki/Chuchichäschtli#Alemannic German"
+    }
+  ],
+  "related_english": [
+    "kitchen cupboard",
+    "pantry"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — Chuchichäschtli",
+      "url": "https://en.wiktionary.org/wiki/Chuchichäschtli#Alemannic German",
+      "license": "CC BY-SA 4.0",
+      "revid": 90127002
+    },
+    {
+      "title": "Wikipedia — Alemannic German",
+      "url": "https://en.wikipedia.org/wiki/Alemannic German",
+      "license": "CC BY-SA 4.0",
+      "revid": 1380143043
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

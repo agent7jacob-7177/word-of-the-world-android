@@ -1,0 +1,129 @@
+{
+  "id": "vanua-fij",
+  "word": "vanua",
+  "transliteration": "vanua",
+  "ipa": "/βa.nu.a/",
+  "part_of_speech": "noun",
+  "meaning": "territory, land (as opposed to the soil itself); country, nation; place, area, region; chiefdom; the people of a land or territory",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Fijian",
+    "native_name": "Na vosa vaka-Viti",
+    "iso639_3": "fij",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Central Pacific"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 400,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "FJ",
+      "name": "Fiji",
+      "lat": -17.3,
+      "lon": 163.9
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*banua",
+      "language": "Proto-Austronesian",
+      "era": "unknown",
+      "note": "The reconstructed ancestor form."
+    },
+    {
+      "stage": 2,
+      "form": "*banua",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "Descended from Proto-Austronesian *banua."
+    },
+    {
+      "stage": 3,
+      "form": "*banua",
+      "language": "Proto-Central-Eastern Malayo-Polynesian",
+      "era": "unknown",
+      "note": "Descended from Proto-Malayo-Polynesian *banua."
+    },
+    {
+      "stage": 4,
+      "form": "*banua",
+      "language": "Proto-Eastern Malayo-Polynesian",
+      "era": "unknown",
+      "note": "Descended from Proto-Central-Eastern Malayo-Polynesian *banua."
+    },
+    {
+      "stage": 5,
+      "form": "*panua",
+      "language": "Proto-Oceanic",
+      "era": "unknown",
+      "note": "Descended from Proto-Eastern Malayo-Polynesian *banua."
+    },
+    {
+      "stage": 6,
+      "form": "*vanua",
+      "language": "Proto-Central Pacific",
+      "era": "unknown",
+      "note": "Descended from Proto-Oceanic *panua."
+    },
+    {
+      "stage": 7,
+      "form": "vanua",
+      "language": "Fijian",
+      "era": "unknown",
+      "note": "Modern Fijian form descended from Proto-Central Pacific *vanua."
+    }
+  ],
+  "culture": "In Fijian culture, vanua is a comprehensive concept that extends beyond the physical definition of land or territory. It encompasses the land itself, the people who inhabit it, and the traditional social structures, such as the chiefdom, that organize them. This holistic view connects the natural environment with the community and its governance. The term is significant across various Austronesian languages in Melanesia and Fiji, reflecting a shared cultural understanding of land as a living entity intertwined with its inhabitants. In Fiji, the language is recognized as a national language alongside English and Fiji Hindi, underscoring the importance of these cultural concepts in the nation's identity.",
+  "facts": [
+    {
+      "text": "The word vanua occurs in several Austronesian languages and descends from the Proto-Austronesian reconstructed form *banua.",
+      "source_url": "https://en.wikipedia.org/wiki/Vanua"
+    },
+    {
+      "text": "Vanua means 'land', 'home', or 'village' and has particular significance in several countries.",
+      "source_url": "https://en.wikipedia.org/wiki/Vanua"
+    }
+  ],
+  "related_english": [
+    "land",
+    "territory",
+    "nation",
+    "home"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — vanua",
+      "url": "https://en.wiktionary.org/wiki/vanua#Fijian",
+      "license": "CC BY-SA 4.0",
+      "revid": 91619055
+    },
+    {
+      "title": "Wikipedia — Fijian language",
+      "url": "https://en.wikipedia.org/wiki/Fijian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389841327
+    },
+    {
+      "title": "Wikipedia — Vanua",
+      "url": "https://en.wikipedia.org/wiki/Vanua",
+      "license": "CC BY-SA 4.0",
+      "revid": 1371248392
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

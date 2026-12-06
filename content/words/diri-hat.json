@@ -1,0 +1,88 @@
+{
+  "id": "diri-hat",
+  "word": "diri",
+  "transliteration": "diri",
+  "ipa": "/diˈɣi/",
+  "part_of_speech": "noun",
+  "meaning": "rice (the grain)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Haitian Creole",
+    "native_name": "kreyòl ayisyen",
+    "iso639_3": "hat",
+    "family_path": [
+      "French Creole",
+      "Circum-Caribbean French"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 13 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HT",
+      "name": "Haiti",
+      "lat": 18.9,
+      "lon": -72.7
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "du riz",
+      "language": "French",
+      "era": "unknown",
+      "note": "From French du riz (“rice”)."
+    },
+    {
+      "form": "diri",
+      "language": "Haitian Creole",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Haitian Creole, or kreyòl ayisyen, is one of the two official languages of Haiti, alongside French. It is an Afro-francophone-based creole with a Romance foundation and significant Atlantic-Congo structural influences. The language emerged from contact between French settlers and enslaved Africans during the 17th and 18th centuries in Saint-Domingue. Although its vocabulary largely derives from 18th-century French, its grammar reflects West African Volta–Congo influences, particularly from Fongbe and Igbo. It is the native language of the vast majority of the population and is the most widely spoken creole language in the world. Its use in education has been contentious since the 19th century, with standard French remaining the sole language of instruction in elementary schools until the 21st century.",
+  "facts": [
+    {
+      "text": "Haitian Creole is an Afro-francophone-based creole language with a Romance foundation and significant Atlantic-Congo structural influences.",
+      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
+    },
+    {
+      "text": "The word diri comes from the French phrase du riz, which means rice.",
+      "source_url": "https://en.wiktionary.org/wiki/diri#Haitian Creole"
+    },
+    {
+      "text": "Haitian Creole is spoken by over 13 million people worldwide and is one of the two official languages of Haiti.",
+      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
+    }
+  ],
+  "related_english": [
+    "rice"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — diri",
+      "url": "https://en.wiktionary.org/wiki/diri#Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 95666511
+    },
+    {
+      "title": "Wikipedia — Haitian Creole",
+      "url": "https://en.wikipedia.org/wiki/Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389419983
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

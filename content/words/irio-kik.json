@@ -1,0 +1,76 @@
+{
+  "id": "irio-kik",
+  "word": "irio",
+  "transliteration": "irio",
+  "ipa": "/ìɾiɔ̌ꜜ/",
+  "part_of_speech": "noun",
+  "meaning": "food (noun)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kikuyu",
+    "native_name": "Gĩkũyũ",
+    "iso639_3": "kik",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kũrĩa",
+      "language": "Kikuyu",
+      "era": "unknown",
+      "note": "Derived from the verb meaning 'to eat'."
+    }
+  ],
+  "culture": "The term is part of the Gĩkũyũ language, spoken by the Gĩkũyũ people primarily in Central Kenya, including areas around Mount Kenya and the Aberdare Range. The word itself is classified tonally in linguistic studies, reflecting the rich phonological structure of the language.",
+  "facts": [
+    {
+      "text": "Irío is a Kikuyu word meaning 'food'.",
+      "source_url": "https://en.wiktionary.org/wiki/irio#Kikuyu"
+    },
+    {
+      "text": "The word is derived from the verb kũrĩa, which means 'to eat'.",
+      "source_url": "https://en.wiktionary.org/wiki/irio#Kikuyu"
+    }
+  ],
+  "related_english": [
+    "food",
+    "meal",
+    "mash"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — irio",
+      "url": "https://en.wiktionary.org/wiki/irio#Kikuyu",
+      "license": "CC BY-SA 4.0",
+      "revid": 93702437
+    },
+    {
+      "title": "Wikipedia — Kikuyu language",
+      "url": "https://en.wikipedia.org/wiki/Kikuyu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389093690
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

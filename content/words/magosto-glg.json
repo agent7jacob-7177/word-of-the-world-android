@@ -1,0 +1,91 @@
+{
+  "id": "magosto-glg",
+  "word": "magosto",
+  "transliteration": "magosto",
+  "ipa": "[maˈɣostʊ]",
+  "part_of_speech": "noun",
+  "meaning": "chestnut harvest party, celebrated at the evening, around All Saints' Day or the day of Saint Martin of November",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Galician",
+    "native_name": "galego",
+    "iso639_3": "glg",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 2.4 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    }
+  ],
+  "continent": "Europe",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "magusto",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Cognate with Portuguese magusto."
+    },
+    {
+      "stage": 2,
+      "form": "amagüestu",
+      "language": "Asturian",
+      "era": "unknown",
+      "note": "Cognate with Asturian amagüestu."
+    }
+  ],
+  "culture": "Magosto is a traditional festival in the Iberian Peninsula, particularly popular in Galicia and Portugal. It is celebrated around All Saints' Day or the feast of Saint Martin in November, marking the autumn chestnut harvest. The event involves roasting chestnuts and gathering in the evening. The festival is believed to have Celtic roots, similar to Samhain, and is deeply connected to the cult of the dead. Customary rituals include leaving the house fire lit and placing food around the fireplace to welcome the spirits of deceased family members. The celebration also features traditional rituals related to purification, healing, and remembering ancestors.",
+  "facts": [
+    {
+      "text": "Magosto is a traditional festival in the Iberian Peninsula, popular in Portugal, Galicia, and parts of northern Spain.",
+      "source_url": "https://en.wikipedia.org/wiki/Castanyada"
+    },
+    {
+      "text": "The festival is celebrated around All Saints' Day or the day of Saint Martin of November.",
+      "source_url": "https://en.wiktionary.org/wiki/magosto#Galician"
+    }
+  ],
+  "related_english": [
+    "chestnut harvest party",
+    "chestnut festival"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — magosto",
+      "url": "https://en.wiktionary.org/wiki/magosto#Galician",
+      "license": "CC BY-SA 4.0",
+      "revid": 92228305
+    },
+    {
+      "title": "Wikipedia — Galician language",
+      "url": "https://en.wikipedia.org/wiki/Galician language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389666060
+    },
+    {
+      "title": "Wikipedia — Castanyada",
+      "url": "https://en.wikipedia.org/wiki/Castanyada",
+      "license": "CC BY-SA 4.0",
+      "revid": 1368556550
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

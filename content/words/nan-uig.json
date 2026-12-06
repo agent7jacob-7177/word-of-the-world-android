@@ -1,0 +1,90 @@
+{
+  "id": "nan-uig",
+  "word": "نان",
+  "transliteration": "nan",
+  "ipa": "/nɑn/",
+  "part_of_speech": "noun",
+  "meaning": "naan, A type of round, flat bread baked in a tandoor popular in South and Central Asian cuisine.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Uyghur",
+    "native_name": "Uyghur",
+    "iso639_3": "uig",
+    "family_path": [
+      "Turkic",
+      "Karluk"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 13 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "نان",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "The Uyghur word was borrowed from Classical Persian."
+    },
+    {
+      "form": "نان",
+      "language": "Uyghur",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Uyghur is a Turkic language spoken primarily by the Uyghur people in the Xinjiang Uyghur Autonomous Region of Western China, with significant communities also in Kazakhstan, Kyrgyzstan, and Uzbekistan. It serves as a lingua franca in Xinjiang and is widely used in social, official, print, and broadcast media. The language belongs to the Karluk branch of the Turkic family and is characterized by agglutination and a subject-object-verb word order. Historically, Uyghur has been influenced by Arabic and Persian, and more recently by Russian and Chinese. The modified Arabic-derived writing system is the standard in China, featuring mandatory vowel marking, distinguishing it from many other Arabic-derived scripts.",
+  "facts": [
+    {
+      "text": "Uyghur is a Turkic language of the Karluk branch with 8 to 13 million native speakers as of 2021.",
+      "source_url": "https://en.wikipedia.org/wiki/Uyghur language"
+    },
+    {
+      "text": "The Uyghur word nan is borrowed from Classical Persian.",
+      "source_url": "https://en.wiktionary.org/wiki/نان#Uyghur"
+    },
+    {
+      "text": "Uyghur is a lingua franca of Xinjiang and is widely used in both social and official spheres.",
+      "source_url": "https://en.wikipedia.org/wiki/Uyghur language"
+    }
+  ],
+  "related_english": [
+    "naan",
+    "flatbread",
+    "tandoor bread"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — نان",
+      "url": "https://en.wiktionary.org/wiki/نان#Uyghur",
+      "license": "CC BY-SA 4.0",
+      "revid": 93353959
+    },
+    {
+      "title": "Wikipedia — Uyghur language",
+      "url": "https://en.wikipedia.org/wiki/Uyghur language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388923907
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

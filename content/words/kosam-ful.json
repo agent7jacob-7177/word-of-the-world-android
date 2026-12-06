@@ -1,0 +1,80 @@
+{
+  "id": "kosam-ful",
+  "word": "kosam",
+  "transliteration": "kosam",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "Milk, the white liquid secreted by mammals for feeding young.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Fula",
+    "native_name": "Fulfulde",
+    "iso639_3": "ful",
+    "family_path": [
+      "Niger–Congo",
+      "Atlantic",
+      "Senegambian"
+    ],
+    "script": "Latin, Adlam, Ajami",
+    "speakers_approx": "about 36.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GN",
+      "name": "Guinea",
+      "lat": 10.4,
+      "lon": -11.1
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*sow",
+      "language": "Proto-Fula-Serer",
+      "era": "unknown",
+      "note": "The word is analysable as /ko/ + /so/ + /am/, derived from Proto-Fula-Serer *sow."
+    }
+  ],
+  "culture": "The word kosam refers to milk, a substance central to Fulani herding life. Fula is a Senegambian language spoken by around 36.8 million people across a continuum stretching across 18 countries in West and Central Africa. It is spoken as a first language by the Fula people from the Senegambia region and Guinea to Cameroon, Nigeria, and Sudan, and by related groups such as the Toucouleur people. Unlike most other Niger–Congo languages, Fula does not have tones. The term is common to all varieties of Fula, including Fulfulde, Pulaar, and Pular.",
+  "facts": [
+    {
+      "text": "Fula is spoken by around 36.8 million people as a set of various dialects in a continuum that stretches across some 18 countries in West and Central Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Fula language"
+    },
+    {
+      "text": "The word kosam is common to all varieties of Fula (Fulfulde / Pulaar / Pular).",
+      "source_url": "https://en.wiktionary.org/wiki/kosam#Fula"
+    },
+    {
+      "text": "Unlike most other Niger-Congo languages, Fula does not have tones.",
+      "source_url": "https://en.wikipedia.org/wiki/Fula language"
+    }
+  ],
+  "related_english": [
+    "milk"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kosam",
+      "url": "https://en.wiktionary.org/wiki/kosam#Fula",
+      "license": "CC BY-SA 4.0",
+      "revid": 92188327
+    },
+    {
+      "title": "Wikipedia — Fula language",
+      "url": "https://en.wikipedia.org/wiki/Fula language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382591508
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

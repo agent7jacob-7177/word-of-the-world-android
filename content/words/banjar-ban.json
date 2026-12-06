@@ -1,0 +1,101 @@
+{
+  "id": "banjar-ban",
+  "word": "banjar",
+  "transliteration": "banjar",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A Balinese village council made up of married men",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Balinese",
+    "native_name": "Basa Bali",
+    "iso639_3": "ban",
+    "family_path": [
+      "Austronesian",
+      "Bali-Sasak-Sumbawa"
+    ],
+    "script": "Balinese script, Latin",
+    "speakers_approx": "about 3.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ID",
+      "name": "Indonesia",
+      "lat": -2.2,
+      "lon": 117.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bañjar",
+      "language": "Old Javanese",
+      "era": "unknown",
+      "note": "Cognate of Javanese banjar (“row; house”), Old Javanese bañjar (“row”), Malay banjar (“row”)."
+    },
+    {
+      "stage": 2,
+      "form": "banjar",
+      "language": "Javanese",
+      "era": "unknown",
+      "note": "Meaning 'row; house'."
+    },
+    {
+      "stage": 3,
+      "form": "banjar",
+      "language": "Malay",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 4,
+      "form": "banjar",
+      "language": "Balinese",
+      "era": "unknown",
+      "note": "Meaning 'row' or 'village council'."
+    }
+  ],
+  "culture": "The term banjar refers to a Balinese village council composed of married men. This cultural context is tied to the Balinese language, an Austronesian tongue spoken primarily by the Balinese people on the Indonesian island of Bali, as well as in Nusa Penida, western Lombok, and eastern Java. While the 2000 census recorded 3.3 million speakers, daily usage is lower. Most Balinese speakers also use Indonesian for official and commercial purposes.",
+  "facts": [
+    {
+      "text": "The banjar is a Balinese village council made up of married men.",
+      "source_url": "https://en.wiktionary.org/wiki/banjar#Balinese"
+    },
+    {
+      "text": "Balinese is an Austronesian language spoken primarily by the Balinese people on the Indonesian island of Bali, as well as Nusa Penida, western Lombok, and eastern Java.",
+      "source_url": "https://en.wikipedia.org/wiki/Balinese language"
+    },
+    {
+      "text": "The 2000 national census recorded 3.3 million people speakers of Balinese.",
+      "source_url": "https://en.wikipedia.org/wiki/Balinese language"
+    }
+  ],
+  "related_english": [
+    "village council",
+    "neighbourhood council"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — banjar",
+      "url": "https://en.wiktionary.org/wiki/banjar#Balinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95738220
+    },
+    {
+      "title": "Wikipedia — Balinese language",
+      "url": "https://en.wikipedia.org/wiki/Balinese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1380879273
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

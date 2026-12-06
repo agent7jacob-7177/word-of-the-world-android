@@ -1,0 +1,86 @@
+{
+  "id": "verrilai-tam",
+  "word": "வெற்றிலை",
+  "transliteration": "veṟṟilai",
+  "ipa": "/ʋerːɪlɐɪ̯/",
+  "part_of_speech": "noun",
+  "meaning": "betel leaf; betel pepper (creeper) (Piper betle)",
+  "literal_meaning": "plain leaf",
+  "example": null,
+  "language": {
+    "name": "Tamil",
+    "native_name": "தமிழ்",
+    "iso639_3": "tam",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Tamil",
+    "speakers_approx": "about 79 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "வெற்று (veṟṟu)",
+      "language": "Tamil",
+      "era": "unknown",
+      "note": "Meaning 'plain'."
+    },
+    {
+      "stage": 2,
+      "form": "இலை (ilai)",
+      "language": "Tamil",
+      "era": "unknown",
+      "note": "Meaning 'leaf'."
+    }
+  ],
+  "culture": "Tamil is one of the longest-surviving classical languages in the world, attested since c. 300 BCE. It is spoken by the Tamil people concentrated in Tamil Nadu and Pondicherry in India, as well as the Northern and Eastern Provinces in Sri Lanka. Tamil was historically the lingua franca for early maritime traders in South India, with inscriptions found in regions as distant as Indonesia, Thailand, and Egypt. The language has a distinct grammatical structure featuring agglutinative morphology, which allows for complex word formations. It is the official language of the state of Tamil Nadu and the union territory of Puducherry in India, and is also an official language in Sri Lanka and Singapore.",
+  "facts": [
+    {
+      "text": "The word வெற்றிலை (veṟṟilai) is a compound of வெற்று (veṟṟu, meaning 'plain') and இலை (ilai, meaning 'leaf').",
+      "source_url": "https://en.wiktionary.org/wiki/வெற்றிலை#Tamil"
+    },
+    {
+      "text": "Tamil is a Dravidian language spoken by the Tamil people of South Asia, concentrated in Tamil Nadu and Pondicherry in India and the Northern and Eastern Provinces in Sri Lanka.",
+      "source_url": "https://en.wikipedia.org/wiki/Tamil language"
+    },
+    {
+      "text": "Tamil is one of the longest-surviving classical languages in the world, attested since c. 300 BCE.",
+      "source_url": "https://en.wikipedia.org/wiki/Tamil language"
+    }
+  ],
+  "related_english": [
+    "betel leaf",
+    "betel pepper"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — வெற்றிலை",
+      "url": "https://en.wiktionary.org/wiki/வெற்றிலை#Tamil",
+      "license": "CC BY-SA 4.0",
+      "revid": 95723267
+    },
+    {
+      "title": "Wikipedia — Tamil language",
+      "url": "https://en.wikipedia.org/wiki/Tamil language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387771952
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

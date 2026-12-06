@@ -1,0 +1,94 @@
+{
+  "id": "an-bau-vie",
+  "word": "đàn bầu",
+  "transliteration": "đàn bầu",
+  "ipa": "[ʔɗaːn˨˩ ʔɓəw˨˩]",
+  "part_of_speech": "noun",
+  "meaning": "A Vietnamese stringed instrument, specifically a monochord zither; also known as độc huyền cầm",
+  "literal_meaning": "gourd zither",
+  "example": null,
+  "language": {
+    "name": "Vietnamese",
+    "native_name": "Tiếng Việt",
+    "iso639_3": "vie",
+    "family_path": [
+      "Austroasiatic",
+      "Vietic"
+    ],
+    "script": "Latin (chữ Quốc ngữ)",
+    "speakers_approx": "about 97 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VN",
+      "name": "Vietnam",
+      "lat": 16.7,
+      "lon": 106.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "đàn",
+      "language": "Vietnamese",
+      "era": "unknown",
+      "note": "A classifier designating string instruments."
+    },
+    {
+      "stage": 2,
+      "form": "bầu",
+      "language": "Vietnamese",
+      "era": "unknown",
+      "note": "Gourd; the instrument formerly had a resonator made from a dried gourd."
+    }
+  ],
+  "culture": "The đàn bầu is a distinctive Vietnamese musical instrument characterized by its unique monochord design. Historically, it utilized a dried gourd as a resonator, which directly influenced its name, translating to 'gourd zither'. It is also referred to as độc huyền cầm, meaning 'one-string zither'. While primarily associated with Vietnamese culture, the name độc huyền cầm is specifically used by the Jing ethnicity in China to refer to the instrument. The instrument's structure and sound are integral to Vietnamese musical heritage, reflecting the country's tradition of stringed instruments.",
+  "facts": [
+    {
+      "text": "The đàn bầu is a Vietnamese stringed instrument in the form of a monochord (one-string) zither.",
+      "source_url": "https://en.wikipedia.org/wiki/Đàn bầu"
+    },
+    {
+      "text": "The name đàn bầu literally means 'gourd zither', referencing the instrument's former use of a dried gourd as a resonator.",
+      "source_url": "https://en.wiktionary.org/wiki/đàn bầu#Vietnamese"
+    },
+    {
+      "text": "Vietnamese is an Austroasiatic language primarily spoken throughout Vietnam, where it is the official language.",
+      "source_url": "https://en.wikipedia.org/wiki/Vietnamese language"
+    }
+  ],
+  "related_english": [
+    "monochord",
+    "zither",
+    "gourd zither"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — đàn bầu",
+      "url": "https://en.wiktionary.org/wiki/đàn bầu#Vietnamese",
+      "license": "CC BY-SA 4.0",
+      "revid": 96028127
+    },
+    {
+      "title": "Wikipedia — Vietnamese language",
+      "url": "https://en.wikipedia.org/wiki/Vietnamese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386811019
+    },
+    {
+      "title": "Wikipedia — Đàn bầu",
+      "url": "https://en.wikipedia.org/wiki/Đàn bầu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387674429
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "umami-jpn",
+  "word": "旨味",
+  "transliteration": "umami",
+  "ipa": "[ɯ̟ma̠mʲi]",
+  "part_of_speech": "noun",
+  "meaning": "the umami flavour; tastiness; skillfulness; profit",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "旨い",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "Compound of 旨 (uma, stem of adjective 旨い 'tasty, delicious') + み (-mi, '-ness' in reference to quality)."
+    },
+    {
+      "stage": 2,
+      "form": "み",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "The use of 味 to spell the -mi suffix is an example of ateji."
+    },
+    {
+      "stage": 3,
+      "form": "味",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "A kanji character used as ateji to spell the -mi suffix, literally meaning 'taste'."
+    }
+  ],
+  "culture": "Umami is one of the five basic tastes, distinct from sweet, sour, salty, and bitter, and is characteristic of broths and cooked meats. It was scientifically identified in 1908 by Kikunae Ikeda at the University of Tokyo as a taste attributed to glutamic acid. This led to the founding of Ajinomoto Co., Inc. in 1909, which introduced monosodium glutamate (MSG) as the first umami seasoning. The term is derived from the Japanese word for deliciousness, reflecting the savory quality found in ingredients like soy sauce, dashi, and fermented products. Scientists later confirmed the existence of specific umami receptors on the tongue in 2000, validating it as a distinct taste sensation.",
+  "facts": [
+    {
+      "text": "Umami is one of the five basic tastes, characteristic of broths and cooked meats, and is distinct from the traditionally recognized tastes.",
+      "source_url": "https://en.wikipedia.org/wiki/Umami"
+    },
+    {
+      "text": "In 1908, Kikunae Ikeda of the University of Tokyo scientifically identified umami as a distinct taste attributed to glutamic acid.",
+      "source_url": "https://en.wikipedia.org/wiki/Umami"
+    },
+    {
+      "text": "The word is a compound of the stem of the adjective 旨い (umai, 'tasty') and the suffix み (-mi, '-ness'), with 味 used as ateji.",
+      "source_url": "https://en.wiktionary.org/wiki/旨味#Japanese"
+    }
+  ],
+  "related_english": [
+    "savoriness",
+    "glutamate",
+    "umami seasoning"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 旨味",
+      "url": "https://en.wiktionary.org/wiki/旨味#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 93424575
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389775378
+    },
+    {
+      "title": "Wikipedia — Umami",
+      "url": "https://en.wikipedia.org/wiki/Umami",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386835649
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

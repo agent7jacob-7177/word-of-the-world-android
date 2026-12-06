@@ -1,0 +1,97 @@
+{
+  "id": "dine-nav",
+  "word": "diné",
+  "transliteration": "diné",
+  "ipa": "/tɪ̀nɛ́/",
+  "part_of_speech": "noun",
+  "meaning": "person, man, the people, Navajo",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Navajo",
+    "native_name": "Diné bizaad",
+    "iso639_3": "nav",
+    "family_path": [
+      "Na-Dené",
+      "Athabaskan",
+      "Southern Athabaskan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 170,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*dəneˑ",
+      "language": "Proto-Athabaskan",
+      "era": "unknown",
+      "note": "The reconstructed ancestor form from which the word derives."
+    },
+    {
+      "stage": 2,
+      "form": "di-",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "A thematic prefix relating to action performed with the arms and legs."
+    },
+    {
+      "stage": 3,
+      "form": "-né",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "A stem noun meaning 'man' or 'person'."
+    }
+  ],
+  "culture": "The term Diné serves as the endonym for the Navajo people, meaning 'the people' or 'person'. It is central to their identity, appearing in the name of their language, Diné bizaad. The Navajo Nation is the second-largest federally recognized tribe in the United States, with a population exceeding 427,000. Their territory, the Navajo Reservation, spans over 27,000 square miles across Arizona, New Mexico, and Utah, making it the largest reservation in the country. Historically, Navajo speakers served as Code Talkers during World War II, using their language to transmit secure military messages that were instrumental in several decisive battles. The community maintains rich artistic traditions in beadwork, painting, and dress, alongside a history of Pueblo architecture and horse domestication.",
+  "facts": [
+    {
+      "text": "The Navajo term for themselves is Diné(h), and their language is called Diné bizaad.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo"
+    },
+    {
+      "text": "The Navajo Nation is the second-largest federally recognized tribe in the United States, with more than 427,414 enrolled tribal citizens as of 2026.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo"
+    }
+  ],
+  "related_english": [
+    "Navajo",
+    "the people"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — diné",
+      "url": "https://en.wiktionary.org/wiki/diné#Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 92504097
+    },
+    {
+      "title": "Wikipedia — Navajo language",
+      "url": "https://en.wikipedia.org/wiki/Navajo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386907143
+    },
+    {
+      "title": "Wikipedia — Navajo",
+      "url": "https://en.wikipedia.org/wiki/Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389094282
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

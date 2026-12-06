@@ -1,0 +1,85 @@
+{
+  "id": "bunna-amh",
+  "word": "ቡና",
+  "transliteration": "bunna",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "coffee (noun)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Amharic",
+    "native_name": "አማርኛ",
+    "iso639_3": "amh",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic"
+    ],
+    "script": "Ethiopic",
+    "speakers_approx": "about 58.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ET",
+      "name": "Ethiopia",
+      "lat": 8.7,
+      "lon": 39.6
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ቡን",
+      "language": "Amharic",
+      "era": "unknown",
+      "note": "The word ቡና is suffixed from ቡን (bunn), meaning coffee."
+    }
+  ],
+  "culture": "Amharic serves as the official working language of the Ethiopian federal government and is the most widely spoken language in the country. It is spoken as a first language by the Habesha Amhara people and functions as a lingua franca for other metropolitan populations. The language uses an extended Geʽez script known as Ethiopic or fidäl, which is an abugida where consonant-vowel sequences are written as units. With over 33.7 million mother-tongue speakers and more than 25.1 million second-language speakers, it is the largest language in Ethiopia and the second most widely spoken Semitic language globally after Arabic.",
+  "facts": [
+    {
+      "text": "Amharic is an Ethio-Semitic language within the Semitic branch of the Afroasiatic languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    },
+    {
+      "text": "In 2020, Amharic had over 33.7 million mother-tongue speakers in Ethiopia, with more than 25.1 million second-language speakers recorded in 2019.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    },
+    {
+      "text": "The word ቡና (bunna) means coffee in Amharic.",
+      "source_url": "https://en.wiktionary.org/wiki/ቡና#Amharic"
+    }
+  ],
+  "related_english": [
+    "coffee"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ቡና",
+      "url": "https://en.wiktionary.org/wiki/ቡና#Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 91738493
+    },
+    {
+      "title": "Wikipedia — Amharic",
+      "url": "https://en.wikipedia.org/wiki/Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388961011
+    },
+    {
+      "title": "Wikipedia — Bunna",
+      "url": "https://en.wikipedia.org/wiki/Bunna",
+      "license": "CC BY-SA 4.0",
+      "revid": 1368805568
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

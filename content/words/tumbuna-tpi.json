@@ -1,0 +1,80 @@
+{
+  "id": "tumbuna-tpi",
+  "word": "tumbuna",
+  "transliteration": "tumbuna",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "ancestor; grandparent",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tok Pisin",
+    "native_name": "Tok Pisin",
+    "iso639_3": "tpi",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PG",
+      "name": "Papua New Guinea",
+      "lat": -6.5,
+      "lon": 145.3
+    }
+  ],
+  "continent": "Oceania",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Polynesian language",
+      "language": "Polynesian",
+      "era": "unknown",
+      "note": "Derived from one of the Polynesian languages."
+    }
+  ],
+  "culture": "Tok Pisin is an English creole language spoken throughout Papua New Guinea and serves as one of the country's official languages. It is the most widely used language in the nation, functioning as a dominant lingua franca among town-dwellers. Between five and six million people use Tok Pisin to some degree, with approximately one million using it as a primary language. The language is particularly prevalent among urban families and those of police and defence force members, who often communicate in it rather than local languages. Tok Pisin has increasingly overtaken Hiri Motu as the primary means of communication in many areas, though its use has a shorter history in parts of the southern provinces.",
+  "facts": [
+    {
+      "text": "Tok Pisin is an English creole language spoken throughout Papua New Guinea and is one of the official languages of the country.",
+      "source_url": "https://en.wikipedia.org/wiki/Tok Pisin"
+    },
+    {
+      "text": "Between five and six million people use Tok Pisin to some degree, though not all speak it fluently, and perhaps one million people use it as a primary language.",
+      "source_url": "https://en.wikipedia.org/wiki/Tok Pisin"
+    },
+    {
+      "text": "The word tumbuna comes from one of the Polynesian languages and is a cousin of the Māori word tupuna.",
+      "source_url": "https://en.wiktionary.org/wiki/tumbuna#Tok Pisin"
+    }
+  ],
+  "related_english": [
+    "ancestor",
+    "grandparent"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tumbuna",
+      "url": "https://en.wiktionary.org/wiki/tumbuna#Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 95940971
+    },
+    {
+      "title": "Wikipedia — Tok Pisin",
+      "url": "https://en.wikipedia.org/wiki/Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126358
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

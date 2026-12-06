@@ -1,0 +1,101 @@
+{
+  "id": "mokoro-tsn",
+  "word": "mokoro",
+  "transliteration": "mokoro",
+  "ipa": "/məˈkɔːɹəʊ/",
+  "part_of_speech": "noun",
+  "meaning": "A dugout canoe, especially as used in the Okavango Swamps of Botswana.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tswana",
+    "native_name": "Setswana",
+    "iso639_3": "tsn",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BW",
+      "name": "Botswana",
+      "lat": -22.1,
+      "lon": 23.8
+    },
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    },
+    {
+      "country_iso2": "ZW",
+      "name": "Zimbabwe",
+      "lat": -18.9,
+      "lon": 29.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "mokoro",
+      "language": "Tswana",
+      "era": "unknown",
+      "note": "Borrowed into English from Tswana mokôrô."
+    }
+  ],
+  "culture": "The mokoro is a traditional dugout canoe central to life in the Okavango Delta and on the Chobe River in Botswana. Traditionally crafted by hollowing out the trunk of a large straight tree, such as ebony or the African sausage tree, these vessels are now also made from fiberglass to help preserve forests. They are propelled by a guide standing at the stern and pushing against the riverbed with a pole, similar to punting. This method allows for quiet navigation through shallow waters, making mokoro safaris a popular tourist activity in protected areas while remaining a practical transport method for local residents. The boats are notably vulnerable to hippopotamus, which can overturn them easily, a behavior reputedly developed because mokoros were historically used for hunting.",
+  "facts": [
+    {
+      "text": "A mokoro is a type of dugout canoe commonly used in the Okavango Delta and on the Chobe River in Botswana.",
+      "source_url": "https://en.wikipedia.org/wiki/Mokoro"
+    },
+    {
+      "text": "It is propelled by standing in the stern and pushing against the riverbed with a pole, in the same manner as punting.",
+      "source_url": "https://en.wikipedia.org/wiki/Mokoro"
+    },
+    {
+      "text": "Tswana is an official language of South Africa and Zimbabwe and a lingua franca in Botswana.",
+      "source_url": "https://en.wikipedia.org/wiki/Tswana language"
+    },
+    {
+      "text": "The plural of mokoro in Setswana is mekoro.",
+      "source_url": "https://en.wikipedia.org/wiki/Mokoro"
+    }
+  ],
+  "related_english": [
+    "dugout canoe",
+    "punting"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mokoro",
+      "url": "https://en.wiktionary.org/wiki/mokoro#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 93708194
+    },
+    {
+      "title": "Wikipedia — Tswana language",
+      "url": "https://en.wikipedia.org/wiki/Tswana language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389374430
+    },
+    {
+      "title": "Wikipedia — Mokoro",
+      "url": "https://en.wikipedia.org/wiki/Mokoro",
+      "license": "CC BY-SA 4.0",
+      "revid": 1303198578
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

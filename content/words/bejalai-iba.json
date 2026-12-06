@@ -1,0 +1,98 @@
+{
+  "id": "bejalai-iba",
+  "word": "bejalai",
+  "transliteration": "bejalai",
+  "ipa": "/bəd͡ʒalai/",
+  "part_of_speech": "verb",
+  "meaning": "to walk (verb)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Iban",
+    "native_name": "jaku Iban",
+    "iso639_3": "iba",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Malayic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "MY",
+      "name": "Malaysia",
+      "lat": 3.7,
+      "lon": 109.7
+    },
+    {
+      "country_iso2": "BN",
+      "name": "Brunei",
+      "lat": 4.7,
+      "lon": 114.9
+    },
+    {
+      "country_iso2": "ID",
+      "name": "Indonesia",
+      "lat": -2.2,
+      "lon": 117.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "jalai",
+      "language": "Iban",
+      "era": "unknown",
+      "note": "The root form."
+    },
+    {
+      "stage": 2,
+      "form": "bejalai",
+      "language": "Iban",
+      "era": "unknown",
+      "note": "Formed by adding the prefix be- to jalai."
+    }
+  ],
+  "culture": "The Iban language, known as jaku Iban, is spoken by the Iban people, one of the Dayak ethnic groups residing in Brunei, the Indonesian province of West Kalimantan, and the Malaysian state of Sarawak. It belongs to the Malayic subgroup of the Malayo-Polynesian branch of the Austronesian language family. In Sarawak, Iban has developed into a koiné language due to contact with other related Ibanic groups. The language is considered safe on the Expanded Graded Intergenerational Disruption Scale (EGIDS). Notably, since 2024, it has been included in Google Translate under the Malaysia domain, reflecting its growing digital presence.",
+  "facts": [
+    {
+      "text": "The word bejalai means 'to walk' in the Iban language.",
+      "source_url": "https://en.wiktionary.org/wiki/bejalai#Iban"
+    },
+    {
+      "text": "The etymology of bejalai is from be- + jalai.",
+      "source_url": "https://en.wiktionary.org/wiki/bejalai#Iban"
+    }
+  ],
+  "related_english": [
+    "to walk",
+    "to travel"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bejalai",
+      "url": "https://en.wiktionary.org/wiki/bejalai#Iban",
+      "license": "CC BY-SA 4.0",
+      "revid": 69079317
+    },
+    {
+      "title": "Wikipedia — Iban language",
+      "url": "https://en.wikipedia.org/wiki/Iban language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389482848
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

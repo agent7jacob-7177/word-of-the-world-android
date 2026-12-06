@@ -1,0 +1,82 @@
+{
+  "id": "vuvuzela-zul",
+  "word": "vuvuzela",
+  "transliteration": "vuvuzela",
+  "ipa": "/vuːvuːˈzɛlə/",
+  "part_of_speech": "noun",
+  "meaning": "A trumpet-shaped horn, now usually plastic, that produces a loud buzzing sound.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Zulu",
+    "native_name": "isiZulu",
+    "iso639_3": "zul",
+    "family_path": [
+      "Niger-Congo",
+      "Atlantic-Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 13.56 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "vuvuzela",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "Borrowed from Zulu vuvuzela (“to make a vu vu noise”), from the /vuː/ sound the horns make."
+    }
+  ],
+  "culture": "The vuvuzela is a plastic horn that produces a loud monotone note, typically around B♭ 3. It is commonly used at football matches in South Africa and has become a symbol of South African football, with stadiums filled with its sound. The horn's high volume, reaching 120 dB(A) at one metre, has led to controversy and permanent bans in several sports organizations due to the risk of hearing loss. The device gained global attention during the 2009 FIFA Confederations Cup and the 2010 FIFA World Cup hosted by South Africa.",
+  "facts": [
+    {
+      "text": "The vuvuzela is a horn with an inexpensive injection-moulded plastic shell about 65 centimetres long, which produces a loud monotone note typically around B♭ 3.",
+      "source_url": "https://en.wikipedia.org/wiki/Vuvuzela"
+    },
+    {
+      "text": "The word vuvuzela is borrowed from Zulu, where it means to make a vu vu noise, derived from the /vuː/ sound the horns make.",
+      "source_url": "https://en.wiktionary.org/wiki/vuvuzela#English"
+    }
+  ],
+  "related_english": [
+    "vuvuzela"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — vuvuzela",
+      "url": "https://en.wiktionary.org/wiki/vuvuzela#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 95647536
+    },
+    {
+      "title": "Wikipedia — Zulu language",
+      "url": "https://en.wikipedia.org/wiki/Zulu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388379739
+    },
+    {
+      "title": "Wikipedia — Vuvuzela",
+      "url": "https://en.wikipedia.org/wiki/Vuvuzela",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388137470
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

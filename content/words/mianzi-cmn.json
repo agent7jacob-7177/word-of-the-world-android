@@ -1,0 +1,95 @@
+{
+  "id": "mianzi-cmn",
+  "word": "面子",
+  "transliteration": "miànzi",
+  "ipa": "/mi̯ɛn⁵¹ d͡z̥ɹ̩¹/",
+  "part_of_speech": "noun",
+  "meaning": "reputation; face; self-respect; dignity",
+  "literal_meaning": "outer part; outside; face",
+  "example": null,
+  "language": {
+    "name": "Mandarin",
+    "native_name": "Mandarin",
+    "iso639_3": "cmn",
+    "family_path": [
+      "Sino-Tibetan",
+      "Sinitic"
+    ],
+    "script": "Han",
+    "speakers_approx": "about 990 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "面",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "The character 面 means 'outer part', 'outside', or 'face'."
+    },
+    {
+      "stage": 2,
+      "form": "子",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "The suffix 子 is a noun-forming element."
+    },
+    {
+      "stage": 3,
+      "form": "面子",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "The compound 面子 refers to reputation, face, self-respect, dignity, feelings, and sensibilities."
+    }
+  ],
+  "culture": "The concept of mianzi (face) refers to a person's reputation, dignity, and social standing within a community. It is a social currency that can be given, kept, or lost depending on interactions and behavior. In Mandarin-speaking contexts, maintaining mianzi is crucial for harmonious social relations, as losing face can damage one's self-respect and relationships with others. The term encompasses not just personal dignity but also the feelings and sensibilities of individuals in social exchanges. Because Mandarin varieties are natively spoken by 71 percent of all Chinese speakers across a vast geographical area, the concept of face is widely relevant across many dialects and regions in China.",
+  "facts": [
+    {
+      "text": "The Chinese word 面子 (miànzi) denotes reputation, face, self-respect, dignity, feelings, and sensibilities.",
+      "source_url": "https://en.wiktionary.org/wiki/面子#Chinese"
+    },
+    {
+      "text": "Mandarin varieties are natively spoken by 71 percent of all Chinese speakers, spread over a large geographical area from Yunnan to Xinjiang and Heilongjiang.",
+      "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
+    },
+    {
+      "text": "The concept of mianzi is described as a reputation that can be given, kept, or lost.",
+      "source_url": "https://en.wiktionary.org/wiki/面子#Chinese"
+    }
+  ],
+  "related_english": [
+    "face",
+    "reputation",
+    "dignity"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 面子",
+      "url": "https://en.wiktionary.org/wiki/面子#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 96077078
+    },
+    {
+      "title": "Wikipedia — Mandarin Chinese",
+      "url": "https://en.wikipedia.org/wiki/Mandarin Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387052796
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

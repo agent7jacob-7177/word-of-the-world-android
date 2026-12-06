@@ -1,0 +1,93 @@
+{
+  "id": "ahorita-spa",
+  "word": "ahorita",
+  "transliteration": "ahorita",
+  "ipa": "/aoˈɾita/",
+  "part_of_speech": "adverb",
+  "meaning": "diminutive of ahora: now, right now; later; earlier",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 23.9,
+      "lon": -102.6
+    }
+  ],
+  "continent": "North America",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ahora",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "From ahora (“now”) + -ita (diminutive suffix)."
+    },
+    {
+      "stage": 2,
+      "form": "-ita",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "A diminutive suffix."
+    },
+    {
+      "stage": 3,
+      "form": "ahorita",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "The modern word formed by adding the diminutive suffix to 'ahora'."
+    }
+  ],
+  "culture": "Spanish is a Romance language from the Indo-European family, evolving from Vulgar Latin in the Kingdom of Castile. It is a global language with over 520 million native speakers, primarily in the Americas and Spain, and more than 640 million total speakers. It is the official language of 21 countries and one of the six UN official languages. Mexico has the largest native speaker population, with about 130 million speakers. Spanish is the second-most spoken native language after Mandarin Chinese and the most widely spoken Romance language. It is also one of the most taught foreign languages globally and the third most used language on the internet.",
+  "facts": [
+    {
+      "text": "In Latin America, ahorita is the diminutive of ahora, meaning 'now, right now' or 'later'.",
+      "source_url": "https://en.wiktionary.org/wiki/ahorita#Spanish"
+    },
+    {
+      "text": "In the Caribbean, ahorita means 'earlier'.",
+      "source_url": "https://en.wiktionary.org/wiki/ahorita#Spanish"
+    }
+  ],
+  "related_english": [
+    "now",
+    "later",
+    "earlier"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ahorita",
+      "url": "https://en.wiktionary.org/wiki/ahorita#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 92934538
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

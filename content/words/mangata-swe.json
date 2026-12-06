@@ -1,0 +1,105 @@
+{
+  "id": "mangata-swe",
+  "word": "mångata",
+  "transliteration": "mångata",
+  "ipa": "/ˈmoːnˌɡɑːta/",
+  "part_of_speech": "noun",
+  "meaning": "the roadlike reflection of moonlight on water",
+  "literal_meaning": "moon road",
+  "example": null,
+  "language": {
+    "name": "Swedish",
+    "native_name": "svenska",
+    "iso639_3": "swe",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "North Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "at least 10 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SE",
+      "name": "Sweden",
+      "lat": 62.8,
+      "lon": 16.6
+    },
+    {
+      "country_iso2": "FI",
+      "name": "Finland",
+      "lat": 64.5,
+      "lon": 26.2
+    }
+  ],
+  "continent": "Europe",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "måne",
+      "language": "Swedish",
+      "era": "unknown",
+      "note": "The word for 'moon'."
+    },
+    {
+      "stage": 2,
+      "form": "gata",
+      "language": "Swedish",
+      "era": "unknown",
+      "note": "The word for 'street' or 'road'."
+    },
+    {
+      "stage": 3,
+      "form": "mångata",
+      "language": "Swedish",
+      "era": "1890",
+      "note": "A compound of 'måne' and 'gata', known at least since 1890."
+    }
+  ],
+  "culture": "Mångata is a Swedish noun that describes the visual phenomenon of moonlight reflecting on water in a way that resembles a road stretching across the surface. The term is a compound of 'måne' (moon) and 'gata' (street or road), literally translating to 'moon road'. This word captures a specific natural observation common in Sweden, where long nights and extensive coastlines and lakes provide frequent opportunities to see this effect. The concept is part of the Swedish linguistic landscape, which includes many descriptive terms for natural phenomena. Swedish is a North Germanic language spoken predominantly in Sweden and parts of Finland, with at least 10 million native speakers. It evolved from Old Norse and remains largely mutually intelligible with Norwegian and Danish.",
+  "facts": [
+    {
+      "text": "Mångata means the roadlike reflection of moonlight on water.",
+      "source_url": "https://en.wiktionary.org/wiki/mångata#Swedish"
+    },
+    {
+      "text": "The word is a compound of måne (moon) and gata (street, road), and is known at least since 1890.",
+      "source_url": "https://en.wiktionary.org/wiki/mångata#Swedish"
+    },
+    {
+      "text": "Swedish is a North Germanic language spoken predominantly in Sweden and parts of Finland, with at least 10 million native speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Swedish language"
+    },
+    {
+      "text": "Swedish evolved from Old Norse and is largely mutually intelligible with Norwegian and Danish.",
+      "source_url": "https://en.wikipedia.org/wiki/Swedish language"
+    }
+  ],
+  "related_english": [
+    "moon road",
+    "moonlight reflection"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mångata",
+      "url": "https://en.wiktionary.org/wiki/mångata#Swedish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93709138
+    },
+    {
+      "title": "Wikipedia — Swedish language",
+      "url": "https://en.wikipedia.org/wiki/Swedish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389612962
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

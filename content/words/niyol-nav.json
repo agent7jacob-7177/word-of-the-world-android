@@ -1,0 +1,98 @@
+{
+  "id": "niyol-nav",
+  "word": "níyol",
+  "transliteration": "níyol",
+  "ipa": "/nɪ̀jòl/",
+  "part_of_speech": "verb",
+  "meaning": "it is windy; wind",
+  "literal_meaning": "the wind arrived blowing",
+  "example": null,
+  "language": {
+    "name": "Navajo",
+    "native_name": "Diné bizaad",
+    "iso639_3": "nav",
+    "family_path": [
+      "Na-Dené",
+      "Southern Athabaskan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 170,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "-YOL",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "The root meaning 'to blow'."
+    },
+    {
+      "stage": 2,
+      "form": "ní-",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "A perfective 3rd person subject prefix."
+    },
+    {
+      "stage": 3,
+      "form": "-yol",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "The momentaneous/neuter perfective stem derived from the root -YOL."
+    }
+  ],
+  "culture": "Navajo, or Diné bizaad, is a Southern Athabaskan language spoken primarily in the Southwestern United States, especially within the Navajo Nation. It holds the distinction of being the most widely spoken Native American language north of the Mexico–United States border. The language is known for its complex morphology, using affixes to modify verbs and creating nouns from multiple morphemes. Its orthography, developed in the late 1930s, uses the Latin script. During World War II, Navajo speakers served as code talkers, developing a secure communication system that was instrumental in military operations. The language has faced challenges in maintaining a healthy speaker base, but extensive education programs in the Navajo Nation have helped alleviate this issue.",
+  "facts": [
+    {
+      "text": "Navajo is the most widely spoken Native American language north of the Mexico–United States border, with almost 170,000 Americans speaking it at home as of 2011.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    },
+    {
+      "text": "During World War II, Navajo speakers developed a code for sending secret messages that is widely credited with saving many lives and winning decisive battles.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    },
+    {
+      "text": "The Navajo verb níyol is semantically limited to the third person and uses only the perfective mode.",
+      "source_url": "https://en.wiktionary.org/wiki/níyol#Navajo"
+    },
+    {
+      "text": "Navajo has a fairly large phonemic inventory, including consonants not found in English, and its four basic vowel qualities are distinguished for nasality, length, and tone.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    }
+  ],
+  "related_english": [
+    "windy",
+    "wind"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — níyol",
+      "url": "https://en.wiktionary.org/wiki/níyol#Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 91765641
+    },
+    {
+      "title": "Wikipedia — Navajo language",
+      "url": "https://en.wikipedia.org/wiki/Navajo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386907143
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

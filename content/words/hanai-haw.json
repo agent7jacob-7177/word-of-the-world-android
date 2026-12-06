@@ -1,0 +1,83 @@
+{
+  "id": "hanai-haw",
+  "word": "hānai",
+  "transliteration": "hānai",
+  "ipa": "/haːˈnai̯/",
+  "part_of_speech": "verb",
+  "meaning": "to feed, care for, provide for; to adopt",
+  "literal_meaning": "feeding",
+  "example": null,
+  "language": {
+    "name": "Hawaiian",
+    "native_name": "ʻŌlelo Hawaiʻi",
+    "iso639_3": "haw",
+    "family_path": [
+      "Austronesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 300"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "Oceania",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "hānai",
+      "language": "Hawaiian",
+      "era": "unknown",
+      "note": "Related to Rapa Nui 'angai and Tahitian fa'a'amu."
+    }
+  ],
+  "culture": "In Hawaiian culture, hānai refers to the informal transfer or adoption of a child by another person or family. The term literally means feeding, which links the act of nurture directly to kinship obligations. This concept highlights how care and sustenance are viewed as fundamental components of family bonds and social responsibility within the community.",
+  "facts": [
+    {
+      "text": "Hānai is a term in Hawaiian culture referring to the informal transfer or adoption of a child by another person or family.",
+      "source_url": "https://en.wikipedia.org/wiki/Hānai"
+    },
+    {
+      "text": "The word literally means feeding, linking nurture to kinship obligations.",
+      "source_url": "https://en.wikipedia.org/wiki/Hānai"
+    }
+  ],
+  "related_english": [
+    "foster child",
+    "adopted child",
+    "to adopt"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — hānai",
+      "url": "https://en.wiktionary.org/wiki/hānai#Hawaiian",
+      "license": "CC BY-SA 4.0",
+      "revid": 87920771
+    },
+    {
+      "title": "Wikipedia — Hawaiian language",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385298190
+    },
+    {
+      "title": "Wikipedia — Hānai",
+      "url": "https://en.wikipedia.org/wiki/Hānai",
+      "license": "CC BY-SA 4.0",
+      "revid": 1311048516
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

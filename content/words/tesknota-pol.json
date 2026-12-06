@@ -1,0 +1,92 @@
+{
+  "id": "tesknota-pol",
+  "word": "tęsknota",
+  "transliteration": "tęsknota",
+  "ipa": "/tɛw̃skˈnɔ.ta/",
+  "part_of_speech": "noun",
+  "meaning": "yearning, Sehnsucht",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Polish",
+    "native_name": "język polski",
+    "iso639_3": "pol",
+    "family_path": [
+      "Indo-European",
+      "West Slavic",
+      "Lechitic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 39.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PL",
+      "name": "Poland",
+      "lat": 52.1,
+      "lon": 19.3
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tęskny",
+      "language": "Polish",
+      "era": "unknown",
+      "note": "From tęskny + -ota."
+    },
+    {
+      "stage": 2,
+      "form": "-ota",
+      "language": "Polish",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "tęsknota",
+      "language": "Polish",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Tęsknota is a Polish noun meaning yearning or Sehnsucht. Polish is a West Slavic language of the Lechitic subgroup, written in the Latin script. It is primarily spoken in Poland, serving as the official language, and is also used by the Polish diaspora. With over 39.7 million native speakers, it ranks as the sixth-most-spoken language in the European Union. The language features seven grammatical cases, fixed penultimate stress, and an alphabet with nine special letters including nasal vowels. It developed from Old and Middle Polish and has been influenced by Latin, German, and other languages.",
+  "facts": [
+    {
+      "text": "Tęsknota is a Polish noun meaning yearning or Sehnsucht.",
+      "source_url": "https://en.wiktionary.org/wiki/tęsknota#Polish"
+    },
+    {
+      "text": "The word's etymology is from tęskny + -ota.",
+      "source_url": "https://en.wiktionary.org/wiki/tęsknota#Polish"
+    }
+  ],
+  "related_english": [
+    "yearning",
+    "longing",
+    "Sehnsucht"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tęsknota",
+      "url": "https://en.wiktionary.org/wiki/tęsknota#Polish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95573679
+    },
+    {
+      "title": "Wikipedia — Polish language",
+      "url": "https://en.wikipedia.org/wiki/Polish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388009782
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

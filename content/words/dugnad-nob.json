@@ -1,0 +1,91 @@
+{
+  "id": "dugnad-nob",
+  "word": "dugnad",
+  "transliteration": "dugnad",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "unpaid voluntary, orchestrated community work",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Norwegian Bokmål",
+    "native_name": "Bokmål",
+    "iso639_3": "nob",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "North Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "NO",
+      "name": "Norway",
+      "lat": 69.2,
+      "lon": 15.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "dugnaðr",
+      "language": "Old Norse",
+      "era": "unknown",
+      "note": "Meaning 'help', related to duge."
+    },
+    {
+      "stage": 2,
+      "form": "dugnad",
+      "language": "Norwegian Bokmål",
+      "era": "unknown",
+      "note": "Modern form derived from Old Norse dugnaðr."
+    }
+  ],
+  "culture": "Dugnad refers to unpaid, voluntary, and orchestrated community work in Norway. This concept reflects a cultural value of collective effort and neighborly cooperation. The term is central to Norwegian social life, where community members come together to perform tasks for the benefit of the group without financial compensation. It highlights the importance of shared responsibility and mutual aid in Norwegian society.",
+  "facts": [
+    {
+      "text": "Dugnad is defined as unpaid voluntary, orchestrated community work.",
+      "source_url": "https://en.wiktionary.org/wiki/dugnad#Norwegian Bokmål"
+    },
+    {
+      "text": "Bokmål is one of the official written standards for the Norwegian language, adopted by around 90% of the population in Norway.",
+      "source_url": "https://en.wikipedia.org/wiki/Bokmål"
+    },
+    {
+      "text": "The word dugnad comes from Old Norse dugnaðr, meaning help.",
+      "source_url": "https://en.wiktionary.org/wiki/dugnad#Norwegian Bokmål"
+    }
+  ],
+  "related_english": [
+    "community work",
+    "volunteering",
+    "mutual aid"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — dugnad",
+      "url": "https://en.wiktionary.org/wiki/dugnad#Norwegian Bokmål",
+      "license": "CC BY-SA 4.0",
+      "revid": 88536075
+    },
+    {
+      "title": "Wikipedia — Bokmål",
+      "url": "https://en.wikipedia.org/wiki/Bokmål",
+      "license": "CC BY-SA 4.0",
+      "revid": 1380751331
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

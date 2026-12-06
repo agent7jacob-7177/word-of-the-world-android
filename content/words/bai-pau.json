@@ -1,0 +1,97 @@
+{
+  "id": "bai-pau",
+  "word": "bai",
+  "transliteration": "bai",
+  "ipa": "/baj/",
+  "part_of_speech": "noun",
+  "meaning": "house (abode); community meetinghouse",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Palauan",
+    "native_name": "a tekoi er a Belau",
+    "iso639_3": "pau",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 17,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "PW",
+      "name": "Palau",
+      "lat": 7.51,
+      "lon": 134.58
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*balay",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "From Pre-Palauan *baye, from Proto-Malayo-Polynesian *balay."
+    },
+    {
+      "stage": 2,
+      "form": "*baye",
+      "language": "Pre-Palauan",
+      "era": "unknown",
+      "note": "Doublet of blai."
+    },
+    {
+      "stage": 3,
+      "form": "bai",
+      "language": "Palauan",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Palauan, also known as a tekoi er a Belau, is a Malayo-Polynesian language native to the Republic of Palau. It serves as one of the two official languages alongside English and is widely used in daily life. Although part of the Austronesian family, its exact classification is unclear as it is not closely related to other Malayo-Polynesian languages. The language has approximately 17,000 speakers.",
+  "facts": [
+    {
+      "text": "Palauan is a Malayo-Polynesian language native to the Republic of Palau, where it is one of the two official languages, alongside English.",
+      "source_url": "https://en.wikipedia.org/wiki/Palauan language"
+    },
+    {
+      "text": "The word bai means 'house (abode)' or 'community meetinghouse' in Palauan.",
+      "source_url": "https://en.wiktionary.org/wiki/bai#Palauan"
+    },
+    {
+      "text": "Palauan is not closely related to other Malayo-Polynesian languages and its exact classification within the family is unclear.",
+      "source_url": "https://en.wikipedia.org/wiki/Palauan language"
+    }
+  ],
+  "related_english": [
+    "house",
+    "meetinghouse",
+    "abode"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bai",
+      "url": "https://en.wiktionary.org/wiki/bai#Palauan",
+      "license": "CC BY-SA 4.0",
+      "revid": 96019056
+    },
+    {
+      "title": "Wikipedia — Palauan language",
+      "url": "https://en.wikipedia.org/wiki/Palauan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386833487
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": "marimba-kmb",
+  "word": "marimba",
+  "transliteration": "marimba",
+  "ipa": "/məˈɹɪm.bə/",
+  "part_of_speech": "noun",
+  "meaning": "A percussion instrument with African origins, similar to a xylophone with resonators, but much lower in range and darker in timbre.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kimbundu",
+    "native_name": "Kimbundu",
+    "iso639_3": "kmb",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 3.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "AO",
+      "name": "Angola",
+      "lat": -12.2,
+      "lon": 17.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "dimba",
+      "language": "Kimbundu",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 2,
+      "form": "madimba",
+      "language": "Kimbundu",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "marimba",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Borrowed from Portuguese marimba, from Kimbundu madimba, plural of dimba."
+    }
+  ],
+  "culture": "The marimba is a musical instrument in the percussion family, specifically a type of idiophone. It consists of wooden bars struck by mallets, with resonator pipes below each bar to amplify particular harmonics. Compared to the xylophone, the marimba has a lower range and is typically arranged chromatically. Originally of African origins, it is now used as a solo instrument or in various ensembles including orchestras, marching bands, and percussion groups. The word entered English via Portuguese from the Kimbundu language, where it derives from madimba, the plural of dimba. Kimbundu is spoken by the Ambundu people in north-west Angola.",
+  "facts": [
+    {
+      "text": "The marimba is a musical instrument in the percussion family that consists of wooden bars struck by mallets, with resonator pipes below each bar to amplify particular harmonics.",
+      "source_url": "https://en.wikipedia.org/wiki/Marimba"
+    },
+    {
+      "text": "Compared to the xylophone, the marimba has a lower range and darker timbre.",
+      "source_url": "https://en.wiktionary.org/wiki/marimba#English"
+    },
+    {
+      "text": "Kimbundu is the second-most-spoken Bantu language in Angola, spoken by the Ambundu people mostly in the north-west of the country.",
+      "source_url": "https://en.wikipedia.org/wiki/Kimbundu"
+    },
+    {
+      "text": "The English word marimba was borrowed from Portuguese marimba, which came from Kimbundu madimba, the plural of dimba.",
+      "source_url": "https://en.wiktionary.org/wiki/marimba#English"
+    }
+  ],
+  "related_english": [
+    "xylophone",
+    "idiophone",
+    "percussion"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — marimba",
+      "url": "https://en.wiktionary.org/wiki/marimba#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 95640561
+    },
+    {
+      "title": "Wikipedia — Kimbundu",
+      "url": "https://en.wikipedia.org/wiki/Kimbundu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383512031
+    },
+    {
+      "title": "Wikipedia — Marimba",
+      "url": "https://en.wikipedia.org/wiki/Marimba",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389294049
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

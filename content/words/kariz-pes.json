@@ -1,0 +1,111 @@
+{
+  "id": "kariz-pes",
+  "word": "کاریز",
+  "transliteration": "kâriz",
+  "ipa": "/kaː.ˈreːz/",
+  "part_of_speech": "noun",
+  "meaning": "qanat, karez",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Persian",
+    "native_name": "فارسی",
+    "iso639_3": "pes",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian",
+      "Western Iranian"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 91 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IR",
+      "name": "Iran",
+      "lat": 32.5,
+      "lon": 54.3
+    },
+    {
+      "country_iso2": "AF",
+      "name": "Afghanistan",
+      "lat": 33.9,
+      "lon": 66.1
+    },
+    {
+      "country_iso2": "TJ",
+      "name": "Tajikistan",
+      "lat": 38.6,
+      "lon": 71.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kahrēz",
+      "language": "Middle Persian",
+      "era": "unknown",
+      "note": "Attested in Book Pahlavi (ksryc) and Manichaean Middle Persian (qhryz), meaning 'qanat'."
+    },
+    {
+      "stage": 2,
+      "form": "kāhrēz",
+      "language": "Persian",
+      "era": "unknown",
+      "note": "An earlier form of the modern word, possibly derived from the Middle Persian term."
+    },
+    {
+      "stage": 3,
+      "form": "کاریز",
+      "language": "Persian",
+      "era": "unknown",
+      "note": "The modern form, also potentially a compound of kāh ('straw') and rēz ('to throw'), referring to throwing straws in wells to measure water flow."
+    }
+  ],
+  "culture": "The word kâriz refers to a qanat, an underground channel that carries water across desert regions. This term is specifically used in eastern Iran and Afghanistan, whereas the term qanāt is traditionally used in western Iran. The etymology suggests a practical origin: straws were thrown into qanat wells to measure the speed of water movement for repair purposes. Persian is a pluricentric language spoken in Iran, Afghanistan, and Tajikistan, with approximately 130 million speakers worldwide. It belongs to the Western Iranian branch and has a rich literary history, having been used officially by various empires in West, Central, and South Asia.",
+  "facts": [
+    {
+      "text": "The word kâriz is used for qanats in eastern Iran and Afghanistan, while qanāt is used in western Iran.",
+      "source_url": "https://en.wiktionary.org/wiki/کاریز#Persian"
+    },
+    {
+      "text": "The term may derive from Middle Persian kahrēz, attested in Book Pahlavi and Manichaean scripts.",
+      "source_url": "https://en.wiktionary.org/wiki/کاریز#Persian"
+    },
+    {
+      "text": "The word's etymology may involve throwing straws into wells to measure water flow for repairs.",
+      "source_url": "https://en.wiktionary.org/wiki/کاریز#Persian"
+    }
+  ],
+  "related_english": [
+    "qanat",
+    "karez",
+    "underground water channel"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — کاریز",
+      "url": "https://en.wiktionary.org/wiki/کاریز#Persian",
+      "license": "CC BY-SA 4.0",
+      "revid": 93600897
+    },
+    {
+      "title": "Wikipedia — Persian language",
+      "url": "https://en.wikipedia.org/wiki/Persian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388701550
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "thiao-tha",
+  "word": "เที่ยว",
+  "transliteration": "thîao",
+  "ipa": "/tʰia̯w˥˩/",
+  "part_of_speech": "verb",
+  "meaning": "to travel; to tour; to wander; to go (from place to place); trip; travel",
+  "literal_meaning": null,
+  "example": {
+    "text": "รัฐบาลต้องการให้เราเที่ยวในประเทศ",
+    "translation": "The government wants us to travel within the country."
+  },
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso639_3": "tha",
+    "family_path": [
+      "Kra–Dai",
+      "Tai"
+    ],
+    "script": "Thai",
+    "speakers_approx": "about 27 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TH",
+      "name": "Thailand",
+      "lat": 15.0,
+      "lon": 101.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "เที่ยว",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "Cognate with Lao ທ່ຽວ (thiāu)."
+    }
+  ],
+  "culture": "Thai is a tonal and analytic language that serves as the sole official language of Thailand. It is the most spoken language in the country, used by the Central Thai, Mon, Lao Wiang, and Phuan people, as well as the majority of Thai Chinese enclaves. The language has a complex orthography and a system of relational markers. Over half of its vocabulary is derived from or borrowed from Pali, Sanskrit, Mon, and Old Khmer. Spoken Thai varies depending on sociolinguistic factors such as age, gender, class, and location, and is partly mutually intelligible with Lao, Isan, and other Thai topolects. Standard Thai is based on the register of the educated classes in Central Thailand and is the language of television, education, and news reporting, making it widely spoken even among bilingual minorities in northern, southern, and northeastern regions.",
+  "facts": [
+    {
+      "text": "Thai is a tonal and analytic language with a complex orthography and system of relational markers.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "Over half of Thai vocabulary is derived from or borrowed from Pali, Sanskrit, Mon and Old Khmer.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "The Thai language is spoken by over 70 million people in Thailand as of 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "The word is cognate with the Lao word ທ່ຽວ (thiāu).",
+      "source_url": "https://en.wiktionary.org/wiki/เที่ยว#Thai"
+    }
+  ],
+  "related_english": [
+    "travel",
+    "tour",
+    "wander",
+    "trip"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — เที่ยว",
+      "url": "https://en.wiktionary.org/wiki/เที่ยว#Thai",
+      "license": "CC BY-SA 4.0",
+      "revid": 91440449
+    },
+    {
+      "title": "Wikipedia — Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386888127
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

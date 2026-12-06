@@ -1,0 +1,94 @@
+{
+  "id": "haahaa-haw",
+  "word": "haʻahaʻa",
+  "transliteration": "haʻahaʻa",
+  "ipa": "/ˌha.ʔaˈha.ʔa/",
+  "part_of_speech": "adjective",
+  "meaning": "lowness, humility, lowly, minimum, humble, meek, modest, unassuming",
+  "literal_meaning": "low",
+  "example": null,
+  "language": {
+    "name": "Hawaiian",
+    "native_name": "ʻŌlelo Hawaiʻi",
+    "iso639_3": "haw",
+    "family_path": [
+      "Austronesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 300"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "Hawaii",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "Oceania",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "haʻa",
+      "language": "Hawaiian",
+      "era": "unknown",
+      "note": "The base word meaning 'low'."
+    },
+    {
+      "stage": 2,
+      "form": "haʻahaʻa",
+      "language": "Hawaiian",
+      "era": "unknown",
+      "note": "Reduplication of haʻa, creating the meaning of humility or lowness."
+    }
+  ],
+  "culture": "Hawaiian (ʻŌlelo Hawaiʻi) is a critically endangered Polynesian language native to the Hawaiian Islands. It is an official language of the U.S. state of Hawaiʻi alongside English. The language faced severe suppression after 1896 when English-only laws banned its use in public schools, a ban that lasted until 1987. This period saw a drastic decline in native speakers, who made up less than 0.1% of the population by 2001. Revitalization efforts have gained momentum since the 1940s, particularly through the establishment of Pūnana Leo immersion preschools in 1984. These schools have produced a new generation of fluent speakers, many of whom are now college graduates. Despite these efforts, UNESCO still classifies the language as critically endangered.",
+  "facts": [
+    {
+      "text": "Hawaiian is a critically endangered Polynesian language of the Austronesian language family, originating in and native to the Hawaiian Islands.",
+      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
+    },
+    {
+      "text": "In 1896, the Republic of Hawaii passed Act 57, an English-only law which banned Hawaiian language as the medium of instruction in publicly funded schools.",
+      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
+    },
+    {
+      "text": "Public Hawaiian-language immersion preschools called Pūnana Leo were established in 1984 to promote the language.",
+      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
+    },
+    {
+      "text": "The word haʻahaʻa is formed by the reduplication of haʻa, which means low.",
+      "source_url": "https://en.wiktionary.org/wiki/haʻahaʻa#Hawaiian"
+    }
+  ],
+  "related_english": [
+    "humility",
+    "lowness",
+    "modesty"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — haʻahaʻa",
+      "url": "https://en.wiktionary.org/wiki/haʻahaʻa#Hawaiian",
+      "license": "CC BY-SA 4.0",
+      "revid": 85743157
+    },
+    {
+      "title": "Wikipedia — Hawaiian language",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385298190
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

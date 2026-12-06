@@ -1,0 +1,100 @@
+{
+  "id": "flaneur-fra",
+  "word": "flâneur",
+  "transliteration": "flâneur",
+  "ipa": "/fla.nœʁ/",
+  "part_of_speech": "noun",
+  "meaning": "loafer, idler, dawdler, loiterer",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "French",
+    "native_name": "français",
+    "iso639_3": "fra",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 310 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "FR",
+      "name": "France",
+      "lat": 42.5,
+      "lon": -2.9
+    }
+  ],
+  "continent": "Europe",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "flâner",
+      "language": "French",
+      "era": "unknown",
+      "note": "From flâner +‎ -eur."
+    },
+    {
+      "stage": 2,
+      "form": "-eur",
+      "language": "French",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "flâneur",
+      "language": "French",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "The term flâneur originates from 19th-century France and describes an urban walker who wanders while observing society. Popularized by Charles Baudelaire and later Walter Benjamin, the figure represents an ambivalent symbol of urban affluence and modernity. Traditionally depicted as male, the flâneur is characterized by a detached ability to wander for entertainment through the observation of urban life. The concept has influenced scholars, artists, and writers, becoming an emblematic archetype of modern experience. A near-synonym in French is boulevardier, and the act itself is known as flânerie.",
+  "facts": [
+    {
+      "text": "A flâneur is a type of urban walker who wanders while observing society around them.",
+      "source_url": "https://en.wikipedia.org/wiki/Flâneur"
+    },
+    {
+      "text": "The word flâneur was popularized in the 19th century and carries associations of the man of leisure, the idler, and the urban explorer.",
+      "source_url": "https://en.wikipedia.org/wiki/Flâneur"
+    }
+  ],
+  "related_english": [
+    "loafer",
+    "idler",
+    "dawdler",
+    "loiterer",
+    "saunterer"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — flâneur",
+      "url": "https://en.wiktionary.org/wiki/flâneur#French",
+      "license": "CC BY-SA 4.0",
+      "revid": 92421823
+    },
+    {
+      "title": "Wikipedia — French language",
+      "url": "https://en.wikipedia.org/wiki/French language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388746998
+    },
+    {
+      "title": "Wikipedia — Flâneur",
+      "url": "https://en.wikipedia.org/wiki/Flâneur",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382714564
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

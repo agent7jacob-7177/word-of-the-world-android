@@ -1,0 +1,92 @@
+{
+  "id": "bauyrsaq-kaz",
+  "word": "бауырсақ",
+  "transliteration": "bauyrsaq",
+  "ipa": "/bɑwərˈsɑq/",
+  "part_of_speech": "noun",
+  "meaning": "boortsog, baursak (traditional fried dough food in Central Asia)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kazakh",
+    "native_name": "Қазақша",
+    "iso639_3": "kaz",
+    "family_path": [
+      "Turkic",
+      "Kipchak"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 16 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KZ",
+      "name": "Kazakhstan",
+      "lat": 48.2,
+      "lon": 67.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*bagïrsuk",
+      "language": "Proto-Turkic",
+      "era": "unknown",
+      "note": "Meaning 'entrails', this is the reconstructed ancestor form."
+    },
+    {
+      "stage": 2,
+      "form": "бауырсақ",
+      "language": "Kazakh",
+      "era": "unknown",
+      "note": "The modern Kazakh word for a traditional fried dough food, derived from the Proto-Turkic root."
+    }
+  ],
+  "culture": "Bauryaq (bauyrsaq) refers to boortsog, a traditional fried dough food found across the cuisines of Central Asia, Mongolia, and the Middle East. In Kazakh culture, these puffs of fried dough are significant culinary items prepared for guests and feasts. The word is part of a broader Turkic lexical family, with cognates appearing in languages such as Kyrgyz, Uzbek, and Turkish, reflecting shared culinary and linguistic heritage across the region. The food item itself is a staple of hospitality in these cultures.",
+  "facts": [
+    {
+      "text": "Bauryaq is a traditional fried dough food found in the cuisines of Central Asia, Idel-Ural, Mongolia, and the Middle East.",
+      "source_url": "https://en.wikipedia.org/wiki/Boortsog"
+    },
+    {
+      "text": "The Kazakh word is derived from Proto-Turkic *bagïrsuk, meaning 'entrails', and is cognate with Old Turkic baɣïrsuq.",
+      "source_url": "https://en.wiktionary.org/wiki/бауырсақ#Kazakh"
+    }
+  ],
+  "related_english": [
+    "boortsog",
+    "baursak",
+    "fried dough"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — бауырсақ",
+      "url": "https://en.wiktionary.org/wiki/бауырсақ#Kazakh",
+      "license": "CC BY-SA 4.0",
+      "revid": 92251866
+    },
+    {
+      "title": "Wikipedia — Kazakh language",
+      "url": "https://en.wikipedia.org/wiki/Kazakh language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388924389
+    },
+    {
+      "title": "Wikipedia — Boortsog",
+      "url": "https://en.wikipedia.org/wiki/Boortsog",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376154838
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "khoomei-tyv",
+  "word": "хөөмей",
+  "transliteration": "khöömei",
+  "ipa": "/xøːˈme̞j/",
+  "part_of_speech": "noun",
+  "meaning": "khoomei (traditional Tuvan throat singing)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tuvan",
+    "native_name": "Тыва дыл",
+    "iso639_3": "tyv",
+    "family_path": [
+      "Turkic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 252,953"
+  },
+  "regions": [
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 62.0,
+      "lon": 96.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "хөх (xöx)",
+      "language": "Mongolian",
+      "era": "unknown",
+      "note": "Possibly meaning 'chest'."
+    },
+    {
+      "stage": 2,
+      "form": "хөөмий (xöömii)",
+      "language": "Mongolian",
+      "era": "unknown",
+      "note": "Intermediate form from which the Tuvan word is derived."
+    },
+    {
+      "stage": 3,
+      "form": "хөөмей",
+      "language": "Tuvan",
+      "era": "unknown",
+      "note": "Modern Tuvan word for throat singing."
+    }
+  ],
+  "culture": "Khoomei refers to the main technique of Tuvan throat singing, a vocal art form practiced by people in Tuva, Mongolia, Inner Mongolia, and Altay. This style is noted for producing overtone or undertone singing, allowing a single voice to generate two distinct notes simultaneously. In 2009, Tuvan throat singing was recognized by UNESCO and included in the Representative List of the Intangible Cultural Heritage of Humanity, highlighting its significance as a cultural tradition in South Central Siberia and surrounding regions.",
+  "facts": [
+    {
+      "text": "Khoomei is the main technique of Tuvan throat singing, a style noted for including overtone or undertone singing.",
+      "source_url": "https://en.wikipedia.org/wiki/Tuvan_throat_singing"
+    },
+    {
+      "text": "In 2009, Tuvan throat singing was included in the Representative List of the Intangible Cultural Heritage of Humanity of UNESCO.",
+      "source_url": "https://en.wikipedia.org/wiki/Tuvan_throat_singing"
+    }
+  ],
+  "related_english": [
+    "throat singing",
+    "overtone singing",
+    "Tuvan music"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — хөөмей",
+      "url": "https://en.wiktionary.org/wiki/хөөмей#Tuvan",
+      "license": "CC BY-SA 4.0",
+      "revid": 59675402
+    },
+    {
+      "title": "Wikipedia — Tuvan language",
+      "url": "https://en.wikipedia.org/wiki/Tuvan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388651249
+    },
+    {
+      "title": "Wikipedia — Tuvan throat singing",
+      "url": "https://en.wikipedia.org/wiki/Tuvan_throat_singing",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388169250
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

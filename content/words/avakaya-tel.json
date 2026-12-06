@@ -1,0 +1,93 @@
+{
+  "id": "avakaya-tel",
+  "word": "ఆవకాయ",
+  "transliteration": "āvakāya",
+  "ipa": "/aːʋakaːja/",
+  "part_of_speech": "noun",
+  "meaning": "mango-pickle made with mustard seeds, oil, etc.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Telugu",
+    "native_name": "తెలుగు",
+    "iso639_3": "tel",
+    "family_path": [
+      "Dravidian",
+      "Southern",
+      "South-Central",
+      "Teluguoid"
+    ],
+    "script": "Telugu",
+    "speakers_approx": "about 83 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ఆవ",
+      "language": "Telugu",
+      "era": "unknown",
+      "note": "From ఆవ (āva)."
+    },
+    {
+      "stage": 2,
+      "form": "కాయ",
+      "language": "Telugu",
+      "era": "unknown",
+      "note": "From కాయ (kāya)."
+    }
+  ],
+  "culture": "The word ఆవకాయ (āvakāya) is a Telugu term used in the Indian states of Andhra Pradesh and Telangana, where Telugu is the official language. Telugu is a classical Dravidian language with a recorded history of at least 2,000 years and is the most widely spoken member of the Dravidian family, spoken by about 100 million people. It has an unbroken literary tradition of over a thousand years and served as a court language for dynasties like the Vijayanagara Empire and Qutb Shahis. The language is also spoken by diaspora communities in countries such as the United States, Australia, and South Africa.",
+  "facts": [
+    {
+      "text": "Telugu is a Dravidian language native to the Indian states of Andhra Pradesh and Telangana, where it is also the official language.",
+      "source_url": "https://en.wikipedia.org/wiki/Telugu language"
+    },
+    {
+      "text": "Telugu is the most widely spoken member of the Dravidian language family, spoken by about 100 million people.",
+      "source_url": "https://en.wikipedia.org/wiki/Telugu language"
+    },
+    {
+      "text": "Telugu has an unbroken, prolific, and diverse literary tradition of over a thousand years.",
+      "source_url": "https://en.wikipedia.org/wiki/Telugu language"
+    },
+    {
+      "text": "ఆవకాయ is a mango-pickle made with mustard seeds, oil, etc.",
+      "source_url": "https://en.wiktionary.org/wiki/ఆవకాయ#Telugu"
+    }
+  ],
+  "related_english": [
+    "mango pickle",
+    "mustard pickle"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ఆవకాయ",
+      "url": "https://en.wiktionary.org/wiki/ఆవకాయ#Telugu",
+      "license": "CC BY-SA 4.0",
+      "revid": 83756032
+    },
+    {
+      "title": "Wikipedia — Telugu language",
+      "url": "https://en.wikipedia.org/wiki/Telugu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388949869
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

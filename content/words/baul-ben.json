@@ -1,0 +1,119 @@
+{
+  "id": "baul-ben",
+  "word": "বাউল",
+  "transliteration": "baul",
+  "ipa": "/bau̯l/",
+  "part_of_speech": "noun",
+  "meaning": "the Baul; a Baul devotee",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Bengali",
+    "native_name": "বাংলা",
+    "iso639_3": "ben",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ],
+    "script": "Bengali",
+    "speakers_approx": "about 285 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BD",
+      "name": "Bangladesh",
+      "lat": 23.8,
+      "lon": 90.3
+    },
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "vāta",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Meaning 'wind'."
+    },
+    {
+      "stage": 2,
+      "form": "vātula",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Meaning 'affected by wind; mad'."
+    },
+    {
+      "stage": 3,
+      "form": "vāula",
+      "language": "Magadhi Prakrit",
+      "era": "unknown",
+      "note": "Transliterated as vāula."
+    },
+    {
+      "stage": 4,
+      "form": "বাউল",
+      "language": "Bengali",
+      "era": "unknown",
+      "note": "Inherited from Magadhi Prakrit."
+    }
+  ],
+  "culture": "The word বাউল refers to the Bauls, a group of mystic minstrels whose tradition blends Sufism and Vaishnava Sahajiya elements. Originating from parts of Bangladesh and Indian states like West Bengal, Tripura, and Assam, Bauls are a heterogeneous group comprising mainly Sufi Bengali Muslims and Gaudiya Vaishnava Bengali Hindus. They are known as troubadours who can often be identified by their distinctive clothes and musical instruments. Although they represent a small fraction of the Bengali population, their cultural influence is considerable, with Lalon Shah being regarded as the most celebrated Baul saint in history. In 2005, UNESCO recognized the Baul tradition of Bangladesh as a Masterpiece of the Oral and Intangible Heritage of Humanity.",
+  "facts": [
+    {
+      "text": "The Bauls are a group of mystic minstrels of mixed elements of Sufism and Vaishnava Sahajiya from different parts of Bangladesh and the Indian states of West Bengal, Tripura and Assam's Barak Valley and Meghalaya.",
+      "source_url": "https://en.wikipedia.org/wiki/Baul"
+    },
+    {
+      "text": "In 2005, the \"Baul tradition of Bangladesh\" was included in the list of Masterpieces of the Oral and Intangible Heritage of Humanity by UNESCO.",
+      "source_url": "https://en.wikipedia.org/wiki/Baul"
+    },
+    {
+      "text": "Bengali is the official, national, and most widely spoken language of Bangladesh, with 98% of Bangladeshis using Bengali as their first language.",
+      "source_url": "https://en.wikipedia.org/wiki/Bengali language"
+    },
+    {
+      "text": "The word বাউল is inherited from Magadhi Prakrit vāula, from Sanskrit vātula (\"affected by wind; mad\"), from vāta (\"wind\").",
+      "source_url": "https://en.wiktionary.org/wiki/বাউল#Bengali"
+    }
+  ],
+  "related_english": [
+    "Baul",
+    "madcap",
+    "lunatic"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — বাউল",
+      "url": "https://en.wiktionary.org/wiki/বাউল#Bengali",
+      "license": "CC BY-SA 4.0",
+      "revid": 81778312
+    },
+    {
+      "title": "Wikipedia — Bengali language",
+      "url": "https://en.wikipedia.org/wiki/Bengali language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389239983
+    },
+    {
+      "title": "Wikipedia — Baul",
+      "url": "https://en.wikipedia.org/wiki/Baul",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389436357
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "likkle-jam",
+  "word": "likkle",
+  "transliteration": "likkle",
+  "ipa": "/ˈlɪkl/",
+  "part_of_speech": "adjective",
+  "meaning": "little, small",
+  "literal_meaning": null,
+  "example": {
+    "text": "likkle more",
+    "translation": "see you later"
+  },
+  "language": {
+    "name": "Jamaican Creole",
+    "native_name": "Jumiekan Patwah",
+    "iso639_3": "jam",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 3.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JM",
+      "name": "Jamaica",
+      "lat": 18.1,
+      "lon": -77.3
+    }
+  ],
+  "continent": "North America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "little",
+      "language": "English",
+      "era": "unknown",
+      "note": "Derived from the English word 'little'."
+    },
+    {
+      "form": "likkle",
+      "language": "Jamaican Creole",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Jamaican Creole, locally known as Patois, is a Caribbean English-based creole language with substantial admixture from predominantly West African languages, as well as Arawak, Spanish, French, and others. It is spoken primarily in Jamaica and among the Jamaican diaspora in places like the United Kingdom, the United States, and Canada. The language developed in the 17th century when enslaved people from West and Central Africa learned and nativized the vernacular languages of slaveholders, including British English, Hiberno-English, and Scots. While standard British English is used for most writing in Jamaica, Patois has gained ground as a literary language for nearly a hundred years and is heavily used in musical genres such as mento, reggae, and dancehall. It exists in gradations from conservative creole forms to forms virtually identical to Standard English.",
+  "facts": [
+    {
+      "text": "Jamaican Creole is spoken by most Jamaicans as their first language.",
+      "source_url": "https://en.wikipedia.org/wiki/Jamaican Patois"
+    },
+    {
+      "text": "Words or slang from Jamaican Patois can be heard in other Caribbean countries, the United Kingdom, New York City, Miami, and Toronto.",
+      "source_url": "https://en.wikipedia.org/wiki/Jamaican Patois"
+    },
+    {
+      "text": "Jamaican Patois exists mainly as a spoken language and is heavily used for musical purposes, especially in mento, reggae, and dancehall.",
+      "source_url": "https://en.wikipedia.org/wiki/Jamaican Patois"
+    },
+    {
+      "text": "The word 'likkle' means 'little' or 'small' in Jamaican Creole.",
+      "source_url": "https://en.wiktionary.org/wiki/likkle#Jamaican Creole"
+    }
+  ],
+  "related_english": [
+    "little",
+    "small"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — likkle",
+      "url": "https://en.wiktionary.org/wiki/likkle#Jamaican Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 93601489
+    },
+    {
+      "title": "Wikipedia — Jamaican Patois",
+      "url": "https://en.wikipedia.org/wiki/Jamaican Patois",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387146458
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

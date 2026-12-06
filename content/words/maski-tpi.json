@@ -1,0 +1,77 @@
+{
+  "id": "maski-tpi",
+  "word": "maski",
+  "transliteration": "maski",
+  "ipa": "/mas.ki/",
+  "part_of_speech": "adverb",
+  "meaning": "it doesn't matter; don't worry about it; no worries",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tok Pisin",
+    "native_name": "Tok Pisin",
+    "iso639_3": "tpi",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PG",
+      "name": "Papua New Guinea",
+      "lat": -6.5,
+      "lon": 145.3
+    }
+  ],
+  "continent": "Oceania",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "por mais que",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "The phrase meaning 'no matter how much' or 'however much', which served as the source for the Tok Pisin word."
+    }
+  ],
+  "culture": "Tok Pisin is an English-based creole language spoken throughout Papua New Guinea and serves as one of the country's official languages. It is the most widely used language in the nation, functioning as a dominant lingua franca among town-dwellers and increasingly overtaking Hiri Motu in urban areas. Between five and six million people use Tok Pisin to some degree, with approximately one million using it as a primary language. The language is particularly significant among urban families and those of police and defence force members, who often communicate in it as a first language, especially when parents or grandparents originally spoke different local languages. This widespread adoption has led to Tok Pisin slowly crowding out other indigenous languages of Papua New Guinea.",
+  "facts": [
+    {
+      "text": "The word maski comes from the Portuguese phrase por mais que, making it a cognate of the Malay word meski.",
+      "source_url": "https://en.wiktionary.org/wiki/maski#Tok Pisin"
+    },
+    {
+      "text": "The word maski means it doesn't matter, don't worry about it, or no worries in Tok Pisin.",
+      "source_url": "https://en.wiktionary.org/wiki/maski#Tok Pisin"
+    }
+  ],
+  "related_english": [
+    "never mind",
+    "it doesn't matter",
+    "no worries"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — maski",
+      "url": "https://en.wiktionary.org/wiki/maski#Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 93904154
+    },
+    {
+      "title": "Wikipedia — Tok Pisin",
+      "url": "https://en.wikipedia.org/wiki/Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126358
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

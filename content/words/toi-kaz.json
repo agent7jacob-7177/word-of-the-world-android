@@ -1,0 +1,94 @@
+{
+  "id": "toi-kaz",
+  "word": "той",
+  "transliteration": "toi",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "feast, festival",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kazakh",
+    "native_name": "Қазақша",
+    "iso639_3": "kaz",
+    "family_path": [
+      "Turkic",
+      "Kipchak"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 16 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KZ",
+      "name": "Kazakhstan",
+      "lat": 48.2,
+      "lon": 67.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*toy",
+      "language": "Proto-Common Turkic",
+      "era": "unknown",
+      "note": "Meaning 'feast, banquet'."
+    },
+    {
+      "form": "той",
+      "language": "Kazakh",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word той refers to a feast or festival, often marking significant life events such as weddings and milestones. In Kazakh culture, these gatherings are important social occasions that bring communities together to celebrate and reinforce social bonds. The language itself is an official language of Kazakhstan and holds official status in the Altai Republic of Russia, while also being spoken by ethnic Kazakhs in China, Mongolia, and other parts of the former Soviet Union. Kazakh is an agglutinative language that employs vowel harmony, building words by adding suffixes to a stem. The writing system is currently transitioning from Cyrillic to a Latin script, a process scheduled to be completed by 2031.",
+  "facts": [
+    {
+      "text": "The Kazakh word той means feast or festival.",
+      "source_url": "https://en.wiktionary.org/wiki/той#Kazakh"
+    },
+    {
+      "text": "The great feast for weddings and milestones is a significant social occasion.",
+      "source_url": "https://en.wiktionary.org/wiki/той#Kazakh"
+    },
+    {
+      "text": "Kazakh is a Turkic language of the Kipchak branch, spoken in Central Asia by the Kazakhs.",
+      "source_url": "https://en.wikipedia.org/wiki/Kazakh language"
+    },
+    {
+      "text": "It is the official language of Kazakhstan and has official status in the Altai Republic of Russia.",
+      "source_url": "https://en.wikipedia.org/wiki/Kazakh language"
+    }
+  ],
+  "related_english": [
+    "feast",
+    "festival",
+    "banquet"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — той",
+      "url": "https://en.wiktionary.org/wiki/той#Kazakh",
+      "license": "CC BY-SA 4.0",
+      "revid": 92705454
+    },
+    {
+      "title": "Wikipedia — Kazakh language",
+      "url": "https://en.wikipedia.org/wiki/Kazakh language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388924389
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "kaskazi-swh",
+  "word": "kaskazi",
+  "transliteration": "kaskazi",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "north monsoon wind; north wind; north",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "كَوْس قَيْظ (kaws qayẓ)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Arabic كَوْس قَيْظ (kaws qayẓ, literally “headwind of heat”)."
+    },
+    {
+      "form": "kaskazi",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word kaskazi belongs to Swahili, a Bantu language of the Atlantic–Congo family originally spoken by the Swahili people along the East African coast and adjacent islands in Tanzania, Kenya, and Mozambique. Swahili serves as a lingua franca in the African Great Lakes region and East and Southern Africa, with speaker estimates ranging from 40 million to 200 million. The language contains approximately 40% Arabic loanwords, dating from the era of contact between Arab slave traders and Bantu inhabitants, which also facilitated Swahili's emergence as a regional lingua franca. It is an official language of the East African Community and a working language of the African Union. Additionally, kaskazi refers to an ancient ethno-linguistic group of Bantu peoples in the Western Rift area.",
+  "facts": [
+    {
+      "text": "Kaskazi is borrowed from Arabic كَوْس قَيْظ, literally meaning “headwind of heat”.",
+      "source_url": "https://en.wiktionary.org/wiki/kaskazi#Swahili"
+    },
+    {
+      "text": "Swahili is a Bantu language originally spoken by the Swahili people in Tanzania, Kenya, and Mozambique.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords from the era of contact between Arab slave traders and Bantu inhabitants.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "Kaskazi also refers to an ancient ethno-linguistic group of Bantu peoples in the Western Rift area.",
+      "source_url": "https://en.wikipedia.org/wiki/Kaskazi"
+    }
+  ],
+  "related_english": [
+    "north wind",
+    "north monsoon"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kaskazi",
+      "url": "https://en.wiktionary.org/wiki/kaskazi#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 92999752
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    },
+    {
+      "title": "Wikipedia — Kaskazi",
+      "url": "https://en.wikipedia.org/wiki/Kaskazi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1364926514
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

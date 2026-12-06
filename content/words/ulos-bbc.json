@@ -1,0 +1,87 @@
+{
+  "id": "ulos-bbc",
+  "word": "ulos",
+  "transliteration": "ulos",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "The woven textile of Batak people, commonly used in indigenous ceremonies (e.g. marriage, funerals, etc.).",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Toba Batak",
+    "native_name": "Batak Toba",
+    "iso639_3": "bbc",
+    "family_path": [
+      "Austronesian",
+      "Batak"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1,610,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "ID",
+      "name": "Indonesia",
+      "lat": -2.2,
+      "lon": 117.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ulos",
+      "language": "Proto-Batak",
+      "era": "unknown",
+      "note": "Derived from Proto-Batak."
+    }
+  ],
+  "culture": "Ulos is the traditional tenun fabric of the Batak people of North Sumatra in Indonesia. It is traditionally hand-woven and normally worn draped over the shoulder or shoulders. In weddings, the ulos is used to ceremonially bind the bride and groom together. In traditional marriage ceremonies, the ulos is given by the bride's parents to the groom's mother as ulos pargomgom. With increasing modernization, the ulos has lost some of its significance, but it remains a key element of Batak cultural identity and ceremonial practice.",
+  "facts": [
+    {
+      "text": "Ulos is the traditional tenun fabric of the Batak people of North Sumatra in Indonesia.",
+      "source_url": "https://en.wikipedia.org/wiki/Ulos"
+    },
+    {
+      "text": "In traditional marriage ceremony, the ulos is given by the bride's parents to the groom's mother as ulos pargomgom.",
+      "source_url": "https://en.wikipedia.org/wiki/Ulos"
+    },
+    {
+      "text": "Toba Batak is an Austronesian language spoken in North Sumatra province in Indonesia.",
+      "source_url": "https://en.wikipedia.org/wiki/Toba Batak language"
+    }
+  ],
+  "related_english": [
+    "woven textile",
+    "tenun fabric",
+    "ceremonial cloth"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ulos",
+      "url": "https://en.wiktionary.org/wiki/ulos#Toba Batak",
+      "license": "CC BY-SA 4.0",
+      "revid": 96144443
+    },
+    {
+      "title": "Wikipedia — Toba Batak language",
+      "url": "https://en.wikipedia.org/wiki/Toba Batak language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1313227038
+    },
+    {
+      "title": "Wikipedia — Ulos",
+      "url": "https://en.wikipedia.org/wiki/Ulos",
+      "license": "CC BY-SA 4.0",
+      "revid": 1340498462
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

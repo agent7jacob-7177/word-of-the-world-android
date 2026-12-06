@@ -1,0 +1,86 @@
+{
+  "id": "nuqanchik-que",
+  "word": "ñuqanchik",
+  "transliteration": "ñuqanchik",
+  "ipa": "/ɲu.ˈqan.t͡ʃik/",
+  "part_of_speech": "other",
+  "meaning": "we (inclusive)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Quechua",
+    "native_name": "Runa simi",
+    "iso639_3": "que",
+    "family_path": [
+      "Quechuan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 7.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PE",
+      "name": "Peru",
+      "lat": -9.2,
+      "lon": -74.4
+    }
+  ],
+  "continent": "South America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ñuqa",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "The first person singular pronoun meaning 'I'."
+    },
+    {
+      "stage": 2,
+      "form": "-nchik",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "The first-person inclusive plural suffix."
+    }
+  ],
+  "culture": "The word ñuqanchik illustrates a key feature of Quechua grammar: the distinction between inclusive and exclusive 'we'. While English uses 'we' for both, Quechua specifies whether the listener is included in the group. This linguistic precision reflects the social importance of community and collective identity in Andean cultures. Quechua, also known as Runa simi or 'people's language', is the most widely spoken pre-Columbian language family in the Americas. It originated in central Peru and spread across the Andes, becoming the primary language of the Inca Empire. Today, it remains widely spoken in Peru, Ecuador, and other Andean countries, with millions of speakers maintaining this vital linguistic heritage.",
+  "facts": [
+    {
+      "text": "The word ñuqanchik is composed of ñuqa ('I') and the suffix -nchik ('first-person inclusive plural suffix'), meaning 'we (inclusive)'.",
+      "source_url": "https://en.wiktionary.org/wiki/ñuqanchik#Quechua"
+    },
+    {
+      "text": "Quechua, also called Runa simi, is an indigenous language family that originated in central Peru and is the most widely spoken pre-Columbian language family of the Americas.",
+      "source_url": "https://en.wikipedia.org/wiki/Quechuan languages"
+    },
+    {
+      "text": "Approximately 13.9% of Peruvians speak a Quechua language, and it is the second most-spoken language of Ecuador after Spanish.",
+      "source_url": "https://en.wikipedia.org/wiki/Quechuan languages"
+    }
+  ],
+  "related_english": [
+    "we (inclusive)",
+    "us"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ñuqanchik",
+      "url": "https://en.wiktionary.org/wiki/ñuqanchik#Quechua",
+      "license": "CC BY-SA 4.0",
+      "revid": 81763930
+    },
+    {
+      "title": "Wikipedia — Quechuan languages",
+      "url": "https://en.wikipedia.org/wiki/Quechuan languages",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389331726
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

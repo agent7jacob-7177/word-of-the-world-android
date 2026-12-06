@@ -1,0 +1,91 @@
+{
+  "id": "fakaalofa-niu",
+  "word": "fakaalofa",
+  "transliteration": "fakaalofa",
+  "ipa": null,
+  "part_of_speech": "verb",
+  "meaning": "to love; love",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Niuean",
+    "native_name": "ko e vagahau Niuē",
+    "iso639_3": "niu",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Polynesian",
+      "Tongic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "NU",
+      "name": "Niue",
+      "lat": -19.05,
+      "lon": -169.87
+    }
+  ],
+  "continent": "Oceania",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*qarofa",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "From Proto-Polynesian *qarofa."
+    },
+    {
+      "stage": 2,
+      "form": "fakaalofa",
+      "language": "Niuean",
+      "era": "unknown",
+      "note": "With a prefix cognate to faka and fa'a."
+    }
+  ],
+  "culture": "Niuean, or ko e vagahau Niuē, is a Polynesian language belonging to the Malayo-Polynesian subgroup of the Austronesian languages. It is most closely related to Tongan, and together they form the Tongic subgroup. The language is also distantly related to Māori, Samoan, and Hawaiian, and shows influences from Samoan and other Eastern Polynesian languages.",
+  "facts": [
+    {
+      "text": "Niuean is a Polynesian language belonging to the Malayo-Polynesian subgroup of the Austronesian languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Niuean language"
+    },
+    {
+      "text": "Niuean is most closely related to Tongan, and together they form the Tongic subgroup of Polynesian languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Niuean language"
+    },
+    {
+      "text": "The word fakaalofa means to love or love, derived from Proto-Polynesian *qarofa with a prefix.",
+      "source_url": "https://en.wiktionary.org/wiki/fakaalofa#Niuean"
+    }
+  ],
+  "related_english": [
+    "love",
+    "to love"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — fakaalofa",
+      "url": "https://en.wiktionary.org/wiki/fakaalofa#Niuean",
+      "license": "CC BY-SA 4.0",
+      "revid": 90873721
+    },
+    {
+      "title": "Wikipedia — Niuean language",
+      "url": "https://en.wikipedia.org/wiki/Niuean language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1379703227
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "kenduri-zsm",
+  "word": "kenduri",
+  "transliteration": "kenduri",
+  "ipa": "/kən.du.ri/",
+  "part_of_speech": "noun",
+  "meaning": "feast, a very large meal, often of a ceremonial or religious nature",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malay",
+    "native_name": "Bahasa Melayu",
+    "iso639_3": "zsm",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 80 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MY",
+      "name": "Malaysia",
+      "lat": 3.7,
+      "lon": 109.7
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "کندوری",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "A feast held in honour of Fātima."
+    },
+    {
+      "form": "kenduri",
+      "language": "Malay",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word kenduri refers to a communal banquet and prayer ritual, primarily practiced by Javanese communities in Indonesia and Malay communities in Malaysia and Brunei. It serves as an expression of gratitude, a means to request blessings, or a ceremony to commemorate major life events and religious occasions. While the term is used in Malay, the specific ritual context is often associated with the Javanese practice known as selametan or kenduren. The language itself is an Austronesian pluricentric macrolanguage spoken across several islands of Maritime Southeast Asia and the Malay Peninsula, with significant speaker populations in Malaysia, Indonesia, Singapore, and Brunei.",
+  "facts": [
+    {
+      "text": "Kenduri is a traditional communal banquet and prayer ritual practiced primarily by the Javanese in Indonesia, as well as by Malay communities in Malaysia and Brunei.",
+      "source_url": "https://en.wikipedia.org/wiki/Kenduri"
+    },
+    {
+      "text": "The ritual serves as an expression of gratitude, a means to request blessings, or a ceremony to commemorate major life events and religious occasions.",
+      "source_url": "https://en.wikipedia.org/wiki/Kenduri"
+    }
+  ],
+  "related_english": [
+    "feast",
+    "banquet",
+    "communal meal"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kenduri",
+      "url": "https://en.wiktionary.org/wiki/kenduri#Malay",
+      "license": "CC BY-SA 4.0",
+      "revid": 92143160
+    },
+    {
+      "title": "Wikipedia — Malay language",
+      "url": "https://en.wikipedia.org/wiki/Malay language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389400934
+    },
+    {
+      "title": "Wikipedia — Kenduri",
+      "url": "https://en.wikipedia.org/wiki/Kenduri",
+      "license": "CC BY-SA 4.0",
+      "revid": 1368194197
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

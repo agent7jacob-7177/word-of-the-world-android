@@ -1,0 +1,110 @@
+{
+  "id": "lekker-afr",
+  "word": "lekker",
+  "transliteration": "lekker",
+  "ipa": "/ˈlækər/",
+  "part_of_speech": "adjective",
+  "meaning": "having a nice taste, tasty, good, delicious; good, fun, nice in a more generic sense; sweet, a piece of candy; pleasure, enjoyment",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Afrikaans",
+    "native_name": "Afrikaans",
+    "iso639_3": "afr",
+    "family_path": [
+      "West Germanic",
+      "Dutch"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    },
+    {
+      "country_iso2": "NA",
+      "name": "Namibia",
+      "lat": -22.1,
+      "lon": 17.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "lekken",
+      "language": "Middle Dutch",
+      "era": "unknown",
+      "note": "From Dutch lekker, from Middle Dutch lecker, derived from the verb lekken (“lick”)."
+    },
+    {
+      "stage": 2,
+      "form": "lekker",
+      "language": "Middle Dutch",
+      "era": "unknown",
+      "note": "Akin to German lecker."
+    },
+    {
+      "stage": 3,
+      "form": "lekker",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "The noun is a backformation from Dutch lekkers, which is a mass noun derived from the partitive form."
+    },
+    {
+      "stage": 4,
+      "form": "lekker",
+      "language": "Afrikaans",
+      "era": "late 19th century",
+      "note": "In Afrikaans it was reinterpreted as a plural."
+    }
+  ],
+  "culture": "Afrikaans is a West Germanic language spoken in South Africa, Namibia, and to a lesser extent Botswana, Zambia, Zimbabwe, and also in Argentina, where a group in Sarmiento speaks a Patagonian dialect, and among the South African diaspora. It emerged during the late 19th century as a fusion of Dutch dialects spoken by Dutch settlers in South Africa since the 17th century and Dutch-based creole languages spoken by Khoisan, Nguni and Coloured peoples. Although Afrikaans has adopted words from other languages, including German, Malay, and Khoisan languages, an estimated 90 to 95% of its vocabulary is of Dutch origin. Afrikaans is the third most spoken home language in South Africa, out of the country's 12 official languages.",
+  "facts": [
+    {
+      "text": "Afrikaans emerged during the late 19th century as a fusion of Dutch dialects spoken by Dutch settlers in South Africa since the 17th century and Dutch-based creole languages spoken by Khoisan, Nguni and Coloured peoples.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "An estimated 90 to 95% of its vocabulary is of Dutch origin, although it has adopted words from other languages, including German, Malay, and Khoisan languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "The Afrikaans noun lekker (sweets) is a backformation from Dutch lekkers, which was originally a mass noun derived from the partitive form, but was reinterpreted in Afrikaans as a plural.",
+      "source_url": "https://en.wiktionary.org/wiki/lekker#Afrikaans"
+    }
+  ],
+  "related_english": [
+    "tasty",
+    "delicious",
+    "nice",
+    "good",
+    "fun"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lekker",
+      "url": "https://en.wiktionary.org/wiki/lekker#Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 93704712
+    },
+    {
+      "title": "Wikipedia — Afrikaans",
+      "url": "https://en.wikipedia.org/wiki/Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387606588
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "cha-cmn",
+  "word": "茶",
+  "transliteration": "chá",
+  "ipa": "/ʈ͡ʂʰä³⁵/",
+  "part_of_speech": "noun",
+  "meaning": "tea (plant, leaves); tea (beverage made by infusing tea leaves in hot water)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mandarin",
+    "native_name": "普通话",
+    "iso639_3": "cmn",
+    "family_path": [
+      "Sino-Tibetan",
+      "Sinitic"
+    ],
+    "script": "Han",
+    "speakers_approx": "about 990 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*s-la",
+      "language": "Proto-Sino-Tibetan",
+      "era": "unknown",
+      "note": "Sagart (1999) suggests the Old Chinese item was possibly borrowed from Proto-Loloish *la¹ (“tea”), from Proto-Sino-Tibetan *s-la (“leaf; tea”), as tea may have originated from Sichuan where Yi people "
+    },
+    {
+      "stage": 2,
+      "form": "*la¹",
+      "language": "Proto-Loloish",
+      "era": "unknown",
+      "note": "Schuessler (2007) traces its ultimate origin to Proto-Austroasiatic *slaʔ (“leaf”)."
+    },
+    {
+      "stage": 3,
+      "form": "*rlaː",
+      "language": "Old Chinese",
+      "era": "unknown",
+      "note": "Qiu (1988) suggests it might be a semantic extension of 荼 (*rlaː, “bitter plant”)."
+    },
+    {
+      "stage": 4,
+      "form": "茶",
+      "language": "Mandarin",
+      "era": "modern",
+      "note": ""
+    }
+  ],
+  "culture": "The word 茶 (chá) is part of Mandarin Chinese, the largest branch of the Sinitic languages. Mandarin varieties are natively spoken by 71 percent of all Chinese speakers, spread over a large geographical area stretching from Yunnan in the southwest to Xinjiang in the northwest and Heilongjiang in the northeast. Although many varieties are not mutually intelligible with the Beijing dialect, Standard Chinese, based on the Beijing dialect, is the official language of China and Taiwan, one of four official languages of Singapore, and one of six official languages of the United Nations. The language serves as a lingua franca for government officials and courts, having been adopted as the national language in the early 20th century. Increased migration has made it a frequently used variety among Chinese diaspora communities and the most commonly taught form of Chinese as a foreign language.",
+  "facts": [
+    {
+      "text": "Mandarin varieties are natively spoken by 71 percent of all Chinese speakers, spread over a large geographical area that stretches from Yunnan in the southwest to Xinjiang in the northwest and Heilongjiang in the northeast.",
+      "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
+    },
+    {
+      "text": "Standard Chinese is the official language of China and Taiwan, one of four official languages of Singapore, and one of six official languages of the United Nations.",
+      "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
+    },
+    {
+      "text": "Sagart (1999) suggests that the Old Chinese item for tea was possibly originally borrowed from Proto-Loloish *la¹ (“tea”), from Proto-Sino-Tibetan *s-la (“leaf; tea”).",
+      "source_url": "https://en.wiktionary.org/wiki/茶#Chinese"
+    },
+    {
+      "text": "Schuessler (2007) traces its ultimate origin to Proto-Austroasiatic *slaʔ (“leaf”), while Qiu (1988) suggests it might be a semantic extension of 荼 (*rlaː, “bitter plant”).",
+      "source_url": "https://en.wiktionary.org/wiki/茶#Chinese"
+    }
+  ],
+  "related_english": [
+    "tea",
+    "chai"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 茶",
+      "url": "https://en.wiktionary.org/wiki/茶#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 96174584
+    },
+    {
+      "title": "Wikipedia — Mandarin Chinese",
+      "url": "https://en.wikipedia.org/wiki/Mandarin Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387052796
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

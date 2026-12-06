@@ -1,0 +1,80 @@
+{
+  "id": "chokma-cic",
+  "word": "chokma",
+  "transliteration": "chokma",
+  "ipa": "/t͡ʃok.ma/",
+  "part_of_speech": "verb",
+  "meaning": "to act good; to be good; really, good and, well; Hello! Good! Excellent!",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Chickasaw",
+    "native_name": "Chikashshanompaꞌ",
+    "iso639_3": "cic",
+    "family_path": [
+      "Muskogean"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 75"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "chokma",
+      "language": "Chickasaw",
+      "era": "unknown",
+      "note": "Compare with Choctaw chokma and Alabama chookma."
+    }
+  ],
+  "culture": "The Chickasaw language, known in the language as Chikashshanompaꞌ, is a Native American language of the Muskogean family. It is agglutinative and follows a subject–object–verb word order. The language is closely related to Choctaw, though mutual intelligibility may be limited. It is spoken by the Chickasaw tribe, who now reside in Southeast Oklahoma, centered on Ada. Currently, the language is spoken by around 50 people, mostly elders who grew up with it. The widespread knowledge of the language and culture has largely decreased due to boarding schools in the 20th century and the removal of the Chickasaw from their homeland in the 19th century.",
+  "facts": [
+    {
+      "text": "The Chickasaw language is closely related to, though perhaps not entirely mutually intelligible with, Choctaw.",
+      "source_url": "https://en.wikipedia.org/wiki/Chickasaw language"
+    },
+    {
+      "text": "The language is currently spoken by around 50 people, mostly Chickasaw elders who grew up with the language.",
+      "source_url": "https://en.wikipedia.org/wiki/Chickasaw language"
+    },
+    {
+      "text": "Due to boarding schools in the 20th century and Chickasaw removal from their homeland in the 19th century, the widespread knowledge about the language and culture amongst the nation has largely decreased.",
+      "source_url": "https://en.wikipedia.org/wiki/Chickasaw language"
+    }
+  ],
+  "related_english": [
+    "good",
+    "well",
+    "excellent"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — chokma",
+      "url": "https://en.wiktionary.org/wiki/chokma#Chickasaw",
+      "license": "CC BY-SA 4.0",
+      "revid": 83401236
+    },
+    {
+      "title": "Wikipedia — Chickasaw language",
+      "url": "https://en.wikipedia.org/wiki/Chickasaw language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388796247
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

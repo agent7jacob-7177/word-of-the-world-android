@@ -1,0 +1,90 @@
+{
+  "id": "nyan-srn",
+  "word": "nyan",
+  "transliteration": "nyan",
+  "ipa": null,
+  "part_of_speech": "verb",
+  "meaning": "to eat; to celebrate; food",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sranan Tongo",
+    "native_name": "Sranantongo",
+    "iso639_3": "srn",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 519,600"
+  },
+  "regions": [
+    {
+      "country_iso2": "SR",
+      "name": "Suriname",
+      "lat": 4.1,
+      "lon": -55.9
+    }
+  ],
+  "continent": "South America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*nɲàmà",
+      "language": "Proto-Bantu",
+      "era": "unknown",
+      "note": "The ultimate origin is the Proto-Bantu root *nɲàmà."
+    },
+    {
+      "stage": 2,
+      "form": "nyan",
+      "language": "Sranan Tongo",
+      "era": "unknown",
+      "note": "Derived from one or several West-African languages, which trace back to the Proto-Bantu root."
+    }
+  ],
+  "culture": "Sranan Tongo, also known as Taki-Taki, is an English-based creole language spoken in Suriname, South America. It serves as an unofficial national language and a lingua franca for the country's diverse population. The language developed among Afro-Surinamese people, including enslaved Africans from Central and West Africa, after contact with English planters in the mid-17th century. Although the Dutch took over the territory in 1667, they maintained the local language as a means of communication. Consequently, Sranan Tongo incorporates influences from Dutch, Portuguese, and various African languages, distinguishing it from other English-based Afro-Caribbean creoles. The word 'nyan' reflects these West African roots, linking the concept of eating to the linguistic heritage of the region.",
+  "facts": [
+    {
+      "text": "Sranan Tongo is an English-based creole language from Suriname, where it is the first or second language for 519,600 Surinamese people.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    },
+    {
+      "text": "Sranan Tongo developed among Afro-Surinamese, enslaved Africans from Central and West Africa, after contact with English planters and indentured workers from 1651 to 1667.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    },
+    {
+      "text": "The etymology of nyan traces back to one or several West-African languages, ultimately from Proto-Bantu *nɲàmà.",
+      "source_url": "https://en.wiktionary.org/wiki/nyan#Sranan Tongo"
+    }
+  ],
+  "related_english": [
+    "eat",
+    "celebrate",
+    "food"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — nyan",
+      "url": "https://en.wiktionary.org/wiki/nyan#Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 93643504
+    },
+    {
+      "title": "Wikipedia — Sranan Tongo",
+      "url": "https://en.wikipedia.org/wiki/Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387903545
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "id": "yaqona-fij",
+  "word": "yaqona",
+  "transliteration": "yaqona",
+  "ipa": "/jaˈᵑɡona/",
+  "part_of_speech": "noun",
+  "meaning": "kava plant (Piper methysticum); the intoxicating beverage made from the kava plant",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Fijian",
+    "native_name": "Na vosa vaka-Viti",
+    "iso639_3": "fij",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 450,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "FJ",
+      "name": "Fiji",
+      "lat": -17.3,
+      "lon": 163.9
+    }
+  ],
+  "continent": "Oceania",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "yaqona",
+      "language": "Fijian",
+      "era": "unknown",
+      "note": "The word denotes the kava plant and its beverage, central to Fijian ceremonial life."
+    }
+  ],
+  "culture": "Kava plays a key role in Fijian ceremonial life, being served during births, marriages, deaths and official gatherings. The order of drinking reinforces social hierarchy in formal settings. The root and rhizome are pounded or grated and infused in water to make the beverage, a process that historically involved chewing the plant into balls before infusion. Traditionally, highlanders mixed kava in leaf-covered ground holes and drank by lapping, while coastal Fijians adopted the Tongan-style tanoa bowl around 1800.",
+  "facts": [
+    {
+      "text": "Kava plays a key role in Fijian ceremonial life, being served during births, marriages, deaths and official gatherings, with the order of drinking reinforcing social hierarchy in formal settings.",
+      "source_url": "https://en.wiktionary.org/wiki/yaqona#Fijian"
+    },
+    {
+      "text": "Fijian is an Austronesian language of the Malayo-Polynesian family spoken by some 350,000–450,000 ethnic Fijians as a native language.",
+      "source_url": "https://en.wikipedia.org/wiki/Fijian language"
+    },
+    {
+      "text": "In the 2013 constitution, Fijian (referred to as iTaukei) is a national language of Fiji, along with English and Fiji Hindi.",
+      "source_url": "https://en.wikipedia.org/wiki/Fijian language"
+    }
+  ],
+  "related_english": [
+    "kava",
+    "Piper methysticum"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — yaqona",
+      "url": "https://en.wiktionary.org/wiki/yaqona#Fijian",
+      "license": "CC BY-SA 4.0",
+      "revid": 91824681
+    },
+    {
+      "title": "Wikipedia — Fijian language",
+      "url": "https://en.wikipedia.org/wiki/Fijian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389841327
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

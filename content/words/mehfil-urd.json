@@ -1,0 +1,101 @@
+{
+  "id": "mehfil-urd",
+  "word": "محفل",
+  "transliteration": "mehfil",
+  "ipa": "/məɦ.fɪl/",
+  "part_of_speech": "noun",
+  "meaning": "assembly, congregation, gathering",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Urdu",
+    "native_name": "اُرْدُو",
+    "iso639_3": "urd",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 78 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PK",
+      "name": "Pakistan",
+      "lat": 30.0,
+      "lon": 69.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "مَحْفِل",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Arabic maḥfil, meaning “assembly, congregation”, derived from the root ḥ f l."
+    },
+    {
+      "form": "محفل",
+      "language": "Urdu",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Mehfil refers to a formal venue for indoor recreational activities such as poetic symposiums, singing, music, and dance in parts of the Indian subcontinent. Historically, these gatherings were presented in the homes or palaces of Muslim royalty or noblemen who acted as patrons for artists. The tradition is part of the Ganga-Jamuni tehzeeb culture and remains an integral part of the Hyderabadi Muslim community, serving as a way of unity among them worldwide. Today, mehfils are generally held in the homes of avid music lovers or poetry enthusiasts. Ghazals are a common genre performed at these events, and gatherings focused on ghazal recitation are specifically called 'Mehfil-e-Mushaira' in Urdu.",
+  "facts": [
+    {
+      "text": "Mehfil is a formal venue where indoor recreational activities such as poetic symposiums, singing, music, and dance are entertained in parts of the Indian subcontinent.",
+      "source_url": "https://en.wikipedia.org/wiki/Mehfil"
+    },
+    {
+      "text": "Historically, mehfils were presented in the homes or palaces of Muslim royalty or noblemen, who acted as patrons for artists.",
+      "source_url": "https://en.wikipedia.org/wiki/Mehfil"
+    },
+    {
+      "text": "Ghazal recitation gatherings are called 'Mehfil-e-Mushaira' in the Urdu language.",
+      "source_url": "https://en.wikipedia.org/wiki/Mehfil"
+    },
+    {
+      "text": "Urdu is the national language and lingua franca of Pakistan and is spoken primarily in South Asia.",
+      "source_url": "https://en.wikipedia.org/wiki/Urdu"
+    }
+  ],
+  "related_english": [
+    "assembly",
+    "congregation",
+    "gathering",
+    "poetic symposium"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — محفل",
+      "url": "https://en.wiktionary.org/wiki/محفل#Urdu",
+      "license": "CC BY-SA 4.0",
+      "revid": 93330812
+    },
+    {
+      "title": "Wikipedia — Urdu",
+      "url": "https://en.wikipedia.org/wiki/Urdu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389871187
+    },
+    {
+      "title": "Wikipedia — Mehfil",
+      "url": "https://en.wikipedia.org/wiki/Mehfil",
+      "license": "CC BY-SA 4.0",
+      "revid": 1377888262
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

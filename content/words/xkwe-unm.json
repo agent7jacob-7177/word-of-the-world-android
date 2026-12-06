@@ -1,0 +1,95 @@
+{
+  "id": "xkwe-unm",
+  "word": "xkwe",
+  "transliteration": "xkwe",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "woman, lady; female",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Unami",
+    "native_name": "Wënami èlixsuwakàn",
+    "iso639_3": "unm",
+    "family_path": [
+      "Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    },
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 61.5,
+      "lon": -98.1
+    }
+  ],
+  "continent": "North America",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*eθkwe·wa",
+      "language": "Proto-Algonquian",
+      "era": "unknown",
+      "note": "Meaning '(young)woman'."
+    },
+    {
+      "form": "xkwe",
+      "language": "Unami",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Unami is an Algonquian language historically spoken by the southern Lenape people in present-day New Jersey, Pennsylvania, and Delaware. The Lenape, whose name translates to 'Original People' or 'Men of Men', inhabited the land they called Lenapehoking. Today, Unami is spoken only as a second language, with the last fluent speaker in the US, Edward Thompson, passing away in 2002. The language remains a vital part of the cultural heritage for the Delaware Tribe of Indians and other Lenape communities who have migrated to Ontario and Oklahoma.",
+  "facts": [
+    {
+      "text": "Unami is an Algonquian language initially spoken by southern Lenape people in the late 17th century and the early 18th century.",
+      "source_url": "https://en.wikipedia.org/wiki/Unami language"
+    },
+    {
+      "text": "The word xkwe comes from the Proto-Algonquian *eθkwe·wa, meaning '(young)woman'.",
+      "source_url": "https://en.wiktionary.org/wiki/xkwe#Unami"
+    },
+    {
+      "text": "The last fluent Unami speaker in the United States, Edward Thompson, died on August 31, 2002.",
+      "source_url": "https://en.wikipedia.org/wiki/Unami language"
+    }
+  ],
+  "related_english": [
+    "woman",
+    "lady",
+    "female"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — xkwe",
+      "url": "https://en.wiktionary.org/wiki/xkwe#Unami",
+      "license": "CC BY-SA 4.0",
+      "revid": 88299226
+    },
+    {
+      "title": "Wikipedia — Unami language",
+      "url": "https://en.wikipedia.org/wiki/Unami language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382400842
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

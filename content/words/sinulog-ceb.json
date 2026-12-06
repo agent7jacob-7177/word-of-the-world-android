@@ -1,0 +1,95 @@
+{
+  "id": "sinulog-ceb",
+  "word": "sinulog",
+  "transliteration": "sinulog",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a dance, often by candle vendors in Cebu, where performers brandish candles in the air while dancing and reciting a prayer",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Cebuano",
+    "native_name": "Bisayâ",
+    "iso639_3": "ceb",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 20 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 11.8,
+      "lon": 122.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sulog",
+      "language": "Cebuano",
+      "era": "unknown",
+      "note": "The root word meaning current or stream."
+    },
+    {
+      "stage": 2,
+      "form": "sinulog",
+      "language": "Cebuano",
+      "era": "unknown",
+      "note": "Formed by adding the suffix -in- to sulog, indicating the action of mimicking the current."
+    }
+  ],
+  "culture": "The word sinulog refers to a dance whose footwork mimics sea currents, performed during the Sinulog Festival in Cebu. This annual event, held on the third Sunday of January, is a major cultural and religious celebration honoring the Santo Niño. It is considered one of the largest festivals in the Philippines, attracting millions of attendees to Cebu City for street parties and religious processions. The dance itself is often performed by candle vendors who brandish candles while reciting prayers, linking the movement of the dance to the flow of water and spiritual devotion.",
+  "facts": [
+    {
+      "text": "The Sinulog Festival is an annual Filipino cultural and religious festival held on the third Sunday of January in Cebu province, with the center of activities being in Cebu City.",
+      "source_url": "https://en.wikipedia.org/wiki/Sinulog"
+    },
+    {
+      "text": "Cebuano is an Austronesian language spoken in the southern Philippines by the Visayan people, and other ethnic groups as a secondary language.",
+      "source_url": "https://en.wikipedia.org/wiki/Cebuano language"
+    },
+    {
+      "text": "The dance's footwork is said to be a mimicry of sea currents.",
+      "source_url": "https://en.wiktionary.org/wiki/sinulog#Cebuano"
+    }
+  ],
+  "related_english": [
+    "sinulog dance",
+    "Santo Niño festival",
+    "Cebuano language"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — sinulog",
+      "url": "https://en.wiktionary.org/wiki/sinulog#Cebuano",
+      "license": "CC BY-SA 4.0",
+      "revid": 58375378
+    },
+    {
+      "title": "Wikipedia — Cebuano language",
+      "url": "https://en.wikipedia.org/wiki/Cebuano language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384734242
+    },
+    {
+      "title": "Wikipedia — Sinulog",
+      "url": "https://en.wikipedia.org/wiki/Sinulog",
+      "license": "CC BY-SA 4.0",
+      "revid": 1378620633
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

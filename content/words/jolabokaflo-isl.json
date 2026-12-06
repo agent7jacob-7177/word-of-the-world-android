@@ -1,0 +1,102 @@
+{
+  "id": "jolabokaflo-isl",
+  "word": "jólabókaflóð",
+  "transliteration": "jólabókaflóð",
+  "ipa": "[ˈjouːlaˌpouːkaˌflouːð]",
+  "part_of_speech": "noun",
+  "meaning": "The Christmas book flood; the multitude of books available in shops in the weeks before Christmas in Iceland.",
+  "literal_meaning": "Christmas book flood",
+  "example": null,
+  "language": {
+    "name": "Icelandic",
+    "native_name": "íslenska",
+    "iso639_3": "isl",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "North Germanic",
+      "West Scandinavian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 390,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "IS",
+      "name": "Iceland",
+      "lat": 65.1,
+      "lon": -18.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "flóð",
+      "language": "Icelandic",
+      "era": "unknown",
+      "note": "From jól (“Christmas”)."
+    },
+    {
+      "stage": 2,
+      "form": "bók",
+      "language": "Icelandic",
+      "era": "unknown",
+      "note": "From bók (“book”)."
+    },
+    {
+      "stage": 3,
+      "form": "jól",
+      "language": "Icelandic",
+      "era": "unknown",
+      "note": "From flóð (“flood”)."
+    },
+    {
+      "stage": 4,
+      "form": "jólabókaflóð",
+      "language": "Icelandic",
+      "era": "unknown",
+      "note": "A compound of jól, bók, and flóð."
+    }
+  ],
+  "culture": "The term jólabókaflóð describes the phenomenon where most new books in Iceland are published in the weeks before Christmas, creating a multitude of books available in shops. This tradition is situated within the context of the Icelandic language, which is a North Germanic language spoken by approximately 390,000 people, primarily in Iceland. The language is noted for being deeply conservative, with its vocabulary retaining older forms. The country's language regulator maintains an active policy of coining new terms based on older Icelandic words rather than adopting loanwords. Additionally, the state-funded Árni Magnússon Institute for Icelandic Studies serves as a center for preserving medieval manuscripts and studying the language and its literature.",
+  "facts": [
+    {
+      "text": "Icelandic is a North Germanic language spoken by about 390,000 people, the vast majority of whom live in Iceland, where it is the national language.",
+      "source_url": "https://en.wikipedia.org/wiki/Icelandic language"
+    },
+    {
+      "text": "Icelandic vocabulary is deeply conservative, with the country's language regulator maintaining an active policy of coining terms based on older Icelandic words rather than directly taking in loanwords from other languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Icelandic language"
+    },
+    {
+      "text": "The Christmas book flood is the multitude of books available in shops in the weeks before Christmas in Iceland, where most new books are published at this time of year.",
+      "source_url": "https://en.wiktionary.org/wiki/jólabókaflóð#Icelandic"
+    }
+  ],
+  "related_english": [
+    "Christmas book flood"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — jólabókaflóð",
+      "url": "https://en.wiktionary.org/wiki/jólabókaflóð#Icelandic",
+      "license": "CC BY-SA 4.0",
+      "revid": 91425761
+    },
+    {
+      "title": "Wikipedia — Icelandic language",
+      "url": "https://en.wikipedia.org/wiki/Icelandic language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389388732
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

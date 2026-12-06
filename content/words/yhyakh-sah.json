@@ -1,0 +1,97 @@
+{
+  "id": "yhyakh-sah",
+  "word": "ыһыах",
+  "transliteration": "yhyakh",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "the Yhyakh, or Yakut/Sahka New Year (celebrated during the summer solstice)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Yakut",
+    "native_name": "Sakha",
+    "iso639_3": "sah",
+    "family_path": [
+      "Turkic",
+      "Siberian"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 450,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 62.0,
+      "lon": 96.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*sač-",
+      "language": "Proto-Turkic",
+      "era": "unknown",
+      "note": "The root from which the word is derived."
+    },
+    {
+      "stage": 2,
+      "form": "ыс (ïs)",
+      "language": "Yakut",
+      "era": "unknown",
+      "note": "An intermediate form in the development of the word."
+    },
+    {
+      "stage": 3,
+      "form": "ыһыах",
+      "language": "Yakut",
+      "era": "modern",
+      "note": "The modern word formed from ыс (ïs) + -ыах (-ïaq)."
+    }
+  ],
+  "culture": "Yhyakh is the traditional New Year festival of the Sakha people, celebrated on the summer solstice, typically on June 21st. It marks the rebirth of nature after the harsh Siberian winter and symbolizes the triumph of life. The celebration is a significant cultural event in the Sakha Republic, involving kumis and circle dances, reflecting the community's connection to the seasonal cycle and the renewal of the natural world.",
+  "facts": [
+    {
+      "text": "Yhyakh is the festival that celebrates the rebirth of nature after a hard winter, the triumph of life, and the beginning of a new year in the Sakha Republic.",
+      "source_url": "https://en.wikipedia.org/wiki/Yhyakh"
+    },
+    {
+      "text": "The historic celebration of Yhyakh is observed on the 21st June, the day of the summer solstice.",
+      "source_url": "https://en.wikipedia.org/wiki/Yhyakh"
+    }
+  ],
+  "related_english": [
+    "Yhyakh",
+    "Sakha New Year",
+    "summer solstice festival"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ыһыах",
+      "url": "https://en.wiktionary.org/wiki/ыһыах#Yakut",
+      "license": "CC BY-SA 4.0",
+      "revid": 87933772
+    },
+    {
+      "title": "Wikipedia — Yakut language",
+      "url": "https://en.wikipedia.org/wiki/Yakut language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388890725
+    },
+    {
+      "title": "Wikipedia — Yhyakh",
+      "url": "https://en.wikipedia.org/wiki/Yhyakh",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382179514
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

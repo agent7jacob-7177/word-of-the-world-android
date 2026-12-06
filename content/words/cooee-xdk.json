@@ -1,0 +1,101 @@
+{
+  "id": "cooee-xdk",
+  "word": "cooee",
+  "transliteration": "cooee",
+  "ipa": "/ˈkuːʷiː/",
+  "part_of_speech": "noun",
+  "meaning": "A long, loud call used to attract attention when at a distance, mainly done in the Australian bush; also refers to a short distance or hailing distance.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "English",
+    "native_name": "English",
+    "iso639_3": "xdk",
+    "family_path": [
+      "Pama–Nyungan",
+      "Yuin–Kuric",
+      "Yora"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "AU",
+      "name": "Australia",
+      "lat": -25.7,
+      "lon": 134.5
+    }
+  ],
+  "continent": "Oceania",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "guuu-wi",
+      "language": "Dharug",
+      "era": "unknown",
+      "note": "Borrowed from Dharug guuu-wi."
+    },
+    {
+      "stage": 2,
+      "form": "cooee",
+      "language": "English",
+      "era": "late 18th century",
+      "note": "Adopted into English by white settlers in Australia from 1790."
+    }
+  ],
+  "culture": "The word cooee originates from the Dharug language of Aboriginal Australians in the Sydney area. Aboriginal people used the call to communicate with another person at a distance, typically expressing it as a long loud call ending on a shrill rising inflection on the 'ee'. The call was later adopted by colonial settlers and was widely used as a signal, especially in the bush. It means \"come here\" and has now become widely used in Australia as a call over distances. When done correctly, a cooee call can carry over a considerable distance and is distinct amongst the natural sounds of the bush. The distance one's cooee call travels can be a matter of competitive pride. It is also known as a call of help.",
+  "facts": [
+    {
+      "text": "The word cooee originates from the Dharug language of Aboriginal Australians in the Sydney area.",
+      "source_url": "https://en.wikipedia.org/wiki/Cooee"
+    },
+    {
+      "text": "The call was adopted by colonial settlers and widely used as a signal, especially in the bush.",
+      "source_url": "https://en.wikipedia.org/wiki/Cooee"
+    },
+    {
+      "text": "The distance one's cooee call travels can be a matter of competitive pride.",
+      "source_url": "https://en.wikipedia.org/wiki/Cooee"
+    },
+    {
+      "text": "The term was borrowed from Dharug guuu-wi and adopted into English by white settlers in Australia from 1790.",
+      "source_url": "https://en.wiktionary.org/wiki/cooee#English"
+    }
+  ],
+  "related_english": [
+    "call",
+    "shout",
+    "hail"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — cooee",
+      "url": "https://en.wiktionary.org/wiki/cooee#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 93686405
+    },
+    {
+      "title": "Wikipedia — Dharug language",
+      "url": "https://en.wikipedia.org/wiki/Dharug language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387871440
+    },
+    {
+      "title": "Wikipedia — Cooee",
+      "url": "https://en.wikipedia.org/wiki/Cooee",
+      "license": "CC BY-SA 4.0",
+      "revid": 1367469366
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

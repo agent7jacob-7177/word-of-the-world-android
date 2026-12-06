@@ -1,0 +1,87 @@
+{
+  "id": "wai-tha",
+  "word": "ไหว้",
+  "transliteration": "wâi",
+  "ipa": "/waːj˥˩/",
+  "part_of_speech": "verb",
+  "meaning": "to perform a wai; to pay respect, with or as if with a wai; to have respect or reverence (for); to make an earnest entreaty; to worship",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso639_3": "tha",
+    "family_path": [
+      "Kra–Dai",
+      "Tai"
+    ],
+    "script": "Thai",
+    "speakers_approx": "about 27 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TH",
+      "name": "Thailand",
+      "lat": 15.0,
+      "lon": 101.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "MC peajH peajH",
+      "language": "Middle Chinese",
+      "era": "unknown",
+      "note": "Middle Chinese MC peajH peajH."
+    },
+    {
+      "stage": 2,
+      "form": "ไหว้",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "Compare Lao ໄຫວ້, Lü Shan ဝႆႈ, Vietnamese vái."
+    }
+  ],
+  "culture": "The word wai refers to a specific cultural gesture in Thailand involving pressing the palms together, often accompanied by a bow. This expression of respect or reverence is directed toward people of higher status, sacred figures, or objects. The gesture carries its own etiquette, making it a significant social marker in Thai interactions. Thai is the sole official language of Thailand and is spoken by over 70 million people. It is a tonal and analytic language with a complex orthography, serving as the primary medium for education, media, and government across the country.",
+  "facts": [
+    {
+      "text": "Thai is the sole official language of Thailand and is spoken by over 70 million people in the country as of 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "The wai is an expression of respect or reverence by pressing the palms together, accompanied by a bow if rendered to a person of higher status or to a sacred figure or object.",
+      "source_url": "https://en.wiktionary.org/wiki/ไหว้#Thai"
+    }
+  ],
+  "related_english": [
+    "wai",
+    "bow",
+    "pay respect",
+    "worship"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ไหว้",
+      "url": "https://en.wiktionary.org/wiki/ไหว้#Thai",
+      "license": "CC BY-SA 4.0",
+      "revid": 91481254
+    },
+    {
+      "title": "Wikipedia — Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386888127
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

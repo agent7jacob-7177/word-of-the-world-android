@@ -1,0 +1,85 @@
+{
+  "id": "voorpret-nld",
+  "word": "voorpret",
+  "transliteration": "voorpret",
+  "ipa": "/ˈvoːr.prɛt/",
+  "part_of_speech": "noun",
+  "meaning": "joy or pleasure ahead and in anticipation of the actual fun event",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Dutch",
+    "native_name": "Nederlands",
+    "iso639_3": "nld",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 30 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "NL",
+      "name": "Netherlands",
+      "lat": 52.3,
+      "lon": 5.5
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "voor",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "From voor + pret."
+    },
+    {
+      "stage": 2,
+      "form": "pret",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Voorpret is a Dutch word, belonging to the West Germanic language family. Dutch is spoken by approximately 25 million people as a first language and 5 million as a second language, primarily in the Netherlands and Flanders. It is the third most spoken Germanic language and was an official language of South Africa until 1925. Dutch is closely related to German and English, sharing features like the survival of grammatical genders and the use of modal particles, while having largely abandoned the subjunctive mood. The vocabulary is mostly Germanic with some Romance loans.",
+  "facts": [
+    {
+      "text": "The word voorpret is defined as joy or pleasure ahead and in anticipation of the actual fun event.",
+      "source_url": "https://en.wiktionary.org/wiki/voorpret#Dutch"
+    },
+    {
+      "text": "The etymology of voorpret is from voor + pret.",
+      "source_url": "https://en.wiktionary.org/wiki/voorpret#Dutch"
+    }
+  ],
+  "related_english": [
+    "anticipation",
+    "pre-fun",
+    "hype"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — voorpret",
+      "url": "https://en.wiktionary.org/wiki/voorpret#Dutch",
+      "license": "CC BY-SA 4.0",
+      "revid": 81755313
+    },
+    {
+      "title": "Wikipedia — Dutch language",
+      "url": "https://en.wikipedia.org/wiki/Dutch language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385405076
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

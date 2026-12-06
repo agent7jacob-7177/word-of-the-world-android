@@ -1,0 +1,88 @@
+{
+  "id": "yapa-spa",
+  "word": "yapa",
+  "transliteration": "yapa",
+  "ipa": "/ˈʝapa/",
+  "part_of_speech": "noun",
+  "meaning": "something that is added, especially something that a merchant gives to a buyer to complete the amount requested, or something extra given as a bonus; a gratuity, lagniappe",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PE",
+      "name": "Peru",
+      "lat": -9.2,
+      "lon": -74.4
+    }
+  ],
+  "continent": "South America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "yapay",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "The Spanish word yapa was borrowed from Quechua yapay."
+    },
+    {
+      "form": "yapa",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word yapa reflects a cultural practice in parts of South America, particularly Peru, where merchants often give a small extra item or bonus to a buyer to complete a requested amount. This practice adds a layer of generosity to commercial transactions, turning a simple exchange into a gesture of goodwill. The term captures the concept of a gratuity or lagniappe, highlighting the social value placed on these small, unexpected additions in daily life. It is a colloquial term that remains relevant in local markets and shops, preserving a linguistic link to the Quechua language from which it originated.",
+  "facts": [
+    {
+      "text": "Yapa is a colloquial term in Peru referring to something added, especially something a merchant gives to a buyer to complete the amount requested or as a bonus.",
+      "source_url": "https://en.wiktionary.org/wiki/yapa#Spanish"
+    },
+    {
+      "text": "The Spanish word yapa was borrowed from the Quechua word yapay.",
+      "source_url": "https://en.wiktionary.org/wiki/yapa#Spanish"
+    }
+  ],
+  "related_english": [
+    "lagniappe",
+    "gratuity",
+    "bonus"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — yapa",
+      "url": "https://en.wiktionary.org/wiki/yapa#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93452483
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

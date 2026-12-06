@@ -1,0 +1,86 @@
+{
+  "id": "shyrdak-kir",
+  "word": "шырдак",
+  "transliteration": "shyrdak",
+  "ipa": "[ʃɯrˈdɑq]",
+  "part_of_speech": "noun",
+  "meaning": "shyrdak, a colourful stitched felt rug, traditionally hand-made in Central Asia.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kyrgyz",
+    "native_name": "Кыргызча",
+    "iso639_3": "kir",
+    "family_path": [
+      "Turkic",
+      "Kipchak"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 5.6 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KG",
+      "name": "Kyrgyzstan",
+      "lat": 41.5,
+      "lon": 74.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "шырдак",
+      "language": "Kyrgyz",
+      "era": "unknown",
+      "note": "Cognate with Kazakh сырмақ (sırmaq), Southern Altai ширдек (širdek, “felt rug”), and Mongolian ширдэг (širdeg)."
+    }
+  ],
+  "culture": "The shyrdak is a traditional stitched felt floor and wallcovering, usually handmade in Central Asia. Kazakhs and Kyrgyz people alike traditionally make these items, with the tradition kept alive especially in Kyrgyzstan, where products are also sold to tourists. In 2012, Kyrgyz felt carpets ala-kiyiz and shyrdak were inscribed into the UNESCO List of Intangible Cultural Heritage of Humanity in need of urgent protection, highlighting their cultural significance.",
+  "facts": [
+    {
+      "text": "A shyrdak is a stitched, and often colourful felt floor and wallcovering, usually handmade in Central Asia.",
+      "source_url": "https://en.wikipedia.org/wiki/Shyrdak"
+    },
+    {
+      "text": "Kazakhs and Kyrgyz people alike traditionally make shyrdaks, and most especially in Kyrgyzstan the tradition is kept alive, with products also sold to tourists.",
+      "source_url": "https://en.wikipedia.org/wiki/Shyrdak"
+    },
+    {
+      "text": "In 2012, Kyrgyz felt carpets ala-kiyiz and shyrdak were inscribed into the UNESCO List of Intangible Cultural Heritage of Humanity in need of urgent protection.",
+      "source_url": "https://en.wikipedia.org/wiki/Shyrdak"
+    }
+  ],
+  "related_english": [
+    "felt rug",
+    "stitched felt"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — шырдак",
+      "url": "https://en.wiktionary.org/wiki/шырдак#Kyrgyz",
+      "license": "CC BY-SA 4.0",
+      "revid": 93780366
+    },
+    {
+      "title": "Wikipedia — Kyrgyz language",
+      "url": "https://en.wikipedia.org/wiki/Kyrgyz language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1362682560
+    },
+    {
+      "title": "Wikipedia — Shyrdak",
+      "url": "https://en.wikipedia.org/wiki/Shyrdak",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386590496
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

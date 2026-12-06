@@ -1,0 +1,107 @@
+{
+  "id": "hammam-ary",
+  "word": "حمام",
+  "transliteration": "ḥammām",
+  "ipa": "/ħam.maːm/",
+  "part_of_speech": "noun",
+  "meaning": "bath, bathroom; bathhouse, spa; dove, pigeon",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Moroccan Arabic",
+    "native_name": "العربية المغربية الدارجة",
+    "iso639_3": "ary",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Arabic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 31 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MA",
+      "name": "Morocco",
+      "lat": 29.9,
+      "lon": -8.4
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ḥamām",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Inherited from Arabic ḥamām, meaning dove or pigeon."
+    },
+    {
+      "stage": 2,
+      "form": "ḥammām",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Derived from Arabic ḥammām, meaning bath or bathhouse."
+    },
+    {
+      "stage": 3,
+      "form": "ḥammām",
+      "language": "Moroccan Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Arabic ḥammām, retaining meanings of bathhouse and pigeon."
+    }
+  ],
+  "culture": "The word hammam refers to a traditional steam bath or public bathhouse, a prominent feature in the culture of the Muslim world. These bathhouses were inherited from the model of Roman thermae and served both religious and civic purposes, providing for ritual ablutions and general hygiene. Historically found across the Middle East, North Africa, and Southern Europe, hammams evolved from Roman and Greek layouts, featuring a sequence of undressing, cold, warm, and hot rooms. In Morocco, where Moroccan Arabic is the predominant spoken language, the hammam remains a significant social institution, reflecting the region's historical connections to Islamic bathhouse traditions.",
+  "facts": [
+    {
+      "text": "Moroccan Arabic is the dialectal, vernacular form of Arabic spoken in Morocco and is mutually intelligible to some extent with Algerian Arabic.",
+      "source_url": "https://en.wikipedia.org/wiki/Moroccan Arabic"
+    },
+    {
+      "text": "A hammam is a type of steam bath or place of public bathing associated with the Islamic world, serving religious and civic needs.",
+      "source_url": "https://en.wikipedia.org/wiki/Hammam"
+    },
+    {
+      "text": "The word hammam in Moroccan Arabic is inherited from Arabic and means bath, bathroom, bathhouse, spa, dove, or pigeon.",
+      "source_url": "https://en.wiktionary.org/wiki/حمام#Moroccan Arabic"
+    },
+    {
+      "text": "Moroccan Arabic is the predominant spoken language in Morocco, used in television entertainment, cinema, and commercial advertising.",
+      "source_url": "https://en.wikipedia.org/wiki/Moroccan Arabic"
+    }
+  ],
+  "related_english": [
+    "bathhouse",
+    "spa",
+    "pigeon",
+    "dove"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — حمام",
+      "url": "https://en.wiktionary.org/wiki/حمام#Moroccan Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 94582590
+    },
+    {
+      "title": "Wikipedia — Moroccan Arabic",
+      "url": "https://en.wikipedia.org/wiki/Moroccan Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389078777
+    },
+    {
+      "title": "Wikipedia — Hammam",
+      "url": "https://en.wikipedia.org/wiki/Hammam",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387085997
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

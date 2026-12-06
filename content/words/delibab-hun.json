@@ -1,0 +1,97 @@
+{
+  "id": "delibab-hun",
+  "word": "délibáb",
+  "transliteration": "délibáb",
+  "ipa": "[ˈdeːlibaːb]",
+  "part_of_speech": "noun",
+  "meaning": "mirage, Fata Morgana",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hungarian",
+    "native_name": "Magyar",
+    "iso639_3": "hun",
+    "family_path": [
+      "Uralic",
+      "Ugric"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 14 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HU",
+      "name": "Hungary",
+      "lat": 47.2,
+      "lon": 19.4
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bába",
+      "language": "Hungarian",
+      "era": "unknown",
+      "note": "From déli + báb."
+    },
+    {
+      "stage": 2,
+      "form": "báb",
+      "language": "Hungarian",
+      "era": "unknown",
+      "note": "The second element is perhaps shortened from bába (\"witch\")."
+    },
+    {
+      "stage": 3,
+      "form": "déli",
+      "language": "Hungarian",
+      "era": "unknown",
+      "note": "The first element of the compound, meaning 'afternoon' or 'south'."
+    },
+    {
+      "stage": 4,
+      "form": "délibáb",
+      "language": "Hungarian",
+      "era": "unknown",
+      "note": "The modern compound word formed from déli and báb."
+    }
+  ],
+  "culture": "Hungarian, or Magyar, is a Ugric language of the Uralic language family spoken in Hungary and parts of several neighboring countries. It is the official language of Hungary and one of the 24 official languages of the European Union. Outside Hungary, it is also spoken by Hungarian communities in southern Slovakia, western Ukraine, central and western Romania, northern Serbia, northern Croatia, northeastern Slovenia, and eastern Austria. It is also spoken by Hungarian diaspora communities worldwide, especially in North America and Israel. With 14 million speakers, it is the Uralic family's most widely spoken language.",
+  "facts": [
+    {
+      "text": "Délibáb is a Hungarian word meaning mirage or Fata Morgana.",
+      "source_url": "https://en.wiktionary.org/wiki/délibáb#Hungarian"
+    },
+    {
+      "text": "The etymology of délibáb is from déli + báb, the second element is perhaps shortened from bába (\"witch\").",
+      "source_url": "https://en.wiktionary.org/wiki/délibáb#Hungarian"
+    }
+  ],
+  "related_english": [
+    "mirage",
+    "Fata Morgana"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — délibáb",
+      "url": "https://en.wiktionary.org/wiki/délibáb#Hungarian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92174312
+    },
+    {
+      "title": "Wikipedia — Hungarian language",
+      "url": "https://en.wikipedia.org/wiki/Hungarian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389384345
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}
