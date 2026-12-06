@@ -4,7 +4,7 @@
   "transliteration": "gunalchéesh",
   "ipa": "/kù.nàɬ.t͡ʃʰíːʃʰ/",
   "part_of_speech": "noun",
-  "meaning": "thanks, thank you",
+  "meaning": "Thank you; an expression of thanks",
   "literal_meaning": "it's not easy to get for oneself",
   "example": null,
   "language": {
@@ -20,9 +20,9 @@
   "regions": [
     {
       "country_iso2": "US",
-      "name": "United States",
-      "lat": 45.7,
-      "lon": -112.6
+      "name": "Southeast Alaska",
+      "lat": 58.3,
+      "lon": -134.4
     }
   ],
   "continent": "North America",
@@ -36,23 +36,15 @@
       "note": "A verbal noun literally meaning \"it's not easy to get for oneself\"."
     }
   ],
-  "culture": "The Tlingit language is indigenous to Southeast Alaska and Western Canada and is spoken by the Tlingit people. It is classified as an endangered language, with native speakers estimated at perhaps only 100 elders. The language forms an independent branch of the Na-Dene family and is known for its unusual phonology and morphological complexity. Historically, Russian Orthodox missionaries developed the first written version using the Cyrillic script. Following the Alaska Purchase, language use was suppressed by the U.S. government, but preservation and revitalization programs have been introduced since the 20th century to support the community.",
+  "culture": "Gunalchéesh is how Tlingit speakers say 'thank you'. Grammatically it is a verbal noun, and taken literally it means 'it's not easy to get for oneself'. Tlingit is indigenous to Southeast Alaska and Western Canada and is spoken by the Tlingit people. It is an endangered language: after the Alaska Purchase its use was suppressed by the United States government, and today it is spoken natively by perhaps only 100 elders, although several revitalization and second-language programs run in Southeast Alaska.",
   "facts": [
     {
-      "text": "Tlingit is an endangered language indigenous to Southeast Alaska and Western Canada spoken by the Tlingit people.",
-      "source_url": "https://en.wikipedia.org/wiki/Tlingit language"
+      "text": "The word gunalchéesh is a verbal noun literally meaning \"it's not easy to get for oneself\".",
+      "source_url": "https://en.wiktionary.org/wiki/gunalchéesh#Tlingit"
     },
     {
       "text": "Tlingit is generally agreed to form an independent branch of the Na-Dene language family.",
       "source_url": "https://en.wikipedia.org/wiki/Tlingit language"
-    },
-    {
-      "text": "Tlingit is spoken natively by perhaps only 100 elders.",
-      "source_url": "https://en.wikipedia.org/wiki/Tlingit language"
-    },
-    {
-      "text": "The word gunalchéesh is a verbal noun literally meaning \"it's not easy to get for oneself\".",
-      "source_url": "https://en.wiktionary.org/wiki/gunalchéesh#Tlingit"
     }
   ],
   "related_english": [
@@ -74,10 +66,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

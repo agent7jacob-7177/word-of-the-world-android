@@ -4,7 +4,7 @@
   "transliteration": "vy'a",
   "ipa": "-a",
   "part_of_speech": "noun",
-  "meaning": "happiness; joy",
+  "meaning": "Happiness or joy",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -31,21 +31,17 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "by'ar",
-      "language": "Old Tupi",
+      "form": "vy'a",
+      "language": "Paraguayan Guarani",
       "era": "unknown",
-      "note": "Cognate with Old Tupi by'ar."
+      "note": "Wiktionary gives no source, only the cognate Old Tupi by'ar."
     }
   ],
-  "culture": "Guarani (avañe'ẽ) is a Tupian language belonging to the Tupi–Guarani branch of South America. It is one of the two official languages of Paraguay, alongside Spanish, and is spoken by the majority of the population, with half of the rural population being monolingual speakers. It is one of the most widely spoken Native American languages, with over four million speakers across the region. This situation is unique among American languages; while language shift towards European colonial languages is nearly universal in the Western Hemisphere, Paraguayans have maintained their traditional language while also adopting Spanish. It is the indigenous language most widely spoken amongst non-indigenous communities in South America. The name \"Guarani\" generally refers to the official language of Paraguay, which is part of a dialect chain whose components are also often called Guarani.",
+  "culture": "Vy'a is the Paraguayan Guarani word for happiness and joy, and Wiktionary gives Old Tupi by'ar as a cognate. Guarani, natively avañe'ẽ, is a Tupian language of the Tupi–Guarani branch. It is one of the two official languages of Paraguay, along with Spanish, and is spoken by most of the population; half of the rural population speak only Guarani. This is unusual in the Americas, where a shift to European colonial languages has otherwise been nearly universal, but Paraguayans have kept their traditional language while also adopting Spanish.",
   "facts": [
     {
-      "text": "Guarani is a Tupian language belonging to the Tupi–Guarani branch of South America and is one of the two official languages of Paraguay.",
-      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
-    },
-    {
-      "text": "It is unique among American languages because Paraguayans have maintained their traditional language while adopting Spanish, unlike the nearly universal language shift towards European colonial languages in the Western Hemisphere.",
-      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
+      "text": "The Paraguayan Guarani word vy'a is cognate with Old Tupi by'ar.",
+      "source_url": "https://en.wiktionary.org/wiki/vy'a#Paraguayan Guarani"
     },
     {
       "text": "Guarani is the indigenous language most widely spoken amongst non-indigenous communities in South America, with over four million speakers across these regions.",
@@ -71,10 +67,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

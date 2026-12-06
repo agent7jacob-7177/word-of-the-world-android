@@ -4,7 +4,7 @@
   "transliteration": "heshima",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "honour, dignity, respect",
+  "meaning": "Honour, dignity or respect",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -56,19 +56,15 @@
       "stage": 2
     }
   ],
-  "culture": "Swahili, also known as Kiswahili, is a Bantu language primarily spoken along the East African coast and adjacent littoral islands in Tanzania, Kenya, and Mozambique. The language has a rich history of contact with Arab, Portuguese, English, and German speakers, resulting in significant loanwords, particularly from Arabic, which accounts for about 40% of its vocabulary. Swahili serves as a lingua franca in the African Great Lakes region and East and Southern Africa. It is an official language of the East African Community and a working language of the African Union and the Southern African Development Community. The United Nations designated July 7 as Swahili Language Day to commemorate its role in Tanganyikan independence struggles.",
+  "culture": "Heshima is the Swahili word for honour and dignity, and it is also used for respect. It was borrowed from Arabic حِشْمَة (ḥišma) and is one of the many Arabic loanwords in Swahili: about 40% of the vocabulary comes from Arabic, including the name of the language itself, from an Arabic word meaning 'of the coasts'. Swahili is a Bantu language originally spoken by the Swahili people of Tanzania, Kenya and Mozambique, and today it is a lingua franca across the African Great Lakes region and East and Southern Africa.",
   "facts": [
-    {
-      "text": "Swahili is a Bantu language originally spoken by the Swahili people, primarily in Tanzania, Kenya, and Mozambique.",
-      "source_url": "https://en.wikipedia.org/wiki/Swahili"
-    },
-    {
-      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, dating from the era of contact between Arab slave traders and Bantu inhabitants.",
-      "source_url": "https://en.wikipedia.org/wiki/Swahili"
-    },
     {
       "text": "Heshima is borrowed from Arabic حِشْمَة (ḥišma) and means honour, dignity, or respect.",
       "source_url": "https://en.wiktionary.org/wiki/heshima#Swahili"
+    },
+    {
+      "text": "Swahili is one of the working languages of the African Union and of the Southern African Development Community.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
     }
   ],
   "related_english": [
@@ -91,10 +87,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

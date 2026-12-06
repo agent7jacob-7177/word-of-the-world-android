@@ -349,3 +349,10 @@ def test_row_country_always_in_regions():
     out = draft_mod.force_fields({"regions": [{"country_iso2": "US", "name": "Hawaii"}]}, raw, row, "m")
     assert [r["country_iso2"] for r in out["regions"]] == ["FM", "US"]
     assert out["regions"][0]["name"] == "Micronesia"
+
+
+def test_fiji_centroid_is_not_the_antimeridian_average():
+    import tools.content.draft as draft_mod
+
+    lon, lat = draft_mod._centroid("FJ")
+    assert 177 < lon < 179 and -19 < lat < -17

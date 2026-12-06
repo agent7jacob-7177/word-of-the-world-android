@@ -4,7 +4,7 @@
   "transliteration": "ūr",
   "ipa": "/uːɾ/",
   "part_of_speech": "noun",
-  "meaning": "city, town, village, place, locality",
+  "meaning": "A village, town or city; a place where people live.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -56,18 +56,14 @@
       "note": "Modern form."
     }
   ],
-  "culture": "Tamil is one of the longest-surviving classical languages in the world, with literary works like Sangam literature consisting of over 2,000 poems. The word ஊர் (ūr) is an ancient Dravidian term referring to a village, town, or city, reflecting the deep historical connection between the language and settlement patterns in South Asia. Tamil was historically the lingua franca for early maritime traders in South India, with inscriptions found as far as Indonesia, Thailand, and Egypt. Today, it is an official language in the Indian state of Tamil Nadu and the union territory of Puducherry, as well as in Sri Lanka and Singapore, where it is spoken by concentrated communities.",
+  "culture": "Ūr (ஊர்) is the Tamil word for a village, town or city, or more generally a place or locality; it can also mean a habitation or dwelling. It is inherited from Proto-Dravidian *ūr, 'village, habitation', and is first attested in Old Tamil. Tamil is a Dravidian language spoken by the Tamil people of South Asia, who are concentrated in Tamil Nadu and Pondicherry in India and in the Northern and Eastern Provinces of Sri Lanka. It is one of the longest-surviving classical languages in the world, attested since c. 300 BCE, and is an official language of Tamil Nadu, Puducherry, Sri Lanka and Singapore.",
   "facts": [
     {
-      "text": "Tamil is a Dravidian language spoken by the Tamil people of South Asia, concentrated in Tamil Nadu and Pondicherry in India and the Northern and Eastern Provinces in Sri Lanka.",
-      "source_url": "https://en.wikipedia.org/wiki/Tamil language"
-    },
-    {
-      "text": "Tamil is one of the longest-surviving classical languages in the world, attested since c. 300 BCE.",
-      "source_url": "https://en.wikipedia.org/wiki/Tamil language"
-    },
-    {
       "text": "The word ஊர் (ūr) is inherited from Proto-Dravidian *ūr meaning 'village, habitation' and was first attested in Old Tamil.",
+      "source_url": "https://en.wiktionary.org/wiki/ஊர்#Tamil"
+    },
+    {
+      "text": "Ūr has cognates across the Dravidian languages, including Kannada, Telugu and Tulu ūru, Malayalam ūrŭ and Brahui urā.",
       "source_url": "https://en.wiktionary.org/wiki/ஊர்#Tamil"
     },
     {
@@ -96,10 +92,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

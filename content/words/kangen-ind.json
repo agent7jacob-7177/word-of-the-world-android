@@ -4,7 +4,7 @@
   "transliteration": "kangen",
   "ipa": "/ˈkaŋən/",
   "part_of_speech": "adjective",
-  "meaning": "desirous, feeling desire; eagerly wishing; eager to obtain",
+  "meaning": "Feeling desire; eagerly wishing for something or eager to obtain it.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -16,7 +16,7 @@
       "Malay"
     ],
     "script": "Latin",
-    "speakers_approx": "about 290 million"
+    "speakers_approx": "about 80 million"
   },
   "regions": [
     {
@@ -44,7 +44,7 @@
       "note": "Adopted into Indonesian, cognate to Balinese kangen, and analyzed by surface analysis as ke- + angan."
     }
   ],
-  "culture": "The word kangen is used in Indonesian to express the feeling of missing someone or longing for them. It is a common term in daily communication across the Indonesian archipelago. Indonesian is the official language of Indonesia, a standardized variety of Malay used as a lingua franca. The vocabulary has been influenced by regional languages like Javanese, from which kangen is borrowed, as well as other local languages and foreign influences. Most Indonesians are fluent in Indonesian and often speak indigenous local languages at home.",
+  "culture": "Kangen is a colloquial Indonesian word for feeling desire or eagerly wishing for something. It comes from Javanese kangen and is cognate with Balinese kangen; within Indonesian it can also be analysed as ke- + angan. Javanese is the regional language that has influenced Indonesian vocabulary most, followed by Minangkabau, Sundanese, Madurese and others. Indonesian, a standardized variety of Malay, is the official and national language of Indonesia, and most Indonesians also speak at least one of more than 700 local languages, such as Javanese or Sundanese, at home.",
   "facts": [
     {
       "text": "Kangen is a colloquial Indonesian adjective meaning desirous, feeling desire, or eagerly wishing.",
@@ -53,20 +53,12 @@
     {
       "text": "The word is borrowed from Javanese and is cognate to the Balinese word kangen.",
       "source_url": "https://en.wiktionary.org/wiki/kangen#Indonesian"
-    },
-    {
-      "text": "Indonesian is the official and national language of Indonesia, with over 290 million inhabitants in the country.",
-      "source_url": "https://en.wikipedia.org/wiki/Indonesian language"
-    },
-    {
-      "text": "The Indonesian vocabulary has been significantly influenced by regional languages, most notably Javanese.",
-      "source_url": "https://en.wikipedia.org/wiki/Indonesian language"
     }
   ],
   "related_english": [
-    "missing someone",
-    "longing",
-    "yearning"
+    "desire",
+    "eager",
+    "wish"
   ],
   "sources": [
     {
@@ -80,19 +72,13 @@
       "url": "https://en.wikipedia.org/wiki/Indonesian language",
       "license": "CC BY-SA 4.0",
       "revid": 1389722275
-    },
-    {
-      "title": "Wikipedia — Kangen",
-      "url": "https://en.wikipedia.org/wiki/Kangen",
-      "license": "CC BY-SA 4.0",
-      "revid": 1337557273
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

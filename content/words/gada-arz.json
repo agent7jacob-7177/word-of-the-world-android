@@ -4,7 +4,7 @@
   "transliteration": "gadaʕ",
   "ipa": "/ɡa.daʕ/",
   "part_of_speech": "adjective",
-  "meaning": "chivalrous, noble; brave, heroic",
+  "meaning": "Chivalrous, noble and brave",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -33,17 +33,13 @@
     {
       "stage": 1,
       "form": "جدع",
-      "language": "Arabic",
+      "language": "Egyptian Arabic",
       "era": "unknown",
-      "note": ""
+      "note": "Wiktionary does not yet give an etymology for this word."
     }
   ],
-  "culture": "Egyptian Arabic, locally known as Masri, is the most widely spoken vernacular Arabic variety in Egypt and part of the Afro-Asiatic language family. Originating in the Nile Delta, it is understood across most Arabic-speaking countries due to the broad influence of Egyptian cinema and music. While primarily spoken, its written form appears in novels, plays, comics, and advertising. The language's vocabulary and structure are influenced by Coptic, Turkish, and European languages like French and English.",
+  "culture": "جدع (gadaʕ, pronounced [ˈɡædæʕ]) is an Egyptian Arabic adjective for someone chivalrous and noble, or brave and heroic. Wiktionary does not yet give an etymology for it. Egyptian Arabic, locally known as Masri and also called Cairene Arabic, is the most widely spoken vernacular Arabic variety in Egypt and originated in the Nile Delta in Lower Egypt. It is mainly a spoken language, but its written form is used in novels, plays and poems, as well as in comics, advertising and transcriptions of popular songs, almost always in the Arabic alphabet.",
   "facts": [
-    {
-      "text": "Egyptian Arabic is locally known as Masri and is the most widely spoken vernacular Arabic variety in Egypt.",
-      "source_url": "https://en.wikipedia.org/wiki/Egyptian Arabic"
-    },
     {
       "text": "The word جدع (gadaʕ) means chivalrous, noble, brave, or heroic in Egyptian Arabic.",
       "source_url": "https://en.wiktionary.org/wiki/جدع#Egyptian Arabic"
@@ -74,10 +70,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

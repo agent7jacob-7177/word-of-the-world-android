@@ -4,7 +4,7 @@
   "transliteration": "milonga",
   "ipa": "/miˈlonɡa/",
   "part_of_speech": "noun",
-  "meaning": "A musical genre and dance from the Río de la Plata region; colloquially, a lie or falsehood",
+  "meaning": "A musical genre and dance from the Río de la Plata region, considered a precursor of the tango",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -49,24 +49,24 @@
       "form": "milonga",
       "language": "Portuguese",
       "era": "unknown",
-      "note": "The word appears in Portuguese, possibly borrowed from African origins, before entering Spanish."
+      "note": "The related Portuguese word; both are perhaps ultimately of African origin."
     },
     {
       "stage": 3,
       "form": "milonga",
       "language": "Spanish",
       "era": "unknown",
-      "note": "The modern Spanish word, related to the Portuguese form, retaining meanings of a dance, music, and colloquially a lie."
+      "note": "The modern Spanish word, naming a music and a dance, and colloquially a lie."
     }
   ],
-  "culture": "The milonga is a musical genre and dance that originated in the Río de la Plata areas of Argentina, Uruguay, and the Brazilian state of Rio Grande do Sul. It is considered a precursor to the tango. The rhythm is described as an 'excited habanera' where the tempo is doubled, creating a strong, waltz-like feel. Historically, Argentine milonga was particularly popular among Afro-Argentines in Buenos Aires at the turn of the 20th century, with some composers attributing its rhythms to African influences like candombe. In Spanish, the term also carries a colloquial meaning of 'a lie or falsehood', reflecting the word's diverse cultural and linguistic footprint.",
+  "culture": "Milonga is a musical genre that originated in the Río de la Plata areas of Argentina, Uruguay and the Brazilian state of Rio Grande do Sul, and it also names the dance. It is considered a precursor of the tango, and it may or may not be sung. Milonga has been called 'an excited habanera': the tempo was doubled and all four notes became strong, giving an almost waltz-like feel, one-two-three (four). Over time, dance steps and other musical influences were added, contributing to the creation of tango. In colloquial Spanish, milonga can also mean a lie or a falsehood.",
   "facts": [
     {
       "text": "Milonga is a musical genre that originated in the Río de la Plata areas of Argentina, Uruguay, and the Brazilian state of Rio Grande do Sul.",
       "source_url": "https://en.wikipedia.org/wiki/Milonga_(music)"
     },
     {
-      "text": "The milonga derives from various African rhythms such as candombe and was particularly popular among Afro-Argentines in Buenos Aires at the turn of the 20th century.",
+      "text": "According to the composer Gabino Ezeiza, the milonga derives from African rhythms such as candombe; it was particularly popular among Afro-Argentines in Buenos Aires at the turn of the 20th century.",
       "source_url": "https://en.wikipedia.org/wiki/Milonga_(music)"
     },
     {
@@ -100,10 +100,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

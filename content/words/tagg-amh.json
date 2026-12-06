@@ -4,7 +4,7 @@
   "transliteration": "ṭäǧǧ",
   "ipa": "/ˈtʼəd͡ʒ/",
   "part_of_speech": "noun",
-  "meaning": "mead (noun)",
+  "meaning": "Mead (the drink).",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -37,14 +37,10 @@
       "note": ""
     }
   ],
-  "culture": "The word ጠጅ (ṭäǧǧ) is an Amharic term defined simply as mead. Amharic is an Ethio-Semitic language within the Semitic branch of the Afroasiatic family. It is spoken as a first language by the Habesha Amhara people and serves as a lingua franca for metropolitan populations across Ethiopia. The language functions as the official working language of the Ethiopian federal government and several federal regions. With over 33.7 million mother-tongue speakers and more than 25.1 million second-language speakers, it is the most widely spoken language in Ethiopia and the second most widely spoken Semitic language globally. It is written using the Ethiopic script, an abugida system where consonant-vowel sequences are written as units.",
+  "culture": "ጠጅ (ṭäǧǧ) is the Amharic word for mead. Amharic is an Ethio-Semitic language in the Semitic branch of the Afroasiatic family. It is the official working language of the Ethiopian federal government and of several of Ethiopia's federal regions. It is the most widely spoken language in Ethiopia, with over 33.7 million mother-tongue speakers and more than 25.1 million second-language speakers, and the second most widely spoken Semitic language in the world after Arabic. The Amharic name of its script, fidäl, means 'script, alphabet, letter, character'.",
   "facts": [
     {
       "text": "Amharic is an Ethio-Semitic language spoken as a first language by the Habesha Amhara people and as a lingua franca in Ethiopian metropolitan areas.",
-      "source_url": "https://en.wikipedia.org/wiki/Amharic"
-    },
-    {
-      "text": "In 2020, Amharic had over 33.7 million mother-tongue speakers in Ethiopia, with more than 25.1 million second language speakers recorded in 2019, totaling over 58.8 million speakers.",
       "source_url": "https://en.wikipedia.org/wiki/Amharic"
     },
     {
@@ -53,8 +49,7 @@
     }
   ],
   "related_english": [
-    "mead",
-    "honey wine"
+    "mead"
   ],
   "sources": [
     {
@@ -71,10 +66,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

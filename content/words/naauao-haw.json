@@ -4,7 +4,7 @@
   "transliteration": "naʻauao",
   "ipa": "/naˌʔau̯ˈao̯/",
   "part_of_speech": "adjective",
-  "meaning": "enlightened, intelligent, wise; wisdom, intelligence",
+  "meaning": "enlightened, intelligent, wise",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -22,8 +22,8 @@
     {
       "country_iso2": "US",
       "name": "Hawaiʻi",
-      "lat": 45.7,
-      "lon": -112.6
+      "lat": 20.7,
+      "lon": -156.3
     }
   ],
   "continent": "Oceania",
@@ -31,28 +31,24 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "naʻau",
+      "form": "naʻau + ao",
       "language": "Hawaiian",
       "era": "unknown",
-      "note": "From naʻau (“mind”) + ao (“daylight”)."
+      "note": "From naʻau ('mind') + ao ('daylight')."
     },
     {
       "stage": 2,
-      "form": "ao",
+      "form": "naʻauao",
       "language": "Hawaiian",
       "era": "unknown",
-      "note": "The word for 'daylight'."
+      "note": ""
     }
   ],
-  "culture": "Hawaiian, also known as ‘ōlelo Hawai‘i, is a critically endangered Polynesian language of the Austronesian family, native to the Hawaiian Islands and the historic language of the Hawaiian people. Alongside English, it is an official language of the U.S. state of Hawaiʻi. The language faced severe suppression when Act 57 in 1896 banned its use in public schools, leading to a 91-year gap in its instructional use until 1987. Native speaker numbers dropped significantly, falling below 0.1% of the population by 2001. Revitalization efforts began around 1949, notably with the establishment of Pūnana Leo immersion preschools in 1984, which have produced many fluent speakers despite UNESCO's classification of the language as critically endangered.",
+  "culture": "Naʻauao means enlightened, intelligent or wise, and as a noun it means wisdom or intelligence. It is built from naʻau, 'mind', and ao, 'daylight'. Hawaiian is the historic native language of the Hawaiian people; King Kamehameha III established the first Hawaiian-language constitution in 1839 and 1840. In 1896 an English-only law banned Hawaiian as the medium of instruction in public schools, and it was not allowed back until 1987, 91 years later. Since about 1949 interest in the language has grown, and immersion preschools opened in 1984, but UNESCO still classes Hawaiian as critically endangered, and Hawaiian Pidgin is more commonly spoken in Hawaiʻi.",
   "facts": [
     {
       "text": "The word naʻauao is derived from naʻau (mind) and ao (daylight).",
       "source_url": "https://en.wiktionary.org/wiki/naʻauao#Hawaiian"
-    },
-    {
-      "text": "Hawaiian is a critically endangered Polynesian language of the Austronesian family, originating in and native to the Hawaiian Islands.",
-      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
     },
     {
       "text": "Hawaiian, along with English, is an official language of the U.S. state of Hawaiʻi.",
@@ -79,10 +75,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

@@ -43,18 +43,18 @@
       "note": "The combination of the root 'thi' and the plural suffix '-pi', literally meaning 'they live'."
     }
   ],
-  "culture": "The Lakota language, also known as Lakȟótiyapi, is a Siouan language spoken by the Lakota people of the Sioux tribes. It is mutually intelligible with the Dakota language dialects and represents one of the three major varieties of the Sioux language. The Lakota speech community is one of the largest Native American language communities in the United States, with speakers primarily located in the northern plains states of North Dakota and South Dakota. Efforts to preserve and revitalize the language include immersion programs for children and adults. Historically, Lakota did not have a traditional written form, but a written orthography was developed in the late 19th and early 20th centuries through the work of Christian missionaries, linguists, and Indigenous scholars like Ella Cara Deloria and Albert White Hat Sr. The modern orthography continues to evolve to meet contemporary needs.",
+  "culture": "Thípi is the Lakota word for a house, building or residence; in archaic use it also meant a teepee. It is formed from thí, 'to live somewhere', and the plural suffix -pi, so it literally means 'they live', and the same form is also the verb form 'they live'. Lakota, or Lakȟótiyapi, is a Siouan language spoken by the Lakota people of the Sioux tribes and is mutually intelligible with Dakota. About 2,000 speakers live mostly in North and South Dakota, and many communities run immersion programs for children and adults. Lakota had no traditional written form; an orthography developed by Lakota in 1982 is now slowly replacing older systems from linguists and missionaries.",
   "facts": [
-    {
-      "text": "The Lakota language is spoken by the Lakota people of the Sioux tribes and is mutually intelligible with the Dakota language dialects.",
-      "source_url": "https://en.wikipedia.org/wiki/Lakota language"
-    },
     {
       "text": "Speakers of the Lakota language make up one of the largest Native American language speech communities in the United States, with approximately 2,000 speakers living mostly in North Dakota and South Dakota.",
       "source_url": "https://en.wikipedia.org/wiki/Lakota language"
     },
     {
       "text": "The word thípi is formed from the root thí meaning 'to live somewhere' and the plural suffix -pi, literally translating to 'they live'.",
+      "source_url": "https://en.wiktionary.org/wiki/thípi#Lakota"
+    },
+    {
+      "text": "In archaic use, thípi also meant a teepee.",
       "source_url": "https://en.wiktionary.org/wiki/thípi#Lakota"
     }
   ],
@@ -79,10 +79,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "meriggiare",
   "ipa": null,
   "part_of_speech": "verb",
-  "meaning": "to rest in the shade (in the afternoon); to take a siesta",
+  "meaning": "to rest in the shade in the afternoon",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -45,10 +45,14 @@
       "stage": 2
     }
   ],
-  "culture": "Italian is a Romance language of the Indo-European family and a standardised form of literary Florentine Tuscan. Along with Sardinian, it is considered the least differentiated Romance language from Latin. It is spoken by between 68 and 85 million people, including approximately 64 million native speakers. Italian is an official language in Italy, San Marino, Switzerland, and Vatican City, with minority status in several European countries and Brazil. It is also widely spoken in Malta and Albania. The language is a major European language, serving as a working language for the Council of Europe and the Holy See.",
+  "culture": "Meriggiare is an Italian verb for resting in the shade in the afternoon. Less commonly it means to take a siesta, and used with an object it means to rest a flock in the shade in the afternoon. The word is inherited from Latin merīdiāre. Italian is a standardised form of literary Florentine Tuscan and, together with Sardinian, is the least differentiated Romance language from Latin by most measures. Between 68 and 85 million people speak it, about 64 million of them natively, and it is an official language in Italy, San Marino, Switzerland and Vatican City.",
   "facts": [
     {
-      "text": "Meriggiare is an intransitive verb meaning to rest in the shade in the afternoon or to take a siesta.",
+      "text": "Meriggiare is an intransitive verb meaning to rest in the shade in the afternoon; less commonly, to take a siesta.",
+      "source_url": "https://en.wiktionary.org/wiki/meriggiare#Italian"
+    },
+    {
+      "text": "Used transitively, meriggiare means to rest flocks in the shade in the afternoon.",
       "source_url": "https://en.wiktionary.org/wiki/meriggiare#Italian"
     },
     {
@@ -75,10 +79,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

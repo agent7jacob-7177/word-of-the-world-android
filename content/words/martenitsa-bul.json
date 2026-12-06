@@ -4,8 +4,8 @@
   "transliteration": "martenitsa",
   "ipa": "[ˈmartɛnit͡sɐ]",
   "part_of_speech": "noun",
-  "meaning": "A twisted thread of red and white yarn with tassels, worn as an adornment during March to protect from illness and bring health",
-  "literal_meaning": "March thing",
+  "meaning": "a twisted thread of red and white yarn with tassels, worn through March and traditionally believed to protect from illness and bring health",
+  "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Bulgarian",
@@ -41,17 +41,17 @@
       "form": "-еница",
       "language": "Bulgarian",
       "era": "unknown",
-      "note": "A suffix forming nouns."
+      "note": "The suffix added to март."
     }
   ],
-  "culture": "The martenitsa is a small piece of adornment made of white and red yarn, often shaped like two dolls representing a male and female. It is worn from Baba Marta Day (March 1) until the wearer first sees a stork, swallow, or blossoming tree, or until the end of March. The name of the holiday means \"Grandma March\" and the tradition is related to welcoming the spring, which according to folklore begins in March. This custom is inscribed in the UNESCO Representative List of the Intangible Cultural Heritage of Humanity. Similar traditions exist in neighboring countries, such as the Mărțișor in Romania and Moldova, and the Summer Fest in Albania.",
+  "culture": "A martenitsa is a small adornment of white and red yarn, usually in the form of two dolls, a white male and a red female. Its name comes from март, 'March'. Martenitsi are worn from Baba Marta Day (1 March) until the wearer first sees a stork, a swallow or a blossoming tree, or until the end of March. The holiday's name means 'Grandma March', and the custom is a Bulgarian and Macedonian tradition of welcoming the spring, which in folklore begins in March. It is inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity. Romania and Moldova have the very similar Mărțișor, and in Albania it is worn on 14 March for the Summer Fest.",
   "facts": [
     {
       "text": "Bulgarian is an Eastern South Slavic language spoken in Southeast Europe, primarily in Bulgaria, and is the official language of the country.",
       "source_url": "https://en.wikipedia.org/wiki/Bulgarian language"
     },
     {
-      "text": "The martenitsa tradition involves wearing a red and white yarn adornment from March 1 until the first sighting of a stork, swallow, or blossoming tree, or until the end of the month.",
+      "text": "The adornment has related names in neighbouring languages: мартинка (martinka) in Macedonian, mártis in Greek, mărțișor in Romanian and verore in Albanian.",
       "source_url": "https://en.wikipedia.org/wiki/Martenitsa"
     },
     {
@@ -85,10 +85,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

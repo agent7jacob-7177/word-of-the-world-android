@@ -4,7 +4,7 @@
   "transliteration": "rojak",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "A traditional salad of mixed raw fruits and vegetables served with a sauce; a mixture, mishmash",
+  "meaning": "A traditional salad of mixed raw fruits and vegetables served with a sauce",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -40,7 +40,7 @@
       "form": "rujak",
       "language": "Javanese",
       "era": "unknown",
-      "note": "Intermediate form in Javanese script."
+      "note": "The Javanese form, from which Malay took the word."
     },
     {
       "stage": 3,
@@ -50,15 +50,15 @@
       "note": "The modern Malay word."
     }
   ],
-  "culture": "Rojak is a traditional salad dish of Javanese origin, commonly found in Indonesia, Malaysia, and Singapore. It typically consists of a mixture of sliced fruits and vegetables served with a spicy palm sugar dressing, often made with shrimp paste. The term has also entered colloquial usage to describe a mixture or mishmash, reflecting the dish's diverse ingredients. In Malaysia and Singapore, some variants show influence from Indian Muslim cuisine, incorporating seafood or meat components.",
+  "culture": "Rojak, also called rujak, is a salad dish of Javanese origin that is commonly found in Indonesia, Malaysia and Singapore. The most popular version, in all three countries, is a mixture of sliced fruit and vegetables served with a spicy palm sugar dressing; the sweet and tangy dressing is often made with shrimp paste. The Malay word comes from Javanese rujak, which in turn comes from Old Javanese rujak. Malay is an official language of Brunei, Malaysia and Singapore, where its standardised forms are known as Standard Malay.",
   "facts": [
     {
-      "text": "Rojak is a salad dish of Javanese origin, commonly found in Indonesia, Malaysia, and Singapore, composed of a mixture of sliced fruit and vegetables served with a spicy palm sugar dressing.",
-      "source_url": "https://en.wikipedia.org/wiki/Rojak"
+      "text": "In colloquial use in Indonesia, rojak can also mean a mixture or mishmash.",
+      "source_url": "https://en.wiktionary.org/wiki/rojak#Malay"
     },
     {
-      "text": "The Malay word rojak is derived from the Javanese ꦫꦸꦗꦏ꧀ (rujak), which comes from the Old Javanese word rujak.",
-      "source_url": "https://en.wiktionary.org/wiki/rojak#Malay"
+      "text": "Some rojak recipes contain seafood or meat, especially in Malaysia and Singapore, where a notable variant shows influence from Indian Muslim cuisine.",
+      "source_url": "https://en.wikipedia.org/wiki/Rojak"
     },
     {
       "text": "Malay is an Austronesian pluricentric macrolanguage native to several islands of Maritime Southeast Asia and the Malay Peninsula, spoken as a first language by about 80 million people.",
@@ -91,10 +91,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

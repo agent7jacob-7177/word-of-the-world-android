@@ -4,7 +4,7 @@
   "transliteration": "robot",
   "ipa": "[ˈrobot]",
   "part_of_speech": "noun",
-  "meaning": "robot (in humanoid form); robot (in non-humanoid form)",
+  "meaning": "A machine that can automatically carry out a complex series of actions, whether humanoid or not.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -51,8 +51,7 @@
   ],
   "related_english": [
     "robotics",
-    "automaton",
-    "android"
+    "automaton"
   ],
   "sources": [
     {
@@ -75,10 +74,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

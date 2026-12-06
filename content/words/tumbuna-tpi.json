@@ -37,18 +37,14 @@
       "note": "Derived from one of the Polynesian languages."
     }
   ],
-  "culture": "Tok Pisin is an English creole language spoken throughout Papua New Guinea and serves as one of the country's official languages. It is the most widely used language in the nation, functioning as a dominant lingua franca among town-dwellers. Between five and six million people use Tok Pisin to some degree, with approximately one million using it as a primary language. The language is particularly prevalent among urban families and those of police and defence force members, who often communicate in it rather than local languages. Tok Pisin has increasingly overtaken Hiri Motu as the primary means of communication in many areas, though its use has a shorter history in parts of the southern provinces.",
+  "culture": "Tumbuna is the Tok Pisin word for an ancestor, and it is also used for a grandparent. Wiktionary traces it to one of the Polynesian languages and compares it with Māori tupuna. Tok Pisin is an English creole spoken throughout Papua New Guinea, where it is one of the official languages and the most widely used language. Many people now learn it as a first language, in particular the children of parents or grandparents who originally spoke different languages.",
   "facts": [
     {
       "text": "Tok Pisin is an English creole language spoken throughout Papua New Guinea and is one of the official languages of the country.",
       "source_url": "https://en.wikipedia.org/wiki/Tok Pisin"
     },
     {
-      "text": "Between five and six million people use Tok Pisin to some degree, though not all speak it fluently, and perhaps one million people use it as a primary language.",
-      "source_url": "https://en.wikipedia.org/wiki/Tok Pisin"
-    },
-    {
-      "text": "The word tumbuna comes from one of the Polynesian languages and is a cousin of the Māori word tupuna.",
+      "text": "The word tumbuna comes from one of the Polynesian languages; Wiktionary compares it with the Māori word tupuna.",
       "source_url": "https://en.wiktionary.org/wiki/tumbuna#Tok Pisin"
     }
   ],
@@ -71,10 +67,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

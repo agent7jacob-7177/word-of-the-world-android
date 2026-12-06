@@ -41,22 +41,22 @@
       "form": "ugali",
       "language": "Swahili",
       "era": "unknown",
-      "note": "The term entered Swahili as a borrowing from an Eastern Sudanic language."
+      "note": "The Swahili word, from which English borrowed ugali."
     }
   ],
-  "culture": "Ugali is a staple food across many African nations, including Kenya, Uganda, Tanzania, and South Africa, made from maize flour cooked in boiling water or milk until it reaches a stiff consistency. It is also known by various local names such as posho, nsima, and sadza. In 2017, ugali was added to the UNESCO Representative List of the Intangible Cultural Heritage of Humanity, recognizing its significance as a traditional dish. The word itself comes from Swahili, a Bantu language spoken by millions along the East African coast and inland regions. Swahili has absorbed loanwords from Arabic, Portuguese, English, and German, reflecting its history as a regional lingua franca. The language is now an official working language of the East African Community and the African Union.",
+  "culture": "Ugali is a corn meal made from maize flour, cooked in boiling water or milk until it reaches a stiff, dough-like consistency. It is made in many African countries, from Kenya, Uganda and Tanzania to Zimbabwe, Zambia and South Africa, and by the Ewe of West Africa, and it goes by many other names, including posho, nsima, pap and sadza. English took the word from Swahili ugali, which came in turn from an Eastern Sudanic language. Swahili is a Bantu language first spoken by the Swahili people of Tanzania, Kenya and Mozambique, and is now a lingua franca of the African Great Lakes region and East and Southern Africa.",
   "facts": [
     {
-      "text": "Ugali is a type of corn meal made from maize or corn flour, cooked in boiling water or milk until it reaches a stiff or firm dough-like consistency.",
+      "text": "Ugali has many other names, among them posho, nsima, papa, pap, bogobe, sadza, isitshwala, akume, amawe, ewokple and akple.",
       "source_url": "https://en.wikipedia.org/wiki/Ugali"
-    },
-    {
-      "text": "Swahili is a Bantu language originally spoken by the Swahili people, primarily in Tanzania, Kenya, and Mozambique, with estimates of 40 million to 200 million speakers.",
-      "source_url": "https://en.wikipedia.org/wiki/Swahili"
     },
     {
       "text": "In 2017, the dish ugali was added to the UNESCO Representative List of the Intangible Cultural Heritage of Humanity.",
       "source_url": "https://en.wikipedia.org/wiki/Ugali"
+    },
+    {
+      "text": "English borrowed the word ugali from Swahili, which took it from an Eastern Sudanic language.",
+      "source_url": "https://en.wiktionary.org/wiki/ugali#English"
     },
     {
       "text": "Swahili is one of the working languages of the African Union and the East African Community, promoted by the East African Kiswahili Commission.",
@@ -90,10 +90,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

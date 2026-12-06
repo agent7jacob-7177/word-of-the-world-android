@@ -4,7 +4,7 @@
   "transliteration": "vesnianka",
   "ipa": "[ʋesʲˈnʲankɐ]",
   "part_of_speech": "noun",
-  "meaning": "freckle; spring song, vesnianka (Eastern Slavic ritual song and dance); stonefly (order Plecoptera); spring draba, shadflower, nailwort, whitlowgrass (Draba verna)",
+  "meaning": "A spring song, an Eastern Slavic ritual song and dance",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -33,50 +33,32 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "весна",
+      "form": "весна́ + -я́нка",
       "language": "Ukrainian",
       "era": "unknown",
-      "note": "The word весна́ (vesná), meaning “spring”."
+      "note": "From весна́ (vesná, 'spring') + -я́нка (-jánka); alternatively from весня́ний (vesnjányj) + -ка (-ka)."
     },
     {
       "stage": 2,
-      "form": "-я́нка",
+      "form": "веснянка",
       "language": "Ukrainian",
       "era": "unknown",
-      "note": "The suffix -я́нка (-jánka) added to весна́."
-    },
-    {
-      "stage": 3,
-      "form": "весняний",
-      "language": "Ukrainian",
-      "era": "unknown",
-      "note": "The word весня́ний (vesnjányj), meaning “of spring” or “spring-like”."
-    },
-    {
-      "stage": 4,
-      "form": "-ка",
-      "language": "Ukrainian",
-      "era": "unknown",
-      "note": "The suffix -ка (-ka) added to весняний."
+      "note": ""
     }
   ],
-  "culture": "The word vesnianka refers to a specific type of Eastern Slavic ritual song and dance associated with the arrival of spring. These songs are part of a broader tradition of seasonal rituals in Ukrainian culture, marking the transition from winter to spring. The term also denotes a freckle, reflecting a linguistic connection between the marks on skin and the seasonal theme, as well as a botanical name for spring draba. The language itself, Ukrainian, is an East Slavic language spoken primarily in Ukraine, with a history that includes development from Old East Slavic and Ruthenian, and has faced periods of suppression such as Russification in the Russian Empire and Soviet Union.",
+  "culture": "Веснянка (vesnianka) is built on весна́ (vesná), the Ukrainian word for spring. In ethnography it names a spring song, an Eastern Slavic ritual song and dance. The same word has several everyday meanings as well: a freckle, a stonefly, and the plant spring draba or whitlowgrass (Draba verna). Ukrainian is an East Slavic language spoken primarily in Ukraine, where it is the first language of a large majority of Ukrainians. It is written in the Ukrainian alphabet, a variant of the Cyrillic script, and it is more mutually intelligible with Belarusian than with Russian.",
   "facts": [
     {
-      "text": "Ukrainian is an East Slavic language spoken primarily in Ukraine, where it is the native language of a large majority of the population.",
-      "source_url": "https://en.wikipedia.org/wiki/Ukrainian language"
+      "text": "The term vesnianka also means freckle, stonefly, or spring draba in Ukrainian.",
+      "source_url": "https://en.wiktionary.org/wiki/веснянка#Ukrainian"
     },
     {
-      "text": "The word vesnianka refers to an Eastern Slavic ritual song and dance associated with spring.",
+      "text": "Веснянка is formed from весна́ (vesná, 'spring') with the suffix -я́нка (-jánka).",
       "source_url": "https://en.wiktionary.org/wiki/веснянка#Ukrainian"
     },
     {
       "text": "Ukrainian is a descendant of Old East Slavic, a language spoken in the medieval state of Kievan Rusʹ.",
       "source_url": "https://en.wikipedia.org/wiki/Ukrainian language"
-    },
-    {
-      "text": "The term vesnianka also means freckle, stonefly, or spring draba in Ukrainian.",
-      "source_url": "https://en.wiktionary.org/wiki/веснянка#Ukrainian"
     }
   ],
   "related_english": [
@@ -100,10 +82,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

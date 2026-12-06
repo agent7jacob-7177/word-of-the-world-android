@@ -4,7 +4,7 @@
   "transliteration": "yapa",
   "ipa": "/ˈʝapa/",
   "part_of_speech": "noun",
-  "meaning": "something that is added, especially something that a merchant gives to a buyer to complete the amount requested, or something extra given as a bonus; a gratuity, lagniappe",
+  "meaning": "Something added, especially the extra a merchant gives a buyer to complete the amount asked for; a bonus",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -46,14 +46,14 @@
       "stage": 2
     }
   ],
-  "culture": "The word yapa reflects a cultural practice in parts of South America, particularly Peru, where merchants often give a small extra item or bonus to a buyer to complete a requested amount. This practice adds a layer of generosity to commercial transactions, turning a simple exchange into a gesture of goodwill. The term captures the concept of a gratuity or lagniappe, highlighting the social value placed on these small, unexpected additions in daily life. It is a colloquial term that remains relevant in local markets and shops, preserving a linguistic link to the Quechua language from which it originated.",
+  "culture": "In Peru, yapa is a colloquial word for something added: especially the extra that a merchant gives a buyer to complete the amount requested, or something given as a bonus, a gratuity or lagniappe. Spanish borrowed the word from Quechua yapay. Spanish is a Romance language that evolved from the Vulgar Latin spoken on the Iberian Peninsula, and today it has more than 520 million native speakers, mainly in the Americas and Spain. Spanish colonialism in the early modern period took the language overseas, most notably to the Americas.",
   "facts": [
     {
-      "text": "Yapa is a colloquial term in Peru referring to something added, especially something a merchant gives to a buyer to complete the amount requested or as a bonus.",
+      "text": "The Spanish word yapa was borrowed from the Quechua word yapay.",
       "source_url": "https://en.wiktionary.org/wiki/yapa#Spanish"
     },
     {
-      "text": "The Spanish word yapa was borrowed from the Quechua word yapay.",
+      "text": "Yapa is pronounced [ˈɟ͡ʝa.pa] in most places, [ˈʃa.pa] in Buenos Aires and its surroundings, and [ˈʒa.pa] elsewhere in the Pampas, southern Argentina and Uruguay.",
       "source_url": "https://en.wiktionary.org/wiki/yapa#Spanish"
     }
   ],
@@ -77,10 +77,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

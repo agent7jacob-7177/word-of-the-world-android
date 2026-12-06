@@ -56,22 +56,14 @@
       "stage": 2
     }
   ],
-  "culture": "Swahili, also known as Kiswahili, is a Bantu language spoken primarily along the East African coast and adjacent littoral islands in Tanzania, Kenya, and Mozambique. It serves as a lingua franca in the African Great Lakes region and East and Southern Africa. The language has a significant number of loanwords from Arabic, Portuguese, English, and German, reflecting historical contact with Arab traders and colonial powers. Swahili is an official language of the East African Community and a working language of the African Union and the Southern African Development Community. The East African Kiswahili Commission promotes the language's development and usage for regional integration.",
+  "culture": "Jahazi is the Swahili word for a ship. It was borrowed from Arabic جَهَاز (jahāz), one of the many Arabic loanwords in Swahili. Swahili is a Bantu language originally spoken by the Swahili people of Tanzania, Kenya and Mozambique, along the East African coast and the islands near it. Most native speakers live in Tanzania and Kenya, and it is a lingua franca across the African Great Lakes region and East and Southern Africa. In 2022 the United Nations declared 7 July Swahili Language Day, the date Julius Nyerere adopted Swahili as a unifying language for Tanganyika's independence struggle.",
   "facts": [
-    {
-      "text": "Swahili is a Bantu language of the Atlantic–Congo language family, originally spoken by the Swahili people found primarily in Tanzania, Kenya, and Mozambique.",
-      "source_url": "https://en.wikipedia.org/wiki/Swahili"
-    },
-    {
-      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, including the name of the language itself, which derives from an Arabic word meaning 'of the coasts'.",
-      "source_url": "https://en.wikipedia.org/wiki/Swahili"
-    },
     {
       "text": "The word jahazi is borrowed from Arabic جَهَاز (jahāz).",
       "source_url": "https://en.wiktionary.org/wiki/jahazi#Swahili"
     },
     {
-      "text": "Swahili is one of three official languages of the East African Community, alongside English and French.",
+      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, including the name of the language itself, which derives from an Arabic word meaning 'of the coasts'.",
       "source_url": "https://en.wikipedia.org/wiki/Swahili"
     }
   ],
@@ -94,10 +86,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

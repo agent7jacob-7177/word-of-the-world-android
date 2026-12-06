@@ -4,7 +4,7 @@
   "transliteration": "parcero",
   "ipa": "/paɾˈθeɾo/",
   "part_of_speech": "noun",
-  "meaning": "intimate friend, inseparable companion",
+  "meaning": "An intimate friend; an inseparable companion",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -52,7 +52,7 @@
       "stage": 2
     }
   ],
-  "culture": "The word parcero is widely used in Colombia and Ecuador as a term of endearment for a close friend or inseparable companion. It reflects the social value placed on close personal relationships and camaraderie in these regions. The term is part of the local slang and is commonly used in informal contexts to refer to a best friend or a very close mate. Its usage highlights the linguistic diversity within Spanish-speaking countries, where regional dialects incorporate unique vocabulary to express specific social bonds.",
+  "culture": "Parcero is a slang word used in Colombia and Ecuador for an intimate friend, an inseparable companion. Spanish borrowed it from Portuguese parceiro. In Latin America it is pronounced [paɾˈse.ɾo], while the pronunciation given for Spain is [paɾˈθe.ɾo]. Spanish is a Romance language that evolved from the Vulgar Latin of the Iberian Peninsula. Today it has more than 520 million native speakers, mainly in the Americas and Spain, and it is the official language of 21 countries.",
   "facts": [
     {
       "text": "Parcero is a slang term used in Colombia and Ecuador to mean an intimate friend or inseparable companion.",
@@ -65,8 +65,7 @@
   ],
   "related_english": [
     "close friend",
-    "inseparable companion",
-    "mate"
+    "companion"
   ],
   "sources": [
     {
@@ -83,10 +82,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

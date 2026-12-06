@@ -4,7 +4,7 @@
   "transliteration": "malamu",
   "ipa": null,
   "part_of_speech": "adjective",
-  "meaning": "good, well",
+  "meaning": "Good (in Lingala).",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -12,6 +12,7 @@
     "native_name": "Lingála",
     "iso639_3": "lin",
     "family_path": [
+      "Atlantic–Congo",
       "Bantu"
     ],
     "script": "Latin",
@@ -39,27 +40,22 @@
       "form": "lamu",
       "language": "Lingala",
       "era": "unknown",
-      "note": "The word malamu is derived from the Lingala word lamu, as indicated by the Wiktionary entry which directs users to see 'Lingala lamu' for its etymology."
+      "note": "Wiktionary points to Lingala lamu for the origin of malamu."
     }
   ],
-  "culture": "Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo. It serves as a major lingua franca in the capitals, Kinshasa and Brazzaville, and is used as a trade language in neighboring Angola and the Central African Republic. With approximately 20 million native speakers and another 20 million using it as a second language, Lingala is also spoken by significant portions of the Congolese diaspora in countries such as Belgium, France, and the United States.",
+  "culture": "Malamu is the Lingala word for good; for its origin, Wiktionary points to the Lingala word lamu. Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo, including the two capitals, Kinshasa and Brazzaville. Because of emigration it is also used as a trade language in neighbouring Angola and the Central African Republic, and much of the Congolese diaspora speaks it in countries such as Belgium, France and the United States.",
   "facts": [
     {
-      "text": "Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo.",
-      "source_url": "https://en.wikipedia.org/wiki/Lingala"
+      "text": "In Lingala, malamu means 'good'.",
+      "source_url": "https://en.wiktionary.org/wiki/malamu#Lingala"
     },
     {
       "text": "Lingala has 20 million native speakers and is used by another 20 million as a second language, for an approximate total of 40 million speakers.",
       "source_url": "https://en.wikipedia.org/wiki/Lingala"
-    },
-    {
-      "text": "In Lingala, the word 'malamu' means 'good'.",
-      "source_url": "https://en.wiktionary.org/wiki/malamu#Lingala"
     }
   ],
   "related_english": [
-    "good",
-    "well"
+    "good"
   ],
   "sources": [
     {
@@ -76,10 +72,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

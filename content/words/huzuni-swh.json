@@ -56,19 +56,15 @@
       "stage": 2
     }
   ],
-  "culture": "Swahili, also known as Kiswahili, is a Bantu language spoken primarily along the East African coast and adjacent islands in Tanzania, Kenya, and Mozambique. It serves as a lingua franca in the African Great Lakes region and East and Southern Africa. The language has a significant number of loanwords from Arabic, Portuguese, English, and German, reflecting its history as a trade language. The Arabic loanwords date from the era of contact between Arab traders and Bantu inhabitants. Swahili is an official language in the East African Community and a working language of the African Union. The United Nations designated July 7 as Swahili Language Day to commemorate its adoption as a unifying language during Tanganyika's independence struggles.",
+  "culture": "Huzuni is the Swahili word for sadness, grief or sorrow. It was borrowed from Arabic ḥuzn; about 40% of Swahili vocabulary comes from Arabic, including the name of the language itself, from an Arabic word meaning 'of the coasts'. Swahili, or Kiswahili, is a Bantu language originally spoken by the Swahili people, who live mainly in Tanzania, Kenya and Mozambique, along the East African coast and nearby islands. Today it is a lingua franca of the African Great Lakes region and of East and Southern Africa, and one of the working languages of the African Union.",
   "facts": [
     {
-      "text": "Swahili is a Bantu language originally spoken by the Swahili people, found primarily in Tanzania, Kenya, and Mozambique.",
-      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+      "text": "The word huzuni is borrowed from Arabic ḥuzn.",
+      "source_url": "https://en.wiktionary.org/wiki/huzuni#Swahili"
     },
     {
       "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, which date from the era of contact between Arab slave traders and the Bantu inhabitants of the east coast of Africa.",
       "source_url": "https://en.wikipedia.org/wiki/Swahili"
-    },
-    {
-      "text": "The word huzuni is borrowed from Arabic ḥuzn.",
-      "source_url": "https://en.wiktionary.org/wiki/huzuni#Swahili"
     }
   ],
   "related_english": [
@@ -91,10 +87,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

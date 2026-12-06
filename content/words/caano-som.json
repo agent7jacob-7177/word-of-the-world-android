@@ -4,7 +4,7 @@
   "transliteration": "caano",
   "ipa": "[ʡ͜ʢɑ̄ɑ̀ˈnɔ́]",
   "part_of_speech": "noun",
-  "meaning": "milk (noun)",
+  "meaning": "Milk, the drink.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -37,15 +37,11 @@
       "note": "Cognate with Maay aané, Garre aane, Rendille h'aanu, Jiiddu uuné, Baiso eeno, Daasanach eenu, El Molo enu, Oromo aannan, Orma aaneni, Konso aanna, Afar can, Saho xan. Related to candho."
     }
   ],
-  "culture": "As a Cushitic language belonging to the Afroasiatic family, Somali is spoken primarily in Greater Somalia and by the Somali diaspora. It serves as an official language in Somalia, Somaliland, and Ethiopia, and as a national language in Djibouti. The language is officially written with the Somali Latin alphabet, though Arabic and indigenous scripts like Osmanya are also used informally.",
+  "culture": "Caano is the Somali word for milk. Wiktionary lists a long row of cognates in other languages, among them Maay aané, Rendille h'aanu, Oromo aannan, Konso aanna, Afar can and Saho xan, and relates it to the Somali word candho. Somali is a Cushitic language of the wider Afroasiatic family, spoken as a mother tongue mainly in Greater Somalia and by the Somali diaspora. It is an official language in Somalia, Somaliland and Ethiopia, a national language in Djibouti and a recognised minority language in Kenya.",
   "facts": [
     {
-      "text": "Somali is a Cushitic language belonging to the wider Afroasiatic language family.",
-      "source_url": "https://en.wikipedia.org/wiki/Somali language"
-    },
-    {
-      "text": "Somali is spoken primarily in Greater Somalia, and the Somali diaspora as a mother tongue.",
-      "source_url": "https://en.wikipedia.org/wiki/Somali language"
+      "text": "Caano has cognates in many languages, including Maay aané, Oromo aannan, Afar can and Saho xan.",
+      "source_url": "https://en.wiktionary.org/wiki/caano#Somali"
     },
     {
       "text": "The language is officially written with the Somali Latin alphabet, although an Arabic alphabet and several indigenous scripts (Osmanya, Kaddare and Borama) are used informally.",
@@ -70,10 +66,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

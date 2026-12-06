@@ -4,7 +4,7 @@
   "transliteration": "riśtā",
   "ipa": "/ɾɪʃ.t̪ɑː/",
   "part_of_speech": "noun",
-  "meaning": "relationship",
+  "meaning": "A relationship.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -44,15 +44,11 @@
       "note": ""
     }
   ],
-  "culture": "Modern Standard Hindi is an Indo-Aryan language of the Indo-European family, written in the Devanagari script. Alongside English, it serves as a lingua franca across much of North, Central, East, Western, and Northeast India, with South India being the main exception. It is an official language in ten states and six union territories, plus West Bengal, and is one of the 22 scheduled languages of India. Modern Standard Hindi is mutually intelligible with standard Urdu, sharing a common base known as Hindi–Urdu or Hindustani. Hindi is the fourth-most-spoken first language globally, after Mandarin, Spanish, and English. When grouped with Urdu, it ranks as the third-most-spoken language worldwide. According to the 2011 census, it is the fastest-growing language in India.",
+  "culture": "Riśtā (रिश्ता) is the Hindi word for a relationship. It was borrowed from Classical Persian رِشْتَه (rišta), which means 'thread'. Modern Standard Hindi is an Indo-Aryan language of the Indo-European family, written in the Devanagari script. It is an official language of India and, alongside English, a lingua franca across much of North, Central, East, Western and Northeast India. Apart from the script and formal vocabulary, it is mutually intelligible with standard Urdu; the common base of the two is called Hindi–Urdu or Hindustani.",
   "facts": [
     {
       "text": "The Hindi word रिश्ता is borrowed from Classical Persian رِشْتَه (rišta), meaning 'thread'.",
       "source_url": "https://en.wiktionary.org/wiki/रिश्ता#Hindi"
-    },
-    {
-      "text": "Hindi is an Indo-Aryan language written in the Devanagari script and serves as a lingua franca across much of North, Central, East, Western, and Northeast India.",
-      "source_url": "https://en.wikipedia.org/wiki/Hindi"
     },
     {
       "text": "Hindi is the fourth-most-spoken first language in the world, after Mandarin, Spanish, and English.",
@@ -78,10 +74,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

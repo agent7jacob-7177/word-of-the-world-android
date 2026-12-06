@@ -4,7 +4,7 @@
   "transliteration": "veṟṟilai",
   "ipa": "/ʋerːɪlɐɪ̯/",
   "part_of_speech": "noun",
-  "meaning": "betel leaf; betel pepper (creeper) (Piper betle)",
+  "meaning": "A betel leaf, the leaf of the betel pepper creeper (Piper betle).",
   "literal_meaning": "plain leaf",
   "example": null,
   "language": {
@@ -43,15 +43,11 @@
       "note": "Meaning 'leaf'."
     }
   ],
-  "culture": "Tamil is one of the longest-surviving classical languages in the world, attested since c. 300 BCE. It is spoken by the Tamil people concentrated in Tamil Nadu and Pondicherry in India, as well as the Northern and Eastern Provinces in Sri Lanka. Tamil was historically the lingua franca for early maritime traders in South India, with inscriptions found in regions as distant as Indonesia, Thailand, and Egypt. The language has a distinct grammatical structure featuring agglutinative morphology, which allows for complex word formations. It is the official language of the state of Tamil Nadu and the union territory of Puducherry in India, and is also an official language in Sri Lanka and Singapore.",
+  "culture": "Veṟṟilai (வெற்றிலை) is the Tamil word for the betel leaf, and also for the betel pepper creeper itself (Piper betle). It is built from veṟṟu, 'plain', and ilai, 'leaf', so it literally means 'plain leaf'. Malayalam has a cognate, veṟṟila. Tamil is a Dravidian language spoken by the Tamil people of South Asia, who are concentrated in Tamil Nadu and Pondicherry in India and in the Northern and Eastern Provinces of Sri Lanka. Tamil script evolved from Tamil Brahmi, and later the vatteluttu script was used until the current script was standardized.",
   "facts": [
     {
       "text": "The word வெற்றிலை (veṟṟilai) is a compound of வெற்று (veṟṟu, meaning 'plain') and இலை (ilai, meaning 'leaf').",
       "source_url": "https://en.wiktionary.org/wiki/வெற்றிலை#Tamil"
-    },
-    {
-      "text": "Tamil is a Dravidian language spoken by the Tamil people of South Asia, concentrated in Tamil Nadu and Pondicherry in India and the Northern and Eastern Provinces in Sri Lanka.",
-      "source_url": "https://en.wikipedia.org/wiki/Tamil language"
     },
     {
       "text": "Tamil is one of the longest-surviving classical languages in the world, attested since c. 300 BCE.",
@@ -77,10 +73,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

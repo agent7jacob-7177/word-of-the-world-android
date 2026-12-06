@@ -3,9 +3,9 @@
   "word": "دلبر",
   "transliteration": "delbar",
   "ipa": "/dil.ˈbar/",
-  "part_of_speech": "adjective",
-  "meaning": "beloved, sweetheart, love (person who is the object of romantic feelings)",
-  "literal_meaning": null,
+  "part_of_speech": "noun",
+  "meaning": "A beloved or sweetheart: the person who is the object of someone's romantic feelings",
+  "literal_meaning": "heart + '[one who] bears'",
   "example": null,
   "language": {
     "name": "Persian",
@@ -47,25 +47,25 @@
       "form": "دل",
       "language": "Persian",
       "era": "unknown",
-      "note": "From دل (dil / del, “heart”) +‎ ـبر (bar, “[one who] bears”)."
+      "note": "دل (dil / del), 'heart'."
     },
     {
       "stage": 2,
       "form": "دلبر",
       "language": "Persian",
       "era": "unknown",
-      "note": "A compound of 'heart' and the agentive suffix '-bar' meaning '[one who] bears', literally 'heart-bearer' or 'heart-taker'."
+      "note": "A compound of دل, 'heart', and ـبر (bar), '[one who] bears'."
     }
   ],
-  "culture": "Persian, also known by its endonym Farsi, is a Western Iranian language belonging to the Iranian branch of the Indo-Iranian subdivision of the Indo-European languages. It is a pluricentric language predominantly spoken and used officially within Iran, Afghanistan, and Tajikistan in three mutually intelligible standard varieties: Iranian Persian, Afghan Persian (Dari), and Tajiki Persian. It is also spoken natively in Uzbekistan and other regions with a Persianate history. Historically, Persian was considered prestigious by empires in West Asia, Central Asia, and South Asia, serving as a language of bureaucracy for non-native speakers like the Ottomans and Mughals. It influenced neighboring languages including Turkic, Armenian, and Indo-Aryan languages. The literary tradition includes famous works such as the Shahnameh by Ferdowsi, the works of Rumi, and the Divân of Hafez.",
+  "culture": "Delbar (دلبر) means a beloved or sweetheart, the person someone has romantic feelings for. It is made of دل (dil or del, 'heart') and ـبر (bar, '[one who] bears'). Persian is a Western Iranian language spoken and used officially in Iran, Afghanistan and Tajikistan, in three mutually intelligible standard varieties: Iranian Persian, Dari and Tajik. Through history it was considered prestigious by empires across West, Central and South Asia. Famous works of medieval literature written in Persian include the Shahnameh by Ferdowsi, the works of Rumi and the Divân of Hafez.",
   "facts": [
     {
-      "text": "The word دلبر (delbar) is composed of دل (dil/del, meaning 'heart') and the suffix ـبر (bar, meaning '[one who] bears').",
+      "text": "The word دلبر (delbar) is composed of دل (dil/del, 'heart') and ـبر (bar, '[one who] bears').",
       "source_url": "https://en.wiktionary.org/wiki/دلبر#Persian"
     },
     {
-      "text": "Persian is a Western Iranian language belonging to the Iranian branch of the Indo-Iranian subdivision of the Indo-European languages.",
-      "source_url": "https://en.wikipedia.org/wiki/Persian language"
+      "text": "Its pronunciation varies across the Persian-speaking world: [d̪el.bǽɹ] in formal Iranian Persian and [d̪ɪl.báɾ] in formal Dari.",
+      "source_url": "https://en.wiktionary.org/wiki/دلبر#Persian"
     },
     {
       "text": "There are approximately 130 million Persian speakers worldwide, including Persians, Lurs, Tajiks, Hazaras, Iranian Azeris, Iranian Kurds, Balochs, Tats, Afghan Pashtuns, and Aimaqs.",
@@ -74,8 +74,7 @@
   ],
   "related_english": [
     "beloved",
-    "sweetheart",
-    "heart-taker"
+    "sweetheart"
   ],
   "sources": [
     {
@@ -92,10 +91,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

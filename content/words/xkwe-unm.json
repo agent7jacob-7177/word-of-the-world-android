@@ -4,7 +4,7 @@
   "transliteration": "xkwe",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "woman, lady; female",
+  "meaning": "A woman or lady.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -49,12 +49,8 @@
       "stage": 2
     }
   ],
-  "culture": "Unami is an Algonquian language historically spoken by the southern Lenape people in present-day New Jersey, Pennsylvania, and Delaware. The Lenape, whose name translates to 'Original People' or 'Men of Men', inhabited the land they called Lenapehoking. Today, Unami is spoken only as a second language, with the last fluent speaker in the US, Edward Thompson, passing away in 2002. The language remains a vital part of the cultural heritage for the Delaware Tribe of Indians and other Lenape communities who have migrated to Ontario and Oklahoma.",
+  "culture": "Xkwe is the Unami word for a woman or lady, and it can also mean 'female'. It comes from Proto-Algonquian *eθkwe·wa, '(young) woman'. Unami is an Algonquian language first spoken by the southern Lenape people in the late 17th and early 18th centuries, in the southern two-thirds of present-day New Jersey, southeastern Pennsylvania and the northern two-thirds of Delaware. The Lenape later migrated, largely settling in Ontario, Canada, and in Oklahoma. Unami is one of two Delaware languages; the other is Munsee. Today, Unami is spoken only as a second language.",
   "facts": [
-    {
-      "text": "Unami is an Algonquian language initially spoken by southern Lenape people in the late 17th century and the early 18th century.",
-      "source_url": "https://en.wikipedia.org/wiki/Unami language"
-    },
     {
       "text": "The word xkwe comes from the Proto-Algonquian *eθkwe·wa, meaning '(young)woman'.",
       "source_url": "https://en.wiktionary.org/wiki/xkwe#Unami"
@@ -84,10 +80,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

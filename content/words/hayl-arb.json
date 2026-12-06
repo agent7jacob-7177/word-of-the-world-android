@@ -96,12 +96,10 @@
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
-    "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
-    "flags": [
-      "unsupported: regions: Saudi Arabia"
-    ]
+    "checked_by": "factcheck:qwen3.6-35b-a3b; metadata accepted by Claude Opus: region Saudi Arabia kept: the etymology speaks of the \"Arab custom\" of cardamom in coffee and the Arabic infobox gives the Arab world; no source names a single other country; metadata accepted by Claude Opus: region Saudi Arabia kept: the etymology speaks of the \"Arab custom\" of cardamom in coffee and the Arabic infobox gives the Arab world; no source names a single other country; metadata accepted by Claude Opus: region Saudi Arabia kept: the etymology speaks of the \"Arab custom\" of cardamom in coffee and the Arabic infobox gives th",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
   }
 }

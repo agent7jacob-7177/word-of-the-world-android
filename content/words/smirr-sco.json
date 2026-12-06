@@ -12,6 +12,8 @@
     "native_name": "Scots",
     "iso639_3": "sco",
     "family_path": [
+      "Indo-European",
+      "Germanic",
       "West Germanic",
       "Anglic"
     ],
@@ -22,8 +24,8 @@
     {
       "country_iso2": "GB",
       "name": "Scotland",
-      "lat": 53.9,
-      "lon": -2.9
+      "lat": 56.4907,
+      "lon": -4.2026
     }
   ],
   "continent": "Europe",
@@ -37,23 +39,15 @@
       "note": "The etymology is missing or incomplete in the source."
     }
   ],
-  "culture": "Scots is an Anglic language variety of West Germanic origin, descended from Early Middle English, making it a sister language of Modern English. It is classified as an official language of Scotland and a regional or minority language of Europe. In a 2022 Scottish census, over 1.5 million people reported being able to speak Scots out of a total population of 5.4 million. The language is most commonly spoken in the Scottish Lowlands, the Northern Isles, and northern Ulster in Ireland, where the local dialect is known as Ulster Scots. It is sometimes distinguished from Scottish Gaelic, a Celtic language historically restricted to the Highlands and Hebrides, or from Scottish Standard English. Scholars often debate whether Scots is a dialect of English or a separate language.",
+  "culture": "Smirr is a Scots word for fine rain or drizzle. Scots is an Anglic language of West Germanic origin, descended from Early Middle English, which makes Modern Scots a sister language of Modern English. It is most commonly spoken in the Scottish Lowlands, the Northern Isles and northern Ulster, where the local dialect is called Ulster Scots. Many Scottish people's speech sits on a continuum between Broad Scots and Scottish Standard English, and scholars disagree about whether Scots is a dialect of English or a separate language.",
   "facts": [
     {
-      "text": "Scots is an Anglic language variety of West Germanic origin descended from Early Middle English, making Modern Scots a sister language of Modern English.",
-      "source_url": "https://en.wikipedia.org/wiki/Scots language"
+      "text": "The word smirr refers to fine rain or drizzle.",
+      "source_url": "https://en.wiktionary.org/wiki/smirr#Scots"
     },
     {
       "text": "In a Scottish census from 2022, over 1.5 million people in Scotland reported being able to speak Scots.",
       "source_url": "https://en.wikipedia.org/wiki/Scots language"
-    },
-    {
-      "text": "Scots is classified as an official language of Scotland, a regional or minority language of Europe, and a vulnerable language by UNESCO.",
-      "source_url": "https://en.wikipedia.org/wiki/Scots language"
-    },
-    {
-      "text": "The word smirr refers to fine rain or drizzle.",
-      "source_url": "https://en.wiktionary.org/wiki/smirr#Scots"
     }
   ],
   "related_english": [
@@ -75,10 +69,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

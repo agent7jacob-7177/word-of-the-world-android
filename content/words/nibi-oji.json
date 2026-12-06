@@ -4,7 +4,7 @@
   "transliteration": "nibi",
   "ipa": "/nɪˈbɪ/",
   "part_of_speech": "noun",
-  "meaning": "Water, the clear liquid essential for life",
+  "meaning": "Water (the liquid)",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -51,23 +51,15 @@
       "note": "Modern form inherited from Proto-Algonquian."
     }
   ],
-  "culture": "Ojibwemowin, also known as Ojibwe, is an indigenous language of North America belonging to the Algonquian language family. It is spoken across a wide geographic area, including parts of Canada such as Quebec, Ontario, Manitoba, Saskatchewan, and Alberta, as well as in the United States across Michigan, Wisconsin, Minnesota, North Dakota, and Montana. The language comprises several dialects, including Eastern Ojibwe, Western Ojibwe (Saulteaux), and Oji-Cree, among others. It is considered a relatively healthy indigenous language and ranks as the second most commonly spoken First Nations language in Canada. Community efforts to preserve the language include immersion schools in Wisconsin and Minnesota, where children are taught exclusively in Ojibwe.",
+  "culture": "Nibi is the Ojibwe word for water, and its roots go back through Proto-Algonquian to Proto-Algic. Ojibwe, also called Ojibwemowin or Anishinaabemowin, is an Algonquian language. It is spoken in Canada from southwestern Quebec through Ontario and Manitoba into parts of Saskatchewan, with outlying communities in Alberta, and in the United States from Michigan to Wisconsin and Minnesota, with communities in North Dakota and Montana. Its dialects have local names and often their own writing systems; no single dialect is the most prestigious, and no writing system covers them all. In Hayward, Wisconsin, an immersion school teaches children in Ojibwe only.",
   "facts": [
     {
-      "text": "Ojibwemowin is an indigenous language of North America of the Algonquian language family.",
-      "source_url": "https://en.wikipedia.org/wiki/Ojibwe language"
+      "text": "Nibi is inherited from Proto-Algonquian *nepyi, from Proto-Algic *nepiʔi, 'water'.",
+      "source_url": "https://en.wiktionary.org/wiki/nibi#Ojibwe"
     },
     {
       "text": "The aggregated dialects of Ojibwemowin comprise the second most commonly spoken First Nations language in Canada (after Cree), and the fourth most widely spoken Native American language in the United States or Canada.",
       "source_url": "https://en.wikipedia.org/wiki/Ojibwe language"
-    },
-    {
-      "text": "The Waadookodaading Ojibwe Language Immersion School in Hayward, Wisconsin, teaches children in Ojibwe only.",
-      "source_url": "https://en.wikipedia.org/wiki/Ojibwe language"
-    },
-    {
-      "text": "Nibi means 'water' in Ojibwe.",
-      "source_url": "https://en.wiktionary.org/wiki/nibi#Ojibwe"
     }
   ],
   "related_english": [
@@ -88,10 +80,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

@@ -83,13 +83,12 @@
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
-    "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "checked_by": "factcheck:qwen3.6-35b-a3b; metadata accepted by Claude Opus: region Bolivia kept: sources give no country for the altitude-sickness sense (Quechua origin, \"Andean\" in the Soroche article; Chile and Peru are named only for the galena sense); Bolivia is the list editor's Andean choice; metadata accepted by Claude Opus: region Bolivia kept: sources give no country for the altitude-sickness sense (Quechua origin, \"Andean\" in the Soroche article; Chile and Peru are named only for the galena sense); Bolivia is the list editor's Andean choice; metadata accepted by Claude Opus: region Bolivia kept: so",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
-      "etymology-order-verified",
-      "unsupported: regions: Bolivia"
+      "etymology-order-verified"
     ]
   }
 }

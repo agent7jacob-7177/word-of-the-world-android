@@ -4,7 +4,7 @@
   "transliteration": "vanua",
   "ipa": "/βa.nu.a/",
   "part_of_speech": "noun",
-  "meaning": "territory, land (as opposed to the soil itself); country, nation; place, area, region; chiefdom; the people of a land or territory",
+  "meaning": "Territory or land, as opposed to the soil itself",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -23,8 +23,8 @@
     {
       "country_iso2": "FJ",
       "name": "Fiji",
-      "lat": -17.3,
-      "lon": 163.9
+      "lat": -18.1,
+      "lon": 178.0
     }
   ],
   "continent": "Oceania",
@@ -80,15 +80,15 @@
       "note": "Modern Fijian form descended from Proto-Central Pacific *vanua."
     }
   ],
-  "culture": "In Fijian culture, vanua is a comprehensive concept that extends beyond the physical definition of land or territory. It encompasses the land itself, the people who inhabit it, and the traditional social structures, such as the chiefdom, that organize them. This holistic view connects the natural environment with the community and its governance. The term is significant across various Austronesian languages in Melanesia and Fiji, reflecting a shared cultural understanding of land as a living entity intertwined with its inhabitants. In Fiji, the language is recognized as a national language alongside English and Fiji Hindi, underscoring the importance of these cultural concepts in the nation's identity.",
+  "culture": "In Fijian, vanua covers more than the ground underfoot. Wiktionary lists it for a territory or land as opposed to the soil itself, for a country or nation, for a place or region, for the traditional chiefdom (a territorial unit under a paramount chief), and for the people of a land taken together. The word is old: it goes back through a chain of reconstructed forms to Proto-Austronesian *banua, and banua or vanua, meaning 'land', 'home' or 'village', occurs in several Austronesian languages. Fijian is spoken by some 350,000–450,000 ethnic Fijians as a native language and is a national language of Fiji, along with English and Fiji Hindi.",
   "facts": [
     {
       "text": "The word vanua occurs in several Austronesian languages and descends from the Proto-Austronesian reconstructed form *banua.",
       "source_url": "https://en.wikipedia.org/wiki/Vanua"
     },
     {
-      "text": "Vanua means 'land', 'home', or 'village' and has particular significance in several countries.",
-      "source_url": "https://en.wikipedia.org/wiki/Vanua"
+      "text": "In Fijian, vanua can also mean a chiefdom, the traditional territorial unit under a paramount chief, or the people of a land or territory as a whole.",
+      "source_url": "https://en.wiktionary.org/wiki/vanua#Fijian"
     }
   ],
   "related_english": [
@@ -118,10 +118,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

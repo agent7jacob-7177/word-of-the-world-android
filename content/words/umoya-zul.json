@@ -4,7 +4,7 @@
   "transliteration": "umoya",
   "ipa": "/úmôːja/",
   "part_of_speech": "noun",
-  "meaning": "air, wind, spirit, soul",
+  "meaning": "Spirit or soul; the same word also means air or wind.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -34,7 +34,7 @@
       "form": "*mʊ̀jòjò",
       "language": "Proto-Bantu",
       "era": "unknown",
-      "note": "From Proto-Bantu *mʊ̀jòjà, a variant of Proto-Bantu *mʊ̀jòjò (“life, spirit”)."
+      "note": "Proto-Bantu word meaning 'life, spirit'."
     },
     {
       "stage": 2,
@@ -51,19 +51,15 @@
       "note": "Modern Zulu form."
     }
   ],
-  "culture": "Zulu, also known by its endonym isiZulu, is a Southern Bantu language of the Nguni branch spoken in and indigenous to Southern Africa. It has approximately 13.56 million native speakers who primarily inhabit the province of KwaZulu-Natal in South Africa. Zulu is the most widely spoken home language in South Africa, accounting for 24% of the population, and is understood by over 50% of the population. It became one of South Africa's 12 official languages in 1994. Like many other Bantu languages, it is written with the Latin alphabet. In South African English, the language is often referred to in its native form, isiZulu.",
+  "culture": "Umoya is the Zulu word for air and wind, and also for the spirit or soul. It comes from Proto-Bantu *mʊ̀jòjà, a variant of *mʊ̀jòjò, which meant 'life, spirit'. Zulu, or isiZulu, is a Southern Bantu language of the Nguni branch. Most of its about 13.56 million native speakers live in the province of KwaZulu-Natal in South Africa, and it is understood by over half of the country's population. According to Ethnologue, it is the second-most widely spoken Bantu language, after Swahili, and like many other Bantu languages it is written with the Latin alphabet.",
   "facts": [
     {
-      "text": "Zulu is a Southern Bantu language of the Nguni branch spoken in, and indigenous to, Southern Africa with about 13.56 million native speakers.",
-      "source_url": "https://en.wikipedia.org/wiki/Zulu language"
+      "text": "The Zulu word umoya derives from Proto-Bantu *mʊ̀jòjà, a variant of Proto-Bantu *mʊ̀jòjò meaning “life, spirit”.",
+      "source_url": "https://en.wiktionary.org/wiki/umoya#Zulu"
     },
     {
       "text": "Zulu is the most widely spoken home language in South Africa (24% of the population) and became one of South Africa's 12 official languages in 1994.",
       "source_url": "https://en.wikipedia.org/wiki/Zulu language"
-    },
-    {
-      "text": "The Zulu word umoya derives from Proto-Bantu *mʊ̀jòjà, a variant of Proto-Bantu *mʊ̀jòjò meaning “life, spirit”.",
-      "source_url": "https://en.wiktionary.org/wiki/umoya#Zulu"
     }
   ],
   "related_english": [
@@ -87,10 +83,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "enkare",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "water, river",
+  "meaning": "Water; also used for a river",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -50,10 +50,10 @@
       "stage": 2
     }
   ],
-  "culture": "The Maasai language, also known as Maa or ɔl Maa, is an Eastern Nilotic language spoken by approximately 1.5 million people in Southern Kenya and Northern Tanzania. The term \"Maa\" refers to both the language and the culture, while \"Maasai\" specifically denotes the people who speak it. This language is closely related to other Maa varieties, including Samburu, Chamus, and Parakuyu. Historically, the Maasai, Samburu, il-Chamus, and Parakuyu peoples are related and all refer to their language as ɔl Maa.",
+  "culture": "Enkare is the Maasai word for water, and it is also used for a river. It is inherited from Proto-Nilotic *-k₃ar-ɛ, which already meant 'river, water', and Wiktionary compares it with Samburu nkare. Maasai, or ɔl Maa, is an Eastern Nilotic language spoken in southern Kenya and northern Tanzania by the Maasai people, numbering about 1.5 million. It is closely related to the other Maa varieties, among them Samburu, and the Maasai, Samburu, il-Chamus and Parakuyu peoples all call their language ɔl Maa.",
   "facts": [
     {
-      "text": "The word enkare means water or river.",
+      "text": "Wiktionary compares the Maasai word enkare with Samburu nkare.",
       "source_url": "https://en.wiktionary.org/wiki/enkare#Maasai"
     },
     {
@@ -80,10 +80,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

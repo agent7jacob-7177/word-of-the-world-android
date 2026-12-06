@@ -4,7 +4,7 @@
   "transliteration": "wâi",
   "ipa": "/waːj˥˩/",
   "part_of_speech": "verb",
-  "meaning": "to perform a wai; to pay respect, with or as if with a wai; to have respect or reverence (for); to make an earnest entreaty; to worship",
+  "meaning": "To perform a wai: to press the palms together as a sign of respect.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -31,27 +31,20 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "MC peajH peajH",
-      "language": "Middle Chinese",
-      "era": "unknown",
-      "note": "Middle Chinese MC peajH peajH."
-    },
-    {
-      "stage": 2,
       "form": "ไหว้",
       "language": "Thai",
       "era": "unknown",
-      "note": "Compare Lao ໄຫວ້, Lü Shan ဝႆႈ, Vietnamese vái."
+      "note": "Compare Lao ໄຫວ້, Shan ဝႆႈ (wāi), Vietnamese vái and Middle Chinese 拜 ('worship, bow, pray')."
     }
   ],
-  "culture": "The word wai refers to a specific cultural gesture in Thailand involving pressing the palms together, often accompanied by a bow. This expression of respect or reverence is directed toward people of higher status, sacred figures, or objects. The gesture carries its own etiquette, making it a significant social marker in Thai interactions. Thai is the sole official language of Thailand and is spoken by over 70 million people. It is a tonal and analytic language with a complex orthography, serving as the primary medium for education, media, and government across the country.",
+  "culture": "The wai is a gesture of respect or reverence made by pressing the palms together; when it is offered to a person of higher status or to a sacred figure or object, it is accompanied by a bow. The Thai verb ไหว้ (wâi) means to perform a wai, and more broadly to pay respect, to have respect or reverence for someone, to make an earnest entreaty, or to worship. Thai is the sole official language of Thailand and the most spoken of the more than 60 languages of Thailand. Over half of its vocabulary is derived from or borrowed from Pali, Sanskrit, Mon and Old Khmer.",
   "facts": [
     {
       "text": "Thai is the sole official language of Thailand and is spoken by over 70 million people in the country as of 2024.",
       "source_url": "https://en.wikipedia.org/wiki/Thai language"
     },
     {
-      "text": "The wai is an expression of respect or reverence by pressing the palms together, accompanied by a bow if rendered to a person of higher status or to a sacred figure or object.",
+      "text": "Thai ไหว้ is compared with Lao ໄຫວ້, Shan ဝႆႈ (wāi), Vietnamese vái and Middle Chinese 拜, meaning 'worship, bow, pray'.",
       "source_url": "https://en.wiktionary.org/wiki/ไหว้#Thai"
     }
   ],
@@ -76,12 +69,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
-    "flags": [
-      "etymology-order-verified"
-    ]
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
   }
 }

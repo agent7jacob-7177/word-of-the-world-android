@@ -4,7 +4,7 @@
   "transliteration": "thîao",
   "ipa": "/tʰia̯w˥˩/",
   "part_of_speech": "verb",
-  "meaning": "to travel; to tour; to wander; to go (from place to place); trip; travel",
+  "meaning": "To travel, tour or wander; to go from place to place.",
   "literal_meaning": null,
   "example": {
     "text": "รัฐบาลต้องการให้เราเที่ยวในประเทศ",
@@ -40,23 +40,19 @@
       "note": "Cognate with Lao ທ່ຽວ (thiāu)."
     }
   ],
-  "culture": "Thai is a tonal and analytic language that serves as the sole official language of Thailand. It is the most spoken language in the country, used by the Central Thai, Mon, Lao Wiang, and Phuan people, as well as the majority of Thai Chinese enclaves. The language has a complex orthography and a system of relational markers. Over half of its vocabulary is derived from or borrowed from Pali, Sanskrit, Mon, and Old Khmer. Spoken Thai varies depending on sociolinguistic factors such as age, gender, class, and location, and is partly mutually intelligible with Lao, Isan, and other Thai topolects. Standard Thai is based on the register of the educated classes in Central Thailand and is the language of television, education, and news reporting, making it widely spoken even among bilingual minorities in northern, southern, and northeastern regions.",
+  "culture": "เที่ยว (thîao) is the Thai verb for travelling, touring or wandering from place to place, and it is also used as a noun for a trip. It is cognate with Lao ທ່ຽວ (thiāu). Thai and Lao, together with Isan and other Thai topolects, are written with slightly different scripts but are linguistically similar and form a dialect continuum. Thai is a tonal and analytic Tai language of the Kra–Dai family and the sole official language of Thailand, where it is the language of television, education and news.",
   "facts": [
     {
-      "text": "Thai is a tonal and analytic language with a complex orthography and system of relational markers.",
-      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+      "text": "The word is cognate with the Lao word ທ່ຽວ (thiāu).",
+      "source_url": "https://en.wiktionary.org/wiki/เที่ยว#Thai"
+    },
+    {
+      "text": "As a noun, เที่ยว means a trip or travel.",
+      "source_url": "https://en.wiktionary.org/wiki/เที่ยว#Thai"
     },
     {
       "text": "Over half of Thai vocabulary is derived from or borrowed from Pali, Sanskrit, Mon and Old Khmer.",
       "source_url": "https://en.wikipedia.org/wiki/Thai language"
-    },
-    {
-      "text": "The Thai language is spoken by over 70 million people in Thailand as of 2024.",
-      "source_url": "https://en.wikipedia.org/wiki/Thai language"
-    },
-    {
-      "text": "The word is cognate with the Lao word ທ່ຽວ (thiāu).",
-      "source_url": "https://en.wiktionary.org/wiki/เที่ยว#Thai"
     }
   ],
   "related_english": [
@@ -80,10 +76,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

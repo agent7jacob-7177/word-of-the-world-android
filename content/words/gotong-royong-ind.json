@@ -4,7 +4,7 @@
   "transliteration": "gotong royong",
   "ipa": "/ɡo.toŋ ro.joŋ/",
   "part_of_speech": "verb",
-  "meaning": "to mutually help and assist; to work together; cooperation",
+  "meaning": "To work together, mutually helping and assisting one another",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -16,7 +16,7 @@
       "Malay"
     ],
     "script": "Latin",
-    "speakers_approx": "about 290 million"
+    "speakers_approx": "about 80 million"
   },
   "regions": [
     {
@@ -51,19 +51,11 @@
       "note": "A compound of the Javanese words gotong and royong, meaning to mutually help and assist."
     }
   ],
-  "culture": "Gotong royong is a central concept in Indonesian society, describing the practice of mutual help and cooperation. The term reflects the communal values prevalent in the Indonesian archipelago, where neighbors work together to carry loads or complete tasks. This spirit of collaboration is significant in a nation with over 700 indigenous local languages, serving as a unifying social principle. The vocabulary of the Indonesian language has been significantly influenced by regional languages, most notably Javanese, from which gotong royong originates. The concept is often illustrated by the image of neighbors carrying a load together, highlighting the importance of collective effort in daily life and community governance.",
+  "culture": "Gotong royong means to help and assist one another, to work together, and also cooperation. Indonesian took it from Javanese, joining the two Javanese words gotong and royong. Javanese is the regional language that has influenced Indonesian vocabulary the most, followed by Minangkabau, Sundanese, Madurese and others. Indonesian is the official and national language of Indonesia, a standardized variety of Malay that has served as a lingua franca in the multilingual archipelago for centuries. Most Indonesians also speak at least one of more than 700 indigenous local languages, such as Javanese or Sundanese, at home and in their community.",
   "facts": [
     {
       "text": "Gotong royong is a compound of Javanese gotong and royong, meaning to mutually help and assist or work together.",
       "source_url": "https://en.wiktionary.org/wiki/gotong royong#Indonesian"
-    },
-    {
-      "text": "Indonesian is a standardized variety of Malay, an Austronesian pluricentric macrolanguage used as a lingua franca in the multilingual Indonesian archipelago.",
-      "source_url": "https://en.wikipedia.org/wiki/Indonesian language"
-    },
-    {
-      "text": "The Indonesian vocabulary has been significantly influenced by various regional languages, most notably Javanese.",
-      "source_url": "https://en.wikipedia.org/wiki/Indonesian language"
     },
     {
       "text": "According to Indonesia's 2025 Intercensal Population Survey, 98.12% of Indonesians are fluent in Indonesian, making it the largest language by number of speakers in Southeast Asia.",
@@ -90,10 +82,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

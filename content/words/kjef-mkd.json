@@ -4,7 +4,7 @@
   "transliteration": "kjef",
   "ipa": "[cɛf]",
   "part_of_speech": "noun",
-  "meaning": "pleasure, joy, amusement",
+  "meaning": "Pleasure, joy or amusement",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -54,15 +54,11 @@
       "note": "Borrowed from Ottoman Turkish, meaning pleasure, joy, or amusement."
     }
   ],
-  "culture": "The word ќеф (kjef) in Macedonian captures the concept of pleasure in doing things just as you like, reflecting a relaxed attitude toward enjoyment. Its etymology reveals the historical linguistic layers of the region, having been borrowed from Ottoman Turkish, which itself took it from Arabic. This borrowing path highlights the significant influence of Turkish vocabulary on Macedonian over centuries. The word is used to describe a state of joy or amusement, fitting into the broader context of South Slavic languages where such loanwords are common due to historical interactions. Standard Macedonian, codified in 1945, incorporates these historical influences into its modern lexicon, serving as an official language in North Macedonia and a minority language in neighboring countries.",
+  "culture": "Ќеф (kjef), pronounced [cɛf], is a Macedonian word for pleasure, joy or amusement. It came into Macedonian from Ottoman Turkish keyif, which had in turn borrowed Arabic kayf. The word reflects a wider pattern: Macedonian vocabulary has been historically influenced by Turkish and Russian, with less prominent influences from neighbouring and prestige languages. Standard Macedonian was codified in 1945, and the language is written in an adapted 31-letter version of the Cyrillic script.",
   "facts": [
     {
       "text": "The Macedonian word ќеф is borrowed from Ottoman Turkish keyif, which in turn comes from Arabic كَيْف.",
       "source_url": "https://en.wiktionary.org/wiki/ќеф#Macedonian"
-    },
-    {
-      "text": "Macedonian vocabulary has been historically influenced by Turkish and Russian, with somewhat less prominent influences from neighboring and prestige languages.",
-      "source_url": "https://en.wikipedia.org/wiki/Macedonian language"
     },
     {
       "text": "Macedonian is an Eastern South Slavic language spoken as a first language by around 1.7 million people, serving as the official language of North Macedonia.",
@@ -89,10 +85,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

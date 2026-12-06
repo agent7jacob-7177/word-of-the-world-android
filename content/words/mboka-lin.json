@@ -4,7 +4,7 @@
   "transliteration": "mboka",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "village, city",
+  "meaning": "A village, or a city",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -49,25 +49,20 @@
       "stage": 2
     }
   ],
-  "culture": "Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo, particularly in their capitals, Kinshasa and Brazzaville. It serves as a trade language in neighboring Angola and the Central African Republic due to emigration. The language has approximately 20 million native speakers and is used by another 20 million as a second language, totaling about 40 million speakers. Significant portions of the Congolese diaspora in countries such as Belgium, France, and the United States also speak Lingala.",
+  "culture": "Mboka is the Lingala word for a village, and it is used for a city as well. Lingala borrowed it from Bangi mboka. Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo, including the two capitals, Kinshasa and Brazzaville. It has about 20 million native speakers and is used by another 20 million as a second language, and much of the Congolese diaspora in countries such as Belgium, France and the United States speaks it too.",
   "facts": [
-    {
-      "text": "Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo.",
-      "source_url": "https://en.wikipedia.org/wiki/Lingala"
-    },
     {
       "text": "The word mboka means village or city in Lingala and was borrowed from Bangi.",
       "source_url": "https://en.wiktionary.org/wiki/mboka#Lingala"
     },
     {
-      "text": "Lingala has 20 million native speakers and is used by another 20 million as a second language, for an approximate total of 40 million speakers.",
+      "text": "Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo.",
       "source_url": "https://en.wikipedia.org/wiki/Lingala"
     }
   ],
   "related_english": [
     "village",
-    "city",
-    "homeland"
+    "city"
   ],
   "sources": [
     {
@@ -84,10 +79,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

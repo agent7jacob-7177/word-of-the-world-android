@@ -4,7 +4,7 @@
   "transliteration": "délibáb",
   "ipa": "[ˈdeːlibaːb]",
   "part_of_speech": "noun",
-  "meaning": "mirage, Fata Morgana",
+  "meaning": "A mirage, such as a Fata Morgana",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -34,21 +34,21 @@
       "form": "bába",
       "language": "Hungarian",
       "era": "unknown",
-      "note": "From déli + báb."
+      "note": "Perhaps the source of báb; bába means 'witch'."
     },
     {
       "stage": 2,
       "form": "báb",
       "language": "Hungarian",
       "era": "unknown",
-      "note": "The second element is perhaps shortened from bába (\"witch\")."
+      "note": "The second element of the compound, perhaps shortened from bába."
     },
     {
       "stage": 3,
       "form": "déli",
       "language": "Hungarian",
       "era": "unknown",
-      "note": "The first element of the compound, meaning 'afternoon' or 'south'."
+      "note": "The first element of the compound."
     },
     {
       "stage": 4,
@@ -58,15 +58,15 @@
       "note": "The modern compound word formed from déli and báb."
     }
   ],
-  "culture": "Hungarian, or Magyar, is a Ugric language of the Uralic language family spoken in Hungary and parts of several neighboring countries. It is the official language of Hungary and one of the 24 official languages of the European Union. Outside Hungary, it is also spoken by Hungarian communities in southern Slovakia, western Ukraine, central and western Romania, northern Serbia, northern Croatia, northeastern Slovenia, and eastern Austria. It is also spoken by Hungarian diaspora communities worldwide, especially in North America and Israel. With 14 million speakers, it is the Uralic family's most widely spoken language.",
+  "culture": "Délibáb is the Hungarian word for a mirage, including the kind known as a Fata Morgana. It is a compound of déli and báb, and Wiktionary suggests the second part may be shortened from bába, 'witch'. Hungarian, or Magyar, is a Ugric language of the Uralic family and the official language of Hungary. Hungarian communities also speak it in neighbouring countries, for example in southern Slovakia, Transylvania in Romania, Vojvodina in Serbia and Burgenland in Austria, and with 14 million speakers it is the most widely spoken Uralic language.",
   "facts": [
-    {
-      "text": "Délibáb is a Hungarian word meaning mirage or Fata Morgana.",
-      "source_url": "https://en.wiktionary.org/wiki/délibáb#Hungarian"
-    },
     {
       "text": "The etymology of délibáb is from déli + báb, the second element is perhaps shortened from bába (\"witch\").",
       "source_url": "https://en.wiktionary.org/wiki/délibáb#Hungarian"
+    },
+    {
+      "text": "Hungarian is the official language of Hungary and one of the 24 official languages of the European Union.",
+      "source_url": "https://en.wikipedia.org/wiki/Hungarian language"
     }
   ],
   "related_english": [
@@ -88,10 +88,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

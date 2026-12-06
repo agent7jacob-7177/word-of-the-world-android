@@ -4,7 +4,7 @@
   "transliteration": "bai",
   "ipa": "/baj/",
   "part_of_speech": "noun",
-  "meaning": "house (abode); community meetinghouse",
+  "meaning": "A house; the word is also used for a community meetinghouse.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -34,36 +34,32 @@
       "form": "*balay",
       "language": "Proto-Malayo-Polynesian",
       "era": "unknown",
-      "note": "From Pre-Palauan *baye, from Proto-Malayo-Polynesian *balay."
+      "note": "Proto-Malayo-Polynesian form."
     },
     {
       "stage": 2,
       "form": "*baye",
       "language": "Pre-Palauan",
       "era": "unknown",
-      "note": "Doublet of blai."
+      "note": "Pre-Palauan form."
     },
     {
       "stage": 3,
       "form": "bai",
       "language": "Palauan",
       "era": "unknown",
-      "note": ""
+      "note": "Doublet of blai, another Palauan word from the same source."
     }
   ],
-  "culture": "Palauan, also known as a tekoi er a Belau, is a Malayo-Polynesian language native to the Republic of Palau. It serves as one of the two official languages alongside English and is widely used in daily life. Although part of the Austronesian family, its exact classification is unclear as it is not closely related to other Malayo-Polynesian languages. The language has approximately 17,000 speakers.",
+  "culture": "Bai is the Palauan word for a house or home, and also for a community meetinghouse. It comes from Pre-Palauan *baye and, further back, from Proto-Malayo-Polynesian *balay. Palauan also has the word blai, a doublet that goes back to the same source. Palauan (a tekoi er a Belau) is native to the Republic of Palau, where it is one of the two official languages, alongside English, and it is widely used in day-to-day life. It belongs to the Malayo-Polynesian branch of Austronesian, but it is not closely related to the other Malayo-Polynesian languages, and its exact place in the family is unclear.",
   "facts": [
     {
       "text": "Palauan is a Malayo-Polynesian language native to the Republic of Palau, where it is one of the two official languages, alongside English.",
       "source_url": "https://en.wikipedia.org/wiki/Palauan language"
     },
     {
-      "text": "The word bai means 'house (abode)' or 'community meetinghouse' in Palauan.",
+      "text": "Palauan bai comes from Pre-Palauan *baye, from Proto-Malayo-Polynesian *balay; blai is a doublet from the same source.",
       "source_url": "https://en.wiktionary.org/wiki/bai#Palauan"
-    },
-    {
-      "text": "Palauan is not closely related to other Malayo-Polynesian languages and its exact classification within the family is unclear.",
-      "source_url": "https://en.wikipedia.org/wiki/Palauan language"
     }
   ],
   "related_english": [
@@ -86,10 +82,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

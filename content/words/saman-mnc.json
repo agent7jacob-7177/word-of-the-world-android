@@ -4,7 +4,7 @@
   "transliteration": "saman",
   "ipa": "[sä.män]",
   "part_of_speech": "noun",
-  "meaning": "A spiritual practitioner or intermediary in Tungusic cultures, often involved in healing and rituals.",
+  "meaning": "a shaman, in Manchu",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -33,22 +33,18 @@
       "form": "*samān",
       "language": "Proto-Tungusic",
       "era": "unknown",
-      "note": "Meaning 'shaman', this is the reconstructed ancestor form from which the Manchu word is derived."
+      "note": "Meaning 'shaman'; the reconstructed ancestor form from which the Manchu word comes."
     }
   ],
-  "culture": "Manchu is a critically endangered Tungusic language native to Manchuria in Northeast China. It held the status of national language during the Qing dynasty (1644–1912), providing historians with unique sources of information not found in Chinese texts. Although most Manchus today speak Mandarin, the language remains significant for its historical value and is taught through government programs. The Manchu script is vertically written and derived from the Mongolian script, which itself traces back to Aramaic via Sogdian and Uyghur. The word 'saman' is notable as the likely source of the English word 'shaman'.",
+  "culture": "Saman is the Manchu word for a shaman. It comes from Proto-Tungusic *samān, 'shaman', and has relatives in other Tungusic languages, such as Evenki saman and Nanai samān. Manchu is a critically endangered Tungusic language native to the historical region of Manchuria in Northeast China. It was the national language of the Qing dynasty (1644–1912), but today the vast majority of Manchus speak only Mandarin Chinese, and several thousand learn Manchu as a second language through government schooling or free adult classes. Manchu texts give historians information about the Qing that is unavailable in Chinese. The language is written vertically, in a script taken from the Mongolian script.",
   "facts": [
+    {
+      "text": "Manchu saman comes from Proto-Tungusic *samān, 'shaman'; compare Evenki saman and Nanai samān.",
+      "source_url": "https://en.wiktionary.org/wiki/ᠰᠠᠮᠠᠨ#Manchu"
+    },
     {
       "text": "Manchu was the national language of the Qing dynasty (1644–1912) of China.",
       "source_url": "https://en.wikipedia.org/wiki/Manchu language"
-    },
-    {
-      "text": "The Manchu script is vertically written and taken from the Mongolian script.",
-      "source_url": "https://en.wikipedia.org/wiki/Manchu language"
-    },
-    {
-      "text": "The word saman is the likely source of the English word 'shaman'.",
-      "source_url": "https://en.wiktionary.org/wiki/ᠰᠠᠮᠠᠨ#Manchu"
     }
   ],
   "related_english": [
@@ -69,10 +65,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

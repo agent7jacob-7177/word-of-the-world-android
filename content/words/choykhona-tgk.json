@@ -31,31 +31,27 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "چَای‌خَانَه",
+      "form": "چَای‌خَانَه (čāy-xāna)",
       "language": "Classical Persian",
       "era": "unknown",
       "note": "Inherited from Classical Persian چَای‌خَانَه (čāy-xāna)."
     },
     {
       "stage": 2,
-      "form": "чой",
+      "form": "чойхона",
       "language": "Tajik",
       "era": "unknown",
-      "note": "Surface analysis: чой (čoy, “tea”) + хона (xona, “house”)."
+      "note": "Surface analysis: чой (čoy, 'tea') + хона (xona, 'house')."
     }
   ],
-  "culture": "Tajik, also known as Tajiki Persian, is spoken in Tajikistan and Uzbekistan by ethnic Tajiks. It is one of the two official languages of Tajikistan, alongside Russian. The standard language is based on north-western dialects from the region of Samarqand. Tajik retains numerous archaic elements lost elsewhere in the Persophone world, partly due to geographical isolation in Central Asia mountains.",
+  "culture": "Choykhona is the Tajik word for a teahouse. It is built from чой (choy, 'tea') and хона (khona, 'house'), and it is inherited from Classical Persian čāy-xāna. Tajik, also called Tajiki Persian, is the variety of Persian spoken in Tajikistan and Uzbekistan by ethnic Tajiks, and one of Tajikistan's two official languages alongside Russian. It keeps many archaic elements that have been lost elsewhere in the Persian-speaking world, partly because of its relative isolation in the mountains of Central Asia.",
   "facts": [
     {
+      "text": "Чойхона is inherited from Classical Persian چَای‌خَانَه (čāy-xāna); in Tajik it breaks down into чой (čoy, 'tea') + хона (xona, 'house').",
+      "source_url": "https://en.wiktionary.org/wiki/чойхона#Tajik"
+    },
+    {
       "text": "Tajik is spoken in Tajikistan and Uzbekistan by ethnic Tajiks and is one of the two official languages of Tajikistan.",
-      "source_url": "https://en.wikipedia.org/wiki/Tajik language"
-    },
-    {
-      "text": "The standard Tajik language is based on the north-western dialects of the region of the old major city of Samarqand.",
-      "source_url": "https://en.wikipedia.org/wiki/Tajik language"
-    },
-    {
-      "text": "Tajik retains numerous archaic elements in its vocabulary, pronunciation, and grammar lost elsewhere in the Persophone world.",
       "source_url": "https://en.wikipedia.org/wiki/Tajik language"
     }
   ],
@@ -78,10 +74,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "räntä",
   "ipa": "/ˈræntæ/",
   "part_of_speech": "noun",
-  "meaning": "sleet; rain and snow mixed, wet snow (a mixture of rain and snow)",
+  "meaning": "Sleet: a mixture of rain and snow, or wet snow.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -34,26 +34,22 @@
       "form": "*räntä",
       "language": "Proto-Finnic",
       "era": "unknown",
-      "note": "Possibly borrowed from Proto-Baltic, compare Lithuanian drengti."
+      "note": "Possibly borrowed from Proto-Baltic (compare Lithuanian drengti)."
     }
   ],
-  "culture": "Finnish is a Finnic language of the Uralic language family, spoken by the majority of the population in Finland and by ethnic Finns outside of Finland. It is one of the two official languages of Finland, alongside Swedish. The language is typologically agglutinative and uses almost exclusively suffixal affixation. Finnish orthography uses a Latin-script alphabet derived from the Swedish alphabet and is phonemic to a great extent. Vowel length and consonant length are distinguished in the language.",
+  "culture": "Räntä is the Finnish word for sleet, a mixture of rain and snow, or wet snow. It comes from Proto-Finnic *räntä, which may have been borrowed from Proto-Baltic; Lithuanian drengti is compared. Finnish is a Finnic language of the Uralic family, spoken by the majority of the population in Finland and by ethnic Finns outside the country, and it is one of Finland's two official languages, alongside Swedish. In Sweden, Finnish and Meänkieli are official minority languages. Finnish orthography uses a Latin-script alphabet derived from the Swedish one and is phonemic to a great extent.",
   "facts": [
-    {
-      "text": "Finnish is a Finnic language of the Uralic language family, spoken by the majority of the population in Finland and by ethnic Finns outside of Finland.",
-      "source_url": "https://en.wikipedia.org/wiki/Finnish language"
-    },
-    {
-      "text": "Finnish is one of the two official languages of Finland, alongside Swedish.",
-      "source_url": "https://en.wikipedia.org/wiki/Finnish language"
-    },
-    {
-      "text": "Finnish orthography uses a Latin-script alphabet derived from the Swedish alphabet, and is phonemic to a great extent.",
-      "source_url": "https://en.wikipedia.org/wiki/Finnish language"
-    },
     {
       "text": "The word räntä means sleet, which is rain and snow mixed, or wet snow.",
       "source_url": "https://en.wiktionary.org/wiki/räntä#Finnish"
+    },
+    {
+      "text": "Räntä goes back to Proto-Finnic *räntä, possibly borrowed from Proto-Baltic; Lithuanian drengti is compared.",
+      "source_url": "https://en.wiktionary.org/wiki/räntä#Finnish"
+    },
+    {
+      "text": "Finnish is typologically agglutinative and uses almost exclusively suffixal affixation.",
+      "source_url": "https://en.wikipedia.org/wiki/Finnish language"
     }
   ],
   "related_english": [
@@ -75,10 +71,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

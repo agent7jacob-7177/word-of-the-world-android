@@ -4,7 +4,7 @@
   "transliteration": "hooghan",
   "ipa": "/hòːɣɑ̀n/",
   "part_of_speech": "noun",
-  "meaning": "dwelling, home, hogan",
+  "meaning": "A dwelling or home; in particular the traditional Navajo dwelling known in English as a hogan.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -44,11 +44,11 @@
       "note": "Verb stem meaning to live or reside."
     }
   ],
-  "culture": "The word hooghan refers to the traditional dwelling of the Navajo people, known in English as a hogan. These structures are built with walls and a roof of timber, often covered with packed earth and stone, and may feature internal support posts. Hogans vary in shape, including round, cone-shaped, multi-sided, or square designs. Traditionally, the door of a hogan faces east to welcome the rising sun. While some older hogans continue to serve as dwellings or are maintained for ceremonial purposes, new constructions are rarely intended as family homes today. The concept is central to Navajo material culture and spiritual life, reflecting a deep connection to the land and traditional building practices.",
+  "culture": "Hooghan is the Navajo word for a dwelling or home, and it is the source of the English word hogan, the name for the primary, traditional dwelling of the Navajo people. The word joins ho-, a pronoun denoting space or area, with -ghan, a verb stem meaning to live or reside. A hogan has walls and a roof of timber, with or without internal support posts, covered with packed earth and stone. Hogans can be round, cone-shaped, multi-sided or square. Today some older hogans are still used as dwellings and others are maintained for ceremonial purposes, but new hogans are rarely intended as family homes.",
   "facts": [
     {
-      "text": "A hogan is the primary, traditional dwelling of the Navajo people, featuring walls and a roof of timber covered with packed earth and stone.",
-      "source_url": "https://en.wikipedia.org/wiki/Hogan"
+      "text": "Hooghan combines ho-, a pronoun denoting space or area, with -ghan, a verb stem meaning to live or reside.",
+      "source_url": "https://en.wiktionary.org/wiki/hooghan#Navajo"
     },
     {
       "text": "The door of a traditional hogan faces east to welcome the rising sun.",
@@ -81,10 +81,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

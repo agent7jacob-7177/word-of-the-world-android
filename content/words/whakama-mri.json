@@ -4,7 +4,7 @@
   "transliteration": "whakamā",
   "ipa": null,
   "part_of_speech": "adjective",
-  "meaning": "be ashamed, shy, bashful, embarrassed; shame, embarrassment",
+  "meaning": "Ashamed, shy, bashful or embarrassed",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -34,7 +34,7 @@
       "form": "whaka-",
       "language": "Māori",
       "era": "unknown",
-      "note": "From whaka- (causative prefix) + mā."
+      "note": "The causative prefix, the first part of the compound."
     },
     {
       "stage": 2,
@@ -44,23 +44,15 @@
       "note": ""
     }
   ],
-  "culture": "In Māori culture, the language is considered to be among the greatest of all taonga, or cultural treasures. Māori is known for its metaphorical poetry and prose, often in the form of karakia, whaikōrero, whakapapa and karanga, and in performing arts such as mōteatea, waiata, and haka. The language is an Eastern Polynesian language and the language of the Māori people, the indigenous population of mainland New Zealand. It is related to Cook Islands Māori, Moriori, Tuamotuan, and Tahitian. Written Māori uses the Latin script, which was adopted and the spelling standardised by Northern Māori in collaboration with English Protestant clergy in the 19th century. The Māori Language Act 1987 gave the language recognition as one of New Zealand's official languages.",
+  "culture": "Whakamā is the Māori word for feeling ashamed, shy, bashful or embarrassed, and it can also name the feeling itself: shame or embarrassment. It is built from whaka-, a causative prefix, and mā. Māori is an Eastern Polynesian language, the language of the Māori people, the indigenous population of mainland New Zealand. The number of speakers fell sharply after 1945, but a revival movement that began in the late 20th century slowed the decline, and as of 2023 around 7% of New Zealand school students are taught fully or partially in Māori.",
   "facts": [
     {
-      "text": "Māori is an Eastern Polynesian language and the language of the Māori people, the indigenous population of mainland New Zealand.",
-      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+      "text": "The word whakamā is derived from the causative prefix whaka- and the root mā.",
+      "source_url": "https://en.wiktionary.org/wiki/whakamā#Māori"
     },
     {
       "text": "The Māori Language Act 1987 gave the language recognition as one of New Zealand's official languages.",
       "source_url": "https://en.wikipedia.org/wiki/Māori language"
-    },
-    {
-      "text": "Written Māori uses the Latin script, which was adopted and the spelling standardised by Northern Māori in collaboration with English Protestant clergy in the 19th century.",
-      "source_url": "https://en.wikipedia.org/wiki/Māori language"
-    },
-    {
-      "text": "The word whakamā is derived from the causative prefix whaka- and the root mā.",
-      "source_url": "https://en.wiktionary.org/wiki/whakamā#Māori"
     }
   ],
   "related_english": [
@@ -84,10 +76,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

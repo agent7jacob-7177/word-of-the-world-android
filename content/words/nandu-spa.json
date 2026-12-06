@@ -91,13 +91,12 @@
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
-    "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "checked_by": "factcheck:qwen3.6-35b-a3b; metadata accepted by Claude Opus: region Uruguay kept: sources say only \"South American\" for the bird (etymology: Paraguayan Guarani); no source names another country for the Spanish word; metadata accepted by Claude Opus: region Uruguay kept: sources say only \"South American\" for the bird (etymology: Paraguayan Guarani); no source names another country for the Spanish word; metadata accepted by Claude Opus: region Uruguay kept: sources say only \"South American\" for the bird (etymology: Paraguayan Guarani); no source names another country for the Spanish word",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
-      "etymology-order-verified",
-      "unsupported: regions: Uruguay"
+      "etymology-order-verified"
     ]
   }
 }

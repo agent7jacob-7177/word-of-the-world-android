@@ -38,22 +38,14 @@
       "note": ""
     }
   ],
-  "culture": "Santali is a Kherwarian Munda language spoken natively by the Santal people of South Asia. It is the most widely-spoken language of the Munda subfamily of the Austroasiatic languages, related to Ho and Mundari. The language is spoken mainly in the Indian states of Assam, Bihar, Jharkhand, Mizoram, Odisha, Tripura and West Bengal. It is one of the constitutionally scheduled official languages of the Indian Republic and the additional official language of Jharkhand and West Bengal per the Eighth Schedule of the Indian Constitution. Santali is primarily written in Ol Chiki script, an indigenous alphabetic writing system developed in 1925 by Santal writer Raghunath Murmu.",
+  "culture": "In Santali, johar (ᱡᱚᱦᱟᱨ) is a greeting: it means 'hello' or 'greetings'. Santali is a Kherwarian Munda language spoken natively by the Santal people of South Asia, by around 7.6 million people in India, Bangladesh, Bhutan and Nepal. It is the most widely spoken language of the Munda subfamily of the Austroasiatic languages, and the third most spoken Austroasiatic language after Vietnamese and Khmer. In India it is one of the constitutionally scheduled official languages, and an additional official language of Jharkhand and West Bengal. Besides its own Ol Chiki script, Santali is also written in Bengali-Assamese, Odia, Devanagari and the Santali Latin alphabet.",
   "facts": [
     {
-      "text": "Santali is spoken natively by the Santal people of South Asia and is the most widely-spoken language of the Munda subfamily.",
-      "source_url": "https://en.wikipedia.org/wiki/Santali language"
+      "text": "Johar (ᱡᱚᱦᱟᱨ) is a Santali greeting meaning 'hello' or 'greetings'.",
+      "source_url": "https://en.wiktionary.org/wiki/ᱡᱚᱦᱟᱨ#Santali"
     },
     {
-      "text": "Santali is primarily written in Ol Chiki script, an indigenous alphabetic writing system developed in 1925 by Santal writer Raghunath Murmu.",
-      "source_url": "https://en.wikipedia.org/wiki/Santali language"
-    },
-    {
-      "text": "Santali is one of the constitutionally scheduled official languages of the Indian Republic and the additional official language of Jharkhand and West Bengal.",
-      "source_url": "https://en.wikipedia.org/wiki/Santali language"
-    },
-    {
-      "text": "Santali is spoken by around 7.6 million people in India, Bangladesh, Bhutan and Nepal.",
+      "text": "Santali is primarily written in Ol Chiki, an indigenous alphabet developed in 1925 by the Santal writer Raghunath Murmu.",
       "source_url": "https://en.wikipedia.org/wiki/Santali language"
     }
   ],
@@ -73,19 +65,13 @@
       "url": "https://en.wikipedia.org/wiki/Santali language",
       "license": "CC BY-SA 4.0",
       "revid": 1389430962
-    },
-    {
-      "title": "Wikipedia — Johar",
-      "url": "https://en.wikipedia.org/wiki/Johar",
-      "license": "CC BY-SA 4.0",
-      "revid": 1377511818
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

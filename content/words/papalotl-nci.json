@@ -4,7 +4,7 @@
   "transliteration": "pāpālōtl",
   "ipa": "/paːˈpaːloːt͡ɬ/",
   "part_of_speech": "noun",
-  "meaning": "A flying insect with large, often colorful wings, known in Classical Nahuatl as papalotl.",
+  "meaning": "A butterfly",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -37,28 +37,19 @@
       "note": "Compare Morelos Nahuatl papalotl, Tetelcingo Nahuatl pöpölutl, and Zacatlán-Ahuacatlán-Tepetzintla Nahuatl papalotl."
     }
   ],
-  "culture": "Classical Nahuatl, also known as Aztec or Nahuatl, was a set of variants spoken in the Valley of Mexico and central Mexico as a lingua franca during the 16th-century Spanish conquest of the Aztec Empire. Indigenous languages, including Classical Nahuatl, remained dominant until New Spain became independent in 1821. Although largely displaced by Spanish and classified as an extinct language, it survived through written sources transcribed by Nahua peoples and Spaniards in the Latin script. It evolved into modern Nahuan languages. The term may also be called Codical Nahuatl when referring to variants in Mesoamerican codices using the Aztec script, or Colonial Nahuatl if written in post-conquest documents in the Latin alphabet.",
+  "culture": "Papalotl is the Classical Nahuatl word for butterfly, pronounced /paːˈpaːloːt͡ɬ/. Similar words are found in modern Nahuatl varieties: Morelos Nahuatl and Zacatlán-Ahuacatlán-Tepetzintla Nahuatl also say papalotl, and Tetelcingo Nahuatl has pöpölutl. Classical Nahuatl, also known simply as Aztec, was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire. It is classified as extinct, but it survives through many written sources transcribed in the Latin script by Nahua peoples and Spaniards, and it evolved into some of the modern Nahuan languages.",
   "facts": [
+    {
+      "text": "Modern Nahuatl varieties have similar words for butterfly, such as Morelos Nahuatl papalotl and Tetelcingo Nahuatl pöpölutl.",
+      "source_url": "https://en.wiktionary.org/wiki/papalotl#Classical Nahuatl"
+    },
     {
       "text": "Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire.",
       "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
-    },
-    {
-      "text": "Indigenous languages, including Classical Nahuatl, remained dominant until the time when New Spain (Mexico) became independent in 1821.",
-      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
-    },
-    {
-      "text": "Although classified as an extinct language, Classical Nahuatl has survived through a multitude of written sources transcribed by Nahua peoples and Spaniards in the Latin script.",
-      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
-    },
-    {
-      "text": "The word papalotl means butterfly in Classical Nahuatl.",
-      "source_url": "https://en.wiktionary.org/wiki/papalotl#Classical Nahuatl"
     }
   ],
   "related_english": [
-    "butterfly",
-    "kite"
+    "butterfly"
   ],
   "sources": [
     {
@@ -75,10 +66,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

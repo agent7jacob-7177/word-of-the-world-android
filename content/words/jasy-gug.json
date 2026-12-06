@@ -4,7 +4,7 @@
   "transliteration": "jasy",
   "ipa": "/jaˈsɨ/",
   "part_of_speech": "noun",
-  "meaning": "moon, satellite, month, menstruation",
+  "meaning": "The moon, or any satellite",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -51,19 +51,15 @@
       "note": "The modern form derived from the Proto-Tupi-Guarani ancestor."
     }
   ],
-  "culture": "Guarani is one of the two official languages of Paraguay, spoken by the majority of the population. It is unique in the Western Hemisphere for maintaining its traditional status alongside a European colonial language, Spanish, without undergoing significant language shift. More than four million people speak Guarani across the region, including many monolingual speakers in rural areas. The word jasy illustrates the close connection between natural cycles and timekeeping in the language, as it covers the concepts of the moon, the month, and menstruation, reflecting how indigenous communities historically linked celestial observations with biological rhythms.",
+  "culture": "Jasy is the Paraguayan Guarani word for the moon. The same word is also used for a satellite, for a month and for menstruation. It has a long history in the Tupian languages: Wiktionary derives it from Proto-Tupi-Guarani *jat͡ʃɨ, which in turn comes from Proto-Tupian *watɨ. Guarani is one of the two official languages of Paraguay, along with Spanish, and is spoken by the majority of the population; half of the rural population speak only Guarani.",
   "facts": [
     {
-      "text": "Guarani is one of the two official languages of Paraguay, where it is spoken by the majority of the population.",
-      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
+      "text": "Jasy is derived from Proto-Tupi-Guarani *jat͡ʃɨ, from Proto-Tupian *watɨ.",
+      "source_url": "https://en.wiktionary.org/wiki/jasy#Paraguayan Guarani"
     },
     {
       "text": "Paraguayans have maintained their traditional language while also adopting Spanish, a phenomenon that is unique among American languages.",
       "source_url": "https://en.wikipedia.org/wiki/Guarani language"
-    },
-    {
-      "text": "The word jasy means moon, satellite, month, and menstruation in Paraguayan Guarani.",
-      "source_url": "https://en.wiktionary.org/wiki/jasy#Paraguayan Guarani"
     }
   ],
   "related_english": [
@@ -86,10 +82,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

@@ -4,7 +4,7 @@
   "transliteration": "cuīcatl",
   "ipa": "[ˈkʷiː.kat͡ɬ]",
   "part_of_speech": "noun",
-  "meaning": "song (noun)",
+  "meaning": "A song; something that is sung.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -44,24 +44,19 @@
       "note": ""
     }
   ],
-  "culture": "Classical Nahuatl served as a lingua franca in central Mexico during the 16th century, particularly within the Aztec Empire. The language was written in two primary forms: Codical Nahuatl, using the Aztec script in indigenous codices, and Colonial Nahuatl, written in the Latin alphabet after the Spanish conquest. Although classified as extinct, the language survived through written sources transcribed by both Nahua peoples and Spaniards. The term cuicatl reflects the cultural importance of song and poetry in Nahuatl society, where the distinction between song and poem was not strictly maintained, as indicated by the category 'Song and poem as one'.",
+  "culture": "Cuicatl is the Classical Nahuatl word for a song. It is a noun made from the verb cuīca, 'to sing'. Classical Nahuatl, also known simply as Aztec or Nahuatl, was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire, and Indigenous languages remained dominant until Mexico's independence in 1821. Although it is classified as extinct, it has survived through many written sources, recorded in the Aztec script of the codices and, after the conquest, in the Latin alphabet.",
   "facts": [
-    {
-      "text": "Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire.",
-      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
-    },
-    {
-      "text": "Classical Nahuatl may be called Codical Nahuatl when referring to variants employed in Mesoamerican codices through the Aztec script, or Colonial Nahuatl if written in post-conquest documents in the Latin alphabet.",
-      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
-    },
     {
       "text": "The word cuicatl is substantivized from the verb cuīca, meaning 'to sing'.",
       "source_url": "https://en.wiktionary.org/wiki/cuicatl#Classical Nahuatl"
+    },
+    {
+      "text": "Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
     }
   ],
   "related_english": [
-    "song",
-    "poem"
+    "song"
   ],
   "sources": [
     {
@@ -78,10 +73,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

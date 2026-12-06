@@ -4,7 +4,7 @@
   "transliteration": "shlama",
   "ipa": "[ˈʃlɑːmɑː]",
   "part_of_speech": "noun",
-  "meaning": "Hello, hi; peace, harmony; well-being, welfare; greeting, salutation",
+  "meaning": "Hello, hi: the conventional greeting",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -35,14 +35,14 @@
       "form": "šlm",
       "language": "Proto-Semitic",
       "era": "unknown",
-      "note": "Common Northwest Semitic, from Aramaic šəlāmā; compare Hebrew shalóm, Phoenician šlm, Arabic salām, and Ugaritic šalāmu."
+      "note": "The Semitic root Š-L-M means 'whole, safe, intact, unharmed'; cognate words for 'peace' derive from Proto-Semitic *šalām-."
     },
     {
       "stage": 2,
       "form": "šəlāmā",
       "language": "Aramaic",
       "era": "unknown",
-      "note": "Of the noun pattern 1a23ā, inherited from Aramaic; compare Hebrew shalém and Arabic sālim."
+      "note": "Common Northwest Semitic; compare Hebrew shalóm, Phoenician šlm, Arabic salām and Ugaritic šalāmu."
     },
     {
       "stage": 3,
@@ -52,14 +52,18 @@
       "note": "Modern form used as a greeting and for peace."
     }
   ],
-  "culture": "The term belongs to Suret (Assyrian Neo-Aramaic), a Northeastern Neo-Aramaic variety spoken by modern Assyrians. These speakers are indigenous to Upper Mesopotamia, northwestern Iran, southeastern Anatolia, and the northeastern Levant. Due to Middle Eastern instability, a global diaspora exists in North America, Australia, western Europe, and Russia. Suret is considered endangered as newer generations often do not acquire the full language due to emigration and acculturation. However, this has spurred digitization and preservation initiatives, increasing the number of learners. The language uses the Madnḥāyā Syriac alphabet and is mutually intelligible with some other NENA dialects.",
+  "culture": "In Suret, shlama (ܫܠܡܐ) is the conventional greeting, 'hello' or 'hi', and it also means peace, harmony and well-being. It comes from Aramaic šəlāmā and is built on the Semitic root Š-L-M, whose basic meaning is 'whole, safe, intact, unharmed'; the same root gives Arabic salām and Hebrew šālōm. Suret (Assyrian Neo-Aramaic) is spoken by the modern Assyrian people, who are indigenous to Upper Mesopotamia, northwestern Iran, southeastern Anatolia and the northeastern Levant. It is written from right to left in the Madnḥāyā version of the Syriac alphabet. The language is considered endangered, but efforts to digitize and preserve it have grown, and more people are learning it than before.",
   "facts": [
     {
       "text": "The triconsonantal root Š-L-M means 'whole, safe, intact, unharmed' and yields cognate terms for 'peace' in Arabic, Hebrew, Ge'ez, and Aramaic.",
       "source_url": "https://en.wikipedia.org/wiki/Š-L-M"
     },
     {
-      "text": "In Neo-Aramaic, classical greeting forms include šlámaloxun, Šlama 'lokh, and classically Šlām lakh, meaning 'peace be upon you'.",
+      "text": "In Neo-Aramaic, the greeting šlámaloxun or Šlama 'lokh (classically Šlām lakh) means 'peace be upon you', like Arabic as-salāmu ʻalaykum and Hebrew shālôm ʻalêḵem.",
+      "source_url": "https://en.wikipedia.org/wiki/Š-L-M"
+    },
+    {
+      "text": "In Syriac the word is pronounced Shlama, or Shlomo in the Western Syriac dialect.",
       "source_url": "https://en.wikipedia.org/wiki/Š-L-M"
     }
   ],
@@ -89,10 +93,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

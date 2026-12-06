@@ -4,7 +4,7 @@
   "transliteration": "jirga",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "jirga, council, assembly",
+  "meaning": "an assembly or council that makes decisions by consensus",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -42,7 +42,7 @@
       "form": "ǰerge",
       "language": "Middle Mongol",
       "era": "unknown",
-      "note": "The borrowed form from Middle Mongol."
+      "note": "The Middle Mongol form that Pashto borrowed."
     },
     {
       "stage": 3,
@@ -52,7 +52,7 @@
       "note": "The modern Pashto word."
     }
   ],
-  "culture": "The jirga is a traditional assembly of people that makes decisions by consensus according to Pashtunwali, the social code of the Pashtun people. It is conducted to facilitate discussions, settle disputes, find solutions, and foster unity among tribes. The practice dates back to ancient times and has been convened by various Pashtun empires, dynasties, and states to elect leaders, approve constitutions, or resolve critical issues. In Afghanistan, it serves as the formal and official consultative assembly system, utilized by governments as a method of consultation and consensus among the people. Pashto, the language of the jirga, is an Eastern Iranian language natively spoken in southern and eastern Afghanistan and northwestern Pakistan, and is one of the two official languages of Afghanistan.",
+  "culture": "A jirga is an assembly of people that makes decisions by consensus according to Pashtunwali, the social code of the Pashtun people. It is held to facilitate discussions, settle disputes, find solutions and foster unity among the tribes. The practice dates back to ancient times, and over the centuries Pashtun empires, dynasties and states have convened jirgas to elect leaders, approve constitutions or resolve critical issues; in Afghanistan it has been the formal consultative assembly system. The Pashto word itself was borrowed from Middle Mongol ǰerge. Pashto is an Eastern Iranian language spoken natively in southern and eastern Afghanistan and northwestern Pakistan.",
   "facts": [
     {
       "text": "A jirga is an assembly of people that make decisions by consensus according to Pashtunwali, the social code of the Pashtun people.",
@@ -96,10 +96,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

@@ -4,8 +4,8 @@
   "transliteration": "bahala na",
   "ipa": "/baˈhalaʔ na/",
   "part_of_speech": "phrase",
-  "meaning": "expresses fatalistic resignation, optimistic acceptance, or plain indifference in an uncertain or difficult circumstance: come what may",
-  "literal_meaning": "you are with burden already",
+  "meaning": "Come what may: said to accept an uncertain or difficult situation, with resignation, optimism or plain indifference",
+  "literal_meaning": "from bahala ka na, 'you are with burden already'",
   "example": null,
   "language": {
     "name": "Tagalog",
@@ -41,18 +41,18 @@
       "form": "Bathala",
       "language": "Tagalog",
       "era": "precolonial",
-      "note": "The expression was conflated with 'Bathala', the precolonial Supreme deity of the Tagalog people, creating a preconceived notion of 'Bathala na' ('(leave it to) God already')."
+      "note": "The phrase was conflated with Bathala, the precolonial supreme deity of the Tagalog people, as if it were Bathala na, '(leave it to) God already'."
     }
   ],
-  "culture": "Bahala na is a Filipino term and value describing either fatalism towards life or determinism in challenging situations. In Sikolohiyang Pilipino (Filipino Psychology), it is described as \"determination in the face of uncertainty.\" This attitude reflects an openness to uncertainty and the exercise of free will to take risks and attempt to shape outcomes despite known and unknown factors. While it can sometimes lead to a lack of urgency or sense of responsibility, it is also viewed as a way to cope with difficult circumstances by accepting that things will turn out fine or that one will take care of things when the time comes.",
+  "culture": "Bahala na is said when facing something uncertain or difficult. It can be translated as 'whatever happens, happens', 'things will turn out fine' or 'I'll take care of things'. The phrase comes from bahala ka na, with ka ('you') left out, and it was later linked with Bathala, the precolonial supreme deity of the Tagalog people. Sikolohiyang Pilipino (Filipino Psychology) describes it as 'determination in the face of uncertainty'. The attitude can cut both ways: it can mean a lack of urgency, or an openness to uncertainty and the free will to take a risk and try to shape the outcome.",
   "facts": [
     {
-      "text": "Bahala na is a Filipino term and value of either fatalism towards life or determinism in challenging situations.",
+      "text": "Bahala na is described as a Filipino term and value of either fatalism towards life or determinism in challenging situations.",
       "source_url": "https://en.wikipedia.org/wiki/Bahala na"
     },
     {
-      "text": "In Sikolohiyang Pilipino (Filipino Psychology), bahala na is described as \"determination in the face of uncertainty.\"",
-      "source_url": "https://en.wikipedia.org/wiki/Bahala na"
+      "text": "Many people took bahala na to be short for bahala na ang Diyos, 'God will take care of it; leave it to God'.",
+      "source_url": "https://en.wiktionary.org/wiki/bahala na#Tagalog"
     },
     {
       "text": "Tagalog is an Austronesian language spoken as a first language by the ethnic Tagalog people, who make up a quarter of the population of the Philippines.",
@@ -85,10 +85,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

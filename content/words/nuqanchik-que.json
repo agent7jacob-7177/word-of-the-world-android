@@ -43,18 +43,18 @@
       "note": "The first-person inclusive plural suffix."
     }
   ],
-  "culture": "The word ñuqanchik illustrates a key feature of Quechua grammar: the distinction between inclusive and exclusive 'we'. While English uses 'we' for both, Quechua specifies whether the listener is included in the group. This linguistic precision reflects the social importance of community and collective identity in Andean cultures. Quechua, also known as Runa simi or 'people's language', is the most widely spoken pre-Columbian language family in the Americas. It originated in central Peru and spread across the Andes, becoming the primary language of the Inca Empire. Today, it remains widely spoken in Peru, Ecuador, and other Andean countries, with millions of speakers maintaining this vital linguistic heritage.",
+  "culture": "Ñuqanchik is the Quechua word for 'we' in its inclusive sense, the 'we' that includes the person being spoken to. It is built from ñuqa, 'I', and the suffix -nchik, which marks the first-person inclusive plural. Quechua, called Runa simi ('people's language') in Southern Quechua, is a language family that originated in central Peru and spread to other countries of the Andes. It was the primary language family within the Inca Empire, and today it is the majority language in a number of regions of Peru and, as Kichwa, the second most-spoken language of Ecuador.",
   "facts": [
     {
-      "text": "The word ñuqanchik is composed of ñuqa ('I') and the suffix -nchik ('first-person inclusive plural suffix'), meaning 'we (inclusive)'.",
+      "text": "Ñuqanchik is built from ñuqa ('I') and -nchik, the first-person inclusive plural suffix.",
       "source_url": "https://en.wiktionary.org/wiki/ñuqanchik#Quechua"
     },
     {
-      "text": "Quechua, also called Runa simi, is an indigenous language family that originated in central Peru and is the most widely spoken pre-Columbian language family of the Americas.",
-      "source_url": "https://en.wikipedia.org/wiki/Quechuan languages"
+      "text": "Its pronunciation varies by region: [ɲu.ˈχan.t͡ʃɪk] in Ayacucho, [ɲɔ.ˈqɑn.t͡ʃɪs] in Cuzco-Collao and [nɔ.ˈqɑn.t͡ʃeχ] in South Bolivian Quechua.",
+      "source_url": "https://en.wiktionary.org/wiki/ñuqanchik#Quechua"
     },
     {
-      "text": "Approximately 13.9% of Peruvians speak a Quechua language, and it is the second most-spoken language of Ecuador after Spanish.",
+      "text": "Quechua is the most widely spoken pre-Columbian language family of the Americas; about 13.9% of Peruvians (3.7 million) speak a Quechua language.",
       "source_url": "https://en.wikipedia.org/wiki/Quechuan languages"
     }
   ],
@@ -77,10 +77,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

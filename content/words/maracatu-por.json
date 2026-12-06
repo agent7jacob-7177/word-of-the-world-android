@@ -4,7 +4,7 @@
   "transliteration": "maracatu",
   "ipa": "/ma.ɾa.kaˈtu/",
   "part_of_speech": "noun",
-  "meaning": "Any of several performance genres found in Pernambuco, Northeastern Brazil, with main types including maracatu nação and maracatu rural.",
+  "meaning": "any of several performance genres from Pernambuco, in Northeastern Brazil",
   "literal_meaning": "good rattle",
   "example": null,
   "language": {
@@ -52,14 +52,14 @@
       "note": "A compound of the Old Tupi words for rattle and good."
     }
   ],
-  "culture": "The term maracatu refers to performance genres in Pernambuco, Northeastern Brazil, specifically maracatu nação and maracatu rural. These traditions are characterized by royal drum processions, which are significant cultural expressions in the region. The word itself reflects the linguistic history of Portuguese, which incorporates loanwords from Amerindian languages like Old Tupi due to historical contact. This etymological blend highlights the diverse influences that have shaped Brazilian Portuguese vocabulary and cultural practices.",
+  "culture": "Maracatu is the name for several performance genres found in Pernambuco, in Northeastern Brazil; the main types are maracatu nação (nation-style) and maracatu rural (rural-style). The word comes from Old Tupi, joining maraká, 'rattle, maraca', with katu, 'good', so it literally means 'good rattle'. It is one of the Amerindian loanwords in Portuguese, whose vocabulary comes largely from Latin but also from Celtic, Germanic, Arabic, African, Amerindian and Asian languages through wars, trade and colonization. Portuguese has about 267 million native speakers and is the official language of eight countries, Brazil among them.",
   "facts": [
     {
       "text": "The term maracatu denotes any of several performance genres found in Pernambuco, Northeastern Brazil.",
       "source_url": "https://en.wikipedia.org/wiki/Maracatu"
     },
     {
-      "text": "The etymology of maracatu comes from Old Tupi maraká meaning rattle or maraca and katu meaning good.",
+      "text": "Maracatu comes from Old Tupi maraká ('rattle, maraca') and katu ('good').",
       "source_url": "https://en.wiktionary.org/wiki/maracatu#Portuguese"
     }
   ],
@@ -88,10 +88,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

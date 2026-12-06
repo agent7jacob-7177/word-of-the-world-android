@@ -108,6 +108,8 @@ _SMALL_COUNTRIES = {
     "FM": (158.16, 6.92, "Micronesia"), "KI": (173.00, 1.42, "Kiribati"), "MH": (171.38, 7.09, "Marshall Islands"),
     "NU": (-169.87, -19.05, "Niue"), "PF": (-149.43, -17.65, "French Polynesia"), "PW": (134.58, 7.51, "Palau"),
 }
+# Map centroids that are wrong: Fiji straddles 180°, so the map's averaged centroid (163.9) lands near Vanuatu.
+_CENTROID_FIXES = {"FJ": (178.0, -18.1)}
 _MAP_CACHE: dict | None = None
 
 
@@ -123,6 +125,8 @@ def _map() -> dict:
 
 
 def _centroid(iso2: str) -> tuple[float, float] | None:
+    if iso2 in _CENTROID_FIXES:
+        return _CENTROID_FIXES[iso2]
     c = _map().get(iso2)
     if c and c.get("centroid"):
         return float(c["centroid"][0]), float(c["centroid"][1])

@@ -47,25 +47,25 @@
       "form": "matatu",
       "language": "Swahili",
       "era": "unknown",
-      "note": "The plural form ma- + tatu, meaning 'three'."
+      "note": "Formed from ma- + -tatu ('three')."
     }
   ],
-  "culture": "In Kenya, matatus are privately owned minibuses that serve as the primary shared taxi service, with over 70% of commuter trips in cities like Nairobi taken using them. The term is also known as mathree in Sheng. These vehicles are often decorated with portraits of famous people, slogans, and sayings, and play music aimed at attracting riders. The matatu culture emerged in the 1980s under the influence of American hip-hop. While originally Japanese microvans, larger bus-sized vehicles began being used around 2015. The industry is regulated by law, requiring seatbelts and speed governors, though enforcement can be strict regarding minor infractions like clothing choices.",
+  "culture": "The name matatu comes from Swahili ma- + -tatu, 'three'; in Sheng the vehicles are also called mathree. In Kenya, matatus are privately owned minibuses used as share taxis. Many are decorated with portraits of famous people or with slogans and sayings, and the music they play is meant to attract riders quickly. They may run set routes from termini, within and between cities, and besides the driver a matatu may have a conductor, known locally as a makanga, manamba or donda. By the early 2000s the typical matatu was a gaily decorated Japanese microvan; from about 2015, larger bus-sized vehicles were used as well.",
   "facts": [
     {
       "text": "In Kenya, matatus are privately owned minibuses used as share taxis, with over 70% of commuter trips in cities like Nairobi taken using them.",
       "source_url": "https://en.wikipedia.org/wiki/Matatu"
     },
     {
-      "text": "The word matatu is borrowed from Swahili, where it is formed from the prefix ma- and the root -tatu, meaning 'three'.",
+      "text": "The word matatu is formed from the Swahili prefix ma- and -tatu, meaning 'three'.",
       "source_url": "https://en.wiktionary.org/wiki/matatu#English"
     },
     {
-      "text": "Swahili is a Bantu language spoken primarily in Tanzania, Kenya, and Mozambique, with an estimated 40 to 200 million speakers.",
-      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+      "text": "Matatu culture in Kenya sprang up in the 1980s under the influence of widespread hip-hop music and culture by black Americans.",
+      "source_url": "https://en.wikipedia.org/wiki/Matatu"
     },
     {
-      "text": "Matatu culture in Kenya sprang up in the 1980s under the influence of widespread hip-hop music and culture by black Americans.",
+      "text": "In Kenya, matatus must by law be fitted with seatbelts and speed governors.",
       "source_url": "https://en.wikipedia.org/wiki/Matatu"
     }
   ],
@@ -95,10 +95,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

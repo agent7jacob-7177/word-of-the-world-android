@@ -4,7 +4,7 @@
   "transliteration": "irio",
   "ipa": "/ìɾiɔ̌ꜜ/",
   "part_of_speech": "noun",
-  "meaning": "food (noun)",
+  "meaning": "Food, something to eat.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -12,6 +12,7 @@
     "native_name": "Gĩkũyũ",
     "iso639_3": "kik",
     "family_path": [
+      "Atlantic–Congo",
       "Bantu"
     ],
     "script": "Latin",
@@ -33,13 +34,13 @@
       "form": "kũrĩa",
       "language": "Kikuyu",
       "era": "unknown",
-      "note": "Derived from the verb meaning 'to eat'."
+      "note": "Meaning 'to eat'; irio comes from it."
     }
   ],
-  "culture": "The term is part of the Gĩkũyũ language, spoken by the Gĩkũyũ people primarily in Central Kenya, including areas around Mount Kenya and the Aberdare Range. The word itself is classified tonally in linguistic studies, reflecting the rich phonological structure of the language.",
+  "culture": "Irio is the Kikuyu word for food, and it comes from kũrĩa, 'to eat'. Linguists have also sorted it by tone: Benson (1964) places it in Tonal Class 3 with a monosyllabic stem, together with words such as rũkũ. Kikuyu, or Gĩkũyũ, is a Bantu language spoken by the Gĩkũyũ people of Kenya, mainly in the former Central Province and nearby areas such as Nairobi, Nakuru and Laikipia. The Kikuyu traditionally identify their ancestral lands by the mountain ranges of Central Kenya, including Mount Kenya, which they call Kĩrĩmanyaga, and the Aberdare Range.",
   "facts": [
     {
-      "text": "Irío is a Kikuyu word meaning 'food'.",
+      "text": "Irio is a Kikuyu word meaning 'food'.",
       "source_url": "https://en.wiktionary.org/wiki/irio#Kikuyu"
     },
     {
@@ -48,9 +49,7 @@
     }
   ],
   "related_english": [
-    "food",
-    "meal",
-    "mash"
+    "food"
   ],
   "sources": [
     {
@@ -67,10 +66,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

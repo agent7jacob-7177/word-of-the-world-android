@@ -4,7 +4,7 @@
   "transliteration": "chokma",
   "ipa": "/t͡ʃok.ma/",
   "part_of_speech": "verb",
-  "meaning": "to act good; to be good; really, good and, well; Hello! Good! Excellent!",
+  "meaning": "to be good, or to act good",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -36,18 +36,18 @@
       "note": "Compare with Choctaw chokma and Alabama chookma."
     }
   ],
-  "culture": "The Chickasaw language, known in the language as Chikashshanompaꞌ, is a Native American language of the Muskogean family. It is agglutinative and follows a subject–object–verb word order. The language is closely related to Choctaw, though mutual intelligibility may be limited. It is spoken by the Chickasaw tribe, who now reside in Southeast Oklahoma, centered on Ada. Currently, the language is spoken by around 50 people, mostly elders who grew up with it. The widespread knowledge of the language and culture has largely decreased due to boarding schools in the 20th century and the removal of the Chickasaw from their homeland in the 19th century.",
+  "culture": "Chokma is a Chickasaw verb meaning 'to be good' or 'to act good'. After another verb it works like 'really', 'good and' or 'well'. On its own it is also said as 'Hello!', 'Good!' or 'Excellent!'. Wiktionary compares it with Choctaw chokma and Alabama chookma. Chickasaw, or Chikashshanompaꞌ, is a Muskogean language closely related to Choctaw, spoken by the Chickasaw tribe, now in Southeast Oklahoma, centered on Ada. Today around 50 people speak it, mostly elders who grew up with the language.",
   "facts": [
     {
-      "text": "The Chickasaw language is closely related to, though perhaps not entirely mutually intelligible with, Choctaw.",
-      "source_url": "https://en.wikipedia.org/wiki/Chickasaw language"
+      "text": "On its own, chokma can be used as a greeting or exclamation: 'Hello!', 'Good!' or 'Excellent!'.",
+      "source_url": "https://en.wiktionary.org/wiki/chokma#Chickasaw"
     },
     {
-      "text": "The language is currently spoken by around 50 people, mostly Chickasaw elders who grew up with the language.",
-      "source_url": "https://en.wikipedia.org/wiki/Chickasaw language"
+      "text": "Wiktionary compares Chickasaw chokma with Choctaw chokma and Alabama chookma.",
+      "source_url": "https://en.wiktionary.org/wiki/chokma#Chickasaw"
     },
     {
-      "text": "Due to boarding schools in the 20th century and Chickasaw removal from their homeland in the 19th century, the widespread knowledge about the language and culture amongst the nation has largely decreased.",
+      "text": "The Chickasaw language is currently spoken by around 50 people, mostly Chickasaw elders who grew up with the language.",
       "source_url": "https://en.wikipedia.org/wiki/Chickasaw language"
     }
   ],
@@ -71,10 +71,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

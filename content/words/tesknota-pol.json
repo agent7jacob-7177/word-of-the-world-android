@@ -4,7 +4,7 @@
   "transliteration": "tęsknota",
   "ipa": "/tɛw̃skˈnɔ.ta/",
   "part_of_speech": "noun",
-  "meaning": "yearning, Sehnsucht",
+  "meaning": "yearning (also glossed with the German Sehnsucht)",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -35,7 +35,7 @@
       "form": "tęskny",
       "language": "Polish",
       "era": "unknown",
-      "note": "From tęskny + -ota."
+      "note": "The base word, to which the suffix -ota is added."
     },
     {
       "stage": 2,
@@ -52,15 +52,19 @@
       "note": ""
     }
   ],
-  "culture": "Tęsknota is a Polish noun meaning yearning or Sehnsucht. Polish is a West Slavic language of the Lechitic subgroup, written in the Latin script. It is primarily spoken in Poland, serving as the official language, and is also used by the Polish diaspora. With over 39.7 million native speakers, it ranks as the sixth-most-spoken language in the European Union. The language features seven grammatical cases, fixed penultimate stress, and an alphabet with nine special letters including nasal vowels. It developed from Old and Middle Polish and has been influenced by Latin, German, and other languages.",
+  "culture": "Tęsknota is the Polish noun for yearning, and Wiktionary glosses it with the German word Sehnsucht as well. It is formed from tęskny with the suffix -ota. The ę in its first syllable is one of the two Polish nasal vowels, marked with a reversed hook called an ogonek. Polish is a West Slavic language of the Lechitic subgroup, written in the Latin script, with over 39.7 million native speakers in 2024. It is the official language of Poland, and because of emigration, most notably after World War II, millions of Polish speakers also live in countries such as Canada, Argentina, Brazil, Australia, the United Kingdom and the United States.",
   "facts": [
     {
-      "text": "Tęsknota is a Polish noun meaning yearning or Sehnsucht.",
+      "text": "Tęsknota is a Polish noun meaning yearning, glossed in Wiktionary also with the German word Sehnsucht.",
       "source_url": "https://en.wiktionary.org/wiki/tęsknota#Polish"
     },
     {
-      "text": "The word's etymology is from tęskny + -ota.",
+      "text": "Tęsknota is formed from tęskny with the suffix -ota.",
       "source_url": "https://en.wiktionary.org/wiki/tęsknota#Polish"
+    },
+    {
+      "text": "The ę in tęsknota is one of the two Polish nasal vowels (ę, ą), marked with a reversed diacritic hook called an ogonek.",
+      "source_url": "https://en.wikipedia.org/wiki/Polish language"
     }
   ],
   "related_english": [
@@ -83,10 +87,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

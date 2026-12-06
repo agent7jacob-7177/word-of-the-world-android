@@ -4,7 +4,7 @@
   "transliteration": "bura",
   "ipa": "/bûra/",
   "part_of_speech": "noun",
-  "meaning": "bora (wind); (figuratively) an event that causes much stir, passion and changes",
+  "meaning": "The bora, a kind of wind",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -45,10 +45,10 @@
       "note": "Modern form derived from the Proto-Slavic root."
     }
   ],
-  "culture": "Serbo-Croatian, also known as Bosnian-Croatian-Montenegrin-Serbian (BCMS), is a Western South Slavic language and the primary language of Serbia, Croatia, Bosnia and Herzegovina, and Montenegro. It is a pluricentric language with four mutually intelligible standard varieties: Serbian, Croatian, Bosnian, and Montenegrin. The standardization was initiated in the mid-19th century by the Vienna Literary Agreement. Historically, it served as the lingua franca of Yugoslavia. The language features a relatively simple phonology with a five-vowel system and twenty-five consonants, preserving seven grammatical cases. It can be written in either the Latin or Cyrillic script.",
+  "culture": "Bura is the Serbo-Croatian name for the bora wind, and the word can also describe an event that stirs things up. It is inherited from Proto-Slavic *buřa, so it has close relatives across the Slavic languages: Bulgarian and Russian буря (burja), Slovene burja and Slovak búrka. Serbo-Croatian is a pluricentric language with four mutually intelligible standard varieties, Serbian, Croatian, Bosnian and Montenegrin, and it can be written in either the Latin or the Cyrillic script.",
   "facts": [
     {
-      "text": "Bura is a noun in Serbo-Croatian meaning bora (wind) or, figuratively, an event that causes much stir, passion and changes.",
+      "text": "Used figuratively, a bura is an event that causes much stir, passion and changes.",
       "source_url": "https://en.wiktionary.org/wiki/bura#Serbo-Croatian"
     },
     {
@@ -57,10 +57,6 @@
     },
     {
       "text": "Serbo-Croatian is a Western South Slavic language and the primary language of Serbia, Croatia, Bosnia and Herzegovina, and Montenegro.",
-      "source_url": "https://en.wikipedia.org/wiki/Serbo-Croatian"
-    },
-    {
-      "text": "The standardization of Serbo-Croatian was initiated in the mid-19th-century Vienna Literary Agreement by Croatian and Serbian writers and philologists.",
       "source_url": "https://en.wikipedia.org/wiki/Serbo-Croatian"
     }
   ],
@@ -84,10 +80,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

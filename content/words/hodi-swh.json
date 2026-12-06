@@ -56,23 +56,15 @@
       "stage": 2
     }
   ],
-  "culture": "Swahili, also known as Kiswahili, is a Bantu language spoken primarily along the East African coast and adjacent islands in Tanzania, Kenya, and Mozambique. It serves as a lingua franca in the African Great Lakes region and East Africa. Approximately 40% of Swahili vocabulary consists of Arabic loanwords, a result of historical contact between Arab traders and Bantu inhabitants. The language holds significant political status, being one of the official languages of the East African Community and a working language of the African Union. In 2022, the United Nations designated July 7 as Swahili Language Day to commemorate its role in Tanzania's independence struggles.",
+  "culture": "Hodi is what a Swahili speaker says to ask for entrance at someone's door: it means 'may I come in?' and works as a spoken form of knocking. The word was borrowed from Omani Arabic هود (hūd ~ hōd). It is one of many Arabic loans in Swahili, where about 40% of the vocabulary comes from Arabic, including the name of the language itself. Swahili is a Bantu language originally spoken by the Swahili people of Tanzania, Kenya and Mozambique, and it is a lingua franca across the African Great Lakes region and East and Southern Africa.",
   "facts": [
     {
-      "text": "Swahili is a Bantu language originally spoken by the Swahili people, who are found primarily in Tanzania, Kenya, and Mozambique.",
-      "source_url": "https://en.wikipedia.org/wiki/Swahili"
-    },
-    {
-      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, including the name of the language itself.",
-      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+      "text": "The word hodi is borrowed from Omani Arabic and is used to request entrance, functioning as a verbal form of knocking on a door.",
+      "source_url": "https://en.wiktionary.org/wiki/hodi#Swahili"
     },
     {
       "text": "Swahili is one of three official languages of the East African Community, alongside English and French.",
       "source_url": "https://en.wikipedia.org/wiki/Swahili"
-    },
-    {
-      "text": "The word hodi is borrowed from Omani Arabic and is used to request entrance, functioning as a verbal form of knocking on a door.",
-      "source_url": "https://en.wiktionary.org/wiki/hodi#Swahili"
     }
   ],
   "related_english": [
@@ -94,10 +86,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

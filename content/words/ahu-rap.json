@@ -4,7 +4,7 @@
   "transliteration": "ahu",
   "ipa": "/ˈa.hu/",
   "part_of_speech": "noun",
-  "meaning": "stone platform under a statue, especially a mo'ai",
+  "meaning": "A stone platform on which a statue stands, especially a mo'ai",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -43,15 +43,11 @@
       "note": "Modern descendant of Proto-Polynesian *qafu."
     }
   ],
-  "culture": "The word ahu refers to the stone platforms built on Easter Island, also known as Rapa Nui, which are part of the island's renowned cultural heritage. These platforms support the famous moai statues, which are central to the history and identity of the Rapa Nui people. The language itself, Rapa Nui, is an Eastern Polynesian language spoken on the island, a special territory of Chile. While many adult speakers also speak Spanish, the language remains a vital part of the local culture, though it is considered a minority language with a declining number of fluent speakers among the younger generation.",
+  "culture": "In Rapa Nui, an ahu is a stone platform on which a statue stands, especially a mo'ai. The word comes from Proto-Polynesian *qafu, 'heap', and related words elsewhere in Polynesia carry the same idea: Hawaiian ahu means 'altar' and Māori ahu means 'to heap up'. Rapa Nui is an Eastern Polynesian language spoken on Easter Island, also called Rapa Nui, a special territory of Chile. It is a minority language: many adult speakers also speak Spanish, most children now grow up speaking Spanish, and those who do learn Rapa Nui begin later in life.",
   "facts": [
     {
-      "text": "Ahu is a stone platform under a statue, especially a mo'ai.",
+      "text": "Rapa Nui ahu has cognates in Hawaiian ahu ('altar') and Māori ahu ('to heap up').",
       "source_url": "https://en.wiktionary.org/wiki/ahu#Rapa Nui"
-    },
-    {
-      "text": "Rapa Nui is an Eastern Polynesian language spoken on Easter Island, also known as Rapa Nui.",
-      "source_url": "https://en.wikipedia.org/wiki/Rapa Nui language"
     },
     {
       "text": "In 2008, the number of fluent speakers of Rapa Nui was reported as low as 800.",
@@ -78,10 +74,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

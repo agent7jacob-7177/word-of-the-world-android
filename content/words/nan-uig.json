@@ -4,7 +4,7 @@
   "transliteration": "nan",
   "ipa": "/nɑn/",
   "part_of_speech": "noun",
-  "meaning": "naan, A type of round, flat bread baked in a tandoor popular in South and Central Asian cuisine.",
+  "meaning": "Naan: a round, flat bread baked in a tandoor, popular in South and Central Asian cuisine.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -16,7 +16,7 @@
       "Karluk"
     ],
     "script": "Arabic",
-    "speakers_approx": "about 13 million"
+    "speakers_approx": "8–13 million"
   },
   "regions": [
     {
@@ -44,19 +44,15 @@
       "stage": 2
     }
   ],
-  "culture": "Uyghur is a Turkic language spoken primarily by the Uyghur people in the Xinjiang Uyghur Autonomous Region of Western China, with significant communities also in Kazakhstan, Kyrgyzstan, and Uzbekistan. It serves as a lingua franca in Xinjiang and is widely used in social, official, print, and broadcast media. The language belongs to the Karluk branch of the Turkic family and is characterized by agglutination and a subject-object-verb word order. Historically, Uyghur has been influenced by Arabic and Persian, and more recently by Russian and Chinese. The modified Arabic-derived writing system is the standard in China, featuring mandatory vowel marking, distinguishing it from many other Arabic-derived scripts.",
+  "culture": "Nan is the Uyghur word for naan, a round, flat bread baked in a tandoor that is popular in South and Central Asian cuisine. It was borrowed from Classical Persian nān. Uyghur has historically been strongly influenced by Arabic and Persian, and more recently by Russian and Chinese. It is spoken primarily by the Uyghur people, most of whom live in the Xinjiang Uyghur Autonomous Region of Western China, with significant communities also in Kazakhstan, Kyrgyzstan and Uzbekistan. In China it is written in a modified Arabic-derived alphabet that, unlike most Arabic-derived scripts, marks all vowels.",
   "facts": [
     {
       "text": "Uyghur is a Turkic language of the Karluk branch with 8 to 13 million native speakers as of 2021.",
       "source_url": "https://en.wikipedia.org/wiki/Uyghur language"
     },
     {
-      "text": "The Uyghur word nan is borrowed from Classical Persian.",
+      "text": "The Uyghur word nan is borrowed from Classical Persian نان (nān).",
       "source_url": "https://en.wiktionary.org/wiki/نان#Uyghur"
-    },
-    {
-      "text": "Uyghur is a lingua franca of Xinjiang and is widely used in both social and official spheres.",
-      "source_url": "https://en.wikipedia.org/wiki/Uyghur language"
     }
   ],
   "related_english": [
@@ -79,10 +75,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

@@ -31,27 +31,20 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "tongkrong",
+      "form": "nongkrong",
       "language": "Javanese",
-      "era": "unknown",
-      "note": "From Javanese nongkrong."
-    },
-    {
-      "stage": 2,
-      "form": "ng-",
-      "language": "Indonesian",
       "era": "unknown",
       "note": "By surface analysis, ng- + tongkrong."
     },
     {
-      "stage": 3,
+      "stage": 2,
       "form": "nongkrong",
       "language": "Indonesian",
       "era": "unknown",
-      "note": ""
+      "note": "From Javanese nongkrong."
     }
   ],
-  "culture": "The term nongkrong originates from the Javanese language, illustrating the significant influence of regional languages on Indonesian vocabulary. Indonesian serves as a standardized variety of Malay and a lingua franca in the multilingual archipelago, where over 700 indigenous local languages exist. While standard Indonesian is used in formal contexts, vernacular varieties and regional languages like Javanese are commonly used in daily communication. This linguistic landscape highlights how loanwords from languages such as Javanese are adapted into the national language, reflecting the country's diverse cultural fabric.",
+  "culture": "Nongkrong is a colloquial Indonesian form of the verb menongkrong. It comes from Javanese nongkrong, and by surface analysis it is ng- + tongkrong. Javanese is the regional language that has most notably influenced Indonesian vocabulary. Indonesian is the official and national language of Indonesia, a standardized variety of Malay used as a lingua franca in the multilingual archipelago for centuries. Most Indonesians are also fluent in at least one of more than 700 local languages, such as Javanese or Sundanese, which are commonly used at home and in the local community, while formal education, national media and government use Indonesian.",
   "facts": [
     {
       "text": "Nongkrong is a colloquial alternative form of menongkrong in Indonesian.",
@@ -60,17 +53,9 @@
     {
       "text": "The Indonesian vocabulary has been significantly influenced by various regional languages, most notably Javanese.",
       "source_url": "https://en.wikipedia.org/wiki/Indonesian language"
-    },
-    {
-      "text": "Indonesian is a standardized variety of Malay used as a lingua franca in the multilingual Indonesian archipelago.",
-      "source_url": "https://en.wikipedia.org/wiki/Indonesian language"
     }
   ],
-  "related_english": [
-    "hang out",
-    "socialize",
-    "loiter"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — nongkrong",
@@ -86,10 +71,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

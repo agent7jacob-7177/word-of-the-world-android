@@ -4,7 +4,7 @@
   "transliteration": "willka",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "grandchild; holy, sacred, dangerous; deity, divinity; sun",
+  "meaning": "Sun; also holy or sacred, a deity, or a grandchild.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -43,7 +43,7 @@
       "note": "Borrowed from Aymara."
     }
   ],
-  "culture": "The word willka appears in the name of Pablo Zárate Willka, an indigenous Bolivian caudillo who led one of the largest indigenous rebellions in Bolivia's history. His name, meaning 'sun' in Aymara, reflects the cultural significance of the term. Willka supported federalism and defended indigenous autonomy, leading a resistance against the latifundium system that sought to turn indigenous peoples into a slave class. He formed an alliance with federalists to fight for land reform for the Aymara and other indigenous communities, demonstrating the political power of indigenous leadership in the altiplano region during the late 19th and early 20th centuries.",
+  "culture": "Willka is a Quechua word with a wide spread of meanings: grandchild; holy, sacred or dangerous; a deity or divinity; and the sun. Quechua borrowed it from Aymara, where willka means \"Sun\". The word is also known from a name: Pablo Zárate Willka, an indigenous Bolivian caudillo also called Willka (\"sun\" in Aymara), led one of the largest indigenous rebellions in the history of Bolivia and sought land reform for the Aymara and other indigenous communities.",
   "facts": [
     {
       "text": "Willka is a Quechua word meaning grandchild, holy, sacred, dangerous, deity, divinity, or sun.",
@@ -84,10 +84,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, targeted fixes by Claude Opus, not fully spot-checked (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

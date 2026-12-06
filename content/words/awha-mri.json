@@ -4,7 +4,7 @@
   "transliteration": "āwhā",
   "ipa": "/ˈaːɸaː/ [ˈɑːfɑː]",
   "part_of_speech": "noun",
-  "meaning": "gale, storm, hurricane, any strong winds; heavy or torrential rain",
+  "meaning": "A gale or storm; any strong wind.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -88,22 +88,18 @@
       "note": "Cognates include Samoan afā and Tongan afā ('cyclone, hurricane'), Malay barat ('west'), and Tagalog habagat ('southwest')."
     }
   ],
-  "culture": "Māori is an Eastern Polynesian language and the language of the Māori people, the indigenous population of mainland New Zealand. It is the southernmost member of the Austronesian language family. Prior to European contact, Māori lacked a written script, but written Māori now uses the Latin script, which was adopted and standardised by Northern Māori in collaboration with English Protestant clergy in the 19th century. The Māori Language Act 1987 gave the language recognition as one of New Zealand's official languages. In Māori culture, the language is considered to be among the greatest of all taonga, or cultural treasures. Māori is known for its metaphorical poetry and prose, often in the form of karakia, whaikōrero, whakapapa and karanga, and in performing arts such as mōteatea, waiata, and haka.",
+  "culture": "Āwhā is the Māori word for a gale, storm or hurricane, or any strong wind, and it can also mean heavy or torrential rain. Its history can be traced back step by step, through Proto-Polynesian *afa and Proto-Oceanic *apaʀat, to Proto-Austronesian *SabaRat, the 'southwest monsoon'. Māori is an Eastern Polynesian language, the language of the Māori people, the indigenous population of mainland New Zealand, and the southernmost member of the Austronesian family. Since the Māori Language Act 1987 it has been one of New Zealand's official languages.",
   "facts": [
     {
-      "text": "The Māori Language Act 1987 gave the language recognition as one of New Zealand's official languages.",
-      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+      "text": "Āwhā goes back to Proto-Austronesian *SabaRat, meaning 'southwest monsoon'.",
+      "source_url": "https://en.wiktionary.org/wiki/āwhā#Māori"
+    },
+    {
+      "text": "Relatives of āwhā include Samoan and Tongan afā ('cyclone, hurricane'), Malay barat ('west') and Tagalog habagat ('southwest').",
+      "source_url": "https://en.wiktionary.org/wiki/āwhā#Māori"
     },
     {
       "text": "In Māori culture, the language is considered to be among the greatest of all taonga, or cultural treasures.",
-      "source_url": "https://en.wikipedia.org/wiki/Māori language"
-    },
-    {
-      "text": "The 2018 New Zealand census reported that about 190,000 people, or 4% of the population, could hold an everyday conversation in Māori.",
-      "source_url": "https://en.wikipedia.org/wiki/Māori language"
-    },
-    {
-      "text": "Written Māori uses the Latin script, which was adopted and the spelling standardised by Northern Māori in collaboration with English Protestant clergy in the 19th century.",
       "source_url": "https://en.wikipedia.org/wiki/Māori language"
     }
   ],
@@ -128,10 +124,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

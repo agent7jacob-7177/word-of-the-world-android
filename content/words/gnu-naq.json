@@ -50,7 +50,7 @@
       "note": "Borrowed from Dutch gnoe."
     }
   ],
-  "culture": "The word gnu entered English via Dutch, originating from the Khoekhoe word ǃnu:, which is likely onomatopoeic, mimicking the grunt-like noise of the animal. In Khoekhoe, a language belonging to the Khoe family spoken in Namibia, Botswana, and South Africa, click consonants are a prominent feature. The Khoekhoe language, also known by ethnic names such as Nama or Damara, is one of the most widespread non-Bantu languages in Southern Africa. While the English word gnu refers to the antelope, the animal itself is native to Eastern and Southern Africa and belongs to the family Bovidae. The blue wildebeest, a type of gnu, is the most abundant big-game species in East Africa and is known for its annual migration.",
+  "culture": "The word gnu entered English from Dutch gnoe, which was borrowed from the Khoekhoe word ǃnu:. Its origin is unknown, but it is probably onomatopoeic, imitating the grunt-like noise the animal makes. Gnu, also called wildebeest, are antelopes of the genus Connochaetes native to Eastern and Southern Africa. In East Africa the blue wildebeest, or brindled gnu, is the most abundant big-game species, and some populations make an annual migration to new grazing grounds. Khoekhoe, also known as Nama or Damara, belongs to the Khoe family and is spoken in Namibia, Botswana and South Africa. It is the most widespread of the non-Bantu languages of Southern Africa that make heavy use of click consonants.",
   "facts": [
     {
       "text": "The English word gnu comes from the Dutch gnoe, which was borrowed from the Khoekhoe word ǃnu:, likely onomatopoeic of the animal's grunt.",
@@ -59,6 +59,10 @@
     {
       "text": "Wildebeest, also called gnu, are antelopes of the genus Connochaetes native to Eastern and Southern Africa.",
       "source_url": "https://en.wikipedia.org/wiki/Wildebeest"
+    },
+    {
+      "text": "Pronouncing gnu with an initial 'g' sound was popularized as a joke, in particular through the song 'The Gnu'.",
+      "source_url": "https://en.wiktionary.org/wiki/gnu#English"
     }
   ],
   "related_english": [
@@ -86,10 +90,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

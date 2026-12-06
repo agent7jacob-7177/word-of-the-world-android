@@ -4,7 +4,7 @@
   "transliteration": "moninga",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "friend (noun)",
+  "meaning": "A friend, someone you are close to",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -49,19 +49,15 @@
       "stage": 2
     }
   ],
-  "culture": "Lingala is a Bantu language primarily spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo. It serves as a major lingua franca in the capitals, Kinshasa and Brazzaville, and is used as a trade language in neighboring Angola and the Central African Republic. The language has approximately 20 million native speakers and is used by another 20 million as a second language, totaling around 40 million speakers. Significant portions of the Congolese diaspora in countries such as Belgium, France, and the United States also speak Lingala.",
+  "culture": "Moninga is the Lingala word for a friend. Lingala borrowed it from Bangi moninga, keeping the same form. Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo, including the capitals Kinshasa and Brazzaville, and to a lesser degree as a trade language in neighbouring Angola and the Central African Republic. Around 20 million people speak it natively and another 20 million as a second language, and much of the Congolese diaspora in countries such as Belgium, France and the United States speaks it too.",
   "facts": [
-    {
-      "text": "Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo.",
-      "source_url": "https://en.wikipedia.org/wiki/Lingala"
-    },
-    {
-      "text": "Lingala has 20 million native speakers and is used by another 20 million as a second language, for an approximate total of 40 million speakers.",
-      "source_url": "https://en.wikipedia.org/wiki/Lingala"
-    },
     {
       "text": "The Lingala word moninga means friend and is borrowed from Bangi moninga.",
       "source_url": "https://en.wiktionary.org/wiki/moninga#Lingala"
+    },
+    {
+      "text": "Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo.",
+      "source_url": "https://en.wikipedia.org/wiki/Lingala"
     }
   ],
   "related_english": [
@@ -82,10 +78,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

@@ -46,15 +46,19 @@
       "note": "Cognate with Asturian amagüestu."
     }
   ],
-  "culture": "Magosto is a traditional festival in the Iberian Peninsula, particularly popular in Galicia and Portugal. It is celebrated around All Saints' Day or the feast of Saint Martin in November, marking the autumn chestnut harvest. The event involves roasting chestnuts and gathering in the evening. The festival is believed to have Celtic roots, similar to Samhain, and is deeply connected to the cult of the dead. Customary rituals include leaving the house fire lit and placing food around the fireplace to welcome the spirits of deceased family members. The celebration also features traditional rituals related to purification, healing, and remembering ancestors.",
+  "culture": "Magosto is the Galician name for a chestnut harvest party, held in the evening around All Saints' Day or Saint Martin's Day in November. The origin of the word is unknown, but it has cognates in Portuguese magusto and Asturian amagüestu. The festival is believed to have Celtic roots, like Samhain. In Galicia and Portugal especially it is closely tied to remembering the dead: it is customary to leave the house fire lit and place food around the fireplace to welcome back the spirits of family members who have died.",
   "facts": [
     {
       "text": "Magosto is a traditional festival in the Iberian Peninsula, popular in Portugal, Galicia, and parts of northern Spain.",
       "source_url": "https://en.wikipedia.org/wiki/Castanyada"
     },
     {
-      "text": "The festival is celebrated around All Saints' Day or the day of Saint Martin of November.",
-      "source_url": "https://en.wiktionary.org/wiki/magosto#Galician"
+      "text": "Theories for the name magosto include Magnus Ustus ('great fire') and Magum Ustum, which highlights the magical character of fire.",
+      "source_url": "https://en.wikipedia.org/wiki/Castanyada"
+    },
+    {
+      "text": "The festival has also spread internationally as a 'chestnut party'.",
+      "source_url": "https://en.wikipedia.org/wiki/Castanyada"
     }
   ],
   "related_english": [
@@ -82,10 +86,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

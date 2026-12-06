@@ -41,18 +41,22 @@
       "form": "munthu",
       "language": "Chichewa",
       "era": "unknown",
-      "note": "Root meaning person or human."
+      "note": ""
     }
   ],
-  "culture": "Chichewa is the endonym for the Chewa language, a Bantu tongue spoken in Malawi, Zambia, and Mozambique. In Malawi, the name was officially changed from Chinyanja to Chichewa in 1968 at the insistence of President Hastings Kamuzu Banda. It remains the name most commonly used in Malawi today. Historically, Chewa and Tumbuka were the only local official languages alongside English. However, Tumbuka lost its official status in 1968 due to Banda's \"one nation, one language\" policy, leading to its removal from schools and media until multi-party democracy returned in 1994.",
+  "culture": "In Chichewa, umunthu means humanity or humanness, and it is also glossed as ubuntu. The word is formed from the prefix u- and munthu. Chichewa is the endonym of the Chewa language, a Bantu language spoken in Malawi and a recognised minority language in Eastern Zambia and the Tete province of Mozambique. The prefix chi- in front of Chewa means 'in the manner of' (the Chewa people). In Malawi, the name was officially changed from Chinyanja to Chichewa in 1968 at the insistence of President Hastings Kamuzu Banda, and it is still the name most commonly used there.",
   "facts": [
     {
-      "text": "The word umunthu means humanity, humanness, or ubuntu.",
+      "text": "Umunthu is glossed as 'humanity', 'humanness' and 'ubuntu'.",
       "source_url": "https://en.wiktionary.org/wiki/umunthu#Chichewa"
     },
     {
-      "text": "The etymology of umunthu is from the prefix u- combined with the root munthu.",
+      "text": "Umunthu is formed from the prefix u- and munthu.",
       "source_url": "https://en.wiktionary.org/wiki/umunthu#Chichewa"
+    },
+    {
+      "text": "Throughout Malawi's history, only Chewa and Tumbuka have been official languages used by government officials and in schools, along with English.",
+      "source_url": "https://en.wikipedia.org/wiki/Chewa language"
     }
   ],
   "related_english": [
@@ -75,10 +79,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

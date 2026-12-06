@@ -4,7 +4,7 @@
   "transliteration": "nhe'enga",
   "ipa": "/jeˈʔeŋa/",
   "part_of_speech": "noun",
-  "meaning": "word, speech, language, message, opinion, answer, or animal cry",
+  "meaning": "A word or speech; what someone says.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -44,14 +44,14 @@
       "note": ""
     }
   ],
-  "culture": "Old Tupi, also known as Classical Tupi, was a classical Tupian language spoken by the Indigenous Tupi people of Brazil, primarily along the coastal regions of South and Southeast Brazil. It served as a lingua franca during the early colonial period, used by both Europeans and Amerindians. The language holds significant historical importance for Brazil, contributing to the cultural and spiritual formation of the country. Many Brazilian city names, such as Pindamonhangaba and Ubatuba, as well as names for plants and animals, originate from Old Tupi. Although the language was suppressed and nearly driven to extinction, its sole living descendant is the Nheengatu language.",
+  "culture": "Nhe'enga is formed from the verb nhe'eng, 'to speak', with the ending -a, and it has a wide range of meanings: a word, speech or language, a message, an opinion or advice, an answer, and even the cry of an animal. Old Tupi, or Classical Tupi, was spoken by the Indigenous Tupi people who lived in the coastal regions of South and Southeast Brazil. In the early colonial period it was a lingua franca used across Brazil by Europeans and Amerindians, but it was later suppressed almost to extinction. Its sole living descendant is the Nheengatu language.",
   "facts": [
     {
-      "text": "Old Tupi was spoken by the Indigenous Tupi people of Brazil who inhabited coastal regions in South and Southeast Brazil.",
-      "source_url": "https://en.wikipedia.org/wiki/Tupi language"
+      "text": "Nhe'enga could also mean an errand: an oral message entrusted to a person for delivery.",
+      "source_url": "https://en.wiktionary.org/wiki/nhe'enga#Old Tupi"
     },
     {
-      "text": "In the early colonial period, Tupi was used as a lingua franca throughout Brazil by Europeans and Amerindians.",
+      "text": "Old Tupi is the origin of most Brazilian city names of indigenous origin, such as Pindamonhangaba and Ubatuba.",
       "source_url": "https://en.wikipedia.org/wiki/Tupi language"
     }
   ],
@@ -75,10 +75,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

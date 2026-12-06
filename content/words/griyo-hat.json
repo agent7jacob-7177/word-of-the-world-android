@@ -4,7 +4,7 @@
   "transliteration": "griyo",
   "ipa": "/ɡɣijo/",
   "part_of_speech": "noun",
-  "meaning": "A Haitian dish of fried pork, specifically griot",
+  "meaning": "A Haitian dish of pork shoulder marinated in citrus, braised and then fried",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -37,22 +37,18 @@
       "note": ""
     }
   ],
-  "culture": "Griyo is a dish in Haitian cuisine consisting of pork shoulder marinated in citrus, braised, and then fried. It is commonly served at parties and, along with diri ak pwa wouj (red beans and rice), is considered by some to be Haiti's national dish. The word griyo corresponds to the French griot. Haitian Creole, the language of the word, is an Afro-francophone-based creole with a Romance foundation and significant Atlantic-Congo structural influences. It emerged from contact between French settlers and enslaved Africans during the Atlantic slave trade in the 17th and 18th centuries. Although its vocabulary largely derives from 18th-century French, its grammar reflects West African languages like Fongbe and Igbo. It is one of Haiti's two official languages, spoken by the vast majority of the population as their native tongue, and is the most widely spoken creole language in the world.",
+  "culture": "Griyo is the Haitian Creole name for griot, a dish of fried pork; in French it is called griot. It is commonly served at parties. Haitian Creole emerged from contact between French settlers and enslaved Africans in the French colony of Saint-Domingue, now Haiti, in the 17th and 18th centuries. Its vocabulary comes largely from 18th-century French, while its grammar is that of a West African Volta–Congo branch, particularly Fongbe and Igbo. It has three main dialects, Northern, Central and Southern, centred on Cap-Haïtien, Port-au-Prince and Les Cayes, and it is the most widely spoken creole language in the world.",
   "facts": [
     {
       "text": "Griyo is a dish in Haitian cuisine consisting of pork shoulder marinated in citrus, which is braised and then fried.",
       "source_url": "https://en.wikipedia.org/wiki/Griot (food)"
     },
     {
-      "text": "Griot along with diri ak pwa wouj (red beans and rice) is considered by some to be Haiti's 'national dish'.",
+      "text": "Griot, along with diri ak pwa wouj (red beans and rice), is considered by some to be Haiti's 'national dish'.",
       "source_url": "https://en.wikipedia.org/wiki/Griot (food)"
     },
     {
-      "text": "Haitian Creole is an Afro-francophone-based creole language with a Romance foundation and significant Atlantic-Congo structural influences, spoken by over 13 million people worldwide.",
-      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
-    },
-    {
-      "text": "It is one of the two official languages of Haiti (the other being French), where it is the native language of the vast majority of the population.",
+      "text": "Haitian Creole is one of the two official languages of Haiti (the other being French), and the native language of the vast majority of its population.",
       "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
     }
   ],
@@ -81,10 +77,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

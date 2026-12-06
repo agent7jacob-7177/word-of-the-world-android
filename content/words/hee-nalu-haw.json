@@ -4,7 +4,7 @@
   "transliteration": "heʻe nalu",
   "ipa": "/ˈhe.ʔe ˈna.lu/",
   "part_of_speech": "noun",
-  "meaning": "surf riding, surfing",
+  "meaning": "Surfing, or surf riding.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -21,9 +21,9 @@
   "regions": [
     {
       "country_iso2": "US",
-      "name": "United States",
-      "lat": 45.7,
-      "lon": -112.6
+      "name": "Hawaiʻi",
+      "lat": 20.7,
+      "lon": -156.3
     }
   ],
   "continent": "Oceania",
@@ -31,21 +31,21 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "seʻegalu",
-      "language": "Samoan",
+      "form": "heʻe nalu",
+      "language": "Hawaiian",
       "era": "unknown",
-      "note": "Compare Samoan seʻegalu (“surf riding”)."
+      "note": "Wiktionary gives no source; it only compares Samoan seʻegalu ('surf riding')."
     }
   ],
-  "culture": "Hawaiian is a critically endangered Polynesian language of the Austronesian family, native to the Hawaiian Islands. It is an official language of the U.S. state of Hawaiʻi alongside English. The language faced severe suppression after the 1896 Act 57 banned its use in public schools, a ban that lasted 91 years. Revitalization efforts, including Pūnana Leo immersion preschools established in 1984, have helped increase speaker numbers, though UNESCO still classifies it as critically endangered.",
+  "culture": "Heʻe nalu is the Hawaiian term for surfing, or surf riding. It is compared with the Samoan word seʻegalu, which also means 'surf riding'. Hawaiian is a critically endangered Polynesian language of the Austronesian family, native to the Hawaiian Islands and the historic native language of the Hawaiian people; along with English, it is an official language of the U.S. state of Hawaiʻi. In 1896, Act 57 banned Hawaiian as the medium of instruction in publicly funded schools, and it was not allowed again until 1987, 91 years later. Pūnana Leo immersion preschools opened in 1984, and many of their first students are now fluent speakers.",
   "facts": [
-    {
-      "text": "Heʻe nalu is a Hawaiian term meaning surf riding or surfing.",
-      "source_url": "https://en.wiktionary.org/wiki/heʻe nalu#Hawaiian"
-    },
     {
       "text": "The etymology of heʻe nalu compares it to the Samoan word seʻegalu, which also means surf riding.",
       "source_url": "https://en.wiktionary.org/wiki/heʻe nalu#Hawaiian"
+    },
+    {
+      "text": "Hawaiian Pidgin, a creole also called Hawaiʻi Creole English, is more commonly spoken in Hawaiʻi than Hawaiian.",
+      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
     }
   ],
   "related_english": [
@@ -67,10 +67,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "zōl",
   "ipa": "/zoːl/",
   "part_of_speech": "noun",
-  "meaning": "man (human being); man (adult male), guy; male friend",
+  "meaning": "A man in the sense of a human being; a person",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -45,19 +45,15 @@
       "stage": 2
     }
   ],
-  "culture": "Sudanese Arabic, also known locally as Common Sudanese or Darji, is a highly diverse group of Arabic varieties spoken across Sudan, as well as parts of Egypt, Eritrea, and Ethiopia. It evolved from Arabic brought by migrants after the 7th-century Treaty of Baqt and coexisted with indigenous languages like Nubian and Beja. The dialect retains archaic features, such as pronouncing ج as a voiced palatal stop, and shows influences from Nubian, Fur, and Nilotic languages. While not used in formal writing, it is widely used in social media, cinema, and poetry genres like dobeyt and halamanteesh. The variety spoken in urban centers like Khartoum is often considered the standard due to its prestige and widespread use.",
+  "culture": "Zōl (زول) is the Sudanese Arabic word for a man in the sense of a person; it can also mean a man or guy, or a male friend. It is inherited from Arabic زَوْل (zawl). Sudanese Arabic covers the related varieties of Arabic spoken in Sudan and parts of Egypt, Eritrea and Ethiopia. It evolved from the Arabic brought by Arabs who moved to the region after the 7th-century Treaty of Baqt, and its vocabulary and sounds show influences from Nubian, Beja, Fur, Nilotic and other Sudanese languages. It is not usually used in formal writing, but it is used widely on social media, in Sudanese poetry such as dobeyt and halamanteesh, and in cinema and television.",
   "facts": [
     {
       "text": "Sudanese Arabic is highly diverse, with every region and almost every tribe having its own brand of Arabic.",
       "source_url": "https://en.wikipedia.org/wiki/Sudanese Arabic"
     },
     {
-      "text": "The word زول (zōl) means man, adult male, guy, or male friend in Sudanese Arabic.",
+      "text": "زول (zōl) can mean a man as a human being, a man or guy, or a male friend; it is inherited from Arabic زَوْل (zawl).",
       "source_url": "https://en.wiktionary.org/wiki/زول#Sudanese Arabic"
-    },
-    {
-      "text": "Sudanese Arabic retains archaic pronunciation patterns, such as pronouncing the letter ج as a voiced palatal stop.",
-      "source_url": "https://en.wikipedia.org/wiki/Sudanese Arabic"
     }
   ],
   "related_english": [
@@ -80,10 +76,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

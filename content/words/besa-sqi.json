@@ -4,8 +4,8 @@
   "transliteration": "besa",
   "ipa": "/ˈbesa/",
   "part_of_speech": "noun",
-  "meaning": "Definite nominative singular of besë; colloquially: really, to tell the truth",
-  "literal_meaning": null,
+  "meaning": "Really, truly; a casual way of saying 'to tell the truth'.",
+  "literal_meaning": "the faith",
   "example": null,
   "language": {
     "name": "Albanian",
@@ -37,7 +37,7 @@
       "note": "From besë (“faith”). This etymology is incomplete."
     }
   ],
-  "culture": "Albanian is an Indo-European language and the only surviving representative of the Albanic branch, belonging to the Paleo-Balkan group. It is the native language of the Albanian people. Standard Albanian is the official language of Albania and Kosovo, and co-official in North Macedonia and Montenegro. It is also spoken by communities in Greece, Italy, Croatia, Romania, and Serbia, as well as by the diaspora in the Americas, Europe, and Oceania. The language has two main dialect groups, Gheg and Tosk, distinguished by phonological differences. The split likely occurred after the 4th century AD Christianisation of the region.",
+  "culture": "Besa is the definite form of the Albanian noun besë, 'faith', so on its own it reads as 'the faith'. In casual speech the word is also used to mean 'really' or 'to tell the truth'. Albanian is an Indo-European language and the only surviving representative of the Albanic branch. It is the official language of Albania and Kosovo and co-official in North Macedonia and Montenegro, with as many as 7.5 million native speakers. Its two main dialect groups, Gheg in the north and Tosk in the south of the Shkumbin river, are mutually intelligible in their standard varieties.",
   "facts": [
     {
       "text": "Besa is the definite nominative singular of besë.",
@@ -50,8 +50,7 @@
   ],
   "related_english": [
     "faith",
-    "honour",
-    "pledge"
+    "really"
   ],
   "sources": [
     {
@@ -68,10 +67,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

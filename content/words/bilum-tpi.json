@@ -4,7 +4,7 @@
   "transliteration": "bilum",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "bag (made of net)",
+  "meaning": "A bag made of net",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -37,15 +37,15 @@
       "note": "Borrowed from the Tolai language."
     }
   ],
-  "culture": "The bilum is a traditional looped string bag used across Papua New Guinea to carry food, shopping, and babies. In Tok Pisin, the language spoken throughout the country, the word bilum refers to this net bag. Tok Pisin serves as a widely used lingua franca and one of the official languages of Papua New Guinea, helping to unite diverse linguistic groups. The term reflects the practical and cultural importance of these handmade bags in daily life and community interactions.",
+  "culture": "Bilum is the Tok Pisin word for a bag made of net, and Tok Pisin took the word from Tolai. Tok Pisin is an English creole spoken throughout Papua New Guinea, where it is one of the official languages and the most widely used. Between five and six million people use it to some degree. Many children now learn it as their first language, and urban families in particular, as well as the families of police and defence force members, often speak Tok Pisin among themselves.",
   "facts": [
     {
       "text": "The word bilum in Tok Pisin comes from Tolai.",
       "source_url": "https://en.wiktionary.org/wiki/bilum#Tok Pisin"
     },
     {
-      "text": "The bilum is a looped string bag that carries food, shopping and babies.",
-      "source_url": "https://en.wiktionary.org/wiki/bilum#Tok Pisin"
+      "text": "Over the decades, Tok Pisin has increasingly overtaken Hiri Motu as the dominant lingua franca among town-dwellers in Papua New Guinea.",
+      "source_url": "https://en.wikipedia.org/wiki/Tok Pisin"
     }
   ],
   "related_english": [
@@ -67,10 +67,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

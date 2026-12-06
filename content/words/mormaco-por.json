@@ -4,7 +4,7 @@
   "transliteration": "mormaço",
   "ipa": "/moʁˈma.su/",
   "part_of_speech": "noun",
-  "meaning": "sultriness, sultry weather; (Brazil, figurative, informal) an annoying person; (Pernambuco, figurative, informal) a romantic relationship",
+  "meaning": "Sultriness; sultry weather.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -45,18 +45,18 @@
       "note": ""
     }
   ],
-  "culture": "The term mormaço denotes sultriness or sultry weather. In Brazilian Portuguese, it is used figuratively and informally to describe an annoying person. In the Pernambuco region, it carries a distinct figurative and informal meaning, referring to a romantic relationship. Portuguese is a Western Romance language from the Indo-European language family, with approximately 267 million native speakers. It is the most widely spoken language in the Southern Hemisphere and the official language of eight countries, including Portugal, Brazil, and Angola. The language evolved from Vulgar Latin dialects in the medieval Kingdom of Galicia and the County of Portugal, retaining some Celtic phonology. Its vocabulary includes loanwords from Celtic, Germanic, Arabic, African, Amerindian, and Asian languages, resulting from historical contact based on wars, trade, and colonization.",
+  "culture": "Mormaço is the Portuguese word for sultriness, or sultry weather. Its origin is uncertain; it may be formed from mormo + -aço. In Brazil it is also used informally, as a figure of speech, for an annoying person, and in Pernambuco for a romantic relationship. Portuguese is the most widely spoken language in the Southern Hemisphere and the official language of eight countries, including Portugal, Brazil and Angola. It evolved from dialects of Vulgar Latin in the medieval Kingdom of Galicia and the County of Portugal, and its vocabulary, largely Latin, also includes loanwords from Celtic, Germanic, Arabic, African, Amerindian and Asian languages.",
   "facts": [
+    {
+      "text": "The origin of mormaço is uncertain; it may come from mormo + the suffix -aço.",
+      "source_url": "https://en.wiktionary.org/wiki/mormaço#Portuguese"
+    },
     {
       "text": "Mormaço means sultriness or sultry weather, and in Brazilian Portuguese it can figuratively refer to an annoying person.",
       "source_url": "https://en.wiktionary.org/wiki/mormaço#Portuguese"
     },
     {
       "text": "Portuguese is a Western Romance language from the Indo-European family with approximately 267 million native speakers.",
-      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
-    },
-    {
-      "text": "It is the official language of eight countries: Portugal, Brazil, Angola, Mozambique, Cape Verde, Guinea-Bissau, São Tomé and Príncipe, and Timor-Leste.",
       "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
     }
   ],
@@ -80,10 +80,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

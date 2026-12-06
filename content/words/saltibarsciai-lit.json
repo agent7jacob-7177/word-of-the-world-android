@@ -44,14 +44,14 @@
       "note": "Meaning 'borscht'."
     }
   ],
-  "culture": "Šaltibarščiai is a bright pink cold beetroot soup that is widely regarded as one of Lithuania's best-known summer dishes. Historically, cold sour soups were common across all social strata in the Grand Duchy of Lithuania and the Polish–Lithuanian Commonwealth, from nobility to peasants. In modern Lithuanian cuisine, the beetroot-and-kefir version known as šaltibarščiai is especially prominent. The dish's exceptional importance in Lithuanian public food culture and culinary tourism is reflected in an annual cold beet soup festival held in Vilnius since 2023.",
+  "culture": "Šaltibarščiai means 'cold borscht', from šalti, 'cold', and barščiai, 'borscht'. It is the Lithuanian form of cold beet soup, a summer soup found in the cuisines of Belarus, Lithuania, Latvia, Poland and Ukraine. The soup is historically associated with the Grand Duchy of Lithuania and the later Polish–Lithuanian Commonwealth, where cold sour soups were common from the nobility to the peasants. In modern Lithuanian cuisine the beetroot-and-kefir version is especially prominent and is widely regarded as one of the country's best-known summer dishes.",
   "facts": [
     {
-      "text": "Šaltibarščiai is a cold summer soup found in the cuisines of Belarus, Lithuania, Latvia, Poland and Ukraine, historically associated with the culinary traditions of the Grand Duchy of Lithuania.",
+      "text": "Neighbouring cuisines have their own names for cold beet soup: Belarusian chaladnik, Latvian aukstā zupa ('cold soup') and Polish chłodnik litewski ('Lithuanian cold soup').",
       "source_url": "https://en.wikipedia.org/wiki/Cold beet soup"
     },
     {
-      "text": "In modern Lithuanian cuisine, the beetroot-and-kefir version known as šaltibarščiai is especially prominent and is widely regarded as one of the country's best-known summer dishes.",
+      "text": "Since 2023, an annual cold beet soup festival has been held in Vilnius, reflecting the importance of šaltibarščiai in Lithuanian food culture.",
       "source_url": "https://en.wikipedia.org/wiki/Cold beet soup"
     },
     {
@@ -84,10 +84,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

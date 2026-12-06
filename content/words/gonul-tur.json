@@ -4,7 +4,7 @@
   "transliteration": "gönül",
   "ipa": "/ɟøˈnyl/",
   "part_of_speech": "noun",
-  "meaning": "heart, soul; consent, will",
+  "meaning": "heart, soul",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -57,14 +57,18 @@
       "note": "Modern form."
     }
   ],
-  "culture": "The word gönül reflects a cultural concept where the heart is viewed as the seat of feeling and willingness. In Turkish, the term encompasses not just the physical organ but the soul, consent, and will. This linguistic feature aligns with the broader Turkic heritage, where cognates like Azerbaijani könül and Kazakh köñil share this semantic range. The language itself is the most widely spoken of the Turkic languages, serving as the national language of Turkey and an official language of Cyprus, with significant speaker populations in Europe and Central Asia. The modern Turkish alphabet, adopted in 1928, replaced the Perso-Arabic script used in Ottoman Turkish, marking a significant shift in the written representation of words like gönül.",
+  "culture": "Gönül is a Turkish word for the heart or soul; in poetry it stands for the heart, and it can also mean consent or will. Turkish inherited it from Ottoman Turkish göñül, which came from Old Anatolian Turkish göŋül and ultimately from Proto-Turkic *köŋül, 'heart, mood'. Related words are found across the Turkic languages, such as Azerbaijani könül, Kazakh köŋil and Yakut köŋül. In Ottoman times the word was written in the Perso-Arabic script; since the 1928 reform it has been spelled in the Latin-based Turkish alphabet. Turkish, with around 90 million speakers, is the most widely spoken Turkic language and the national language of Turkey.",
   "facts": [
     {
-      "text": "Gönül means heart, soul, consent, or will in Turkish.",
+      "text": "Besides 'heart, soul', gönül can mean 'consent, will', and in poetry it is used for the heart.",
       "source_url": "https://en.wiktionary.org/wiki/gönül#Turkish"
     },
     {
-      "text": "The word is inherited from Old Anatolian Turkish, which traces back to the Proto-Turkic *köŋül meaning heart or mood.",
+      "text": "Gönül is inherited from Ottoman Turkish göñül, from Old Anatolian Turkish göŋül, from Proto-Turkic *köŋül, meaning 'heart, mood'.",
+      "source_url": "https://en.wiktionary.org/wiki/gönül#Turkish"
+    },
+    {
+      "text": "Gönül has cognates across the Turkic languages, including Azerbaijani könül, Bashkir küŋel, Kazakh köŋil, Uyghur kö'ngül and Yakut köŋül.",
       "source_url": "https://en.wiktionary.org/wiki/gönül#Turkish"
     }
   ],
@@ -89,10 +93,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

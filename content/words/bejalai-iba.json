@@ -4,7 +4,7 @@
   "transliteration": "bejalai",
   "ipa": "/bəd͡ʒalai/",
   "part_of_speech": "verb",
-  "meaning": "to walk (verb)",
+  "meaning": "to walk; to go on foot",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -57,20 +57,19 @@
       "note": "Formed by adding the prefix be- to jalai."
     }
   ],
-  "culture": "The Iban language, known as jaku Iban, is spoken by the Iban people, one of the Dayak ethnic groups residing in Brunei, the Indonesian province of West Kalimantan, and the Malaysian state of Sarawak. It belongs to the Malayic subgroup of the Malayo-Polynesian branch of the Austronesian language family. In Sarawak, Iban has developed into a koiné language due to contact with other related Ibanic groups. The language is considered safe on the Expanded Graded Intergenerational Disruption Scale (EGIDS). Notably, since 2024, it has been included in Google Translate under the Malaysia domain, reflecting its growing digital presence.",
+  "culture": "Bejalai is the Iban verb meaning 'to walk'. It is built from the root jalai with the prefix be-. Iban, or jaku Iban, is spoken by the Iban, one of the Dayak ethnic groups, who live in Brunei, the Indonesian province of West Kalimantan and the Malaysian state of Sarawak. It belongs to the Malayic subgroup of the Malayo-Polynesian branch of the Austronesian family. In Sarawak, contact with speakers of other related Ibanic languages has made Iban a koiné. It is rated 'safe' (Level 5) on the Expanded Graded Intergenerational Disruption Scale, and since 2024 it has been included in Google Translate.",
   "facts": [
     {
       "text": "The word bejalai means 'to walk' in the Iban language.",
       "source_url": "https://en.wiktionary.org/wiki/bejalai#Iban"
     },
     {
-      "text": "The etymology of bejalai is from be- + jalai.",
+      "text": "Bejalai is formed from the root jalai with the prefix be-.",
       "source_url": "https://en.wiktionary.org/wiki/bejalai#Iban"
     }
   ],
   "related_english": [
-    "to walk",
-    "to travel"
+    "to walk"
   ],
   "sources": [
     {
@@ -87,10 +86,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

@@ -10,7 +10,7 @@ druk-dzo,འབྲུག,འབྲུག,Dzongkha,druk,Dzongkha,dzo,BT,Asia,Tibe
 cuicatl-nci,cuicatl,cuicatl,Classical Nahuatl,cuīcatl,Classical Nahuatl,nci,MX,North America,Latin,music,Song and poem as one
 pororoca-por,pororoca,pororoca,Portuguese,pororoca,Portuguese,por,BR,South America,Latin,nature,The roaring tidal bore of the Amazon
 senarda-ast,señardá,señardá,Asturian,señardá,Asturian,ast,ES,Europe,Latin,emotion,"Wistful longing, from the Latin for solitude"
-nagge-ful,nagge,nagge,Fula,nagge,Fula,ful,ML,Africa,Latin,nature,"Cow, the heart of Fulani wealth"
+nagge-ful,nagge,nagge,Fula,nagge,Fula,ful,CM,Africa,Latin,nature,"Cow, the heart of Fulani wealth"
 vanua-fij,vanua,vanua,Fijian,vanua,Fijian,fij,FJ,Oceania,Latin,social,Land that includes the people who belong to it
 pancaroba-ind,pancaroba,pancaroba,Indonesian,pancaroba,Indonesian,ind,ID,Asia,Latin,weather,The unsettled weeks between dry and wet seasons
 soroche-spa,soroche,soroche,Spanish,soroche,Spanish,spa,BO,South America,Latin,travel,Altitude sickness
@@ -89,7 +89,7 @@ thiao-tha,เที่ยว,เที่ยว,Thai,thîao,Thai,tha,TH,Asia,Tha
 halito-cho,halito,halito,Choctaw,halito,Choctaw,cho,US,North America,Latin,social,"Hello, adapted from English"
 djembe-mnk,djembe,djembe,English,djembe,Mandinka,mnk,GN,Africa,Latin,music,The goblet drum that went round the world
 nuqanchik-que,ñuqanchik,ñuqanchik,Quechua,ñuqanchik,Quechua,que,PE,South America,Latin,social,"The ""we"" that includes the listener"
-khicadi-guj,ખીચડી,ખીચડી,Gujarati,khicaḍī,Gujarati,guj,IN,Asia,Gujarati,food,"Rice and lentils, a plain comfort dish"
+ikebana-jpn,生け花,生け花,Japanese,ikebana,Japanese,jpn,JP,Asia,Japanese,craft,"Flower arranging: ""making flowers live"""
 jolabokaflo-isl,jólabókaflóð,jólabókaflóð,Icelandic,jólabókaflóð,Icelandic,isl,IS,Europe,Latin,time,The Christmas flood of new books
 ruai-iba,ruai,ruai,Iban,ruai,Iban,iba,MY,Asia,Latin,everyday,The long shared veranda of a longhouse
 gali-kld,gali,gali,Gamilaraay,gali,Gamilaraay,kld,AU,Oceania,Latin,weather,"One word for water, rain and tears"
@@ -162,7 +162,7 @@ pancayat-hin,पंचायत,पंचायत,Hindi,pañcāyat,Hindi,hin,IN
 inuk-kal,inuk,inuk,Greenlandic,inuk,Greenlandic,kal,GL,North America,Latin,social,"A person, singular of Inuit"
 ranta-fin,räntä,räntä,Finnish,räntä,Finnish,fin,FI,Europe,Latin,weather,Sleet: wet snow and rain together
 pindaiba-por,pindaíba,pindaíba,Portuguese,pindaíba,Portuguese,por,BR,South America,Latin,everyday,"Being broke, from a Tupi word for fishing rod"
-khamasin-arz,خماسين,خماسين,Egyptian Arabic,khamasin,Egyptian Arabic,arz,EG,Africa,Arabic,weather,"A hot dust wind named from ""fifty"""
+kahawa-swh,kahawa,kahawa,Swahili,kahawa,Swahili,swh,KE,Africa,Latin,food,"Coffee sold from street kettles, from Arabic"
 shlama-aii,ܫܠܡܐ,ܫܠܡܐ,Assyrian Neo-Aramaic,shlama,Assyrian Neo-Aramaic,aii,IQ,Asia,Syriac,social,"Hello and peace, a living Aramaic greeting"
 muumuu-haw,muʻumuʻu,muʻumuʻu,Hawaiian,muʻumuʻu,Hawaiian,haw,US,Oceania,Latin,craft,The loose dress whose name means cut off
 pansori-kor,판소리,판소리,Korean,pansori,Korean,kor,KR,Asia,Hangul,music,One singer and one drummer tell an hours-long story
@@ -292,7 +292,7 @@ mugam-aze,muğam,muğam,Azerbaijani,muğam,Azerbaijani,aze,AZ,Asia,Latin,music,A
 wuin-guc,wüin,wüin,Wayuu,wüin,Wayuu,guc,VE,South America,Latin,nature,"Water, treasured in a dry homeland"
 ehecatl-nci,ehecatl,ehecatl,Classical Nahuatl,ehēcatl,Classical Nahuatl,nci,MX,North America,Latin,weather,"Wind and air, also a day in the Aztec calendar"
 pololo-spa,pololo,pololo,Spanish,pololo,Spanish,spa,CL,South America,Latin,family,"Boyfriend, from a buzzing beetle"
-okapi-mxh,okapi,okapi,English,okapi,Mbuba,mxh,CD,Africa,Latin,nature,"The forest giraffe, named in a Central African language"
+okapi-mxh,okapi,okapi,English,okapi,Mvuba,mxh,CD,Africa,Latin,nature,"The forest giraffe, named in a Central African language"
 vesnianka-ukr,веснянка,веснянка,Ukrainian,vesnianka,Ukrainian,ukr,UA,Europe,Cyrillic,music,"A song to call in spring, and also a freckle"
 kookaburra-wrh,kookaburra,kookaburra,English,kookaburra,Wiradjuri,wrh,AU,Oceania,Latin,nature,The laughing bird whose Wiradjuri name imitates its call
 becak-ind,becak,becak,Indonesian,becak,Indonesian,ind,ID,Asia,Latin,travel,"The pedal rickshaw, a Hokkien loan for ""horse cart"""
@@ -301,7 +301,7 @@ gotong-royong-ind,gotong royong,gotong royong,Indonesian,gotong royong,Indonesia
 meriggiare-ita,meriggiare,meriggiare,Italian,meriggiare,Italian,ita,IT,Europe,Latin,time,To rest in the shade at midday
 anticucho-spa,anticucho,anticucho,Spanish,anticucho,Spanish,spa,PE,South America,Latin,food,Grilled skewers with a Quechua name
 gunalcheesh-tli,gunalchéesh,gunalchéesh,Tlingit,gunalchéesh,Tlingit,tli,US,North America,Latin,social,"Thanks: literally ""it's not easy to get for oneself"""
-som-tam-tha,ส้มตำ,ส้มตำ,Thai,som tam,Thai,tha,TH,Asia,Thai,food,"""Sour pounded"": the green papaya salad"
+lokum-tur,lokum,lokum,Turkish,lokum,Turkish,tur,TR,Asia,Latin,food,"Turkish delight, whose name goes back to Arabic"
 incwala-ssw,incwala,incwala,Swazi,incwala,Swazi,ssw,SZ,Africa,Latin,time,The first-fruits ceremony of the Swazi year
 palusami-smo,palusami,palusami,Samoan,palusami,Samoan,smo,WS,Oceania,Latin,food,Taro leaves baked around coconut cream and seawater
 pwe-mya,ပွဲ,ပွဲ,Burmese,pwè,Burmese,mya,MM,Asia,Myanmar,social,"Festival, show or feast: any public occasion"
@@ -329,7 +329,7 @@ lareira-glg,lareira,lareira,Galician,lareira,Galician,glg,ES,Europe,Latin,family
 heshima-swh,heshima,heshima,Swahili,heshima,Swahili,swh,TZ,Africa,Latin,social,Respect and dignity
 shigure-jpn,時雨,時雨,Japanese,shigure,Japanese,jpn,JP,Asia,Japanese,weather,The passing shower of late autumn
 tiare-tah,tiare,tiare,Tahitian,tiare,Tahitian,tah,PF,Oceania,Latin,nature,The white gardenia worn behind the ear in Tahiti
-agadir-shi,agadir,agadir,Tashelhit,agadir,Tashelhit,shi,MA,Africa,Latin,craft,The fortified communal granary
+saltibarsciai-lit,šaltibarščiai,šaltibarščiai,Lithuanian,šaltibarščiai,Lithuanian,lit,LT,Europe,Latin,food,Bright pink cold beetroot soup
 yapa-spa,yapa,yapa,Spanish,yapa,Spanish,spa,PE,South America,Latin,social,The little extra a seller adds for free
 as-q-aze,aşıq,aşıq,Azerbaijani,aşıq,Azerbaijani,aze,AZ,Asia,Latin,music,"Travelling bard, from the Arabic for lover"
 tuque-fra,tuque,tuque,French,tuque,French,fra,CA,North America,Latin,craft,Canada's knitted winter cap

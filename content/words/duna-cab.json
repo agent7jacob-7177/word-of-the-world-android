@@ -4,7 +4,7 @@
   "transliteration": "duna",
   "ipa": "/ˈduna/",
   "part_of_speech": "noun",
-  "meaning": "water (noun)",
+  "meaning": "Water, the liquid",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -50,23 +50,15 @@
       "note": "Modern Garifuna word."
     }
   ],
-  "culture": "Garifuna is a minority language spoken in villages along the western part of the northern coast of Central America, including Belize, Honduras, Guatemala, and Nicaragua. It is a member of the Arawakan language family but is atypical because it is spoken outside the main Arawakan area and contains many loanwords from Carib languages and European languages due to a history of warfare, migration, and colonization. The language features a unique gendered speech system where men and women use different words for the same concepts; men typically use Carib loanwords while women use Arawak terms. In 2008, Garifuna language, music, and dance were declared a Masterpiece of the Oral and Intangible Heritage of Humanity by UNESCO.",
+  "culture": "Duna is the Garifuna word for water, pronounced /ˈduna/. It comes from Kalinago tuna, which was itself a loanword from Kari'na tuna, 'water'. Garifuna belongs to the Arawakan family, but it is an unusual member: it is spoken outside the Arawakan area and has a high number of loanwords from Carib languages and some European languages. The language was once confined to the islands of St. Vincent and Dominica; after the British deported its speakers to the north coast of Honduras in 1797, it spread along the coast to Nicaragua, Guatemala and Belize.",
   "facts": [
     {
-      "text": "Garifuna is a minority language widely spoken in villages of Garifuna people in the western part of the northern coast of Central America.",
-      "source_url": "https://en.wikipedia.org/wiki/Garifuna language"
+      "text": "Duna means water and is derived from Kalinago tuna, which is a loanword from Kari'na tuna.",
+      "source_url": "https://en.wiktionary.org/wiki/duna#Garifuna"
     },
     {
       "text": "Parts of Garifuna vocabulary are split between men's speech and women's speech, with men's terms generally being loanwords from Carib and women's terms being Arawak.",
       "source_url": "https://en.wikipedia.org/wiki/Garifuna language"
-    },
-    {
-      "text": "The Garifuna language was declared a Masterpiece of the Oral and Intangible Heritage of Humanity in 2008 along with Garifuna music and dance.",
-      "source_url": "https://en.wikipedia.org/wiki/Garifuna language"
-    },
-    {
-      "text": "Duna means water and is derived from Kalinago tuna, which is a loanword from Kari'na tuna.",
-      "source_url": "https://en.wiktionary.org/wiki/duna#Garifuna"
     }
   ],
   "related_english": [
@@ -87,10 +79,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

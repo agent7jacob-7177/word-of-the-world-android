@@ -4,7 +4,7 @@
   "transliteration": "qalipu",
   "ipa": "/xa.li.pu/",
   "part_of_speech": "noun",
-  "meaning": "caribou (noun)",
+  "meaning": "caribou (the animal)",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -44,14 +44,14 @@
       "stage": 2
     }
   ],
-  "culture": "The Mi'kmaq language, also known as Miꞌkmawiꞌsimk, is an Eastern Algonquian Indigenous language spoken by nearly 11,000 Miꞌkmaq people in Canada and the United States. The term Miꞌkmaq itself is a plural word meaning 'my friends', reflecting a social structure based on kinship and community. The etymology of qalipu traces back to Proto-Algonquian *maka·lipowa, which literally describes the animal's behavior of shoveling or pawing snow, highlighting a descriptive approach to naming wildlife based on observable actions.",
+  "culture": "Qalipu is the Mi'kmaq word for caribou. It comes from Proto-Algonquian *maka·lipowa, which is glossed both as 'caribou' and as 'it shovels snow'. Mi'kmaq is an Eastern Algonquian Indigenous language spoken by nearly 11,000 Miꞌkmaq in Canada and the United States, out of a total ethnic Miꞌkmaq population of roughly 20,000. Its native names include Lnuismk, Miꞌkmawiꞌsimk and Miꞌkmwei. The word Miꞌkmaq is itself a plural meaning 'my friends' (singular miꞌkm), and in English it was long spelled and pronounced Micmac.",
   "facts": [
     {
       "text": "Qalipu means caribou and is derived from Proto-Algonquian *maka·lipowa meaning 'caribou; it shovels snow'.",
       "source_url": "https://en.wiktionary.org/wiki/qalipu#Mi'kmaq"
     },
     {
-      "text": "The pronunciation of qalipu is /xa.li.pu/ and is realized as [xalibu].",
+      "text": "Qalipu is pronounced /xa.li.pu/, which is realized as [xalibu].",
       "source_url": "https://en.wiktionary.org/wiki/qalipu#Mi'kmaq"
     }
   ],
@@ -74,10 +74,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

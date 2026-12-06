@@ -4,7 +4,7 @@
   "transliteration": "boz üi",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "a traditional portable round tent used as a dwelling, known as a yurt",
+  "meaning": "A traditional yurt.",
   "literal_meaning": "grey house",
   "example": null,
   "language": {
@@ -44,15 +44,11 @@
       "note": "Meaning 'house'."
     }
   ],
-  "culture": "The word боз үй literally translates to 'grey house' and refers to the traditional yurt, a portable, round tent covered with skins or felt and used as a dwelling in Central Asia. The term highlights the characteristic grey color of these structures, which are iconic to the nomadic heritage of the Kyrgyz people. Kyrgyz is a Turkic language of the Kipchak branch, primarily spoken in Kyrgyzstan, where it holds official status. It is also spoken by significant minority populations in Xinjiang, China, and the Gorno-Badakhshan Autonomous Region of Tajikistan, as well as by ethnic Kyrgyz communities across the former Soviet Union, Afghanistan, Turkey, and Russia. The language has a high degree of mutual intelligibility with Kazakh and Altay.",
+  "culture": "Боз үй is the Kyrgyz word for a yurt. It is made of боз (boz), 'grey', and үй (üy), 'house', so it literally means 'grey house'; grey is one of the colours of a traditional yurt. Kyrgyz is a Turkic language of the Kipchak branch spoken in Central Asia and the official language of Kyrgyzstan. It is also a significant minority language in the Kizilsu Kyrgyz Autonomous Prefecture in Xinjiang, China, and in the Gorno-Badakhshan Autonomous Region of Tajikistan. Kyrgyz was first written in the Göktürk script and later in the Perso-Arabic alphabet; a Latin alphabet was used from 1928 until 1940, when Soviet authorities replaced it with Cyrillic.",
   "facts": [
     {
       "text": "The Kyrgyz word боз үй literally means 'grey house' and refers to the traditional yurt, one of the colours of which is grey.",
       "source_url": "https://en.wiktionary.org/wiki/боз үй#Kyrgyz"
-    },
-    {
-      "text": "Kyrgyz is a Turkic language of the Kipchak branch spoken in Central Asia and is the official language of Kyrgyzstan.",
-      "source_url": "https://en.wikipedia.org/wiki/Kyrgyz language"
     },
     {
       "text": "There is a very high level of mutual intelligibility between Kyrgyz, Kazakh, and Altay.",
@@ -79,10 +75,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

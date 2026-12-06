@@ -4,7 +4,7 @@
   "transliteration": "kaskazi",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "north monsoon wind; north wind; north",
+  "meaning": "The north monsoon wind; also the north wind, or the north.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -44,7 +44,7 @@
       "stage": 2
     }
   ],
-  "culture": "The word kaskazi belongs to Swahili, a Bantu language of the Atlantic–Congo family originally spoken by the Swahili people along the East African coast and adjacent islands in Tanzania, Kenya, and Mozambique. Swahili serves as a lingua franca in the African Great Lakes region and East and Southern Africa, with speaker estimates ranging from 40 million to 200 million. The language contains approximately 40% Arabic loanwords, dating from the era of contact between Arab slave traders and Bantu inhabitants, which also facilitated Swahili's emergence as a regional lingua franca. It is an official language of the East African Community and a working language of the African Union. Additionally, kaskazi refers to an ancient ethno-linguistic group of Bantu peoples in the Western Rift area.",
+  "culture": "Kaskazi is the Swahili name for the north monsoon wind, and by extension for the north wind and for the north itself. It was borrowed from Arabic kaws qayẓ, literally \"headwind of heat\". It is one of many Arabic loans: about 40% of Swahili vocabulary comes from Arabic, from the era of contact between Arab traders and the Bantu inhabitants of the East African coast, when Swahili also emerged as a lingua franca. Swahili is originally the language of the Swahili people of the coast and islands of Tanzania, Kenya and Mozambique.",
   "facts": [
     {
       "text": "Kaskazi is borrowed from Arabic كَوْس قَيْظ, literally meaning “headwind of heat”.",
@@ -57,10 +57,6 @@
     {
       "text": "About 40% of Swahili vocabulary consists of Arabic loanwords from the era of contact between Arab slave traders and Bantu inhabitants.",
       "source_url": "https://en.wikipedia.org/wiki/Swahili"
-    },
-    {
-      "text": "Kaskazi also refers to an ancient ethno-linguistic group of Bantu peoples in the Western Rift area.",
-      "source_url": "https://en.wikipedia.org/wiki/Kaskazi"
     }
   ],
   "related_english": [
@@ -79,19 +75,13 @@
       "url": "https://en.wikipedia.org/wiki/Swahili",
       "license": "CC BY-SA 4.0",
       "revid": 1387179866
-    },
-    {
-      "title": "Wikipedia — Kaskazi",
-      "url": "https://en.wikipedia.org/wiki/Kaskazi",
-      "license": "CC BY-SA 4.0",
-      "revid": 1364926514
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, targeted fixes by Claude Opus, not fully spot-checked (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

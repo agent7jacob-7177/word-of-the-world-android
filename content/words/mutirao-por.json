@@ -4,7 +4,7 @@
   "transliteration": "mutirão",
   "ipa": "/mu.t͡ʃiˈɾɐ̃w̃/",
   "part_of_speech": "noun",
-  "meaning": "collective and voluntary mobilization to make some effort; task force",
+  "meaning": "A collective, voluntary mobilization to get some effort done; a task force.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -35,7 +35,7 @@
       "form": "motyrõ",
       "language": "Old Tupi",
       "era": "unknown",
-      "note": "The source word borrowed from Old Tupi."
+      "note": "Old Tupi word from which Portuguese borrowed mutirão."
     },
     {
       "form": "mutirão",
@@ -45,22 +45,14 @@
       "stage": 2
     }
   ],
-  "culture": "The word mutirão reflects a tradition of collective labor in Brazil, where community members come together to complete a task for a neighbor or the community. This practice emphasizes social cohesion and mutual aid. Portuguese, the language in which this word is used, is a Western Romance language with approximately 267 million native speakers. It is the official language of eight countries, including Portugal and Brazil, and is the most widely spoken language in the Southern Hemisphere. The language has retained some Celtic phonology and includes loanwords from various sources, including Amerindian languages like Tupi, which contributed words related to local culture and nature.",
+  "culture": "Mutirão is a Brazilian Portuguese word for a collective and voluntary mobilization to get some effort done, and it can also mean a task force. It was borrowed from Old Tupi motyrõ. Portuguese vocabulary is derived largely from Latin, but it also includes many loanwords from Celtic, Germanic, Arabic, African, Amerindian and Asian languages, resulting from contact through wars, trade and colonization. Portuguese is a Western Romance language with approximately 267 million native speakers, and Brazilian Portuguese is one of its two primary standardized varieties, alongside European Portuguese.",
   "facts": [
-    {
-      "text": "Mutirão is a collective and voluntary mobilization to make some effort, often described as a task force.",
-      "source_url": "https://en.wiktionary.org/wiki/mutirão#Portuguese"
-    },
     {
       "text": "The Portuguese word mutirão was borrowed from Old Tupi motyrõ.",
       "source_url": "https://en.wiktionary.org/wiki/mutirão#Portuguese"
     },
     {
       "text": "Portuguese is the fifth-most spoken native language in the world and the most widely spoken language in the Southern Hemisphere.",
-      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
-    },
-    {
-      "text": "Portuguese is the official language of eight countries: Portugal, Brazil, Angola, Mozambique, Cape Verde, Guinea-Bissau, São Tomé and Príncipe, and Timor-Leste.",
       "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
     }
   ],
@@ -84,10 +76,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

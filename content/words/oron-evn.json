@@ -4,7 +4,7 @@
   "transliteration": "oron",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "deer (noun)",
+  "meaning": "Deer (the animal)",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -33,27 +33,22 @@
       "form": "*oran",
       "language": "Proto-Tungusic",
       "era": "unknown",
-      "note": "The word derives from the Proto-Tungusic root *oran, which is also compared with the Even word оран (oran)."
+      "note": "Proto-Tungusic *oran; compare Even оран (oran)."
     }
   ],
-  "culture": "The Evenki language is the largest member of the northern group of Tungusic languages and is spoken by the Evenki or Ewenki people in Russia and China. The language varies considerably among its dialects, which are divided into northern, southern, and eastern groups. A written language was created for Evenkis in the Soviet Union in 1931, first using a Latin alphabet and later a Cyrillic one. In China, Evenki is written experimentally in the Mongolian script. The language is generally considered endangered, with Russian influence being overwhelming in many areas.",
+  "culture": "Oron (орон) is the Evenki word for deer, and it goes back to Proto-Tungusic. Evenki, also called Tungus, is the largest of the northern Tungusic languages, a group that also includes Even, Negidal and the more closely related Oroqen. It is spoken by the Evenki people in Russia and China, and in some areas Yakut and Buryat have strongly influenced it. Its dialects vary considerably and fall into northern, southern and eastern groups. Evenki is generally considered endangered: the influence of Russian is overwhelming, and the language is maintained by young people in only one village, Iyengra, in the southern Sakha Republic.",
   "facts": [
     {
-      "text": "Evenki is the largest member of the northern group of Tungusic languages, a group which also includes Even, Negidal, and the more closely related Oroqen language.",
-      "source_url": "https://en.wikipedia.org/wiki/Evenki language"
+      "text": "Oron comes from Proto-Tungusic *oran; compare the Even word оран (oran).",
+      "source_url": "https://en.wiktionary.org/wiki/орон#Evenki"
     },
     {
       "text": "A written language was created for Evenkis in the Soviet Union in 1931, first using a Latin alphabet, and from 1937 a Cyrillic one.",
       "source_url": "https://en.wikipedia.org/wiki/Evenki language"
-    },
-    {
-      "text": "The Evenki language varies considerably among its dialects, which are divided into three large groups: the northern, the southern and the eastern dialects.",
-      "source_url": "https://en.wikipedia.org/wiki/Evenki language"
     }
   ],
   "related_english": [
-    "deer",
-    "reindeer"
+    "deer"
   ],
   "sources": [
     {
@@ -70,10 +65,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "bergwind",
   "ipa": "/ˈbɛrχ.vənt/",
   "part_of_speech": "noun",
-  "meaning": "A bergwind.",
+  "meaning": "A type of wind, named with the compound berg + wind.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -34,14 +34,14 @@
       "form": "berg",
       "language": "Dutch",
       "era": "unknown",
-      "note": "From Dutch bergwind."
+      "note": "First part of the compound."
     },
     {
       "stage": 2,
       "form": "wind",
       "language": "Dutch",
       "era": "unknown",
-      "note": "Equivalent to berg + wind."
+      "note": "Second part of the compound."
     },
     {
       "stage": 3,
@@ -54,11 +54,11 @@
       "stage": 4,
       "form": "bergwind",
       "language": "Afrikaans",
-      "era": "late 19th century",
-      "note": "Borrowed from Dutch"
+      "era": "unknown",
+      "note": "From Dutch bergwind."
     }
   ],
-  "culture": "Afrikaans is a West Germanic language spoken primarily in South Africa and Namibia, with smaller communities in Botswana, Zambia, Zimbabwe, Argentina, and among the diaspora in Australia, New Zealand, North America, and the United Kingdom. It emerged in the late 19th century as a fusion of Dutch dialects, mainly Hollandic and Zeelandic, brought by Dutch settlers since the 17th century, and Dutch-based creole languages spoken by Khoisan, Nguni, and Coloured peoples. As one of South Africa's 12 official languages, it is the third most spoken home language. By 2022, it was spoken by an estimated 6.3 million people, representing 10.6% of the population. Although it has adopted words from German, Malay, and Khoisan languages, approximately 90 to 95% of its vocabulary remains of Dutch origin, maintaining a high degree of mutual intelligibility with Dutch, particularly in written form.",
+  "culture": "Bergwind is an Afrikaans word for a kind of wind. It comes from Dutch bergwind, a compound of berg and wind. Like most of the Afrikaans vocabulary, it is of Dutch origin: an estimated 90 to 95% of Afrikaans words come from Dutch, although the language has also adopted words from German, Malay and Khoisan languages. Afrikaans emerged during the late 19th century as a fusion of Dutch dialects, mainly Hollandic and Zeelandic, spoken by Dutch settlers in South Africa since the 17th century, and Dutch-based creole languages spoken by the Khoisan, Nguni and Coloured peoples. Afrikaans and Dutch remain largely mutually intelligible, especially in written form.",
   "facts": [
     {
       "text": "The word is derived from Dutch bergwind, equivalent to berg plus wind.",
@@ -67,14 +67,9 @@
     {
       "text": "Afrikaans is spoken in South Africa, Namibia, and to a lesser extent Botswana, Zambia, Zimbabwe, Argentina, and among the diaspora.",
       "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
-    },
-    {
-      "text": "In 2022, Afrikaans was spoken by an estimated 6.3 million people, representing 10.6% of South Africa's population.",
-      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
     }
   ],
   "related_english": [
-    "mountain wind",
     "berg wind"
   ],
   "sources": [
@@ -92,10 +87,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

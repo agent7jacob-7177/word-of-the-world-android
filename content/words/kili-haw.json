@@ -4,7 +4,7 @@
   "transliteration": "kili",
   "ipa": null,
   "part_of_speech": "verb",
-  "meaning": "to rain gently, to drizzle; to move gently or sprightly",
+  "meaning": "To rain gently, to drizzle",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -22,8 +22,8 @@
     {
       "country_iso2": "US",
       "name": "Hawaiʻi",
-      "lat": 45.7,
-      "lon": -112.6
+      "lat": 20.7,
+      "lon": -156.3
     }
   ],
   "continent": "Oceania",
@@ -34,26 +34,18 @@
       "form": "*tili",
       "language": "Proto-Polynesian",
       "era": "unknown",
-      "note": "Meaning 'hand net', this is the reconstructed ancestor of the word, with cognates in Samoan, Māori, Tahitian, and Tongan."
+      "note": "Meaning 'hand net'. Compare Samoan tili 'to cast a net', Māori tiri 'to cast, to scatter', Tahitian tiri and Tongan sili 'to net'."
     }
   ],
-  "culture": "Hawaiian is a critically endangered Polynesian language native to the Hawaiian Islands. It holds official status alongside English in the U.S. state of Hawaiʻi. The language faced severe suppression after 1896 when English-only laws banned its use in public schools for 91 years. Revitalization efforts began in the late 20th century, notably with the establishment of Pūnana Leo immersion preschools in 1984. Hawaiian is known for its rich vocabulary describing weather phenomena, reflecting the cultural importance of rain and nature in Hawaiian life.",
+  "culture": "Kili is a Hawaiian verb meaning to rain gently, to drizzle; it can also mean to move gently or sprightly, and as a noun it names raindrops or drizzle. It goes back to Proto-Polynesian *tili, 'hand net', and related words elsewhere in Polynesia are about nets and casting, such as Samoan tili, 'to cast a net'. Hawaiian (ʻōlelo Hawaiʻi) is a critically endangered Polynesian language native to the Hawaiian Islands and, with English, an official language of the U.S. state of Hawaiʻi. From 1896 it was banned as a medium of instruction in public schools for 91 years; immersion preschools called Pūnana Leo opened in 1984.",
   "facts": [
-    {
-      "text": "Hawaiian is a critically endangered Polynesian language of the Austronesian family, originating in and native to the Hawaiian Islands.",
-      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
-    },
-    {
-      "text": "In 1896, the Republic of Hawaii passed Act 57, an English-only law which banned Hawaiian language as the medium of instruction in publicly funded schools.",
-      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
-    },
-    {
-      "text": "Public Hawaiian-language immersion preschools called Pūnana Leo were established in 1984 to promote the language.",
-      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
-    },
     {
       "text": "The word kili derives from Proto-Polynesian *tili, meaning 'hand net'.",
       "source_url": "https://en.wiktionary.org/wiki/kili#Hawaiian"
+    },
+    {
+      "text": "Most of the first students to start in Hawaiian immersion preschool have since graduated from college, and many are fluent Hawaiian speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
     }
   ],
   "related_english": [
@@ -76,10 +68,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

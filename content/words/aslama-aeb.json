@@ -4,7 +4,7 @@
   "transliteration": "ʕaslāma",
   "ipa": "[ʕæs.ˈ(s)le̞ː.mə]",
   "part_of_speech": "interjection",
-  "meaning": "hi, hello, welcome",
+  "meaning": "A greeting: hello or hi.",
   "literal_meaning": "upon safety",
   "example": null,
   "language": {
@@ -53,15 +53,11 @@
       "note": "A compound form meaning \"upon safety\"."
     }
   ],
-  "culture": "Tunisian Arabic, known locally as Tūnsi or Derja, is spoken by approximately 12.5 million people in Tunisia. It belongs to the Maghrebi Arabic dialect continuum and is closely related to eastern Algerian and western Libyan Arabic. The language features a vocabulary that is predominantly Semitic and Arabic but includes significant loanwords from Berber, Latin, Neo-Punic, French, Turkish, Italian, and Spanish. Multilingualism in Tunisia makes code-switching common, with speakers often mixing Tunisian Arabic with French, English, Italian, or Standard Arabic in daily conversation. This linguistic environment has allowed for the integration of new words, particularly in technical fields, while maintaining mutual intelligibility with Maltese, a separate language that descended from Tunisian and Siculo-Arabic.",
+  "culture": "ʕaslāma (عسلامة) is a Tunisian Arabic greeting meaning hello, hi or welcome. It comes from ʕās-salāma, which by surface analysis is ʕalā, 'upon, with', plus as-salāma, 'the safety', so it literally means 'upon safety'. Tunisian Arabic is known to its 12.5 million speakers as Tūnsi or Derja, 'common or everyday dialect', to distinguish it from Modern Standard Arabic, the official language of Tunisia. It is part of the Maghrebi Arabic dialect continuum, and its vocabulary, mainly Semitic and Arabic with a Berber, Latin and Neo-Punic substratum, also has loanwords from French, Turkish, Italian and the languages of Spain.",
   "facts": [
     {
-      "text": "Tunisian Arabic is known among its 12.5 million speakers as Tūnsi or Derja to distinguish it from Modern Standard Arabic.",
-      "source_url": "https://en.wikipedia.org/wiki/Tunisian Arabic"
-    },
-    {
-      "text": "Tunisian Arabic contains Berber loanwords which represent 8% to 9% of its vocabulary.",
-      "source_url": "https://en.wikipedia.org/wiki/Tunisian Arabic"
+      "text": "The greeting ʕaslāma literally means 'upon safety': by surface analysis it is ʕalā ('upon, with') + as-salāma ('the safety').",
+      "source_url": "https://en.wiktionary.org/wiki/عسلامة#Tunisian Arabic"
     },
     {
       "text": "Maltese and Tunisian Arabic have about 30 to 40 per cent spoken mutual intelligibility.",
@@ -88,10 +84,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

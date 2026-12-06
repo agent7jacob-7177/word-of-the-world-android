@@ -4,7 +4,7 @@
   "transliteration": "khöömei",
   "ipa": "/xøːˈme̞j/",
   "part_of_speech": "noun",
-  "meaning": "khoomei (traditional Tuvan throat singing)",
+  "meaning": "Traditional Tuvan throat singing, and the name of its main technique",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -50,11 +50,11 @@
       "note": "Modern Tuvan word for throat singing."
     }
   ],
-  "culture": "Khoomei refers to the main technique of Tuvan throat singing, a vocal art form practiced by people in Tuva, Mongolia, Inner Mongolia, and Altay. This style is noted for producing overtone or undertone singing, allowing a single voice to generate two distinct notes simultaneously. In 2009, Tuvan throat singing was recognized by UNESCO and included in the Representative List of the Intangible Cultural Heritage of Humanity, highlighting its significance as a cultural tradition in South Central Siberia and surrounding regions.",
+  "culture": "Хөөмей (khoomei) is the Tuvan word for traditional throat singing, and khoomei is also the name of the main technique of Tuvan throat singing, a style known as well as Mongolian throat singing. Tuvan took the word from Mongolian хөөмий (xöömii), which may come from хөх (xöx), 'chest'. The singing is practised by people in Tuva, Mongolia, Inner Mongolia and Altay, and depending on the technique it includes overtone singing or undertone singing. Tuvan is a Turkic language spoken in the Republic of Tuva in South Central Siberia, Russia.",
   "facts": [
     {
-      "text": "Khoomei is the main technique of Tuvan throat singing, a style noted for including overtone or undertone singing.",
-      "source_url": "https://en.wikipedia.org/wiki/Tuvan_throat_singing"
+      "text": "The Tuvan word хөөмей comes from Mongolian хөөмий (xöömii), possibly from хөх (xöx), meaning 'chest'.",
+      "source_url": "https://en.wiktionary.org/wiki/хөөмей#Tuvan"
     },
     {
       "text": "In 2009, Tuvan throat singing was included in the Representative List of the Intangible Cultural Heritage of Humanity of UNESCO.",
@@ -87,10 +87,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

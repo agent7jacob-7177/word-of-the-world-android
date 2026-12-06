@@ -4,7 +4,7 @@
   "transliteration": "kashi",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "moon (noun)",
+  "meaning": "The moon (in the sky).",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -49,19 +49,15 @@
       "stage": 2
     }
   ],
-  "culture": "Wayuu is the most widely spoken Arawakan language, used by Indigenous Wayuu people in northwestern Venezuela and northeastern Colombia on the Guajira Peninsula and around Lake Maracaibo. The language, known natively as Wayuunaiki, has approximately 400,000 speakers, with significant populations in both Venezuela and Colombia. While some sources suggest a mixed Wayuu-Spanish language is replacing Wayuunaiki in both countries, other linguistic research has found no information to support this claim.",
+  "culture": "Kashi is the Wayuu word for the moon. It comes from Proto-Arawak *kahɨtʰi. Wayuu, called Wayuunaiki by its speakers and also known as Guajiro, is the most widely spoken Arawakan language. It is spoken by Indigenous Wayuu people in northwestern Venezuela and northeastern Colombia, on the Guajira Peninsula and around Lake Maracaibo. The Wayuu ethnic population numbers about 400,000 in Venezuela (2011 census) and 400,000 in Colombia (2018 census).",
   "facts": [
-    {
-      "text": "Wayuu (Wayuunaiki) is the most widely-spoken Arawakan language, spoken by 400,000 Indigenous Wayuu people in northwestern Venezuela and northeastern Colombia.",
-      "source_url": "https://en.wikipedia.org/wiki/Wayuu language"
-    },
-    {
-      "text": "The word kashi means 'moon' in the Wayuu language.",
-      "source_url": "https://en.wiktionary.org/wiki/kashi#Wayuu"
-    },
     {
       "text": "Kashi is derived from the Proto-Arawak form *kahɨtʰi.",
       "source_url": "https://en.wiktionary.org/wiki/kashi#Wayuu"
+    },
+    {
+      "text": "There were an estimated 300,000 speakers of Wayuunaiki in Venezuela in 2012 and another 120,000 in Colombia in 2008.",
+      "source_url": "https://en.wikipedia.org/wiki/Wayuu language"
     }
   ],
   "related_english": [
@@ -82,10 +78,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

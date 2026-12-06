@@ -4,7 +4,7 @@
   "transliteration": "lāvaṇī",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "(music, dance) lavani",
+  "meaning": "A form of music and dance.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -38,10 +38,10 @@
       "note": "Verbal noun of लावणे (lāvṇe)."
     }
   ],
-  "culture": "Lavani is a term used in Marathi, an Indo-Aryan language predominantly spoken by the Marathi people in the Indian state of Maharashtra. Marathi is the official language of Maharashtra and is also widely spoken in Goa and Dadra and Nagar Haveli and Daman and Diu. It is one of the 22 scheduled languages of India, with approximately 83 million native speakers. The language is derived from Maharashtri Prakrit and was designated as a classical language by the Government of India in October 2024. Marathi possesses three genders and distinguishes inclusive and exclusive forms of 'we'.",
+  "culture": "लावणी (lāvaṇī) is the Marathi name for a form of music and dance, known in English as lavani. The word is a verbal noun of the verb लावणे (lāvṇe). Marathi is an Indo-Aryan language spoken mainly by the Marathi people in the Indian state of Maharashtra, where it is the official language, and it is also widely spoken in Goa. It is one of the 22 scheduled languages of India, has some of the oldest literature of all modern Indian languages, and was designated a classical language by the Government of India in October 2024.",
   "facts": [
     {
-      "text": "Lavani is defined in Marathi as a music and dance form.",
+      "text": "In Marathi, लावणी names a form of music and dance.",
       "source_url": "https://en.wiktionary.org/wiki/लावणी#Marathi"
     },
     {
@@ -51,8 +51,8 @@
   ],
   "related_english": [
     "lavani",
-    "folk dance",
-    "song"
+    "dance",
+    "music"
   ],
   "sources": [
     {
@@ -69,10 +69,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "pindaíba",
   "ipa": "/pĩ.daˈi.bɐ/",
   "part_of_speech": "noun",
-  "meaning": "rope made of the ibira coconut tree; tree of the species Duguetia lanceolata; (Brazil, informal) scarcity of money, especially a temporary poverty",
+  "meaning": "A shortage of money, especially a temporary one",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -51,14 +51,14 @@
       "stage": 2
     }
   ],
-  "culture": "The word pindaíba illustrates the significant influence of Indigenous languages on Portuguese vocabulary, particularly in Brazil. Borrowed from Old Tupi, where it meant 'fishing rod', the term has undergone a semantic shift to refer to a rope made from the ibira coconut tree and, in informal Brazilian Portuguese, to a temporary scarcity of money. This evolution reflects the historical contact between Portuguese speakers and Indigenous peoples, where practical tools and materials were adopted into the language. Portuguese itself is a Western Romance language with roots in Vulgar Latin, but its vocabulary includes numerous loanwords from Celtic, Germanic, Arabic, African, Amerindian, and Asian languages, resulting from centuries of trade, colonization, and cultural exchange.",
+  "culture": "In Brazil, pindaíba is an informal word for a shortage of money, especially a temporary one. The word has other meanings as well: it can name a rope made of the ibira coconut tree, or a tree of the species Duguetia lanceolata. Portuguese borrowed it from Old Tupi pinda'yba, 'fishing rod'. It is one of the Amerindian loanwords in Portuguese, whose vocabulary is derived largely from Latin but also includes loanwords from Celtic, Germanic, Arabic, African, Amerindian and Asian languages. Brazilian Portuguese and European Portuguese are the two primary standardized varieties of the language.",
   "facts": [
     {
       "text": "Pindaíba is borrowed from Old Tupi pinda'yba, meaning 'fishing rod'.",
       "source_url": "https://en.wiktionary.org/wiki/pindaíba#Portuguese"
     },
     {
-      "text": "In Brazilian Portuguese, pindaíba is used informally to describe a scarcity of money, especially a temporary poverty.",
+      "text": "Besides its informal Brazilian sense of being short of money, pindaíba can mean a rope made of the ibira coconut tree, or a tree of the species Duguetia lanceolata.",
       "source_url": "https://en.wiktionary.org/wiki/pindaíba#Portuguese"
     }
   ],
@@ -82,10 +82,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

@@ -4,7 +4,7 @@
   "transliteration": "chá",
   "ipa": "/ʈ͡ʂʰä³⁵/",
   "part_of_speech": "noun",
-  "meaning": "tea (plant, leaves); tea (beverage made by infusing tea leaves in hot water)",
+  "meaning": "Tea, the drink made by infusing tea leaves in hot water; also the tea plant and its leaves",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -31,39 +31,21 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "*s-la",
-      "language": "Proto-Sino-Tibetan",
-      "era": "unknown",
-      "note": "Sagart (1999) suggests the Old Chinese item was possibly borrowed from Proto-Loloish *la¹ (“tea”), from Proto-Sino-Tibetan *s-la (“leaf; tea”), as tea may have originated from Sichuan where Yi people "
-    },
-    {
-      "stage": 2,
       "form": "*la¹",
       "language": "Proto-Loloish",
       "era": "unknown",
-      "note": "Schuessler (2007) traces its ultimate origin to Proto-Austroasiatic *slaʔ (“leaf”)."
+      "note": "Sagart: possibly borrowed into Old Chinese from Proto-Loloish *la¹ 'tea'. Schuessler: from Proto-Austroasiatic *slaʔ 'leaf'. Qiu: an extension of 荼 'bitter plant'."
     },
     {
-      "stage": 3,
-      "form": "*rlaː",
-      "language": "Old Chinese",
-      "era": "unknown",
-      "note": "Qiu (1988) suggests it might be a semantic extension of 荼 (*rlaː, “bitter plant”)."
-    },
-    {
-      "stage": 4,
+      "stage": 2,
       "form": "茶",
       "language": "Mandarin",
-      "era": "modern",
+      "era": "unknown",
       "note": ""
     }
   ],
-  "culture": "The word 茶 (chá) is part of Mandarin Chinese, the largest branch of the Sinitic languages. Mandarin varieties are natively spoken by 71 percent of all Chinese speakers, spread over a large geographical area stretching from Yunnan in the southwest to Xinjiang in the northwest and Heilongjiang in the northeast. Although many varieties are not mutually intelligible with the Beijing dialect, Standard Chinese, based on the Beijing dialect, is the official language of China and Taiwan, one of four official languages of Singapore, and one of six official languages of the United Nations. The language serves as a lingua franca for government officials and courts, having been adopted as the national language in the early 20th century. Increased migration has made it a frequently used variety among Chinese diaspora communities and the most commonly taught form of Chinese as a foreign language.",
+  "culture": "茶 (chá) is the Mandarin word for tea: the plant and its leaves, and the drink made by infusing the leaves in hot water. It can also name certain other kinds of beverage or liquid food, and Chinese medicine. An old, now obsolete sense was 'a moment', the time it takes to drink a cup of tea, and in some dialects 茶 means boiled water. The character is read differently across Chinese: chá in Standard Mandarin, caa4 in Cantonese, and tê or chhâ in Hokkien. Mandarin is the largest branch of the Sinitic languages, and a standard based on the Beijing dialect was adopted as the national language in the early 20th century.",
   "facts": [
-    {
-      "text": "Mandarin varieties are natively spoken by 71 percent of all Chinese speakers, spread over a large geographical area that stretches from Yunnan in the southwest to Xinjiang in the northwest and Heilongjiang in the northeast.",
-      "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
-    },
     {
       "text": "Standard Chinese is the official language of China and Taiwan, one of four official languages of Singapore, and one of six official languages of the United Nations.",
       "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
@@ -73,13 +55,12 @@
       "source_url": "https://en.wiktionary.org/wiki/茶#Chinese"
     },
     {
-      "text": "Schuessler (2007) traces its ultimate origin to Proto-Austroasiatic *slaʔ (“leaf”), while Qiu (1988) suggests it might be a semantic extension of 荼 (*rlaː, “bitter plant”).",
+      "text": "Schuessler (2007) traces the word's ultimate origin to Proto-Austroasiatic *slaʔ ('leaf'); alternatively, Qiu (1988) suggests it is a semantic extension of 荼 (*rlaː, 'bitter plant').",
       "source_url": "https://en.wiktionary.org/wiki/茶#Chinese"
     }
   ],
   "related_english": [
-    "tea",
-    "chai"
+    "tea"
   ],
   "sources": [
     {
@@ -96,10 +77,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

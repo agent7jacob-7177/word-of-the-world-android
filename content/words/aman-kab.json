@@ -4,7 +4,7 @@
   "transliteration": "aman",
   "ipa": "/aman/",
   "part_of_speech": "noun",
-  "meaning": "water (noun)",
+  "meaning": "Water, the liquid",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -18,7 +18,7 @@
       "Atlas–Kabyle"
     ],
     "script": "Latin",
-    "speakers_approx": "about 3 million"
+    "speakers_approx": "unknown"
   },
   "regions": [
     {
@@ -46,22 +46,14 @@
       "stage": 2
     }
   ],
-  "culture": "Kabyle, also known as Kabylian, is a Berber language belonging to the Afroasiatic family. It is spoken by the Kabyle people primarily in the Kabylia region of north and northeast Algeria. The language is part of the Northern Berber branch, specifically the Atlas–Kabyle group. Estimating the number of speakers is difficult due to contested figures; a 2004 estimate suggested that 9.4% of Algeria's population spoke Kabyle. Additionally, the diaspora community has been estimated to have around one million speakers. The native name for the language is Taqbaylit.",
+  "culture": "Aman is the Kabyle word for water, pronounced /aman/. Wiktionary traces it to Proto-Berber *ama-n, so the word was inherited rather than borrowed. Kabyle, natively Taqbaylit, is a Berber language of the Afroasiatic family spoken by the Kabyle people in the north and northeast of Algeria, mainly in Kabylia. Speaker numbers are hard to estimate and often contested: a 2004 estimate was that 9.4% of Algeria's population spoke Kabyle, and the number of speakers abroad has been put at one million.",
   "facts": [
-    {
-      "text": "Kabyle is a Berber language of the Afroasiatic language family spoken by the Kabyle people in the north and northeast of Algeria.",
-      "source_url": "https://en.wikipedia.org/wiki/Kabyle language"
-    },
     {
       "text": "The word aman means water in Kabyle and is inherited from Proto-Berber *ama-n.",
       "source_url": "https://en.wiktionary.org/wiki/aman#Kabyle"
     },
     {
-      "text": "A 2004 estimate indicated that 9.4% of the Algerian population spoke Kabyle, with the diaspora speakers estimated at one million.",
-      "source_url": "https://en.wikipedia.org/wiki/Kabyle language"
-    },
-    {
-      "text": "Kabyle is spoken primarily in Kabylia, a region in north and northeast Algeria.",
+      "text": "Kabyle is a Berber language of the Afroasiatic language family spoken by the Kabyle people in the north and northeast of Algeria.",
       "source_url": "https://en.wikipedia.org/wiki/Kabyle language"
     }
   ],
@@ -83,10 +75,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

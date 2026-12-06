@@ -35,14 +35,14 @@
       "form": "wiosna",
       "language": "Polish",
       "era": "unknown",
-      "note": "From przed- + wiosna + -e."
+      "note": "The root; przedwiośnie is formed from przed- + wiosna + -e."
     },
     {
       "stage": 2,
       "form": "przed-",
       "language": "Polish",
       "era": "unknown",
-      "note": "Compare German Vorfrühling."
+      "note": "The prefix."
     },
     {
       "stage": 3,
@@ -56,32 +56,26 @@
       "form": "przedwiośnie",
       "language": "Polish",
       "era": "unknown",
-      "note": "The modern compound word."
+      "note": "The modern compound word; compare German Vorfrühling."
     }
   ],
-  "culture": "Polish (język polski) is a West Slavic language of the Lechitic subgroup within the Indo-European family, primarily spoken in Poland where it serves as the official language. It is written in a Latin script with nine additions to the basic 26-letter alphabet, including nasal vowels denoted by an ogonek. In 2024, there were over 39.7 million native speakers. Historically a lingua franca in Central and Eastern Europe, Polish is most closely related to Slovak and Czech but differs in pronunciation and grammar. It has been influenced by Latin, Romance, and Germanic languages, contributing many loanwords.",
+  "culture": "Przedwiośnie is the Polish name for early spring, a supplementary season between winter and spring that belongs to temperate climates. The word is formed from the prefix przed-, wiosna and the suffix -e, and it can be compared with German Vorfrühling. Polish is a West Slavic language of the Lechitic subgroup and the official language of Poland, with over 39.7 million native speakers in 2024. It is most closely related to Slovak and Czech, and it was historically a lingua franca in Central and part of Eastern Europe.",
   "facts": [
     {
-      "text": "Polish is a West Slavic language of the Lechitic subgroup within the Indo-European language family.",
-      "source_url": "https://en.wikipedia.org/wiki/Polish language"
+      "text": "The word przedwiośnie is formed from the prefix przed-, the root wiosna, and the suffix -e.",
+      "source_url": "https://en.wiktionary.org/wiki/przedwiośnie#Polish"
     },
     {
-      "text": "In 2024, there were over 39.7 million Polish native speakers.",
-      "source_url": "https://en.wikipedia.org/wiki/Polish language"
+      "text": "Wiktionary compares przedwiośnie with German Vorfrühling.",
+      "source_url": "https://en.wiktionary.org/wiki/przedwiośnie#Polish"
     },
     {
       "text": "The traditional 32-letter Polish alphabet has nine additions to the basic 26-letter Latin alphabet, including nasal vowels denoted by an ogonek.",
       "source_url": "https://en.wikipedia.org/wiki/Polish language"
-    },
-    {
-      "text": "The word przedwiośnie is formed from the prefix przed-, the root wiosna, and the suffix -e.",
-      "source_url": "https://en.wiktionary.org/wiki/przedwiośnie#Polish"
     }
   ],
   "related_english": [
-    "early spring",
-    "thaw",
-    "muddy season"
+    "early spring"
   ],
   "sources": [
     {
@@ -98,10 +92,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

@@ -34,17 +34,17 @@
       "form": "por mais que",
       "language": "Portuguese",
       "era": "unknown",
-      "note": "The phrase meaning 'no matter how much' or 'however much', which served as the source for the Tok Pisin word."
+      "note": "The Portuguese phrase that maski comes from; Malay meski has the same source."
     }
   ],
-  "culture": "Tok Pisin is an English-based creole language spoken throughout Papua New Guinea and serves as one of the country's official languages. It is the most widely used language in the nation, functioning as a dominant lingua franca among town-dwellers and increasingly overtaking Hiri Motu in urban areas. Between five and six million people use Tok Pisin to some degree, with approximately one million using it as a primary language. The language is particularly significant among urban families and those of police and defence force members, who often communicate in it as a first language, especially when parents or grandparents originally spoke different local languages. This widespread adoption has led to Tok Pisin slowly crowding out other indigenous languages of Papua New Guinea.",
+  "culture": "Maski is how Tok Pisin speakers say 'it doesn't matter', 'don't worry about it' or 'no worries'. It comes from the Portuguese phrase por mais que, which makes it a cognate of Malay meski; it was once thought to come from German macht nichts. Tok Pisin is an English creole and one of the official languages of Papua New Guinea, where it is the most widely used language. Between five and six million people use it to some degree, and many children of parents from different language backgrounds now learn it as their first language.",
   "facts": [
     {
       "text": "The word maski comes from the Portuguese phrase por mais que, making it a cognate of the Malay word meski.",
       "source_url": "https://en.wiktionary.org/wiki/maski#Tok Pisin"
     },
     {
-      "text": "The word maski means it doesn't matter, don't worry about it, or no worries in Tok Pisin.",
+      "text": "Maski was previously thought to have come from German macht nichts.",
       "source_url": "https://en.wiktionary.org/wiki/maski#Tok Pisin"
     }
   ],
@@ -68,10 +68,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

@@ -44,14 +44,10 @@
       "stage": 2
     }
   ],
-  "culture": "Haitian Creole, or kreyòl ayisyen, is one of the two official languages of Haiti, alongside French. It is an Afro-francophone-based creole with a Romance foundation and significant Atlantic-Congo structural influences. The language emerged from contact between French settlers and enslaved Africans during the 17th and 18th centuries in Saint-Domingue. Although its vocabulary largely derives from 18th-century French, its grammar reflects West African Volta–Congo influences, particularly from Fongbe and Igbo. It is the native language of the vast majority of the population and is the most widely spoken creole language in the world. Its use in education has been contentious since the 19th century, with standard French remaining the sole language of instruction in elementary schools until the 21st century.",
+  "culture": "Diri is the Haitian Creole word for rice. It comes from the French du riz, 'rice', and in this it is typical of the language, whose vocabulary largely derives from 18th-century French even though its grammar is that of the West African Volta–Congo languages, particularly Fongbe and Igbo. Haitian Creole, or kreyòl ayisyen, emerged in the 17th and 18th centuries in the French colony of Saint-Domingue, now Haiti, from contact between French settlers and enslaved Africans. It is spoken by over 13 million people, is one of the two official languages of Haiti alongside French, and is the most widely spoken creole language in the world.",
   "facts": [
     {
-      "text": "Haitian Creole is an Afro-francophone-based creole language with a Romance foundation and significant Atlantic-Congo structural influences.",
-      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
-    },
-    {
-      "text": "The word diri comes from the French phrase du riz, which means rice.",
+      "text": "The word diri comes from the French du riz, meaning rice.",
       "source_url": "https://en.wiktionary.org/wiki/diri#Haitian Creole"
     },
     {
@@ -77,10 +73,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

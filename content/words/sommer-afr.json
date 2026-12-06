@@ -12,6 +12,8 @@
     "native_name": "Afrikaans",
     "iso639_3": "afr",
     "family_path": [
+      "Indo-European",
+      "Germanic",
       "West Germanic"
     ],
     "script": "Latin",
@@ -43,18 +45,14 @@
       "stage": 2
     }
   ],
-  "culture": "Afrikaans is a West Germanic language that emerged in the late 19th century as a fusion of Dutch dialects, primarily Hollandic and Zeelandic, spoken by settlers since the 17th century. It also incorporated elements from Dutch-based creole languages spoken by Khoisan, Nguni, and Coloured peoples. Today, it is one of the 12 official languages of South Africa and is spoken by approximately 10.6% of the population, estimated at 6.3 million people. The language is also present in Namibia, Botswana, Zambia, Zimbabwe, and Argentina, where a Patagonian dialect is spoken. While Afrikaans has adopted vocabulary from German, Malay, and Khoisan languages, the vast majority of its lexicon remains of Dutch origin, and it maintains a high degree of mutual intelligibility with Dutch, particularly in written form.",
+  "culture": "Sommer is an Afrikaans adverb meaning 'just' or 'no more than'. It comes from the Dutch zomaar, with vowel reduction; an estimated 90 to 95% of Afrikaans vocabulary is of Dutch origin. Afrikaans is a West Germanic language that emerged in the late 19th century from the Dutch dialects of settlers in South Africa and the Dutch-based creole languages spoken by the Khoisan, Nguni and Coloured peoples. It is also spoken in Namibia, and there is a large degree of mutual intelligibility between Afrikaans and Dutch, especially in writing.",
   "facts": [
-    {
-      "text": "Afrikaans is the third most spoken home language in South Africa, with an estimated 6.3 million speakers as of 2022.",
-      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
-    },
     {
       "text": "The word sommer in Afrikaans is derived from the Dutch word zomaar, with vowel reduction.",
       "source_url": "https://en.wiktionary.org/wiki/sommer#Afrikaans"
     },
     {
-      "text": "Afrikaans emerged during the late 19th century as a fusion of Dutch dialects and Dutch-based creole languages spoken by Khoisan, Nguni, and Coloured peoples.",
+      "text": "Afrikaans is the third most spoken home language in South Africa, with an estimated 6.3 million speakers as of 2022.",
       "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
     }
   ],
@@ -77,10 +75,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

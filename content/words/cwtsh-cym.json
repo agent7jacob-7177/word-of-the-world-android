@@ -4,7 +4,7 @@
   "transliteration": "cwtsh",
   "ipa": "/kʊtʃ/",
   "part_of_speech": "noun",
-  "meaning": "A hug, cuddle, or a cubbyhole, little corner, recess",
+  "meaning": "A hug or cuddle.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -22,8 +22,8 @@
     {
       "country_iso2": "GB",
       "name": "Wales",
-      "lat": 53.9,
-      "lon": -2.9
+      "lat": 52.0,
+      "lon": -3.0
     }
   ],
   "continent": "Europe",
@@ -44,7 +44,7 @@
       "stage": 2
     }
   ],
-  "culture": "The Welsh word cwtsh illustrates the language's capacity to blend physical comfort with spatial intimacy. In South Wales, it can refer to both a physical embrace and a small, cozy recess or cubbyhole, suggesting a cultural appreciation for sheltered, private spaces as well as affectionate contact. Welsh is a Celtic language native to Wales, where it holds official status alongside English. According to survey data from June 2026, approximately 845,200 people in Wales aged three or over could speak the language. The Welsh Government has set a target to increase the number of Welsh speakers to one million by 2050, reflecting ongoing efforts to sustain and grow the language's usage within the community.",
+  "culture": "Cwtsh is a South Wales word with two meanings: a hug or cuddle, and a cubbyhole, little corner or recess. The word comes from Middle English couche. Welsh is a Celtic language of the Brittonic subgroup, spoken natively in Wales, by some in England, and in Y Wladfa, the Welsh colony in Chubut Province, Argentina. The Welsh Language (Wales) Measure 2011 gave it official status in Wales, and the Welsh Government plans to raise the number of Welsh speakers to one million, and to double the daily use of the language, by 2050.",
   "facts": [
     {
       "text": "In South Wales, cwtsh can mean a cubbyhole, little corner, recess, or a hug and cuddle.",
@@ -53,10 +53,6 @@
     {
       "text": "The word cwtsh is derived from the Middle English word couche.",
       "source_url": "https://en.wiktionary.org/wiki/cwtsh#Welsh"
-    },
-    {
-      "text": "Welsh is a Celtic language of the Brittonic subgroup native to the Welsh people, spoken natively in Wales and in the Welsh colony in Chubut Province, Argentina.",
-      "source_url": "https://en.wikipedia.org/wiki/Welsh language"
     },
     {
       "text": "A survey in June 2026 estimated that 845,200 people aged three or over in Wales could speak Welsh.",
@@ -84,10 +80,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

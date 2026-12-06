@@ -21,10 +21,10 @@
   },
   "regions": [
     {
-      "country_iso2": "ML",
-      "name": "Mali",
-      "lat": 17.3,
-      "lon": -3.5
+      "country_iso2": "CM",
+      "name": "Cameroon",
+      "lat": 5.7,
+      "lon": 12.6
     }
   ],
   "continent": "Africa",
@@ -75,13 +75,12 @@
     }
   ],
   "review": {
-    "status": "draft",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
-    "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "checked_by": "factcheck:qwen3.6-35b-a3b; metadata changed by Claude Opus: region Mali -> Cameroon: the Fula language article names Cameroon (and Guinea, Nigeria, Sudan, the Senegambia region; infobox minority: Cameroon, Niger) but not Mali; metadata changed by Claude Opus: region Mali -> Cameroon: the Fula language article names Cameroon (and Guinea, Nigeria, Sudan, the Senegambia region; infobox minority: Cameroon, Niger) but not Mali; metadata changed by Claude Opus: region Mali -> Cameroon: the Fula language article names Cameroon (and Guinea, Nigeria, Sudan, the Senegambia region; infobox minority: Came",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
-      "etymology-order-verified",
-      "unsupported: regions: Mali"
+      "etymology-order-verified"
     ]
   }
 }

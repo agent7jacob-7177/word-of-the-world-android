@@ -4,7 +4,7 @@
   "transliteration": "sgrìob",
   "ipa": "/s̪kɾʲiːp/",
   "part_of_speech": "verb",
-  "meaning": "scratch, scrape; stroll, walk; trip, journey, excursion, jaunt; dash; track; furrow; grate",
+  "meaning": "To scrape, scratch or grate.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -23,8 +23,8 @@
     {
       "country_iso2": "GB",
       "name": "Scotland",
-      "lat": 53.9,
-      "lon": -2.9
+      "lat": 56.4907,
+      "lon": -4.2026
     }
   ],
   "continent": "Europe",
@@ -45,23 +45,19 @@
       "stage": 2
     }
   ],
-  "culture": "Scottish Gaelic, or Gàidhlig, is a Celtic language native to the Gaels of Scotland and a member of the Goidelic branch, alongside Irish and Manx. It developed from Old Irish and became a distinct spoken language during the 13th century. Historically, most of modern Scotland was Gaelic-speaking, a fact evidenced by numerous Gaelic place names. While speaker numbers declined in the early 21st century, a language revival has occurred, with an increase in speakers under age 20. As of the 2022 census, approximately 130,000 people in Scotland reported some skills in Gaelic. The language holds official status in Scotland under the Scottish Languages Act 2025, having previously been recognized under the European Charter for Regional or Minority Languages. Dialects such as Canadian Gaelic also exist, though speaker numbers in Canada have declined.",
+  "culture": "Sgrìob comes from Middle Irish scrípaid, 'to scratch'. As a verb it means to scrape, scratch or grate, and the same word also works as a noun for a scratch, a stroll, a trip or a furrow. Scottish Gaelic, or Gàidhlig, is a Celtic language native to the Gaels of Scotland. Like Irish and Manx it developed out of Old Irish, and it became a distinct spoken language sometime in the 13th century. Most of modern Scotland was once Gaelic-speaking, as Gaelic place names show, and since the Scottish Languages Act 2025 Gaelic has been an official language of Scotland.",
   "facts": [
-    {
-      "text": "Scottish Gaelic became a distinct spoken language sometime in the 13th century in the Middle Irish period.",
-      "source_url": "https://en.wikipedia.org/wiki/Scottish Gaelic"
-    },
-    {
-      "text": "In the 2022 census of Scotland, 130,161 persons reported having some skills in Gaelic.",
-      "source_url": "https://en.wikipedia.org/wiki/Scottish Gaelic"
-    },
     {
       "text": "The word sgrìob comes from Middle Irish scrípaid, meaning 'to scratch', and is cognate with Irish scríob and Manx screeb.",
       "source_url": "https://en.wiktionary.org/wiki/sgrìob#Scottish Gaelic"
     },
     {
-      "text": "Sgrìob can mean scratch, scrape, stroll, walk, trip, journey, excursion, jaunt, dash, track, furrow, or grate.",
+      "text": "As a noun, sgrìob can mean a scratch or scrape, a stroll or walk, a trip, excursion or jaunt, a track, a furrow, or, in writing, a dash.",
       "source_url": "https://en.wiktionary.org/wiki/sgrìob#Scottish Gaelic"
+    },
+    {
+      "text": "In the 2022 census of Scotland, 130,161 persons reported having some skills in Gaelic.",
+      "source_url": "https://en.wikipedia.org/wiki/Scottish Gaelic"
     }
   ],
   "related_english": [
@@ -90,10 +86,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

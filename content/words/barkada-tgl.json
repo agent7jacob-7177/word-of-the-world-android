@@ -4,7 +4,7 @@
   "transliteration": "barkada",
   "ipa": "/baɾˈkada/",
   "part_of_speech": "noun",
-  "meaning": "group of friends; gang of friends; group of people going together on a trip; shipload of passengers",
+  "meaning": "A group or gang of friends",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -30,42 +30,35 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "barco",
+      "form": "barco + -ada",
       "language": "Spanish",
       "era": "unknown",
-      "note": "Borrowed from Philippine Spanish barcada (“gang of friends”), from Spanish barco + -ada."
+      "note": "Spanish barco combined with the suffix -ada."
     },
     {
       "stage": 2,
       "form": "barcada",
-      "language": "Spanish",
+      "language": "Philippine Spanish",
       "era": "unknown",
-      "note": ""
+      "note": "Philippine Spanish word meaning 'gang of friends'."
     },
     {
       "stage": 3,
       "form": "barkada",
-      "language": "Philippine Spanish",
-      "era": "unknown",
-      "note": "A gang of friends, borrowed from Spanish barcada."
-    },
-    {
-      "stage": 4,
-      "form": "barkada",
       "language": "Tagalog",
       "era": "unknown",
-      "note": "Borrowed from Philippine Spanish, retaining the meaning of a group of friends or people traveling together."
+      "note": "Borrowed into Tagalog from Philippine Spanish."
     }
   ],
-  "culture": "Tagalog is an Austronesian language spoken as a first language by the ethnic Tagalog people, who constitute a quarter of the Philippines' population, and as a second language by the majority. Its standardized form, Filipino, serves as the national language alongside English. The language is agglutinative, non-tonal, and syllable-timed, utilizing a trigger system of morphosyntactic alignment. It is closely related to other Philippine languages like Bikol, Bisayan, Ilocano, Kapampangan, and Pangasinan, and more distantly to other Austronesian languages such as Indonesian, Malay, and Hawaiian.",
+  "culture": "In Tagalog, your barkada is your group of friends. The word can also mean a group of people going on a trip together, or a shipload of passengers. Tagalog borrowed it from Philippine Spanish barcada, 'gang of friends', which was formed from Spanish barco and the suffix -ada. Tagalog is an Austronesian language spoken as a first language by the Tagalog people, who make up a quarter of the population of the Philippines, and as a second language by the majority. It is closely related to other Philippine languages such as Bikol, Ilocano, Kapampangan and Pangasinan.",
   "facts": [
     {
       "text": "Barkada is borrowed from Philippine Spanish barcada, which comes from Spanish barco plus the suffix -ada.",
       "source_url": "https://en.wiktionary.org/wiki/barkada#Tagalog"
     },
     {
-      "text": "In Tagalog, barkada can mean a group of friends, a group of people going together on a trip, or a shipload of passengers.",
-      "source_url": "https://en.wiktionary.org/wiki/barkada#Tagalog"
+      "text": "Filipino, the standardized and codified form of Tagalog, is the national language of the Philippines and one of its two official languages, alongside English.",
+      "source_url": "https://en.wikipedia.org/wiki/Tagalog language"
     }
   ],
   "related_english": [
@@ -88,10 +81,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }

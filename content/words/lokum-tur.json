@@ -50,19 +50,15 @@
       "note": "The modern Turkish form, retaining the meaning of the confection."
     }
   ],
-  "culture": "Lokum is a confection based on a gel of starch and sugar, widely known as Turkish delight. Premium varieties contain chopped dates, pistachios, hazelnuts, or walnuts, while traditional flavors include rosewater, mastic gum, or bergamot orange. The name traces back to the Arabic phrase rāḥa(t) al-ḥulqūm, meaning 'throat comfort'. Turkish, the language of origin, is the most widely spoken Turkic language with around 90 million speakers. It is the national language of Turkey and an official language of Cyprus. The language uses a Latin script, having replaced the Perso-Arabic Ottoman alphabet in 1928.",
+  "culture": "Lokum is the Turkish name for Turkish delight, a family of confections based on a gel of starch and sugar. Premium varieties are mostly chopped dates, pistachios, hazelnuts or walnuts bound by the gel, while traditional ones are often flavoured with rosewater, mastic gum, bergamot orange or lemon. The name came into Turkish from Ottoman Turkish lokum, which goes back to the Arabic phrase rāḥa(t) al-ḥulqūm, 'throat comfort'. Turkish is the most widely spoken Turkic language, with around 90 million speakers, and the national language of Turkey.",
   "facts": [
     {
-      "text": "Turkish delight, or lokum, is a confection based on a gel of starch and sugar, often flavored with rosewater, mastic gum, or bergamot orange.",
+      "text": "Lokum is often packaged in small cubes dusted with icing sugar, copra or powdered cream of tartar to prevent clinging.",
       "source_url": "https://en.wikipedia.org/wiki/Turkish delight"
     },
     {
       "text": "The word lokum comes from Ottoman Turkish, which borrowed it from the Arabic phrase rāḥa(t) al-ḥulqūm, meaning 'throat comfort'.",
       "source_url": "https://en.wiktionary.org/wiki/lokum#Turkish"
-    },
-    {
-      "text": "Turkish is the most widely spoken of the Turkic languages, with around 90 million speakers, and is the national language of Turkey.",
-      "source_url": "https://en.wikipedia.org/wiki/Turkish language"
     },
     {
       "text": "In 1928, the Perso-Arabic script-based Ottoman Turkish alphabet was replaced with the Latin script-based Turkish alphabet.",
@@ -93,10 +89,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": [
       "etymology-order-verified"
     ]

@@ -4,7 +4,7 @@
   "transliteration": "powwow",
   "ipa": "/ˈpaʊ(ˌ)waʊ/",
   "part_of_speech": "noun",
-  "meaning": "A gathering with dances held by many Native American and Canadian First Nations communities; originally a ritual conducted by a Native American shaman.",
+  "meaning": "A gathering with dances held by many Native American and Canadian First Nations communities",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -16,7 +16,7 @@
       "Algonquian"
     ],
     "script": "Latin",
-    "speakers_approx": "about 505"
+    "speakers_approx": "unknown"
   },
   "regions": [
     {
@@ -41,25 +41,29 @@
       "form": "pauwau",
       "language": "Massachusett",
       "era": "unknown",
-      "note": "Meaning 'he uses divination; he practices magic or sorcery'."
+      "note": "Probably the source: Massachusett pauwau, 'he uses divination; he practices magic or sorcery' (or Narragansett powwáw, 'sorcerer, shaman')."
     },
     {
       "stage": 3,
       "form": "powwow",
       "language": "English",
       "era": "17th century",
-      "note": "Borrowed from Eastern Algonquian languages, originally referring to a shaman or ritual, later extended to general gatherings."
+      "note": "Borrowed into English from an Eastern Algonquian language; its senses include a shaman, a shaman's ritual, and a council or meeting."
     }
   ],
-  "culture": "The term powwow originates from Eastern Algonquian languages, specifically Massachusett or Narragansett, where it referred to a shaman or healer practicing divination. In modern usage, it denotes a gathering involving dances, singing, and socializing among Native American and Canadian First Nations communities. These events can be private or public, lasting from a single day to a week, and often feature competitive dancing with monetary prizes. The word has entered mainstream American English to describe any meeting, but this usage is considered offensive by some Native Americans as it appropriates the cultural significance of Indigenous gatherings. The revitalization of the Massachusett language, also known as Wôpanâak, began in 1993 through the Wôpanâak Language Reclamation Project, aiming to restore the language to Wampanoag communities.",
+  "culture": "Powwow came into English from an Eastern Algonquian language, probably Massachusett pauwau ('he uses divination; he practices magic or sorcery') or Narragansett powwáw ('sorcerer, shaman'). Today a powwow is a gathering with dances held by many Native American and Canadian First Nations communities. Powwows may be private or public, indoors or outdoors, and last from a single day to a week; dancing events can be competitive, with prize money. In mainstream American culture the word was used for any kind of meeting, and some Native Americans now consider this an offensive case of appropriation. Massachusett itself, also called Wôpanâak, went out of use in the late 19th century and has been revived since 1993.",
   "facts": [
     {
-      "text": "A powwow is a gathering with dances held by many Native American and Canadian First Nations communities, inaugurated in 1923, offering an opportunity for Indigenous people to socialize, dance, sing, and honor their cultures.",
+      "text": "Powwows were inaugurated in 1923; today they are an opportunity for Indigenous people to socialize, dance, sing, and honor their cultures.",
       "source_url": "https://en.wikipedia.org/wiki/Powwow"
     },
     {
       "text": "Uses of the term powwow to denote a short, private conference or meeting are generally regarded as offensive instances of cultural appropriation, as they draw on the term’s association with Indigenous American cultural gatherings.",
       "source_url": "https://en.wiktionary.org/wiki/powwow#English"
+    },
+    {
+      "text": "The Wôpanâak Language Reclamation Project, launched in 1993 by Jessie Little Doe Baird (Mashpee Wampanoag), has reintroduced the language to four Wampanoag communities.",
+      "source_url": "https://en.wikipedia.org/wiki/Massachusett language"
     }
   ],
   "related_english": [
@@ -87,10 +91,10 @@
     }
   ],
   "review": {
-    "status": "checked",
+    "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": null,
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
   }
 }
