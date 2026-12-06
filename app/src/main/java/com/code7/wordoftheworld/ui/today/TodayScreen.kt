@@ -135,7 +135,7 @@ private fun ReadyState(
             layout =
                 WordPageLayout(
                     // The date and word number scroll away with the word instead of staying pinned.
-                    header = { TodayHeader(uiState.date, uiState.wordNumber, quiz.progress) },
+                    header = { TodayHeader(uiState.date, quiz.progress) },
                     footer = if (quiz.dailyDone) ({ QuizDoneCard() }) else null,
                     // Keeps the end of the page clear of the floating banner.
                     bottomSpace = if (showBanner) with(LocalDensity.current) { bannerHeight.toDp() } else 0.dp,

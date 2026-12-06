@@ -66,7 +66,7 @@ class WotwNavHostTest {
                 WotwNavHost(todayUiState = testUiState)
             }
         }
-        composeTestRule.onNodeWithText("Word #1").assertIsDisplayed()
+        composeTestRule.onNodeWithContentDescription("Streak in days", substring = true).assertIsDisplayed()
     }
 
     @Test

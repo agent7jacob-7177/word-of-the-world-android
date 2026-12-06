@@ -35,7 +35,6 @@ class TodayQuizTest {
             word = fixtureWord("komorebi-jpn"),
             isFavorite = false,
             date = LocalDate.of(2027, 2, 3),
-            wordNumber = 34,
         )
 
     private val played = mutableListOf<Pair<String, QuizMode>>()
@@ -60,10 +59,10 @@ class TodayQuizTest {
     }
 
     @Test
-    fun header_shows_date_word_number_streak_and_xp() {
+    fun header_shows_date_streak_and_xp_but_no_word_number() {
         showToday()
         composeRule.onNodeWithText("Wednesday 3 Feb", substring = true).assertIsDisplayed()
-        composeRule.onNodeWithText("Word #34", substring = true).assertIsDisplayed()
+        composeRule.onNodeWithText("Word #", substring = true).assertDoesNotExist()
         composeRule.onNodeWithContentDescription("Streak in days: 6").assertIsDisplayed()
         composeRule.onNodeWithContentDescription("Experience points: 320").assertIsDisplayed()
     }
@@ -94,7 +93,9 @@ class TodayQuizTest {
         scrollToSources()
         play().assertIsDisplayed()
 
-        composeRule.onNodeWithTag(WordPageKeys.PAGE_TAG).performScrollToNode(hasText("Word #34", substring = true))
+        composeRule
+            .onNodeWithTag(WordPageKeys.PAGE_TAG)
+            .performScrollToNode(hasText("Wednesday 3 Feb", substring = true))
 
         play().assertIsDisplayed()
     }

@@ -2,7 +2,7 @@ package com.code7.wordoftheworld.ui.today
 
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createComposeRule
-import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.code7.wordoftheworld.ui.navigation.WotwNavHost
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
@@ -58,6 +58,6 @@ class TodayScreenTest {
                 WotwNavHost(todayUiState = testUiState)
             }
         }
-        composeTestRule.onNodeWithText("Word #1").assertIsDisplayed()
+        composeTestRule.onNodeWithContentDescription("Streak in days", substring = true).assertIsDisplayed()
     }
 }

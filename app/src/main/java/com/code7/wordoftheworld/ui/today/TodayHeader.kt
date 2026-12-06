@@ -1,7 +1,6 @@
 package com.code7.wordoftheworld.ui.today
 
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -25,11 +24,13 @@ import com.code7.wordoftheworld.domain.quiz.Progress
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 
-/** Date and word number on the left, the streak and XP pills on the right. */
+/**
+ * The date on the left, the streak and XP pills on the right. There is one word per day, so the date alone says which
+ * word this is (the old "Word #N" counter was dropped, task 550).
+ */
 @Composable
 internal fun TodayHeader(
     date: LocalDate,
-    wordNumber: Int,
     progress: Progress,
     modifier: Modifier = Modifier,
 ) {
@@ -40,17 +41,11 @@ internal fun TodayHeader(
         horizontalArrangement = Arrangement.spacedBy(6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Column(Modifier.weight(1f).semantics(mergeDescendants = true) { heading() }) {
-            Text(
-                DateTimeFormatter.ofPattern(pattern, locale).format(date),
-                style = MaterialTheme.typography.labelLarge,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
-            Text(
-                stringResource(R.string.today_word_number, wordNumber),
-                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Black),
-            )
-        }
+        Text(
+            DateTimeFormatter.ofPattern(pattern, locale).format(date),
+            Modifier.weight(1f).semantics { heading() },
+            style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Black),
+        )
         Pill(
             stringResource(R.string.today_streak_pill, progress.streak),
             stringResource(R.string.today_streak_description, progress.streak),

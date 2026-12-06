@@ -17,7 +17,7 @@ never new hex colours in screens.
 
 ## Screens
 - **Today** (#126):
-  - Header row: date + "Word #N" on the left, 🔥 streak and ⚡ XP pills on the right (from `ProgressRepository`).
+  - Header row: the date on the left (no word counter: one word per day, task 550), 🔥 streak and ⚡ XP pills on the right (from `ProgressRepository`).
   - `GradientHero` with these parts:
     - kicker "🇯🇵 Japanese · noun";
     - the native word at 54sp black, letters revealed one by one;

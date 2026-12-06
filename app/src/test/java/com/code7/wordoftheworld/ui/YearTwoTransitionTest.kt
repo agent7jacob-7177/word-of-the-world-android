@@ -115,9 +115,7 @@ class YearTwoTransitionTest {
         }
 
         assertEquals(LAST_YEAR_ONE, ready(365).word.id)
-        assertEquals(365, ready(365).wordNumber)
         assertEquals(FIRST_YEAR_TWO, ready(366).word.id)
-        assertEquals(366, ready(366).wordNumber)
     }
 
     @Test
