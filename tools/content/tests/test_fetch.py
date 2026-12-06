@@ -424,3 +424,26 @@ class TestFullPageScoping(unittest.TestCase):
         self.assertNotIn("Lua error", ety)
         self.assertNotIn("Borrowed from Danish", ety)
         self.assertFalse(any("Swedish" in d for d in w["definitions"]))
+
+
+class TestSplitSectionsEditLink(unittest.TestCase):
+    """The parse API now renders the edit link as a button with an icon span (Minerva markup)."""
+
+    MINERVA = ('<div class="mw-heading mw-heading3"><h3 id="Noun">Noun</h3><span class="mw-editsection">\n'
+               '<a role="button" href="/w/index.php?title=x&amp;action=edit&amp;section=5" class="cdx-button">\n'
+               '    <span class="minerva-icon minerva-icon--edit"></span>\n<span>edit</span>\n</a>\n\n</span>\n\n</div>\n'
+               '<p>head</p><ol><li>first sense<dl><dd><div><span>quote</span></span></div></dd></dl></li></ol>')
+
+    def test_edit_link_stripped_without_eating_body(self) -> None:
+        (title, level, body), = fetch._split_sections(self.MINERVA)
+        self.assertEqual((title, level), ("Noun", 3))
+        self.assertTrue(body.lstrip().startswith("<p>head</p><ol>"), body[:80])
+        self.assertEqual(fetch._extract_definitions(body), ["first sense"])
+
+
+class TestPosHeadings(unittest.TestCase):
+    def test_proper_noun_and_chinese_definitions_headings(self) -> None:
+        import inspect
+        src = inspect.getsource(fetch.fetch_wiktionary)
+        for h in ("Proper noun", "Pronoun", "Definitions"):
+            self.assertIn(f'"{h}"', src)
