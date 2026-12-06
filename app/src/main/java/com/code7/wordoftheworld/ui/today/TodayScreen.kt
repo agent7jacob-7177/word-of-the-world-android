@@ -12,7 +12,6 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
@@ -31,6 +30,7 @@ import com.code7.wordoftheworld.domain.quiz.Progress
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.share.rememberShareAction
 import com.code7.wordoftheworld.speech.ClipPlayer
+import com.code7.wordoftheworld.speech.LanguageTags
 import com.code7.wordoftheworld.speech.Pronouncer
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import com.code7.wordoftheworld.ui.word.HeroCard
@@ -69,7 +69,7 @@ fun TodayScreen(
     }
 }
 
-/** What can say today's word: the bundled clips and the device voice. */
+/** What can say today's word: the bundled clips and the device's English voice. */
 private data class TodaySpeech(
     val pronouncer: Pronouncer?,
     val clips: ClipPlayer,
@@ -163,16 +163,11 @@ private fun TodayHero(
 ) {
     val (pronouncer, clips) = speech
     val share = rememberShareAction()
-    val pronouncerReady = pronouncer?.ready?.collectAsState()?.value == true
     LaunchedEffect(pronouncer) {
         pronouncer?.warmUp()
     }
     val word = uiState.word
-    val iso = word.language.iso6393
-    val voice =
-        remember(speech, pronouncerReady, word) {
-            PronunciationChooser.choose(word, clips::has) { pronouncerReady && pronouncer?.isAvailable(iso) == true }
-        }
+    val voice = remember(speech, word) { PronunciationChooser.choose(word, clips::has) }
     HeroCard(
         word = word,
         isFavorite = uiState.isFavorite,
@@ -180,8 +175,8 @@ private fun TodayHero(
         onPronounce =
             when (voice) {
                 is Voice.Recording -> ({ clips.play(voice.audio.file) })
-                Voice.Synthetic -> ({ pronouncer?.speak(word.word, iso) })
-                Voice.Missing -> ({})
+                is Voice.English -> ({ pronouncer?.speak(voice.text, LanguageTags.ENGLISH) })
+                null -> null
             },
         onShare = { share(word) },
         voice = voice,

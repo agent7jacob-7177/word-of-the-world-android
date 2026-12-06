@@ -26,6 +26,7 @@ interface Pronouncer {
 object LanguageTags {
     private val TAGS =
         mapOf(
+            ENGLISH to "en",
             "jpn" to "ja",
             "zho" to "zh",
             "cmn" to "zh",
@@ -103,6 +104,9 @@ object LanguageTags {
         )
 
     fun bcp47For(iso6393: String): String? = TAGS[iso6393]
+
+    /** The English voice: words used in English are spoken with it (task 553). */
+    const val ENGLISH = "eng"
 }
 
 /**

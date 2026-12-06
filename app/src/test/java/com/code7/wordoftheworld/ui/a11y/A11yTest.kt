@@ -15,6 +15,7 @@ import com.code7.wordoftheworld.data.pack.Fact
 import com.code7.wordoftheworld.data.pack.Language
 import com.code7.wordoftheworld.data.pack.Region
 import com.code7.wordoftheworld.data.pack.Word
+import com.code7.wordoftheworld.domain.Voice
 import com.code7.wordoftheworld.ui.map.WorldMapSection
 import com.code7.wordoftheworld.ui.origin.OriginTimeline
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
@@ -114,6 +115,7 @@ class A11yTest {
                     onToggleFavorite = {},
                     onPronounce = {},
                     onShare = {},
+                    voice = Voice.English("test"),
                 )
             }
         }

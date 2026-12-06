@@ -98,10 +98,10 @@ class DetailScreenTest {
         return BufferedReader(reader).use { it.readText() }
     }
 
-    private fun createViewModel(): DetailViewModel =
+    private fun createViewModel(wordId: String = "komorebi-jpn"): DetailViewModel =
         main.track(
             DetailViewModel(
-                wordId = "komorebi-jpn",
+                wordId = wordId,
                 packRepository = packRepository,
                 userRepository = userRepository,
                 pronouncer = pronouncer,
@@ -183,20 +183,27 @@ class DetailScreenTest {
     }
 
     @Test
-    fun `pronounce button is always there and its label follows the speech engine`() {
+    fun `no pronounce button for a word that is not used in English`() {
         val vm = createViewModel()
         composeTestRule.setContent {
             WordOfTheWorldTheme {
                 DetailScreen(wordId = "komorebi-jpn", onBack = {}, viewModel = vm)
             }
         }
+        composeTestRule.onNodeWithContentDescription("Pronounce").assertDoesNotExist()
+        composeTestRule.onNodeWithText("synthetic voice", substring = true).assertDoesNotExist()
+    }
+
+    @Test
+    fun `a word used in English has the English voice and a sentence`() {
+        val vm = createViewModel("ubuntu-zul")
+        composeTestRule.setContent {
+            WordOfTheWorldTheme {
+                DetailScreen(wordId = "ubuntu-zul", onBack = {}, viewModel = vm)
+            }
+        }
         composeTestRule.onNodeWithContentDescription("Pronounce").assertExists()
-        composeTestRule.onNodeWithText("Synthetic voice").assertDoesNotExist()
-        composeTestRule.onNodeWithContentDescription("Pronounce").performClick()
-        composeTestRule.onNodeWithText("No voice for Japanese on this phone.").assertExists()
-        pronouncer.readyFlow.value = true
-        composeTestRule.onNodeWithText("Synthetic voice").assertExists()
-        composeTestRule.onNodeWithText("No voice for Japanese on this phone.").assertDoesNotExist()
+        composeTestRule.onNodeWithText("English pronunciation · synthetic voice").assertExists()
     }
 
     @Suppress("EmptyFunctionBlock")

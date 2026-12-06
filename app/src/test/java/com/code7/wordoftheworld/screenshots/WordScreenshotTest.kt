@@ -1,9 +1,5 @@
 package com.code7.wordoftheworld.screenshots
 
-import android.app.Application
-import android.content.ComponentName
-import android.content.Intent
-import android.content.IntentFilter
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
@@ -14,19 +10,16 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.v2.createComposeRule
-import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
-import androidx.test.core.app.ApplicationProvider
 import com.code7.wordoftheworld.data.pack.Word
+import com.code7.wordoftheworld.domain.PronunciationChooser
 import com.code7.wordoftheworld.domain.Voice
 import com.code7.wordoftheworld.ui.word.FactsSection
 import com.code7.wordoftheworld.ui.word.HeroCard
-import com.code7.wordoftheworld.ui.word.VoiceSettings
 import com.code7.wordoftheworld.ui.word.WordContent
 import com.code7.wordoftheworld.ui.word.WordPageActions
 import com.code7.wordoftheworld.ui.word.WordPageHero
@@ -35,7 +28,6 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
-import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 
@@ -112,58 +104,31 @@ class WordScreenshotTest {
     fun heroCardRecordingDark() =
         heroCard(recorded(), "hero_recording_dark", darkTheme = true, voice = Voice.Recording(recorded().audio!!))
 
-    /** No recording and no installed voice: the tapped Listen button explains and offers the TTS settings. */
-    @Test
-    fun heroCardNoVoice() = noVoice("hero_no_voice_light", darkTheme = false)
-
-    @Test
-    fun heroCardNoVoiceDark() = noVoice("hero_no_voice_dark", darkTheme = true)
-
-    /** The CI emulator's size at the largest font: the message wraps inside the hero. */
+    /** Task 553: a word used in English, with no clip, is said by the English voice and labelled so. */
     @Test
     @Config(qualifiers = "w320dp-h640dp-mdpi", fontScale = 2f)
-    fun heroCardNoVoiceSmallLargeFont() = noVoice("hero_no_voice_small_large_font", darkTheme = false)
-
-    /** Without a settings screen to open, the message has no action. */
-    @Test
-    fun wordPageNoVoiceNoSettings() {
+    fun heroCardEnglishVoiceSmallLargeFont() {
+        val word = fixtureWord("ubuntu-zul")
         composeRule.setScreenshotContent {
-            WordPage(fixtureWord("komorebi-jpn"), topInset = 28.dp, voice = Voice.Missing)
-        }
-        composeRule.onNodeWithContentDescription("Pronounce").performClick()
-        composeRule.capture("word_phone_no_voice")
-    }
-
-    private fun noVoice(
-        name: String,
-        darkTheme: Boolean,
-    ) {
-        val component = ComponentName("com.android.settings", "com.android.settings.TextToSpeechSettings")
-        shadowOf(ApplicationProvider.getApplicationContext<Application>().packageManager).apply {
-            addActivityIfNotPresent(component)
-            addIntentFilterForActivity(
-                component,
-                IntentFilter(VoiceSettings.ACTION).apply { addCategory(Intent.CATEGORY_DEFAULT) },
-            )
-        }
-        composeRule.setScreenshotContent(darkTheme) {
-            // Scrolls like the Today list, so the message can be brought into view on a short screen.
+            // Scrolls like the Today list, so the label can be brought into view on a short screen.
             Column(Modifier.verticalScroll(rememberScrollState())) {
                 HeroCard(
-                    word = fixtureWord("komorebi-jpn"),
+                    word = word,
                     isFavorite = false,
                     onToggleFavorite = {},
                     onPronounce = {},
                     onShare = {},
                     modifier = Modifier.padding(16.dp),
-                    voice = Voice.Missing,
+                    voice = appVoice(word),
                 )
             }
         }
-        composeRule.onNodeWithContentDescription("Pronounce").performClick()
-        composeRule.onNodeWithText("Install a voice").performScrollTo().assertIsDisplayed()
-        composeRule.capture(name)
+        composeRule.onNodeWithText("English pronunciation · synthetic voice").performScrollTo().assertIsDisplayed()
+        composeRule.capture("hero_english_voice_small_large_font")
     }
+
+    /** The voice the app picks when no clip is bundled: English for words used in English, else none. */
+    private fun appVoice(word: Word): Voice? = PronunciationChooser.choose(word) { false }
 
     /** saudade-por carries a bundled clip in the fixture. */
     private fun recorded(): Word = fixtureWord("saudade-por")
@@ -196,7 +161,7 @@ class WordScreenshotTest {
     private fun WordPage(
         word: Word,
         topInset: Dp = 0.dp,
-        voice: Voice = Voice.Synthetic,
+        voice: Voice? = appVoice(word),
     ) {
         WordContent(
             word = word,
@@ -219,7 +184,7 @@ class WordScreenshotTest {
         name: String,
         darkTheme: Boolean = false,
         direction: LayoutDirection = LayoutDirection.Ltr,
-        voice: Voice = Voice.Synthetic,
+        voice: Voice? = appVoice(word),
     ) {
         composeRule.setScreenshotContent(darkTheme) {
             CompositionLocalProvider(LocalLayoutDirection provides direction) {

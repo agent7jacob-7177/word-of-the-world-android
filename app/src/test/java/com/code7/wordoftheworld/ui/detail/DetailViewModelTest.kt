@@ -116,7 +116,7 @@ class DetailViewModelTest {
         )
 
     @Test
-    fun `bundled clip is chosen even when the phone has no voice for the language`() =
+    fun `bundled clip is chosen over the English voice`() =
         runTest {
             pronouncer.available = false
             val clips = FakeClipPlayer(setOf("audio/saudade-por.ogg"))
@@ -130,35 +130,34 @@ class DetailViewModelTest {
         }
 
     @Test
-    fun `device voice is used when the word has no clip`() =
+    fun `a word used in English is spoken by the English voice`() =
         runTest {
+            // Task 553: no clip, but ubuntu is used in English, so the English voice says the English spelling.
+            pronouncer.available = false
             val clips = FakeClipPlayer(setOf("audio/saudade-por.ogg"))
-            val vm = createViewModel("komorebi-jpn", clips)
-            assertEquals(Voice.Missing, vm.voice.value)
-            pronouncer.readyFlow.value = true
-            assertEquals(Voice.Synthetic, vm.voice.value)
+            val vm = createViewModel("ubuntu-zul", clips)
+            assertEquals(Voice.English("ubuntu"), vm.voice.value)
             vm.pronounce()
-            assertEquals("木漏れ日", pronouncer.lastText)
-            assertEquals("jpn", pronouncer.lastIso)
+            assertEquals("ubuntu", pronouncer.lastText)
+            assertEquals("eng", pronouncer.lastIso)
             assertTrue(clips.played.isEmpty())
         }
 
     @Test
-    fun `device voice is used when the clip is not in the APK`() =
+    fun `the English voice stands in when the clip is not in the APK`() =
         runTest {
-            pronouncer.readyFlow.value = true
             val vm = createViewModel("saudade-por", FakeClipPlayer(emptySet()))
-            assertEquals(Voice.Synthetic, vm.voice.value)
+            assertEquals(Voice.English("saudade"), vm.voice.value)
         }
 
     @Test
-    fun `missing voice says nothing without a clip or a device voice`() =
+    fun `no voice and nothing said for a word with no clip that is not used in English`() =
         runTest {
             pronouncer.readyFlow.value = true
-            pronouncer.available = false
-            val clips = FakeClipPlayer(emptySet())
-            val vm = createViewModel("saudade-por", clips)
-            assertEquals(Voice.Missing, vm.voice.value)
+            pronouncer.available = true
+            val clips = FakeClipPlayer(setOf("audio/saudade-por.ogg"))
+            val vm = createViewModel("komorebi-jpn", clips)
+            assertNull(vm.voice.value)
             vm.pronounce()
             assertTrue(clips.played.isEmpty())
             assertEquals("", pronouncer.lastText)

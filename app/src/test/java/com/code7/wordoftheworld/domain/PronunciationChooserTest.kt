@@ -30,27 +30,21 @@ class PronunciationChooserTest {
         assertNull(withoutClip.audio)
     }
 
+    private val english get() = words.first { it.id == "ubuntu-zul" }
+
     @Test
-    fun `recording wins over the device voice and needs no speech engine`() {
-        var askedTts = false
-        val voice =
-            PronunciationChooser.choose(withClip, bundled::contains) {
-                askedTts = true
-                false
-            }
-        assertEquals(Voice.Recording(withClip.audio!!), voice)
-        assertEquals(false, askedTts)
+    fun `recording wins over the English voice`() {
+        assertEquals(Voice.Recording(withClip.audio!!), PronunciationChooser.choose(withClip, bundled::contains))
     }
 
     @Test
-    fun `device voice when there is no clip or it is not bundled`() {
-        assertEquals(Voice.Synthetic, PronunciationChooser.choose(withoutClip, bundled::contains) { true })
-        assertEquals(Voice.Synthetic, PronunciationChooser.choose(withClip, { false }) { true })
+    fun `English voice says the English spelling when there is no clip or it is not bundled`() {
+        assertEquals(Voice.English("ubuntu"), PronunciationChooser.choose(english, bundled::contains))
+        assertEquals(Voice.English("saudade"), PronunciationChooser.choose(withClip) { false })
     }
 
     @Test
-    fun `missing voice when neither is available`() {
-        assertEquals(Voice.Missing, PronunciationChooser.choose(withoutClip, bundled::contains) { false })
-        assertEquals(Voice.Missing, PronunciationChooser.choose(withClip, { false }) { false })
+    fun `no voice for a word with no clip that is not used in English`() {
+        assertNull(PronunciationChooser.choose(withoutClip, bundled::contains))
     }
 }

@@ -28,30 +28,29 @@ fun HeroCard(
     onPronounce: (() -> Unit)?,
     onShare: () -> Unit,
     modifier: Modifier = Modifier,
-    voice: Voice = Voice.Synthetic,
+    voice: Voice? = null,
 ) {
     val colors = ContinentPalette.of(word.continent)
-    val listen = rememberListenState(word.id, voice)
+    // No recording and no English pronunciation: no Listen button at all (task 553).
+    val listen = onPronounce.takeIf { voice != null }
     GradientHero(colors, modifier.fillMaxWidth()) {
         Column(Modifier.fillMaxWidth()) {
             HeroText(word)
-            // Always shown in the app; with no voice on the phone a tap explains how to add one. At large font sizes
-            // on a narrow screen, heart and share wrap below the pill instead of being pushed off the card.
+            // At large font sizes on a narrow screen, heart and share wrap below the pill instead of being pushed off
+            // the card.
             FlowRow(
                 Modifier.fillMaxWidth().padding(top = 18.dp),
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalArrangement = Arrangement.spacedBy(8.dp),
                 itemVerticalAlignment = Alignment.CenterVertically,
             ) {
-                onPronounce?.let { SayItPill(word.word, colors.end, { listen.listen(it) }, speaks = listen.speaks) }
+                if (listen != null && voice != null) SayItPill(voice.spokenText(word), colors.end, listen)
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     FavoriteButton(isFavorite, onToggleFavorite)
                     ShareButton(onShare)
                 }
             }
-            if (onPronounce != null) {
-                ListenNote(voice, listen, word.language.name, Modifier.padding(top = 4.dp, start = 4.dp))
-            }
+            if (listen != null && voice != null) VoiceLabel(voice, Modifier.padding(top = 4.dp, start = 4.dp))
         }
     }
 }
@@ -66,6 +65,7 @@ private fun HeroCardPreview() {
             onToggleFavorite = {},
             onPronounce = {},
             onShare = {},
+            voice = Voice.English("komorebi"),
         )
     }
 }

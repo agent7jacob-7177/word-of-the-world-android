@@ -66,7 +66,7 @@ class VoiceLabelTest {
     }
 
     @Test
-    fun deviceVoiceIsLabelledSynthetic() {
+    fun englishVoiceIsLabelledEnglishAndSynthetic() {
         composeTestRule.setContent {
             WordOfTheWorldTheme {
                 HeroCard(
@@ -75,10 +75,11 @@ class VoiceLabelTest {
                     onToggleFavorite = {},
                     onPronounce = {},
                     onShare = {},
+                    voice = Voice.English("komorebi"),
                 )
             }
         }
-        composeTestRule.onNodeWithText("Synthetic voice").assertExists()
+        composeTestRule.onNodeWithText("English pronunciation · synthetic voice").assertExists()
         composeTestRule.onNodeWithText("Native speaker recording").assertDoesNotExist()
     }
 

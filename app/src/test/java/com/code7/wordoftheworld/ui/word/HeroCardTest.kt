@@ -10,6 +10,7 @@ import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import com.code7.wordoftheworld.domain.Voice
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import org.junit.Rule
 import org.junit.Test
@@ -126,13 +127,14 @@ class HeroCardTest {
                     onToggleFavorite = {},
                     onPronounce = { spoken++ },
                     onShare = {},
+                    voice = Voice.English("komorebi"),
                 )
             }
         }
         composeTestRule.onNodeWithTag(SoundWaveTags.IDLE, useUnmergedTree = true).assertExists()
         composeTestRule.onNodeWithContentDescription("Pronounce").performClick()
         composeTestRule.onNodeWithTag(SoundWaveTags.SPEAKING, useUnmergedTree = true).assertExists()
-        composeTestRule.mainClock.advanceTimeBy(estimatedSpeechMs(SampleKomorebi.word) + 100)
+        composeTestRule.mainClock.advanceTimeBy(estimatedSpeechMs("komorebi") + 100)
         composeTestRule.onNodeWithTag(SoundWaveTags.IDLE, useUnmergedTree = true).assertExists()
         assert(spoken == 1) { "onPronounce should have been called once" }
     }
@@ -147,6 +149,7 @@ class HeroCardTest {
                     onToggleFavorite = {},
                     onPronounce = {},
                     onShare = {},
+                    voice = Voice.English("komorebi"),
                 )
             }
         }
