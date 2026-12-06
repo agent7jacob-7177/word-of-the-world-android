@@ -1,0 +1,91 @@
+{
+  "id": "pancaroba-ind",
+  "word": "pancaroba",
+  "transliteration": "pancaroba",
+  "ipa": "[pant͡ʃaˈroba]",
+  "part_of_speech": "noun",
+  "meaning": "transitional season between dry season and wet season",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Indonesian",
+    "native_name": "bahasa Indonesia",
+    "iso639_3": "ind",
+    "family_path": [
+      "Austronesian",
+      "Malay"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 290 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ID",
+      "name": "Indonesia",
+      "lat": -2.2,
+      "lon": 117.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pañca",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Meaning \"spread out\"."
+    },
+    {
+      "stage": 2,
+      "form": "rava",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Meaning \"roar, thunder\"."
+    },
+    {
+      "stage": 3,
+      "form": "pancaroba",
+      "language": "Indonesian",
+      "era": "unknown",
+      "note": "A compound of Sanskrit pañca and rava."
+    }
+  ],
+  "culture": "The word pancaroba refers to the transitional period between the dry and wet seasons in Indonesia. This time is characterized by unsettled weather patterns, which the CSV data describes as \"the unsettled weeks between dry and wet seasons.\" In Indonesian culture, this period is significant as it marks the shift in climate that affects agriculture and daily life. The term also carries figurative meanings, describing uncertainty, and was historically used to refer to revolution, reflecting the dynamic nature of the season. Indonesian is the official language of Indonesia, spoken by the majority of the population, and has absorbed vocabulary from various regional and foreign languages, including Sanskrit, which is the origin of pancaroba.",
+  "facts": [
+    {
+      "text": "Pancaroba is defined as the transitional season between the dry season and the wet season.",
+      "source_url": "https://en.wiktionary.org/wiki/pancaroba#Indonesian"
+    },
+    {
+      "text": "The word pancaroba also has a figurative meaning of \"uncertain\" and a dated meaning of \"revolution\".",
+      "source_url": "https://en.wiktionary.org/wiki/pancaroba#Indonesian"
+    }
+  ],
+  "related_english": [
+    "transitional season",
+    "uncertain",
+    "revolution"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pancaroba",
+      "url": "https://en.wiktionary.org/wiki/pancaroba#Indonesian",
+      "license": "CC BY-SA 4.0",
+      "revid": 94593990
+    },
+    {
+      "title": "Wikipedia — Indonesian language",
+      "url": "https://en.wikipedia.org/wiki/Indonesian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389722275
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

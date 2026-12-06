@@ -1,0 +1,95 @@
+{
+  "id": "pirts-lav",
+  "word": "pirts",
+  "transliteration": "pirts",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "bathhouse; hothouse",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Latvian",
+    "native_name": "latviešu valoda",
+    "iso639_3": "lav",
+    "family_path": [
+      "Indo-European",
+      "Baltic",
+      "East Baltic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "LV",
+      "name": "Latvia",
+      "lat": 56.8,
+      "lon": 24.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*pirtis",
+      "language": "Proto-Balto-Slavic",
+      "era": "unknown",
+      "note": "Derived from Proto-Balto-Slavic *pirtis."
+    },
+    {
+      "form": "pirts",
+      "language": "Latvian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The term pirts denotes a bathhouse or hothouse in Latvian, a language belonging to the East Baltic branch of the Indo-European family. Latvian is the official language of Latvia and the European Union, spoken primarily by Latvians in the Baltic region. With approximately 1.5 million native speakers in Latvia and 100,000 abroad, the language remains central to the national identity. It is most closely related to Lithuanian and Old Prussian, though it has developed distinctively. The language first appeared in print in the mid-16th century, marking its historical presence in written records.",
+  "facts": [
+    {
+      "text": "The Latvian word pirts is defined as a bathhouse or hothouse.",
+      "source_url": "https://en.wiktionary.org/wiki/pirts#Latvian"
+    },
+    {
+      "text": "Latvian is an East Baltic language of the Indo-European family and the official language of Latvia and the EU.",
+      "source_url": "https://en.wikipedia.org/wiki/Latvian language"
+    },
+    {
+      "text": "There are about 1.5 million native Latvian speakers in Latvia and 100,000 abroad.",
+      "source_url": "https://en.wikipedia.org/wiki/Latvian language"
+    },
+    {
+      "text": "Latvian first appeared in print in 1544 with the Lord's Prayer in Sebastian Münster's Cosmographia universalis.",
+      "source_url": "https://en.wikipedia.org/wiki/Latvian language"
+    }
+  ],
+  "related_english": [
+    "bathhouse",
+    "sauna",
+    "hothouse"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pirts",
+      "url": "https://en.wiktionary.org/wiki/pirts#Latvian",
+      "license": "CC BY-SA 4.0",
+      "revid": 80269836
+    },
+    {
+      "title": "Wikipedia — Latvian language",
+      "url": "https://en.wikipedia.org/wiki/Latvian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389323779
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

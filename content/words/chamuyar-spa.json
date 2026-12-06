@@ -1,0 +1,92 @@
+{
+  "id": "chamuyar-spa",
+  "word": "chamuyar",
+  "transliteration": "chamuyar",
+  "ipa": "/t͡ʃamuˈʝaɾ/",
+  "part_of_speech": "verb",
+  "meaning": "to chat up, sweet-talk, or fabricate a factual-sounding claim",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "AR",
+      "name": "Argentina",
+      "lat": -35.4,
+      "lon": -65.2
+    }
+  ],
+  "continent": "South America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "chamullar",
+      "language": "Caló",
+      "era": "unknown",
+      "note": "Derived from Caló chamullar (“to talk”)."
+    },
+    {
+      "form": "chamuyar",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The term chamuyar is used colloquially in Rioplatense Spanish, as well as in Peru and Bolivia. It also has specific meanings in these regions, such as whispering among oneself. The word is derived from the Caló word chamullar, which means 'to talk'.",
+  "facts": [
+    {
+      "text": "Chamuyar is derived from the Caló word chamullar, which means 'to talk'.",
+      "source_url": "https://en.wiktionary.org/wiki/chamuyar#Spanish"
+    },
+    {
+      "text": "Spanish is a global language with more than 640 million speakers total, mainly in the Americas and Spain.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+    },
+    {
+      "text": "Spanish evolved from Vulgar Latin spoken on the Iberian Peninsula and originated in the Kingdom of Castile.",
+      "source_url": "https://en.wikipedia.org/wiki/Spanish language"
+    }
+  ],
+  "related_english": [
+    "sweet-talk",
+    "chat up",
+    "fabricate"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — chamuyar",
+      "url": "https://en.wiktionary.org/wiki/chamuyar#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93026530
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

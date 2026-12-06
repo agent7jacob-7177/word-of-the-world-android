@@ -1,0 +1,99 @@
+{
+  "id": "omenie-ron",
+  "word": "omenie",
+  "transliteration": "omenie",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "humaneness, kindness, sympathy",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Romanian",
+    "native_name": "limba română",
+    "iso639_3": "ron",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Eastern Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 22 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "RO",
+      "name": "Romania",
+      "lat": 45.9,
+      "lon": 24.9
+    },
+    {
+      "country_iso2": "MD",
+      "name": "Moldova",
+      "lat": 47.2,
+      "lon": 28.4
+    }
+  ],
+  "continent": "Europe",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "om",
+      "language": "Romanian",
+      "era": "unknown",
+      "note": "Derived from om and oameni combined with the suffix -ie."
+    },
+    {
+      "stage": 2,
+      "form": "oameni",
+      "language": "Romanian",
+      "era": "unknown",
+      "note": "Compare with Aromanian uminilji."
+    },
+    {
+      "stage": 3,
+      "form": "-ie",
+      "language": "Romanian",
+      "era": "unknown",
+      "note": "A suffix used to form abstract nouns."
+    }
+  ],
+  "culture": "The term omenie belongs to the Romanian language, which is the official and main language of Romania and Moldova. Romanian is part of the Eastern Romance sub-branch of Romance languages, evolving from Vulgar Latin dialects that separated from Western Romance languages between the 5th and 8th centuries. It is spoken by approximately 22 million people as a first language, primarily in Romania and Moldova, as well as by stable communities in neighboring countries like Bulgaria, Hungary, Serbia, and Ukraine, and by the Romanian diaspora. In comparative linguistics, it is called Daco-Romanian to distinguish it from relatives like Aromanian, Megleno-Romanian, and Istro-Romanian.",
+  "facts": [
+    {
+      "text": "Omenie means humaneness, kindness, and sympathy in Romanian.",
+      "source_url": "https://en.wiktionary.org/wiki/omenie#Romanian"
+    },
+    {
+      "text": "The word omenie is derived from om, oameni + -ie.",
+      "source_url": "https://en.wiktionary.org/wiki/omenie#Romanian"
+    }
+  ],
+  "related_english": [
+    "humaneness",
+    "kindness",
+    "sympathy"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — omenie",
+      "url": "https://en.wiktionary.org/wiki/omenie#Romanian",
+      "license": "CC BY-SA 4.0",
+      "revid": 93967021
+    },
+    {
+      "title": "Wikipedia — Romanian language",
+      "url": "https://en.wikipedia.org/wiki/Romanian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387105321
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

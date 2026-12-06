@@ -1,0 +1,101 @@
+{
+  "id": "tiare-tah",
+  "word": "tiare",
+  "transliteration": "tiare",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a white, fragrant flower, Gardenia tahitensis",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tahitian",
+    "native_name": "reo Tahiti",
+    "iso639_3": "tah",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Oceanic",
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 68,260"
+  },
+  "regions": [
+    {
+      "country_iso2": "PF",
+      "name": "French Polynesia",
+      "lat": -17.65,
+      "lon": -149.43
+    }
+  ],
+  "continent": "Oceania",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*tiale",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "The reconstructed ancestor form from which the Tahitian word derives."
+    },
+    {
+      "stage": 2,
+      "form": "tiare",
+      "language": "Tahitian",
+      "era": "unknown",
+      "note": "The modern Tahitian word for the fragrant white flower."
+    }
+  ],
+  "culture": "The tiare is the national flower of French Polynesia and the Cook Islands. Although the English name 'Tahitian gardenia' suggests an origin in Tahiti, the plant is actually native to Melanesia and Western Polynesia and was introduced to Tahiti. The name comes from specimens collected by Jules Dumont d'Urville in 1824. In Tahitian culture, the white gardenia is significant; it is commonly worn behind the ear, a tradition noted as a key cultural marker associated with the flower.",
+  "facts": [
+    {
+      "text": "The tiare is the national flower of French Polynesia and the Cook Islands.",
+      "source_url": "https://en.wikipedia.org/wiki/Gardenia_taitensis"
+    },
+    {
+      "text": "Tahitian is a Polynesian language belonging to the Eastern Polynesian group, spoken mainly on the Society Islands in French Polynesia.",
+      "source_url": "https://en.wikipedia.org/wiki/Tahitian language"
+    },
+    {
+      "text": "The word tiare derives from the Proto-Polynesian *tiale.",
+      "source_url": "https://en.wiktionary.org/wiki/tiare#Tahitian"
+    },
+    {
+      "text": "Gardenia taitensis is one of the few cultivated plants native to Polynesia, originating from Melanesia and Western Polynesia.",
+      "source_url": "https://en.wikipedia.org/wiki/Gardenia_taitensis"
+    }
+  ],
+  "related_english": [
+    "Tahitian gardenia",
+    "tiaré flower"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tiare",
+      "url": "https://en.wiktionary.org/wiki/tiare#Tahitian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92191491
+    },
+    {
+      "title": "Wikipedia — Tahitian language",
+      "url": "https://en.wikipedia.org/wiki/Tahitian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387939816
+    },
+    {
+      "title": "Wikipedia — Gardenia taitensis",
+      "url": "https://en.wikipedia.org/wiki/Gardenia_taitensis",
+      "license": "CC BY-SA 4.0",
+      "revid": 1378679629
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

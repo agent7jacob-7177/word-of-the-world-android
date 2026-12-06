@@ -1,0 +1,97 @@
+{
+  "id": "jahazi-swh",
+  "word": "jahazi",
+  "transliteration": "jahazi",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a ship or vessel",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3,
+      "lon": 34.8
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -17.2,
+      "lon": 35.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "jahāz",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Arabic جَهَاز (jahāz)."
+    },
+    {
+      "form": "jahazi",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Jahazi is the Swahili word for a ship. It was borrowed from Arabic جَهَاز (jahāz), one of the many Arabic loanwords in Swahili. Swahili is a Bantu language originally spoken by the Swahili people of Tanzania, Kenya and Mozambique, along the East African coast and the islands near it. Most native speakers live in Tanzania and Kenya, and it is a lingua franca across the African Great Lakes region and East and Southern Africa. In 2022 the United Nations declared 7 July Swahili Language Day, the date Julius Nyerere adopted Swahili as a unifying language for Tanganyika's independence struggle.",
+  "facts": [
+    {
+      "text": "The word jahazi is borrowed from Arabic جَهَاز (jahāz).",
+      "source_url": "https://en.wiktionary.org/wiki/jahazi#Swahili"
+    },
+    {
+      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, including the name of the language itself, which derives from an Arabic word meaning 'of the coasts'.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    }
+  ],
+  "related_english": [
+    "ship",
+    "vessel"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — jahazi",
+      "url": "https://en.wiktionary.org/wiki/jahazi#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 91162198
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

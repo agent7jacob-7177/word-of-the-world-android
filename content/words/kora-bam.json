@@ -1,0 +1,87 @@
+{
+  "id": "kora-bam",
+  "word": "kora",
+  "transliteration": "kora",
+  "ipa": "/ˈkɔːɹə/",
+  "part_of_speech": "noun",
+  "meaning": "A type of harp or lute played in West Africa",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Bambara",
+    "native_name": "Bamanankan",
+    "iso639_3": "bam",
+    "family_path": [
+      "Niger-Congo",
+      "Mande"
+    ],
+    "script": "Latin, N'Ko, Arabic",
+    "speakers_approx": "about 4.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ML",
+      "name": "Mali",
+      "lat": 17.3,
+      "lon": -3.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kɔra",
+      "language": "Bambara",
+      "era": "unknown",
+      "note": "The English word is borrowed from the Bambara word for the instrument."
+    }
+  ],
+  "culture": "The kora is a significant stringed instrument in West African music, particularly among the Manding peoples. It features 21 strings and combines characteristics of both the lute and the harp. The instrument is traditionally played by plucking with the fingers and is used extensively by Mande bards. Bambara, the language from which the word is borrowed, serves as a lingua franca and national language in Mali, spoken by a large portion of the population both as a first and second language.",
+  "facts": [
+    {
+      "text": "The kora is a stringed instrument used extensively in West Africa, typically having 21 strings played by plucking with the fingers.",
+      "source_url": "https://en.wikipedia.org/wiki/Kora_(instrument)"
+    },
+    {
+      "text": "Bambara is a lingua franca and national language of Mali spoken by perhaps 14 million people, with about 80 percent of the population speaking it as a first or second language.",
+      "source_url": "https://en.wikipedia.org/wiki/Bambara language"
+    },
+    {
+      "text": "The English word kora is borrowed from the Bambara word kɔra.",
+      "source_url": "https://en.wiktionary.org/wiki/kora#English"
+    }
+  ],
+  "related_english": [
+    "harp",
+    "lute",
+    "Manding"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kora",
+      "url": "https://en.wiktionary.org/wiki/kora#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 96100979
+    },
+    {
+      "title": "Wikipedia — Bambara language",
+      "url": "https://en.wikipedia.org/wiki/Bambara language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389516541
+    },
+    {
+      "title": "Wikipedia — Kora (instrument)",
+      "url": "https://en.wikipedia.org/wiki/Kora_(instrument)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382876951
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

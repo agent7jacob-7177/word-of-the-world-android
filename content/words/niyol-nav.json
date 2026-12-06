@@ -1,0 +1,94 @@
+{
+  "id": "niyol-nav",
+  "word": "níyol",
+  "transliteration": "níyol",
+  "ipa": "/nɪ̀jòl/",
+  "part_of_speech": "verb",
+  "meaning": "it is windy",
+  "literal_meaning": "the wind arrived blowing",
+  "example": null,
+  "language": {
+    "name": "Navajo",
+    "native_name": "Diné bizaad",
+    "iso639_3": "nav",
+    "family_path": [
+      "Na-Dené",
+      "Southern Athabaskan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 170,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "-YOL",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "The root meaning 'to blow'."
+    },
+    {
+      "stage": 2,
+      "form": "ní-",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "A perfective 3rd person subject prefix."
+    },
+    {
+      "stage": 3,
+      "form": "-yol",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "The momentaneous/neuter perfective stem derived from the root -YOL."
+    }
+  ],
+  "culture": "Níyol is how Navajo says 'it is windy', and it can also mean simply 'wind'. Literally it means 'the wind arrived blowing'. The verb is only used in the third person, and as a neuter verb it has only the perfective mode. Navajo (Diné bizaad) is a Southern Athabaskan language of the Na-Dené family, spoken mainly in the Southwestern United States, especially in the Navajo Nation. Its verbs are conjugated for aspect and mood and take affixes for the person and number of subjects and objects. Its spelling, developed in the late 1930s, uses the Latin script.",
+  "facts": [
+    {
+      "text": "Navajo is the most widely spoken Native American language north of the Mexico–United States border, with almost 170,000 Americans speaking it at home as of 2011.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    },
+    {
+      "text": "Níyol is built from the prefix ní- (a perfective 3rd person subject prefix), a zero classifier and -yol, a stem of the root -YOL, 'to blow'.",
+      "source_url": "https://en.wiktionary.org/wiki/níyol#Navajo"
+    },
+    {
+      "text": "Níyol is a neuter verb used only in the third person and only in the perfective mode.",
+      "source_url": "https://en.wiktionary.org/wiki/níyol#Navajo"
+    }
+  ],
+  "related_english": [
+    "windy",
+    "wind"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — níyol",
+      "url": "https://en.wiktionary.org/wiki/níyol#Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 91765641
+    },
+    {
+      "title": "Wikipedia — Navajo language",
+      "url": "https://en.wikipedia.org/wiki/Navajo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386907143
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

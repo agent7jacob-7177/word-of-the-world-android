@@ -1,0 +1,90 @@
+{
+  "id": "marsii-crg",
+  "word": "marsii",
+  "transliteration": "marsii",
+  "ipa": "[marˈsi]",
+  "part_of_speech": "interjection",
+  "meaning": "A polite expression of gratitude or thanks",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Michif",
+    "native_name": "Michif",
+    "iso639_3": "crg",
+    "family_path": [
+      "Mixed language",
+      "Cree",
+      "French"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1,800"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 61.5,
+      "lon": -98.1
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "merci",
+      "language": "Canadian French",
+      "era": "unknown",
+      "note": "The word marsii is derived from the Canadian French word merci."
+    },
+    {
+      "form": "marsii",
+      "language": "Michif",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Michif is a mixed language spoken by the Métis people of Canada and the United States, who are descendants of First Nations peoples (mainly Cree, Nakota, and Ojibwe) and European fur trade workers (mainly French). The language emerged in the early 19th century as a result of intermarriage between voyageurs and Indigenous women, combining predominantly Catholic French culture with First Nations culture. Michif is unusual among mixed languages because it incorporates complex elements from its source languages rather than forming a simplified grammar. Noun phrases, including lexical gender and adjective agreement, are derived from Métis French, while verb phrases retain the polysynthetic structure of Plains Cree. The word marsii reflects this linguistic heritage, borrowing directly from French to express gratitude within a community that historically bridged two distinct cultural worlds.",
+  "facts": [
+    {
+      "text": "Michif is one of the languages of the Métis people of Canada and the United States, who are the descendants of First Nations and fur trade workers of European ancestry.",
+      "source_url": "https://en.wikipedia.org/wiki/Michif"
+    },
+    {
+      "text": "Michif emerged in the early 19th century as a mixed language and adopted a consistent character between about 1820 and 1840.",
+      "source_url": "https://en.wikipedia.org/wiki/Michif"
+    },
+    {
+      "text": "The word marsii is derived from Canadian French merci.",
+      "source_url": "https://en.wiktionary.org/wiki/marsii#Michif"
+    }
+  ],
+  "related_english": [
+    "thank you",
+    "merci"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — marsii",
+      "url": "https://en.wiktionary.org/wiki/marsii#Michif",
+      "license": "CC BY-SA 4.0",
+      "revid": 93743553
+    },
+    {
+      "title": "Wikipedia — Michif",
+      "url": "https://en.wikipedia.org/wiki/Michif",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388829285
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

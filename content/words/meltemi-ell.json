@@ -1,0 +1,94 @@
+{
+  "id": "meltemi-ell",
+  "word": "μελτέμι",
+  "transliteration": "meltémi",
+  "ipa": "/melˈte.mi/",
+  "part_of_speech": "noun",
+  "meaning": "meltemi, etesian (a dry, northerly, Aegean, seasonal wind)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Greek",
+    "native_name": "ελληνικά",
+    "iso639_3": "ell",
+    "family_path": [
+      "Indo-European",
+      "Hellenic"
+    ],
+    "script": "Greek",
+    "speakers_approx": "about 13.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GR",
+      "name": "Greece",
+      "lat": 39.1,
+      "lon": 22.7
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ملتم",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "The Greek word μελτέμι is borrowed from Ottoman Turkish meltem."
+    },
+    {
+      "form": "μελτέμι",
+      "language": "Greek",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word μελτέμι refers to a specific meteorological phenomenon: a dry, northerly wind that blows seasonally in the Aegean Sea. This wind is a characteristic feature of the Greek summer climate, influencing daily life and maritime activities in the region. The term reflects the close relationship between the Greek language and the local environment, capturing a distinct weather pattern that is well-known to residents and visitors alike. The word's origin in Ottoman Turkish highlights the historical linguistic exchanges in the Eastern Mediterranean, where maritime and meteorological terms often traveled across languages and cultures.",
+  "facts": [
+    {
+      "text": "The Greek word μελτέμι means meltemi or etesian, which is a dry, northerly, Aegean, seasonal wind.",
+      "source_url": "https://en.wiktionary.org/wiki/μελτέμι#Greek"
+    },
+    {
+      "text": "The word μελτέμι is borrowed from Ottoman Turkish ملتم (meltem).",
+      "source_url": "https://en.wiktionary.org/wiki/μελτέμι#Greek"
+    },
+    {
+      "text": "Greek is an Indo-European language spoken by at least 13.5 million people in Greece, Cyprus, Italy, Albania, Turkey, and other countries of the Greek diaspora.",
+      "source_url": "https://en.wikipedia.org/wiki/Greek language"
+    },
+    {
+      "text": "Greek is the official language of Greece and Cyprus and one of the 24 official languages of the European Union.",
+      "source_url": "https://en.wikipedia.org/wiki/Greek language"
+    }
+  ],
+  "related_english": [
+    "meltemi",
+    "etesian wind",
+    "northerly wind"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — μελτέμι",
+      "url": "https://en.wiktionary.org/wiki/μελτέμι#Greek",
+      "license": "CC BY-SA 4.0",
+      "revid": 69960292
+    },
+    {
+      "title": "Wikipedia — Greek language",
+      "url": "https://en.wikipedia.org/wiki/Greek language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389466758
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "bejalai-iba",
+  "word": "bejalai",
+  "transliteration": "bejalai",
+  "ipa": "/bəd͡ʒalai/",
+  "part_of_speech": "verb",
+  "meaning": "to walk; to go on foot",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Iban",
+    "native_name": "jaku Iban",
+    "iso639_3": "iba",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Malayic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "MY",
+      "name": "Malaysia",
+      "lat": 3.7,
+      "lon": 109.7
+    },
+    {
+      "country_iso2": "BN",
+      "name": "Brunei",
+      "lat": 4.7,
+      "lon": 114.9
+    },
+    {
+      "country_iso2": "ID",
+      "name": "Indonesia",
+      "lat": -2.2,
+      "lon": 117.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "jalai",
+      "language": "Iban",
+      "era": "unknown",
+      "note": "The root form."
+    },
+    {
+      "stage": 2,
+      "form": "bejalai",
+      "language": "Iban",
+      "era": "unknown",
+      "note": "Formed by adding the prefix be- to jalai."
+    }
+  ],
+  "culture": "Bejalai is the Iban verb meaning 'to walk'. It is built from the root jalai with the prefix be-. Iban, or jaku Iban, is spoken by the Iban, one of the Dayak ethnic groups, who live in Brunei, the Indonesian province of West Kalimantan and the Malaysian state of Sarawak. It belongs to the Malayic subgroup of the Malayo-Polynesian branch of the Austronesian family. In Sarawak, contact with speakers of other related Ibanic languages has made Iban a koiné. It is rated 'safe' (Level 5) on the Expanded Graded Intergenerational Disruption Scale, and since 2024 it has been included in Google Translate.",
+  "facts": [
+    {
+      "text": "The word bejalai means 'to walk' in the Iban language.",
+      "source_url": "https://en.wiktionary.org/wiki/bejalai#Iban"
+    },
+    {
+      "text": "Bejalai is formed from the root jalai with the prefix be-.",
+      "source_url": "https://en.wiktionary.org/wiki/bejalai#Iban"
+    }
+  ],
+  "related_english": [
+    "to walk"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bejalai",
+      "url": "https://en.wiktionary.org/wiki/bejalai#Iban",
+      "license": "CC BY-SA 4.0",
+      "revid": 69079317
+    },
+    {
+      "title": "Wikipedia — Iban language",
+      "url": "https://en.wikipedia.org/wiki/Iban language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389482848
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

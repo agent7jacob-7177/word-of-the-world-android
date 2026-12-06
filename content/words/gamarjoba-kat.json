@@ -1,0 +1,84 @@
+{
+  "id": "gamarjoba-kat",
+  "word": "გამარჯობა",
+  "transliteration": "gamarjoba",
+  "ipa": "[ɡ̊ämäɾd͡ʒo̞bä]",
+  "part_of_speech": "interjection",
+  "meaning": "hello, how do you do, good afternoon",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Georgian",
+    "native_name": "ქართული ენა",
+    "iso639_3": "kat",
+    "family_path": [
+      "Kartvelian"
+    ],
+    "script": "Georgian",
+    "speakers_approx": "about 3.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GE",
+      "name": "Georgia",
+      "lat": 42.2,
+      "lon": 43.5
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "გამარჯვება",
+      "language": "Georgian",
+      "era": "unknown",
+      "note": "The word გამარჯობა is ultimately derived from გამარჯვება, meaning “victory, triumph”."
+    }
+  ],
+  "culture": "The Georgian greeting გამარჯობა (gamarjoba) literally translates to “victory” or “triumph,” reflecting a cultural emphasis on success and positive outcomes in social interactions. It is the standard way to say hello, how do you do, or good afternoon. Georgian is the most widely spoken Kartvelian language and serves as the official language of Georgia, where it is the native or primary language for 88% of the population. The language is unique, with no known relation to major language families outside the region, and is most closely connected to Mingrelian and Svan. Its writing system uses the Mkhedruli script, which evolved from ancient scripts and corresponds closely to the language's phonemes. Georgian is an agglutinative language with a complex verb structure and a vigesimal numeric system based on 20.",
+  "facts": [
+    {
+      "text": "გამარჯობა is ultimately derived from გამარჯვება, which means “victory, triumph”.",
+      "source_url": "https://en.wiktionary.org/wiki/გამარჯობა#Georgian"
+    },
+    {
+      "text": "Georgian is the most widely spoken Kartvelian language and the official language of Georgia, with approximately 3.8 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Georgian language"
+    },
+    {
+      "text": "Georgian is not related to any of the world's major language families found outside of Georgia and is most closely connected to other regional languages such as Mingrelian and Svan.",
+      "source_url": "https://en.wikipedia.org/wiki/Georgian language"
+    },
+    {
+      "text": "The Mkhedruli script is dominant in modern Georgian usage and corresponds closely to Georgian phonemes without case distinction.",
+      "source_url": "https://en.wikipedia.org/wiki/Georgian language"
+    }
+  ],
+  "related_english": [
+    "hello",
+    "how do you do",
+    "good afternoon"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — გამარჯობა",
+      "url": "https://en.wiktionary.org/wiki/გამარჯობა#Georgian",
+      "license": "CC BY-SA 4.0",
+      "revid": 93756696
+    },
+    {
+      "title": "Wikipedia — Georgian language",
+      "url": "https://en.wikipedia.org/wiki/Georgian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387497960
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

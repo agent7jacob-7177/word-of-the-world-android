@@ -1,0 +1,86 @@
+{
+  "id": "nagge-ful",
+  "word": "nagge",
+  "transliteration": "nagge",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "cow; bovine",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Fula",
+    "native_name": "Fulfulde",
+    "iso639_3": "ful",
+    "family_path": [
+      "Niger–Congo",
+      "Atlantic",
+      "Senegambian"
+    ],
+    "script": "Latin, Adlam",
+    "speakers_approx": "about 36.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CM",
+      "name": "Cameroon",
+      "lat": 5.7,
+      "lon": 12.6
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*naak",
+      "language": "Proto Fula-Serer",
+      "era": "unknown",
+      "note": "From Proto Fula-Serer (*naak), from Proto-Atlantic, whence also Serer naak, Wolof nag (“cow”)."
+    },
+    {
+      "stage": 2,
+      "form": "nagge",
+      "language": "Fula",
+      "era": "unknown",
+      "note": "The modern Fula word for cow, derived from Proto Fula-Serer."
+    }
+  ],
+  "culture": "The term nagge is common to all varieties of Fula, including Fulfulde, Pulaar, and Pular, reflecting a shared linguistic heritage across the diverse regions where the language is spoken. Fula is a Senegambian language belonging to the Atlantic geographic group within Niger–Congo, spoken by millions across West and Central Africa.",
+  "facts": [
+    {
+      "text": "The word nagge means cow or bovine in Fula.",
+      "source_url": "https://en.wiktionary.org/wiki/nagge#Fula"
+    },
+    {
+      "text": "The term is common to all varieties of Fula (Fulfulde / Pulaar / Pular).",
+      "source_url": "https://en.wiktionary.org/wiki/nagge#Fula"
+    }
+  ],
+  "related_english": [
+    "cow",
+    "bovine"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — nagge",
+      "url": "https://en.wiktionary.org/wiki/nagge#Fula",
+      "license": "CC BY-SA 4.0",
+      "revid": 92222567
+    },
+    {
+      "title": "Wikipedia — Fula language",
+      "url": "https://en.wikipedia.org/wiki/Fula language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382591508
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b; metadata changed by Claude Opus: region Mali -> Cameroon: the Fula language article names Cameroon (and Guinea, Nigeria, Sudan, the Senegambia region; infobox minority: Cameroon, Niger) but not Mali; metadata changed by Claude Opus: region Mali -> Cameroon: the Fula language article names Cameroon (and Guinea, Nigeria, Sudan, the Senegambia region; infobox minority: Cameroon, Niger) but not Mali; metadata changed by Claude Opus: region Mali -> Cameroon: the Fula language article names Cameroon (and Guinea, Nigeria, Sudan, the Senegambia region; infobox minority: Came",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

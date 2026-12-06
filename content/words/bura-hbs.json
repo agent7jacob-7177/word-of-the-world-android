@@ -1,0 +1,91 @@
+{
+  "id": "bura-hbs",
+  "word": "bura",
+  "transliteration": "bura",
+  "ipa": "/bûra/",
+  "part_of_speech": "noun",
+  "meaning": "The bora, a kind of wind",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Serbo-Croatian",
+    "native_name": "Serbo-Croatian",
+    "iso639_3": "hbs",
+    "family_path": [
+      "Indo-European",
+      "Slavic",
+      "South Slavic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 17 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HR",
+      "name": "Croatia",
+      "lat": 45.0,
+      "lon": 16.6
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*buřa",
+      "language": "Proto-Slavic",
+      "era": "unknown",
+      "note": "Inherited from Proto-Slavic *buřa, akin to Bulgarian and Russian буря (burja), Slovene burja, Slovak búrka and búrať (“to crush”)."
+    },
+    {
+      "stage": 2,
+      "form": "bura",
+      "language": "Serbo-Croatian",
+      "era": "unknown",
+      "note": "Modern form derived from the Proto-Slavic root."
+    }
+  ],
+  "culture": "Bura is the Serbo-Croatian name for the bora wind, and the word can also describe an event that stirs things up. It is inherited from Proto-Slavic *buřa, so it has close relatives across the Slavic languages: Bulgarian and Russian буря (burja), Slovene burja and Slovak búrka. Serbo-Croatian is a pluricentric language with four mutually intelligible standard varieties, Serbian, Croatian, Bosnian and Montenegrin, and it can be written in either the Latin or the Cyrillic script.",
+  "facts": [
+    {
+      "text": "Used figuratively, a bura is an event that causes much stir, passion and changes.",
+      "source_url": "https://en.wiktionary.org/wiki/bura#Serbo-Croatian"
+    },
+    {
+      "text": "The word is inherited from Proto-Slavic *buřa, with non-Slavic cognates including Old Norse byrr (“fair wind”), Latin furō (“to rage, rave”), and Sanskrit भुरति (bhurati, “to stir, palpitate”).",
+      "source_url": "https://en.wiktionary.org/wiki/bura#Serbo-Croatian"
+    },
+    {
+      "text": "Serbo-Croatian is a Western South Slavic language and the primary language of Serbia, Croatia, Bosnia and Herzegovina, and Montenegro.",
+      "source_url": "https://en.wikipedia.org/wiki/Serbo-Croatian"
+    }
+  ],
+  "related_english": [
+    "bora",
+    "storm",
+    "gale"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bura",
+      "url": "https://en.wiktionary.org/wiki/bura#Serbo-Croatian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95985722
+    },
+    {
+      "title": "Wikipedia — Serbo-Croatian",
+      "url": "https://en.wikipedia.org/wiki/Serbo-Croatian",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387824446
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "anticucho-spa",
+  "word": "anticucho",
+  "transliteration": "anticucho",
+  "ipa": "/antiˈkut͡ʃo/",
+  "part_of_speech": "noun",
+  "meaning": "Skewered food, especially an inexpensive Andean meat dish.",
+  "literal_meaning": "Anti-style cuts, or Eastern-style cuts (Quechua anti kuchu)",
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 520 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PE",
+      "name": "Peru",
+      "lat": -9.2,
+      "lon": -74.4
+    },
+    {
+      "country_iso2": "CL",
+      "name": "Chile",
+      "lat": -39.0,
+      "lon": -71.5
+    }
+  ],
+  "continent": "South America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "anti kuchu",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "Quechua for 'Anti-style cuts': anti, the eastern region of the Andes, + kuchu, 'cut'."
+    },
+    {
+      "form": "anticucho",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The name anticucho comes from Quechua anti kuchu, 'Anti-style cuts' or 'Eastern-style cuts': anti refers to the eastern region of the Andes and kuchu means 'cut'. Anticuchos are sold from street-carts and street food stalls called anticucheras. The meat may be marinated in vinegar and spices such as cumin, ají pepper and garlic, and while any meat can be used, the most popular anticuchos are made of beef heart (anticuchos de corazón). They usually come with a boiled potato at the end of the skewer. In Peru, anticuchos are linked to the procession of Señor de los Milagros.",
+  "facts": [
+    {
+      "text": "Anticuchos are popular and inexpensive meat dishes that originated in the Andes during the pre-Columbian era, specifically in the Antisuyu region of the Tawantinsuyu (Inca Empire).",
+      "source_url": "https://en.wikipedia.org/wiki/Anticucho"
+    },
+    {
+      "text": "The modern dish was adapted during the colonial era between the 16th and 19th centuries and can now be found in Peru, Bolivia, Chile, and Ecuador.",
+      "source_url": "https://en.wikipedia.org/wiki/Anticucho"
+    }
+  ],
+  "related_english": [
+    "skewered food",
+    "grilled skewers"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — anticucho",
+      "url": "https://en.wiktionary.org/wiki/anticucho#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 91263477
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    },
+    {
+      "title": "Wikipedia — Anticucho",
+      "url": "https://en.wikipedia.org/wiki/Anticucho",
+      "license": "CC BY-SA 4.0",
+      "revid": 1357646936
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "kili-haw",
+  "word": "kili",
+  "transliteration": "kili",
+  "ipa": null,
+  "part_of_speech": "verb",
+  "meaning": "To rain gently, to drizzle",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hawaiian",
+    "native_name": "‘ōlelo Hawai‘i",
+    "iso639_3": "haw",
+    "family_path": [
+      "Austronesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 300"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "Hawaiʻi",
+      "lat": 20.7,
+      "lon": -156.3
+    }
+  ],
+  "continent": "Oceania",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*tili",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "Meaning 'hand net'. Compare Samoan tili 'to cast a net', Māori tiri 'to cast, to scatter', Tahitian tiri and Tongan sili 'to net'."
+    }
+  ],
+  "culture": "Kili is a Hawaiian verb meaning to rain gently, to drizzle; it can also mean to move gently or sprightly, and as a noun it names raindrops or drizzle. It goes back to Proto-Polynesian *tili, 'hand net', and related words elsewhere in Polynesia are about nets and casting, such as Samoan tili, 'to cast a net'. Hawaiian (ʻōlelo Hawaiʻi) is a critically endangered Polynesian language native to the Hawaiian Islands and, with English, an official language of the U.S. state of Hawaiʻi. From 1896 it was banned as a medium of instruction in public schools for 91 years; immersion preschools called Pūnana Leo opened in 1984.",
+  "facts": [
+    {
+      "text": "The word kili derives from Proto-Polynesian *tili, meaning 'hand net'.",
+      "source_url": "https://en.wiktionary.org/wiki/kili#Hawaiian"
+    },
+    {
+      "text": "Most of the first students to start in Hawaiian immersion preschool have since graduated from college, and many are fluent Hawaiian speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
+    }
+  ],
+  "related_english": [
+    "drizzle",
+    "rain gently",
+    "sprightly"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kili",
+      "url": "https://en.wiktionary.org/wiki/kili#Hawaiian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95431401
+    },
+    {
+      "title": "Wikipedia — Hawaiian language",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385298190
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

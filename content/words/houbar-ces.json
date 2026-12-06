@@ -1,0 +1,90 @@
+{
+  "id": "houbar-ces",
+  "word": "houbař",
+  "transliteration": "houbař",
+  "ipa": "[ˈɦou̯bar̝̊]",
+  "part_of_speech": "noun",
+  "meaning": "mushroom picker, mushroomer",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Czech",
+    "native_name": "čeština",
+    "iso639_3": "ces",
+    "family_path": [
+      "West Slavic",
+      "Czech–Slovak"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 12 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CZ",
+      "name": "Czech Republic",
+      "lat": 49.8,
+      "lon": 15.3
+    }
+  ],
+  "continent": "Europe",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "houba",
+      "language": "Czech",
+      "era": "unknown",
+      "note": "Derived from the noun 'houba' (mushroom) combined with the agent suffix '-ař'."
+    },
+    {
+      "stage": 2,
+      "form": "-ař",
+      "language": "Czech",
+      "era": "unknown",
+      "note": "The suffix '-ař' indicates a person associated with the root noun."
+    },
+    {
+      "stage": 3,
+      "form": "houbař",
+      "language": "Czech",
+      "era": "unknown",
+      "note": "The modern compound word formed from the root and the suffix."
+    }
+  ],
+  "culture": "The term houbař belongs to the Czech language, a West Slavic language spoken by over 12 million people and serving as the official language of the Czech Republic. Czech is closely related to Slovak, with which it shares high mutual intelligibility. The language features a rich morphological system and flexible word order, with vocabulary influenced by Latin and German. The word houbař is constructed using standard Czech morphological processes, combining a noun root with a suffix to denote an agent or profession.",
+  "facts": [
+    {
+      "text": "The word houbař means mushroom picker or mushroomer in Czech.",
+      "source_url": "https://en.wiktionary.org/wiki/houbař#Czech"
+    },
+    {
+      "text": "The etymology of houbař is from houba plus the suffix -ař.",
+      "source_url": "https://en.wiktionary.org/wiki/houbař#Czech"
+    }
+  ],
+  "related_english": [
+    "mushroom picker",
+    "mushroomer"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — houbař",
+      "url": "https://en.wiktionary.org/wiki/houbař#Czech",
+      "license": "CC BY-SA 4.0",
+      "revid": 91131639
+    },
+    {
+      "title": "Wikipedia — Czech language",
+      "url": "https://en.wikipedia.org/wiki/Czech language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386244149
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

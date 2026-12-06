@@ -1,0 +1,76 @@
+{
+  "id": "hee-nalu-haw",
+  "word": "heʻe nalu",
+  "transliteration": "heʻe nalu",
+  "ipa": "/ˈhe.ʔe ˈna.lu/",
+  "part_of_speech": "noun",
+  "meaning": "Surfing, or surf riding.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hawaiian",
+    "native_name": "ʻŌlelo Hawaiʻi",
+    "iso639_3": "haw",
+    "family_path": [
+      "Austronesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 300"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "Hawaiʻi",
+      "lat": 20.7,
+      "lon": -156.3
+    }
+  ],
+  "continent": "Oceania",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "heʻe nalu",
+      "language": "Hawaiian",
+      "era": "unknown",
+      "note": "Wiktionary gives no source; it only compares Samoan seʻegalu ('surf riding')."
+    }
+  ],
+  "culture": "Heʻe nalu is the Hawaiian term for surfing, or surf riding. It is compared with the Samoan word seʻegalu, which also means 'surf riding'. Hawaiian is a critically endangered Polynesian language of the Austronesian family, native to the Hawaiian Islands and the historic native language of the Hawaiian people; along with English, it is an official language of the U.S. state of Hawaiʻi. In 1896, Act 57 banned Hawaiian as the medium of instruction in publicly funded schools, and it was not allowed again until 1987, 91 years later. Pūnana Leo immersion preschools opened in 1984, and many of their first students are now fluent speakers.",
+  "facts": [
+    {
+      "text": "The etymology of heʻe nalu compares it to the Samoan word seʻegalu, which also means surf riding.",
+      "source_url": "https://en.wiktionary.org/wiki/heʻe nalu#Hawaiian"
+    },
+    {
+      "text": "Hawaiian Pidgin, a creole also called Hawaiʻi Creole English, is more commonly spoken in Hawaiʻi than Hawaiian.",
+      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
+    }
+  ],
+  "related_english": [
+    "surf riding",
+    "surfing"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — heʻe nalu",
+      "url": "https://en.wiktionary.org/wiki/heʻe nalu#Hawaiian",
+      "license": "CC BY-SA 4.0",
+      "revid": 91661239
+    },
+    {
+      "title": "Wikipedia — Hawaiian language",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385298190
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

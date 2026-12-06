@@ -1,0 +1,100 @@
+{
+  "id": "dapdaphada-kor",
+  "word": "답답하다",
+  "transliteration": "dapdaphada",
+  "ipa": "[ta̠p̚t͈a̠pʰa̠da̠]",
+  "part_of_speech": "adjective",
+  "meaning": "(to be) frustrated; (to be) stuffy, stifling, suffocating",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Korean",
+    "native_name": "한국어",
+    "iso639_3": "kor",
+    "family_path": [
+      "Koreanic"
+    ],
+    "script": "Hangul",
+    "speakers_approx": "about 81 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KR",
+      "name": "South Korea",
+      "lat": 36.4,
+      "lon": 127.8
+    },
+    {
+      "country_iso2": "KP",
+      "name": "North Korea",
+      "lat": 40.1,
+      "lon": 127.2
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "답답",
+      "language": "Middle Korean",
+      "era": "unknown",
+      "note": "The base adjective form, first attested in the Gugeupbang eonhae (1466) as 답답ᄒᆞ다."
+    },
+    {
+      "stage": 2,
+      "form": "-하다",
+      "language": "Korean",
+      "era": "unknown",
+      "note": "A light verb meaning 'to do', used to derive adjectives."
+    }
+  ],
+  "culture": "The word dapdaphada captures a dual sensation of physical and mental constriction. In Korean, it describes both the feeling of being frustrated by a difficult situation and the physical experience of a stuffy, stifling, or suffocating room. This semantic overlap reflects a linguistic tendency to link internal emotional states with external physical sensations. Korean is spoken by approximately 81 million people, primarily in North and South Korea, where it serves as the official language. The language uses the Hangul alphabet, an alphabet system developed during the 15th century. Korean society's hierarchical structure influences the language, leading to a complex system of speech levels and honorifics that indicate the formality of a situation. Interest in learning Korean has grown due to diplomatic alliances and the global spread of Korean popular culture.",
+  "facts": [
+    {
+      "text": "Korean is a Koreanic language native to Korea, which makes up the majority of the language's 81 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Korean language"
+    },
+    {
+      "text": "The word dapdaphada was first attested in the Gugeupbang eonhae (1466) as Middle Korean 답답ᄒᆞ다.",
+      "source_url": "https://en.wiktionary.org/wiki/답답하다#Korean"
+    },
+    {
+      "text": "Modern Korean is written in the Korean script (Hangul), an alphabet system developed during the 15th century.",
+      "source_url": "https://en.wikipedia.org/wiki/Korean language"
+    },
+    {
+      "text": "The hierarchy of the society from which the language originates deeply influences the language, leading to a system of speech levels and honorifics indicative of the formality of any given situation.",
+      "source_url": "https://en.wikipedia.org/wiki/Korean language"
+    }
+  ],
+  "related_english": [
+    "frustrated",
+    "stuffy",
+    "stifling",
+    "suffocating"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 답답하다",
+      "url": "https://en.wiktionary.org/wiki/답답하다#Korean",
+      "license": "CC BY-SA 4.0",
+      "revid": 88463199
+    },
+    {
+      "title": "Wikipedia — Korean language",
+      "url": "https://en.wikipedia.org/wiki/Korean language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389871023
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

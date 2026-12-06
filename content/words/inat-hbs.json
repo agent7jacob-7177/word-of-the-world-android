@@ -1,0 +1,92 @@
+{
+  "id": "inat-hbs",
+  "word": "inat",
+  "transliteration": "inat",
+  "ipa": "/ǐnaːt/",
+  "part_of_speech": "noun",
+  "meaning": "Spite or obstinacy.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Serbo-Croatian",
+    "native_name": "srpskohrvatski",
+    "iso639_3": "hbs",
+    "family_path": [
+      "Indo-European",
+      "Slavic",
+      "South Slavic"
+    ],
+    "script": "Latin, Cyrillic",
+    "speakers_approx": "about 17 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "RS",
+      "name": "Serbia",
+      "lat": 44.2,
+      "lon": 20.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "عِنَاد (ʕinād)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Arabic source word."
+    },
+    {
+      "stage": 2,
+      "form": "عناد (inad, inat)",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "Ottoman Turkish عناد (inad, inat), borrowed from Arabic."
+    },
+    {
+      "stage": 3,
+      "form": "inat",
+      "language": "Serbo-Croatian",
+      "era": "unknown",
+      "note": "Borrowed from Ottoman Turkish."
+    }
+  ],
+  "culture": "Inat is the Serbo-Croatian word for spite or obstinacy. It was borrowed from Ottoman Turkish عناد (inad, inat), which in turn comes from Arabic عِنَاد (ʕinād). It reached the language through Ottoman Turkish; the western Balkans' turbulent history, particularly the expansion of the Ottoman Empire, led to a complex dialectal and religious mosaic in the region. Serbo-Croatian is a Western South Slavic language and the primary language of Serbia, Croatia, Bosnia and Herzegovina, and Montenegro, with four mutually intelligible standard varieties: Serbian, Croatian, Bosnian and Montenegrin. It can be written in either the Latin or the Cyrillic script.",
+  "facts": [
+    {
+      "text": "The word inat is a Serbo-Croatian noun defined as 'spite, obstinacy', borrowed from Ottoman Turkish عناد (inad, inat), which comes from Arabic عِنَاد (ʕinād).",
+      "source_url": "https://en.wiktionary.org/wiki/inat#Serbo-Croatian"
+    },
+    {
+      "text": "The standardization of Serbo-Croatian was initiated in the mid-19th-century Vienna Literary Agreement by Croatian and Serbian writers and philologists.",
+      "source_url": "https://en.wikipedia.org/wiki/Serbo-Croatian"
+    }
+  ],
+  "related_english": [
+    "spite",
+    "obstinacy",
+    "defiance"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — inat",
+      "url": "https://en.wiktionary.org/wiki/inat#Serbo-Croatian",
+      "license": "CC BY-SA 4.0",
+      "revid": 93002790
+    },
+    {
+      "title": "Wikipedia — Serbo-Croatian",
+      "url": "https://en.wikipedia.org/wiki/Serbo-Croatian",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387824446
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

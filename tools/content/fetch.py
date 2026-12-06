@@ -236,7 +236,7 @@ def _split_sections(html: str) -> list[tuple[str, int, str]]:
         title = html_to_text(m.group(2))
         body = html[m.end():end]
         # drop the "[edit]" link that follows the <hN> inside the heading div
-        body = re.sub(r'^\s*<span class="mw-editsection">.*?</span>\s*</span>\s*</div>', "", body, count=1,
+        body = re.sub(r'^\s*<span class="mw-editsection">.*?</div>', "", body, count=1,
                       flags=re.DOTALL)
         out.append((title, int(m.group(1)), body))
     return out
@@ -285,7 +285,8 @@ def fetch_wiktionary(wiktionary_title: str, wiktionary_language: str) -> dict | 
     usage_notes_parts: list[str] = []
 
     # Sections to use: Etymology*, Pronunciation, PoS sections, Usage notes
-    pos_tags = ("Noun", "Verb", "Adjective", "Adverb", "Interjection", "Phrase")
+    pos_tags = ("Noun", "Proper noun", "Pronoun", "Verb", "Adjective", "Adverb", "Interjection", "Phrase",
+                "Definitions", "Numeral", "Particle")
 
     # Render the whole language (L2) section in ONE request. Rendering a subsection on its
     # own loses the L2 context and Wiktionary's etymology templates then emit Lua errors

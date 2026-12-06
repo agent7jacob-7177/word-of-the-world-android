@@ -1,0 +1,78 @@
+{
+  "id": "lavani-mar",
+  "word": "लावणी",
+  "transliteration": "lāvaṇī",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A form of music and dance.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Marathi",
+    "native_name": "मराठी",
+    "iso639_3": "mar",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 83 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "लावणे",
+      "language": "Marathi",
+      "era": "unknown",
+      "note": "Verbal noun of लावणे (lāvṇe)."
+    }
+  ],
+  "culture": "लावणी (lāvaṇī) is the Marathi name for a form of music and dance, known in English as lavani. The word is a verbal noun of the verb लावणे (lāvṇe). Marathi is an Indo-Aryan language spoken mainly by the Marathi people in the Indian state of Maharashtra, where it is the official language, and it is also widely spoken in Goa. It is one of the 22 scheduled languages of India, has some of the oldest literature of all modern Indian languages, and was designated a classical language by the Government of India in October 2024.",
+  "facts": [
+    {
+      "text": "In Marathi, लावणी names a form of music and dance.",
+      "source_url": "https://en.wiktionary.org/wiki/लावणी#Marathi"
+    },
+    {
+      "text": "Lavani is a verbal noun derived from the verb लावणे (lāvṇe).",
+      "source_url": "https://en.wiktionary.org/wiki/लावणी#Marathi"
+    }
+  ],
+  "related_english": [
+    "lavani",
+    "dance",
+    "music"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — लावणी",
+      "url": "https://en.wiktionary.org/wiki/लावणी#Marathi",
+      "license": "CC BY-SA 4.0",
+      "revid": 87840898
+    },
+    {
+      "title": "Wikipedia — Marathi language",
+      "url": "https://en.wikipedia.org/wiki/Marathi language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388812200
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

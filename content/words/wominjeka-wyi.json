@@ -1,0 +1,95 @@
+{
+  "id": "wominjeka-wyi",
+  "word": "wominjeka",
+  "transliteration": "wominjeka",
+  "ipa": null,
+  "part_of_speech": "interjection",
+  "meaning": "Welcome; come with a purpose; kind reception",
+  "literal_meaning": "come with a purpose",
+  "example": null,
+  "language": {
+    "name": "Woiwurrung",
+    "native_name": "Woiwurrung",
+    "iso639_3": "wyi",
+    "family_path": [
+      "Pama–Nyungan",
+      "Kulinic",
+      "Kulin"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "AU",
+      "name": "Australia",
+      "lat": -25.7,
+      "lon": 134.5
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "womin",
+      "language": "Woiwurrung",
+      "era": "unknown",
+      "note": "Meaning 'come'."
+    },
+    {
+      "stage": 2,
+      "form": "-dji",
+      "language": "Woiwurrung",
+      "era": "unknown",
+      "note": "Meaning 'I'm asking you'."
+    },
+    {
+      "stage": 3,
+      "form": "ka",
+      "language": "Woiwurrung",
+      "era": "unknown",
+      "note": "Meaning 'purpose'."
+    }
+  ],
+  "culture": "Wominjeka is a Woiwurrung word used to welcome someone. The term literally translates to 'come with a purpose', reflecting a linguistic structure that combines the act of coming, a request or inquiry, and the notion of purpose. Woiwurrung is an Aboriginal language of the Kulin nation, historically spoken in the Yarra River basin in Central Victoria, Australia. It is often portrayed as distinct from Taungurung, though the two were mutually intelligible. The word serves as a cultural bridge, offering insight into how greetings can encode complex social intentions beyond simple acknowledgment.",
+  "facts": [
+    {
+      "text": "Wominjeka is composed of womin (come), -dji (I'm asking you), and ka (purpose).",
+      "source_url": "https://en.wiktionary.org/wiki/wominjeka#Woiwurrung"
+    },
+    {
+      "text": "Woiwurrung was spoken by the Woiwurrung and related peoples in the Yarra River basin.",
+      "source_url": "https://en.wikipedia.org/wiki/Woiwurrung–Taungurung language"
+    },
+    {
+      "text": "Woiwurrung and Taungurung were mutually intelligible Aboriginal languages of the Kulin nation.",
+      "source_url": "https://en.wikipedia.org/wiki/Woiwurrung–Taungurung language"
+    }
+  ],
+  "related_english": [
+    "welcome",
+    "come with a purpose"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — wominjeka",
+      "url": "https://en.wiktionary.org/wiki/wominjeka#Woiwurrung",
+      "license": "CC BY-SA 4.0",
+      "revid": 92952470
+    },
+    {
+      "title": "Wikipedia — Woiwurrung–Taungurung language",
+      "url": "https://en.wikipedia.org/wiki/Woiwurrung–Taungurung language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389353271
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

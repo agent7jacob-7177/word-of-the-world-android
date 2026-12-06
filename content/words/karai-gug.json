@@ -1,0 +1,95 @@
+{
+  "id": "karai-gug",
+  "word": "karai",
+  "transliteration": "karai",
+  "ipa": "/kaɾaˈi/",
+  "part_of_speech": "noun",
+  "meaning": "master, boss, lord; non-indigenous; holy, blessed",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Paraguayan Guarani",
+    "native_name": "avañe'ẽ",
+    "iso639_3": "gug",
+    "family_path": [
+      "Tupian",
+      "Tupi–Guarani"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PY",
+      "name": "Paraguay",
+      "lat": -23.2,
+      "lon": -58.4
+    }
+  ],
+  "continent": "South America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*karaiβ",
+      "language": "Proto-Tupi-Guarani",
+      "era": "unknown",
+      "note": "The immediate ancestor of the word in Classical Guarani."
+    },
+    {
+      "stage": 2,
+      "form": "carai",
+      "language": "Classical Guarani",
+      "era": "unknown",
+      "note": "The inherited form from which the modern word developed."
+    },
+    {
+      "stage": 3,
+      "form": "karai",
+      "language": "Paraguayan Guarani",
+      "era": "modern",
+      "note": "The current form, possibly derived from Proto-Cariban *karipona meaning 'Carib person'."
+    }
+  ],
+  "culture": "Guarani, also known as avañe'ẽ, is a Tupian language and one of the two official languages of Paraguay alongside Spanish. It is spoken by the majority of the population, with half of the rural population being monolingual speakers. This linguistic situation is unique in the Western Hemisphere, where language shift towards European colonial languages is nearly universal. Paraguayans have maintained their traditional language while adopting Spanish, making Guarani the most widely spoken indigenous language among non-indigenous communities in South America. The word karai reflects this complex social history, carrying meanings ranging from 'master' or 'lord' to 'non-indigenous' and 'holy', illustrating the intersection of indigenous concepts and colonial influences.",
+  "facts": [
+    {
+      "text": "Guarani is one of the two official languages of Paraguay, spoken by the majority of the population.",
+      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
+    },
+    {
+      "text": "Paraguay is unique in the Western Hemisphere because its people have maintained their traditional indigenous language while also adopting Spanish, rather than shifting entirely to the colonial language.",
+      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
+    },
+    {
+      "text": "The word karai in Paraguayan Guarani means master, boss, lord, non-indigenous, or holy, blessed.",
+      "source_url": "https://en.wiktionary.org/wiki/karai#Paraguayan Guarani"
+    }
+  ],
+  "related_english": [
+    "master",
+    "lord",
+    "non-indigenous"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — karai",
+      "url": "https://en.wiktionary.org/wiki/karai#Paraguayan Guarani",
+      "license": "CC BY-SA 4.0",
+      "revid": 96141426
+    },
+    {
+      "title": "Wikipedia — Guarani language",
+      "url": "https://en.wikipedia.org/wiki/Guarani language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388867790
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

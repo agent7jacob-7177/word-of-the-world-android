@@ -1,0 +1,95 @@
+{
+  "id": "magosto-glg",
+  "word": "magosto",
+  "transliteration": "magosto",
+  "ipa": "[maˈɣostʊ]",
+  "part_of_speech": "noun",
+  "meaning": "chestnut harvest party, celebrated at the evening, around All Saints' Day or the day of Saint Martin of November",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Galician",
+    "native_name": "galego",
+    "iso639_3": "glg",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 2.4 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    }
+  ],
+  "continent": "Europe",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "magusto",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Cognate with Portuguese magusto."
+    },
+    {
+      "stage": 2,
+      "form": "amagüestu",
+      "language": "Asturian",
+      "era": "unknown",
+      "note": "Cognate with Asturian amagüestu."
+    }
+  ],
+  "culture": "Magosto is the Galician name for a chestnut harvest party, held in the evening around All Saints' Day or Saint Martin's Day in November. The origin of the word is unknown, but it has cognates in Portuguese magusto and Asturian amagüestu. The festival is believed to have Celtic roots, like Samhain. In Galicia and Portugal especially it is closely tied to remembering the dead: it is customary to leave the house fire lit and place food around the fireplace to welcome back the spirits of family members who have died.",
+  "facts": [
+    {
+      "text": "Magosto is a traditional festival in the Iberian Peninsula, popular in Portugal, Galicia, and parts of northern Spain.",
+      "source_url": "https://en.wikipedia.org/wiki/Castanyada"
+    },
+    {
+      "text": "Theories for the name magosto include Magnus Ustus ('great fire') and Magum Ustum, which highlights the magical character of fire.",
+      "source_url": "https://en.wikipedia.org/wiki/Castanyada"
+    },
+    {
+      "text": "The festival has also spread internationally as a 'chestnut party'.",
+      "source_url": "https://en.wikipedia.org/wiki/Castanyada"
+    }
+  ],
+  "related_english": [
+    "chestnut harvest party",
+    "chestnut festival"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — magosto",
+      "url": "https://en.wiktionary.org/wiki/magosto#Galician",
+      "license": "CC BY-SA 4.0",
+      "revid": 92228305
+    },
+    {
+      "title": "Wikipedia — Galician language",
+      "url": "https://en.wikipedia.org/wiki/Galician language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389666060
+    },
+    {
+      "title": "Wikipedia — Castanyada",
+      "url": "https://en.wikipedia.org/wiki/Castanyada",
+      "license": "CC BY-SA 4.0",
+      "revid": 1368556550
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

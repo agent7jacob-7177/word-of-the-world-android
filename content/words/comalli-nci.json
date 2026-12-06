@@ -1,0 +1,100 @@
+{
+  "id": "comalli-nci",
+  "word": "comalli",
+  "transliteration": "comalli",
+  "ipa": "/koˈmaːlːi/",
+  "part_of_speech": "noun",
+  "meaning": "A disk-shaped griddle placed over fire to cook tortillas.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Classical Nahuatl",
+    "native_name": "Classical Nahuatl",
+    "iso639_3": "nci",
+    "family_path": [
+      "Uto-Aztecan",
+      "Nahuan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 23.9,
+      "lon": -102.6
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*komaL-ta",
+      "language": "Proto-Uto-Aztecan",
+      "era": "unknown",
+      "note": "Meaning 'griddle'."
+    },
+    {
+      "stage": 2,
+      "form": "*komaal-lɨ",
+      "language": "Proto-Nahuan",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "comalli",
+      "language": "Classical Nahuatl",
+      "era": "unknown",
+      "note": "A disk-shaped griddle placed over fire to cook tortillas."
+    }
+  ],
+  "culture": "Classical Nahuatl served as a lingua franca in the Valley of Mexico and central Mexico during the 16th century, particularly under the Aztec Empire. The language remained dominant until Mexico's independence in 1821, after which it was largely displaced by Spanish. Today, it is classified as an extinct language, but it survived through written sources transcribed by Nahua peoples and Spaniards using the Latin script. These texts are often referred to as Codical Nahuatl or Colonial Nahuatl. The word comalli reflects the culinary traditions of this era, specifically the preparation of tortillas on a disk-shaped griddle, a practice that continues in modern Mexican cuisine.",
+  "facts": [
+    {
+      "text": "Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
+    },
+    {
+      "text": "The word comalli refers to a disk-shaped griddle placed over fire to cook tortillas.",
+      "source_url": "https://en.wiktionary.org/wiki/comalli#Classical Nahuatl"
+    },
+    {
+      "text": "Classical Nahuatl has survived through a multitude of written sources transcribed by Nahua peoples and Spaniards in the Latin script.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
+    },
+    {
+      "text": "The term derives from Proto-Nahuan *komaal-lɨ, which comes from Proto-Uto-Aztecan *komaL-ta, both meaning 'griddle'.",
+      "source_url": "https://en.wiktionary.org/wiki/comalli#Classical Nahuatl"
+    }
+  ],
+  "related_english": [
+    "griddle",
+    "tortilla"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — comalli",
+      "url": "https://en.wiktionary.org/wiki/comalli#Classical Nahuatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 89410977
+    },
+    {
+      "title": "Wikipedia — Classical Nahuatl",
+      "url": "https://en.wikipedia.org/wiki/Classical Nahuatl",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389533689
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

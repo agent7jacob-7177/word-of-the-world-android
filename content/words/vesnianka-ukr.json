@@ -1,0 +1,91 @@
+{
+  "id": "vesnianka-ukr",
+  "word": "веснянка",
+  "transliteration": "vesnianka",
+  "ipa": "[ʋesʲˈnʲankɐ]",
+  "part_of_speech": "noun",
+  "meaning": "A spring song, an Eastern Slavic ritual song and dance",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Ukrainian",
+    "native_name": "українська мова",
+    "iso639_3": "ukr",
+    "family_path": [
+      "Indo-European",
+      "Balto-Slavic",
+      "Slavic",
+      "East Slavic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 32 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "UA",
+      "name": "Ukraine",
+      "lat": 49.1,
+      "lon": 31.2
+    }
+  ],
+  "continent": "Europe",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "весна́ + -я́нка",
+      "language": "Ukrainian",
+      "era": "unknown",
+      "note": "From весна́ (vesná, 'spring') + -я́нка (-jánka); alternatively from весня́ний (vesnjányj) + -ка (-ka)."
+    },
+    {
+      "stage": 2,
+      "form": "веснянка",
+      "language": "Ukrainian",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Веснянка (vesnianka) is built on весна́ (vesná), the Ukrainian word for spring. In ethnography it names a spring song, an Eastern Slavic ritual song and dance. The same word has several everyday meanings as well: a freckle, a stonefly, and the plant spring draba or whitlowgrass (Draba verna). Ukrainian is an East Slavic language spoken primarily in Ukraine, where it is the first language of a large majority of Ukrainians. It is written in the Ukrainian alphabet, a variant of the Cyrillic script, and it is more mutually intelligible with Belarusian than with Russian.",
+  "facts": [
+    {
+      "text": "The term vesnianka also means freckle, stonefly, or spring draba in Ukrainian.",
+      "source_url": "https://en.wiktionary.org/wiki/веснянка#Ukrainian"
+    },
+    {
+      "text": "Веснянка is formed from весна́ (vesná, 'spring') with the suffix -я́нка (-jánka).",
+      "source_url": "https://en.wiktionary.org/wiki/веснянка#Ukrainian"
+    },
+    {
+      "text": "Ukrainian is a descendant of Old East Slavic, a language spoken in the medieval state of Kievan Rusʹ.",
+      "source_url": "https://en.wikipedia.org/wiki/Ukrainian language"
+    }
+  ],
+  "related_english": [
+    "freckle",
+    "spring song",
+    "stonefly",
+    "spring draba"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — веснянка",
+      "url": "https://en.wiktionary.org/wiki/веснянка#Ukrainian",
+      "license": "CC BY-SA 4.0",
+      "revid": 91995062
+    },
+    {
+      "title": "Wikipedia — Ukrainian language",
+      "url": "https://en.wikipedia.org/wiki/Ukrainian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384702722
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

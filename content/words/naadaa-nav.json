@@ -1,0 +1,94 @@
+{
+  "id": "naadaa-nav",
+  "word": "naadą́ą́ʼ",
+  "transliteration": "naadą́ą́ʼ",
+  "ipa": "/nɑ̀ːtɑ̃́ːʔ/",
+  "part_of_speech": "noun",
+  "meaning": "corn, maize",
+  "literal_meaning": "enemy's food",
+  "example": null,
+  "language": {
+    "name": "Navajo",
+    "native_name": "Diné bizaad",
+    "iso639_3": "nav",
+    "family_path": [
+      "Na-Dené",
+      "Southern Athabaskan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 170,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "anaaʼ",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "Meaning 'alien, enemy'."
+    },
+    {
+      "stage": 2,
+      "form": "dą́ą́ʼ",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "Meaning 'food'."
+    },
+    {
+      "stage": 3,
+      "form": "naadą́ą́ʼ",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "A compound of anaaʼ and dą́ą́ʼ, literally 'enemy's food'."
+    }
+  ],
+  "culture": "Naadą́ą́ʼ is the Navajo word for corn, or maize. It joins anaaʼ, 'alien, enemy', with dą́ą́ʼ, 'food', so it literally means 'enemy's food'. According to Wiktionary, the name refers to the introduction of corn into the Navajo diet from Pueblo peoples, with whom early Navajos were often in conflict. Navajo, or Diné bizaad, is a Southern Athabaskan language of the Na-Dené family, spoken mainly in the Southwestern United States, especially in the Navajo Nation; almost 170,000 Americans spoke it at home in 2011. Most of its vocabulary is Athabaskan in origin, and its Latin-based spelling was developed in the late 1930s.",
+  "facts": [
+    {
+      "text": "Naadą́ą́ʼ joins anaaʼ ('alien, enemy') and dą́ą́ʼ ('food'), so it literally means 'enemy's food'.",
+      "source_url": "https://en.wiktionary.org/wiki/naadą́ą́ʼ#Navajo"
+    },
+    {
+      "text": "The name refers to the introduction of corn into the Navajo diet from Pueblo peoples, with whom early Navajos were often in conflict.",
+      "source_url": "https://en.wiktionary.org/wiki/naadą́ą́ʼ#Navajo"
+    },
+    {
+      "text": "Navajo is spoken primarily in the Southwestern United States, especially in the Navajo Nation, and is the most widely spoken Native American language north of the Mexico–United States border.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo language"
+    }
+  ],
+  "related_english": [
+    "corn",
+    "maize"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — naadą́ą́ʼ",
+      "url": "https://en.wiktionary.org/wiki/naadą́ą́ʼ#Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 91512126
+    },
+    {
+      "title": "Wikipedia — Navajo language",
+      "url": "https://en.wikipedia.org/wiki/Navajo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386907143
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

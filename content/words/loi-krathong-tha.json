@@ -1,0 +1,95 @@
+{
+  "id": "loi-krathong-tha",
+  "word": "ลอยกระทง",
+  "transliteration": "loi krathong",
+  "ipa": "/lɔːj˧.kra˨˩.tʰoŋ˧/",
+  "part_of_speech": "noun",
+  "meaning": "Loi Krathong (annual festival in Tai cultures, held on a full moon day in the 12th month in the Thai lunar calendar)",
+  "literal_meaning": "to float a small fruit tray",
+  "example": null,
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso639_3": "tha",
+    "family_path": [
+      "Kra–Dai",
+      "Tai"
+    ],
+    "script": "Thai",
+    "speakers_approx": "about 27 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TH",
+      "name": "Thailand",
+      "lat": 15.0,
+      "lon": 101.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "กระทง",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "A small fruit tray made of banana leaves, paper, etc."
+    },
+    {
+      "stage": 2,
+      "form": "ลอย",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "To float."
+    },
+    {
+      "stage": 3,
+      "form": "ลอยกระทง",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "A compound of floating (ลอย) and a small fruit tray (กระทง)."
+    }
+  ],
+  "culture": "The termloi krathong refers to an annual festival in Tai cultures, held on a full moon day in the 12th month of the Thai lunar calendar. The festival involves floating little leaf boats of light on rivers, a practice described as visually striking. Thai is the sole official language of Thailand and is spoken by over 70 million people. It is a tonal and analytic language with a complex orthography. The vocabulary includes many borrowings from Pali, Sanskrit, Mon, and Old Khmer. Central Thai serves as the language of television, education, and media, making it widely understood across different regional dialects in the country.",
+  "facts": [
+    {
+      "text": "Thai is the sole official language of Thailand and is spoken by over 70 million people as of 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "Over half of Thai vocabulary is derived from or borrowed from Pali, Sanskrit, Mon and Old Khmer.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "Loi Krathong is an annual festival in Tai cultures, held on a full moon day in the 12th month in the Thai lunar calendar.",
+      "source_url": "https://en.wiktionary.org/wiki/ลอยกระทง#Thai"
+    }
+  ],
+  "related_english": [
+    "Loi Krathong",
+    "floating festival",
+    "full moon"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ลอยกระทง",
+      "url": "https://en.wiktionary.org/wiki/ลอยกระทง#Thai",
+      "license": "CC BY-SA 4.0",
+      "revid": 87676345
+    },
+    {
+      "title": "Wikipedia — Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386888127
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "dine-nav",
+  "word": "diné",
+  "transliteration": "diné",
+  "ipa": "/tɪ̀nɛ́/",
+  "part_of_speech": "noun",
+  "meaning": "the people; the name the Navajo use for themselves",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Navajo",
+    "native_name": "Diné bizaad",
+    "iso639_3": "nav",
+    "family_path": [
+      "Na-Dené",
+      "Athabaskan",
+      "Southern Athabaskan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 170,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*dəneˑ",
+      "language": "Proto-Athabaskan",
+      "era": "unknown",
+      "note": "The reconstructed ancestor form from which the word derives."
+    },
+    {
+      "stage": 2,
+      "form": "di-",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "A thematic prefix relating to action performed with the arms and legs."
+    },
+    {
+      "stage": 3,
+      "form": "-né",
+      "language": "Navajo",
+      "era": "unknown",
+      "note": "A stem noun meaning 'man' or 'person'."
+    }
+  ],
+  "culture": "Diné means 'person', 'man' or 'the people', and it is the Navajo people's own name for themselves; their language is Diné bizaad. The word comes from Proto-Athabaskan *dəneˑ and is made of the thematic prefix di- and the stem -né, 'man, person'. Related languages have similar words, such as Chipewyan dëné, Dogrib done and Tsuut'ina dìná. The Navajo are an Indigenous people of the Southwestern United States. With more than 427,000 enrolled citizens, the Navajo Nation is the second-largest federally recognized tribe in the country and has the country's largest reservation, covering more than 27,000 square miles of Arizona, Utah and New Mexico.",
+  "facts": [
+    {
+      "text": "The Navajo term for themselves is Diné(h), and their language is called Diné bizaad.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo"
+    },
+    {
+      "text": "The Navajo Nation is the second-largest federally recognized tribe in the United States, with more than 427,414 enrolled tribal citizens as of 2026.",
+      "source_url": "https://en.wikipedia.org/wiki/Navajo"
+    },
+    {
+      "text": "Diné comes from Proto-Athabaskan *dəneˑ; compare Chipewyan dëné, Dogrib done and Tsuut'ina dìná.",
+      "source_url": "https://en.wiktionary.org/wiki/diné#Navajo"
+    }
+  ],
+  "related_english": [
+    "Navajo",
+    "the people"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — diné",
+      "url": "https://en.wiktionary.org/wiki/diné#Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 92504097
+    },
+    {
+      "title": "Wikipedia — Navajo language",
+      "url": "https://en.wikipedia.org/wiki/Navajo language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386907143
+    },
+    {
+      "title": "Wikipedia — Navajo",
+      "url": "https://en.wikipedia.org/wiki/Navajo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389094282
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

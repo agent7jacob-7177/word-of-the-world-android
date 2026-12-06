@@ -1,0 +1,110 @@
+{
+  "id": "lekker-afr",
+  "word": "lekker",
+  "transliteration": "lekker",
+  "ipa": "/ˈlækər/",
+  "part_of_speech": "adjective",
+  "meaning": "Tasty or delicious; more broadly, good, nice or fun.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Afrikaans",
+    "native_name": "Afrikaans",
+    "iso639_3": "afr",
+    "family_path": [
+      "West Germanic",
+      "Dutch"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    },
+    {
+      "country_iso2": "NA",
+      "name": "Namibia",
+      "lat": -22.1,
+      "lon": 17.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "lekken",
+      "language": "Middle Dutch",
+      "era": "unknown",
+      "note": "Middle Dutch verb meaning 'to lick'."
+    },
+    {
+      "stage": 2,
+      "form": "lekker",
+      "language": "Middle Dutch",
+      "era": "unknown",
+      "note": "Middle Dutch adjective (lecker), derived from lekken; akin to German lecker."
+    },
+    {
+      "stage": 3,
+      "form": "lekker",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "The Dutch word that Afrikaans took over."
+    },
+    {
+      "stage": 4,
+      "form": "lekker",
+      "language": "Afrikaans",
+      "era": "late 19th century",
+      "note": "The Afrikaans word; as a noun it also means a sweet."
+    }
+  ],
+  "culture": "Lekker comes from Dutch lekker and Middle Dutch lecker, which was derived from the verb lekken, 'to lick'; it is akin to German lecker. In Afrikaans it first means tasty or delicious, but it is also used for anything good, nice or fun, and on its own as an exclamation, 'yum!'. As a noun, lekker means a sweet or a piece of candy, and also pleasure or enjoyment. Afrikaans is a West Germanic language spoken in South Africa and Namibia, and to a lesser extent in Botswana, Zambia and Zimbabwe. An estimated 90 to 95% of its vocabulary is of Dutch origin.",
+  "facts": [
+    {
+      "text": "Afrikaans emerged during the late 19th century as a fusion of Dutch dialects spoken by Dutch settlers in South Africa since the 17th century and Dutch-based creole languages spoken by Khoisan, Nguni and Coloured peoples.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "The Afrikaans noun lekker (sweets) is a backformation from Dutch lekkers, which was originally a mass noun derived from the partitive form, but was reinterpreted in Afrikaans as a plural.",
+      "source_url": "https://en.wiktionary.org/wiki/lekker#Afrikaans"
+    },
+    {
+      "text": "Lekker comes from Dutch lekker, from Middle Dutch lecker, derived from the verb lekken, 'to lick'.",
+      "source_url": "https://en.wiktionary.org/wiki/lekker#Afrikaans"
+    }
+  ],
+  "related_english": [
+    "tasty",
+    "delicious",
+    "nice",
+    "good",
+    "fun"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lekker",
+      "url": "https://en.wiktionary.org/wiki/lekker#Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 93704712
+    },
+    {
+      "title": "Wikipedia — Afrikaans",
+      "url": "https://en.wikipedia.org/wiki/Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387606588
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

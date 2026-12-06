@@ -1,0 +1,93 @@
+{
+  "id": "aslama-aeb",
+  "word": "عسلامة",
+  "transliteration": "ʕaslāma",
+  "ipa": "[ʕæs.ˈ(s)le̞ː.mə]",
+  "part_of_speech": "interjection",
+  "meaning": "A greeting: hello or hi.",
+  "literal_meaning": "upon safety",
+  "example": null,
+  "language": {
+    "name": "Tunisian Arabic",
+    "native_name": "تونسي",
+    "iso639_3": "aeb",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Arabic",
+      "Maghrebi Arabic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 12.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TN",
+      "name": "Tunisia",
+      "lat": 34.2,
+      "lon": 9.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "عَلى (ʕalā)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Meaning \"upon, with\"."
+    },
+    {
+      "stage": 2,
+      "form": "السّلِامَة (as-salāma)",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Meaning \"the safety\"."
+    },
+    {
+      "stage": 3,
+      "form": "عَالسّلِامَة (ʕās-salāma)",
+      "language": "Tunisian Arabic",
+      "era": "unknown",
+      "note": "A compound form meaning \"upon safety\"."
+    }
+  ],
+  "culture": "ʕaslāma (عسلامة) is a Tunisian Arabic greeting meaning hello, hi or welcome. It comes from ʕās-salāma, which by surface analysis is ʕalā, 'upon, with', plus as-salāma, 'the safety', so it literally means 'upon safety'. Tunisian Arabic is known to its 12.5 million speakers as Tūnsi or Derja, 'common or everyday dialect', to distinguish it from Modern Standard Arabic, the official language of Tunisia. It is part of the Maghrebi Arabic dialect continuum, and its vocabulary, mainly Semitic and Arabic with a Berber, Latin and Neo-Punic substratum, also has loanwords from French, Turkish, Italian and the languages of Spain.",
+  "facts": [
+    {
+      "text": "The greeting ʕaslāma literally means 'upon safety': by surface analysis it is ʕalā ('upon, with') + as-salāma ('the safety').",
+      "source_url": "https://en.wiktionary.org/wiki/عسلامة#Tunisian Arabic"
+    },
+    {
+      "text": "Maltese and Tunisian Arabic have about 30 to 40 per cent spoken mutual intelligibility.",
+      "source_url": "https://en.wikipedia.org/wiki/Tunisian Arabic"
+    }
+  ],
+  "related_english": [
+    "hello",
+    "welcome",
+    "hi"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — عسلامة",
+      "url": "https://en.wiktionary.org/wiki/عسلامة#Tunisian Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 92777201
+    },
+    {
+      "title": "Wikipedia — Tunisian Arabic",
+      "url": "https://en.wikipedia.org/wiki/Tunisian Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389393578
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "maski-tpi",
+  "word": "maski",
+  "transliteration": "maski",
+  "ipa": "/mas.ki/",
+  "part_of_speech": "adverb",
+  "meaning": "it doesn't matter; don't worry about it; no worries",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tok Pisin",
+    "native_name": "Tok Pisin",
+    "iso639_3": "tpi",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PG",
+      "name": "Papua New Guinea",
+      "lat": -6.5,
+      "lon": 145.3
+    }
+  ],
+  "continent": "Oceania",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "por mais que",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "The Portuguese phrase that maski comes from; Malay meski has the same source."
+    }
+  ],
+  "culture": "Maski is how Tok Pisin speakers say 'it doesn't matter', 'don't worry about it' or 'no worries'. It comes from the Portuguese phrase por mais que, which makes it a cognate of Malay meski; it was once thought to come from German macht nichts. Tok Pisin is an English creole and one of the official languages of Papua New Guinea, where it is the most widely used language. Between five and six million people use it to some degree, and many children of parents from different language backgrounds now learn it as their first language.",
+  "facts": [
+    {
+      "text": "The word maski comes from the Portuguese phrase por mais que, making it a cognate of the Malay word meski.",
+      "source_url": "https://en.wiktionary.org/wiki/maski#Tok Pisin"
+    },
+    {
+      "text": "Maski was previously thought to have come from German macht nichts.",
+      "source_url": "https://en.wiktionary.org/wiki/maski#Tok Pisin"
+    }
+  ],
+  "related_english": [
+    "never mind",
+    "it doesn't matter",
+    "no worries"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — maski",
+      "url": "https://en.wiktionary.org/wiki/maski#Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 93904154
+    },
+    {
+      "title": "Wikipedia — Tok Pisin",
+      "url": "https://en.wikipedia.org/wiki/Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126358
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

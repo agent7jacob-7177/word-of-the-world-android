@@ -1,0 +1,92 @@
+{
+  "id": "origami-jpn",
+  "word": "折り紙",
+  "transliteration": "origami",
+  "ipa": "[o̞ɾʲiɡa̠mʲi]",
+  "part_of_speech": "noun",
+  "meaning": "the Japanese art of paper folding",
+  "literal_meaning": "folded paper",
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Japanese",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "折り (ori)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "Stem form of 折(お)る (oru, “to fold”)."
+    },
+    {
+      "stage": 2,
+      "form": "紙 (gami)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "Rendaku form of 紙(かみ) (kami, “paper”)."
+    }
+  ],
+  "culture": "Origami is the traditional Japanese art of folding paper into two- and three-dimensional forms. The term specifically refers to the recreational practice, distinct from ceremonial origami known as origata. Traditional Japanese origami, practiced since the Edo period (1603–1868), often involved less strict conventions regarding paper shape, sometimes allowing cuts or nonsquare starting sheets. While the word has Japanese roots, the practice itself is universal. The best-known model is the Japanese paper crane, created from a square sheet of paper through folding and sculpting techniques without cuts, glue, or markings.",
+  "facts": [
+    {
+      "text": "Origami is the art and technique of folding paper, referring to the two- and three-dimensional forms created in the process.",
+      "source_url": "https://en.wikipedia.org/wiki/Origami"
+    },
+    {
+      "text": "The word origami is a compound of ori (fold) and kami (paper).",
+      "source_url": "https://en.wiktionary.org/wiki/折り紙#Japanese"
+    },
+    {
+      "text": "Traditional Japanese origami has been practiced since the Edo period (1603–1868).",
+      "source_url": "https://en.wikipedia.org/wiki/Origami"
+    }
+  ],
+  "related_english": [
+    "paper folding",
+    "paper craft"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 折り紙",
+      "url": "https://en.wiktionary.org/wiki/折り紙#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 88022858
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389775378
+    },
+    {
+      "title": "Wikipedia — Origami",
+      "url": "https://en.wikipedia.org/wiki/Origami",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384702249
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

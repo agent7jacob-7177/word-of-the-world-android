@@ -1,0 +1,99 @@
+{
+  "id": "misti-ben",
+  "word": "মিষ্টি",
+  "transliteration": "miṣṭi",
+  "ipa": "/miʃʈi/",
+  "part_of_speech": "adjective",
+  "meaning": "sweet; sweets; confections; sweetmeats",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Bengali",
+    "native_name": "বাংলা",
+    "iso639_3": "ben",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan",
+      "Eastern",
+      "Bengali–Assamese"
+    ],
+    "script": "Bengali",
+    "speakers_approx": "about 242 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BD",
+      "name": "Bangladesh",
+      "lat": 23.8,
+      "lon": 90.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "মৃষ্ট (mṛṣṭa)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Meaning 'polished', this is the earlier form from which the Sanskrit word मिष्ट was derived."
+    },
+    {
+      "stage": 2,
+      "form": "मिष्ट (miṣṭa)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "The immediate source borrowed into Bengali, meaning 'sweet' or 'polished'."
+    },
+    {
+      "stage": 3,
+      "form": "মিষ্টি",
+      "language": "Bengali",
+      "era": "unknown",
+      "note": "The modern Bengali word borrowed from Sanskrit, meaning 'sweet' or 'sweets'."
+    }
+  ],
+  "culture": "In Bengali culture, মিষ্টি (misti) refers to both the adjective 'sweet' and the noun for sweets or confections. These traditional sweets are an integral part of social rituals and celebrations. As noted in the category description, sweets are a significant gift that Bengalis bring when sharing good news, symbolizing joy and prosperity. The term encompasses a wide variety of confections, reflecting the rich culinary traditions of the Bengal region, which includes both Bangladesh and the Indian states of West Bengal, Tripura, and parts of Assam. The preparation and exchange of মিষ্টি serve as a tangible expression of hospitality and communal bonding.",
+  "facts": [
+    {
+      "text": "Bengali is primarily spoken by the Bengali people in the Bengal region, including Bangladesh and India's West Bengal, with over 242 million native speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Bengali language"
+    },
+    {
+      "text": "The word মিষ্টি is borrowed from Sanskrit मिष्ट (miṣṭa), which itself comes from the earlier form मृष्ट (mṛṣṭa) meaning 'polished'.",
+      "source_url": "https://en.wiktionary.org/wiki/মিষ্টি#Bengali"
+    },
+    {
+      "text": "Sweets, referred to as মিষ্টি, are a gift that Bengalis bring with good news.",
+      "source_url": "https://en.wiktionary.org/wiki/মিষ্টি#Bengali"
+    }
+  ],
+  "related_english": [
+    "sweet",
+    "sweets",
+    "confections",
+    "sweetmeats"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — মিষ্টি",
+      "url": "https://en.wiktionary.org/wiki/মিষ্টি#Bengali",
+      "license": "CC BY-SA 4.0",
+      "revid": 91542863
+    },
+    {
+      "title": "Wikipedia — Bengali language",
+      "url": "https://en.wikipedia.org/wiki/Bengali language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389239983
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

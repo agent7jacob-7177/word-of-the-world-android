@@ -1,0 +1,86 @@
+{
+  "id": "sampeah-khm",
+  "word": "សំពះ",
+  "transliteration": "sampeah",
+  "ipa": "sṃbḥ",
+  "part_of_speech": "verb",
+  "meaning": "to salute by placing both hands together, palm to palm, in front of the chest with the fingers pointing upward",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Khmer",
+    "native_name": "ខ្មែរ",
+    "iso639_3": "khm",
+    "family_path": [
+      "Austroasiatic"
+    ],
+    "script": "Khmer",
+    "speakers_approx": "about 19 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KH",
+      "name": "Cambodia",
+      "lat": 12.7,
+      "lon": 104.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "សំពះ",
+      "language": "Khmer",
+      "era": "unknown",
+      "note": "Compare with Old Javanese sĕmbah."
+    }
+  ],
+  "culture": "Sampeah is a Cambodian greeting and gesture of respect based on the Indian Añjali Mudrā used in namasté. It involves placing palms together in a prayer-like fashion while bowing slightly. The gesture is used for greeting, thanking, or apologizing. The level of respect shown depends on the height of the hands and the depth of the bow, with higher hands and lower bows indicating greater respect. It is particularly important when addressing elders or praying to the Buddha. The word is heavily influenced by Indian Hindu and Buddhist culture, which propagated to Southeast Asia through the Indosphere of Greater India. When greeting someone, the phrase chumréab suŏr is often spoken, while chumréab léa is used when saying goodbye.",
+  "facts": [
+    {
+      "text": "Sampeah is a Cambodian greeting or way of showing respect based on the Indian Añjali Mudrā used in namasté.",
+      "source_url": "https://en.wikipedia.org/wiki/Sampeah"
+    },
+    {
+      "text": "The word sampeah is part of Khmer culture, which is heavily influenced by Indian Hindu and Buddhist culture propagated to Southeast Asia.",
+      "source_url": "https://en.wikipedia.org/wiki/Sampeah"
+    },
+    {
+      "text": "The sampeah gesture involves placing both hands together, palm to palm, in front of the chest with the fingers pointing upward.",
+      "source_url": "https://en.wiktionary.org/wiki/សំពះ#Khmer"
+    }
+  ],
+  "related_english": [
+    "greeting",
+    "salute",
+    "respect"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — សំពះ",
+      "url": "https://en.wiktionary.org/wiki/សំពះ#Khmer",
+      "license": "CC BY-SA 4.0",
+      "revid": 85403873
+    },
+    {
+      "title": "Wikipedia — Khmer language",
+      "url": "https://en.wikipedia.org/wiki/Khmer language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389760531
+    },
+    {
+      "title": "Wikipedia — Sampeah",
+      "url": "https://en.wikipedia.org/wiki/Sampeah",
+      "license": "CC BY-SA 4.0",
+      "revid": 1342444765
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

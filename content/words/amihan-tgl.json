@@ -1,0 +1,96 @@
+{
+  "id": "amihan-tgl",
+  "word": "amihan",
+  "transliteration": "amihan",
+  "ipa": "/ʔaˈmihan/",
+  "part_of_speech": "noun",
+  "meaning": "northeast monsoon",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tagalog",
+    "native_name": "Tagalog",
+    "iso639_3": "tgl",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin, Baybayin",
+    "speakers_approx": "about 33 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 11.8,
+      "lon": 122.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*qamiS-an",
+      "language": "Proto-Austronesian",
+      "era": "unknown",
+      "note": "The ultimate source of the word."
+    },
+    {
+      "stage": 2,
+      "form": "*qamihan",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "An intermediate stage inherited from Proto-Austronesian."
+    },
+    {
+      "stage": 3,
+      "form": "amihan",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": "The modern Tagalog word, inherited from Proto-Malayo-Polynesian."
+    }
+  ],
+  "culture": "In the Philippines, amihan refers to the season dominated by prevailing northeast winds or the northeast monsoon. This weather pattern typically begins in mid- to late October or November and ends in March or early to mid-April. It is characterized by moderate temperatures and little or no rainfall in the central and western parts of Luzon and Visayas, though it brings drizzling rainfall and squalls to the east coast of Luzon. The transition between the amihan season and the subsequent habagat (southwest monsoon) season is marked by a switch in wind direction, which often occurs abruptly overnight. This seasonal shift is a significant indicator of changing weather patterns for the population.",
+  "facts": [
+    {
+      "text": "Amihan refers to the season dominated by prevailing northeast winds or the northeast monsoon in the Philippines.",
+      "source_url": "https://en.wikipedia.org/wiki/Amihan"
+    },
+    {
+      "text": "The amihan weather pattern typically begins in mid- to late October or November and ends in March or early to mid-April.",
+      "source_url": "https://en.wikipedia.org/wiki/Amihan"
+    }
+  ],
+  "related_english": [
+    "northeast monsoon"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — amihan",
+      "url": "https://en.wiktionary.org/wiki/amihan#Tagalog",
+      "license": "CC BY-SA 4.0",
+      "revid": 93487890
+    },
+    {
+      "title": "Wikipedia — Tagalog language",
+      "url": "https://en.wikipedia.org/wiki/Tagalog language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389635168
+    },
+    {
+      "title": "Wikipedia — Amihan",
+      "url": "https://en.wikipedia.org/wiki/Amihan",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387926301
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

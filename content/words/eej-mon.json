@@ -1,0 +1,88 @@
+{
+  "id": "eej-mon",
+  "word": "ээж",
+  "transliteration": "eej",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "mother; mom",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mongolian",
+    "native_name": "Монгол хэл",
+    "iso639_3": "mon",
+    "family_path": [
+      "Mongolic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 5.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MN",
+      "name": "Mongolia",
+      "lat": 46.8,
+      "lon": 102.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*eji",
+      "language": "Proto-Mongolic",
+      "era": "unknown",
+      "note": "The word derives from the reconstructed Proto-Mongolic form *eji."
+    },
+    {
+      "form": "ээж",
+      "language": "Mongolian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word ээж (eej) is the standard Mongolian term for mother, reflecting the central role of family in Mongolian society. It is cognate with related terms in other Mongolic languages, such as Buryat эжы (ežy) and Kalmyk ээҗ (eej), highlighting the linguistic connections across the Mongolic language family. Mongolian is the principal language of the Mongolic family, originating in the Mongolian Plateau, and is spoken by ethnic Mongols in modern Mongolia and surrounding parts of East, Central, and North Asia. It serves as the official language of Mongolia and the Chinese autonomous region of Inner Mongolia, with additional recognition in Xinjiang, Qinghai, and Buryatia. The language is known for its vowel harmony and complex syllabic structure, typical of agglutinative languages.",
+  "facts": [
+    {
+      "text": "Mongolian is the principal language of the Mongolic language family that originated in the Mongolian Plateau.",
+      "source_url": "https://en.wikipedia.org/wiki/Mongolian language"
+    },
+    {
+      "text": "The number of speakers across all its dialects may be 5–6 million, including the vast majority of the residents of Mongolia and many of the ethnic Mongol residents of the Inner Mongolia of China.",
+      "source_url": "https://en.wikipedia.org/wiki/Mongolian language"
+    },
+    {
+      "text": "Mongolian is cognate with Buryat эжы (ežy) and Kalmyk ээҗ (eej).",
+      "source_url": "https://en.wiktionary.org/wiki/ээж#Mongolian"
+    }
+  ],
+  "related_english": [
+    "mom",
+    "mother"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ээж",
+      "url": "https://en.wiktionary.org/wiki/ээж#Mongolian",
+      "license": "CC BY-SA 4.0",
+      "revid": 77624508
+    },
+    {
+      "title": "Wikipedia — Mongolian language",
+      "url": "https://en.wikipedia.org/wiki/Mongolian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389262264
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

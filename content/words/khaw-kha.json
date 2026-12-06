@@ -1,0 +1,85 @@
+{
+  "id": "khaw-kha",
+  "word": "khaw",
+  "transliteration": "khaw",
+  "ipa": "/kʰaw/",
+  "part_of_speech": "noun",
+  "meaning": "rice; uncooked rice",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Khasi",
+    "native_name": "Ka Ktien Khasi",
+    "iso639_3": "kha",
+    "family_path": [
+      "Austroasiatic",
+      "Khasic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*rk(aw)ʔ",
+      "language": "Proto-Austroasiatic",
+      "era": "unknown",
+      "note": "Meaning 'husked rice'. This is the inherited root from which Khaw is derived."
+    },
+    {
+      "form": "khaw",
+      "language": "Khasi",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word khaw refers to rice, a staple food in the region. Khasi is an Austroasiatic language spoken by just over a million people, primarily the Khasi people in the state of Meghalaya in north-east India. The language belongs to the Khasic group within the Austroasiatic family. While Khasi is currently written using the Latin script, historical attempts in the first half of the 19th century to write it using the Bengali-Assamese script were largely unsuccessful. The linguistic connection between Khaw and other Austroasiatic words for rice, such as Vietnamese gạo, highlights the ancient agricultural vocabulary shared across this language family.",
+  "facts": [
+    {
+      "text": "Khaw is inherited from Proto-Austroasiatic *rk(aw)ʔ meaning 'husked rice'.",
+      "source_url": "https://en.wiktionary.org/wiki/khaw#Khasi"
+    },
+    {
+      "text": "Khaw is related to Vietnamese gạo, Muong cáo, and Khmer អង្ករ.",
+      "source_url": "https://en.wiktionary.org/wiki/khaw#Khasi"
+    }
+  ],
+  "related_english": [
+    "rice",
+    "uncooked rice"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — khaw",
+      "url": "https://en.wiktionary.org/wiki/khaw#Khasi",
+      "license": "CC BY-SA 4.0",
+      "revid": 89035435
+    },
+    {
+      "title": "Wikipedia — Khasi language",
+      "url": "https://en.wikipedia.org/wiki/Khasi language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386202295
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

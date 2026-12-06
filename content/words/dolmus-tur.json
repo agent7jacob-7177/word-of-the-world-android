@@ -1,0 +1,102 @@
+{
+  "id": "dolmus-tur",
+  "word": "dolmuş",
+  "transliteration": "dolmuş",
+  "ipa": "[dɔɫˈmʊʃ]",
+  "part_of_speech": "noun",
+  "meaning": "A shared minibus or share taxi in Turkey and Northern Cyprus that runs on set routes within and between cities.",
+  "literal_meaning": "filled up",
+  "example": null,
+  "language": {
+    "name": "Turkish",
+    "native_name": "Türkçe",
+    "iso639_3": "tur",
+    "family_path": [
+      "Turkic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 90 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TR",
+      "name": "Turkey",
+      "lat": 39.1,
+      "lon": 35.1
+    },
+    {
+      "country_iso2": "CY",
+      "name": "Northern Cyprus",
+      "lat": 34.9,
+      "lon": 33.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "dolmak",
+      "language": "Turkish",
+      "era": "unknown",
+      "note": "The verb meaning 'to fill up'."
+    },
+    {
+      "stage": 2,
+      "form": "-muş",
+      "language": "Turkish",
+      "era": "unknown",
+      "note": "The suffix forming the past participle."
+    },
+    {
+      "stage": 3,
+      "form": "dolmuş",
+      "language": "Turkish",
+      "era": "unknown",
+      "note": "The modern word, named because the vehicle departs when filled with passengers."
+    }
+  ],
+  "culture": "The word dolmuş refers to a common form of public transport in Turkey and Northern Cyprus. It describes a shared minibus or share taxi that operates on set routes within and between cities. The name is derived from the Turkish verb dolmak, meaning 'to fill up', combined with the suffix -muş. This etymology reflects the operational practice where the vehicle departs only when it is filled with passengers. Turkish is the national language of Turkey and one of the official languages of Cyprus, spoken by approximately 90 million people. It is the most widely spoken Turkic language and features a Latin script, vowel harmony, and a subject-object-verb word order.",
+  "facts": [
+    {
+      "text": "In Turkey and Northern Cyprus, a dolmuş is a share taxi that runs set routes within and between cities.",
+      "source_url": "https://en.wikipedia.org/wiki/Dolmuş"
+    },
+    {
+      "text": "The word dolmuş is named so because the vehicle departs when filled with passengers, derived from dolmak ('to fill up') and the suffix -muş.",
+      "source_url": "https://en.wiktionary.org/wiki/dolmuş#Turkish"
+    }
+  ],
+  "related_english": [
+    "dolmus",
+    "shared minibus",
+    "share taxi"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — dolmuş",
+      "url": "https://en.wiktionary.org/wiki/dolmuş#Turkish",
+      "license": "CC BY-SA 4.0",
+      "revid": 92246699
+    },
+    {
+      "title": "Wikipedia — Turkish language",
+      "url": "https://en.wikipedia.org/wiki/Turkish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388113903
+    },
+    {
+      "title": "Wikipedia — Dolmuş",
+      "url": "https://en.wikipedia.org/wiki/Dolmuş",
+      "license": "CC BY-SA 4.0",
+      "revid": 1378541395
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

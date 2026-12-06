@@ -1,0 +1,88 @@
+{
+  "id": "fundi-swh",
+  "word": "fundi",
+  "transliteration": "fundi",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A craftsman or artisan.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3,
+      "lon": 34.8
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -17.2,
+      "lon": 35.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "fundi",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "Compare Swahili -funza."
+    }
+  ],
+  "culture": "Fundi is the Swahili word for a craftsman or artisan; Wiktionary compares it with the Swahili form -funza but gives no further history. Swahili, or Kiswahili, is a Bantu language first spoken by the Swahili people along the East African coast and nearby islands, mainly in Tanzania, Kenya and Mozambique. It is now a lingua franca across the African Great Lakes region and East and Southern Africa, one of the three official languages of the East African Community, and a working language of the African Union.",
+  "facts": [
+    {
+      "text": "Fundi means a craftsman or artisan; Wiktionary compares it with the Swahili form -funza.",
+      "source_url": "https://en.wiktionary.org/wiki/fundi#Swahili"
+    },
+    {
+      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, including the name of the language itself.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    }
+  ],
+  "related_english": [
+    "craftsman",
+    "artisan"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — fundi",
+      "url": "https://en.wiktionary.org/wiki/fundi#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 93696101
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

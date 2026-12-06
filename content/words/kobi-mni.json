@@ -1,0 +1,102 @@
+{
+  "id": "kobi-mni",
+  "word": "ꯀꯣꯕꯤ",
+  "transliteration": "kobi",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "cabbage (the vegetable)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Manipuri",
+    "native_name": "ꯃꯩꯇꯩꯂꯣꯟ",
+    "iso639_3": "mni",
+    "family_path": [
+      "Tibeto-Burman"
+    ],
+    "script": "Meetei Mayek",
+    "speakers_approx": "about 1.76 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "caulis",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "Meaning 'stalk, stem'."
+    },
+    {
+      "stage": 2,
+      "form": "couve",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Meaning 'cabbage'."
+    },
+    {
+      "stage": 3,
+      "form": "কবি",
+      "language": "Assamese",
+      "era": "unknown",
+      "note": "Borrowed from Portuguese."
+    },
+    {
+      "stage": 4,
+      "form": "ꯀꯣꯕꯤ",
+      "language": "Manipuri",
+      "era": "unknown",
+      "note": "Borrowed from Assamese."
+    }
+  ],
+  "culture": "Kobi is a Manipuri word for cabbage; it can also mean beetle. Manipuri borrowed it from Assamese kobi, which came from Portuguese couve, 'cabbage', itself from Latin caulis, 'stalk, stem'. Related words include Hindi and Punjabi gobhī, Marathi kobī and Bengali kopi. Meitei, also known as Manipuri, is a Tibeto-Burman language of northeast India: the official language and lingua franca of Manipur and an additional official language in four districts of Assam. It had 1.76 million native speakers in India at the 2011 census, and it is one of only four Tibeto-Burman languages with an old written tradition.",
+  "facts": [
+    {
+      "text": "The word ꯀꯣꯕꯤ (kobi) is borrowed from Assamese কবি, which itself comes from the Portuguese word couve meaning cabbage, ultimately derived from the Latin caulis meaning stalk or stem.",
+      "source_url": "https://en.wiktionary.org/wiki/ꯀꯣꯕꯤ#Manipuri"
+    },
+    {
+      "text": "Kobi is a cognate of Hindi gobhī, Punjabi gobhī, Marathi kobī and Bengali kopi.",
+      "source_url": "https://en.wiktionary.org/wiki/ꯀꯣꯕꯤ#Manipuri"
+    },
+    {
+      "text": "Meitei is the most widely-spoken Tibeto-Burman language of India and the third most widely spoken language of northeast India after Assamese and Bengali.",
+      "source_url": "https://en.wikipedia.org/wiki/Meitei language"
+    }
+  ],
+  "related_english": [
+    "cabbage",
+    "beetle"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ꯀꯣꯕꯤ",
+      "url": "https://en.wiktionary.org/wiki/ꯀꯣꯕꯤ#Manipuri",
+      "license": "CC BY-SA 4.0",
+      "revid": 78264004
+    },
+    {
+      "title": "Wikipedia — Meitei language",
+      "url": "https://en.wikipedia.org/wiki/Meitei language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387722407
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "id": "verrilai-tam",
+  "word": "வெற்றிலை",
+  "transliteration": "veṟṟilai",
+  "ipa": "/ʋerːɪlɐɪ̯/",
+  "part_of_speech": "noun",
+  "meaning": "A betel leaf, the leaf of the betel pepper creeper (Piper betle).",
+  "literal_meaning": "plain leaf",
+  "example": null,
+  "language": {
+    "name": "Tamil",
+    "native_name": "தமிழ்",
+    "iso639_3": "tam",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Tamil",
+    "speakers_approx": "about 79 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "வெற்று (veṟṟu)",
+      "language": "Tamil",
+      "era": "unknown",
+      "note": "Meaning 'plain'."
+    },
+    {
+      "stage": 2,
+      "form": "இலை (ilai)",
+      "language": "Tamil",
+      "era": "unknown",
+      "note": "Meaning 'leaf'."
+    }
+  ],
+  "culture": "Veṟṟilai (வெற்றிலை) is the Tamil word for the betel leaf, and also for the betel pepper creeper itself (Piper betle). It is built from veṟṟu, 'plain', and ilai, 'leaf', so it literally means 'plain leaf'. Malayalam has a cognate, veṟṟila. Tamil is a Dravidian language spoken by the Tamil people of South Asia, who are concentrated in Tamil Nadu and Pondicherry in India and in the Northern and Eastern Provinces of Sri Lanka. Tamil script evolved from Tamil Brahmi, and later the vatteluttu script was used until the current script was standardized.",
+  "facts": [
+    {
+      "text": "The word வெற்றிலை (veṟṟilai) is a compound of வெற்று (veṟṟu, meaning 'plain') and இலை (ilai, meaning 'leaf').",
+      "source_url": "https://en.wiktionary.org/wiki/வெற்றிலை#Tamil"
+    },
+    {
+      "text": "Tamil is one of the longest-surviving classical languages in the world, attested since c. 300 BCE.",
+      "source_url": "https://en.wikipedia.org/wiki/Tamil language"
+    }
+  ],
+  "related_english": [
+    "betel leaf",
+    "betel pepper"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — வெற்றிலை",
+      "url": "https://en.wiktionary.org/wiki/வெற்றிலை#Tamil",
+      "license": "CC BY-SA 4.0",
+      "revid": 95723267
+    },
+    {
+      "title": "Wikipedia — Tamil language",
+      "url": "https://en.wikipedia.org/wiki/Tamil language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387771952
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

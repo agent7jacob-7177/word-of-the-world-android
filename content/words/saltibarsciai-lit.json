@@ -1,0 +1,93 @@
+{
+  "id": "saltibarsciai-lit",
+  "word": "šaltibarščiai",
+  "transliteration": "šaltibarščiai",
+  "ipa": "[ʃɐlʲˈtʲɪbɐrʲʃʲt͡ʃʲɛɪ]",
+  "part_of_speech": "noun",
+  "meaning": "cold borscht (a traditional soup made of beetroot)",
+  "literal_meaning": "cold borscht",
+  "example": null,
+  "language": {
+    "name": "Lithuanian",
+    "native_name": "lietuvių kalba",
+    "iso639_3": "lit",
+    "family_path": [
+      "Indo-European",
+      "Baltic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 4.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "LT",
+      "name": "Lithuania",
+      "lat": 55.3,
+      "lon": 23.9
+    }
+  ],
+  "continent": "Europe",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "šalti",
+      "language": "Lithuanian",
+      "era": "unknown",
+      "note": "Meaning 'cold'."
+    },
+    {
+      "stage": 2,
+      "form": "barščiai",
+      "language": "Lithuanian",
+      "era": "unknown",
+      "note": "Meaning 'borscht'."
+    }
+  ],
+  "culture": "Šaltibarščiai means 'cold borscht', from šalti, 'cold', and barščiai, 'borscht'. It is the Lithuanian form of cold beet soup, a summer soup found in the cuisines of Belarus, Lithuania, Latvia, Poland and Ukraine. The soup is historically associated with the Grand Duchy of Lithuania and the later Polish–Lithuanian Commonwealth, where cold sour soups were common from the nobility to the peasants. In modern Lithuanian cuisine the beetroot-and-kefir version is especially prominent and is widely regarded as one of the country's best-known summer dishes.",
+  "facts": [
+    {
+      "text": "Neighbouring cuisines have their own names for cold beet soup: Belarusian chaladnik, Latvian aukstā zupa ('cold soup') and Polish chłodnik litewski ('Lithuanian cold soup').",
+      "source_url": "https://en.wikipedia.org/wiki/Cold beet soup"
+    },
+    {
+      "text": "Since 2023, an annual cold beet soup festival has been held in Vilnius, reflecting the importance of šaltibarščiai in Lithuanian food culture.",
+      "source_url": "https://en.wikipedia.org/wiki/Cold beet soup"
+    },
+    {
+      "text": "Lithuanian is an East Baltic language belonging to the Baltic branch of the Indo-European language family, written in a Latin script, with approximately 2.8 million native speakers in Lithuania and about 1.5 million speakers elsewhere.",
+      "source_url": "https://en.wikipedia.org/wiki/Lithuanian language"
+    }
+  ],
+  "related_english": [
+    "cold borscht",
+    "cold beet soup"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — šaltibarščiai",
+      "url": "https://en.wiktionary.org/wiki/šaltibarščiai#Lithuanian",
+      "license": "CC BY-SA 4.0",
+      "revid": 96117967
+    },
+    {
+      "title": "Wikipedia — Lithuanian language",
+      "url": "https://en.wikipedia.org/wiki/Lithuanian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388895283
+    },
+    {
+      "title": "Wikipedia — Cold beet soup",
+      "url": "https://en.wikipedia.org/wiki/Cold beet soup",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383729153
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "bonjou-hat",
+  "word": "bonjou",
+  "transliteration": "bonjou",
+  "ipa": "/bɔ̃ʒu/",
+  "part_of_speech": "interjection",
+  "meaning": "Hello, a greeting",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Haitian Creole",
+    "native_name": "kreyòl ayisyen",
+    "iso639_3": "hat",
+    "family_path": [
+      "French Creole",
+      "Circum-Caribbean French"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 13 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HT",
+      "name": "Haiti",
+      "lat": 18.9,
+      "lon": -72.7
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bonjour",
+      "language": "French",
+      "era": "unknown",
+      "note": "The word bonjou is derived directly from the French word bonjour, meaning hello."
+    },
+    {
+      "form": "bonjou",
+      "language": "Haitian Creole",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Bonjou is the Haitian Creole word for hello, pronounced /bɔ̃ʒu/. It comes from French bonjour, 'hello', like much of the language's vocabulary, which largely derives from 18th-century French. Haitian Creole's grammar, however, is that of a West African Volta–Congo language branch, particularly the Fongbe and Igbo languages, and it is not mutually intelligible with standard French. Haitian Creole is one of the two official languages of Haiti, along with French, and is the native language of the vast majority of the population.",
+  "facts": [
+    {
+      "text": "The Haitian Creole greeting bonjou comes from French bonjour, meaning 'hello'.",
+      "source_url": "https://en.wiktionary.org/wiki/bonjou#Haitian Creole"
+    },
+    {
+      "text": "Haitian Creole is spoken by over 13 million people worldwide, primarily Haitian citizens and the Haitian diaspora.",
+      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
+    }
+  ],
+  "related_english": [
+    "hello"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bonjou",
+      "url": "https://en.wiktionary.org/wiki/bonjou#Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 94176384
+    },
+    {
+      "title": "Wikipedia — Haitian Creole",
+      "url": "https://en.wikipedia.org/wiki/Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389419983
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

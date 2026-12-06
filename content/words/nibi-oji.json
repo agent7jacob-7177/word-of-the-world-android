@@ -1,0 +1,91 @@
+{
+  "id": "nibi-oji",
+  "word": "nibi",
+  "transliteration": "nibi",
+  "ipa": "/nɪˈbɪ/",
+  "part_of_speech": "noun",
+  "meaning": "Water (the liquid)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Ojibwe",
+    "native_name": "Ojibwemowin",
+    "iso639_3": "oji",
+    "family_path": [
+      "Algic",
+      "Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 61.5,
+      "lon": -98.1
+    }
+  ],
+  "continent": "North America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*nepiʔi",
+      "language": "Proto-Algic",
+      "era": "unknown",
+      "note": "Meaning 'water'."
+    },
+    {
+      "stage": 2,
+      "form": "*nepyi",
+      "language": "Proto-Algonquian",
+      "era": "unknown",
+      "note": "Inherited from Proto-Algic."
+    },
+    {
+      "stage": 3,
+      "form": "nibi",
+      "language": "Ojibwe",
+      "era": "unknown",
+      "note": "Modern form inherited from Proto-Algonquian."
+    }
+  ],
+  "culture": "Nibi is the Ojibwe word for water, and its roots go back through Proto-Algonquian to Proto-Algic. Ojibwe, also called Ojibwemowin or Anishinaabemowin, is an Algonquian language. It is spoken in Canada from southwestern Quebec through Ontario and Manitoba into parts of Saskatchewan, with outlying communities in Alberta, and in the United States from Michigan to Wisconsin and Minnesota, with communities in North Dakota and Montana. Its dialects have local names and often their own writing systems; no single dialect is the most prestigious, and no writing system covers them all. In Hayward, Wisconsin, an immersion school teaches children in Ojibwe only.",
+  "facts": [
+    {
+      "text": "Nibi is inherited from Proto-Algonquian *nepyi, from Proto-Algic *nepiʔi, 'water'.",
+      "source_url": "https://en.wiktionary.org/wiki/nibi#Ojibwe"
+    },
+    {
+      "text": "The aggregated dialects of Ojibwemowin comprise the second most commonly spoken First Nations language in Canada (after Cree), and the fourth most widely spoken Native American language in the United States or Canada.",
+      "source_url": "https://en.wikipedia.org/wiki/Ojibwe language"
+    }
+  ],
+  "related_english": [
+    "water"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — nibi",
+      "url": "https://en.wiktionary.org/wiki/nibi#Ojibwe",
+      "license": "CC BY-SA 4.0",
+      "revid": 92473173
+    },
+    {
+      "title": "Wikipedia — Ojibwe language",
+      "url": "https://en.wikipedia.org/wiki/Ojibwe language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126422
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

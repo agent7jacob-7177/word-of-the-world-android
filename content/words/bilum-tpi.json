@@ -1,0 +1,76 @@
+{
+  "id": "bilum-tpi",
+  "word": "bilum",
+  "transliteration": "bilum",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A bag made of net",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tok Pisin",
+    "native_name": "Tok Pisin",
+    "iso639_3": "tpi",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PG",
+      "name": "Papua New Guinea",
+      "lat": -6.5,
+      "lon": 145.3
+    }
+  ],
+  "continent": "Oceania",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bilum",
+      "language": "Tolai",
+      "era": "unknown",
+      "note": "Borrowed from the Tolai language."
+    }
+  ],
+  "culture": "Bilum is the Tok Pisin word for a bag made of net, and Tok Pisin took the word from Tolai. Tok Pisin is an English creole spoken throughout Papua New Guinea, where it is one of the official languages and the most widely used. Between five and six million people use it to some degree. Many children now learn it as their first language, and urban families in particular, as well as the families of police and defence force members, often speak Tok Pisin among themselves.",
+  "facts": [
+    {
+      "text": "The word bilum in Tok Pisin comes from Tolai.",
+      "source_url": "https://en.wiktionary.org/wiki/bilum#Tok Pisin"
+    },
+    {
+      "text": "Over the decades, Tok Pisin has increasingly overtaken Hiri Motu as the dominant lingua franca among town-dwellers in Papua New Guinea.",
+      "source_url": "https://en.wikipedia.org/wiki/Tok Pisin"
+    }
+  ],
+  "related_english": [
+    "string bag",
+    "net bag"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bilum",
+      "url": "https://en.wiktionary.org/wiki/bilum#Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 90680645
+    },
+    {
+      "title": "Wikipedia — Tok Pisin",
+      "url": "https://en.wikipedia.org/wiki/Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126358
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

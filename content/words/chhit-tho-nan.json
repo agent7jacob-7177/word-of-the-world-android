@@ -1,0 +1,109 @@
+{
+  "id": "chhit-tho-nan",
+  "word": "𨑨迌",
+  "transliteration": "chhit-thô",
+  "ipa": "/t͡sʰit̚³²⁻⁴ tʰɤ²³/",
+  "part_of_speech": "verb",
+  "meaning": "To have fun or hang out, spending time socially with friends",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hokkien",
+    "native_name": "Hokkien",
+    "iso639_3": "nan",
+    "family_path": [
+      "Sinitic",
+      "Chinese"
+    ],
+    "script": "Han",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "TW",
+      "name": "Taiwan",
+      "lat": 23.7,
+      "lon": 121.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "客佻",
+      "language": "Eastern Min",
+      "era": "unknown",
+      "note": "Related to Eastern Min 客佻 (káh-dièu)."
+    },
+    {
+      "stage": 2,
+      "form": "躑躅",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "Possibly related to 躑躅 (OC *deɡ doɡ)."
+    },
+    {
+      "stage": 3,
+      "form": "躊躇",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "Possibly related to 躊躇 (OC *du da)."
+    },
+    {
+      "stage": 4,
+      "form": "踟躕",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "Possibly related to 踟躕 (OC *de do)."
+    },
+    {
+      "stage": 5,
+      "form": "彳亍",
+      "language": "Chinese",
+      "era": "unknown",
+      "note": "Possibly related to 彳亍 (OC *tʰeɡ toɡs/tʰoɡ)."
+    }
+  ],
+  "culture": "𨑨迌 (chhit-thô) is the Hokkien way to say 'to play' or 'to have a good time', and it also covers spending time with friends, much like English 'hang out'. In Taiwanese Hokkien it can mean 'for fun', or describe something informal or unofficial. Its origin is uncertain: Wiktionary relates it to Eastern Min 客佻 (káh-dièu) and possibly to several old Chinese words. The pronunciation varies by place, from chhit-thô in General Taiwanese, Xiamen and Singapore to thit-thô in Quanzhou and tit-thiô in Longyan, and Teochew speakers say tig4 to5. Hokkien is a Southern Min variety of Chinese, native to southern Fujian and Taiwan.",
+  "facts": [
+    {
+      "text": "In Taiwanese Hokkien, 𨑨迌 can also mean 'for fun' or 'informal, unofficial'.",
+      "source_url": "https://en.wiktionary.org/wiki/𨑨迌#Chinese"
+    },
+    {
+      "text": "In Mainland China Hokkien, 𨑨迌 can mean to practise or to study intensively.",
+      "source_url": "https://en.wiktionary.org/wiki/𨑨迌#Chinese"
+    },
+    {
+      "text": "In maritime Southeast Asia, Hokkien historically served as the lingua franca amongst overseas Chinese communities due to the prominence of Hokkien sailors in the Nanyang maritime trade networks since the Ming dynasty.",
+      "source_url": "https://en.wikipedia.org/wiki/Hokkien"
+    }
+  ],
+  "related_english": [
+    "to hang out",
+    "to play",
+    "to have fun"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 𨑨迌",
+      "url": "https://en.wiktionary.org/wiki/𨑨迌#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 96080563
+    },
+    {
+      "title": "Wikipedia — Hokkien",
+      "url": "https://en.wikipedia.org/wiki/Hokkien",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387139975
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

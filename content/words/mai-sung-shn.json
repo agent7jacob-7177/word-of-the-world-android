@@ -1,0 +1,91 @@
+{
+  "id": "mai-sung-shn",
+  "word": "မႂ်ႇသုင်",
+  "transliteration": "mai sung",
+  "ipa": "/maɰ˩.sʰuŋ˨˦/",
+  "part_of_speech": "interjection",
+  "meaning": "hello, used as a greeting; to be progressive, advanced (as in status, well-being)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Shan",
+    "native_name": "Shan",
+    "iso639_3": "shn",
+    "family_path": [
+      "Kra–Dai"
+    ],
+    "script": "Myanmar",
+    "speakers_approx": "about 4.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MM",
+      "name": "Myanmar",
+      "lat": 21.0,
+      "lon": 96.5
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "မႂ်ႇ",
+      "language": "Shan",
+      "era": "unknown",
+      "note": "The first component of the compound."
+    },
+    {
+      "stage": 2,
+      "form": "သုင်",
+      "language": "Shan",
+      "era": "unknown",
+      "note": "The second component of the compound."
+    }
+  ],
+  "culture": "The Shan greeting မႂ်ႇသုင် (mai sung) carries a wish for the addressee to experience newness and rising, reflecting values of progress and improved well-being. Shan is a Kra–Dai language related to Thai, spoken primarily in Shan State, Myanmar, with smaller communities in Thailand, Laos, and other neighboring regions. The language features five tones plus a sixth for emphasis, distinguishing it from Thai despite their relationship. Many speakers use local dialects alongside the language of trading partners, highlighting the region's diverse linguistic landscape.",
+  "facts": [
+    {
+      "text": "Shan is the native language of the Shan people and is mostly spoken in Shan State, Myanmar.",
+      "source_url": "https://en.wikipedia.org/wiki/Shan language"
+    },
+    {
+      "text": "In 2019, Ethnologue estimated there were 3.3 million Shan speakers, including 3.2 million in Myanmar.",
+      "source_url": "https://en.wikipedia.org/wiki/Shan language"
+    },
+    {
+      "text": "Shan is a member of the Kra–Dai language family and is related to Thai.",
+      "source_url": "https://en.wikipedia.org/wiki/Shan language"
+    },
+    {
+      "text": "The word မႂ်ႇသုင် is used as a greeting and means to be progressive or advanced in status and well-being.",
+      "source_url": "https://en.wiktionary.org/wiki/မႂ်ႇသုင်#Shan"
+    }
+  ],
+  "related_english": [
+    "hello",
+    "progressive",
+    "advanced"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — မႂ်ႇသုင်",
+      "url": "https://en.wiktionary.org/wiki/မႂ်ႇသုင်#Shan",
+      "license": "CC BY-SA 4.0",
+      "revid": 80237592
+    },
+    {
+      "title": "Wikipedia — Shan language",
+      "url": "https://en.wikipedia.org/wiki/Shan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1383910118
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "ahu-rap",
+  "word": "ahu",
+  "transliteration": "ahu",
+  "ipa": "/ˈa.hu/",
+  "part_of_speech": "noun",
+  "meaning": "A stone platform on which a statue stands, especially a mo'ai",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Rapa Nui",
+    "native_name": "Rapa Nui",
+    "iso639_3": "rap",
+    "family_path": [
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 800"
+  },
+  "regions": [
+    {
+      "country_iso2": "CL",
+      "name": "Chile",
+      "lat": -39.0,
+      "lon": -71.5
+    }
+  ],
+  "continent": "Oceania",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*qafu",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "Meaning 'heap'."
+    },
+    {
+      "stage": 2,
+      "form": "ahu",
+      "language": "Rapa Nui",
+      "era": "unknown",
+      "note": "Modern descendant of Proto-Polynesian *qafu."
+    }
+  ],
+  "culture": "In Rapa Nui, an ahu is a stone platform on which a statue stands, especially a mo'ai. The word comes from Proto-Polynesian *qafu, 'heap', and related words elsewhere in Polynesia carry the same idea: Hawaiian ahu means 'altar' and Māori ahu means 'to heap up'. Rapa Nui is an Eastern Polynesian language spoken on Easter Island, also called Rapa Nui, a special territory of Chile. It is a minority language: many adult speakers also speak Spanish, most children now grow up speaking Spanish, and those who do learn Rapa Nui begin later in life.",
+  "facts": [
+    {
+      "text": "Rapa Nui ahu has cognates in Hawaiian ahu ('altar') and Māori ahu ('to heap up').",
+      "source_url": "https://en.wiktionary.org/wiki/ahu#Rapa Nui"
+    },
+    {
+      "text": "In 2008, the number of fluent speakers of Rapa Nui was reported as low as 800.",
+      "source_url": "https://en.wikipedia.org/wiki/Rapa Nui language"
+    }
+  ],
+  "related_english": [
+    "stone platform",
+    "altar",
+    "heap"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ahu",
+      "url": "https://en.wiktionary.org/wiki/ahu#Rapa Nui",
+      "license": "CC BY-SA 4.0",
+      "revid": 93881437
+    },
+    {
+      "title": "Wikipedia — Rapa Nui language",
+      "url": "https://en.wikipedia.org/wiki/Rapa Nui language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389112446
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

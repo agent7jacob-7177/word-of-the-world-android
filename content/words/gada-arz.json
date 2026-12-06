@@ -1,0 +1,79 @@
+{
+  "id": "gada-arz",
+  "word": "جدع",
+  "transliteration": "gadaʕ",
+  "ipa": "/ɡa.daʕ/",
+  "part_of_speech": "adjective",
+  "meaning": "Chivalrous, noble and brave",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Egyptian Arabic",
+    "native_name": "مصري",
+    "iso639_3": "arz",
+    "family_path": [
+      "Afro-Asiatic",
+      "Semitic",
+      "Arabic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 111 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "EG",
+      "name": "Egypt",
+      "lat": 26.5,
+      "lon": 29.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "جدع",
+      "language": "Egyptian Arabic",
+      "era": "unknown",
+      "note": "Wiktionary does not yet give an etymology for this word."
+    }
+  ],
+  "culture": "جدع (gadaʕ, pronounced [ˈɡædæʕ]) is an Egyptian Arabic adjective for someone chivalrous and noble, or brave and heroic. Wiktionary does not yet give an etymology for it. Egyptian Arabic, locally known as Masri and also called Cairene Arabic, is the most widely spoken vernacular Arabic variety in Egypt and originated in the Nile Delta in Lower Egypt. It is mainly a spoken language, but its written form is used in novels, plays and poems, as well as in comics, advertising and transcriptions of popular songs, almost always in the Arabic alphabet.",
+  "facts": [
+    {
+      "text": "The word جدع (gadaʕ) means chivalrous, noble, brave, or heroic in Egyptian Arabic.",
+      "source_url": "https://en.wiktionary.org/wiki/جدع#Egyptian Arabic"
+    },
+    {
+      "text": "Egyptian Arabic is understood across most of the Arabic-speaking countries due to broad Egyptian influence in the region, including through Egyptian cinema and Egyptian music.",
+      "source_url": "https://en.wikipedia.org/wiki/Egyptian Arabic"
+    }
+  ],
+  "related_english": [
+    "chivalrous",
+    "noble",
+    "brave",
+    "heroic"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — جدع",
+      "url": "https://en.wiktionary.org/wiki/جدع#Egyptian Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 91549126
+    },
+    {
+      "title": "Wikipedia — Egyptian Arabic",
+      "url": "https://en.wikipedia.org/wiki/Egyptian Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388835795
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

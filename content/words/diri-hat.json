@@ -1,0 +1,84 @@
+{
+  "id": "diri-hat",
+  "word": "diri",
+  "transliteration": "diri",
+  "ipa": "/diˈɣi/",
+  "part_of_speech": "noun",
+  "meaning": "rice (the grain)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Haitian Creole",
+    "native_name": "kreyòl ayisyen",
+    "iso639_3": "hat",
+    "family_path": [
+      "French Creole",
+      "Circum-Caribbean French"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 13 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HT",
+      "name": "Haiti",
+      "lat": 18.9,
+      "lon": -72.7
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "du riz",
+      "language": "French",
+      "era": "unknown",
+      "note": "From French du riz (“rice”)."
+    },
+    {
+      "form": "diri",
+      "language": "Haitian Creole",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Diri is the Haitian Creole word for rice. It comes from the French du riz, 'rice', and in this it is typical of the language, whose vocabulary largely derives from 18th-century French even though its grammar is that of the West African Volta–Congo languages, particularly Fongbe and Igbo. Haitian Creole, or kreyòl ayisyen, emerged in the 17th and 18th centuries in the French colony of Saint-Domingue, now Haiti, from contact between French settlers and enslaved Africans. It is spoken by over 13 million people, is one of the two official languages of Haiti alongside French, and is the most widely spoken creole language in the world.",
+  "facts": [
+    {
+      "text": "The word diri comes from the French du riz, meaning rice.",
+      "source_url": "https://en.wiktionary.org/wiki/diri#Haitian Creole"
+    },
+    {
+      "text": "Haitian Creole is spoken by over 13 million people worldwide and is one of the two official languages of Haiti.",
+      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
+    }
+  ],
+  "related_english": [
+    "rice"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — diri",
+      "url": "https://en.wiktionary.org/wiki/diri#Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 95666511
+    },
+    {
+      "title": "Wikipedia — Haitian Creole",
+      "url": "https://en.wikipedia.org/wiki/Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389419983
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

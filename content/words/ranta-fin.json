@@ -1,0 +1,80 @@
+{
+  "id": "ranta-fin",
+  "word": "räntä",
+  "transliteration": "räntä",
+  "ipa": "/ˈræntæ/",
+  "part_of_speech": "noun",
+  "meaning": "Sleet: a mixture of rain and snow, or wet snow.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Finnish",
+    "native_name": "suomi",
+    "iso639_3": "fin",
+    "family_path": [
+      "Uralic",
+      "Finnic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "FI",
+      "name": "Finland",
+      "lat": 64.5,
+      "lon": 26.2
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*räntä",
+      "language": "Proto-Finnic",
+      "era": "unknown",
+      "note": "Possibly borrowed from Proto-Baltic (compare Lithuanian drengti)."
+    }
+  ],
+  "culture": "Räntä is the Finnish word for sleet, a mixture of rain and snow, or wet snow. It comes from Proto-Finnic *räntä, which may have been borrowed from Proto-Baltic; Lithuanian drengti is compared. Finnish is a Finnic language of the Uralic family, spoken by the majority of the population in Finland and by ethnic Finns outside the country, and it is one of Finland's two official languages, alongside Swedish. In Sweden, Finnish and Meänkieli are official minority languages. Finnish orthography uses a Latin-script alphabet derived from the Swedish one and is phonemic to a great extent.",
+  "facts": [
+    {
+      "text": "The word räntä means sleet, which is rain and snow mixed, or wet snow.",
+      "source_url": "https://en.wiktionary.org/wiki/räntä#Finnish"
+    },
+    {
+      "text": "Räntä goes back to Proto-Finnic *räntä, possibly borrowed from Proto-Baltic; Lithuanian drengti is compared.",
+      "source_url": "https://en.wiktionary.org/wiki/räntä#Finnish"
+    },
+    {
+      "text": "Finnish is typologically agglutinative and uses almost exclusively suffixal affixation.",
+      "source_url": "https://en.wikipedia.org/wiki/Finnish language"
+    }
+  ],
+  "related_english": [
+    "sleet",
+    "wet snow"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — räntä",
+      "url": "https://en.wiktionary.org/wiki/räntä#Finnish",
+      "license": "CC BY-SA 4.0",
+      "revid": 90154958
+    },
+    {
+      "title": "Wikipedia — Finnish language",
+      "url": "https://en.wikipedia.org/wiki/Finnish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389249952
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

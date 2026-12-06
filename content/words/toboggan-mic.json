@@ -1,0 +1,83 @@
+{
+  "id": "toboggan-mic",
+  "word": "toboggan",
+  "transliteration": "toboggan",
+  "ipa": "/təˈbɒɡ.ən/",
+  "part_of_speech": "noun",
+  "meaning": "A long sled without runners, with the front end curled upwards, which may be pulled across snow by a cord or used to coast down hills.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mi'kmaq",
+    "native_name": "Miꞌkmawiꞌsimk",
+    "iso639_3": "mic",
+    "family_path": [
+      "Algonquian",
+      "Eastern Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 7,140"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 61.5,
+      "lon": -98.1
+    }
+  ],
+  "continent": "North America",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tepaqan",
+      "language": "Mi'kmaq",
+      "era": "unknown",
+      "note": "An Algonquian word, probably Mi'kmaq tepaqan or Abenaki dabôgan, from which the English word derives via French."
+    }
+  ],
+  "culture": "The word toboggan entered English through Canadian French, originating from an Algonquian source likely to be Mi'kmaq tepaqan. In North America, the toboggan is a traditional form of cargo transport used by Indigenous peoples such as the Innu, Cree, and Ojibwe, sometimes part of a dog train. It is a simple sled with no runners or skis, allowing the bottom to ride directly on the snow. This design distinguishes it from most other sleds or sleighs. The term has also expanded in English to refer to a knit wool cap, known as a toboggan cap, designed for warmth during winter activities.",
+  "facts": [
+    {
+      "text": "The noun toboggan is attested in English since 1829, deriving from French tabaganne, which comes from an Algonquian word, probably Mi'kmaq tepaqan.",
+      "source_url": "https://en.wiktionary.org/wiki/toboggan#English"
+    },
+    {
+      "text": "A toboggan is a simple sled used in snowy winter recreation and as a traditional form of cargo transport by the Innu, Cree and Ojibwe of North America.",
+      "source_url": "https://en.wikipedia.org/wiki/Toboggan"
+    }
+  ],
+  "related_english": [
+    "sled",
+    "sleigh",
+    "toboggan cap"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — toboggan",
+      "url": "https://en.wiktionary.org/wiki/toboggan#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 93728401
+    },
+    {
+      "title": "Wikipedia — Miꞌkmaq language",
+      "url": "https://en.wikipedia.org/wiki/Miꞌkmaq language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384973582
+    },
+    {
+      "title": "Wikipedia — Toboggan",
+      "url": "https://en.wikipedia.org/wiki/Toboggan",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385862608
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

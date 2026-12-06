@@ -31,7 +31,7 @@ import java.io.File
 import java.time.LocalDate
 
 /**
- * Goldens for the Explore map (E3, PLAN.md section 10) drawn from the bundled 365-word pack, on the mockups'
+ * Goldens for the Explore map (E3, PLAN.md section 10) drawn from the bundled pack, on the mockups'
  * demo dates: Thu 11 Feb 2027 (day 42, today is Ethiopia) and the first day, Fri 1 Jan 2027 (only Japan is lit).
  */
 @RunWith(RobolectricTestRunner::class)

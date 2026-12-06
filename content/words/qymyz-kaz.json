@@ -1,0 +1,93 @@
+{
+  "id": "qymyz-kaz",
+  "word": "қымыз",
+  "transliteration": "qymyz",
+  "ipa": "/qəˈməz/",
+  "part_of_speech": "noun",
+  "meaning": "koumiss (fermented drink made from mare's milk)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kazakh",
+    "native_name": "қазақша",
+    "iso639_3": "kaz",
+    "family_path": [
+      "Turkic",
+      "Kipchak"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 16 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KZ",
+      "name": "Kazakhstan",
+      "lat": 48.2,
+      "lon": 67.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kumïŕ",
+      "language": "Proto-Turkic",
+      "era": "unknown",
+      "note": "The inherited Proto-Turkic root."
+    },
+    {
+      "form": "қымыз",
+      "language": "Kazakh",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Қымыз is a traditional fermented drink made from mare's milk, reflecting the nomadic heritage of the Kazakh people. As an agglutinative Turkic language, Kazakh is spoken across Central Asia, with official status in Kazakhstan and minority recognition in regions of Russia, China, and Mongolia. The language employs vowel harmony and builds words by adding suffixes to stems. While the Cyrillic script is currently official, a transition to a Latin-based alphabet is scheduled between 2023 and 2031, aligning closely with the Turkish alphabet but retaining specific letters like Q and Ū.",
+  "facts": [
+    {
+      "text": "Қымыз is a koumiss, a fermented drink made from mare's milk.",
+      "source_url": "https://en.wiktionary.org/wiki/қымыз#Kazakh"
+    },
+    {
+      "text": "Kazakh is a Turkic language of the Kipchak branch, spoken in Central Asia by the Kazakhs.",
+      "source_url": "https://en.wikipedia.org/wiki/Kazakh language"
+    },
+    {
+      "text": "Kazakh is an agglutinative language that employs vowel harmony and builds words by adding suffixes one after another to the word stem.",
+      "source_url": "https://en.wikipedia.org/wiki/Kazakh language"
+    },
+    {
+      "text": "In October 2017, the president decreed that the writing system would change from Cyrillic to Latin script by 2025, with a schedule to phase it in from 2023 to 2031.",
+      "source_url": "https://en.wikipedia.org/wiki/Kazakh language"
+    }
+  ],
+  "related_english": [
+    "koumiss",
+    "fermented mare's milk"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — қымыз",
+      "url": "https://en.wiktionary.org/wiki/қымыз#Kazakh",
+      "license": "CC BY-SA 4.0",
+      "revid": 92287702
+    },
+    {
+      "title": "Wikipedia — Kazakh language",
+      "url": "https://en.wikipedia.org/wiki/Kazakh language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388924389
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

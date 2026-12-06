@@ -205,10 +205,10 @@ class ExploreListTest {
         val viewModel = viewModel()
         rule.setContent { Screen(viewModel) }
         rule.onNodeWithText("Search 42 unlocked words").assertExists()
-        rule.onNodeWithText("145", useUnmergedTree = true).assertDoesNotExist()
+        rule.onNodeWithText("255", useUnmergedTree = true).assertDoesNotExist()
 
         rule.onNodeWithText("Africa").performClick()
-        rule.onNodeWithText("145", useUnmergedTree = true).assertExists()
+        rule.onNodeWithText("255", useUnmergedTree = true).assertExists()
 
         rule.onNodeWithText("All").performClick()
         assertNull(viewModel.selectedContinent.value)
@@ -262,7 +262,7 @@ class ExploreListTest {
         val viewModel = viewModel()
         rule.setContent { Box(Modifier.height(SMALL_HEIGHT.dp)) { Screen(viewModel) } }
 
-        rule.onNodeWithText("42 of 365 unlocked").performTouchInput {
+        rule.onNodeWithText("42 of 730 unlocked").performTouchInput {
             swipeUp(startY = centerY, endY = centerY - SMALL_HEIGHT)
         }
         rule.waitForIdle()

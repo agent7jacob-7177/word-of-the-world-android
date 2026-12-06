@@ -1,0 +1,86 @@
+{
+  "id": "bihu-asm",
+  "word": "বিহু",
+  "transliteration": "bihu",
+  "ipa": "/bi.ɦu/",
+  "part_of_speech": "noun",
+  "meaning": "A cultural festival unique to the Indian state of Assam, or the associated dance and folk songs",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Assamese",
+    "native_name": "অসমীয়া",
+    "iso639_3": "asm",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Bengali-Assamese",
+    "speakers_approx": "about 15 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ৱিষু (viṣu)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Inherited from Sanskrit ৱিষু (viṣu) or ৱিষুৱ (viṣuva)."
+    }
+  ],
+  "culture": "The term বিহু (bihu) refers to a cultural festival unique to the Indian state of Assam, comprising three distinct celebrations: Rongali Bihu in April, Kongali Bihu in October or November, and Bhogali Bihu in January. These festivals represent an intricate admixture of Tibeto-Birman, Austroasiatic, and Indo-Aryan traditions, reflecting contributions from all communities in Assam. Rongali Bihu marks the Assamese New Year and spring sowing, Kongali Bihu focuses on crop protection and is more sombre, and Bhogali Bihu is a harvest festival featuring community feasts. Celebrated by all Assamese people regardless of religion or caste, the festivals involve music, dancing, and specific rituals like hanging pots or wearing flower garlands. The term also extends to the associated Bihu dance and folk songs.",
+  "facts": [
+    {
+      "text": "Bihu is an important cultural festival unique to the Indian state of Assam, consisting of three types: Rongali, Kongali, and Bhogali Bihu.",
+      "source_url": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "text": "The festivals present an admixture of Tibeto-Birman, Austroasiatic and Indo-Aryan traditions entwined so intricately that it is impossible to separate them.",
+      "source_url": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "text": "The word বিহু is inherited from Sanskrit ৱিষু (viṣu) or ৱিষুৱ (viṣuva).",
+      "source_url": "https://en.wiktionary.org/wiki/বিহু#Assamese"
+    }
+  ],
+  "related_english": [
+    "Bihu",
+    "equinox"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — বিহু",
+      "url": "https://en.wiktionary.org/wiki/বিহু#Assamese",
+      "license": "CC BY-SA 4.0",
+      "revid": 87880004
+    },
+    {
+      "title": "Wikipedia — Assamese language",
+      "url": "https://en.wikipedia.org/wiki/Assamese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389253286
+    },
+    {
+      "title": "Wikipedia — Bihu",
+      "url": "https://en.wikipedia.org/wiki/Bihu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381190691
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

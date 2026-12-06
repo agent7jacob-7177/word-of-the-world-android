@@ -1,0 +1,82 @@
+{
+  "id": "bwij-mah",
+  "word": "bwij",
+  "transliteration": "bwij",
+  "ipa": "[pˠitʲ]",
+  "part_of_speech": "noun",
+  "meaning": "lineage, genealogical line, bloodline; clan, tribe, extended family; crowd, group of people",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Marshallese",
+    "native_name": "Kajin Ṃajeḷ",
+    "iso639_3": "mah",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Oceanic",
+      "Micronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 55,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "MH",
+      "name": "Marshall Islands",
+      "lat": 7.09,
+      "lon": 171.38
+    }
+  ],
+  "continent": "Oceania",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bwije-",
+      "language": "Marshallese",
+      "era": "unknown",
+      "note": "Possibly related to bwije- (“navel, bellybutton”), reflecting the connection between lineage and birth."
+    }
+  ],
+  "culture": "In Marshallese, bwij denotes the traditional concept of extended family and lineage, which is organized matrilineally. This contrasts with baam̧le, which refers specifically to the introduced concept of a nuclear family. The term covers lineage, genealogical lines, bloodlines, clans, tribes, extended families, and crowds or groups of people. Marshallese is a Micronesian language spoken in the Marshall Islands by nearly all of the country's population of 59,000, making it the principal language.",
+  "facts": [
+    {
+      "text": "Unlike baam̧le (“family”), which refers specifically to the introduced concept of a nuclear family, bwij refers to the traditional Marshallese concept of extended family and lineage, organised matrilineally.",
+      "source_url": "https://en.wiktionary.org/wiki/bwij#Marshallese"
+    },
+    {
+      "text": "The word bwij is possibly related to bwije- (“navel, bellybutton”), reflecting the connection between lineage and birth.",
+      "source_url": "https://en.wiktionary.org/wiki/bwij#Marshallese"
+    }
+  ],
+  "related_english": [
+    "lineage",
+    "genealogical line",
+    "bloodline",
+    "clan",
+    "tribe",
+    "extended family"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bwij",
+      "url": "https://en.wiktionary.org/wiki/bwij#Marshallese",
+      "license": "CC BY-SA 4.0",
+      "revid": 90498283
+    },
+    {
+      "title": "Wikipedia — Marshallese language",
+      "url": "https://en.wikipedia.org/wiki/Marshallese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1373375386
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "seanchai-gle",
+  "word": "seanchaí",
+  "transliteration": "seanchaí",
+  "ipa": "/ʃan̪ˠəˈxiː/",
+  "part_of_speech": "noun",
+  "meaning": "storyteller, historian",
+  "literal_meaning": "bearer of old lore",
+  "example": null,
+  "language": {
+    "name": "Irish",
+    "native_name": "Gaeilge",
+    "iso639_3": "gle",
+    "family_path": [
+      "Indo-European",
+      "Celtic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1.87 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IE",
+      "name": "Ireland",
+      "lat": 53.2,
+      "lon": -8.0
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "senchaid",
+      "language": "Old Irish",
+      "era": "unknown",
+      "note": "The word derives from Old Irish senchaid, meaning a bearer of old lore."
+    },
+    {
+      "form": "seanchaí",
+      "language": "Irish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The seanchaí served as a traditional Gaelic storyteller and historian, acting as an oral repository of knowledge. In Gaelic culture, this role was distinct from that of the bards (filí), who recited long lyric poems. The term seanchaí literally means a bearer of \"old lore\" (seanchas). The word was spelled seanchaidhe before the Irish spelling reform of 1948. This tradition of oral history and storytelling is a significant part of the cultural heritage of the Irish people, who historically took the language and its customs to other regions such as Scotland and the Isle of Man.",
+  "facts": [
+    {
+      "text": "A seanchaí is a traditional Gaelic storyteller or historian, serving as an oral repository.",
+      "source_url": "https://en.wikipedia.org/wiki/Seanchaí"
+    },
+    {
+      "text": "The word seanchaí means a bearer of \"old lore\" (seanchas) and was spelled seanchaidhe before the Irish spelling reform of 1948.",
+      "source_url": "https://en.wikipedia.org/wiki/Seanchaí"
+    }
+  ],
+  "related_english": [
+    "shanachie"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — seanchaí",
+      "url": "https://en.wiktionary.org/wiki/seanchaí#Irish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95451301
+    },
+    {
+      "title": "Wikipedia — Irish language",
+      "url": "https://en.wikipedia.org/wiki/Irish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389240103
+    },
+    {
+      "title": "Wikipedia — Seanchaí",
+      "url": "https://en.wikipedia.org/wiki/Seanchaí",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388541135
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

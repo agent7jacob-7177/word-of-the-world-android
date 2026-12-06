@@ -1,0 +1,97 @@
+{
+  "id": "pardis-pes",
+  "word": "پردیس",
+  "transliteration": "pardis",
+  "ipa": "/par.ˈdeːs/",
+  "part_of_speech": "noun",
+  "meaning": "garden; paradise, heaven; campus, grounds or property of a school, college, or university; a female given name",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Persian",
+    "native_name": "فارسی",
+    "iso639_3": "pes",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Iranian",
+      "Western Iranian"
+    ],
+    "script": "Perso-Arabic",
+    "speakers_approx": "about 91 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IR",
+      "name": "Iran",
+      "lat": 32.5,
+      "lon": 54.3
+    },
+    {
+      "country_iso2": "AF",
+      "name": "Afghanistan",
+      "lat": 33.9,
+      "lon": 66.1
+    },
+    {
+      "country_iso2": "TJ",
+      "name": "Tajikistan",
+      "lat": 38.6,
+      "lon": 71.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*paridayjah",
+      "language": "Proto-Iranian",
+      "era": "unknown",
+      "note": "The word is borrowed from a reflex of this Proto-Iranian root."
+    }
+  ],
+  "culture": "The Persian word pardis is the etymological relative of the English word 'paradise', sharing a common ancient origin. In Persian culture, the term originally referred to a walled garden, a concept central to the landscape architecture of the region. This meaning reflects the historical importance of enclosed, fertile spaces as symbols of order and beauty in arid environments. Today, the word retains its dual meaning of both a physical garden and a spiritual paradise or heaven. It is also used in modern contexts to describe the grounds or campus of educational institutions. The term is significant in Persian literature and poetry, which has a long tradition of using garden imagery to explore themes of beauty, spirituality, and human emotion.",
+  "facts": [
+    {
+      "text": "Persian is a Western Iranian language belonging to the Iranian branch of the Indo-Iranian subdivision of the Indo-European languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Persian language"
+    },
+    {
+      "text": "There are approximately 130 million Persian speakers worldwide, including Persians, Lurs, Tajiks, Hazaras, Iranian Azeris, Iranian Kurds, Balochs, Tats, Afghan Pashtuns, and Aimaqs.",
+      "source_url": "https://en.wikipedia.org/wiki/Persian language"
+    },
+    {
+      "text": "The word pardis is borrowed from some reflex of Proto-Iranian *paridayjah and is akin to pâliz.",
+      "source_url": "https://en.wiktionary.org/wiki/پردیس#Persian"
+    },
+    {
+      "text": "The word pardis means garden, paradise, heaven, campus, grounds or property of a school, college, or university, and is also a female given name.",
+      "source_url": "https://en.wiktionary.org/wiki/پردیس#Persian"
+    }
+  ],
+  "related_english": [
+    "paradise"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — پردیس",
+      "url": "https://en.wiktionary.org/wiki/پردیس#Persian",
+      "license": "CC BY-SA 4.0",
+      "revid": 89102080
+    },
+    {
+      "title": "Wikipedia — Persian language",
+      "url": "https://en.wikipedia.org/wiki/Persian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388701550
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "mburi-kik",
+  "word": "mbũri",
+  "transliteration": "mbũri",
+  "ipa": "/ᵐbòɾíꜜ/",
+  "part_of_speech": "noun",
+  "meaning": "A domesticated ruminant animal, specifically a goat",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kikuyu",
+    "native_name": "Gĩkũyũ",
+    "iso639_3": "kik",
+    "family_path": [
+      "Atlantic-Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*-búdi",
+      "language": "Proto-Atlantic-Congo",
+      "era": "unknown",
+      "note": "Source form from Proto-Atlantic-Congo."
+    },
+    {
+      "stage": 2,
+      "form": "*mbʊ́dì",
+      "language": "Proto-Bantu",
+      "era": "unknown",
+      "note": "Inherited form from Proto-Bantu."
+    },
+    {
+      "form": "mbũri",
+      "language": "Kikuyu",
+      "era": "unknown",
+      "note": "",
+      "stage": 3
+    }
+  ],
+  "culture": "In Kikuyu culture, the goat (mbũri) holds significant economic and social value. It is recognized as a measure of wealth and is traditionally used in bride gifts during marriage negotiations. This highlights the animal's role not just as livestock, but as a key component of social transactions and status within the community.",
+  "facts": [
+    {
+      "text": "The Kikuyu word mbũri means goat and is considered a measure of wealth and used in bride gifts.",
+      "source_url": "https://en.wiktionary.org/wiki/mbũri#Kikuyu"
+    },
+    {
+      "text": "The term mbũri is inherited from Proto-Bantu *mbʊ́dì, which comes from Proto-Atlantic-Congo *-búdi.",
+      "source_url": "https://en.wiktionary.org/wiki/mbũri#Kikuyu"
+    }
+  ],
+  "related_english": [
+    "goat"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mbũri",
+      "url": "https://en.wiktionary.org/wiki/mbũri#Kikuyu",
+      "license": "CC BY-SA 4.0",
+      "revid": 92918343
+    },
+    {
+      "title": "Wikipedia — Kikuyu language",
+      "url": "https://en.wikipedia.org/wiki/Kikuyu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389093690
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

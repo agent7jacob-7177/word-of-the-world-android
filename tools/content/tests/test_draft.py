@@ -317,3 +317,42 @@ def test_no_force_skip_existing(tmp_path):
     with open(os.path.join(out_dir, "komorebi-jpn.json"), encoding="utf-8") as f:
         data = json.load(f)
     assert data["id"] == "existing", "File should not have been overwritten"
+
+
+def test_fact_url_spelling_mapped_to_source():
+    """A fact citing 'Spanish_language' (or a percent-encoded URL) keeps the fact with the exact source URL."""
+    raw = {"wiktionary": {"url": "https://en.wiktionary.org/wiki/chamuyar#Spanish", "revid": 1},
+           "wikipedia_language": {"title": "Spanish language", "url": "https://en.wikipedia.org/wiki/Spanish language",
+                                  "revid": 2},
+           "wikipedia_word": None}
+    row = {"id": "chamuyar-spa", "word": "chamuyar", "transliteration": "chamuyar", "language": "Spanish",
+           "iso639_3": "spa", "country_iso2": "AR", "continent": "South America", "category": "social"}
+    data = {"facts": [
+        {"text": "a", "source_url": "https://en.wikipedia.org/wiki/Spanish_language"},
+        {"text": "b", "source_url": "https://en.wiktionary.org/wiki/chamuyar#Spanish"},
+        {"text": "c", "source_url": "https://en.wikipedia.org/wiki/Chamuyar"},
+    ]}
+    import tools.content.draft as draft_mod
+    out = draft_mod.force_fields(data, raw, row, "m")
+    assert [(f["text"], f["source_url"]) for f in out["facts"]] == [
+        ("a", "https://en.wikipedia.org/wiki/Spanish language"),
+        ("b", "https://en.wiktionary.org/wiki/chamuyar#Spanish")]
+
+
+def test_row_country_always_in_regions():
+    """Model regions in other countries never replace the list row's country (e.g. FM for Pohnpeian)."""
+    import tools.content.draft as draft_mod
+    raw = {"wiktionary": {"url": "https://en.wiktionary.org/wiki/sakau#Pohnpeian", "revid": 1},
+           "wikipedia_language": None, "wikipedia_word": None}
+    row = {"id": "sakau-pon", "word": "sakau", "transliteration": "sakau", "language": "Pohnpeian",
+           "iso639_3": "pon", "country_iso2": "FM", "continent": "Oceania", "category": "food"}
+    out = draft_mod.force_fields({"regions": [{"country_iso2": "US", "name": "Hawaii"}]}, raw, row, "m")
+    assert [r["country_iso2"] for r in out["regions"]] == ["FM", "US"]
+    assert out["regions"][0]["name"] == "Micronesia"
+
+
+def test_fiji_centroid_is_not_the_antimeridian_average():
+    import tools.content.draft as draft_mod
+
+    lon, lat = draft_mod._centroid("FJ")
+    assert 177 < lon < 179 and -19 < lat < -17

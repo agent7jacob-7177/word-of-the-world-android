@@ -1,0 +1,104 @@
+{
+  "id": "pupusa-spa",
+  "word": "pupusa",
+  "transliteration": "pupusa",
+  "ipa": "/puˈpusa/",
+  "part_of_speech": "noun",
+  "meaning": "A stuffed tortilla; also vulgar slang for the vulva",
+  "literal_meaning": "swollen",
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 520 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SV",
+      "name": "El Salvador",
+      "lat": 13.7,
+      "lon": -88.9
+    },
+    {
+      "country_iso2": "HN",
+      "name": "Honduras",
+      "lat": 14.8,
+      "lon": -86.6
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pupusawa",
+      "language": "Pipil",
+      "era": "unknown",
+      "note": "Meaning 'swollen', according to the Wiktionary entry which notes this etymology is disputed by linguist Alan King."
+    },
+    {
+      "stage": 2,
+      "form": "pupusa",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Borrowed from Pipil."
+    }
+  ],
+  "culture": "The pupusa is the national dish of El Salvador, where it holds significant cultural importance. It is a thick griddle cake or flatbread made with cornmeal or rice flour and stuffed with ingredients like cheese, beans, chicharrón, or squash. Traditionally eaten by hand, it is often served with curtido and tomato sauce. The dish has origins in Pre-Columbian Mesoamerica and was first mentioned in 1837 by Guatemalan poet José Batres Montúfar. In El Salvador, a national holiday dedicated to the pupusa is celebrated on the second Sunday of November every year. While the word is borrowed from Pipil, it is used in Spanish to refer to this specific culinary staple.",
+  "facts": [
+    {
+      "text": "The pupusa is a thick griddle cake or flatbread from El Salvador and Honduras made with cornmeal or rice flour stuffed with one or more ingredients including cheese, beans, chicharrón, or squash.",
+      "source_url": "https://en.wikipedia.org/wiki/Pupusa"
+    },
+    {
+      "text": "The pupusa is the national dish of El Salvador, and in El Salvador, the pupusa has a national holiday dedicated to it, which is celebrated on the second Sunday of November every year.",
+      "source_url": "https://en.wikipedia.org/wiki/Pupusa"
+    },
+    {
+      "text": "The word pupusa is borrowed from Pipil pupusawa meaning swollen, though linguist Alan King asserts this word is spurious and invented by Salvadoran linguist Pedro Geoffroy Rivas.",
+      "source_url": "https://en.wiktionary.org/wiki/pupusa#Spanish"
+    }
+  ],
+  "related_english": [
+    "stuffed tortilla",
+    "flatbread",
+    "pussy"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pupusa",
+      "url": "https://en.wiktionary.org/wiki/pupusa#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 94594204
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    },
+    {
+      "title": "Wikipedia — Pupusa",
+      "url": "https://en.wikipedia.org/wiki/Pupusa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385918599
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

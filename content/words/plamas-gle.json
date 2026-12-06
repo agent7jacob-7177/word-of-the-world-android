@@ -1,0 +1,90 @@
+{
+  "id": "plamas-gle",
+  "word": "plámás",
+  "transliteration": "plámás",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "flattery; soft talk, cajolery",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Irish",
+    "native_name": "Gaeilge",
+    "iso639_3": "gle",
+    "family_path": [
+      "Indo-European",
+      "Celtic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "IE",
+      "name": "Ireland",
+      "lat": 53.2,
+      "lon": -8.0
+    }
+  ],
+  "continent": "Europe",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "blanc-manger",
+      "language": "Anglo-Norman",
+      "era": "unknown",
+      "note": "Meaning 'blancmange'."
+    },
+    {
+      "stage": 2,
+      "form": "plámás",
+      "language": "Irish",
+      "era": "unknown",
+      "note": "Borrowed from Anglo-Norman blanc-manger; in Irish it means flattery or soft talk."
+    }
+  ],
+  "culture": "Plámás is the Irish word for flattery, soft talk or cajolery. It began as the name of a food: it comes from Anglo-Norman blanc-manger, 'blancmange'. Wiktionary compares the history of the English word flummery, which first meant a custard-like dish made from oats and now can also mean flattery or speech meant to impress. Irish, or Gaeilge, is a Celtic language native to the island of Ireland. It was the first language of most of the population until the 19th century, and with Ogham writing dating back to at least the 4th century AD, it has one of the oldest vernacular literatures in Western Europe. It is the national and first official language of the Republic of Ireland.",
+  "facts": [
+    {
+      "text": "Plámás is an Irish noun meaning flattery, soft talk, or cajolery.",
+      "source_url": "https://en.wiktionary.org/wiki/plámás#Irish"
+    },
+    {
+      "text": "The word comes from Anglo-Norman blanc-manger, meaning 'blancmange'.",
+      "source_url": "https://en.wiktionary.org/wiki/plámás#Irish"
+    },
+    {
+      "text": "Wiktionary compares plámás with English flummery, which first meant a custard-like dish made from oats and now also means flattery.",
+      "source_url": "https://en.wiktionary.org/wiki/plámás#Irish"
+    }
+  ],
+  "related_english": [
+    "flummery",
+    "blancmange",
+    "flattery"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — plámás",
+      "url": "https://en.wiktionary.org/wiki/plámás#Irish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93347597
+    },
+    {
+      "title": "Wikipedia — Irish language",
+      "url": "https://en.wikipedia.org/wiki/Irish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389240103
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

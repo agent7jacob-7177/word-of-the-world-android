@@ -1,0 +1,94 @@
+{
+  "id": "vyshyvanka-ukr",
+  "word": "вишиванка",
+  "transliteration": "vyshyvanka",
+  "ipa": "[ʋeʃeˈʋankɐ]",
+  "part_of_speech": "noun",
+  "meaning": "an embroidered shirt in Ukrainian and Belarusian national costumes",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Ukrainian",
+    "native_name": "українська мова",
+    "iso639_3": "ukr",
+    "family_path": [
+      "Indo-European",
+      "Slavic",
+      "East Slavic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 32 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "UA",
+      "name": "Ukraine",
+      "lat": 49.1,
+      "lon": 31.2
+    }
+  ],
+  "continent": "Europe",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "вишива́ти",
+      "language": "Ukrainian",
+      "era": "unknown",
+      "note": "From the verb 'to embroider' plus the suffix '-nka'."
+    },
+    {
+      "stage": 2,
+      "form": "-нка",
+      "language": "Ukrainian",
+      "era": "unknown",
+      "note": "Compare Belarusian 'vyšyvánka' and Polish 'wyszywanka'."
+    }
+  ],
+  "culture": "The vyshyvanka is a casual name for the embroidered shirt found in Ukrainian and Belarusian national costumes. Ukrainian versions are distinguished by embroidery features that are specific to Ukrainian embroidery traditions. The word itself is derived from the verb 'to embroider', highlighting the central role of needlework in the garment's creation.",
+  "facts": [
+    {
+      "text": "Vyshyvanka is a casual name for the embroidered shirt in Ukrainian and Belarusian national costumes.",
+      "source_url": "https://en.wikipedia.org/wiki/Vyshyvanka"
+    },
+    {
+      "text": "Ukrainian vyshyvankas are distinguished by embroidery features specific to Ukrainian embroidery.",
+      "source_url": "https://en.wikipedia.org/wiki/Vyshyvanka"
+    },
+    {
+      "text": "The word вишиванка comes from the verb вишива́ти (to embroider) plus the suffix -нка.",
+      "source_url": "https://en.wiktionary.org/wiki/вишиванка#Ukrainian"
+    }
+  ],
+  "related_english": [
+    "embroidered shirt",
+    "national costume"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — вишиванка",
+      "url": "https://en.wiktionary.org/wiki/вишиванка#Ukrainian",
+      "license": "CC BY-SA 4.0",
+      "revid": 87818508
+    },
+    {
+      "title": "Wikipedia — Ukrainian language",
+      "url": "https://en.wikipedia.org/wiki/Ukrainian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384702722
+    },
+    {
+      "title": "Wikipedia — Vyshyvanka",
+      "url": "https://en.wikipedia.org/wiki/Vyshyvanka",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388875956
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

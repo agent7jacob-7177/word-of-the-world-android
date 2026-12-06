@@ -1,0 +1,88 @@
+{
+  "id": "kente-aka",
+  "word": "kente",
+  "transliteration": "kente",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A type of fabric made of interwoven cloth strips, native to Ghana.",
+  "literal_meaning": "basket",
+  "example": null,
+  "language": {
+    "name": "Akan",
+    "native_name": "Akan",
+    "iso639_3": "aka",
+    "family_path": [
+      "Niger-Congo",
+      "Atlantic-Congo",
+      "Volta-Congo",
+      "Kwa",
+      "Akan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8.9 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GH",
+      "name": "Ghana",
+      "lat": 7.9,
+      "lon": -1.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kɛntɛn",
+      "language": "Akan",
+      "era": "unknown",
+      "note": "Meaning 'basket', this is the source word from which English borrowed 'kente'."
+    }
+  ],
+  "culture": "Kente is a fabric made of hand-woven strips of silk and cotton, native to Ghana. Historically it was worn in a toga-like fashion among the Asante, Akan and Ewe people. In Ghana today it is widely worn to commemorate special occasions, and kente brands led by master weavers are in high demand. Mass-produced prints with kente patterns have spread throughout West Africa and the rest of Africa, and around the world the print is used for academic stoles at graduation ceremonies, worn mostly by African Americans and the African diaspora.",
+  "facts": [
+    {
+      "text": "Kente is a Ghanaian textile officially recognised as a geographical indication of Ghana to safeguard its authenticity and origin.",
+      "source_url": "https://en.wikipedia.org/wiki/Kente cloth"
+    },
+    {
+      "text": "According to Asante oral tradition, kente originated from Bonwire in the Ashanti Region of Ghana.",
+      "source_url": "https://en.wikipedia.org/wiki/Kente cloth"
+    },
+    {
+      "text": "The English word kente is borrowed from the Akan word kɛntɛn, which means 'basket'.",
+      "source_url": "https://en.wiktionary.org/wiki/kente#English"
+    }
+  ],
+  "related_english": [
+    "kente cloth"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kente",
+      "url": "https://en.wiktionary.org/wiki/kente#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 94560118
+    },
+    {
+      "title": "Wikipedia — Twi-Fante language",
+      "url": "https://en.wikipedia.org/wiki/Twi-Fante language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381546588
+    },
+    {
+      "title": "Wikipedia — Kente cloth",
+      "url": "https://en.wikipedia.org/wiki/Kente cloth",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389358470
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

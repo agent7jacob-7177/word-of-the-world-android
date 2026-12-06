@@ -1,0 +1,90 @@
+{
+  "id": "barkada-tgl",
+  "word": "barkada",
+  "transliteration": "barkada",
+  "ipa": "/baɾˈkada/",
+  "part_of_speech": "noun",
+  "meaning": "A group or gang of friends",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tagalog",
+    "native_name": "Tagalog",
+    "iso639_3": "tgl",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin, Baybayin",
+    "speakers_approx": "about 33 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 11.8,
+      "lon": 122.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "barco + -ada",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Spanish barco combined with the suffix -ada."
+    },
+    {
+      "stage": 2,
+      "form": "barcada",
+      "language": "Philippine Spanish",
+      "era": "unknown",
+      "note": "Philippine Spanish word meaning 'gang of friends'."
+    },
+    {
+      "stage": 3,
+      "form": "barkada",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": "Borrowed into Tagalog from Philippine Spanish."
+    }
+  ],
+  "culture": "In Tagalog, your barkada is your group of friends. The word can also mean a group of people going on a trip together, or a shipload of passengers. Tagalog borrowed it from Philippine Spanish barcada, 'gang of friends', which was formed from Spanish barco and the suffix -ada. Tagalog is an Austronesian language spoken as a first language by the Tagalog people, who make up a quarter of the population of the Philippines, and as a second language by the majority. It is closely related to other Philippine languages such as Bikol, Ilocano, Kapampangan and Pangasinan.",
+  "facts": [
+    {
+      "text": "Barkada is borrowed from Philippine Spanish barcada, which comes from Spanish barco plus the suffix -ada.",
+      "source_url": "https://en.wiktionary.org/wiki/barkada#Tagalog"
+    },
+    {
+      "text": "Filipino, the standardized and codified form of Tagalog, is the national language of the Philippines and one of its two official languages, alongside English.",
+      "source_url": "https://en.wikipedia.org/wiki/Tagalog language"
+    }
+  ],
+  "related_english": [
+    "gang of friends",
+    "shipload",
+    "group of friends"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — barkada",
+      "url": "https://en.wiktionary.org/wiki/barkada#Tagalog",
+      "license": "CC BY-SA 4.0",
+      "revid": 95987386
+    },
+    {
+      "title": "Wikipedia — Tagalog language",
+      "url": "https://en.wikipedia.org/wiki/Tagalog language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389635168
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

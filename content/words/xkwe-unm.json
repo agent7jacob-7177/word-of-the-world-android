@@ -1,0 +1,91 @@
+{
+  "id": "xkwe-unm",
+  "word": "xkwe",
+  "transliteration": "xkwe",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A woman or lady.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Unami",
+    "native_name": "Wënami èlixsuwakàn",
+    "iso639_3": "unm",
+    "family_path": [
+      "Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    },
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 61.5,
+      "lon": -98.1
+    }
+  ],
+  "continent": "North America",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*eθkwe·wa",
+      "language": "Proto-Algonquian",
+      "era": "unknown",
+      "note": "Meaning '(young)woman'."
+    },
+    {
+      "form": "xkwe",
+      "language": "Unami",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Xkwe is the Unami word for a woman or lady, and it can also mean 'female'. It comes from Proto-Algonquian *eθkwe·wa, '(young) woman'. Unami is an Algonquian language first spoken by the southern Lenape people in the late 17th and early 18th centuries, in the southern two-thirds of present-day New Jersey, southeastern Pennsylvania and the northern two-thirds of Delaware. The Lenape later migrated, largely settling in Ontario, Canada, and in Oklahoma. Unami is one of two Delaware languages; the other is Munsee. Today, Unami is spoken only as a second language.",
+  "facts": [
+    {
+      "text": "The word xkwe comes from the Proto-Algonquian *eθkwe·wa, meaning '(young)woman'.",
+      "source_url": "https://en.wiktionary.org/wiki/xkwe#Unami"
+    },
+    {
+      "text": "The last fluent Unami speaker in the United States, Edward Thompson, died on August 31, 2002.",
+      "source_url": "https://en.wikipedia.org/wiki/Unami language"
+    }
+  ],
+  "related_english": [
+    "woman",
+    "lady",
+    "female"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — xkwe",
+      "url": "https://en.wiktionary.org/wiki/xkwe#Unami",
+      "license": "CC BY-SA 4.0",
+      "revid": 88299226
+    },
+    {
+      "title": "Wikipedia — Unami language",
+      "url": "https://en.wikipedia.org/wiki/Unami language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382400842
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

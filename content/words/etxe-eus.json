@@ -1,0 +1,83 @@
+{
+  "id": "etxe-eus",
+  "word": "etxe",
+  "transliteration": "etxe",
+  "ipa": "/et͡ʃe/",
+  "part_of_speech": "noun",
+  "meaning": "house, home, building, place where an activity takes place, family, lineage",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Basque",
+    "native_name": "euskara",
+    "iso639_3": "eus",
+    "family_path": [
+      "Isolate"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 806,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    },
+    {
+      "country_iso2": "FR",
+      "name": "France",
+      "lat": 42.5,
+      "lon": -2.9
+    }
+  ],
+  "continent": "Europe",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*etse",
+      "language": "Proto-Basque",
+      "era": "unknown",
+      "note": "The original attested form is etse, derived from the Proto-Basque reconstruction *etse."
+    }
+  ],
+  "culture": "The word etxe is central to Basque identity, referring not just to a physical structure but to the family lineage and home. It is significant enough that the family house often gives people their surnames. Basque is a language isolate, meaning it has no known relation to any other language, and is the only surviving language of Paleo-European origin. It is spoken in the Basque Country, a region straddling the westernmost Pyrenees in southwestern France and northern Spain. The language was suppressed during Francoist Spain but has seen a revival through standardized education and publishing efforts.",
+  "facts": [
+    {
+      "text": "The word etxe denotes a house, home, or building, and is also used to mean family or lineage.",
+      "source_url": "https://en.wiktionary.org/wiki/etxe#Basque"
+    },
+    {
+      "text": "The family house that gives people their surnames is a key cultural concept associated with the word etxe.",
+      "source_url": "https://en.wiktionary.org/wiki/etxe#Basque"
+    }
+  ],
+  "related_english": [
+    "house",
+    "home",
+    "family",
+    "lineage"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — etxe",
+      "url": "https://en.wiktionary.org/wiki/etxe#Basque",
+      "license": "CC BY-SA 4.0",
+      "revid": 92140951
+    },
+    {
+      "title": "Wikipedia — Basque language",
+      "url": "https://en.wikipedia.org/wiki/Basque language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387573991
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

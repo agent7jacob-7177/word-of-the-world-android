@@ -1,0 +1,90 @@
+{
+  "id": "bayanihan-tgl",
+  "word": "bayanihan",
+  "transliteration": "bayanihan",
+  "ipa": "/bajaˈnihan/",
+  "part_of_speech": "noun",
+  "meaning": "communal altruistic cooperation; mutual aid; cooperative endeavor (especially in a community project)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tagalog",
+    "native_name": "Tagalog",
+    "iso639_3": "tgl",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 33 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 11.8,
+      "lon": 122.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bayani",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": "Derived from the root 'bayani' combined with the suffix '-han'."
+    },
+    {
+      "stage": 2,
+      "form": "-han",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "bayanihan",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": "The modern compound formed by adding the suffix to the root."
+    }
+  ],
+  "culture": "Bayanihan is a Tagalog term. Tagalog is an Austronesian language spoken as a first language by the ethnic Tagalog people, who constitute a quarter of the Philippines' population. The language is closely related to other Philippine languages like Bikol, Bisayan, Ilocano, Kapampangan, and Pangasinan. Its standardized form, Filipino, serves as the national language of the Philippines alongside English. Tagalog is an agglutinative, pitch-accent, syllable-timed language with nine basic parts of speech.",
+  "facts": [
+    {
+      "text": "Bayanihan is defined as communal altruistic cooperation, mutual aid, or a cooperative endeavor, especially in a community project.",
+      "source_url": "https://en.wiktionary.org/wiki/bayanihan#Tagalog"
+    },
+    {
+      "text": "The word is derived from the root 'bayani' combined with the suffix '-han'.",
+      "source_url": "https://en.wiktionary.org/wiki/bayanihan#Tagalog"
+    }
+  ],
+  "related_english": [
+    "communal cooperation",
+    "mutual aid",
+    "community spirit"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bayanihan",
+      "url": "https://en.wiktionary.org/wiki/bayanihan#Tagalog",
+      "license": "CC BY-SA 4.0",
+      "revid": 90912089
+    },
+    {
+      "title": "Wikipedia — Tagalog language",
+      "url": "https://en.wikipedia.org/wiki/Tagalog language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389635168
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

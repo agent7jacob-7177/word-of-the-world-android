@@ -1,0 +1,84 @@
+{
+  "id": "rano-mlg",
+  "word": "rano",
+  "transliteration": "rano",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "water (the liquid)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malagasy",
+    "native_name": "Malagasy",
+    "iso639_3": "mlg",
+    "family_path": [
+      "Austronesian",
+      "Barito"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 25 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MG",
+      "name": "Madagascar",
+      "lat": -19.4,
+      "lon": 46.7
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*danaw",
+      "language": "Proto-Austronesian",
+      "era": "unknown",
+      "note": "The Proto-Austronesian source of rano; compare Indonesian danau."
+    },
+    {
+      "form": "rano",
+      "language": "Malagasy",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Rano is the Malagasy word for water. It goes back to Proto-Austronesian *danaw, and Wiktionary compares it with Indonesian danau. Malagasy is the westernmost Austronesian language, brought to Madagascar by settlers from the Sunda Islands, about 7,300 kilometres away, around the 5th century AD or perhaps between the 7th and 13th centuries. It is one of the Barito languages, most closely related to Maʼanyan, still spoken on Borneo, and it has taken in loanwords from Malay, Bantu languages and Arabic. Standard Malagasy, based on the Merina dialect, is an official language of Madagascar alongside French, and it is written in the Latin script introduced by missionaries in the early 19th century.",
+  "facts": [
+    {
+      "text": "The word rano comes from Proto-Austronesian *danaw; Wiktionary compares it with Indonesian danau.",
+      "source_url": "https://en.wiktionary.org/wiki/rano#Malagasy"
+    },
+    {
+      "text": "Malagasy is spoken by around 25 million people in Madagascar and the Comoros.",
+      "source_url": "https://en.wikipedia.org/wiki/Malagasy language"
+    }
+  ],
+  "related_english": [
+    "water"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — rano",
+      "url": "https://en.wiktionary.org/wiki/rano#Malagasy",
+      "license": "CC BY-SA 4.0",
+      "revid": 95878005
+    },
+    {
+      "title": "Wikipedia — Malagasy language",
+      "url": "https://en.wikipedia.org/wiki/Malagasy language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389844646
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

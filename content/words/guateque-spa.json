@@ -1,0 +1,101 @@
+{
+  "id": "guateque-spa",
+  "word": "guateque",
+  "transliteration": "guateque",
+  "ipa": "/ɡwaˈteke/",
+  "part_of_speech": "noun",
+  "meaning": "A house party or joyful social gathering with dancing and drinking",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 520 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    },
+    {
+      "country_iso2": "MX",
+      "name": "Mexico",
+      "lat": 23.9,
+      "lon": -102.6
+    },
+    {
+      "country_iso2": "CU",
+      "name": "Cuba",
+      "lat": 21.6,
+      "lon": -79.0
+    },
+    {
+      "country_iso2": "PR",
+      "name": "Puerto Rico",
+      "lat": 18.2,
+      "lon": -66.5
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "guateque",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Borrowed from a native Caribbean language (Kari'na)."
+    }
+  ],
+  "culture": "The word guateque illustrates the influence of indigenous Caribbean languages on Spanish vocabulary, particularly in regions with historical contact such as Cuba, Puerto Rico, and Mexico. In these areas, the term refers to a joyful social gathering involving dancing and drinking, reflecting local social customs. In Spain, the word is considered dated and specifically referred to house parties consisting of young people, primarily during the 1950s and 1960s. This lexical borrowing highlights the linguistic diversity of the Spanish language and its adaptation to local cultural contexts across different regions.",
+  "facts": [
+    {
+      "text": "The word guateque is borrowed from a native Caribbean language, specifically Kari'na.",
+      "source_url": "https://en.wiktionary.org/wiki/guateque#Spanish"
+    },
+    {
+      "text": "In Mexico, Cuba, and Puerto Rico, guateque means a joyful social gathering with dancing and drinking.",
+      "source_url": "https://en.wiktionary.org/wiki/guateque#Spanish"
+    },
+    {
+      "text": "In Spain, the term is dated and refers to a house party consisting of young people, primarily from the 1950s and 1960s.",
+      "source_url": "https://en.wiktionary.org/wiki/guateque#Spanish"
+    }
+  ],
+  "related_english": [
+    "house party",
+    "social gathering",
+    "party"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — guateque",
+      "url": "https://en.wiktionary.org/wiki/guateque#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 86398666
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

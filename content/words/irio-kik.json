@@ -1,0 +1,75 @@
+{
+  "id": "irio-kik",
+  "word": "irio",
+  "transliteration": "irio",
+  "ipa": "/ìɾiɔ̌ꜜ/",
+  "part_of_speech": "noun",
+  "meaning": "Food, something to eat.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kikuyu",
+    "native_name": "Gĩkũyũ",
+    "iso639_3": "kik",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kũrĩa",
+      "language": "Kikuyu",
+      "era": "unknown",
+      "note": "Meaning 'to eat'; irio comes from it."
+    }
+  ],
+  "culture": "Irio is the Kikuyu word for food, and it comes from kũrĩa, 'to eat'. Linguists have also sorted it by tone: Benson (1964) places it in Tonal Class 3 with a monosyllabic stem, together with words such as rũkũ. Kikuyu, or Gĩkũyũ, is a Bantu language spoken by the Gĩkũyũ people of Kenya, mainly in the former Central Province and nearby areas such as Nairobi, Nakuru and Laikipia. The Kikuyu traditionally identify their ancestral lands by the mountain ranges of Central Kenya, including Mount Kenya, which they call Kĩrĩmanyaga, and the Aberdare Range.",
+  "facts": [
+    {
+      "text": "Irio is a Kikuyu word meaning 'food'.",
+      "source_url": "https://en.wiktionary.org/wiki/irio#Kikuyu"
+    },
+    {
+      "text": "The word is derived from the verb kũrĩa, which means 'to eat'.",
+      "source_url": "https://en.wiktionary.org/wiki/irio#Kikuyu"
+    }
+  ],
+  "related_english": [
+    "food"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — irio",
+      "url": "https://en.wiktionary.org/wiki/irio#Kikuyu",
+      "license": "CC BY-SA 4.0",
+      "revid": 93702437
+    },
+    {
+      "title": "Wikipedia — Kikuyu language",
+      "url": "https://en.wikipedia.org/wiki/Kikuyu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389093690
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "uaigneas-gle",
+  "word": "uaigneas",
+  "transliteration": "uaigneas",
+  "ipa": "/ˈuəɟɪnʲəsˠ/",
+  "part_of_speech": "noun",
+  "meaning": "loneliness (condition of being lonely)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Irish",
+    "native_name": "Gaeilge",
+    "iso639_3": "gle",
+    "family_path": [
+      "Indo-European",
+      "Celtic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "IE",
+      "name": "Ireland",
+      "lat": 53.2,
+      "lon": -8.0
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "úaignes",
+      "language": "Old Irish",
+      "era": "unknown",
+      "note": "The modern word derives from this Old Irish form."
+    },
+    {
+      "stage": 2,
+      "form": "uainces",
+      "language": "Old Irish",
+      "era": "unknown",
+      "note": "An alternative Old Irish form from which the modern word is derived."
+    },
+    {
+      "stage": 3,
+      "form": "uaigneas",
+      "language": "Irish",
+      "era": "modern",
+      "note": "The current Irish form of the word."
+    }
+  ],
+  "culture": "Irish is a Celtic language native to the island of Ireland and holds constitutional status as the national and first official language of the Republic of Ireland. It is also an official language of Northern Ireland and the European Union. While English became dominant in the 19th century, Irish remains commonly spoken as a first language in designated Gaeltacht regions. The language has one of the oldest vernacular literatures in Western Europe, with a writing system dating back to at least the 4th century AD. Irish features three major dialects: Connacht, Munster, and Ulster, alongside a standardized written form known as An Caighdeán Oifigiúil. The public body Foras na Gaeilge promotes the language throughout the island.",
+  "facts": [
+    {
+      "text": "Irish is a Celtic language within the Indo-European language family native to the Irish people and indigenous to the island of Ireland.",
+      "source_url": "https://en.wikipedia.org/wiki/Irish language"
+    },
+    {
+      "text": "Irish has constitutional status as the national and first official language of the Republic of Ireland, and is also an official language of Northern Ireland and among the official languages of the European Union.",
+      "source_url": "https://en.wikipedia.org/wiki/Irish language"
+    },
+    {
+      "text": "The word uaigneas means loneliness, specifically the condition of being lonely.",
+      "source_url": "https://en.wiktionary.org/wiki/uaigneas#Irish"
+    },
+    {
+      "text": "The word uaigneas is derived from the Old Irish forms úaignes and uainces.",
+      "source_url": "https://en.wiktionary.org/wiki/uaigneas#Irish"
+    }
+  ],
+  "related_english": [
+    "loneliness"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — uaigneas",
+      "url": "https://en.wiktionary.org/wiki/uaigneas#Irish",
+      "license": "CC BY-SA 4.0",
+      "revid": 93350352
+    },
+    {
+      "title": "Wikipedia — Irish language",
+      "url": "https://en.wikipedia.org/wiki/Irish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389880619
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

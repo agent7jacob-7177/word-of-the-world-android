@@ -1,0 +1,106 @@
+{
+  "id": "utu-swh",
+  "word": "utu",
+  "transliteration": "utu",
+  "ipa": "/ˈu.tu/",
+  "part_of_speech": "noun",
+  "meaning": "humanity, human nature, ubuntu",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3,
+      "lon": 34.8
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -17.2,
+      "lon": 35.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*bʊ̀ntʊ̀",
+      "language": "Proto-Bantu",
+      "era": "unknown",
+      "note": "Inherited from Proto-Bantu *bʊ̀ntʊ̀."
+    },
+    {
+      "form": "utu",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word utu is the Swahili sibling of ubuntu, a concept central to Bantu philosophy emphasizing shared humanity. It is used to describe the quality of being human, encompassing humanity and human nature. Swahili, also known as Kiswahili, is a Bantu language originally spoken by the Swahili people along the East African coast and adjacent islands in Tanzania, Kenya, and Mozambique. It has grown into a major lingua franca in the African Great Lakes region and East and Southern Africa. The language incorporates significant Arabic loanwords due to historical contact with Arab traders, and it is now an official language of the East African Community and a working language of the African Union. In 2022, the United Nations declared July 7 as Swahili Language Day to commemorate its role in Tanganyikan independence struggles.",
+  "facts": [
+    {
+      "text": "Swahili, also known as Kiswahili, is a Bantu language of the Atlantic–Congo language family, originally spoken by the Swahili people found primarily in Tanzania, Kenya, and Mozambique.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "Estimates of the number of Swahili speakers, including both native and second-language speakers, generally range from 40 million to 200 million.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, including the name of the language itself.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "In 2022, based on Swahili's growth as a prominent international language, the United Nations declared Swahili Language Day as 7 July.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    }
+  ],
+  "related_english": [
+    "humanity",
+    "human nature",
+    "ubuntu"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — utu",
+      "url": "https://en.wiktionary.org/wiki/utu#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 96144555
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

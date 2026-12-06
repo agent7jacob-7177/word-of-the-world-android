@@ -1,0 +1,101 @@
+{
+  "id": "imbizo-xho",
+  "word": "imbizo",
+  "transliteration": "imbizo",
+  "ipa": "[íᵐb̥i̤᷈ːz̥o̤]",
+  "part_of_speech": "noun",
+  "meaning": "A meeting.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Xhosa",
+    "native_name": "isiXhosa",
+    "iso639_3": "xho",
+    "family_path": [
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    },
+    {
+      "country_iso2": "ZW",
+      "name": "Zimbabwe",
+      "lat": -18.9,
+      "lon": 29.8
+    },
+    {
+      "country_iso2": "LS",
+      "name": "Lesotho",
+      "lat": -29.6,
+      "lon": 28.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "in-",
+      "language": "Xhosa",
+      "era": "unknown",
+      "note": "First of three parts: in- + -biza + -o."
+    },
+    {
+      "stage": 2,
+      "form": "-biza",
+      "language": "Xhosa",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "-o",
+      "language": "Xhosa",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Imbizo is the Xhosa word for a meeting. It is built from three parts, in- + -biza + -o. Xhosa, formerly spelled Xosa and also known by its endonym isiXhosa, is a Bantu language indigenous to Southern Africa and one of the official languages of South Africa and Zimbabwe. About 8 million people speak it as a first language, and it is also spoken as a second language in South Africa, especially in the Eastern Cape, Western Cape, Northern Cape and Gauteng, and in parts of Zimbabwe and Lesotho. It has perhaps the heaviest functional load of click consonants of any Bantu language, roughly tied with Yeyi.",
+  "facts": [
+    {
+      "text": "The word imbizo, 'meeting', is formed from in- + -biza + -o.",
+      "source_url": "https://en.wiktionary.org/wiki/imbizo#Xhosa"
+    },
+    {
+      "text": "One count found that 10% of basic Xhosa vocabulary items contained a click consonant.",
+      "source_url": "https://en.wikipedia.org/wiki/Xhosa language"
+    }
+  ],
+  "related_english": [
+    "meeting",
+    "gathering"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — imbizo",
+      "url": "https://en.wiktionary.org/wiki/imbizo#Xhosa",
+      "license": "CC BY-SA 4.0",
+      "revid": 89962154
+    },
+    {
+      "title": "Wikipedia — Xhosa language",
+      "url": "https://en.wikipedia.org/wiki/Xhosa language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389632221
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

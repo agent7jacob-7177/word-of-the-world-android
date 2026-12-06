@@ -1,0 +1,96 @@
+{
+  "id": "chifa-spa",
+  "word": "chifa",
+  "transliteration": "chifa",
+  "ipa": "/ˈt͡ʃifa/",
+  "part_of_speech": "noun",
+  "meaning": "A Chinese restaurant; Peruvian Chinese cuisine",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 520 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PE",
+      "name": "Peru",
+      "lat": -9.2,
+      "lon": -74.4
+    }
+  ],
+  "continent": "South America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "煮飯 (zyu2 faan6)",
+      "language": "Cantonese",
+      "era": "unknown",
+      "note": "Unknown origin; perhaps from Cantonese 煮飯 (zyu2 faan6) or Taishanese 煮飯 (zi2 fan5)."
+    },
+    {
+      "stage": 2,
+      "form": "食飯喇 (sik6 faan6 laa3)",
+      "language": "Cantonese",
+      "era": "unknown",
+      "note": "CLAP proposed it comes from Cantonese 食飯喇 (sik6 faan6 laa3)."
+    }
+  ],
+  "culture": "Chifa represents a distinct culinary tradition in Peru, characterized by the fusion of Cantonese cooking elements with traditional Peruvian ingredients and tastes. This cultural blend emerged from Chinese immigrants who settled in the country, bringing their culinary heritage which adapted to local contexts. The term 'chifa' is deeply embedded in the Peruvian linguistic landscape, serving as a common noun for both the specific style of food and the establishments that prepare it. Its influence extends beyond Peru's borders, having spread to neighboring nations such as Ecuador and Chile, reflecting the broader impact of Chinese-Peruvian communities in the region.",
+  "facts": [
+    {
+      "text": "Chifa is a Chinese Peruvian culinary tradition based on Cantonese elements fused with traditional Peruvian ingredients and traditions.",
+      "source_url": "https://en.wikipedia.org/wiki/Chifa"
+    },
+    {
+      "text": "The term chifa is also used to refer to restaurants that serve the chifa cuisine.",
+      "source_url": "https://en.wikipedia.org/wiki/Chifa"
+    },
+    {
+      "text": "Chifa has spread from Peru to neighboring countries including Ecuador, and Chile.",
+      "source_url": "https://en.wikipedia.org/wiki/Chifa"
+    }
+  ],
+  "related_english": [
+    "Chinese restaurant",
+    "Peruvian Chinese cuisine",
+    "chaufa"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — chifa",
+      "url": "https://en.wiktionary.org/wiki/chifa#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 96026684
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    },
+    {
+      "title": "Wikipedia — Chifa",
+      "url": "https://en.wikipedia.org/wiki/Chifa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1377673326
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

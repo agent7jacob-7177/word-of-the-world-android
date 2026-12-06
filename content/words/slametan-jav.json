@@ -1,0 +1,95 @@
+{
+  "id": "slametan-jav",
+  "word": "ꦱ꧀ꦭꦩꦼꦠꦤ꧀",
+  "transliteration": "slametan",
+  "ipa": "/sla.mə.tan/",
+  "part_of_speech": "noun",
+  "meaning": "A Javanese communal feast, held to celebrate numerous types of event.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Javanese",
+    "native_name": "Basa Jawa",
+    "iso639_3": "jav",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Javanese",
+    "speakers_approx": "over 68 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ID",
+      "name": "Indonesia",
+      "lat": -2.2,
+      "lon": 117.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "salam",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Refers to a peaceful state of equanimity, in which nothing will happen."
+    },
+    {
+      "stage": 2,
+      "form": "slamet",
+      "language": "Javanese",
+      "era": "unknown",
+      "note": "Derived from the Arabic word salam."
+    },
+    {
+      "stage": 3,
+      "form": "ꦱ꧀ꦭꦩꦼꦠꦤ꧀",
+      "language": "Javanese",
+      "era": "unknown",
+      "note": "Formed by affixing -n to slamet."
+    }
+  ],
+  "culture": "The slametan is a communal feast from Java that symbolizes the social unity of those participating in it. Clifford Geertz identified it as the core ritual in Javanese religion, particularly within the abangan variant. The feast is common among the Javanese, Sundanese, and Madurese people. It can be held to celebrate almost any occurrence, including birth, marriage, death, moving to a new house, or healing from illnesses. The ceremony takes its name from the Javanese word slamet, which refers to a peaceful state of equanimity. The host intends this peace for both himself and his guests by experiencing the egalitarian structure of the feast and receiving petitions of supernatural protection from spirits.",
+  "facts": [
+    {
+      "text": "The slametan is a communal feast from Java that symbolizes the social unity of those participating in it.",
+      "source_url": "https://en.wikipedia.org/wiki/Slametan"
+    },
+    {
+      "text": "Clifford Geertz considered the slametan the core ritual in Javanese religion, in particular the abangan variant.",
+      "source_url": "https://en.wikipedia.org/wiki/Slametan"
+    }
+  ],
+  "related_english": [
+    "communal feast",
+    "slametan"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ꦱ꧀ꦭꦩꦼꦠꦤ꧀",
+      "url": "https://en.wiktionary.org/wiki/ꦱ꧀ꦭꦩꦼꦠꦤ꧀#Javanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 95714772
+    },
+    {
+      "title": "Wikipedia — Javanese language",
+      "url": "https://en.wikipedia.org/wiki/Javanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387010844
+    },
+    {
+      "title": "Wikipedia — Slametan",
+      "url": "https://en.wikipedia.org/wiki/Slametan",
+      "license": "CC BY-SA 4.0",
+      "revid": 1368794895
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

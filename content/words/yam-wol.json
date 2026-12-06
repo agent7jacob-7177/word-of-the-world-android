@@ -1,0 +1,125 @@
+{
+  "id": "yam-wol",
+  "word": "yam",
+  "transliteration": "yam",
+  "ipa": "/jæm/",
+  "part_of_speech": "noun",
+  "meaning": "Any climbing vine of the genus Dioscorea; the edible, starchy, tuberous root of that plant; a sweet potato; a potato.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "English",
+    "native_name": "English",
+    "iso639_3": "wol",
+    "family_path": [
+      "Niger-Congo",
+      "Atlantic–Congo",
+      "Fula–Wolof"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 8.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SN",
+      "name": "Senegal",
+      "lat": 14.4,
+      "lon": -14.5
+    },
+    {
+      "country_iso2": "GM",
+      "name": "Gambia",
+      "lat": 13.5,
+      "lon": -15.4
+    },
+    {
+      "country_iso2": "MR",
+      "name": "Mauritania",
+      "lat": 20.2,
+      "lon": -10.3
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ñàmbi",
+      "language": "Wolof",
+      "era": "unknown",
+      "note": "A Wolof word meaning 'cassava', likely the ultimate source of the term."
+    },
+    {
+      "stage": 2,
+      "form": "inhame",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "The Portuguese borrowing of the Wolof term."
+    },
+    {
+      "stage": 3,
+      "form": "ñame",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "The Spanish borrowing of the Wolof term."
+    },
+    {
+      "stage": 4,
+      "form": "yam",
+      "language": "English",
+      "era": "unknown",
+      "note": "The English adoption of the term, spelled as early as 1657."
+    }
+  ],
+  "culture": "The word 'yam' in English has a complex history involving West African languages and European colonial trade routes. It entered English via Portuguese and Spanish, which borrowed it from Wolof, a Niger–Congo language spoken in Senegal, The Gambia, and Mauritania. In Wolof, the original term 'ñàmbi' referred to cassava, but in English, it came to denote the starchy tubers of the Dioscorea genus. This etymology highlights how food terminology traveled across continents, adapting to local agricultural contexts and linguistic shifts. The Wolof language itself is significant in Senegal, where it serves as a lingua franca and is spoken natively by a large portion of the population, often mixing with French and Arabic in urban areas like Dakar.",
+  "facts": [
+    {
+      "text": "The English word 'yam' was borrowed from Portuguese 'inhame' and Spanish 'ñame', likely originating from the Wolof word 'ñàmbi' meaning cassava.",
+      "source_url": "https://en.wiktionary.org/wiki/yam#English"
+    },
+    {
+      "text": "Wolof is a Niger–Congo language spoken by the Wolof people in Senegal, The Gambia, and Mauritania, and is the most widely spoken language in Senegal.",
+      "source_url": "https://en.wikipedia.org/wiki/Wolof language"
+    },
+    {
+      "text": "Yams are perennial herbaceous vines native to Africa, Asia, and the Americas, cultivated for their edible, starchy tubers.",
+      "source_url": "https://en.wikipedia.org/wiki/Yam_(vegetable)"
+    },
+    {
+      "text": "The term 'yam' was spelled as early as 1657 in English texts.",
+      "source_url": "https://en.wiktionary.org/wiki/yam#English"
+    }
+  ],
+  "related_english": [
+    "cassava",
+    "sweet potato",
+    "tuber"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — yam",
+      "url": "https://en.wiktionary.org/wiki/yam#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 96121216
+    },
+    {
+      "title": "Wikipedia — Wolof language",
+      "url": "https://en.wikipedia.org/wiki/Wolof language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389313841
+    },
+    {
+      "title": "Wikipedia — Yam (vegetable)",
+      "url": "https://en.wikipedia.org/wiki/Yam_(vegetable)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388544970
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

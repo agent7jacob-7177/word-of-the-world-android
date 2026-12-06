@@ -1,0 +1,100 @@
+{
+  "id": "kamuy-ain",
+  "word": "カムイ",
+  "transliteration": "kamuy",
+  "ipa": "/ka.múj/",
+  "part_of_speech": "noun",
+  "meaning": "A spirit or divine being: a supernatural manifestation, god or demon",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Ainu",
+    "native_name": "アイヌ",
+    "iso639_3": "ain",
+    "family_path": [
+      "Ainu"
+    ],
+    "script": "Japanese",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kamuy",
+      "language": "Proto-Ainu",
+      "era": "unknown",
+      "note": "Reconstructed form meaning 'god'."
+    },
+    {
+      "stage": 2,
+      "form": "kamiy",
+      "language": "Old Japanese",
+      "era": "unknown",
+      "note": "Proto-Ainu *kamuy may come from Old Japanese kamiy, 'god', but the exact relationship is unclear, and the borrowing may have gone the other way."
+    },
+    {
+      "stage": 3,
+      "form": "kamuy",
+      "language": "Ainu",
+      "era": "unknown",
+      "note": "Modern Ainu word for spirit or god."
+    }
+  ],
+  "culture": "In Ainu, kamuy means a spirit, a supernatural manifestation, a god or a demon. In Ainu mythology a kamuy is a spiritual or divine being, a supernatural entity made of or possessing spiritual energy. Any being or object may be or become a kamuy, and animals that mattered in daily routine, such as bears, fish and birds, were especially likely to be seen this way; by extension the word can name such an animal, like a bear, an owl or a seal. The Ainu have many myths about the kamuy, passed down through oral traditions and rituals, and their stories were told in chants and performances, often during sacred rituals.",
+  "facts": [
+    {
+      "text": "Kamuy is likely related to Old Japanese 神 (kamu, 'god'), but the exact relationship between the two words is unclear.",
+      "source_url": "https://en.wiktionary.org/wiki/カムイ#Ainu"
+    },
+    {
+      "text": "John Batchelor analysed kamuy as ka ('above'), then kamu ('to cover'), plus the nominalising particle y: 'he who covers or overshadows'.",
+      "source_url": "https://en.wiktionary.org/wiki/カムイ#Ainu"
+    },
+    {
+      "text": "The name Ainu comes from the people's own name, aynu (アイヌ), meaning 'person' or 'human'.",
+      "source_url": "https://en.wikipedia.org/wiki/Ainu language"
+    }
+  ],
+  "related_english": [
+    "spirit",
+    "god",
+    "demon"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — カムイ",
+      "url": "https://en.wiktionary.org/wiki/カムイ#Ainu",
+      "license": "CC BY-SA 4.0",
+      "revid": 94638030
+    },
+    {
+      "title": "Wikipedia — Ainu language",
+      "url": "https://en.wikipedia.org/wiki/Ainu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389641593
+    },
+    {
+      "title": "Wikipedia — Kamuy",
+      "url": "https://en.wikipedia.org/wiki/Kamuy",
+      "license": "CC BY-SA 4.0",
+      "revid": 1345947480
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

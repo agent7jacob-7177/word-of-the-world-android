@@ -1,0 +1,84 @@
+{
+  "id": "maya-ben",
+  "word": "মায়া",
+  "transliteration": "māẏa",
+  "ipa": "/mae̯a/",
+  "part_of_speech": "noun",
+  "meaning": "affection, attachment, love; illusion",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Bengali",
+    "native_name": "বাংলা",
+    "iso639_3": "ben",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ],
+    "script": "Bengali",
+    "speakers_approx": "about 285 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BD",
+      "name": "Bangladesh",
+      "lat": 23.8,
+      "lon": 90.3
+    },
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "মায়া",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "Learned borrowing from Sanskrit māyā."
+    }
+  ],
+  "culture": "The Bengali word মায়া (māẏa) carries a dual meaning that reflects the profound influence of Sanskrit on the language and culture of the Bengal region. It denotes both tender affection and attachment, as well as the philosophical concept of illusion, particularly within Hinduism and Buddhism. This duality captures a nuanced worldview where human love is seen as both deeply real and potentially illusory. Bengali, an Indo-Aryan language spoken by over 242 million native speakers, is the official language of Bangladesh and a major language in India. Its literary tradition is one of the most prolific in Asia, having developed over more than 1,400 years. The word's presence in both religious contexts and everyday speech highlights the integration of spiritual concepts into the daily emotional landscape of Bengali speakers.",
+  "facts": [
+    {
+      "text": "The word মায়া is a learned borrowing from Sanskrit মায়া (māyā).",
+      "source_url": "https://en.wiktionary.org/wiki/মায়া#Bengali"
+    },
+    {
+      "text": "In Bengali, মায়া can mean affection, attachment, love, or illusion, and is also used in Hinduism and Buddhism contexts.",
+      "source_url": "https://en.wiktionary.org/wiki/মায়া#Bengali"
+    }
+  ],
+  "related_english": [
+    "maya",
+    "illusion",
+    "affection"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — মায়া",
+      "url": "https://en.wiktionary.org/wiki/মায়া#Bengali",
+      "license": "CC BY-SA 4.0",
+      "revid": 95993540
+    },
+    {
+      "title": "Wikipedia — Bengali language",
+      "url": "https://en.wikipedia.org/wiki/Bengali language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389239983
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "id": "o-xav",
+  "word": "ö",
+  "transliteration": "ö",
+  "ipa": "[ʔə]",
+  "part_of_speech": "noun",
+  "meaning": "water (flowing)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Xavante",
+    "native_name": "A’uwe Uptabi",
+    "iso639_3": "xav",
+    "family_path": [
+      "Jê",
+      "Central Jê",
+      "Akuwẽ"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 9,600"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kə",
+      "language": "Proto-Central Jê",
+      "era": "unknown",
+      "note": "Meaning 'flowing water'."
+    },
+    {
+      "form": "ö",
+      "language": "Xavante",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Xavante is an Akuwẽ (Central Jê) language spoken by the Xavante people in the area surrounding Eastern Mato Grosso, Brazil. The language is notable for its unusual phonology and its ergative object–agent–verb word order. It also employs honorary and endearment terms within its morphology. As of 2014, the Xavante people numbered approximately 18,380 individuals across 170 villages, with the language spoken by about 9,600 people, many of whom are monolingual. Current speakers of all ages use the language vigorously and hold positive attitudes towards it. The orthography has been rendered in various ways, including Chavante and Shavante, and the language is also known by names such as Akuen, Akwen, and A’uwe Uptabi.",
+  "facts": [
+    {
+      "text": "Xavante is an Akuwẽ (Central Jê) language spoken by the Xavante people in the area surrounding Eastern Mato Grosso, Brazil.",
+      "source_url": "https://en.wikipedia.org/wiki/Xavante language"
+    },
+    {
+      "text": "The Xavante language is unusual in its phonology, its ergative object–agent–verb word order, and its use of honorary and endearment terms in its morphology.",
+      "source_url": "https://en.wikipedia.org/wiki/Xavante language"
+    },
+    {
+      "text": "The Xavante language is spoken by 9,600 people, of whom about 7,000 are monolingual.",
+      "source_url": "https://en.wikipedia.org/wiki/Xavante language"
+    },
+    {
+      "text": "The word ö derives from Proto-Central Jê *kə, meaning flowing water.",
+      "source_url": "https://en.wiktionary.org/wiki/ö#Xavante"
+    }
+  ],
+  "related_english": [
+    "flowing water",
+    "water"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ö",
+      "url": "https://en.wiktionary.org/wiki/ö#Xavante",
+      "license": "CC BY-SA 4.0",
+      "revid": 95977025
+    },
+    {
+      "title": "Wikipedia — Xavante language",
+      "url": "https://en.wikipedia.org/wiki/Xavante language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385295742
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

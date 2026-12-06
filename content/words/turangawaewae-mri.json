@@ -1,0 +1,104 @@
+{
+  "id": "turangawaewae-mri",
+  "word": "tūrangawaewae",
+  "transliteration": "tūrangawaewae",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "The place where one belongs or has a right to live; one's own land; also, the sense of freedom, identity, and spiritual connection associated with this place",
+  "literal_meaning": "place to stand",
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mri",
+    "family_path": [
+      "Austronesian",
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 190,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -41.7,
+      "lon": 172.7
+    }
+  ],
+  "continent": "Oceania",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tū",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "To stand"
+    },
+    {
+      "stage": 2,
+      "form": "tūranga",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "Place to stand, position, site, situation, or foundation (formed from tū + -ranga)"
+    },
+    {
+      "stage": 3,
+      "form": "waewae",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "Foot, leg, or footprint"
+    },
+    {
+      "stage": 4,
+      "form": "tūrangawaewae",
+      "language": "Māori",
+      "era": "unknown",
+      "note": "Compound of tūranga and waewae, meaning the place where one has a right to stand"
+    }
+  ],
+  "culture": "Tūrangawaewae refers to the place where one belongs and has a right to live, embodying a sense of freedom, identity, and spiritual connection. The term also names a marae and royal residence in Ngāruawāhia, Waikato, New Zealand, which serves as the official residence of the Māori monarch and the administrative headquarters of the Kīngitanga movement. The site features the Māhinārangi meeting house and Tūrongo House, buildings adorned with complex carvings and painted in burgundy and cream, representing a synthesis of classical Māori and Edwardian architecture. The Māori language, known as te reo Māori, is an Eastern Polynesian language and one of New Zealand's official languages. It is considered a taonga, or cultural treasure, and is known for its metaphorical poetry and prose, often expressed through forms such as karakia, whaikōrero, and haka.",
+  "facts": [
+    {
+      "text": "Tūrangawaewae is defined as the place where one belongs or has a right to live, and the sense of freedom, identity, and spiritual connection associated with this place.",
+      "source_url": "https://en.wiktionary.org/wiki/tūrangawaewae#Māori"
+    },
+    {
+      "text": "Tūrangawaewae is a marae and royal residence in Ngāruawāhia, Waikato, New Zealand, serving as the official residence of the Māori monarch.",
+      "source_url": "https://en.wikipedia.org/wiki/Tūrangawaewae"
+    }
+  ],
+  "related_english": [
+    "home",
+    "homeland",
+    "sense of belonging"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tūrangawaewae",
+      "url": "https://en.wiktionary.org/wiki/tūrangawaewae#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 90338644
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389305506
+    },
+    {
+      "title": "Wikipedia — Tūrangawaewae",
+      "url": "https://en.wikipedia.org/wiki/Tūrangawaewae",
+      "license": "CC BY-SA 4.0",
+      "revid": 1368624368
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

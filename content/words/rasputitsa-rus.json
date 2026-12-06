@@ -1,0 +1,104 @@
+{
+  "id": "rasputitsa-rus",
+  "word": "распутица",
+  "transliteration": "rasputitsa",
+  "ipa": "[rɐˈsputʲɪt͡sə]",
+  "part_of_speech": "noun",
+  "meaning": "mud season, the time when roads turn impassable (twice a year in spring and autumn); impassable roads, flooded roads",
+  "literal_meaning": "away + road + suffix forming abstract nouns",
+  "example": null,
+  "language": {
+    "name": "Russian",
+    "native_name": "русский язык",
+    "iso639_3": "rus",
+    "family_path": [
+      "Indo-European",
+      "Balto-Slavic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "over 210 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 62.0,
+      "lon": 96.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "рас-",
+      "language": "Russian",
+      "era": "unknown",
+      "note": "Prefix meaning 'away'."
+    },
+    {
+      "stage": 2,
+      "form": "путь",
+      "language": "Russian",
+      "era": "unknown",
+      "note": "Root meaning 'road'."
+    },
+    {
+      "stage": 3,
+      "form": "-ица",
+      "language": "Russian",
+      "era": "unknown",
+      "note": "Suffix forming abstract nouns."
+    }
+  ],
+  "culture": "Rasputitsa refers to the mud season in Eastern Europe when rapid snowmelt or thawing frozen ground, combined with wet weather, makes unpaved roads impassable and treacherous. This phenomenon occurs twice a year, typically in spring and autumn. Historically, rasputitsa has significantly impacted military campaigns, with the muddy conditions encumbering the movements of armies, including those of the French Empire in 1812 and Nazi Germany in 1941. In the former Soviet Union, the term specifically denotes the heavy rains of October and the thaw of the frozen steppe in March, highlighting its profound influence on travel and history in the region.",
+  "facts": [
+    {
+      "text": "Rasputitsa is the mud season that occurs in various rural areas of Eastern Europe, when rapid snowmelt or thawing frozen ground combined with wet weather leads to muddy conditions that make travel on unpaved roads problematic.",
+      "source_url": "https://en.wikipedia.org/wiki/Rasputitsa"
+    },
+    {
+      "text": "Rasputitsa has repeatedly affected wars by causing military vehicles and artillery pieces to become mired in the mud, encumbering the military campaigns of the French Empire in 1812 and Nazi Germany in 1941.",
+      "source_url": "https://en.wikipedia.org/wiki/Rasputitsa"
+    },
+    {
+      "text": "Russian is an East Slavic language belonging to the Balto-Slavic branch of the Indo-European language family, with over 210 million total speakers worldwide.",
+      "source_url": "https://en.wikipedia.org/wiki/Russian language"
+    },
+    {
+      "text": "The word распутица is formed from the prefix рас- (away), the root путь (road), and the suffix -ица (forming abstract nouns).",
+      "source_url": "https://en.wiktionary.org/wiki/распутица#Russian"
+    }
+  ],
+  "related_english": [
+    "mud season",
+    "rasputitsa"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — распутица",
+      "url": "https://en.wiktionary.org/wiki/распутица#Russian",
+      "license": "CC BY-SA 4.0",
+      "revid": 91545095
+    },
+    {
+      "title": "Wikipedia — Russian language",
+      "url": "https://en.wikipedia.org/wiki/Russian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389769639
+    },
+    {
+      "title": "Wikipedia — Rasputitsa",
+      "url": "https://en.wikipedia.org/wiki/Rasputitsa",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388601841
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

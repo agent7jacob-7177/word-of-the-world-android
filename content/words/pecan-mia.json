@@ -1,0 +1,104 @@
+{
+  "id": "pecan-mia",
+  "word": "pecan",
+  "transliteration": "pecan",
+  "ipa": "/piːˈkɑːn/",
+  "part_of_speech": "noun",
+  "meaning": "A type of edible nut from a hickory tree native to the Southern United States and northern Mexico",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Miami (Illinois)",
+    "native_name": "myaamia",
+    "iso639_3": "mia",
+    "family_path": [
+      "Algonquian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 500"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pakani",
+      "language": "Miami (Illinois)",
+      "era": "unknown",
+      "note": "An Algonquian word, perhaps from Miami (Illinois), meaning 'nut' or 'walnut'."
+    },
+    {
+      "stage": 2,
+      "form": "paccan",
+      "language": "French",
+      "era": "unknown",
+      "note": "An early French spelling of the word borrowed from the Algonquian term."
+    },
+    {
+      "stage": 3,
+      "form": "pecan",
+      "language": "English",
+      "era": "unknown",
+      "note": "The modern English word borrowed from French pacane."
+    }
+  ],
+  "culture": "The word pecan entered English via French, which borrowed it from an Algonquian source, likely Miami (Illinois) pakani. The Miami–Illinois language, spoken historically by the Miami and Wea peoples in the Mississippi River valley, is now being revived by the Myaamia Nation of Oklahoma and the Miami Nation of Indians of Indiana. As of 2016, around 500 members use the language regularly. The pecan itself is a hickory species native to the Southern United States and northern Mexico, cultivated primarily in states like Georgia, Texas, and Louisiana. It is the state nut of Alabama, Arkansas, California, Texas, and Louisiana, and the state tree of Texas.",
+  "facts": [
+    {
+      "text": "The French word for pecan derives from an Algonquian word, perhaps Miami (Illinois) pakani.",
+      "source_url": "https://en.wiktionary.org/wiki/pecan#English"
+    },
+    {
+      "text": "The pecan is a species of hickory native to the Southern United States and northern Mexico in the region of the Mississippi River.",
+      "source_url": "https://en.wikipedia.org/wiki/Pecan"
+    },
+    {
+      "text": "As of 2016, it is estimated that around 500 members of the Myaamia (Miami) tribe use the Miami–Illinois language on a regular basis.",
+      "source_url": "https://en.wikipedia.org/wiki/Miami–Illinois language"
+    },
+    {
+      "text": "The pecan is the state nut of Alabama, Arkansas, California, Texas, and Louisiana, and is also the state tree of Texas.",
+      "source_url": "https://en.wikipedia.org/wiki/Pecan"
+    }
+  ],
+  "related_english": [
+    "hickory",
+    "nut",
+    "praline"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pecan",
+      "url": "https://en.wiktionary.org/wiki/pecan#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 93772223
+    },
+    {
+      "title": "Wikipedia — Miami–Illinois language",
+      "url": "https://en.wikipedia.org/wiki/Miami–Illinois language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387043438
+    },
+    {
+      "title": "Wikipedia — Pecan",
+      "url": "https://en.wikipedia.org/wiki/Pecan",
+      "license": "CC BY-SA 4.0",
+      "revid": 1369467020
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

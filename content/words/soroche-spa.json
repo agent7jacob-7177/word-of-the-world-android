@@ -1,0 +1,94 @@
+{
+  "id": "soroche-spa",
+  "word": "soroche",
+  "transliteration": "soroche",
+  "ipa": "/soˈɾot͡ʃe/",
+  "part_of_speech": "noun",
+  "meaning": "Altitude sickness, mountain sickness; (Chile, Peru, mineralogy) galena",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BO",
+      "name": "Bolivia",
+      "lat": -16.7,
+      "lon": -64.6
+    }
+  ],
+  "continent": "South America",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "suruqch'i",
+      "language": "Quechua",
+      "era": "unknown",
+      "note": "The source word from which Spanish soroche was borrowed."
+    },
+    {
+      "form": "soroche",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word soroche is used in Spanish to refer to altitude sickness, a condition affecting travelers in high-altitude regions of the Andes. It entered the Spanish language through borrowing from Quechua, reflecting the historical contact between Spanish speakers and indigenous populations in South America. The term is particularly relevant in countries like Bolivia, Peru, and Chile, where high-altitude travel is common. In addition to its medical meaning, soroche can also refer to galena in specific regional contexts within Chile and Peru, demonstrating how local geography and resource usage influence vocabulary. The word highlights the linguistic legacy of indigenous languages in modern Spanish, especially in regions with significant Quechua heritage.",
+  "facts": [
+    {
+      "text": "Soroche is a Spanish noun meaning altitude sickness or mountain sickness, borrowed from Quechua suruqch'i.",
+      "source_url": "https://en.wiktionary.org/wiki/soroche#Spanish"
+    },
+    {
+      "text": "Soroche can also refer to galena in the contexts of Chile and Peru, and the term is associated with Andean mountain sickness medication.",
+      "source_url": "https://en.wikipedia.org/wiki/Soroche"
+    }
+  ],
+  "related_english": [
+    "altitude sickness",
+    "mountain sickness",
+    "galena"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — soroche",
+      "url": "https://en.wiktionary.org/wiki/soroche#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 83296367
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    },
+    {
+      "title": "Wikipedia — Soroche",
+      "url": "https://en.wikipedia.org/wiki/Soroche",
+      "license": "CC BY-SA 4.0",
+      "revid": 545111828
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b; metadata accepted by Claude Opus: region Bolivia kept: sources give no country for the altitude-sickness sense (Quechua origin, \"Andean\" in the Soroche article; Chile and Peru are named only for the galena sense); Bolivia is the list editor's Andean choice; metadata accepted by Claude Opus: region Bolivia kept: sources give no country for the altitude-sickness sense (Quechua origin, \"Andean\" in the Soroche article; Chile and Peru are named only for the galena sense); Bolivia is the list editor's Andean choice; metadata accepted by Claude Opus: region Bolivia kept: so",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

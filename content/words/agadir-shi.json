@@ -1,0 +1,108 @@
+{
+  "id": "agadir-shi",
+  "word": "agadir",
+  "transliteration": "agadir",
+  "ipa": "/aɡadir/",
+  "part_of_speech": "noun",
+  "meaning": "Agadir (a city in Souss-Massa, Morocco)",
+  "literal_meaning": "the fort of the cape",
+  "example": null,
+  "language": {
+    "name": "Tashelhit",
+    "native_name": "Taclḥiyt",
+    "iso639_3": "shi",
+    "family_path": [
+      "Afroasiatic",
+      "Berber"
+    ],
+    "script": "Latin, Arabic, Tifinagh",
+    "speakers_approx": "about 5.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MA",
+      "name": "Morocco",
+      "lat": 29.9,
+      "lon": -8.4
+    }
+  ],
+  "continent": "Africa",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "gdr",
+      "language": "Punic",
+      "era": "unknown",
+      "note": "Inherited from Medieval Tashelhit, from Proto-Berber *a-ǵadir (“wall”), borrowed from Punic or Proto-Afroasiatic."
+    },
+    {
+      "stage": 2,
+      "form": "*a-ǵadir",
+      "language": "Proto-Berber",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 3,
+      "form": "اچادير",
+      "language": "Medieval Tashelhit",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 4,
+      "form": "agadir",
+      "language": "Tashelhit",
+      "era": "modern",
+      "note": ""
+    }
+  ],
+  "culture": "Agadir is a major city in Morocco, situated on the Atlantic Ocean near the Atlas Mountains. It is known as the capital of Amazigh culture in the country and is one of the few large Moroccan cities where a Berber language is spoken by more than half the population. Tachelhit, native to the region, is spoken by 53.7% of the city's residents. The city hosts significant Amazigh cultural events, including the New Amazigh Year on January 13 and the Bilmawen Festival. It is also the birthplace of many prominent Shilha and Amazigh musicians, highlighting the region's rich musical heritage.",
+  "facts": [
+    {
+      "text": "Agadir is a major city in Morocco, on the shore of the Atlantic Ocean near the foot of the Atlas Mountains.",
+      "source_url": "https://en.wikipedia.org/wiki/Agadir"
+    },
+    {
+      "text": "Agadir is known for being the capital of Amazigh culture in Morocco and is a place for many festivals related to Amazigh culture.",
+      "source_url": "https://en.wikipedia.org/wiki/Agadir"
+    },
+    {
+      "text": "The word agadir is inherited from Medieval Tashelhit, which borrowed it from Proto-Berber *a-ǵadir, possibly from Punic.",
+      "source_url": "https://en.wiktionary.org/wiki/agadir#Tashelhit"
+    }
+  ],
+  "related_english": [
+    "fort",
+    "granary",
+    "wall"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — agadir",
+      "url": "https://en.wiktionary.org/wiki/agadir#Tashelhit",
+      "license": "CC BY-SA 4.0",
+      "revid": 95829673
+    },
+    {
+      "title": "Wikipedia — Shilha language",
+      "url": "https://en.wikipedia.org/wiki/Shilha language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389440505
+    },
+    {
+      "title": "Wikipedia — Agadir",
+      "url": "https://en.wikipedia.org/wiki/Agadir",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389227704
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "senarda-ast",
+  "word": "señardá",
+  "transliteration": "señardá",
+  "ipa": "/seɲaɾˈda/",
+  "part_of_speech": "noun",
+  "meaning": "wistfulness, melancholy, nostalgia, longing; the feeling of missing something or someone",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Asturian",
+    "native_name": "asturianu",
+    "iso639_3": "ast",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Iberian Romance",
+      "West Iberian",
+      "Asturleonese"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 100,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "singularitas",
+      "language": "Latin",
+      "era": "unknown",
+      "note": "The word derives from the Latin noun singularitas."
+    },
+    {
+      "form": "señardá",
+      "language": "Asturian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The Asturian language is spoken in the Principality of Asturias in northern Spain. It belongs to the Asturleonese linguistic group, alongside other dialects classified as Western, Central, and Eastern. Although it lacks official status in Spain, it is protected under the Statute of Autonomy of Asturias and taught as an elective subject in schools. The standard form is based on Central Asturian and is regulated by the Academy of the Asturian Language. The word señardá reflects the language's rich vocabulary for complex emotional states, rooted in its Latin heritage.",
+  "facts": [
+    {
+      "text": "Señardá is an Asturian noun meaning wistfulness, melancholy, nostalgia, or longing.",
+      "source_url": "https://en.wiktionary.org/wiki/señardá#Asturian"
+    },
+    {
+      "text": "The word is derived from the Latin singularitas.",
+      "source_url": "https://en.wiktionary.org/wiki/señardá#Asturian"
+    }
+  ],
+  "related_english": [
+    "wistfulness",
+    "melancholy",
+    "nostalgia",
+    "longing"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — señardá",
+      "url": "https://en.wiktionary.org/wiki/señardá#Asturian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95431024
+    },
+    {
+      "title": "Wikipedia — Asturian language",
+      "url": "https://en.wikipedia.org/wiki/Asturian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389001146
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

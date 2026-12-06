@@ -1,0 +1,91 @@
+{
+  "id": "xe-om-vie",
+  "word": "xe ôm",
+  "transliteration": "xe ôm",
+  "ipa": "[sɛ˧˧ ʔom˧˧]",
+  "part_of_speech": "noun",
+  "meaning": "a motorcycle taxi",
+  "literal_meaning": "hugging vehicle",
+  "example": null,
+  "language": {
+    "name": "Vietnamese",
+    "native_name": "tiếng Việt",
+    "iso639_3": "vie",
+    "family_path": [
+      "Austroasiatic",
+      "Vietic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 97 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VN",
+      "name": "Vietnam",
+      "lat": 16.7,
+      "lon": 106.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "xe",
+      "language": "Vietnamese",
+      "era": "unknown",
+      "note": "Vehicle"
+    },
+    {
+      "stage": 2,
+      "form": "ôm",
+      "language": "Vietnamese",
+      "era": "unknown",
+      "note": "To hug; to embrace"
+    }
+  ],
+  "culture": "The term xe ôm refers to a motorcycle taxi service, particularly common in Northern Vietnam. The name literally translates to \"hugging vehicle,\" reflecting the close physical proximity between the passenger and the driver, as the passenger holds onto the rider to maintain balance and safety while traveling. This mode of transport is a ubiquitous part of daily life in Vietnamese cities, offering a flexible and often more affordable alternative to other forms of public transport. The word highlights the practical and intimate nature of urban mobility in Vietnam, where motorbikes are a primary means of getting around.",
+  "facts": [
+    {
+      "text": "Xe ôm is a motorcycle taxi, chiefly used in Northern Vietnam.",
+      "source_url": "https://en.wiktionary.org/wiki/xe ôm#Vietnamese"
+    },
+    {
+      "text": "The word xe ôm is a compound of xe (vehicle) and ôm (to hug; to embrace), supposedly called so because you would hug the rider so you won't fall.",
+      "source_url": "https://en.wiktionary.org/wiki/xe ôm#Vietnamese"
+    },
+    {
+      "text": "Vietnamese is an Austroasiatic language primarily spoken throughout Vietnam where it is the official language.",
+      "source_url": "https://en.wikipedia.org/wiki/Vietnamese language"
+    },
+    {
+      "text": "Vietnamese is spoken natively by around 86 million people, and as a second language by 11 million people.",
+      "source_url": "https://en.wikipedia.org/wiki/Vietnamese language"
+    }
+  ],
+  "related_english": [
+    "motorcycle taxi",
+    "hugging vehicle"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — xe ôm",
+      "url": "https://en.wiktionary.org/wiki/xe ôm#Vietnamese",
+      "license": "CC BY-SA 4.0",
+      "revid": 91371844
+    },
+    {
+      "title": "Wikipedia — Vietnamese language",
+      "url": "https://en.wikipedia.org/wiki/Vietnamese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386811019
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

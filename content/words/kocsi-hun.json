@@ -1,0 +1,79 @@
+{
+  "id": "kocsi-hun",
+  "word": "kocsi",
+  "transliteration": "kocsi",
+  "ipa": "[ˈkot͡ʃi]",
+  "part_of_speech": "noun",
+  "meaning": "cart, carriage, auto, car, automobile, railway or subway carriage or wagon, carriage (the part of a typewriter supporting the paper)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hungarian",
+    "native_name": "Magyar",
+    "iso639_3": "hun",
+    "family_path": [
+      "Uralic",
+      "Ugric"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 14 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HU",
+      "name": "Hungary",
+      "lat": 47.2,
+      "lon": 19.4
+    }
+  ],
+  "continent": "Europe",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "Kocs",
+      "language": "Hungarian",
+      "era": "unknown",
+      "note": "Named after Kocs, the village known for its coach-type carts."
+    }
+  ],
+  "culture": "The term kocsi originates from the village of Kocs, which was known for its coach-type carts. Hungarian, or Magyar, is a Ugric language belonging to the Uralic language family. It is spoken in Hungary and parts of several neighboring countries, serving as the official language of Hungary and one of the 24 official languages of the European Union. Outside Hungary, it is spoken by communities in southern Slovakia, western Ukraine, central and western Romania, northern Serbia, northern Croatia, northeastern Slovenia, and eastern Austria, as well as by diaspora communities worldwide, particularly in North America and Israel. With 14 million speakers, it is the most widely spoken language in the Uralic family.",
+  "facts": [
+    {
+      "text": "The word kocsi is named after Kocs, the village known for its coach-type carts.",
+      "source_url": "https://en.wiktionary.org/wiki/kocsi#Hungarian"
+    },
+    {
+      "text": "Hungarian is a Ugric language of the Uralic language family spoken in Hungary and parts of several neighboring countries.",
+      "source_url": "https://en.wikipedia.org/wiki/Hungarian language"
+    },
+    {
+      "text": "With 14 million speakers, it is the Uralic family's most widely spoken language.",
+      "source_url": "https://en.wikipedia.org/wiki/Hungarian language"
+    }
+  ],
+  "related_english": [
+    "coach"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kocsi",
+      "url": "https://en.wiktionary.org/wiki/kocsi#Hungarian",
+      "license": "CC BY-SA 4.0",
+      "revid": 91147121
+    },
+    {
+      "title": "Wikipedia — Hungarian language",
+      "url": "https://en.wikipedia.org/wiki/Hungarian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389384345
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

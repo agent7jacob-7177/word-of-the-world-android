@@ -1,0 +1,112 @@
+{
+  "id": "kanga-swh",
+  "word": "kanga",
+  "transliteration": "kanga",
+  "ipa": "/ˈkɑ.ᵑɡɑ/",
+  "part_of_speech": "noun",
+  "meaning": "A printed cotton fabric worn as a garment; guinea fowl",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3,
+      "lon": 34.8
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -17.2,
+      "lon": 35.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*nkángà",
+      "language": "Proto-Bantu",
+      "era": "unknown",
+      "note": "The Swahili word is inherited from the Proto-Bantu root *nkángà."
+    },
+    {
+      "form": "kanga",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The kanga is a vibrant piece of printed cotton fabric, typically measuring about 1.5 meters by 1 meter, worn by women and occasionally by men across the African Great Lakes region. In Kenya, it is often referred to as 'leso'. The fabric features a border called 'pindo' along all four sides and a central design area known as 'mji'. These garments are sold in pairs, which can be cut and hemmed to create a set. The kanga frequently carries a proverb or message, making it a significant cultural item for personal expression and social communication. Swahili, the language of the kanga, is a lingua franca in East Africa and an official language of the East African Community, with significant Arabic, Portuguese, English, and German influences in its vocabulary.",
+  "facts": [
+    {
+      "text": "The kanga is a piece of printed cotton fabric, about 1.5 m by 1 m, often with a border along all four sides (called pindo in Swahili) and a central part (mji) which differs in design from the borders.",
+      "source_url": "https://en.wikipedia.org/wiki/Kanga_(garment)"
+    },
+    {
+      "text": "Swahili, also known as Kiswahili, is a Bantu language originally spoken by the Swahili people, who are found primarily in Tanzania, Kenya, and Mozambique.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "Estimates of the number of Swahili speakers, including both native and second-language speakers, generally range from 40 million to 200 million.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "The Swahili word kanga is inherited from Proto-Bantu *nkángà.",
+      "source_url": "https://en.wiktionary.org/wiki/kanga#Swahili"
+    }
+  ],
+  "related_english": [
+    "guinea fowl",
+    "kitenge",
+    "leso"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kanga",
+      "url": "https://en.wiktionary.org/wiki/kanga#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 93769440
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    },
+    {
+      "title": "Wikipedia — Kanga (garment)",
+      "url": "https://en.wikipedia.org/wiki/Kanga_(garment)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388847310
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

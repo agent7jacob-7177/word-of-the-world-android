@@ -105,7 +105,11 @@ _SMALL_COUNTRIES = {
     "CW": (-68.99, 12.17, "Curaçao"), "HK": (114.17, 22.32, "Hong Kong"), "MT": (14.38, 35.94, "Malta"),
     "MU": (57.55, -20.28, "Mauritius"), "MV": (73.22, 3.20, "Maldives"), "SC": (55.49, -4.68, "Seychelles"),
     "TO": (-175.20, -21.18, "Tonga"), "WS": (-172.10, -13.76, "Samoa"), "SG": (103.82, 1.35, "Singapore"),
+    "FM": (158.16, 6.92, "Micronesia"), "KI": (173.00, 1.42, "Kiribati"), "MH": (171.38, 7.09, "Marshall Islands"),
+    "NU": (-169.87, -19.05, "Niue"), "PF": (-149.43, -17.65, "French Polynesia"), "PW": (134.58, 7.51, "Palau"),
 }
+# Map centroids that are wrong: Fiji straddles 180°, so the map's averaged centroid (163.9) lands near Vanuatu.
+_CENTROID_FIXES = {"FJ": (178.0, -18.1)}
 _MAP_CACHE: dict | None = None
 
 
@@ -121,6 +125,8 @@ def _map() -> dict:
 
 
 def _centroid(iso2: str) -> tuple[float, float] | None:
+    if iso2 in _CENTROID_FIXES:
+        return _CENTROID_FIXES[iso2]
     c = _map().get(iso2)
     if c and c.get("centroid"):
         return float(c["centroid"][0]), float(c["centroid"][1])
@@ -134,6 +140,11 @@ def _country_name(iso2: str) -> str | None:
     if c:
         return c.get("name")
     return _SMALL_COUNTRIES.get(iso2, (0, 0, None))[2]
+
+
+def _url_key(url: str) -> str:
+    """Spelling-insensitive key for a wiki URL: percent-decoded, underscores as spaces."""
+    return urllib.parse.unquote(url.strip()).replace("_", " ")
 
 
 def build_sources(raw: dict, row: dict) -> list[dict]:
@@ -175,9 +186,16 @@ def force_fields(word_data: dict, raw: dict, row: dict, model: str = "unknown") 
     word_data["sources"] = sources
     # Facts may only cite these sources; drop facts that cite anything else (validation then
     # enforces the 2-4 count, so a draft with too few grounded facts is retried or skipped).
-    urls = {s["url"] for s in sources}
+    # The model often writes a source URL in its canonical form ("Spanish_language" for "Spanish language",
+    # or percent-encoded); map those spellings back to the exact source URL instead of dropping the fact.
+    urls = {_url_key(s["url"]): s["url"] for s in sources}
     facts = word_data.get("facts") if isinstance(word_data.get("facts"), list) else []
-    word_data["facts"] = [f for f in facts if isinstance(f, dict) and f.get("source_url") in urls]
+    kept = []
+    for f in facts:
+        if isinstance(f, dict) and isinstance(f.get("source_url"), str) and _url_key(f["source_url"]) in urls:
+            f["source_url"] = urls[_url_key(f["source_url"])]
+            kept.append(f)
+    word_data["facts"] = kept
 
     # Regions: coordinates come from the bundled map (country centroid), never the model.
     regions = word_data.get("regions") if isinstance(word_data.get("regions"), list) else []
@@ -193,7 +211,14 @@ def force_fields(word_data: dict, raw: dict, row: dict, model: str = "unknown") 
             reg["lon"], reg["lat"] = lonlat
         if not reg.get("name"):
             reg["name"] = _country_name(iso2) or iso2
-    word_data["regions"] = [r for r in regions if isinstance(r, dict) and _centroid(r["country_iso2"])]
+    regions = [r for r in regions if isinstance(r, dict) and _centroid(r["country_iso2"])]
+    # The list row's country is the editor's choice: it is always present, and first.
+    home = row["country_iso2"].upper()
+    home_c = _centroid(home)
+    if home_c and not any(r["country_iso2"] == home for r in regions):
+        lon, lat = home_c
+        regions.insert(0, {"country_iso2": home, "name": _country_name(home) or home, "lat": lat, "lon": lon})
+    word_data["regions"] = regions
 
     # Review
     word_data["review"] = {

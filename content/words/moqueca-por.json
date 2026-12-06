@@ -1,0 +1,96 @@
+{
+  "id": "moqueca-por",
+  "word": "moqueca",
+  "transliteration": "moqueca",
+  "ipa": "/moˈkɛ.kɐ/",
+  "part_of_speech": "noun",
+  "meaning": "A Brazilian seafood stew",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "mukeka",
+      "language": "Kimbundu",
+      "era": "unknown",
+      "note": "The source of the Portuguese word."
+    },
+    {
+      "stage": 2,
+      "form": "moqueca",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Borrowed from Kimbundu mukeka."
+    }
+  ],
+  "culture": "Moqueca is a Brazilian seafood stew that competes for the position of national culinary symbol. In a 2013 survey by the Ministry of Tourism, it was chosen as the archetypical recipe that could not be missed on a tourist's table, displacing feijoada. The dish varies by region: in Bahia, African influence makes coconut milk and palm oil mandatory, while the Espírito Santo version is seen as a purer aspect of Portuguese stews. Cooking in a ceramic pan is considered essential to retain heat. In Espírito Santo, the craft of making these pans, known as Ofício das Paneleiras de Goiabeiras, was registered as a cultural asset by the National Historical and Artistic Heritage Institute in 2002. The clay used reduces the acidity of tomatoes and peppers, preventing heartburn.",
+  "facts": [
+    {
+      "text": "Moqueca is a Brazilian seafood stew typically made with shrimp or fish in a base of tomatoes, onions, garlic, lime, and coriander.",
+      "source_url": "https://en.wikipedia.org/wiki/Moqueca"
+    },
+    {
+      "text": "The word moqueca is borrowed from the Kimbundu word mukeka.",
+      "source_url": "https://en.wiktionary.org/wiki/moqueca#Portuguese"
+    },
+    {
+      "text": "In Espírito Santo, the craft of making ceramic pans for moqueca was registered as a cultural asset by the National Historical and Artistic Heritage Institute in 2002.",
+      "source_url": "https://en.wikipedia.org/wiki/Moqueca"
+    }
+  ],
+  "related_english": [
+    "seafood stew",
+    "Brazilian cuisine"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — moqueca",
+      "url": "https://en.wiktionary.org/wiki/moqueca#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 91230577
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    },
+    {
+      "title": "Wikipedia — Moqueca",
+      "url": "https://en.wikipedia.org/wiki/Moqueca",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389521355
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

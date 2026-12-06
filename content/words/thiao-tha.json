@@ -1,0 +1,85 @@
+{
+  "id": "thiao-tha",
+  "word": "เที่ยว",
+  "transliteration": "thîao",
+  "ipa": "/tʰia̯w˥˩/",
+  "part_of_speech": "verb",
+  "meaning": "To travel, tour or wander; to go from place to place.",
+  "literal_meaning": null,
+  "example": {
+    "text": "รัฐบาลต้องการให้เราเที่ยวในประเทศ",
+    "translation": "The government wants us to travel within the country."
+  },
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso639_3": "tha",
+    "family_path": [
+      "Kra–Dai",
+      "Tai"
+    ],
+    "script": "Thai",
+    "speakers_approx": "about 27 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TH",
+      "name": "Thailand",
+      "lat": 15.0,
+      "lon": 101.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "เที่ยว",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "Cognate with Lao ທ່ຽວ (thiāu)."
+    }
+  ],
+  "culture": "เที่ยว (thîao) is the Thai verb for travelling, touring or wandering from place to place, and it is also used as a noun for a trip. It is cognate with Lao ທ່ຽວ (thiāu). Thai and Lao, together with Isan and other Thai topolects, are written with slightly different scripts but are linguistically similar and form a dialect continuum. Thai is a tonal and analytic Tai language of the Kra–Dai family and the sole official language of Thailand, where it is the language of television, education and news.",
+  "facts": [
+    {
+      "text": "The word is cognate with the Lao word ທ່ຽວ (thiāu).",
+      "source_url": "https://en.wiktionary.org/wiki/เที่ยว#Thai"
+    },
+    {
+      "text": "As a noun, เที่ยว means a trip or travel.",
+      "source_url": "https://en.wiktionary.org/wiki/เที่ยว#Thai"
+    },
+    {
+      "text": "Over half of Thai vocabulary is derived from or borrowed from Pali, Sanskrit, Mon and Old Khmer.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    }
+  ],
+  "related_english": [
+    "travel",
+    "tour",
+    "wander",
+    "trip"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — เที่ยว",
+      "url": "https://en.wiktionary.org/wiki/เที่ยว#Thai",
+      "license": "CC BY-SA 4.0",
+      "revid": 91440449
+    },
+    {
+      "title": "Wikipedia — Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386888127
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

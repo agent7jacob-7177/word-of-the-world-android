@@ -1,0 +1,102 @@
+{
+  "id": "avos-rus",
+  "word": "авось",
+  "transliteration": "avos'",
+  "ipa": "[ɐˈvosʲ]",
+  "part_of_speech": "adverb",
+  "meaning": "perhaps, maybe, possibly; blind trust in divine providence or sheer luck",
+  "literal_meaning": "but here",
+  "example": null,
+  "language": {
+    "name": "Russian",
+    "native_name": "русский язык",
+    "iso639_3": "rus",
+    "family_path": [
+      "Indo-European",
+      "Balto-Slavic",
+      "East Slavic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "over 210 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 62.0,
+      "lon": 96.8
+    }
+  ],
+  "continent": "Europe",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "а (a, “but”) + осе (ose, “here”)",
+      "language": "Old East Slavic",
+      "era": "unknown",
+      "note": "A compound of the conjunction 'but' and the adverb 'here', forming the Old East Slavic word авосе (avose)."
+    },
+    {
+      "stage": 2,
+      "form": "авось",
+      "language": "Russian",
+      "era": "unknown",
+      "note": "The modern Russian form inherited from Old East Slavic."
+    }
+  ],
+  "culture": "The Russian word avos' (авось) describes a specific philosophy of behavior or attitude where a person ignores possible problems or hassles and expects or hopes for no negative results. It reflects an attitude that treats life as unpredictable and holds that the best one can do is count on luck or serendipity. This concept is often translated as 'blind trust in divine providence' or 'faith in sheer luck.' It captures a cultural nuance of relying on chance rather than planning, distinguishing it from simple uncertainty by implying a hopeful resignation to fate.",
+  "facts": [
+    {
+      "text": "The Russian avos' describes a philosophy of behavior, or attitude, of a person who ignores possible problems or hassles and, at the same time, expects or hopes for no negative results or consequences.",
+      "source_url": "https://en.wikipedia.org/wiki/Russian avos'"
+    },
+    {
+      "text": "It is an attitude that treats life as unpredictable and holds that the best one can do is count on luck.",
+      "source_url": "https://en.wikipedia.org/wiki/Russian avos'"
+    },
+    {
+      "text": "Russian is an East Slavic language belonging to the Balto-Slavic branch of the Indo-European language family.",
+      "source_url": "https://en.wikipedia.org/wiki/Russian language"
+    },
+    {
+      "text": "Russian has over 210 million total speakers worldwide.",
+      "source_url": "https://en.wikipedia.org/wiki/Russian language"
+    }
+  ],
+  "related_english": [
+    "perhaps",
+    "maybe",
+    "blind faith",
+    "serendipity"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — авось",
+      "url": "https://en.wiktionary.org/wiki/авось#Russian",
+      "license": "CC BY-SA 4.0",
+      "revid": 92519422
+    },
+    {
+      "title": "Wikipedia — Russian language",
+      "url": "https://en.wikipedia.org/wiki/Russian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389769639
+    },
+    {
+      "title": "Wikipedia — Russian avos'",
+      "url": "https://en.wikipedia.org/wiki/Russian avos'",
+      "license": "CC BY-SA 4.0",
+      "revid": 1255508186
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

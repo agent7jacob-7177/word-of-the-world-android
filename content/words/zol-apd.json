@@ -1,0 +1,87 @@
+{
+  "id": "zol-apd",
+  "word": "زول",
+  "transliteration": "zōl",
+  "ipa": "/zoːl/",
+  "part_of_speech": "noun",
+  "meaning": "A man in the sense of a human being; a person",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sudanese Arabic",
+    "native_name": "دارجى",
+    "iso639_3": "apd",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Arabic"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "about 41 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SD",
+      "name": "Sudan",
+      "lat": 16.0,
+      "lon": 29.9
+    }
+  ],
+  "continent": "Africa",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "زَوْل",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Inherited from Arabic زَوْل (zawl)."
+    },
+    {
+      "form": "زول",
+      "language": "Sudanese Arabic",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Zōl (زول) is the Sudanese Arabic word for a man in the sense of a person; it can also mean a man or guy, or a male friend. It is inherited from Arabic زَوْل (zawl). Sudanese Arabic covers the related varieties of Arabic spoken in Sudan and parts of Egypt, Eritrea and Ethiopia. It evolved from the Arabic brought by Arabs who moved to the region after the 7th-century Treaty of Baqt, and its vocabulary and sounds show influences from Nubian, Beja, Fur, Nilotic and other Sudanese languages. It is not usually used in formal writing, but it is used widely on social media, in Sudanese poetry such as dobeyt and halamanteesh, and in cinema and television.",
+  "facts": [
+    {
+      "text": "Sudanese Arabic is highly diverse, with every region and almost every tribe having its own brand of Arabic.",
+      "source_url": "https://en.wikipedia.org/wiki/Sudanese Arabic"
+    },
+    {
+      "text": "زول (zōl) can mean a man as a human being, a man or guy, or a male friend; it is inherited from Arabic زَوْل (zawl).",
+      "source_url": "https://en.wiktionary.org/wiki/زول#Sudanese Arabic"
+    }
+  ],
+  "related_english": [
+    "man",
+    "guy",
+    "male friend"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — زول",
+      "url": "https://en.wiktionary.org/wiki/زول#Sudanese Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 93326360
+    },
+    {
+      "title": "Wikipedia — Sudanese Arabic",
+      "url": "https://en.wikipedia.org/wiki/Sudanese Arabic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385885709
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "incwala-ssw",
+  "word": "incwala",
+  "transliteration": "incwala",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "The main ritual of kingship in the Kingdom of Eswatini, a national event held at the summer solstice",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swazi",
+    "native_name": "siSwati",
+    "iso639_3": "ssw",
+    "family_path": [
+      "Niger-Congo",
+      "Atlantic-Congo",
+      "Benue-Congo",
+      "Bantu",
+      "Nguni"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 2.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SZ",
+      "name": "Eswatini",
+      "lat": -26.5,
+      "lon": 31.4
+    },
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "incwala",
+      "language": "Swazi",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Incwala is the main ritual of kingship in the Kingdom of Eswatini, a national event that takes place during the summer solstice. The King of Eswatini is its main participant, and when there is no king there is no incwala. It lasts about a month, starting with the small incwala (incwala lencane) and culminating in the big incwala (incwala lenkhulu), with activities such as lusekwane, kuhlamahlama and umdvutjulwa marking the key events. Unlike Ummemo, which is convened by local chiefs, Incwala is convened under the authority of the King and the Queen Mother. The word is siSwati, a Bantu language of the Nguni group spoken in Eswatini and South Africa by the Swati people.",
+  "facts": [
+    {
+      "text": "Incwala and Umhlanga are national events in Eswatini, convened under the authority of the King and the Queen Mother.",
+      "source_url": "https://en.wikipedia.org/wiki/Incwala"
+    },
+    {
+      "text": "SiSwati is an official language of Eswatini (along with English) and one of the twelve official languages of South Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Swazi language"
+    }
+  ],
+  "related_english": [
+    "kingship ritual"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — incwala",
+      "url": "https://en.wiktionary.org/wiki/incwala#Swazi",
+      "license": "CC BY-SA 4.0",
+      "revid": 87792549
+    },
+    {
+      "title": "Wikipedia — Swazi language",
+      "url": "https://en.wikipedia.org/wiki/Swazi language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1375364681
+    },
+    {
+      "title": "Wikipedia — Incwala",
+      "url": "https://en.wikipedia.org/wiki/Incwala",
+      "license": "CC BY-SA 4.0",
+      "revid": 1342455470
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

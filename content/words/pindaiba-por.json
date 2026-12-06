@@ -1,0 +1,93 @@
+{
+  "id": "pindaiba-por",
+  "word": "pindaíba",
+  "transliteration": "pindaíba",
+  "ipa": "/pĩ.daˈi.bɐ/",
+  "part_of_speech": "noun",
+  "meaning": "A shortage of money, especially a temporary one",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    },
+    {
+      "country_iso2": "PT",
+      "name": "Portugal",
+      "lat": 39.6,
+      "lon": -8.1
+    }
+  ],
+  "continent": "South America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pinda'yba",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "Meaning 'fishing rod'."
+    },
+    {
+      "form": "pindaíba",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "In Brazil, pindaíba is an informal word for a shortage of money, especially a temporary one. The word has other meanings as well: it can name a rope made of the ibira coconut tree, or a tree of the species Duguetia lanceolata. Portuguese borrowed it from Old Tupi pinda'yba, 'fishing rod'. It is one of the Amerindian loanwords in Portuguese, whose vocabulary is derived largely from Latin but also includes loanwords from Celtic, Germanic, Arabic, African, Amerindian and Asian languages. Brazilian Portuguese and European Portuguese are the two primary standardized varieties of the language.",
+  "facts": [
+    {
+      "text": "Pindaíba is borrowed from Old Tupi pinda'yba, meaning 'fishing rod'.",
+      "source_url": "https://en.wiktionary.org/wiki/pindaíba#Portuguese"
+    },
+    {
+      "text": "Besides its informal Brazilian sense of being short of money, pindaíba can mean a rope made of the ibira coconut tree, or a tree of the species Duguetia lanceolata.",
+      "source_url": "https://en.wiktionary.org/wiki/pindaíba#Portuguese"
+    }
+  ],
+  "related_english": [
+    "scarcity of money",
+    "temporary poverty",
+    "fishing rod"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pindaíba",
+      "url": "https://en.wiktionary.org/wiki/pindaíba#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92284504
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

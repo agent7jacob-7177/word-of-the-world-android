@@ -1,0 +1,97 @@
+{
+  "id": "kathakali-mal",
+  "word": "കഥകളി",
+  "transliteration": "kathakaḷi",
+  "ipa": "/kɐt̪(ʰ)ɐɡɐɭi/",
+  "part_of_speech": "noun",
+  "meaning": "Kathakali, a major form of Indian classical dance that originated in Kerala",
+  "literal_meaning": "Story play",
+  "example": null,
+  "language": {
+    "name": "Malayalam",
+    "native_name": "മലയാളം",
+    "iso639_3": "mal",
+    "family_path": [
+      "Dravidian"
+    ],
+    "script": "Malayalam",
+    "speakers_approx": "about 37 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "കഥ",
+      "language": "Malayalam",
+      "era": "unknown",
+      "note": "The first component of the compound, meaning 'story' or 'play'."
+    },
+    {
+      "stage": 2,
+      "form": "കളി",
+      "language": "Malayalam",
+      "era": "unknown",
+      "note": "The second component of the compound, meaning 'play' or 'performance'."
+    }
+  ],
+  "culture": "Kathakali is a traditional form of Indian Classical Dance native to the Malayalam-speaking state of Kerala. It is considered one of the most complex forms of Indian theatre, historically performed in royal courts and during festivals in temples. The performance utilizes the navarasas from the Natya Shastra text, authored by sage Bharata, and features unique makeup and costumes. It is closely related to Koodiyattam, an ancient Sanskrit theatre artform recognized by UNESCO. The art form is almost entirely practiced by the Malayali people, who are native to Kerala and the union territories of Lakshadweep and Puducherry.",
+  "facts": [
+    {
+      "text": "Kathakali is a traditional form of Indian Classical Dance, and one of the most complex forms of Indian theatre.",
+      "source_url": "https://en.wikipedia.org/wiki/Kathakali"
+    },
+    {
+      "text": "The word കഥകളി is a compound of കഥ (katha) and കളി (kaḷi).",
+      "source_url": "https://en.wiktionary.org/wiki/കഥകളി#Malayalam"
+    },
+    {
+      "text": "Malayalam is a Dravidian language, primarily spoken by the Malayali people, native to the Indian state of Keralam and the union territories of Lakshadweep and Puducherry (Mahé district).",
+      "source_url": "https://en.wikipedia.org/wiki/Malayalam"
+    },
+    {
+      "text": "Kathakali is a play of verses called Kathakali literature or Attakatha, historically performed in royal courts and during festivals in temples.",
+      "source_url": "https://en.wikipedia.org/wiki/Kathakali"
+    }
+  ],
+  "related_english": [
+    "Kathakali",
+    "Indian classical dance",
+    "story play"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — കഥകളി",
+      "url": "https://en.wiktionary.org/wiki/കഥകളി#Malayalam",
+      "license": "CC BY-SA 4.0",
+      "revid": 90768260
+    },
+    {
+      "title": "Wikipedia — Malayalam",
+      "url": "https://en.wikipedia.org/wiki/Malayalam",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389775707
+    },
+    {
+      "title": "Wikipedia — Kathakali",
+      "url": "https://en.wikipedia.org/wiki/Kathakali",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388017274
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

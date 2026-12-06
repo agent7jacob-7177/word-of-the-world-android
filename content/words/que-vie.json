@@ -1,0 +1,84 @@
+{
+  "id": "que-vie",
+  "word": "quê",
+  "transliteration": "quê",
+  "ipa": "[kwe˧˧]",
+  "part_of_speech": "noun",
+  "meaning": "the countryside; hometown (place of birth or residence); one's parent's, especially one's father's, birthplace; short for quê mùa",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Vietnamese",
+    "native_name": "tiếng Việt",
+    "iso639_3": "vie",
+    "family_path": [
+      "Austroasiatic",
+      "Vietic"
+    ],
+    "script": "Latin (chữ Quốc ngữ)",
+    "speakers_approx": "about 97 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "VN",
+      "name": "Vietnam",
+      "lat": 16.7,
+      "lon": 106.3
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*veːr",
+      "language": "Proto-Vietic",
+      "era": "unknown",
+      "note": "Inherited from Proto-Vietic *k-veːr (“village”), itself a *k- prefixed derivative of Proto-Vietic *veːr (“to return”)"
+    },
+    {
+      "stage": 2,
+      "form": "*k-veːr",
+      "language": "Proto-Vietic",
+      "era": "unknown",
+      "note": "Cognate with Muong quêl (“village”) and Chut [Rục] kəveːl¹. Compare also Proto-Katuic *wiil ~ *weel (whence Pacoh veil)."
+    }
+  ],
+  "culture": "Vietnamese is an Austroasiatic language primarily spoken throughout Vietnam, where it is the official language. It belongs to the Vietic subgroup and is spoken natively by around 86 million people. Traditionally divided into Northern, Central, and Southern dialect groups, Vietnamese is tonal and isolating. The word quê specifically denotes one's parent's birthplace, which may be recorded on identity cards even if the person has moved. In Southern Vietnam, it serves as a short form for quê mùa, describing something as typical of countrymen, rural, or embarrassing, reflecting social dynamics between urban and rural life.",
+  "facts": [
+    {
+      "text": "One's parent's birthplace may be used on an identity card (giấy chứng minh nhân dân or căn cước công dân), especially if they moved from their own birthplace.",
+      "source_url": "https://en.wiktionary.org/wiki/quê#Vietnamese"
+    },
+    {
+      "text": "In Southern Vietnam, quê is short for quê mùa, meaning typical of countrymen, rural, lame and tacky, or very embarrassing.",
+      "source_url": "https://en.wiktionary.org/wiki/quê#Vietnamese"
+    }
+  ],
+  "related_english": [
+    "countryside",
+    "hometown",
+    "rural"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — quê",
+      "url": "https://en.wiktionary.org/wiki/quê#Vietnamese",
+      "license": "CC BY-SA 4.0",
+      "revid": 91226434
+    },
+    {
+      "title": "Wikipedia — Vietnamese language",
+      "url": "https://en.wikipedia.org/wiki/Vietnamese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386811019
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

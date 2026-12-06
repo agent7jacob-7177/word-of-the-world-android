@@ -1,0 +1,102 @@
+{
+  "id": "shlama-aii",
+  "word": "ܫܠܡܐ",
+  "transliteration": "shlama",
+  "ipa": "[ˈʃlɑːmɑː]",
+  "part_of_speech": "noun",
+  "meaning": "Hello, hi: the conventional greeting",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Assyrian Neo-Aramaic",
+    "native_name": "ܣܘܪܝܬ",
+    "iso639_3": "aii",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic",
+      "Aramaic"
+    ],
+    "script": "Syriac",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "IQ",
+      "name": "Iraq",
+      "lat": 33.0,
+      "lon": 43.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "šlm",
+      "language": "Proto-Semitic",
+      "era": "unknown",
+      "note": "The Semitic root Š-L-M means 'whole, safe, intact, unharmed'; cognate words for 'peace' derive from Proto-Semitic *šalām-."
+    },
+    {
+      "stage": 2,
+      "form": "šəlāmā",
+      "language": "Aramaic",
+      "era": "unknown",
+      "note": "Common Northwest Semitic; compare Hebrew shalóm, Phoenician šlm, Arabic salām and Ugaritic šalāmu."
+    },
+    {
+      "stage": 3,
+      "form": "ܫܠܡܐ",
+      "language": "Assyrian Neo-Aramaic",
+      "era": "unknown",
+      "note": "Modern form used as a greeting and for peace."
+    }
+  ],
+  "culture": "In Suret, shlama (ܫܠܡܐ) is the conventional greeting, 'hello' or 'hi', and it also means peace, harmony and well-being. It comes from Aramaic šəlāmā and is built on the Semitic root Š-L-M, whose basic meaning is 'whole, safe, intact, unharmed'; the same root gives Arabic salām and Hebrew šālōm. Suret (Assyrian Neo-Aramaic) is spoken by the modern Assyrian people, who are indigenous to Upper Mesopotamia, northwestern Iran, southeastern Anatolia and the northeastern Levant. It is written from right to left in the Madnḥāyā version of the Syriac alphabet. The language is considered endangered, but efforts to digitize and preserve it have grown, and more people are learning it than before.",
+  "facts": [
+    {
+      "text": "The triconsonantal root Š-L-M means 'whole, safe, intact, unharmed' and yields cognate terms for 'peace' in Arabic, Hebrew, Ge'ez, and Aramaic.",
+      "source_url": "https://en.wikipedia.org/wiki/Š-L-M"
+    },
+    {
+      "text": "In Neo-Aramaic, the greeting šlámaloxun or Šlama 'lokh (classically Šlām lakh) means 'peace be upon you', like Arabic as-salāmu ʻalaykum and Hebrew shālôm ʻalêḵem.",
+      "source_url": "https://en.wikipedia.org/wiki/Š-L-M"
+    },
+    {
+      "text": "In Syriac the word is pronounced Shlama, or Shlomo in the Western Syriac dialect.",
+      "source_url": "https://en.wikipedia.org/wiki/Š-L-M"
+    }
+  ],
+  "related_english": [
+    "hello",
+    "peace",
+    "well-being"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ܫܠܡܐ",
+      "url": "https://en.wiktionary.org/wiki/ܫܠܡܐ#Assyrian Neo-Aramaic",
+      "license": "CC BY-SA 4.0",
+      "revid": 92449715
+    },
+    {
+      "title": "Wikipedia — Suret language",
+      "url": "https://en.wikipedia.org/wiki/Suret language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388392929
+    },
+    {
+      "title": "Wikipedia — Š-L-M",
+      "url": "https://en.wikipedia.org/wiki/Š-L-M",
+      "license": "CC BY-SA 4.0",
+      "revid": 1378488419
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

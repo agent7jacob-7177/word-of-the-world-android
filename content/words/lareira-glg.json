@@ -1,0 +1,91 @@
+{
+  "id": "lareira-glg",
+  "word": "lareira",
+  "transliteration": "lareira",
+  "ipa": "[laˈɾejɾɐ]",
+  "part_of_speech": "noun",
+  "meaning": "fireplace; hearth; hearthstone; crossbar (for keeping a door closed)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Galician",
+    "native_name": "galego",
+    "iso639_3": "glg",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance",
+      "West Iberian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 2.4 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    }
+  ],
+  "continent": "Europe",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "lar",
+      "language": "Galician",
+      "era": "14th century",
+      "note": "14th century. Lar (“hearth”) +‎ -eira."
+    },
+    {
+      "stage": 2,
+      "form": "-eira",
+      "language": "Galician",
+      "era": "14th century",
+      "note": ""
+    }
+  ],
+  "culture": "Galician, also known as Galego, is a Western Ibero-Romance language with around 2.4 million speakers, mainly in Galicia, an autonomous community in northwestern Spain where it shares official status with Spanish. It evolved locally from Vulgar Latin, developing from Galician-Portuguese, which served as an international language of culture in the Middle Ages. The Royal Galician Academy officially regulates the language in Galicia. The word lareira entered the language in the 14th century, formed from the root lar meaning 'hearth' and the suffix -eira.",
+  "facts": [
+    {
+      "text": "Around 2.4 million people have at least some degree of competence in the language, mainly in Galicia, an autonomous community located in northwestern Spain, where it has official status along with Spanish.",
+      "source_url": "https://en.wikipedia.org/wiki/Galician language"
+    },
+    {
+      "text": "Modern Galician evolved locally from Vulgar Latin and developed from what modern scholars have called Galician-Portuguese.",
+      "source_url": "https://en.wikipedia.org/wiki/Galician language"
+    },
+    {
+      "text": "The word lareira entered the language in the 14th century, formed from the root lar meaning 'hearth' and the suffix -eira.",
+      "source_url": "https://en.wiktionary.org/wiki/lareira#Galician"
+    }
+  ],
+  "related_english": [
+    "hearth",
+    "fireplace",
+    "hearthstone"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — lareira",
+      "url": "https://en.wiktionary.org/wiki/lareira#Galician",
+      "license": "CC BY-SA 4.0",
+      "revid": 93704308
+    },
+    {
+      "title": "Wikipedia — Galician language",
+      "url": "https://en.wikipedia.org/wiki/Galician language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389666060
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

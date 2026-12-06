@@ -1,0 +1,86 @@
+{
+  "id": "nheenga-tpw",
+  "word": "nhe'enga",
+  "transliteration": "nhe'enga",
+  "ipa": "/jeˈʔeŋa/",
+  "part_of_speech": "noun",
+  "meaning": "A word or speech; what someone says.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Old Tupi",
+    "native_name": "Old Tupi",
+    "iso639_3": "tpw",
+    "family_path": [
+      "Tupian",
+      "Tupi–Guarani"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "nhe'eng",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "From nhe'eng (“to speak”) + -a."
+    },
+    {
+      "stage": 2,
+      "form": "nhe'enga",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Nhe'enga is formed from the verb nhe'eng, 'to speak', with the ending -a, and it has a wide range of meanings: a word, speech or language, a message, an opinion or advice, an answer, and even the cry of an animal. Old Tupi, or Classical Tupi, was spoken by the Indigenous Tupi people who lived in the coastal regions of South and Southeast Brazil. In the early colonial period it was a lingua franca used across Brazil by Europeans and Amerindians, but it was later suppressed almost to extinction. Its sole living descendant is the Nheengatu language.",
+  "facts": [
+    {
+      "text": "Nhe'enga could also mean an errand: an oral message entrusted to a person for delivery.",
+      "source_url": "https://en.wiktionary.org/wiki/nhe'enga#Old Tupi"
+    },
+    {
+      "text": "Old Tupi is the origin of most Brazilian city names of indigenous origin, such as Pindamonhangaba and Ubatuba.",
+      "source_url": "https://en.wikipedia.org/wiki/Tupi language"
+    }
+  ],
+  "related_english": [
+    "speech",
+    "language",
+    "word"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — nhe'enga",
+      "url": "https://en.wiktionary.org/wiki/nhe'enga#Old Tupi",
+      "license": "CC BY-SA 4.0",
+      "revid": 95451107
+    },
+    {
+      "title": "Wikipedia — Tupi language",
+      "url": "https://en.wikipedia.org/wiki/Tupi language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388034558
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

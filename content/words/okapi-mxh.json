@@ -1,0 +1,87 @@
+{
+  "id": "okapi-mxh",
+  "word": "okapi",
+  "transliteration": "okapi",
+  "ipa": "/ə(ʊ)ˈkɑːpi/",
+  "part_of_speech": "noun",
+  "meaning": "A ruminant found in the rainforests of the Congo, related to the giraffe but with a much shorter neck, a reddish-brown coat, and zebra-like stripes on the hindquarters.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mvuba",
+    "native_name": "Mvuba",
+    "iso639_3": "mxh",
+    "family_path": [
+      "Nilo-Saharan",
+      "Central Sudanic",
+      "Mangbutu–Lese"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "CD",
+      "name": "Democratic Republic of the Congo",
+      "lat": -2.9,
+      "lon": 23.6
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "okapi",
+      "language": "Mvuba",
+      "era": "unknown",
+      "note": "The word was borrowed into English from Mvuba okapi."
+    }
+  ],
+  "culture": "The word okapi comes from Mvuba, a Central Sudanic language of northeastern Congo. It refers to a unique mammal endemic to the northeast region of the country, also known as the forest giraffe or zebra giraffe. Although it has striped markings reminiscent of zebras, it is most closely related to the giraffe, being one of only two living members of the family Giraffidae. The okapi inhabits canopy forests at elevations of 500–1,500 meters. It is classified as endangered due to threats such as habitat loss from logging and human settlement, as well as illegal mining and hunting. The Okapi Conservation Project was established in 1987 to protect these populations.",
+  "facts": [
+    {
+      "text": "The okapi (Okapia johnstoni) is an artiodactyl mammal endemic to the northeast Democratic Republic of the Congo.",
+      "source_url": "https://en.wikipedia.org/wiki/Okapi"
+    },
+    {
+      "text": "The okapi is classified as endangered on the IUCN Red List, with major threats including habitat loss and illegal mining.",
+      "source_url": "https://en.wikipedia.org/wiki/Okapi"
+    },
+    {
+      "text": "The word okapi was borrowed into English from Mvuba okapi.",
+      "source_url": "https://en.wiktionary.org/wiki/okapi#English"
+    }
+  ],
+  "related_english": [
+    "forest giraffe",
+    "zebra giraffe"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — okapi",
+      "url": "https://en.wiktionary.org/wiki/okapi#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 95553558
+    },
+    {
+      "title": "Wikipedia — Mvuba language",
+      "url": "https://en.wikipedia.org/wiki/Mvuba language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1207058513
+    },
+    {
+      "title": "Wikipedia — Okapi",
+      "url": "https://en.wikipedia.org/wiki/Okapi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389119103
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b; metadata changed by Claude Opus: language Mbuba -> Mvuba, family Niger-Congo -> Nilo-Saharan > Central Sudanic > Mangbutu-Lese, speakers about 6,000: the first fetch used the missing page \"Mbuba language\"; refetched \"Mvuba language\" (revid 1207058513), whose intro and infobox give these; Wiktionary also says \"Borrowed from Mvuba okapi\"; metadata changed by Claude Opus: language Mbuba -> Mvuba, family Niger-Congo -> Nilo-Saharan > Central Sudanic > Mangbutu-Lese, speakers about 6,000: the first fetch used the missing page \"Mbuba language\"; refetched \"Mvuba language\" (",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

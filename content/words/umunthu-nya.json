@@ -1,0 +1,88 @@
+{
+  "id": "umunthu-nya",
+  "word": "umunthu",
+  "transliteration": "umunthu",
+  "ipa": "/uˈmu.ⁿtʰú/",
+  "part_of_speech": "noun",
+  "meaning": "humanity, humanness, ubuntu",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Chichewa",
+    "native_name": "Chichewa",
+    "iso639_3": "nya",
+    "family_path": [
+      "Niger-Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MW",
+      "name": "Malawi",
+      "lat": -13.2,
+      "lon": 34.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "u-",
+      "language": "Chichewa",
+      "era": "unknown",
+      "note": "From u- + munthu."
+    },
+    {
+      "stage": 2,
+      "form": "munthu",
+      "language": "Chichewa",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "In Chichewa, umunthu means humanity or humanness, and it is also glossed as ubuntu. The word is formed from the prefix u- and munthu. Chichewa is the endonym of the Chewa language, a Bantu language spoken in Malawi and a recognised minority language in Eastern Zambia and the Tete province of Mozambique. The prefix chi- in front of Chewa means 'in the manner of' (the Chewa people). In Malawi, the name was officially changed from Chinyanja to Chichewa in 1968 at the insistence of President Hastings Kamuzu Banda, and it is still the name most commonly used there.",
+  "facts": [
+    {
+      "text": "Umunthu is glossed as 'humanity', 'humanness' and 'ubuntu'.",
+      "source_url": "https://en.wiktionary.org/wiki/umunthu#Chichewa"
+    },
+    {
+      "text": "Umunthu is formed from the prefix u- and munthu.",
+      "source_url": "https://en.wiktionary.org/wiki/umunthu#Chichewa"
+    },
+    {
+      "text": "Throughout Malawi's history, only Chewa and Tumbuka have been official languages used by government officials and in schools, along with English.",
+      "source_url": "https://en.wikipedia.org/wiki/Chewa language"
+    }
+  ],
+  "related_english": [
+    "humanity",
+    "humanness",
+    "ubuntu"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — umunthu",
+      "url": "https://en.wiktionary.org/wiki/umunthu#Chichewa",
+      "license": "CC BY-SA 4.0",
+      "revid": 58767036
+    },
+    {
+      "title": "Wikipedia — Chewa language",
+      "url": "https://en.wikipedia.org/wiki/Chewa language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376712434
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

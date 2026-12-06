@@ -1,0 +1,84 @@
+{
+  "id": "mati-srn",
+  "word": "mati",
+  "transliteration": "mati",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A friend, mate or buddy.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Sranan Tongo",
+    "native_name": "Sranantongo",
+    "iso639_3": "srn",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 519,600"
+  },
+  "regions": [
+    {
+      "country_iso2": "SR",
+      "name": "Suriname",
+      "lat": 4.1,
+      "lon": -55.9
+    }
+  ],
+  "continent": "South America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "maat",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "Source word borrowed from Dutch."
+    },
+    {
+      "stage": 2,
+      "form": "mate",
+      "language": "English",
+      "era": "unknown",
+      "note": "Alternative source word borrowed from English."
+    }
+  ],
+  "culture": "Mati is the Sranan Tongo word for a friend, mate or buddy. It was borrowed from Dutch maat, from English mate, or from both. Either source fits the history of the language: Sranan Tongo is an English-based creole that developed among Afro-Surinamese, enslaved Africans from Central and West Africa, after contact with English planters and indentured workers from 1651 to 1667. The Dutch colonists who took over the territory in 1667 kept the local language as a lingua franca, and later Dutch and African additions made it distinct from other English-based Afro-Caribbean creoles. It is also spoken in the Netherlands and across the Surinamese diaspora.",
+  "facts": [
+    {
+      "text": "The word mati is borrowed from Dutch maat and/or English mate.",
+      "source_url": "https://en.wiktionary.org/wiki/mati#Sranan Tongo"
+    },
+    {
+      "text": "Sranan Tongo is an English-based creole language from Suriname, where it is the first or second language for 519,600 Surinamese people.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+    }
+  ],
+  "related_english": [
+    "friend",
+    "mate",
+    "buddy"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mati",
+      "url": "https://en.wiktionary.org/wiki/mati#Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 95679996
+    },
+    {
+      "title": "Wikipedia — Sranan Tongo",
+      "url": "https://en.wikipedia.org/wiki/Sranan Tongo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387903545
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

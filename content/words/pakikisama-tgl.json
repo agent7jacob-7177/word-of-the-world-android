@@ -1,0 +1,89 @@
+{
+  "id": "pakikisama-tgl",
+  "word": "pakikisama",
+  "transliteration": "pakikisama",
+  "ipa": "/pakikiˈsama/",
+  "part_of_speech": "noun",
+  "meaning": "The custom of maintaining acceptable relationships among members of a group; companionship; fellowship; camaraderie",
+  "literal_meaning": "the act of coming together or residing in one place or home",
+  "example": null,
+  "language": {
+    "name": "Tagalog",
+    "native_name": "Tagalog",
+    "iso639_3": "tgl",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 33 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 11.8,
+      "lon": 122.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "sama",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": "The root word."
+    },
+    {
+      "stage": 2,
+      "form": "pakiki-",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": "The prefix pakiki-."
+    }
+  ],
+  "culture": "Pakikisama is an abstract psychological concept in Filipino culture considered a key value of Filipino society. It is translated literally to “get along with,” or “to go along with” other people. The concept is often interpreted as having an interpersonal relationship where people are friendly with each other. It has also been described as making the other feel welcome, safe, and nurtured. The word connotes a willingness to yield to the decision of the majority so as to have a unanimous decision amongst the members of the group. This trait is tied to the need for Filipinos to be socially accepted by their peers, emphasizing their status as a good comrade to the group.",
+  "facts": [
+    {
+      "text": "Pakikisama is an abstract psychological concept in Filipino culture that is considered a key value of Filipino society.",
+      "source_url": "https://en.wikipedia.org/wiki/Pakikisama"
+    },
+    {
+      "text": "The word pakikisama connotes a willingness to yield to the decision of the majority so as to have a unanimous decision amongst the members of the group.",
+      "source_url": "https://en.wikipedia.org/wiki/Pakikisama"
+    }
+  ],
+  "related_english": [
+    "companionship",
+    "camaraderie",
+    "getting along"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pakikisama",
+      "url": "https://en.wiktionary.org/wiki/pakikisama#Tagalog",
+      "license": "CC BY-SA 4.0",
+      "revid": 91177825
+    },
+    {
+      "title": "Wikipedia — Tagalog language",
+      "url": "https://en.wikipedia.org/wiki/Tagalog language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389635168
+    },
+    {
+      "title": "Wikipedia — Pakikisama",
+      "url": "https://en.wikipedia.org/wiki/Pakikisama",
+      "license": "CC BY-SA 4.0",
+      "revid": 1295064427
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

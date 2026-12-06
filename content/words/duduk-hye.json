@@ -1,0 +1,100 @@
+{
+  "id": "duduk-hye",
+  "word": "դուդուկ",
+  "transliteration": "duduk",
+  "ipa": "/duˈduk/ [dudúk]",
+  "part_of_speech": "noun",
+  "meaning": "A double reed woodwind instrument made of apricot wood originating from Armenia",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Armenian",
+    "native_name": "հայերեն",
+    "iso639_3": "hye",
+    "family_path": [
+      "Indo-European"
+    ],
+    "script": "Armenian",
+    "speakers_approx": "about 7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "AM",
+      "name": "Armenia",
+      "lat": 40.2,
+      "lon": 45.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "düdük",
+      "language": "Azerbaijani",
+      "era": "unknown",
+      "note": "The source word from Azerbaijani."
+    },
+    {
+      "stage": 2,
+      "form": "düdük",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "The intermediate source word from Ottoman Turkish."
+    },
+    {
+      "stage": 3,
+      "form": "դուդուկ",
+      "language": "Armenian",
+      "era": "unknown",
+      "note": "The modern Armenian word borrowed from Azerbaijani and Ottoman Turkish."
+    }
+  ],
+  "culture": "The Armenian duduk is a double reed woodwind instrument traditionally crafted from apricot wood. It is known for its distinct sound, which is often described as richer and more haunting than that of the oboe or bassoon, producing a tone closer to the English horn. The instrument is typically played in pairs, with one musician playing the melody while the second provides a steady drone. In 2005, UNESCO proclaimed the Armenian duduk and its music as a Masterpiece of the Intangible Heritage of Humanity, recognizing its cultural significance. Variations of the instrument are found throughout the Caucasus, the Balkans, and the Middle East, and its music has been featured in various Hollywood films.",
+  "facts": [
+    {
+      "text": "The Armenian duduk is a double reed woodwind instrument made of apricot wood.",
+      "source_url": "https://en.wikipedia.org/wiki/Duduk"
+    },
+    {
+      "text": "UNESCO proclaimed the Armenian duduk and its music as a Masterpiece of the Intangible Heritage of Humanity in 2005.",
+      "source_url": "https://en.wikipedia.org/wiki/Duduk"
+    },
+    {
+      "text": "The word duduk is borrowed from Azerbaijani düdük and Ottoman Turkish düdük.",
+      "source_url": "https://en.wiktionary.org/wiki/դուդուկ#Armenian"
+    }
+  ],
+  "related_english": [
+    "duduk",
+    "apricot pipe",
+    "double reed instrument"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — դուդուկ",
+      "url": "https://en.wiktionary.org/wiki/դուդուկ#Armenian",
+      "license": "CC BY-SA 4.0",
+      "revid": 89063771
+    },
+    {
+      "title": "Wikipedia — Armenian language",
+      "url": "https://en.wikipedia.org/wiki/Armenian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389592003
+    },
+    {
+      "title": "Wikipedia — Duduk",
+      "url": "https://en.wikipedia.org/wiki/Duduk",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386163393
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

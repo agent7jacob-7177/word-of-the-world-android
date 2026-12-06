@@ -1,0 +1,87 @@
+{
+  "id": "maneaba-gil",
+  "word": "maneaba",
+  "transliteration": "maneaba",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "traditional meeting house",
+  "literal_meaning": "meeting house",
+  "example": null,
+  "language": {
+    "name": "Gilbertese",
+    "native_name": "te taetae ni Kiribati",
+    "iso639_3": "gil",
+    "family_path": [
+      "Austronesian",
+      "Oceanic",
+      "Micronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "KI",
+      "name": "Kiribati",
+      "lat": 1.42,
+      "lon": 173.0
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "maneapa",
+      "language": "Tuvaluan",
+      "era": "unknown",
+      "note": "A cognate form found in the related Tuvaluan language."
+    }
+  ],
+  "culture": "A maneaba is a traditional centre of tribal and national governance in Kiribati, serving as the heart of village life. These structures are typically built with a high coconut wood roof supported by coral, held together with coconut string, and thatched with pandanus leaves. The entire community participates in the construction, and every aspect of the building holds both symbolic and practical significance. The maneaba fulfills a cultural role similar to that of a Polynesian marae. In the neighboring islands of Tuvalu, the equivalent structure is called a maneapa or ahiga, a shared name resulting from the historical union of Kiribati and Tuvalu as the British crown colony of the Gilbert and Ellice Islands. The national parliament of Kiribati is known as the Maneaba ni Maungatabu, or 'Maneaba of the Sacred Mountain'.",
+  "facts": [
+    {
+      "text": "A maneaba is a traditional centre of tribal and national governance in Kiribati.",
+      "source_url": "https://en.wikipedia.org/wiki/Maneaba"
+    },
+    {
+      "text": "The Kiribati language, also known as Gilbertese, is an Austronesian language spoken mainly in Kiribati and belongs to the Micronesian branch of the Oceanic languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Kiribati language"
+    },
+    {
+      "text": "The word Kiribati is the local adaptation of the European name 'Gilberts' to Gilbertese phonology.",
+      "source_url": "https://en.wikipedia.org/wiki/Kiribati language"
+    }
+  ],
+  "related_english": [
+    "meeting house",
+    "community hall"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — maneaba",
+      "url": "https://en.wiktionary.org/wiki/maneaba#Gilbertese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92058611
+    },
+    {
+      "title": "Wikipedia — Kiribati language",
+      "url": "https://en.wikipedia.org/wiki/Kiribati language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389640671
+    },
+    {
+      "title": "Wikipedia — Maneaba",
+      "url": "https://en.wikipedia.org/wiki/Maneaba",
+      "license": "CC BY-SA 4.0",
+      "revid": 1364056259
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

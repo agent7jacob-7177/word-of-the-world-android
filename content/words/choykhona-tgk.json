@@ -1,0 +1,83 @@
+{
+  "id": "choykhona-tgk",
+  "word": "чойхона",
+  "transliteration": "choykhona",
+  "ipa": "/t͡ʃojxona/",
+  "part_of_speech": "noun",
+  "meaning": "A teahouse.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Tajik",
+    "native_name": "тоҷикӣ",
+    "iso639_3": "tgk",
+    "family_path": [
+      "Indo-European",
+      "Iranian"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 10.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TJ",
+      "name": "Tajikistan",
+      "lat": 38.6,
+      "lon": 71.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "چَای‌خَانَه (čāy-xāna)",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "Inherited from Classical Persian چَای‌خَانَه (čāy-xāna)."
+    },
+    {
+      "stage": 2,
+      "form": "чойхона",
+      "language": "Tajik",
+      "era": "unknown",
+      "note": "Surface analysis: чой (čoy, 'tea') + хона (xona, 'house')."
+    }
+  ],
+  "culture": "Choykhona is the Tajik word for a teahouse. It is built from чой (choy, 'tea') and хона (khona, 'house'), and it is inherited from Classical Persian čāy-xāna. Tajik, also called Tajiki Persian, is the variety of Persian spoken in Tajikistan and Uzbekistan by ethnic Tajiks, and one of Tajikistan's two official languages alongside Russian. It keeps many archaic elements that have been lost elsewhere in the Persian-speaking world, partly because of its relative isolation in the mountains of Central Asia.",
+  "facts": [
+    {
+      "text": "Чойхона is inherited from Classical Persian چَای‌خَانَه (čāy-xāna); in Tajik it breaks down into чой (čoy, 'tea') + хона (xona, 'house').",
+      "source_url": "https://en.wiktionary.org/wiki/чойхона#Tajik"
+    },
+    {
+      "text": "Tajik is spoken in Tajikistan and Uzbekistan by ethnic Tajiks and is one of the two official languages of Tajikistan.",
+      "source_url": "https://en.wikipedia.org/wiki/Tajik language"
+    }
+  ],
+  "related_english": [
+    "teahouse",
+    "tea house"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — чойхона",
+      "url": "https://en.wiktionary.org/wiki/чойхона#Tajik",
+      "license": "CC BY-SA 4.0",
+      "revid": 93428431
+    },
+    {
+      "title": "Wikipedia — Tajik language",
+      "url": "https://en.wikipedia.org/wiki/Tajik language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386631710
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

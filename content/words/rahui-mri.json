@@ -1,0 +1,107 @@
+{
+  "id": "rahui-mri",
+  "word": "rāhui",
+  "transliteration": "rāhui",
+  "ipa": "/ˈraːhui/ [ˈɾɑːhʉi]",
+  "part_of_speech": "noun",
+  "meaning": "restriction of access to a place (as a form of taboo); bundle; flock, herd, mob, swarm, cluster",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Māori",
+    "native_name": "te reo Māori",
+    "iso639_3": "mri",
+    "family_path": [
+      "Austronesian",
+      "Eastern Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 190,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "NZ",
+      "name": "New Zealand",
+      "lat": -41.7,
+      "lon": 172.7
+    }
+  ],
+  "continent": "Oceania",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*lafu",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "Meaning “group of animals or birds”, the ultimate source of the Proto-Nuclear Polynesian form."
+    },
+    {
+      "stage": 2,
+      "form": "*lafu",
+      "language": "Proto-Nuclear Polynesian",
+      "era": "unknown",
+      "note": "Ancestral form meaning “prohibit”, also linked to a suffixed form of Proto-Polynesian *lafu meaning “group of animals or birds”."
+    },
+    {
+      "stage": 3,
+      "form": "*rafui",
+      "language": "Proto-Eastern Polynesian",
+      "era": "unknown",
+      "note": "Source of the modern word, derived from a suffixed form of Proto-Nuclear Polynesian *lafu meaning “prohibit”."
+    }
+  ],
+  "culture": "In Māori culture, rāhui is a traditional device for separating people from tapu (sacred or restricted) things, often imposed after a death to pollute land, water, or people. It serves as a conservation measure or a means of social and political control, marked by visible signs like a pou rāhui (post). Initiated by someone of rank and lifted by a tohunga (expert) with karakia (prayers), it allows areas to recover. Today, the concept extends to modern stewardship (kaitiakitanga), with authorities in New Zealand, the Cook Islands, and French Polynesia using rāhui to restrict access to resources like fishing grounds to protect ecosystems.",
+  "facts": [
+    {
+      "text": "A rāhui is traditionally placed on an area, resource, or stretch of water as a conservation measure or for social and political control, often to separate people from tapu things after a death.",
+      "source_url": "https://en.wiktionary.org/wiki/rāhui#Māori"
+    },
+    {
+      "text": "Among Polynesians, a rāhui is a form of tapu restricting access to or use of an area or resource by local guarding authorities in the spirit of stewardship.",
+      "source_url": "https://en.wikipedia.org/wiki/Rāhui"
+    },
+    {
+      "text": "In New Zealand, a rāhui can be imposed by the Ministry of Fisheries under the 1996 Fisheries Act, a role now taken over by the Ministry for Primary Industries.",
+      "source_url": "https://en.wikipedia.org/wiki/Rāhui"
+    },
+    {
+      "text": "The 2018 New Zealand census reported that about 190,000 people, or 4% of the population, could hold an everyday conversation in Māori.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
+    }
+  ],
+  "related_english": [
+    "taboo",
+    "restriction",
+    "stewardship"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — rāhui",
+      "url": "https://en.wiktionary.org/wiki/rāhui#Māori",
+      "license": "CC BY-SA 4.0",
+      "revid": 90338982
+    },
+    {
+      "title": "Wikipedia — Māori language",
+      "url": "https://en.wikipedia.org/wiki/Māori language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389305506
+    },
+    {
+      "title": "Wikipedia — Rāhui",
+      "url": "https://en.wikipedia.org/wiki/Rāhui",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387719032
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

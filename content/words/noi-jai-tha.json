@@ -1,0 +1,91 @@
+{
+  "id": "noi-jai-tha",
+  "word": "น้อยใจ",
+  "transliteration": "noi jai",
+  "ipa": "/nɔːj˦˥.t͡ɕaj˧/",
+  "part_of_speech": "verb",
+  "meaning": "to feel hurt because of being treated unfairly or being treated as of little importance",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso639_3": "tha",
+    "family_path": [
+      "Kra-Dai",
+      "Tai"
+    ],
+    "script": "Thai",
+    "speakers_approx": "about 27 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TH",
+      "name": "Thailand",
+      "lat": 15.0,
+      "lon": 101.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "น้อย",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "From น้อย (nɔ́ɔi, “little, few; minor, inferior; etc”) + ใจ (jai, “heart; mind; etc”)."
+    },
+    {
+      "stage": 2,
+      "form": "ใจ",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "The word for 'heart; mind'."
+    },
+    {
+      "stage": 3,
+      "form": "น้อยใจ",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "A compound of 'little' and 'heart', describing the feeling of having a 'small heart' due to being slighted."
+    }
+  ],
+  "culture": "The word noi jai belongs to Thai, also known as Central Thai or historically Siamese, which is the sole official language of Thailand. It is a Tai language of the Kra–Dai family spoken by the Central Thai, Mon, Lao Wiang, and Phuan people in Central Thailand and Thai Chinese enclaves. Thai is the most spoken language in the country, with over 70 million speakers as of 2024. The language is tonal and analytic, featuring a complex orthography and relational markers. While Standard Thai is based on the educated classes of Central Thai, regional variants like Northern Thai (Phasa Mueang) exist, though many speakers now use Standard Thai with regional accents. Thai is also home to other related Tai languages, with most ethnic minorities being bilingual in Thai and their native dialects.",
+  "facts": [
+    {
+      "text": "Noi jai is a Thai verb meaning to feel hurt because of being treated unfairly or being treated as of little importance.",
+      "source_url": "https://en.wiktionary.org/wiki/น้อยใจ#Thai"
+    },
+    {
+      "text": "The word noi jai is derived from the combination of noi, meaning 'little, few; minor, inferior', and jai, meaning 'heart; mind'.",
+      "source_url": "https://en.wiktionary.org/wiki/น้อยใจ#Thai"
+    }
+  ],
+  "related_english": [
+    "to feel slighted",
+    "to feel resentful",
+    "to feel hurt"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — น้อยใจ",
+      "url": "https://en.wiktionary.org/wiki/น้อยใจ#Thai",
+      "license": "CC BY-SA 4.0",
+      "revid": 76816065
+    },
+    {
+      "title": "Wikipedia — Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386888127
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

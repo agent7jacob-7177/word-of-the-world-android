@@ -1,0 +1,86 @@
+{
+  "id": "cha-cmn",
+  "word": "茶",
+  "transliteration": "chá",
+  "ipa": "/ʈ͡ʂʰä³⁵/",
+  "part_of_speech": "noun",
+  "meaning": "Tea, the drink made by infusing tea leaves in hot water; also the tea plant and its leaves",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Mandarin",
+    "native_name": "普通话",
+    "iso639_3": "cmn",
+    "family_path": [
+      "Sino-Tibetan",
+      "Sinitic"
+    ],
+    "script": "Han",
+    "speakers_approx": "about 990 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*la¹",
+      "language": "Proto-Loloish",
+      "era": "unknown",
+      "note": "Sagart: possibly borrowed into Old Chinese from Proto-Loloish *la¹ 'tea'. Schuessler: from Proto-Austroasiatic *slaʔ 'leaf'. Qiu: an extension of 荼 'bitter plant'."
+    },
+    {
+      "stage": 2,
+      "form": "茶",
+      "language": "Mandarin",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "茶 (chá) is the Mandarin word for tea: the plant and its leaves, and the drink made by infusing the leaves in hot water. It can also name certain other kinds of beverage or liquid food, and Chinese medicine. An old, now obsolete sense was 'a moment', the time it takes to drink a cup of tea, and in some dialects 茶 means boiled water. The character is read differently across Chinese: chá in Standard Mandarin, caa4 in Cantonese, and tê or chhâ in Hokkien. Mandarin is the largest branch of the Sinitic languages, and a standard based on the Beijing dialect was adopted as the national language in the early 20th century.",
+  "facts": [
+    {
+      "text": "Standard Chinese is the official language of China and Taiwan, one of four official languages of Singapore, and one of six official languages of the United Nations.",
+      "source_url": "https://en.wikipedia.org/wiki/Mandarin Chinese"
+    },
+    {
+      "text": "Sagart (1999) suggests that the Old Chinese item for tea was possibly originally borrowed from Proto-Loloish *la¹ (“tea”), from Proto-Sino-Tibetan *s-la (“leaf; tea”).",
+      "source_url": "https://en.wiktionary.org/wiki/茶#Chinese"
+    },
+    {
+      "text": "Schuessler (2007) traces the word's ultimate origin to Proto-Austroasiatic *slaʔ ('leaf'); alternatively, Qiu (1988) suggests it is a semantic extension of 荼 (*rlaː, 'bitter plant').",
+      "source_url": "https://en.wiktionary.org/wiki/茶#Chinese"
+    }
+  ],
+  "related_english": [
+    "tea"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 茶",
+      "url": "https://en.wiktionary.org/wiki/茶#Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 96174584
+    },
+    {
+      "title": "Wikipedia — Mandarin Chinese",
+      "url": "https://en.wikipedia.org/wiki/Mandarin Chinese",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387052796
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

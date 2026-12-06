@@ -1,0 +1,99 @@
+{
+  "id": "gnu-naq",
+  "word": "gnu",
+  "transliteration": "gnu",
+  "ipa": "/njuː/",
+  "part_of_speech": "noun",
+  "meaning": "A large antelope of the genus Connochaetes, native to Africa, having curved horns.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Khoekhoe",
+    "native_name": "Khoekhoegowab",
+    "iso639_3": "naq",
+    "family_path": [
+      "Khoe"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "NA",
+      "name": "Namibia",
+      "lat": -22.1,
+      "lon": 17.2
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ǃnu:",
+      "language": "Khoekhoe",
+      "era": "unknown",
+      "note": "Likely onomatopoeic of the grunt-type noise of the gnu."
+    },
+    {
+      "stage": 2,
+      "form": "gnoe",
+      "language": "Dutch",
+      "era": "unknown",
+      "note": "Borrowed from Khoekhoe ǃnu:."
+    },
+    {
+      "stage": 3,
+      "form": "gnu",
+      "language": "English",
+      "era": "unknown",
+      "note": "Borrowed from Dutch gnoe."
+    }
+  ],
+  "culture": "The word gnu entered English from Dutch gnoe, which was borrowed from the Khoekhoe word ǃnu:. Its origin is unknown, but it is probably onomatopoeic, imitating the grunt-like noise the animal makes. Gnu, also called wildebeest, are antelopes of the genus Connochaetes native to Eastern and Southern Africa. In East Africa the blue wildebeest, or brindled gnu, is the most abundant big-game species, and some populations make an annual migration to new grazing grounds. Khoekhoe, also known as Nama or Damara, belongs to the Khoe family and is spoken in Namibia, Botswana and South Africa. It is the most widespread of the non-Bantu languages of Southern Africa that make heavy use of click consonants.",
+  "facts": [
+    {
+      "text": "The English word gnu comes from the Dutch gnoe, which was borrowed from the Khoekhoe word ǃnu:, likely onomatopoeic of the animal's grunt.",
+      "source_url": "https://en.wiktionary.org/wiki/gnu#English"
+    },
+    {
+      "text": "Wildebeest, also called gnu, are antelopes of the genus Connochaetes native to Eastern and Southern Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Wildebeest"
+    },
+    {
+      "text": "Pronouncing gnu with an initial 'g' sound was popularized as a joke, in particular through the song 'The Gnu'.",
+      "source_url": "https://en.wiktionary.org/wiki/gnu#English"
+    }
+  ],
+  "related_english": [
+    "wildebeest",
+    "antelope"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — gnu",
+      "url": "https://en.wiktionary.org/wiki/gnu#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 95538300
+    },
+    {
+      "title": "Wikipedia — Khoekhoe language",
+      "url": "https://en.wikipedia.org/wiki/Khoekhoe language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387534565
+    },
+    {
+      "title": "Wikipedia — Wildebeest",
+      "url": "https://en.wikipedia.org/wiki/Wildebeest",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381089966
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

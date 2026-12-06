@@ -1,0 +1,95 @@
+{
+  "id": "magari-ita",
+  "word": "magari",
+  "transliteration": "magari",
+  "ipa": "/maˈɡa.ri/",
+  "part_of_speech": "adverb",
+  "meaning": "even; maybe, perhaps; of course!; you bet!; I wish!; if only!",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Italian",
+    "native_name": "italiano",
+    "iso639_3": "ita",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 85 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IT",
+      "name": "Italy",
+      "lat": 42.8,
+      "lon": 12.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "μακάριος",
+      "language": "Ancient Greek",
+      "era": "unknown",
+      "note": "Meaning “blessed, happy”."
+    },
+    {
+      "stage": 2,
+      "form": "μακάρι",
+      "language": "Greek",
+      "era": "unknown",
+      "note": "Meaning “I wish”."
+    },
+    {
+      "stage": 3,
+      "form": "magari",
+      "language": "Italian",
+      "era": "unknown",
+      "note": "Borrowed from Greek, used to express wishes or possibilities."
+    }
+  ],
+  "culture": "The Italian adverb magari is a versatile tool for expressing desire, possibility, and optimism. It allows speakers to soften suggestions, such as proposing a meeting time, or to speculate about slight possibilities with a sense of hope. Unlike forse, which indicates uncertainty about an outcome, magari often reflects the speaker's personal intention or a wish for a favorable result. This nuance is crucial in Italian communication, where intonation helps distinguish between a simple possibility and an optimistic hope. The word's Greek origin, tracing back to a term for being blessed or happy, underscores its connection to wishing for good fortune. Italian, a Romance language least differentiated from Latin, is spoken by tens of millions across Europe and beyond, serving as a working language in international organizations and a key medium for arts and culture.",
+  "facts": [
+    {
+      "text": "Magari is borrowed from Greek μακάρι (makári, “I wish”), which is derived from Ancient Greek μακάριος (makários, “blessed, happy”).",
+      "source_url": "https://en.wiktionary.org/wiki/magari#Italian"
+    },
+    {
+      "text": "Magari can be used to make a suggestion, give advice, or express an optimistic hope, with intonation being key to distinguishing its senses.",
+      "source_url": "https://en.wiktionary.org/wiki/magari#Italian"
+    }
+  ],
+  "related_english": [
+    "maybe",
+    "perhaps",
+    "if only",
+    "I wish"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — magari",
+      "url": "https://en.wiktionary.org/wiki/magari#Italian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95838653
+    },
+    {
+      "title": "Wikipedia — Italian language",
+      "url": "https://en.wikipedia.org/wiki/Italian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387543320
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

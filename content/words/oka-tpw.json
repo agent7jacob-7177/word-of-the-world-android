@@ -1,0 +1,102 @@
+{
+  "id": "oka-tpw",
+  "word": "oka",
+  "transliteration": "oka",
+  "ipa": "[ˈɔ.ka]",
+  "part_of_speech": "noun",
+  "meaning": "house, den, burrow; (figurative) refuge, hiding place",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Old Tupi",
+    "native_name": "tupi antigo",
+    "iso639_3": "tpw",
+    "family_path": [
+      "Tupian",
+      "Tupi–Guarani"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*ekʷ",
+      "language": "Proto-Tupian",
+      "era": "unknown",
+      "note": "The ultimate source of the word, reconstructed as *ekʷ."
+    },
+    {
+      "stage": 2,
+      "form": "*ok",
+      "language": "Proto-Tupi-Guarani",
+      "era": "unknown",
+      "note": "An inherited form from Proto-Tupian, also appearing as *rok."
+    },
+    {
+      "stage": 3,
+      "form": "oka",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "The modern word, cognate with Sateré-Mawé sok and Paraguayan Guarani óga."
+    }
+  ],
+  "culture": "Old Tupi was a classical Tupian language spoken by the Indigenous Tupi people of Brazil, primarily inhabiting coastal regions in South and Southeast Brazil. It holds the status of the classical indigenous language of Brazil and was crucial to the cultural and spiritual formation of the country. During the early colonial period, it served as a lingua franca throughout Brazil for both Europeans and Amerindians. Although later suppressed almost to extinction, its legacy remains visible in the origins of many Brazilian city names, such as Pindamonhangaba, Ubatuba, and Botucatu, as well as in the names of various plants, animals, and proper names like Moacir and Iara. Its sole living descendant is the Nheengatu language.",
+  "facts": [
+    {
+      "text": "Old Tupi is described as the classical indigenous language of Brazil and the one which had the utmost importance to the cultural and spiritual formation of the country.",
+      "source_url": "https://en.wikipedia.org/wiki/Tupi language"
+    },
+    {
+      "text": "In the early colonial period, Tupi was used as a lingua franca throughout Brazil by Europeans and Amerindians.",
+      "source_url": "https://en.wikipedia.org/wiki/Tupi language"
+    },
+    {
+      "text": "Old Tupi is the origin of most city names of indigenous origin in Brazil, such as Pindamonhangaba, Ubatuba, and Botucatu.",
+      "source_url": "https://en.wikipedia.org/wiki/Tupi language"
+    },
+    {
+      "text": "The word oka is inherited from Proto-Tupi-Guarani *ok or *rok, which comes from Proto-Tupian *ekʷ.",
+      "source_url": "https://en.wiktionary.org/wiki/oka#Old Tupi"
+    }
+  ],
+  "related_english": [
+    "house",
+    "den",
+    "burrow",
+    "refuge"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — oka",
+      "url": "https://en.wiktionary.org/wiki/oka#Old Tupi",
+      "license": "CC BY-SA 4.0",
+      "revid": 93999040
+    },
+    {
+      "title": "Wikipedia — Tupi language",
+      "url": "https://en.wikipedia.org/wiki/Tupi language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388034558
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

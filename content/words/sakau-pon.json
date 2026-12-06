@@ -1,0 +1,88 @@
+{
+  "id": "sakau-pon",
+  "word": "sakau",
+  "transliteration": "sakau",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "Kava (Piper methysticum), an alcoholic beverage made from this plant, or any alcoholic beverage.",
+  "literal_meaning": "the kava",
+  "example": null,
+  "language": {
+    "name": "Pohnpeian",
+    "native_name": "Pohnpeian",
+    "iso639_3": "pon",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Oceanic",
+      "Micronesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 29,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "FM",
+      "name": "Micronesia",
+      "lat": 6.92,
+      "lon": 158.16
+    }
+  ],
+  "continent": "Oceania",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*te kawa",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "Literally meaning “the kava”."
+    },
+    {
+      "form": "sakau",
+      "language": "Pohnpeian",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Sakau refers to kava, a plant species that holds significant cultural importance in Pohnpeian society. The term originally denoted the plant itself, derived from a Proto-Polynesian word for kava. In contemporary usage, sakau can refer to the traditional alcoholic beverage prepared from the plant or, more loosely, to any alcoholic drink. The language of Pohnpei, where this word is used, is the second-most widely spoken native language in the Federated States of Micronesia. It is spoken by an estimated 30,000 native speakers on the island of Pohnpei and its outlying atolls, as well as by communities living off-island in the US mainland, Hawaii, and Guam. Pohnpeian also features a specialized high language register known as Meing or Mahsen en Meing, used when speaking to or about people of high rank.",
+  "facts": [
+    {
+      "text": "Sakau is a species of plant very important in Pohnpeian culture, and the term also refers to the alcoholic beverage made from it or any alcoholic beverage.",
+      "source_url": "https://en.wiktionary.org/wiki/sakau#Pohnpeian"
+    },
+    {
+      "text": "The word sakau is derived from Proto-Polynesian *te kawa, literally meaning “the kava”.",
+      "source_url": "https://en.wiktionary.org/wiki/sakau#Pohnpeian"
+    }
+  ],
+  "related_english": [
+    "kava",
+    "Pohnpeian",
+    "Micronesian"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — sakau",
+      "url": "https://en.wiktionary.org/wiki/sakau#Pohnpeian",
+      "license": "CC BY-SA 4.0",
+      "revid": 96149997
+    },
+    {
+      "title": "Wikipedia — Pohnpeian language",
+      "url": "https://en.wikipedia.org/wiki/Pohnpeian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1357655179
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

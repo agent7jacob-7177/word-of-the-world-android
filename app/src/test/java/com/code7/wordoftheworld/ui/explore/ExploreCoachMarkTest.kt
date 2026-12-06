@@ -110,7 +110,7 @@ class ExploreCoachMarkTest {
     fun gotItPersistsAndTheMarkStaysAway() {
         show()
         waitForMarks(1)
-        rule.onNodeWithText("Every pin is one of the 365 words.").assertIsDisplayed()
+        rule.onNodeWithText("Every pin is one of the 730 words.").assertIsDisplayed()
 
         rule.onNodeWithText("Got it").performScrollTo().performClick()
         waitForMarks(0)

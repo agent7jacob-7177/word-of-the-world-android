@@ -1,0 +1,101 @@
+{
+  "id": "przedwiosnie-pol",
+  "word": "przedwiośnie",
+  "transliteration": "przedwiośnie",
+  "ipa": "/pʂɛdˈvjɔɕ.ɲɛ/",
+  "part_of_speech": "noun",
+  "meaning": "early spring (supplementary season between winter and spring, exclusive to temperate climate)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Polish",
+    "native_name": "polski",
+    "iso639_3": "pol",
+    "family_path": [
+      "Indo-European",
+      "West Slavic",
+      "Lechitic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 39.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PL",
+      "name": "Poland",
+      "lat": 52.1,
+      "lon": 19.3
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "wiosna",
+      "language": "Polish",
+      "era": "unknown",
+      "note": "The root; przedwiośnie is formed from przed- + wiosna + -e."
+    },
+    {
+      "stage": 2,
+      "form": "przed-",
+      "language": "Polish",
+      "era": "unknown",
+      "note": "The prefix."
+    },
+    {
+      "stage": 3,
+      "form": "-e",
+      "language": "Polish",
+      "era": "unknown",
+      "note": "The suffix forming the noun."
+    },
+    {
+      "stage": 4,
+      "form": "przedwiośnie",
+      "language": "Polish",
+      "era": "unknown",
+      "note": "The modern compound word; compare German Vorfrühling."
+    }
+  ],
+  "culture": "Przedwiośnie is the Polish name for early spring, a supplementary season between winter and spring that belongs to temperate climates. The word is formed from the prefix przed-, wiosna and the suffix -e, and it can be compared with German Vorfrühling. Polish is a West Slavic language of the Lechitic subgroup and the official language of Poland, with over 39.7 million native speakers in 2024. It is most closely related to Slovak and Czech, and it was historically a lingua franca in Central and part of Eastern Europe.",
+  "facts": [
+    {
+      "text": "The word przedwiośnie is formed from the prefix przed-, the root wiosna, and the suffix -e.",
+      "source_url": "https://en.wiktionary.org/wiki/przedwiośnie#Polish"
+    },
+    {
+      "text": "Wiktionary compares przedwiośnie with German Vorfrühling.",
+      "source_url": "https://en.wiktionary.org/wiki/przedwiośnie#Polish"
+    },
+    {
+      "text": "The traditional 32-letter Polish alphabet has nine additions to the basic 26-letter Latin alphabet, including nasal vowels denoted by an ogonek.",
+      "source_url": "https://en.wikipedia.org/wiki/Polish language"
+    }
+  ],
+  "related_english": [
+    "early spring"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — przedwiośnie",
+      "url": "https://en.wiktionary.org/wiki/przedwiośnie#Polish",
+      "license": "CC BY-SA 4.0",
+      "revid": 95560467
+    },
+    {
+      "title": "Wikipedia — Polish language",
+      "url": "https://en.wikipedia.org/wiki/Polish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388009782
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

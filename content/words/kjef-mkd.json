@@ -1,0 +1,96 @@
+{
+  "id": "kjef-mkd",
+  "word": "ќеф",
+  "transliteration": "kjef",
+  "ipa": "[cɛf]",
+  "part_of_speech": "noun",
+  "meaning": "Pleasure, joy or amusement",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Macedonian",
+    "native_name": "македонски",
+    "iso639_3": "mkd",
+    "family_path": [
+      "Indo-European",
+      "Balto-Slavic",
+      "Slavic",
+      "South Slavic",
+      "Eastern South Slavic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 1.7 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MK",
+      "name": "North Macedonia",
+      "lat": 41.6,
+      "lon": 21.7
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "كَيْف",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": ""
+    },
+    {
+      "stage": 2,
+      "form": "keyif",
+      "language": "Ottoman Turkish",
+      "era": "unknown",
+      "note": "Borrowed from Arabic, and subsequently borrowed into Macedonian."
+    },
+    {
+      "stage": 3,
+      "form": "ќеф",
+      "language": "Macedonian",
+      "era": "unknown",
+      "note": "Borrowed from Ottoman Turkish, meaning pleasure, joy, or amusement."
+    }
+  ],
+  "culture": "Ќеф (kjef), pronounced [cɛf], is a Macedonian word for pleasure, joy or amusement. It came into Macedonian from Ottoman Turkish keyif, which had in turn borrowed Arabic kayf. The word reflects a wider pattern: Macedonian vocabulary has been historically influenced by Turkish and Russian, with less prominent influences from neighbouring and prestige languages. Standard Macedonian was codified in 1945, and the language is written in an adapted 31-letter version of the Cyrillic script.",
+  "facts": [
+    {
+      "text": "The Macedonian word ќеф is borrowed from Ottoman Turkish keyif, which in turn comes from Arabic كَيْف.",
+      "source_url": "https://en.wiktionary.org/wiki/ќеф#Macedonian"
+    },
+    {
+      "text": "Macedonian is an Eastern South Slavic language spoken as a first language by around 1.7 million people, serving as the official language of North Macedonia.",
+      "source_url": "https://en.wikipedia.org/wiki/Macedonian language"
+    }
+  ],
+  "related_english": [
+    "pleasure",
+    "joy",
+    "amusement"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ќеф",
+      "url": "https://en.wiktionary.org/wiki/ќеф#Macedonian",
+      "license": "CC BY-SA 4.0",
+      "revid": 95808005
+    },
+    {
+      "title": "Wikipedia — Macedonian language",
+      "url": "https://en.wikipedia.org/wiki/Macedonian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386871222
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

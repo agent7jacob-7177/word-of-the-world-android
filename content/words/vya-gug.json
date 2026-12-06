@@ -1,0 +1,76 @@
+{
+  "id": "vya-gug",
+  "word": "vy'a",
+  "transliteration": "vy'a",
+  "ipa": "-a",
+  "part_of_speech": "noun",
+  "meaning": "Happiness or joy",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Paraguayan Guarani",
+    "native_name": "avañe'ẽ",
+    "iso639_3": "gug",
+    "family_path": [
+      "Tupian",
+      "Tupi–Guarani"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PY",
+      "name": "Paraguay",
+      "lat": -23.2,
+      "lon": -58.4
+    }
+  ],
+  "continent": "South America",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "vy'a",
+      "language": "Paraguayan Guarani",
+      "era": "unknown",
+      "note": "Wiktionary gives no source, only the cognate Old Tupi by'ar."
+    }
+  ],
+  "culture": "Vy'a is the Paraguayan Guarani word for happiness and joy, and Wiktionary gives Old Tupi by'ar as a cognate. Guarani, natively avañe'ẽ, is a Tupian language of the Tupi–Guarani branch. It is one of the two official languages of Paraguay, along with Spanish, and is spoken by most of the population; half of the rural population speak only Guarani. This is unusual in the Americas, where a shift to European colonial languages has otherwise been nearly universal, but Paraguayans have kept their traditional language while also adopting Spanish.",
+  "facts": [
+    {
+      "text": "The Paraguayan Guarani word vy'a is cognate with Old Tupi by'ar.",
+      "source_url": "https://en.wiktionary.org/wiki/vy'a#Paraguayan Guarani"
+    },
+    {
+      "text": "Guarani is the indigenous language most widely spoken amongst non-indigenous communities in South America, with over four million speakers across these regions.",
+      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
+    }
+  ],
+  "related_english": [
+    "happiness",
+    "joy"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — vy'a",
+      "url": "https://en.wiktionary.org/wiki/vy'a#Paraguayan Guarani",
+      "license": "CC BY-SA 4.0",
+      "revid": 95137511
+    },
+    {
+      "title": "Wikipedia — Guarani language",
+      "url": "https://en.wikipedia.org/wiki/Guarani language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388867790
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

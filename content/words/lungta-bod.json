@@ -1,0 +1,94 @@
+{
+  "id": "lungta-bod",
+  "word": "རླུང་རྟ",
+  "transliteration": "lungta",
+  "ipa": "/*rluŋ.rta/",
+  "part_of_speech": "noun",
+  "meaning": "A wind horse, a mythological flying horse that symbolises the soul and good luck.",
+  "literal_meaning": "wind horse",
+  "example": null,
+  "language": {
+    "name": "Tibetan",
+    "native_name": "བོད་སྐད",
+    "iso639_3": "bod",
+    "family_path": [
+      "Sino-Tibetan",
+      "Tibetic"
+    ],
+    "script": "Tibetan",
+    "speakers_approx": "about 1.2 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "རླུང (rlung)",
+      "language": "Old Tibetan",
+      "era": "unknown",
+      "note": "Meaning 'wind'."
+    },
+    {
+      "stage": 2,
+      "form": "རྟ (rta)",
+      "language": "Old Tibetan",
+      "era": "unknown",
+      "note": "Meaning 'horse'."
+    }
+  ],
+  "culture": "Lungta is made of two Tibetan words, rlung, 'wind', and rta, 'horse'. The wind horse is a flying horse that symbolises the human soul in the shamanistic tradition of East and Central Asia. In Tibetan Buddhism it was placed at the centre of the four animals that stand for the cardinal directions, as a symbol of well-being or good fortune. The word also names a type of prayer flag, flown horizontally, and it can be used figuratively to mean luck or fortune.",
+  "facts": [
+    {
+      "text": "In Tibetan Buddhism, the wind horse was included as the pivotal element in the center of the four animals symbolizing the cardinal directions and a symbol of the idea of well-being or good fortune.",
+      "source_url": "https://en.wikipedia.org/wiki/Wind Horse"
+    },
+    {
+      "text": "The wind horse has given its name to a type of prayer flag that has the five animals printed on it.",
+      "source_url": "https://en.wikipedia.org/wiki/Wind Horse"
+    },
+    {
+      "text": "In Mongolian the same symbol is called khiimori, literally 'gas horse', meaning 'wind horse'; colloquially the word means 'soul'.",
+      "source_url": "https://en.wikipedia.org/wiki/Wind Horse"
+    }
+  ],
+  "related_english": [
+    "wind horse",
+    "prayer flag",
+    "good luck"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — རླུང་རྟ",
+      "url": "https://en.wiktionary.org/wiki/རླུང་རྟ#Tibetan",
+      "license": "CC BY-SA 4.0",
+      "revid": 91623147
+    },
+    {
+      "title": "Wikipedia — Lhasa Tibetan",
+      "url": "https://en.wikipedia.org/wiki/Lhasa Tibetan",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388509446
+    },
+    {
+      "title": "Wikipedia — Wind Horse",
+      "url": "https://en.wikipedia.org/wiki/Wind Horse",
+      "license": "CC BY-SA 4.0",
+      "revid": 1370000298
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

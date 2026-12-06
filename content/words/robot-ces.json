@@ -1,0 +1,83 @@
+{
+  "id": "robot-ces",
+  "word": "robot",
+  "transliteration": "robot",
+  "ipa": "[ˈrobot]",
+  "part_of_speech": "noun",
+  "meaning": "A machine that can automatically carry out a complex series of actions, whether humanoid or not.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Czech",
+    "native_name": "čeština",
+    "iso639_3": "ces",
+    "family_path": [
+      "Indo-European",
+      "West Slavic",
+      "Czech–Slovak"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 12 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CZ",
+      "name": "Czech Republic",
+      "lat": 49.8,
+      "lon": 15.3
+    }
+  ],
+  "continent": "Europe",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "robota",
+      "language": "Czech",
+      "era": "unknown",
+      "note": "From robota. Coined by Czech painter and writer Josef Čapek, it first appeared in the 1921 science-fiction play R.U.R. by his brother Karel Čapek."
+    }
+  ],
+  "culture": "The Czech word 'robot' originates from 'robota'. It was coined by Czech painter and writer Josef Čapek and first appeared in the 1921 science-fiction play R.U.R. by his brother Karel Čapek. Czech is a West Slavic language of the Czech–Slovak group, written in Latin script. Spoken by over 12 million people including second-language speakers, it serves as the official language of the Czech Republic. Czech is closely related to Slovak, to the point of high mutual intelligibility, as well as to Polish to a lesser degree. Czech is a fusional language with a rich system of morphology and relatively flexible word order. Its vocabulary has been extensively influenced by Latin and German.",
+  "facts": [
+    {
+      "text": "The word 'robot' was coined by Czech painter and writer Josef Čapek and first appeared in the 1921 science-fiction play R.U.R. by his brother Karel Čapek.",
+      "source_url": "https://en.wiktionary.org/wiki/robot#Czech"
+    },
+    {
+      "text": "A robot is a machine, especially one programmable via a computer, capable of automatically carrying out a complex series of actions.",
+      "source_url": "https://en.wikipedia.org/wiki/Robot"
+    }
+  ],
+  "related_english": [
+    "robotics",
+    "automaton"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — robot",
+      "url": "https://en.wiktionary.org/wiki/robot#Czech",
+      "license": "CC BY-SA 4.0",
+      "revid": 95839866
+    },
+    {
+      "title": "Wikipedia — Czech language",
+      "url": "https://en.wikipedia.org/wiki/Czech language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386244149
+    },
+    {
+      "title": "Wikipedia — Robot",
+      "url": "https://en.wikipedia.org/wiki/Robot",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388544628
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

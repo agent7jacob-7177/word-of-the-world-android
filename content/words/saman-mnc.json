@@ -1,0 +1,74 @@
+{
+  "id": "saman-mnc",
+  "word": "ᠰᠠᠮᠠᠨ",
+  "transliteration": "saman",
+  "ipa": "[sä.män]",
+  "part_of_speech": "noun",
+  "meaning": "a shaman, in Manchu",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Manchu",
+    "native_name": "ᠮᠠᠨᠵᡠ ᡤᡳᠰᡠᠨ",
+    "iso639_3": "mnc",
+    "family_path": [
+      "Tungusic"
+    ],
+    "script": "Mongolian",
+    "speakers_approx": "about 20"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*samān",
+      "language": "Proto-Tungusic",
+      "era": "unknown",
+      "note": "Meaning 'shaman'; the reconstructed ancestor form from which the Manchu word comes."
+    }
+  ],
+  "culture": "Saman is the Manchu word for a shaman. It comes from Proto-Tungusic *samān, 'shaman', and has relatives in other Tungusic languages, such as Evenki saman and Nanai samān. Manchu is a critically endangered Tungusic language native to the historical region of Manchuria in Northeast China. It was the national language of the Qing dynasty (1644–1912), but today the vast majority of Manchus speak only Mandarin Chinese, and several thousand learn Manchu as a second language through government schooling or free adult classes. Manchu texts give historians information about the Qing that is unavailable in Chinese. The language is written vertically, in a script taken from the Mongolian script.",
+  "facts": [
+    {
+      "text": "Manchu saman comes from Proto-Tungusic *samān, 'shaman'; compare Evenki saman and Nanai samān.",
+      "source_url": "https://en.wiktionary.org/wiki/ᠰᠠᠮᠠᠨ#Manchu"
+    },
+    {
+      "text": "Manchu was the national language of the Qing dynasty (1644–1912) of China.",
+      "source_url": "https://en.wikipedia.org/wiki/Manchu language"
+    }
+  ],
+  "related_english": [
+    "shaman"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ᠰᠠᠮᠠᠨ",
+      "url": "https://en.wiktionary.org/wiki/ᠰᠠᠮᠠᠨ#Manchu",
+      "license": "CC BY-SA 4.0",
+      "revid": 96028909
+    },
+    {
+      "title": "Wikipedia — Manchu language",
+      "url": "https://en.wikipedia.org/wiki/Manchu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389861491
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

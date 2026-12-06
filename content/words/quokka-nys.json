@@ -1,0 +1,91 @@
+{
+  "id": "quokka-nys",
+  "word": "quokka",
+  "transliteration": "quokka",
+  "ipa": "/ˈkwɒkə/",
+  "part_of_speech": "noun",
+  "meaning": "A cat-sized wallaby, Setonix brachyurus, of southwestern Australia.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Nyunga",
+    "native_name": "Nyunga",
+    "iso639_3": "nys",
+    "family_path": [
+      "Pama-Nyungan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "AU",
+      "name": "Australia",
+      "lat": -25.7,
+      "lon": 134.5
+    }
+  ],
+  "continent": "Oceania",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kwaka",
+      "language": "Nyunga",
+      "era": "unknown",
+      "note": "The English word is borrowed from the Nyunga word kwaka."
+    },
+    {
+      "form": "quokka",
+      "language": "Nyunga",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word quokka originates from the Nyunga language, spoken by the Noongar people in the southwest corner of Western Australia. Noongar is an Australian Aboriginal language or dialect continuum that is actively taught in schools, universities, and through public broadcasting. Within the Noongar region, many words from the language have been adopted into Australian English, particularly names of plants and animals. The quokka itself is a macropod native to this specific area, inhabiting smaller islands off the coast like Rottnest Island and Bald Island, as well as coastal heath between Perth and Albany. It is the only member of the genus Setonix and is known for being about the size of a domestic cat.",
+  "facts": [
+    {
+      "text": "The quokka (Setonix brachyurus) is a cat-sized wallaby native to southwestern Australia and is the only member of the genus Setonix.",
+      "source_url": "https://en.wikipedia.org/wiki/Quokka"
+    },
+    {
+      "text": "The English word quokka is derived from the Nyunga word kwaka.",
+      "source_url": "https://en.wiktionary.org/wiki/quokka#English"
+    }
+  ],
+  "related_english": [
+    "wallaby",
+    "macropod",
+    "marsupial"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — quokka",
+      "url": "https://en.wiktionary.org/wiki/quokka#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 89168931
+    },
+    {
+      "title": "Wikipedia — Noongar language",
+      "url": "https://en.wikipedia.org/wiki/Noongar language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1367106449
+    },
+    {
+      "title": "Wikipedia — Quokka",
+      "url": "https://en.wikipedia.org/wiki/Quokka",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389732204
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

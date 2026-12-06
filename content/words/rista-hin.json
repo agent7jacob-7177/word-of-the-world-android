@@ -1,0 +1,85 @@
+{
+  "id": "rista-hin",
+  "word": "रिश्ता",
+  "transliteration": "riśtā",
+  "ipa": "/ɾɪʃ.t̪ɑː/",
+  "part_of_speech": "noun",
+  "meaning": "A relationship.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "iso639_3": "hin",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 345 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "رِشْتَه",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "Borrowed from Classical Persian رِشْتَه (rišta, “thread”)."
+    },
+    {
+      "stage": 2,
+      "form": "रिश्ता",
+      "language": "Hindi",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Riśtā (रिश्ता) is the Hindi word for a relationship. It was borrowed from Classical Persian رِشْتَه (rišta), which means 'thread'. Modern Standard Hindi is an Indo-Aryan language of the Indo-European family, written in the Devanagari script. It is an official language of India and, alongside English, a lingua franca across much of North, Central, East, Western and Northeast India. Apart from the script and formal vocabulary, it is mutually intelligible with standard Urdu; the common base of the two is called Hindi–Urdu or Hindustani.",
+  "facts": [
+    {
+      "text": "The Hindi word रिश्ता is borrowed from Classical Persian رِشْتَه (rišta), meaning 'thread'.",
+      "source_url": "https://en.wiktionary.org/wiki/रिश्ता#Hindi"
+    },
+    {
+      "text": "Hindi is the fourth-most-spoken first language in the world, after Mandarin, Spanish, and English.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    }
+  ],
+  "related_english": [
+    "relationship",
+    "thread"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — रिश्ता",
+      "url": "https://en.wiktionary.org/wiki/रिश्ता#Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 89321181
+    },
+    {
+      "title": "Wikipedia — Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389697318
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "aman-kab",
+  "word": "aman",
+  "transliteration": "aman",
+  "ipa": "/aman/",
+  "part_of_speech": "noun",
+  "meaning": "Water, the liquid",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kabyle",
+    "native_name": "Taqbaylit",
+    "iso639_3": "kab",
+    "family_path": [
+      "Afroasiatic",
+      "Berber",
+      "Northern",
+      "Atlas–Kabyle"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "DZ",
+      "name": "Algeria",
+      "lat": 28.2,
+      "lon": 2.6
+    }
+  ],
+  "continent": "Africa",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*ama-n",
+      "language": "Proto-Berber",
+      "era": "unknown",
+      "note": "Inherited from the Proto-Berber root *ama-n."
+    },
+    {
+      "form": "aman",
+      "language": "Kabyle",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Aman is the Kabyle word for water, pronounced /aman/. Wiktionary traces it to Proto-Berber *ama-n, so the word was inherited rather than borrowed. Kabyle, natively Taqbaylit, is a Berber language of the Afroasiatic family spoken by the Kabyle people in the north and northeast of Algeria, mainly in Kabylia. Speaker numbers are hard to estimate and often contested: a 2004 estimate was that 9.4% of Algeria's population spoke Kabyle, and the number of speakers abroad has been put at one million.",
+  "facts": [
+    {
+      "text": "The word aman means water in Kabyle and is inherited from Proto-Berber *ama-n.",
+      "source_url": "https://en.wiktionary.org/wiki/aman#Kabyle"
+    },
+    {
+      "text": "Kabyle is a Berber language of the Afroasiatic language family spoken by the Kabyle people in the north and northeast of Algeria.",
+      "source_url": "https://en.wikipedia.org/wiki/Kabyle language"
+    }
+  ],
+  "related_english": [
+    "water"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — aman",
+      "url": "https://en.wiktionary.org/wiki/aman#Kabyle",
+      "license": "CC BY-SA 4.0",
+      "revid": 95986899
+    },
+    {
+      "title": "Wikipedia — Kabyle language",
+      "url": "https://en.wikipedia.org/wiki/Kabyle language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388809433
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

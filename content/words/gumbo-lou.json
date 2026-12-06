@@ -1,0 +1,119 @@
+{
+  "id": "gumbo-lou",
+  "word": "gumbo",
+  "transliteration": "gumbo",
+  "ipa": "/ˈɡʌm.boʊ/",
+  "part_of_speech": "noun",
+  "meaning": "A stew popular in Louisiana, or the plant okra from which the word originates.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Louisiana Creole",
+    "native_name": "Kouri-Vini",
+    "iso639_3": "lou",
+    "family_path": [
+      "Creole",
+      "French-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "under 10,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ingombo",
+      "language": "Kimbundu",
+      "era": "unknown",
+      "note": "Plural of kingombo, meaning okra."
+    },
+    {
+      "stage": 2,
+      "form": "kingombo",
+      "language": "Kimbundu",
+      "era": "unknown",
+      "note": "Singular form referring to okra."
+    },
+    {
+      "stage": 3,
+      "form": "gombó",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Cognate form, likely influencing the Creole term."
+    },
+    {
+      "stage": 4,
+      "form": "gombo",
+      "language": "Louisiana Creole",
+      "era": "unknown",
+      "note": "Term for okra, borrowed via Louisiana French or directly from Creole."
+    },
+    {
+      "stage": 5,
+      "form": "gumbo",
+      "language": "English",
+      "era": "unknown",
+      "note": "Borrowed from Louisiana French gombo, referring to the plant or the stew."
+    }
+  ],
+  "culture": "Gumbo is a stew that is popular among the U.S. Gulf Coast community, with the New Orleans variation being the official state cuisine of Louisiana. The dish combines ingredients and culinary practices of several cultures, including Central and West African, French, German, Spanish, and Native American Choctaw traditions. It typically consists of a strongly flavored stock, meat or shellfish, a thickener such as okra or filé powder, and the Creole \"holy trinity\" of celery, bell peppers, and onions. The word itself derives from the Kimbundu word for okra, highlighting the African roots of this iconic American dish. Gumbo gained widespread popularity in the 1970s after being added to the United States Senate dining room menu.",
+  "facts": [
+    {
+      "text": "Gumbo is a stew popular among the U.S. Gulf Coast community, with the New Orleans variation being the official state cuisine of Louisiana.",
+      "source_url": "https://en.wikipedia.org/wiki/Gumbo"
+    },
+    {
+      "text": "The word gumbo is borrowed from Louisiana French gombo, possibly via Louisiana Creole, from Kimbundu ingombo, the plural of kingombo meaning okra.",
+      "source_url": "https://en.wiktionary.org/wiki/gumbo#English"
+    },
+    {
+      "text": "Louisiana Creole is a French-based creole language spoken by fewer than 10,000 people, mostly in the U.S. state of Louisiana.",
+      "source_url": "https://en.wikipedia.org/wiki/Louisiana Creole"
+    },
+    {
+      "text": "The dish combines ingredients and culinary practices of several cultures, including Central and West African, French, German, Spanish, and Native American Choctaw.",
+      "source_url": "https://en.wikipedia.org/wiki/Gumbo"
+    }
+  ],
+  "related_english": [
+    "okra",
+    "stew",
+    "Louisiana French"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — gumbo",
+      "url": "https://en.wiktionary.org/wiki/gumbo#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 95566096
+    },
+    {
+      "title": "Wikipedia — Louisiana Creole",
+      "url": "https://en.wikipedia.org/wiki/Louisiana Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389428444
+    },
+    {
+      "title": "Wikipedia — Gumbo",
+      "url": "https://en.wikipedia.org/wiki/Gumbo",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389181168
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

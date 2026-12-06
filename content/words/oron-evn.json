@@ -1,0 +1,74 @@
+{
+  "id": "oron-evn",
+  "word": "орон",
+  "transliteration": "oron",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "Deer (the animal)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Evenki",
+    "native_name": "Evenki",
+    "iso639_3": "evn",
+    "family_path": [
+      "Tungusic"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "RU",
+      "name": "Russia",
+      "lat": 62.0,
+      "lon": 96.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*oran",
+      "language": "Proto-Tungusic",
+      "era": "unknown",
+      "note": "Proto-Tungusic *oran; compare Even оран (oran)."
+    }
+  ],
+  "culture": "Oron (орон) is the Evenki word for deer, and it goes back to Proto-Tungusic. Evenki, also called Tungus, is the largest of the northern Tungusic languages, a group that also includes Even, Negidal and the more closely related Oroqen. It is spoken by the Evenki people in Russia and China, and in some areas Yakut and Buryat have strongly influenced it. Its dialects vary considerably and fall into northern, southern and eastern groups. Evenki is generally considered endangered: the influence of Russian is overwhelming, and the language is maintained by young people in only one village, Iyengra, in the southern Sakha Republic.",
+  "facts": [
+    {
+      "text": "Oron comes from Proto-Tungusic *oran; compare the Even word оран (oran).",
+      "source_url": "https://en.wiktionary.org/wiki/орон#Evenki"
+    },
+    {
+      "text": "A written language was created for Evenkis in the Soviet Union in 1931, first using a Latin alphabet, and from 1937 a Cyrillic one.",
+      "source_url": "https://en.wikipedia.org/wiki/Evenki language"
+    }
+  ],
+  "related_english": [
+    "deer"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — орон",
+      "url": "https://en.wiktionary.org/wiki/орон#Evenki",
+      "license": "CC BY-SA 4.0",
+      "revid": 94671823
+    },
+    {
+      "title": "Wikipedia — Evenki language",
+      "url": "https://en.wikipedia.org/wiki/Evenki language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382931733
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "duna-cab",
+  "word": "duna",
+  "transliteration": "duna",
+  "ipa": "/ˈduna/",
+  "part_of_speech": "noun",
+  "meaning": "Water, the liquid",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Garifuna",
+    "native_name": "Garifuna",
+    "iso639_3": "cab",
+    "family_path": [
+      "Arawakan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "unknown"
+  },
+  "regions": [
+    {
+      "country_iso2": "BZ",
+      "name": "Belize",
+      "lat": 17.2,
+      "lon": -88.7
+    }
+  ],
+  "continent": "North America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tuna",
+      "language": "Kari'na",
+      "era": "unknown",
+      "note": "Meaning 'water'."
+    },
+    {
+      "stage": 2,
+      "form": "tuna",
+      "language": "Kalinago",
+      "era": "unknown",
+      "note": "Loanword from Kari'na."
+    },
+    {
+      "stage": 3,
+      "form": "duna",
+      "language": "Garifuna",
+      "era": "unknown",
+      "note": "Modern Garifuna word."
+    }
+  ],
+  "culture": "Duna is the Garifuna word for water, pronounced /ˈduna/. It comes from Kalinago tuna, which was itself a loanword from Kari'na tuna, 'water'. Garifuna belongs to the Arawakan family, but it is an unusual member: it is spoken outside the Arawakan area and has a high number of loanwords from Carib languages and some European languages. The language was once confined to the islands of St. Vincent and Dominica; after the British deported its speakers to the north coast of Honduras in 1797, it spread along the coast to Nicaragua, Guatemala and Belize.",
+  "facts": [
+    {
+      "text": "Duna means water and is derived from Kalinago tuna, which is a loanword from Kari'na tuna.",
+      "source_url": "https://en.wiktionary.org/wiki/duna#Garifuna"
+    },
+    {
+      "text": "Parts of Garifuna vocabulary are split between men's speech and women's speech, with men's terms generally being loanwords from Carib and women's terms being Arawak.",
+      "source_url": "https://en.wikipedia.org/wiki/Garifuna language"
+    }
+  ],
+  "related_english": [
+    "water"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — duna",
+      "url": "https://en.wiktionary.org/wiki/duna#Garifuna",
+      "license": "CC BY-SA 4.0",
+      "revid": 95629992
+    },
+    {
+      "title": "Wikipedia — Garifuna language",
+      "url": "https://en.wikipedia.org/wiki/Garifuna language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388279615
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

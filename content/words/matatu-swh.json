@@ -1,0 +1,106 @@
+{
+  "id": "matatu-swh",
+  "word": "matatu",
+  "transliteration": "matatu",
+  "ipa": "/məˈtætuː/",
+  "part_of_speech": "noun",
+  "meaning": "A minivan used as a shared taxi, especially one operating without a licence.",
+  "literal_meaning": "three",
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    },
+    {
+      "country_iso2": "UG",
+      "name": "Uganda",
+      "lat": 1.3,
+      "lon": 32.4
+    }
+  ],
+  "continent": "Africa",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "tatu",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "The root meaning 'three'."
+    },
+    {
+      "stage": 2,
+      "form": "matatu",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "Formed from ma- + -tatu ('three')."
+    }
+  ],
+  "culture": "The name matatu comes from Swahili ma- + -tatu, 'three'; in Sheng the vehicles are also called mathree. In Kenya, matatus are privately owned minibuses used as share taxis. Many are decorated with portraits of famous people or with slogans and sayings, and the music they play is meant to attract riders quickly. They may run set routes from termini, within and between cities, and besides the driver a matatu may have a conductor, known locally as a makanga, manamba or donda. By the early 2000s the typical matatu was a gaily decorated Japanese microvan; from about 2015, larger bus-sized vehicles were used as well.",
+  "facts": [
+    {
+      "text": "In Kenya, matatus are privately owned minibuses used as share taxis, with over 70% of commuter trips in cities like Nairobi taken using them.",
+      "source_url": "https://en.wikipedia.org/wiki/Matatu"
+    },
+    {
+      "text": "The word matatu is formed from the Swahili prefix ma- and -tatu, meaning 'three'.",
+      "source_url": "https://en.wiktionary.org/wiki/matatu#English"
+    },
+    {
+      "text": "Matatu culture in Kenya sprang up in the 1980s under the influence of widespread hip-hop music and culture by black Americans.",
+      "source_url": "https://en.wikipedia.org/wiki/Matatu"
+    },
+    {
+      "text": "In Kenya, matatus must by law be fitted with seatbelts and speed governors.",
+      "source_url": "https://en.wikipedia.org/wiki/Matatu"
+    }
+  ],
+  "related_english": [
+    "minibus",
+    "shared taxi",
+    "matatu culture"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — matatu",
+      "url": "https://en.wiktionary.org/wiki/matatu#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 95636911
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    },
+    {
+      "title": "Wikipedia — Matatu",
+      "url": "https://en.wikipedia.org/wiki/Matatu",
+      "license": "CC BY-SA 4.0",
+      "revid": 1373020025
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

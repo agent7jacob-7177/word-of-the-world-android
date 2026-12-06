@@ -1,0 +1,90 @@
+{
+  "id": "pancayat-hin",
+  "word": "पंचायत",
+  "transliteration": "pañcāyat",
+  "ipa": "/pən.t͡ʃɑː.jət̪/",
+  "part_of_speech": "noun",
+  "meaning": "A council; originally, a council of five",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "iso639_3": "hin",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 345 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "पञ्च (pañca)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "From Sanskrit पञ्च (pañca, “five”)."
+    },
+    {
+      "stage": 2,
+      "form": "आयतन (āyatana)",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "From Sanskrit आयतन (āyatana, “stead, abode, seat”)."
+    },
+    {
+      "stage": 3,
+      "form": "पंचायत",
+      "language": "Hindi",
+      "era": "unknown",
+      "note": "Compound of the previous two elements."
+    }
+  ],
+  "culture": "पंचायत (pañcāyat) is the Hindi word for a panchayat, a council; originally it meant a council of five. The name comes from Sanskrit words for 'five' and for 'seat' or 'abode'. Hindi is an Indo-Aryan language written in the Devanagari script. It is an official language of India and, alongside English, a lingua franca across much of North, Central, East, Western and Northeast India, with South India the main exception. Apart from script and formal vocabulary, it is mutually intelligible with standard Urdu; the shared base is called Hindustani, with Hindi the more Sanskritised register.",
+  "facts": [
+    {
+      "text": "पंचायत (pañcāyat) joins Sanskrit पञ्च (pañca, 'five') and आयतन (āyatana, 'stead, abode, seat').",
+      "source_url": "https://en.wiktionary.org/wiki/पंचायत#Hindi"
+    },
+    {
+      "text": "Hindi is the fourth-most-spoken first language in the world, after Mandarin, Spanish, and English.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    }
+  ],
+  "related_english": [
+    "panchayat",
+    "village council"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — पंचायत",
+      "url": "https://en.wiktionary.org/wiki/पंचायत#Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 90113166
+    },
+    {
+      "title": "Wikipedia — Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389697318
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

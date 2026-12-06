@@ -1,0 +1,92 @@
+{
+  "id": "pororoca-por",
+  "word": "pororoca",
+  "transliteration": "pororoca",
+  "ipa": "/po.ɾoˈɾɔ.kɐ/",
+  "part_of_speech": "noun",
+  "meaning": "A tidal bore, with waves up to 4 m high that travel as much as 800 km inland upstream on the Amazon River and adjacent rivers.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "pororoka",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "Meaning 'explosion'."
+    },
+    {
+      "form": "pororoca",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word pororoca is borrowed from Old Tupi, an indigenous language of Brazil, reflecting the historical contact between Portuguese speakers and Amerindian languages. Portuguese vocabulary includes numerous loanwords from Amerindian languages, resulting from historical contact based on wars, trade, and colonization. The term specifically describes a powerful natural phenomenon: a tidal bore with waves up to 4 meters high that travels up to 800 kilometers inland on the Amazon River and adjacent rivers. This event occurs at the mouth of the river where its waters meet the Atlantic Ocean and can be observed from islands such as Marajó and Caviana, as well as in various rivers of the state of Pará. The word illustrates how local environmental features and indigenous linguistic heritage contribute to the lexical richness of Brazilian Portuguese.",
+  "facts": [
+    {
+      "text": "Pororoca is a tidal bore with waves up to 4 m high that travel as much as 800 km inland upstream on the Amazon River and adjacent rivers.",
+      "source_url": "https://en.wikipedia.org/wiki/Pororoca"
+    },
+    {
+      "text": "The word pororoca was borrowed from Old Tupi pororoka, meaning 'explosion'.",
+      "source_url": "https://en.wiktionary.org/wiki/pororoca#Portuguese"
+    }
+  ],
+  "related_english": [
+    "tidal bore",
+    "Amazon river wave"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pororoca",
+      "url": "https://en.wiktionary.org/wiki/pororoca#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 93020954
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    },
+    {
+      "title": "Wikipedia — Pororoca",
+      "url": "https://en.wikipedia.org/wiki/Pororoca",
+      "license": "CC BY-SA 4.0",
+      "revid": 1318765741
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

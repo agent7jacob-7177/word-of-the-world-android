@@ -1,0 +1,84 @@
+{
+  "id": "boz-ui-kir",
+  "word": "боз үй",
+  "transliteration": "boz üi",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A traditional yurt.",
+  "literal_meaning": "grey house",
+  "example": null,
+  "language": {
+    "name": "Kyrgyz",
+    "native_name": "Кыргызча",
+    "iso639_3": "kir",
+    "family_path": [
+      "Turkic",
+      "Kipchak"
+    ],
+    "script": "Cyrillic",
+    "speakers_approx": "about 5.6 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "KG",
+      "name": "Kyrgyzstan",
+      "lat": 41.5,
+      "lon": 74.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "боз",
+      "language": "Kyrgyz",
+      "era": "unknown",
+      "note": "Meaning 'grey'."
+    },
+    {
+      "stage": 2,
+      "form": "үй",
+      "language": "Kyrgyz",
+      "era": "unknown",
+      "note": "Meaning 'house'."
+    }
+  ],
+  "culture": "Боз үй is the Kyrgyz word for a yurt. It is made of боз (boz), 'grey', and үй (üy), 'house', so it literally means 'grey house'; grey is one of the colours of a traditional yurt. Kyrgyz is a Turkic language of the Kipchak branch spoken in Central Asia and the official language of Kyrgyzstan. It is also a significant minority language in the Kizilsu Kyrgyz Autonomous Prefecture in Xinjiang, China, and in the Gorno-Badakhshan Autonomous Region of Tajikistan. Kyrgyz was first written in the Göktürk script and later in the Perso-Arabic alphabet; a Latin alphabet was used from 1928 until 1940, when Soviet authorities replaced it with Cyrillic.",
+  "facts": [
+    {
+      "text": "The Kyrgyz word боз үй literally means 'grey house' and refers to the traditional yurt, one of the colours of which is grey.",
+      "source_url": "https://en.wiktionary.org/wiki/боз үй#Kyrgyz"
+    },
+    {
+      "text": "There is a very high level of mutual intelligibility between Kyrgyz, Kazakh, and Altay.",
+      "source_url": "https://en.wikipedia.org/wiki/Kyrgyz language"
+    }
+  ],
+  "related_english": [
+    "yurt",
+    "tent",
+    "grey house"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — боз үй",
+      "url": "https://en.wiktionary.org/wiki/боз үй#Kyrgyz",
+      "license": "CC BY-SA 4.0",
+      "revid": 93544444
+    },
+    {
+      "title": "Wikipedia — Kyrgyz language",
+      "url": "https://en.wikipedia.org/wiki/Kyrgyz language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1362682560
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

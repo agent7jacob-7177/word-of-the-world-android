@@ -1,0 +1,102 @@
+{
+  "id": "inuk-kal",
+  "word": "inuk",
+  "transliteration": "inuk",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a person; a single human being",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Greenlandic",
+    "native_name": "kalaallisut",
+    "iso639_3": "kal",
+    "family_path": [
+      "Eskimoan",
+      "Eskaleut"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 57,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "GL",
+      "name": "Greenland",
+      "lat": 74.8,
+      "lon": -41.5
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*iŋuɣ",
+      "language": "Proto-Eskimo",
+      "era": "unknown",
+      "note": "The ultimate source of the word."
+    },
+    {
+      "stage": 2,
+      "form": "*inuɣ",
+      "language": "Proto-Inuit",
+      "era": "unknown",
+      "note": "A descendant form of Proto-Eskimo *iŋuɣ."
+    },
+    {
+      "stage": 3,
+      "form": "inuk",
+      "language": "Greenlandic",
+      "era": "unknown",
+      "note": "The modern Greenlandic form, cognate with Inuktitut and Inupiaq."
+    }
+  ],
+  "culture": "Inuk means 'person' in Greenlandic, and it is the singular of Inuit, the name of a group of culturally and historically similar Indigenous peoples of the Arctic and Subarctic, including the Greenlandic Inuit. Inuit is an ancient self-referential term and a common autonym, while the umbrella term Eskimo is controversial and felt by many to be offensive or forced on them. The word goes back through Proto-Inuit *inuɣ to Proto-Eskimo *iŋuɣ, and has relatives such as Inupiaq iñuk, Inuktitut inok and East Greenlandic iik. Greenlandic is a polysynthetic language that builds long words from roots and suffixes, and it is the sole official language of Greenland.",
+  "facts": [
+    {
+      "text": "Inuk is the singular form of Inuit, which is an ancient self-referential term for a group of peoples including the Greenlandic Inuit.",
+      "source_url": "https://en.wikipedia.org/wiki/Inuit"
+    },
+    {
+      "text": "The word inuk is derived from Proto-Inuit *inuɣ, which comes from Proto-Eskimo *iŋuɣ.",
+      "source_url": "https://en.wiktionary.org/wiki/inuk#Greenlandic"
+    },
+    {
+      "text": "Greenlandic inuk is related to Inupiaq iñuk, Inuktitut ᐃᓄᒃ (inok) and East Greenlandic iik.",
+      "source_url": "https://en.wiktionary.org/wiki/inuk#Greenlandic"
+    }
+  ],
+  "related_english": [
+    "person",
+    "Inuit"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — inuk",
+      "url": "https://en.wiktionary.org/wiki/inuk#Greenlandic",
+      "license": "CC BY-SA 4.0",
+      "revid": 85009870
+    },
+    {
+      "title": "Wikipedia — Greenlandic language",
+      "url": "https://en.wikipedia.org/wiki/Greenlandic language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388334519
+    },
+    {
+      "title": "Wikipedia — Inuit",
+      "url": "https://en.wikipedia.org/wiki/Inuit",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389054174
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

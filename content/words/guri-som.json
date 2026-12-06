@@ -1,0 +1,80 @@
+{
+  "id": "guri-som",
+  "word": "guri",
+  "transliteration": "guri",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "a house or dwelling place",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Somali",
+    "native_name": "Af Soomaali",
+    "iso639_3": "som",
+    "family_path": [
+      "Afroasiatic",
+      "Cushitic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 24 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "SO",
+      "name": "Somalia",
+      "lat": 4.8,
+      "lon": 45.7
+    }
+  ],
+  "continent": "Africa",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*gwr-",
+      "language": "Semitic",
+      "era": "unknown",
+      "note": "A root meaning 'to dwell'."
+    }
+  ],
+  "culture": "The Somali language, known as Af Soomaali, is a Cushitic language within the Afroasiatic family. It is spoken primarily in Greater Somalia and by the Somali diaspora. Somali holds official status in Somalia, Somaliland, and Ethiopia, serves as a national language in Djibouti, and is a recognized minority language in Kenya. While the Somali Latin alphabet is the official writing system, the language is also written informally using an Arabic alphabet and indigenous scripts such as Osmanya, Kaddare, and Borama. The word guri, meaning house, reflects the language's Semitic roots, highlighting the historical connections within the region's linguistic landscape.",
+  "facts": [
+    {
+      "text": "Somali is a Cushitic language belonging to the wider Afroasiatic language family.",
+      "source_url": "https://en.wikipedia.org/wiki/Somali language"
+    },
+    {
+      "text": "Somali is spoken primarily in Greater Somalia and the Somali diaspora as a mother tongue.",
+      "source_url": "https://en.wikipedia.org/wiki/Somali language"
+    },
+    {
+      "text": "The word guri means house and is of Semitic origin, derived from the root *gwr- meaning 'to dwell'.",
+      "source_url": "https://en.wiktionary.org/wiki/guri#Somali"
+    }
+  ],
+  "related_english": [
+    "house",
+    "dwelling"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — guri",
+      "url": "https://en.wiktionary.org/wiki/guri#Somali",
+      "license": "CC BY-SA 4.0",
+      "revid": 92745476
+    },
+    {
+      "title": "Wikipedia — Somali language",
+      "url": "https://en.wikipedia.org/wiki/Somali language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389063654
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

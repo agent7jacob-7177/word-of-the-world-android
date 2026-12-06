@@ -1,0 +1,94 @@
+{
+  "id": "uk-kls",
+  "word": "uk",
+  "transliteration": "uk",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "water; (euphemistic) wine",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Kalasha",
+    "native_name": "Kal'as'amondr",
+    "iso639_3": "kls",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan",
+      "Dardic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 7,466"
+  },
+  "regions": [
+    {
+      "country_iso2": "PK",
+      "name": "Pakistan",
+      "lat": 30.0,
+      "lon": 69.4
+    }
+  ],
+  "continent": "Asia",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*wódr̥",
+      "language": "Proto-Indo-European",
+      "era": "unknown",
+      "note": "The ultimate root of the word."
+    },
+    {
+      "stage": 2,
+      "form": "udaka",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "An inherited form from Sanskrit."
+    },
+    {
+      "stage": 3,
+      "form": "uk",
+      "language": "Kalasha",
+      "era": "unknown",
+      "note": "The modern Kalasha word for water."
+    }
+  ],
+  "culture": "Kalasha is a Dardic Indo-Aryan language spoken by the Kalash people in the Chitral District of Khyber Pakhtunkhwa province in Pakistan. It is classified as an endangered language, with approximately 7,466 speakers recorded in the 2023 Census of Pakistan. The language is experiencing an ongoing shift towards Khowar. Kalasha retains archaic features of Indo-Aryan languages, including vocabulary from Vedic Sanskrit, sibilants, and consonant clusters that have been lost in other related languages. It should not be confused with Kalasha-ala (Waigali), a Nuristani language spoken in Afghanistan, despite sharing a name adopted from Nuristani inhabitants. The word uk, meaning water, reflects this deep historical connection to ancient Indo-European roots.",
+  "facts": [
+    {
+      "text": "The word uk is inherited from Sanskrit udaka.",
+      "source_url": "https://en.wiktionary.org/wiki/uk#Kalasha"
+    },
+    {
+      "text": "The Sanskrit udaka comes from the Proto-Indo-European *wódr̥.",
+      "source_url": "https://en.wiktionary.org/wiki/uk#Kalasha"
+    }
+  ],
+  "related_english": [
+    "water",
+    "wine"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — uk",
+      "url": "https://en.wiktionary.org/wiki/uk#Kalasha",
+      "license": "CC BY-SA 4.0",
+      "revid": 95741884
+    },
+    {
+      "title": "Wikipedia — Kalasha language",
+      "url": "https://en.wikipedia.org/wiki/Kalasha language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388744383
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

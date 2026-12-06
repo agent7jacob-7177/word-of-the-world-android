@@ -1,0 +1,75 @@
+{
+  "id": "gunalcheesh-tli",
+  "word": "gunalchéesh",
+  "transliteration": "gunalchéesh",
+  "ipa": "/kù.nàɬ.t͡ʃʰíːʃʰ/",
+  "part_of_speech": "noun",
+  "meaning": "Thank you; an expression of thanks",
+  "literal_meaning": "it's not easy to get for oneself",
+  "example": null,
+  "language": {
+    "name": "Tlingit",
+    "native_name": "Lingít",
+    "iso639_3": "tli",
+    "family_path": [
+      "Na-Dene"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 100"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "Southeast Alaska",
+      "lat": 58.3,
+      "lon": -134.4
+    }
+  ],
+  "continent": "North America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "gunalchéesh",
+      "language": "Tlingit",
+      "era": "unknown",
+      "note": "A verbal noun literally meaning \"it's not easy to get for oneself\"."
+    }
+  ],
+  "culture": "Gunalchéesh is how Tlingit speakers say 'thank you'. Grammatically it is a verbal noun, and taken literally it means 'it's not easy to get for oneself'. Tlingit is indigenous to Southeast Alaska and Western Canada and is spoken by the Tlingit people. It is an endangered language: after the Alaska Purchase its use was suppressed by the United States government, and today it is spoken natively by perhaps only 100 elders, although several revitalization and second-language programs run in Southeast Alaska.",
+  "facts": [
+    {
+      "text": "The word gunalchéesh is a verbal noun literally meaning \"it's not easy to get for oneself\".",
+      "source_url": "https://en.wiktionary.org/wiki/gunalchéesh#Tlingit"
+    },
+    {
+      "text": "Tlingit is generally agreed to form an independent branch of the Na-Dene language family.",
+      "source_url": "https://en.wikipedia.org/wiki/Tlingit language"
+    }
+  ],
+  "related_english": [
+    "thanks",
+    "thank you"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — gunalchéesh",
+      "url": "https://en.wiktionary.org/wiki/gunalchéesh#Tlingit",
+      "license": "CC BY-SA 4.0",
+      "revid": 85529862
+    },
+    {
+      "title": "Wikipedia — Tlingit language",
+      "url": "https://en.wikipedia.org/wiki/Tlingit language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388648419
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

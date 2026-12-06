@@ -1,0 +1,90 @@
+{
+  "id": "bandobast-hin",
+  "word": "बंदोबस्त",
+  "transliteration": "bandobast",
+  "ipa": "/bən.d̪oː.bəst̪/",
+  "part_of_speech": "noun",
+  "meaning": "arrangement, order, preparation",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Hindi",
+    "native_name": "हिन्दी",
+    "iso639_3": "hin",
+    "family_path": [
+      "Indo-European",
+      "Indo-Aryan"
+    ],
+    "script": "Devanagari",
+    "speakers_approx": "about 345 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "IN",
+      "name": "India",
+      "lat": 22.9,
+      "lon": 79.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "بَنْد و بَسْت (band u bast)",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "Meaning 'tying and binding; arrangement'."
+    },
+    {
+      "stage": 2,
+      "form": "बंदोबस्त",
+      "language": "Hindi",
+      "era": "modern",
+      "note": "Borrowed from Classical Persian, analyzed as बंद (band) + -ओ- (-o-) + बस्त (bast)."
+    }
+  ],
+  "culture": "The word bandobast illustrates the significant influence of Persian on the Hindi language, reflecting centuries of cultural and political interaction in the Indian subcontinent. Borrowed from Classical Persian, it entered Hindi through surface analysis, combining the root 'band' with 'bast'. This linguistic borrowing is part of the broader Hindi-Urdu continuum, where such Persian-derived terms are common in formal and administrative contexts. In modern India, Hindi serves as a lingua franca across much of North, Central, East, Western, and Northeast India, facilitating communication among diverse linguistic groups. The word itself denotes practical organization and preparation, concepts that remain relevant in daily life and official administration.",
+  "facts": [
+    {
+      "text": "The Hindi word bandobast is borrowed from Classical Persian بَنْد و بَسْت (band u bast), meaning 'tying and binding; arrangement'.",
+      "source_url": "https://en.wiktionary.org/wiki/बंदोबस्त#Hindi"
+    },
+    {
+      "text": "Hindi is an Indo-Aryan language of the Indo-European family, written in the Devanagari script, and serves as a lingua franca across much of North, Central, East, Western, and Northeast India.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    },
+    {
+      "text": "Hindi is the fourth-most-spoken first language in the world, after Mandarin, Spanish, and English.",
+      "source_url": "https://en.wikipedia.org/wiki/Hindi"
+    }
+  ],
+  "related_english": [
+    "arrangement",
+    "order",
+    "preparation"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — बंदोबस्त",
+      "url": "https://en.wiktionary.org/wiki/बंदोबस्त#Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 91970960
+    },
+    {
+      "title": "Wikipedia — Hindi",
+      "url": "https://en.wikipedia.org/wiki/Hindi",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389697318
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

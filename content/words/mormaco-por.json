@@ -1,0 +1,89 @@
+{
+  "id": "mormaco-por",
+  "word": "mormaço",
+  "transliteration": "mormaço",
+  "ipa": "/moʁˈma.su/",
+  "part_of_speech": "noun",
+  "meaning": "Sultriness; sultry weather.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "mormo",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Uncertain. Possibly from mormo +‎ -aço."
+    },
+    {
+      "stage": 2,
+      "form": "-aço",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Mormaço is the Portuguese word for sultriness, or sultry weather. Its origin is uncertain; it may be formed from mormo + -aço. In Brazil it is also used informally, as a figure of speech, for an annoying person, and in Pernambuco for a romantic relationship. Portuguese is the most widely spoken language in the Southern Hemisphere and the official language of eight countries, including Portugal, Brazil and Angola. It evolved from dialects of Vulgar Latin in the medieval Kingdom of Galicia and the County of Portugal, and its vocabulary, largely Latin, also includes loanwords from Celtic, Germanic, Arabic, African, Amerindian and Asian languages.",
+  "facts": [
+    {
+      "text": "The origin of mormaço is uncertain; it may come from mormo + the suffix -aço.",
+      "source_url": "https://en.wiktionary.org/wiki/mormaço#Portuguese"
+    },
+    {
+      "text": "Mormaço means sultriness or sultry weather, and in Brazilian Portuguese it can figuratively refer to an annoying person.",
+      "source_url": "https://en.wiktionary.org/wiki/mormaço#Portuguese"
+    },
+    {
+      "text": "Portuguese is a Western Romance language from the Indo-European family with approximately 267 million native speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
+    }
+  ],
+  "related_english": [
+    "sultriness",
+    "sultry weather",
+    "oppressive heat"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mormaço",
+      "url": "https://en.wiktionary.org/wiki/mormaço#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 83197233
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

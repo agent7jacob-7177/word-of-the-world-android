@@ -1,0 +1,87 @@
+{
+  "id": "pololo-spa",
+  "word": "pololo",
+  "transliteration": "pololo",
+  "ipa": "/poˈlolo/",
+  "part_of_speech": "noun",
+  "meaning": "boyfriend (partner in a romantic relationship)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CL",
+      "name": "Chile",
+      "lat": -39.0,
+      "lon": -71.5
+    }
+  ],
+  "continent": "South America",
+  "category": "family",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "püḻülu",
+      "language": "Mapudungun",
+      "era": "unknown",
+      "note": "Meaning 'acting like a fly', referring to a buzzing beetle."
+    },
+    {
+      "stage": 2,
+      "form": "pololo",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "Borrowed from Mapudungun, retaining the form but shifting meaning to 'boyfriend' or referring to beetles."
+    }
+  ],
+  "culture": "The word pololo illustrates the significant influence of Mapudungun on Chilean Spanish, reflecting the historical contact between Spanish colonizers and the indigenous Mapuche people. While the term originally referred to various beetles, such as Astylus trifasciatus, it evolved in Chilean Spanish to denote a boyfriend or partner in a romantic relationship. This semantic shift from an insect to a human partner highlights how local languages contribute unique vocabulary to the national dialect. The word remains a distinctive feature of Chilean Spanish, distinguishing it from other Spanish-speaking regions and serving as a linguistic marker of local identity and history.",
+  "facts": [
+    {
+      "text": "Pololo is borrowed from Mapudungun püḻülu, meaning 'acting like a fly'.",
+      "source_url": "https://en.wiktionary.org/wiki/pololo#Spanish"
+    },
+    {
+      "text": "In Spanish, pololo can refer to any of various beetles, such as Astylus trifasciatus.",
+      "source_url": "https://en.wiktionary.org/wiki/pololo#Spanish"
+    }
+  ],
+  "related_english": [
+    "boyfriend",
+    "beetle"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — pololo",
+      "url": "https://en.wiktionary.org/wiki/pololo#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 91259777
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

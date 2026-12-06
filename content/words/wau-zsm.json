@@ -1,0 +1,105 @@
+{
+  "id": "wau-zsm",
+  "word": "wau",
+  "transliteration": "wau",
+  "ipa": "/wau̯/",
+  "part_of_speech": "noun",
+  "meaning": "kite (flying toy on string)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malay",
+    "native_name": "Bahasa Melayu",
+    "iso639_3": "zsm",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin, Jawi",
+    "speakers_approx": "about 80 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MY",
+      "name": "Malaysia",
+      "lat": 3.7,
+      "lon": 109.7
+    },
+    {
+      "country_iso2": "BN",
+      "name": "Brunei",
+      "lat": 4.7,
+      "lon": 114.9
+    },
+    {
+      "country_iso2": "SG",
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.82
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ว่าว",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "The Malay word wau is derived from the Thai word ว่าw (wâao)."
+    },
+    {
+      "stage": 2,
+      "form": "وَاو",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "The word is also used as the name of the twenty-seventh letter of the Arabic alphabet (و) and the thirtieth letter of the Malay alphabet written in Arabic script."
+    }
+  ],
+  "culture": "The wau is a significant cultural symbol in Malaysia, particularly in the state of Kelantan. The wau bulan, or moon kite, is an intricately designed kite traditionally flown in Kelantan and is considered one of Malaysia's national symbols. Its image appears on the reverse side of the fifty-cent coin from the 1989 series. The wau kucing, or cat kite, inspired the logo of Malaysia Airlines. Various types of wau exist, each with its own specialty, such as the wau merak (peacock kite). The wau bulan is also the subject of a popular dikir barat song, widely associated with Kelantanese culture.",
+  "facts": [
+    {
+      "text": "Wau bulan is an intricately designed Malaysian kite, normally with floral motifs, that is traditionally flown in the Malaysian state of Kelantan.",
+      "source_url": "https://en.wikipedia.org/wiki/Wau_bulan"
+    },
+    {
+      "text": "The wau bulan is one of Malaysia's national symbols, and its image appears on the reverse side of the fifty-cent coin of Malaysia (1989 series).",
+      "source_url": "https://en.wikipedia.org/wiki/Wau_bulan"
+    },
+    {
+      "text": "The logo of Malaysia Airlines (MAS) is based on the wau kucing, which translates to 'cat kite'.",
+      "source_url": "https://en.wikipedia.org/wiki/Wau_bulan"
+    }
+  ],
+  "related_english": [
+    "kite",
+    "moon kite",
+    "cat kite"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — wau",
+      "url": "https://en.wiktionary.org/wiki/wau#Malay",
+      "license": "CC BY-SA 4.0",
+      "revid": 93941958
+    },
+    {
+      "title": "Wikipedia — Malay language",
+      "url": "https://en.wikipedia.org/wiki/Malay language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389400934
+    },
+    {
+      "title": "Wikipedia — Wau bulan",
+      "url": "https://en.wikipedia.org/wiki/Wau_bulan",
+      "license": "CC BY-SA 4.0",
+      "revid": 1304928076
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

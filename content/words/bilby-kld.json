@@ -1,0 +1,91 @@
+{
+  "id": "bilby-kld",
+  "word": "bilby",
+  "transliteration": "bilby",
+  "ipa": "/ˈbɪlbiː/",
+  "part_of_speech": "noun",
+  "meaning": "An Australian desert marsupial of the only extant species Macrotis lagotis with distinctive large ears and approximately the size of a rabbit.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Gamilaraay",
+    "native_name": "Gamilaraay",
+    "iso639_3": "kld",
+    "family_path": [
+      "Pama-Nyungan",
+      "Wiradhuric"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1,065"
+  },
+  "regions": [
+    {
+      "country_iso2": "AU",
+      "name": "Australia",
+      "lat": -25.7,
+      "lon": 134.5
+    }
+  ],
+  "continent": "Oceania",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bilbi",
+      "language": "Gamilaraay",
+      "era": "unknown",
+      "note": "The source word from which English borrowed the term."
+    },
+    {
+      "form": "bilby",
+      "language": "Gamilaraay",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The word bilby originates from the Gamilaraay language, spoken by the Gamilaraay people in south-eastern Australia. While the English word refers to the greater bilby, a vulnerable marsupial, the term preserves the indigenous name for the animal. The Gamilaraay language is considered endangered but has seen a slight increase in speakers, growing from 87 to 105 between the 2011 and 2016 Australian Censuses. The language is taught in some schools, and thousands of Australians identify as Gamilaraay, helping to maintain the connection between the people, their language, and the native wildlife they have inhabited for generations.",
+  "facts": [
+    {
+      "text": "The English word bilby was borrowed from the Gamilaraay word bilbi.",
+      "source_url": "https://en.wiktionary.org/wiki/bilby#English"
+    },
+    {
+      "text": "The greater bilby survives but remains endangered, currently listed as a vulnerable species.",
+      "source_url": "https://en.wikipedia.org/wiki/Macrotis"
+    }
+  ],
+  "related_english": [
+    "rabbit-bandicoot",
+    "desert marsupial"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bilby",
+      "url": "https://en.wiktionary.org/wiki/bilby#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 90564323
+    },
+    {
+      "title": "Wikipedia — Gamilaraay language",
+      "url": "https://en.wikipedia.org/wiki/Gamilaraay language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1381164298
+    },
+    {
+      "title": "Wikipedia — Macrotis",
+      "url": "https://en.wikipedia.org/wiki/Macrotis",
+      "license": "CC BY-SA 4.0",
+      "revid": 1374735981
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

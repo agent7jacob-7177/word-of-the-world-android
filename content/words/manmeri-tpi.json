@@ -1,0 +1,115 @@
+{
+  "id": "manmeri-tpi",
+  "word": "manmeri",
+  "transliteration": "manmeri",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "people; persons; human beings",
+  "literal_meaning": "man-woman",
+  "example": null,
+  "language": {
+    "name": "Tok Pisin",
+    "native_name": "Tok Pisin",
+    "iso639_3": "tpi",
+    "family_path": [
+      "Creole",
+      "English-based"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PG",
+      "name": "Papua New Guinea",
+      "lat": -6.5,
+      "lon": 145.3
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "kadi",
+      "language": "Waskia",
+      "era": "unknown",
+      "note": "The source for 'man' in the underlying Papuan pattern."
+    },
+    {
+      "stage": 2,
+      "form": "imet",
+      "language": "Waskia",
+      "era": "unknown",
+      "note": "The source for 'woman' in the underlying Papuan pattern."
+    },
+    {
+      "stage": 3,
+      "form": "kadimet",
+      "language": "Waskia",
+      "era": "unknown",
+      "note": "A compound meaning 'people', formed from kadi and imet."
+    },
+    {
+      "stage": 4,
+      "form": "man",
+      "language": "English",
+      "era": "unknown",
+      "note": "Source for the first element of the Tok Pisin compound."
+    },
+    {
+      "stage": 5,
+      "form": "meri",
+      "language": "English",
+      "era": "unknown",
+      "note": "Source for the second element of the Tok Pisin compound."
+    },
+    {
+      "stage": 6,
+      "form": "manmeri",
+      "language": "Tok Pisin",
+      "era": "unknown",
+      "note": "A calque of the Papuan formation kadimet, combining man and meri."
+    }
+  ],
+  "culture": "The word manmeri illustrates how Tok Pisin, an English-based creole spoken in Papua New Guinea, incorporates structural patterns from indigenous Papuan languages. While the components 'man' and 'meri' are derived from English, the compound itself is a calque of formations found in languages like Waskia, where 'kadimet' (from 'kadi' for man and 'imet' for woman) means 'people'. This linguistic feature highlights the contact between English and local Papuan languages in the region. Tok Pisin serves as a lingua franca across Papua New Guinea, used by millions who may speak different native languages. The language is one of the official languages of the country and is increasingly used as a primary language in urban areas, often replacing local dialects in daily communication among diverse groups.",
+  "facts": [
+    {
+      "text": "Manmeri is a Tok Pisin word meaning 'people', formed as a calque of a pattern common in Papuan languages such as Waskia.",
+      "source_url": "https://en.wiktionary.org/wiki/manmeri#Tok Pisin"
+    },
+    {
+      "text": "Tok Pisin is an English creole language spoken throughout Papua New Guinea and is one of the official languages of the country.",
+      "source_url": "https://en.wikipedia.org/wiki/Tok Pisin"
+    },
+    {
+      "text": "Between five and six million people use Tok Pisin to some degree, with approximately one million using it as a primary language.",
+      "source_url": "https://en.wikipedia.org/wiki/Tok Pisin"
+    }
+  ],
+  "related_english": [
+    "people",
+    "man-woman"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — manmeri",
+      "url": "https://en.wiktionary.org/wiki/manmeri#Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 95940874
+    },
+    {
+      "title": "Wikipedia — Tok Pisin",
+      "url": "https://en.wikipedia.org/wiki/Tok Pisin",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387126358
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

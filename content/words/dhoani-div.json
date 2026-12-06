@@ -1,0 +1,98 @@
+{
+  "id": "dhoani-div",
+  "word": "ދޯނި",
+  "transliteration": "dhoani",
+  "ipa": "/d̪oː.n̪i/",
+  "part_of_speech": "noun",
+  "meaning": "dhoni, fishing boat",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Dhivehi",
+    "native_name": "ދިވެހި",
+    "iso639_3": "div",
+    "family_path": [
+      "Indo-European",
+      "Indo-Iranian",
+      "Indo-Aryan"
+    ],
+    "script": "Thaana",
+    "speakers_approx": "about 504,829"
+  },
+  "regions": [
+    {
+      "country_iso2": "MV",
+      "name": "Maldives",
+      "lat": 3.2,
+      "lon": 73.22
+    }
+  ],
+  "continent": "Asia",
+  "category": "travel",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "droṇī",
+      "language": "Sanskrit",
+      "era": "unknown",
+      "note": "The word is inherited from Prakrit doṇī, which comes from Sanskrit droṇī."
+    },
+    {
+      "stage": 2,
+      "form": "doṇī",
+      "language": "Prakrit",
+      "era": "unknown",
+      "note": "The immediate ancestor of the Dhivehi word is the Prakrit form doṇī."
+    },
+    {
+      "stage": 3,
+      "form": "ދޯނި",
+      "language": "Dhivehi",
+      "era": "unknown",
+      "note": "The modern Dhivehi word ދޯނި is cognate with Sinhalese දෝණි and Tamil தோணி."
+    }
+  ],
+  "culture": "The word ދޯނި (dhoani) refers to a traditional fishing boat used in the Maldives. The English term 'dhoni' is an anglicised form of the Maldivian word dōni, which specifically denotes a vessel used for inter-atoll navigation. This linguistic borrowing highlights the historical importance of maritime travel and fishing in the archipelagic state of the Maldives, where such boats have long served as essential transport between islands. The Maldivian language, spoken primarily in the Maldives and on Minicoy Island in India, has been influenced by various languages over time, including Arabic, Persian, and English, reflecting its position as a southern Indo-European language.",
+  "facts": [
+    {
+      "text": "The English word dhoni is an anglicised form of the Maldivian word dōni, referring to a vessel for inter-atoll navigation.",
+      "source_url": "https://en.wikipedia.org/wiki/Maldivian language"
+    },
+    {
+      "text": "Maldivian, also known as Divehi, is an Indo-Aryan language primarily spoken by the Maldivian people native to the Maldives and Minicoy Island.",
+      "source_url": "https://en.wikipedia.org/wiki/Maldivian language"
+    },
+    {
+      "text": "The Dhivehi word ދޯނި is inherited from Prakrit 𑀤𑁄𑀡𑀻 (doṇī), which comes from Sanskrit द्रोणी (droṇī).",
+      "source_url": "https://en.wiktionary.org/wiki/ދޯނި#Dhivehi"
+    }
+  ],
+  "related_english": [
+    "dhoni",
+    "fishing boat",
+    "vessel"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ދޯނި",
+      "url": "https://en.wiktionary.org/wiki/ދޯނި#Dhivehi",
+      "license": "CC BY-SA 4.0",
+      "revid": 95784067
+    },
+    {
+      "title": "Wikipedia — Maldivian language",
+      "url": "https://en.wikipedia.org/wiki/Maldivian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388500326
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

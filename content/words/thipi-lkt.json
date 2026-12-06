@@ -1,0 +1,88 @@
+{
+  "id": "thipi-lkt",
+  "word": "thípi",
+  "transliteration": "thípi",
+  "ipa": "/ˈtʰipi/",
+  "part_of_speech": "noun",
+  "meaning": "house, building, residence",
+  "literal_meaning": "they live",
+  "example": null,
+  "language": {
+    "name": "Lakota",
+    "native_name": "Lakȟótiyapi",
+    "iso639_3": "lkt",
+    "family_path": [
+      "Siouan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 10,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "everyday",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "thi",
+      "language": "Lakota",
+      "era": "unknown",
+      "note": "The root meaning 'to live somewhere'."
+    },
+    {
+      "stage": 2,
+      "form": "thipi",
+      "language": "Lakota",
+      "era": "unknown",
+      "note": "The combination of the root 'thi' and the plural suffix '-pi', literally meaning 'they live'."
+    }
+  ],
+  "culture": "Thípi is the Lakota word for a house, building or residence; in archaic use it also meant a teepee. It is formed from thí, 'to live somewhere', and the plural suffix -pi, so it literally means 'they live', and the same form is also the verb form 'they live'. Lakota, or Lakȟótiyapi, is a Siouan language spoken by the Lakota people of the Sioux tribes and is mutually intelligible with Dakota. About 2,000 speakers live mostly in North and South Dakota, and many communities run immersion programs for children and adults. Lakota had no traditional written form; an orthography developed by Lakota in 1982 is now slowly replacing older systems from linguists and missionaries.",
+  "facts": [
+    {
+      "text": "Speakers of the Lakota language make up one of the largest Native American language speech communities in the United States, with approximately 2,000 speakers living mostly in North Dakota and South Dakota.",
+      "source_url": "https://en.wikipedia.org/wiki/Lakota language"
+    },
+    {
+      "text": "The word thípi is formed from the root thí meaning 'to live somewhere' and the plural suffix -pi, literally translating to 'they live'.",
+      "source_url": "https://en.wiktionary.org/wiki/thípi#Lakota"
+    },
+    {
+      "text": "In archaic use, thípi also meant a teepee.",
+      "source_url": "https://en.wiktionary.org/wiki/thípi#Lakota"
+    }
+  ],
+  "related_english": [
+    "house",
+    "building",
+    "residence",
+    "teepee"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — thípi",
+      "url": "https://en.wiktionary.org/wiki/thípi#Lakota",
+      "license": "CC BY-SA 4.0",
+      "revid": 92510857
+    },
+    {
+      "title": "Wikipedia — Lakota language",
+      "url": "https://en.wikipedia.org/wiki/Lakota language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384022631
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

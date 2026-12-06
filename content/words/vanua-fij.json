@@ -1,0 +1,129 @@
+{
+  "id": "vanua-fij",
+  "word": "vanua",
+  "transliteration": "vanua",
+  "ipa": "/βa.nu.a/",
+  "part_of_speech": "noun",
+  "meaning": "Territory or land, as opposed to the soil itself",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Fijian",
+    "native_name": "Na vosa vaka-Viti",
+    "iso639_3": "fij",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Central Pacific"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 400,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "FJ",
+      "name": "Fiji",
+      "lat": -18.1,
+      "lon": 178.0
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*banua",
+      "language": "Proto-Austronesian",
+      "era": "unknown",
+      "note": "The reconstructed ancestor form."
+    },
+    {
+      "stage": 2,
+      "form": "*banua",
+      "language": "Proto-Malayo-Polynesian",
+      "era": "unknown",
+      "note": "Descended from Proto-Austronesian *banua."
+    },
+    {
+      "stage": 3,
+      "form": "*banua",
+      "language": "Proto-Central-Eastern Malayo-Polynesian",
+      "era": "unknown",
+      "note": "Descended from Proto-Malayo-Polynesian *banua."
+    },
+    {
+      "stage": 4,
+      "form": "*banua",
+      "language": "Proto-Eastern Malayo-Polynesian",
+      "era": "unknown",
+      "note": "Descended from Proto-Central-Eastern Malayo-Polynesian *banua."
+    },
+    {
+      "stage": 5,
+      "form": "*panua",
+      "language": "Proto-Oceanic",
+      "era": "unknown",
+      "note": "Descended from Proto-Eastern Malayo-Polynesian *banua."
+    },
+    {
+      "stage": 6,
+      "form": "*vanua",
+      "language": "Proto-Central Pacific",
+      "era": "unknown",
+      "note": "Descended from Proto-Oceanic *panua."
+    },
+    {
+      "stage": 7,
+      "form": "vanua",
+      "language": "Fijian",
+      "era": "unknown",
+      "note": "Modern Fijian form descended from Proto-Central Pacific *vanua."
+    }
+  ],
+  "culture": "In Fijian, vanua covers more than the ground underfoot. Wiktionary lists it for a territory or land as opposed to the soil itself, for a country or nation, for a place or region, for the traditional chiefdom (a territorial unit under a paramount chief), and for the people of a land taken together. The word is old: it goes back through a chain of reconstructed forms to Proto-Austronesian *banua, and banua or vanua, meaning 'land', 'home' or 'village', occurs in several Austronesian languages. Fijian is spoken by some 350,000–450,000 ethnic Fijians as a native language and is a national language of Fiji, along with English and Fiji Hindi.",
+  "facts": [
+    {
+      "text": "The word vanua occurs in several Austronesian languages and descends from the Proto-Austronesian reconstructed form *banua.",
+      "source_url": "https://en.wikipedia.org/wiki/Vanua"
+    },
+    {
+      "text": "In Fijian, vanua can also mean a chiefdom, the traditional territorial unit under a paramount chief, or the people of a land or territory as a whole.",
+      "source_url": "https://en.wiktionary.org/wiki/vanua#Fijian"
+    }
+  ],
+  "related_english": [
+    "land",
+    "territory",
+    "nation",
+    "home"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — vanua",
+      "url": "https://en.wiktionary.org/wiki/vanua#Fijian",
+      "license": "CC BY-SA 4.0",
+      "revid": 91619055
+    },
+    {
+      "title": "Wikipedia — Fijian language",
+      "url": "https://en.wikipedia.org/wiki/Fijian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389841327
+    },
+    {
+      "title": "Wikipedia — Vanua",
+      "url": "https://en.wikipedia.org/wiki/Vanua",
+      "license": "CC BY-SA 4.0",
+      "revid": 1371248392
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "mutirao-por",
+  "word": "mutirão",
+  "transliteration": "mutirão",
+  "ipa": "/mu.t͡ʃiˈɾɐ̃w̃/",
+  "part_of_speech": "noun",
+  "meaning": "A collective, voluntary mobilization to get some effort done; a task force.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Portuguese",
+    "native_name": "português",
+    "iso639_3": "por",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 267 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "BR",
+      "name": "Brazil",
+      "lat": -10.8,
+      "lon": -53.1
+    }
+  ],
+  "continent": "South America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "motyrõ",
+      "language": "Old Tupi",
+      "era": "unknown",
+      "note": "Old Tupi word from which Portuguese borrowed mutirão."
+    },
+    {
+      "form": "mutirão",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Mutirão is a Brazilian Portuguese word for a collective and voluntary mobilization to get some effort done, and it can also mean a task force. It was borrowed from Old Tupi motyrõ. Portuguese vocabulary is derived largely from Latin, but it also includes many loanwords from Celtic, Germanic, Arabic, African, Amerindian and Asian languages, resulting from contact through wars, trade and colonization. Portuguese is a Western Romance language with approximately 267 million native speakers, and Brazilian Portuguese is one of its two primary standardized varieties, alongside European Portuguese.",
+  "facts": [
+    {
+      "text": "The Portuguese word mutirão was borrowed from Old Tupi motyrõ.",
+      "source_url": "https://en.wiktionary.org/wiki/mutirão#Portuguese"
+    },
+    {
+      "text": "Portuguese is the fifth-most spoken native language in the world and the most widely spoken language in the Southern Hemisphere.",
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
+    }
+  ],
+  "related_english": [
+    "task force",
+    "community work",
+    "collective effort"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mutirão",
+      "url": "https://en.wiktionary.org/wiki/mutirão#Portuguese",
+      "license": "CC BY-SA 4.0",
+      "revid": 93020463
+    },
+    {
+      "title": "Wikipedia — Portuguese language",
+      "url": "https://en.wikipedia.org/wiki/Portuguese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389854159
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

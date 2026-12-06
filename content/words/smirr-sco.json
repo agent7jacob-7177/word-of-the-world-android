@@ -1,0 +1,78 @@
+{
+  "id": "smirr-sco",
+  "word": "smirr",
+  "transliteration": "smirr",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "fine rain, drizzle",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Scots",
+    "native_name": "Scots",
+    "iso639_3": "sco",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic",
+      "Anglic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "GB",
+      "name": "Scotland",
+      "lat": 56.4907,
+      "lon": -4.2026
+    }
+  ],
+  "continent": "Europe",
+  "category": "weather",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "smirr",
+      "language": "Scots",
+      "era": "unknown",
+      "note": "The etymology is missing or incomplete in the source."
+    }
+  ],
+  "culture": "Smirr is a Scots word for fine rain or drizzle. Scots is an Anglic language of West Germanic origin, descended from Early Middle English, which makes Modern Scots a sister language of Modern English. It is most commonly spoken in the Scottish Lowlands, the Northern Isles and northern Ulster, where the local dialect is called Ulster Scots. Many Scottish people's speech sits on a continuum between Broad Scots and Scottish Standard English, and scholars disagree about whether Scots is a dialect of English or a separate language.",
+  "facts": [
+    {
+      "text": "The word smirr refers to fine rain or drizzle.",
+      "source_url": "https://en.wiktionary.org/wiki/smirr#Scots"
+    },
+    {
+      "text": "In a Scottish census from 2022, over 1.5 million people in Scotland reported being able to speak Scots.",
+      "source_url": "https://en.wikipedia.org/wiki/Scots language"
+    }
+  ],
+  "related_english": [
+    "drizzle",
+    "fine rain"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — smirr",
+      "url": "https://en.wiktionary.org/wiki/smirr#Scots",
+      "license": "CC BY-SA 4.0",
+      "revid": 93723179
+    },
+    {
+      "title": "Wikipedia — Scots language",
+      "url": "https://en.wikipedia.org/wiki/Scots language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387198632
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

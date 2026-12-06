@@ -1,0 +1,83 @@
+{
+  "id": "setsunai-jpn",
+  "word": "切ない",
+  "transliteration": "setsunai",
+  "ipa": "[se̞t͡sɨna̠i]",
+  "part_of_speech": "adjective",
+  "meaning": "poignantly sad; filling one with great sadness",
+  "literal_meaning": "urgent, pressing, close + adjectivizing suffix",
+  "example": null,
+  "language": {
+    "name": "Japanese",
+    "native_name": "日本語",
+    "iso639_3": "jpn",
+    "family_path": [
+      "Japonic"
+    ],
+    "script": "Kanji, Hiragana, Katakana",
+    "speakers_approx": "about 123 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "JP",
+      "name": "Japan",
+      "lat": 37.7,
+      "lon": 138.1
+    }
+  ],
+  "continent": "Asia",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "切 (せつ) (setsu)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "The kanji 切 means 'urgent, pressing, close'."
+    },
+    {
+      "stage": 2,
+      "form": "ない (-nai)",
+      "language": "Japanese",
+      "era": "unknown",
+      "note": "An adjectivizing suffix."
+    }
+  ],
+  "culture": "The word setsunai describes a specific type of emotional pain that is often characterized as a tight, aching sadness. It is not merely a general feeling of sorrow but connotes a sense of poignancy or oppression that fills the speaker with great sadness. This term is part of the Japanese lexicon's nuanced vocabulary for emotions, reflecting the language's capacity to distinguish subtle variations in affective states. Japanese is an agglutinative language spoken primarily in Japan, where it serves as the national language for approximately 123 million people. The writing system combines Chinese characters (kanji) with syllabaries (hiragana and katakana), allowing for the precise expression of such complex emotional concepts.",
+  "facts": [
+    {
+      "text": "Setsunai is defined as poignantly sad or filling one with great sadness.",
+      "source_url": "https://en.wiktionary.org/wiki/切ない#Japanese"
+    },
+    {
+      "text": "The word is etymologically derived from the kanji 切 (setsu), meaning urgent or pressing, combined with the adjectivizing suffix ない (-nai).",
+      "source_url": "https://en.wiktionary.org/wiki/切ない#Japanese"
+    }
+  ],
+  "related_english": [
+    "poignantly sad",
+    "aching sadness",
+    "oppressive"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — 切ない",
+      "url": "https://en.wiktionary.org/wiki/切ない#Japanese",
+      "license": "CC BY-SA 4.0",
+      "revid": 92198677
+    },
+    {
+      "title": "Wikipedia — Japanese language",
+      "url": "https://en.wikipedia.org/wiki/Japanese language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389775378
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

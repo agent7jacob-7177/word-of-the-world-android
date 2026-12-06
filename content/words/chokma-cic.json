@@ -1,0 +1,80 @@
+{
+  "id": "chokma-cic",
+  "word": "chokma",
+  "transliteration": "chokma",
+  "ipa": "/t͡ʃok.ma/",
+  "part_of_speech": "verb",
+  "meaning": "to be good, or to act good",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Chickasaw",
+    "native_name": "Chikashshanompaꞌ",
+    "iso639_3": "cic",
+    "family_path": [
+      "Muskogean"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 75"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "chokma",
+      "language": "Chickasaw",
+      "era": "unknown",
+      "note": "Compare with Choctaw chokma and Alabama chookma."
+    }
+  ],
+  "culture": "Chokma is a Chickasaw verb meaning 'to be good' or 'to act good'. After another verb it works like 'really', 'good and' or 'well'. On its own it is also said as 'Hello!', 'Good!' or 'Excellent!'. Wiktionary compares it with Choctaw chokma and Alabama chookma. Chickasaw, or Chikashshanompaꞌ, is a Muskogean language closely related to Choctaw, spoken by the Chickasaw tribe, now in Southeast Oklahoma, centered on Ada. Today around 50 people speak it, mostly elders who grew up with the language.",
+  "facts": [
+    {
+      "text": "On its own, chokma can be used as a greeting or exclamation: 'Hello!', 'Good!' or 'Excellent!'.",
+      "source_url": "https://en.wiktionary.org/wiki/chokma#Chickasaw"
+    },
+    {
+      "text": "Wiktionary compares Chickasaw chokma with Choctaw chokma and Alabama chookma.",
+      "source_url": "https://en.wiktionary.org/wiki/chokma#Chickasaw"
+    },
+    {
+      "text": "The Chickasaw language is currently spoken by around 50 people, mostly Chickasaw elders who grew up with the language.",
+      "source_url": "https://en.wikipedia.org/wiki/Chickasaw language"
+    }
+  ],
+  "related_english": [
+    "good",
+    "well",
+    "excellent"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — chokma",
+      "url": "https://en.wiktionary.org/wiki/chokma#Chickasaw",
+      "license": "CC BY-SA 4.0",
+      "revid": 83401236
+    },
+    {
+      "title": "Wikipedia — Chickasaw language",
+      "url": "https://en.wikipedia.org/wiki/Chickasaw language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388796247
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

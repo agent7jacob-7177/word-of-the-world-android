@@ -1,0 +1,75 @@
+{
+  "id": "tagg-amh",
+  "word": "ጠጅ",
+  "transliteration": "ṭäǧǧ",
+  "ipa": "/ˈtʼəd͡ʒ/",
+  "part_of_speech": "noun",
+  "meaning": "Mead (the drink).",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Amharic",
+    "native_name": "አማርኛ",
+    "iso639_3": "amh",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic"
+    ],
+    "script": "Ethiopic (Geʽez/Fidäl)",
+    "speakers_approx": "about 58.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ET",
+      "name": "Ethiopia",
+      "lat": 8.7,
+      "lon": 39.6
+    }
+  ],
+  "continent": "Africa",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ጠጅ",
+      "language": "Amharic",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "ጠጅ (ṭäǧǧ) is the Amharic word for mead. Amharic is an Ethio-Semitic language in the Semitic branch of the Afroasiatic family. It is the official working language of the Ethiopian federal government and of several of Ethiopia's federal regions. It is the most widely spoken language in Ethiopia, with over 33.7 million mother-tongue speakers and more than 25.1 million second-language speakers, and the second most widely spoken Semitic language in the world after Arabic. The Amharic name of its script, fidäl, means 'script, alphabet, letter, character'.",
+  "facts": [
+    {
+      "text": "Amharic is an Ethio-Semitic language spoken as a first language by the Habesha Amhara people and as a lingua franca in Ethiopian metropolitan areas.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    },
+    {
+      "text": "Amharic is written using an extended Geʽez script, known as Ethiopic script or fidäl, which is an abugida system where consonant-vowel sequences are written as units.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    }
+  ],
+  "related_english": [
+    "mead"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ጠጅ",
+      "url": "https://en.wiktionary.org/wiki/ጠጅ#Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 87273034
+    },
+    {
+      "title": "Wikipedia — Amharic",
+      "url": "https://en.wikipedia.org/wiki/Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388961011
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

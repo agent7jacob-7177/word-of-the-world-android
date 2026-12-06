@@ -1,0 +1,112 @@
+{
+  "id": "rauxa-cat",
+  "word": "rauxa",
+  "transliteration": "rauxa",
+  "ipa": "[ˈraw.ʃə]",
+  "part_of_speech": "noun",
+  "meaning": "rashness; sudden action taken without forethought",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Catalan",
+    "native_name": "català",
+    "iso639_3": "cat",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Western Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 4.1 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ES",
+      "name": "Spain",
+      "lat": 40.3,
+      "lon": -3.6
+    },
+    {
+      "country_iso2": "FR",
+      "name": "France",
+      "lat": 42.5,
+      "lon": -2.9
+    },
+    {
+      "country_iso2": "IT",
+      "name": "Italy",
+      "lat": 42.8,
+      "lon": 12.1
+    }
+  ],
+  "continent": "Europe",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "rabiēs",
+      "language": "Classical Latin",
+      "era": "unknown",
+      "note": "Meaning 'rage', this is the ultimate source of the term."
+    },
+    {
+      "stage": 2,
+      "form": "rabia",
+      "language": "Late Latin",
+      "era": "unknown",
+      "note": "A form meaning 'rage' from which the Romance descendants developed."
+    },
+    {
+      "stage": 3,
+      "form": "rauja",
+      "language": "Occitan",
+      "era": "unknown",
+      "note": "Meaning 'rage', this is a cognate form alongside the Catalan development."
+    },
+    {
+      "stage": 4,
+      "form": "rauxa",
+      "language": "Catalan",
+      "era": "unknown",
+      "note": "The modern Catalan word, where the appearance of x in place of j is likely due to influence from raixa ('a violent emotion')."
+    }
+  ],
+  "culture": "Rauxa is a Catalan noun describing rashness or a sudden action taken without forethought. It is often contrasted with seny, which represents good sense or prudence, highlighting a cultural value placed on balancing impulsive energy with reasoned judgment. The word evolved from Vulgar Latin through the Middle Ages in the eastern Iberian Peninsula, becoming part of the language of the Principality of Catalonia and the Crown of Aragon. Although replaced by Spanish for government and literature in the 1700s, Catalan experienced a literary revival in the 19th century. Today, it holds official status in Catalonia, the Balearic Islands, and the Valencian Community, as well as being the sole official language of Andorra. The term reflects the linguistic heritage of a language that has survived repression and continues to be spoken across several regions in Spain, France, and Italy.",
+  "facts": [
+    {
+      "text": "Rauxa means rashness or a sudden action taken without forethought, and is a doublet of ràbia.",
+      "source_url": "https://en.wiktionary.org/wiki/rauxa#Catalan"
+    },
+    {
+      "text": "The appearance of x in rauxa instead of j is likely due to influence from raixa, which means a violent emotion.",
+      "source_url": "https://en.wiktionary.org/wiki/rauxa#Catalan"
+    }
+  ],
+  "related_english": [
+    "rashness",
+    "rage",
+    "impulse"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — rauxa",
+      "url": "https://en.wiktionary.org/wiki/rauxa#Catalan",
+      "license": "CC BY-SA 4.0",
+      "revid": 88497037
+    },
+    {
+      "title": "Wikipedia — Catalan language",
+      "url": "https://en.wikipedia.org/wiki/Catalan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384965336
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

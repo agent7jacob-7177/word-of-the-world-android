@@ -1,0 +1,101 @@
+{
+  "id": "billabong-wrh",
+  "word": "billabong",
+  "transliteration": "billabong",
+  "ipa": "/ˈbɪləˌbɒŋ/",
+  "part_of_speech": "noun",
+  "meaning": "A small body of water, usually a permanent one created by a change in course or the flooding of a river",
+  "literal_meaning": "river dead",
+  "example": null,
+  "language": {
+    "name": "Wiradjuri",
+    "native_name": "Wiradjuri",
+    "iso639_3": "wrh",
+    "family_path": [
+      "Pama-Nyungan",
+      "Wiradhuric"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 1,479"
+  },
+  "regions": [
+    {
+      "country_iso2": "AU",
+      "name": "Australia",
+      "lat": -25.7,
+      "lon": 134.5
+    }
+  ],
+  "continent": "Oceania",
+  "category": "nature",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bila",
+      "language": "Wiradjuri",
+      "era": "unknown",
+      "note": "Meaning 'river'."
+    },
+    {
+      "stage": 2,
+      "form": "bong",
+      "language": "Wiradjuri",
+      "era": "unknown",
+      "note": "Meaning 'dead', likely forming a compound with bila."
+    },
+    {
+      "stage": 3,
+      "form": "billabong",
+      "language": "English",
+      "era": "unknown",
+      "note": "Borrowed from Wiradjuri bilabang."
+    }
+  ],
+  "culture": "The word billabong entered Australian English from Wiradjuri, an Aboriginal Australian language spoken in New South Wales. It describes a specific hydrological feature: a cut-off river pool or oxbow lake that remains filled with water even when the main river channel dries up or shifts course. This term is central to understanding the landscape terminology of the region, reflecting the close relationship between the language of the Wiradjuri people and the physical geography of their traditional lands. The language itself is part of the Pama-Nyungan family and is currently undergoing revival efforts in schools and universities.",
+  "facts": [
+    {
+      "text": "In Australian English, a billabong is a small body of water, usually permanent, created by a change in course or flooding of a river.",
+      "source_url": "https://en.wikipedia.org/wiki/Billabong"
+    },
+    {
+      "text": "The term is likely borrowed from Wiradjuri, an Aboriginal Australian language of New South Wales.",
+      "source_url": "https://en.wikipedia.org/wiki/Billabong"
+    },
+    {
+      "text": "The English word billabong comes from Wiradjuri bilabang, a compound of bila (river) and bong or bung (dead).",
+      "source_url": "https://en.wiktionary.org/wiki/billabong#English"
+    }
+  ],
+  "related_english": [
+    "oxbow lake",
+    "creek bed",
+    "backwater"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — billabong",
+      "url": "https://en.wiktionary.org/wiki/billabong#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 95564070
+    },
+    {
+      "title": "Wikipedia — Wiradjuri language",
+      "url": "https://en.wikipedia.org/wiki/Wiradjuri language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386466804
+    },
+    {
+      "title": "Wikipedia — Billabong",
+      "url": "https://en.wikipedia.org/wiki/Billabong",
+      "license": "CC BY-SA 4.0",
+      "revid": 1384177922
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

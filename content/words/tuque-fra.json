@@ -1,0 +1,84 @@
+{
+  "id": "tuque-fra",
+  "word": "tuque",
+  "transliteration": "tuque",
+  "ipa": "/tyk/",
+  "part_of_speech": "noun",
+  "meaning": "A knit cap",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "French",
+    "native_name": "français",
+    "iso639_3": "fra",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 310 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CA",
+      "name": "Canada",
+      "lat": 61.5,
+      "lon": -98.1
+    }
+  ],
+  "continent": "North America",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "toque",
+      "language": "French",
+      "era": "unknown",
+      "note": "A variation of the word toque."
+    }
+  ],
+  "culture": "In Canadian English, a knit cap is known as a toque, touk, or tuque. The term tuque is specifically used in Canadian English to refer to this type of headwear, which is designed to provide warmth in cold weather. While the word is of French origin, its usage in North America reflects the local adaptation of the term for a common winter accessory. The knit cap itself is a practical item found globally where cold weather demands warm clothing, often made of wool or synthetic fibers.",
+  "facts": [
+    {
+      "text": "In Canadian English, a knit cap is known as a toque, touk, or tuque.",
+      "source_url": "https://en.wikipedia.org/wiki/Knit cap"
+    },
+    {
+      "text": "French is estimated to have about 310 million speakers, of which about 74 million are native speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/French language"
+    }
+  ],
+  "related_english": [
+    "toque",
+    "knit cap",
+    "beanie"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — tuque",
+      "url": "https://en.wiktionary.org/wiki/tuque#French",
+      "license": "CC BY-SA 4.0",
+      "revid": 91652480
+    },
+    {
+      "title": "Wikipedia — French language",
+      "url": "https://en.wikipedia.org/wiki/French language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388746998
+    },
+    {
+      "title": "Wikipedia — Knit cap",
+      "url": "https://en.wikipedia.org/wiki/Knit cap",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388753141
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

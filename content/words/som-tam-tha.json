@@ -1,0 +1,93 @@
+{
+  "id": "som-tam-tha",
+  "word": "ส้มตำ",
+  "transliteration": "som tam",
+  "ipa": "/som˥˩.tam˧/",
+  "part_of_speech": "noun",
+  "meaning": "A Thai dish made from shredded green papaya, typically pounded in a mortar with chili, lime, fish sauce, and peanuts",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso639_3": "tha",
+    "family_path": [
+      "Kra-Dai",
+      "Kam–Tai",
+      "Tai",
+      "Southwestern",
+      "Chiang Saen"
+    ],
+    "script": "Thai",
+    "speakers_approx": "about 27 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TH",
+      "name": "Thailand",
+      "lat": 15.0,
+      "lon": 101.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ส้ม",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "From ส้ม (sôm, “sour”) +‎ ตำ (dtam, “to pound; pounded food”)."
+    },
+    {
+      "stage": 2,
+      "form": "ตำ",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "Meaning 'to pound; pounded food'."
+    }
+  ],
+  "culture": "The word som tam refers to a popular Thai dish, often described as green papaya salad. The term literally combines 'sour' and 'pounded', reflecting the primary flavor profile and the traditional preparation method where ingredients are pounded in a mortar. Thai is the sole official language of Thailand and is spoken by over 70 million people in the country. It is the most spoken language in Thailand by both native and overall speakers. The language is tonal and analytic, with a complex orthography. While Central Thai is the dominant language used in television, education, and media, Thailand is home to over 60 languages, and many citizens are bilingual in Central Thai and regional dialects.",
+  "facts": [
+    {
+      "text": "The Thai word ส้มตำ is a compound of ส้ม (sour) and ตำ (to pound; pounded food).",
+      "source_url": "https://en.wiktionary.org/wiki/ส้มตำ#Thai"
+    },
+    {
+      "text": "Thai is the sole official language of Thailand and is spoken by over 70 million people in the country as of 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "Thai is the most spoken of over 60 languages of Thailand by both number of native and overall speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    }
+  ],
+  "related_english": [
+    "green papaya salad",
+    "sour pounded"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ส้มตำ",
+      "url": "https://en.wiktionary.org/wiki/ส้มตำ#Thai",
+      "license": "CC BY-SA 4.0",
+      "revid": 91573637
+    },
+    {
+      "title": "Wikipedia — Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386888127
+    }
+  ],
+  "review": {
+    "status": "draft",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": [
+      "unsupported: meaning: A Thai dish made from shredded green papaya, typically pounded in a mortar with ",
+      "unsupported: culture: The word som tam refers to a popular Thai dish, often described as green papaya "
+    ]
+  }
+}

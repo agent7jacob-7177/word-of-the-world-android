@@ -1,0 +1,86 @@
+{
+  "id": "griyo-hat",
+  "word": "griyo",
+  "transliteration": "griyo",
+  "ipa": "/ɡɣijo/",
+  "part_of_speech": "noun",
+  "meaning": "A Haitian dish of pork shoulder marinated in citrus, braised and then fried",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Haitian Creole",
+    "native_name": "kreyòl ayisyen",
+    "iso639_3": "hat",
+    "family_path": [
+      "French Creole",
+      "Circum-Caribbean French"
+    ],
+    "script": "Latin",
+    "speakers_approx": "over 13 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "HT",
+      "name": "Haiti",
+      "lat": 18.9,
+      "lon": -72.7
+    }
+  ],
+  "continent": "North America",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "griot",
+      "language": "French",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Griyo is the Haitian Creole name for griot, a dish of fried pork; in French it is called griot. It is commonly served at parties. Haitian Creole emerged from contact between French settlers and enslaved Africans in the French colony of Saint-Domingue, now Haiti, in the 17th and 18th centuries. Its vocabulary comes largely from 18th-century French, while its grammar is that of a West African Volta–Congo branch, particularly Fongbe and Igbo. It has three main dialects, Northern, Central and Southern, centred on Cap-Haïtien, Port-au-Prince and Les Cayes, and it is the most widely spoken creole language in the world.",
+  "facts": [
+    {
+      "text": "Griyo is a dish in Haitian cuisine consisting of pork shoulder marinated in citrus, which is braised and then fried.",
+      "source_url": "https://en.wikipedia.org/wiki/Griot (food)"
+    },
+    {
+      "text": "Griot, along with diri ak pwa wouj (red beans and rice), is considered by some to be Haiti's 'national dish'.",
+      "source_url": "https://en.wikipedia.org/wiki/Griot (food)"
+    },
+    {
+      "text": "Haitian Creole is one of the two official languages of Haiti (the other being French), and the native language of the vast majority of its population.",
+      "source_url": "https://en.wikipedia.org/wiki/Haitian Creole"
+    }
+  ],
+  "related_english": [
+    "griot",
+    "fried pork"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — griyo",
+      "url": "https://en.wiktionary.org/wiki/griyo#Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 90726291
+    },
+    {
+      "title": "Wikipedia — Haitian Creole",
+      "url": "https://en.wikipedia.org/wiki/Haitian Creole",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389419983
+    },
+    {
+      "title": "Wikipedia — Griot (food)",
+      "url": "https://en.wikipedia.org/wiki/Griot (food)",
+      "license": "CC BY-SA 4.0",
+      "revid": 1374399042
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

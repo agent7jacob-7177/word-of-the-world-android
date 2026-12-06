@@ -1,0 +1,79 @@
+{
+  "id": "bunna-amh",
+  "word": "ቡና",
+  "transliteration": "bunna",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "coffee, in Amharic",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Amharic",
+    "native_name": "አማርኛ",
+    "iso639_3": "amh",
+    "family_path": [
+      "Afroasiatic",
+      "Semitic"
+    ],
+    "script": "Ethiopic",
+    "speakers_approx": "about 58.8 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ET",
+      "name": "Ethiopia",
+      "lat": 8.7,
+      "lon": 39.6
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ቡን",
+      "language": "Amharic",
+      "era": "unknown",
+      "note": "ቡና is formed by adding a suffix to ቡን (bunn), 'coffee'."
+    }
+  ],
+  "culture": "ቡና (bunna) is the Amharic word for coffee. It is formed by adding a suffix to ቡን (bunn), which also means 'coffee'. Amharic is an Ethio-Semitic language, part of the Semitic branch of the Afroasiatic languages, and is the second most widely spoken Semitic language in the world after Arabic. It is the official working language of the Ethiopian federal government and the most widely spoken language in Ethiopia, used as a first language by the Amhara people and as a lingua franca by other metropolitan populations. It is written left to right in fidäl, an extended Geʽez script in which each consonant-vowel sequence is written as one unit.",
+  "facts": [
+    {
+      "text": "The word ቡና (bunna) means coffee in Amharic.",
+      "source_url": "https://en.wiktionary.org/wiki/ቡና#Amharic"
+    },
+    {
+      "text": "ቡና (bunna) is formed by adding a suffix to ቡን (bunn), 'coffee'.",
+      "source_url": "https://en.wiktionary.org/wiki/ቡና#Amharic"
+    },
+    {
+      "text": "Amharic is an Ethio-Semitic language within the Semitic branch of the Afroasiatic languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Amharic"
+    }
+  ],
+  "related_english": [
+    "coffee"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ቡና",
+      "url": "https://en.wiktionary.org/wiki/ቡና#Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 91738493
+    },
+    {
+      "title": "Wikipedia — Amharic",
+      "url": "https://en.wikipedia.org/wiki/Amharic",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388961011
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

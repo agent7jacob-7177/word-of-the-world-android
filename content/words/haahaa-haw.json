@@ -1,0 +1,90 @@
+{
+  "id": "haahaa-haw",
+  "word": "haʻahaʻa",
+  "transliteration": "haʻahaʻa",
+  "ipa": "/ˌha.ʔaˈha.ʔa/",
+  "part_of_speech": "adjective",
+  "meaning": "humble, meek; modest and unassuming",
+  "literal_meaning": "low",
+  "example": null,
+  "language": {
+    "name": "Hawaiian",
+    "native_name": "ʻŌlelo Hawaiʻi",
+    "iso639_3": "haw",
+    "family_path": [
+      "Austronesian",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 300"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "Hawaiʻi",
+      "lat": 20.7,
+      "lon": -156.3
+    }
+  ],
+  "continent": "Oceania",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "haʻa",
+      "language": "Hawaiian",
+      "era": "unknown",
+      "note": "The base word meaning 'low'."
+    },
+    {
+      "stage": 2,
+      "form": "haʻahaʻa",
+      "language": "Hawaiian",
+      "era": "unknown",
+      "note": "Reduplication of haʻa, creating the meaning of humility or lowness."
+    }
+  ],
+  "culture": "Haʻahaʻa is formed by doubling haʻa, 'low'. It can mean lowness or humility, lowly or low, or a minimum, and of a person humble, meek, modest and unassuming; in phonology it is the word for 'low'. Hawaiian, or ʻōlelo Hawaiʻi, is a critically endangered Polynesian language native to the Hawaiian Islands and, with English, an official language of the U.S. state of Hawaiʻi. After an 1896 law banned it as a medium of instruction in public schools, it was not allowed back until 1987. Pūnana Leo immersion preschools, founded in 1984, have since raised many fluent speakers.",
+  "facts": [
+    {
+      "text": "The word haʻahaʻa is formed by the reduplication of haʻa, which means low.",
+      "source_url": "https://en.wiktionary.org/wiki/haʻahaʻa#Hawaiian"
+    },
+    {
+      "text": "Haʻahaʻa can mean lowness, humility, lowly, or a minimum, and of people humble, meek, modest and unassuming.",
+      "source_url": "https://en.wiktionary.org/wiki/haʻahaʻa#Hawaiian"
+    },
+    {
+      "text": "Public Hawaiian-language immersion preschools called Pūnana Leo were established in 1984 to promote the language.",
+      "source_url": "https://en.wikipedia.org/wiki/Hawaiian language"
+    }
+  ],
+  "related_english": [
+    "humility",
+    "lowness",
+    "modesty"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — haʻahaʻa",
+      "url": "https://en.wiktionary.org/wiki/haʻahaʻa#Hawaiian",
+      "license": "CC BY-SA 4.0",
+      "revid": 85743157
+    },
+    {
+      "title": "Wikipedia — Hawaiian language",
+      "url": "https://en.wikipedia.org/wiki/Hawaiian language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385298190
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

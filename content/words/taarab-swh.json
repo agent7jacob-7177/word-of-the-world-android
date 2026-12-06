@@ -1,0 +1,112 @@
+{
+  "id": "taarab-swh",
+  "word": "taarab",
+  "transliteration": "taarab",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A music genre popular in Tanzania and Kenya, and the wider Swahilisphere; entertainment with music",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3,
+      "lon": 34.8
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -17.2,
+      "lon": 35.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "طَرَب",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "An Arabic word meaning 'entertainment with music'."
+    },
+    {
+      "stage": 2,
+      "form": "taarab",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "Borrowed from Arabic, referring to the music genre and the concept of musical delight."
+    }
+  ],
+  "culture": "Taarab is a music genre popular in Tanzania and Kenya, and the wider Swahilisphere, influenced by traditions from the African Great Lakes, North Africa, the Middle East, and the Indian subcontinent. The genre rose to prominence in 1928 with the first star, Siti binti Saad. Local legend attributes its popularization to Sultan Seyyid Barghash bin Said (1870-1888), who imported a tarab ensemble from Egypt to play in his palace and sent Mohamed Ibrahim to Egypt to learn music. Upon his return, Ibrahim formed the Zanzibar Taarab Orchestra. The Ikwhani Safaa Musical Club, established in 1905, and the Ikhwani Safaa and Culture Musical Club, founded in 1958, remain leading taarab orchestras today. The word itself comes from Arabic, reflecting the deep historical contact between Arab traders and Bantu inhabitants along the East African coast.",
+  "facts": [
+    {
+      "text": "Taarab is a music genre popular in Tanzania and Kenya, and the wider Swahilisphere, influenced by musical traditions from the African Great Lakes, North Africa, the Middle East, and the Indian subcontinent.",
+      "source_url": "https://en.wikipedia.org/wiki/Taarab"
+    },
+    {
+      "text": "Taarab rose to prominence in 1928 with the advent of the genre's first star, Siti binti Saad.",
+      "source_url": "https://en.wikipedia.org/wiki/Taarab"
+    },
+    {
+      "text": "Swahili, also known as Kiswahili, is a Bantu language originally spoken by the Swahili people found primarily in Tanzania, Kenya, and Mozambique.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    },
+    {
+      "text": "About 40% of Swahili vocabulary consists of Arabic loanwords, including the name of the language itself, which dates from the era of contact between Arab slave traders and the Bantu inhabitants of the east coast of Africa.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    }
+  ],
+  "related_english": [
+    "taarab",
+    "musical delight",
+    "entertainment with music"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — taarab",
+      "url": "https://en.wiktionary.org/wiki/taarab#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 91162533
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    },
+    {
+      "title": "Wikipedia — Taarab",
+      "url": "https://en.wikipedia.org/wiki/Taarab",
+      "license": "CC BY-SA 4.0",
+      "revid": 1371076267
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

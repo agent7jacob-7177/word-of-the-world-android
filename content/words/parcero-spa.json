@@ -1,0 +1,93 @@
+{
+  "id": "parcero-spa",
+  "word": "parcero",
+  "transliteration": "parcero",
+  "ipa": "/paɾˈθeɾo/",
+  "part_of_speech": "noun",
+  "meaning": "An intimate friend; an inseparable companion",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Spanish",
+    "native_name": "español",
+    "iso639_3": "spa",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance",
+      "Ibero-Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 640 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CO",
+      "name": "Colombia",
+      "lat": 3.9,
+      "lon": -73.1
+    },
+    {
+      "country_iso2": "EC",
+      "name": "Ecuador",
+      "lat": -1.5,
+      "lon": -78.4
+    }
+  ],
+  "continent": "South America",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "parceiro",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Borrowed from Portuguese."
+    },
+    {
+      "form": "parcero",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Parcero is a slang word used in Colombia and Ecuador for an intimate friend, an inseparable companion. Spanish borrowed it from Portuguese parceiro. In Latin America it is pronounced [paɾˈse.ɾo], while the pronunciation given for Spain is [paɾˈθe.ɾo]. Spanish is a Romance language that evolved from the Vulgar Latin of the Iberian Peninsula. Today it has more than 520 million native speakers, mainly in the Americas and Spain, and it is the official language of 21 countries.",
+  "facts": [
+    {
+      "text": "Parcero is a slang term used in Colombia and Ecuador to mean an intimate friend or inseparable companion.",
+      "source_url": "https://en.wiktionary.org/wiki/parcero#Spanish"
+    },
+    {
+      "text": "The word was borrowed from the Portuguese word parceiro.",
+      "source_url": "https://en.wiktionary.org/wiki/parcero#Spanish"
+    }
+  ],
+  "related_english": [
+    "close friend",
+    "companion"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — parcero",
+      "url": "https://en.wiktionary.org/wiki/parcero#Spanish",
+      "license": "CC BY-SA 4.0",
+      "revid": 91281853
+    },
+    {
+      "title": "Wikipedia — Spanish language",
+      "url": "https://en.wikipedia.org/wiki/Spanish language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389198340
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

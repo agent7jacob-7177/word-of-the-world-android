@@ -1,0 +1,83 @@
+{
+  "id": "mamak-zsm",
+  "word": "mamak",
+  "transliteration": "mamak",
+  "ipa": "/ˈmamak/ [ˈma.maʔ]",
+  "part_of_speech": "noun",
+  "meaning": "A roadside stall or restaurant that sells Muslim Tamil or Malay food",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malay",
+    "native_name": "Bahasa Melayu",
+    "iso639_3": "zsm",
+    "family_path": [
+      "Austronesian"
+    ],
+    "script": "Latin, Jawi",
+    "speakers_approx": "about 90 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MY",
+      "name": "Malaysia",
+      "lat": 3.7,
+      "lon": 109.7
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "மாமா (māmā)",
+      "language": "Tamil",
+      "era": "unknown",
+      "note": "One of several proposals: from Tamil மாமா (māmā), from Sanskrit मामा (māmā), or from Proto-Malayic *mama(ʔ), from Proto-Austronesian *ama-h."
+    },
+    {
+      "stage": 2,
+      "form": "mamak",
+      "language": "Malay",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "In Malay, mamak is a word for a maternal uncle or elder brother, or the male head of a household. It is also the name for a roadside stall or restaurant that sells Muslim Tamil or Malay food, and in slang it can refer to a Tamil Muslim. Malay (Bahasa Melayu) is an Austronesian language native to several islands of Maritime Southeast Asia and the Malay Peninsula. It is an official language of Brunei, Malaysia and Singapore, and Indonesian is another standardised form of it. It is spoken as a first or second language by close to 300 million people.",
+  "facts": [
+    {
+      "text": "Besides an uncle or the head of a household, mamak also means a roadside stall or restaurant that sells Muslim Tamil or Malay cuisine.",
+      "source_url": "https://en.wiktionary.org/wiki/mamak#Malay"
+    },
+    {
+      "text": "Several origins have been proposed for mamak: a borrowing from Tamil மாமா (māmā) or Sanskrit मामा (māmā), or inheritance from Proto-Malayic *mama(ʔ), from Proto-Austronesian *ama-h.",
+      "source_url": "https://en.wiktionary.org/wiki/mamak#Malay"
+    }
+  ],
+  "related_english": [
+    "maternal uncle",
+    "Tamil Muslim",
+    "roadside stall"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — mamak",
+      "url": "https://en.wiktionary.org/wiki/mamak#Malay",
+      "license": "CC BY-SA 4.0",
+      "revid": 96173155
+    },
+    {
+      "title": "Wikipedia — Malay language",
+      "url": "https://en.wikipedia.org/wiki/Malay language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389400934
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

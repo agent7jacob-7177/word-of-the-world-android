@@ -1,0 +1,86 @@
+{
+  "id": "nan-uig",
+  "word": "نان",
+  "transliteration": "nan",
+  "ipa": "/nɑn/",
+  "part_of_speech": "noun",
+  "meaning": "Naan: a round, flat bread baked in a tandoor, popular in South and Central Asian cuisine.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Uyghur",
+    "native_name": "Uyghur",
+    "iso639_3": "uig",
+    "family_path": [
+      "Turkic",
+      "Karluk"
+    ],
+    "script": "Arabic",
+    "speakers_approx": "8–13 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CN",
+      "name": "China",
+      "lat": 36.6,
+      "lon": 103.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "food",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "نان",
+      "language": "Classical Persian",
+      "era": "unknown",
+      "note": "The Uyghur word was borrowed from Classical Persian."
+    },
+    {
+      "form": "نان",
+      "language": "Uyghur",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Nan is the Uyghur word for naan, a round, flat bread baked in a tandoor that is popular in South and Central Asian cuisine. It was borrowed from Classical Persian nān. Uyghur has historically been strongly influenced by Arabic and Persian, and more recently by Russian and Chinese. It is spoken primarily by the Uyghur people, most of whom live in the Xinjiang Uyghur Autonomous Region of Western China, with significant communities also in Kazakhstan, Kyrgyzstan and Uzbekistan. In China it is written in a modified Arabic-derived alphabet that, unlike most Arabic-derived scripts, marks all vowels.",
+  "facts": [
+    {
+      "text": "Uyghur is a Turkic language of the Karluk branch with 8 to 13 million native speakers as of 2021.",
+      "source_url": "https://en.wikipedia.org/wiki/Uyghur language"
+    },
+    {
+      "text": "The Uyghur word nan is borrowed from Classical Persian نان (nān).",
+      "source_url": "https://en.wiktionary.org/wiki/نان#Uyghur"
+    }
+  ],
+  "related_english": [
+    "naan",
+    "flatbread",
+    "tandoor bread"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — نان",
+      "url": "https://en.wiktionary.org/wiki/نان#Uyghur",
+      "license": "CC BY-SA 4.0",
+      "revid": 93353959
+    },
+    {
+      "title": "Wikipedia — Uyghur language",
+      "url": "https://en.wikipedia.org/wiki/Uyghur language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388923907
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

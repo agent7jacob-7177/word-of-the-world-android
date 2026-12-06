@@ -1,0 +1,94 @@
+{
+  "id": "bahala-na-tgl",
+  "word": "bahala na",
+  "transliteration": "bahala na",
+  "ipa": "/baˈhalaʔ na/",
+  "part_of_speech": "phrase",
+  "meaning": "Come what may: said to accept an uncertain or difficult situation, with resignation, optimism or plain indifference",
+  "literal_meaning": "from bahala ka na, 'you are with burden already'",
+  "example": null,
+  "language": {
+    "name": "Tagalog",
+    "native_name": "Tagalog",
+    "iso639_3": "tgl",
+    "family_path": [
+      "Austronesian",
+      "Philippine"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 33 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "PH",
+      "name": "Philippines",
+      "lat": 11.8,
+      "lon": 122.9
+    }
+  ],
+  "continent": "Asia",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "bahala ka na",
+      "language": "Tagalog",
+      "era": "unknown",
+      "note": "The phrase originates from an ellipsis of 'bahala ka na' ('you are with burden already'), where the pronoun 'ka' ('you') is omitted."
+    },
+    {
+      "stage": 2,
+      "form": "Bathala",
+      "language": "Tagalog",
+      "era": "precolonial",
+      "note": "The phrase was conflated with Bathala, the precolonial supreme deity of the Tagalog people, as if it were Bathala na, '(leave it to) God already'."
+    }
+  ],
+  "culture": "Bahala na is said when facing something uncertain or difficult. It can be translated as 'whatever happens, happens', 'things will turn out fine' or 'I'll take care of things'. The phrase comes from bahala ka na, with ka ('you') left out, and it was later linked with Bathala, the precolonial supreme deity of the Tagalog people. Sikolohiyang Pilipino (Filipino Psychology) describes it as 'determination in the face of uncertainty'. The attitude can cut both ways: it can mean a lack of urgency, or an openness to uncertainty and the free will to take a risk and try to shape the outcome.",
+  "facts": [
+    {
+      "text": "Bahala na is described as a Filipino term and value of either fatalism towards life or determinism in challenging situations.",
+      "source_url": "https://en.wikipedia.org/wiki/Bahala na"
+    },
+    {
+      "text": "Many people took bahala na to be short for bahala na ang Diyos, 'God will take care of it; leave it to God'.",
+      "source_url": "https://en.wiktionary.org/wiki/bahala na#Tagalog"
+    },
+    {
+      "text": "Tagalog is an Austronesian language spoken as a first language by the ethnic Tagalog people, who make up a quarter of the population of the Philippines.",
+      "source_url": "https://en.wikipedia.org/wiki/Tagalog language"
+    }
+  ],
+  "related_english": [
+    "come what may",
+    "whatever happens, happens",
+    "things will turn out fine"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — bahala na",
+      "url": "https://en.wiktionary.org/wiki/bahala na#Tagalog",
+      "license": "CC BY-SA 4.0",
+      "revid": 93427694
+    },
+    {
+      "title": "Wikipedia — Tagalog language",
+      "url": "https://en.wikipedia.org/wiki/Tagalog language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389635168
+    },
+    {
+      "title": "Wikipedia — Bahala na",
+      "url": "https://en.wikipedia.org/wiki/Bahala na",
+      "license": "CC BY-SA 4.0",
+      "revid": 1341717647
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

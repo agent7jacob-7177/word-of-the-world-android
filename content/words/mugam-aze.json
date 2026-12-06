@@ -1,0 +1,88 @@
+{
+  "id": "mugam-aze",
+  "word": "muğam",
+  "transliteration": "muğam",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "A variant spelling of mugham",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Azerbaijani",
+    "native_name": "Azərbaycan dili",
+    "iso639_3": "aze",
+    "family_path": [
+      "Turkic",
+      "Oghuz"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 24 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "AZ",
+      "name": "Azerbaijan",
+      "lat": 40.2,
+      "lon": 47.6
+    }
+  ],
+  "continent": "Asia",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "maqām",
+      "language": "Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Arabic مَقَام (maqām)."
+    },
+    {
+      "form": "muğam",
+      "language": "Azerbaijani",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "The term muğam appears in the Azerbaijani language, which is a Turkic language from the Oghuz sub-branch. It is spoken primarily by the Azerbaijani people, who are native to the Azerbaijan region of Iran and the Republic of Azerbaijan. The language has two main varieties: North Azerbaijani, spoken in the Republic of Azerbaijan and Russia, and South Azerbaijani, spoken in Iran. These varieties share a high degree of mutual intelligibility but differ in phonology, lexicon, and script usage, with Northern Azerbaijani using the Latin script and Southern Azerbaijani using the Perso-Arabic script. The language is also spoken in communities in Georgia, Turkey, and diaspora populations in Europe and North America.",
+  "facts": [
+    {
+      "text": "Muğam is defined as a variant spelling of mugham in Azerbaijani.",
+      "source_url": "https://en.wiktionary.org/wiki/muğam#Azerbaijani"
+    },
+    {
+      "text": "Azerbaijani is a Turkic language from the Oghuz sub-branch spoken by the Azerbaijani people in Iran and the Republic of Azerbaijan.",
+      "source_url": "https://en.wikipedia.org/wiki/Azerbaijani language"
+    },
+    {
+      "text": "Northern Azerbaijani uses the Latin script, while South Azerbaijani uses the Perso-Arabic script.",
+      "source_url": "https://en.wikipedia.org/wiki/Azerbaijani language"
+    }
+  ],
+  "related_english": [
+    "mugham"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — muğam",
+      "url": "https://en.wiktionary.org/wiki/muğam#Azerbaijani",
+      "license": "CC BY-SA 4.0",
+      "revid": 93611744
+    },
+    {
+      "title": "Wikipedia — Azerbaijani language",
+      "url": "https://en.wikipedia.org/wiki/Azerbaijani language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389250749
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

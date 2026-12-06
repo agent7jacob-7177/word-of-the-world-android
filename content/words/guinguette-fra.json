@@ -1,0 +1,87 @@
+{
+  "id": "guinguette-fra",
+  "word": "guinguette",
+  "transliteration": "guinguette",
+  "ipa": "/ɡɛ̃.ɡɛt/",
+  "part_of_speech": "noun",
+  "meaning": "A type of popular outdoor tavern that once existed in the suburbs of Paris and other cities in France, originating in the 17th century.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "French",
+    "native_name": "français",
+    "iso639_3": "fra",
+    "family_path": [
+      "Indo-European",
+      "Italic",
+      "Romance"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 310 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "FR",
+      "name": "France",
+      "lat": 42.5,
+      "lon": -2.9
+    }
+  ],
+  "continent": "Europe",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "guinguet",
+      "language": "French",
+      "era": "unknown",
+      "note": "A type of cheap green wine typically served in these places."
+    }
+  ],
+  "culture": "The guinguette was a popular type of tavern in the suburbs of Paris and other French cities, originating in the 17th century. These establishments were known for serving guinguet, a cheap green wine, and provided a space for socialising, drinking, and recreation. The term is also associated with goguette, which referred to venues for informal solo and ensemble singing, as well as places for socialising and recreation. Riverside dance cafés in Paris were historically named after this concept, reflecting the cultural significance of these outdoor social hubs in French urban life.",
+  "facts": [
+    {
+      "text": "The guinguette was a type of popular tavern in the suburbs of Paris and of other cities in France, originating in the 17th century.",
+      "source_url": "https://en.wikipedia.org/wiki/Guinguette"
+    },
+    {
+      "text": "The term guinguette comes from guinguet, a type of cheap green wine served there.",
+      "source_url": "https://en.wikipedia.org/wiki/Guinguette"
+    },
+    {
+      "text": "A goguette was a venue for informal solo and ensemble singing, and goguettes also served as places for drinking, socialising, and recreation.",
+      "source_url": "https://en.wikipedia.org/wiki/Guinguette"
+    }
+  ],
+  "related_english": [
+    "guinguet",
+    "goguette"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — guinguette",
+      "url": "https://en.wiktionary.org/wiki/guinguette#French",
+      "license": "CC BY-SA 4.0",
+      "revid": 86480843
+    },
+    {
+      "title": "Wikipedia — French language",
+      "url": "https://en.wikipedia.org/wiki/French language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388746998
+    },
+    {
+      "title": "Wikipedia — Guinguette",
+      "url": "https://en.wikipedia.org/wiki/Guinguette",
+      "license": "CC BY-SA 4.0",
+      "revid": 1385869380
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "sodina-mlg",
+  "word": "sodina",
+  "transliteration": "sodina",
+  "ipa": "/ˈsudina/",
+  "part_of_speech": "noun",
+  "meaning": "A Malagasy woodwind instrument, similar to a flute",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Malagasy",
+    "native_name": "Malagasy",
+    "iso639_3": "mlg",
+    "family_path": [
+      "Austronesian",
+      "Barito"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 25 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "MG",
+      "name": "Madagascar",
+      "lat": -19.4,
+      "lon": 46.7
+    }
+  ],
+  "continent": "Africa",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "suling",
+      "language": "Malay",
+      "era": "unknown",
+      "note": "Borrowed from either Malay suling or Sundanese suling."
+    },
+    {
+      "stage": 2,
+      "form": "sodina",
+      "language": "Malagasy",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "The sodina is a woodwind instrument commonly played in Malagasy music. Similar in structure and sound to a flute, it is usually made of bamboo, lightwood, plastic or reed, and sodinas indigenous to Madagascar often have three to six equidistant openings. The word was borrowed from either Malay or Sundanese suling, and ethnomusicologists likewise trace the instrument to the islands of Southeast Asia, where its bamboo form, the suling, is still found. Rakoto Frah is considered the greatest sodina player of the 20th century; his sons' group Rakoto Frah Zanany and the jazz saxophonists Seta Ramaroson and Nicolas Vatomanga are among those who keep the tradition alive.",
+  "facts": [
+    {
+      "text": "Sodinas can be played solo or in a group of instruments, in which case they are accompanied by many flutes and a large drum.",
+      "source_url": "https://en.wikipedia.org/wiki/Sodina"
+    },
+    {
+      "text": "Ethnomusicology researches point the origins of the Sodina in Southeast Asia Islands (Indonesia, Malaysia, the Philippines) where one can still find today its bamboo form, known in Malay as suling.",
+      "source_url": "https://en.wikipedia.org/wiki/Sodina"
+    },
+    {
+      "text": "The word sodina is borrowed from either Malay suling or Sundanese suling.",
+      "source_url": "https://en.wiktionary.org/wiki/sodina#Malagasy"
+    }
+  ],
+  "related_english": [
+    "flute",
+    "suling"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — sodina",
+      "url": "https://en.wiktionary.org/wiki/sodina#Malagasy",
+      "license": "CC BY-SA 4.0",
+      "revid": 92249804
+    },
+    {
+      "title": "Wikipedia — Malagasy language",
+      "url": "https://en.wikipedia.org/wiki/Malagasy language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389844646
+    },
+    {
+      "title": "Wikipedia — Sodina",
+      "url": "https://en.wikipedia.org/wiki/Sodina",
+      "license": "CC BY-SA 4.0",
+      "revid": 1268518642
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

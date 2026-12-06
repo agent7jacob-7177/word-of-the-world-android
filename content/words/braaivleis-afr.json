@@ -1,0 +1,87 @@
+{
+  "id": "braaivleis-afr",
+  "word": "braaivleis",
+  "transliteration": "braaivleis",
+  "ipa": "/ˈbrɑːifləis/",
+  "part_of_speech": "noun",
+  "meaning": "braaied meat, grilled meat; meat prepared for a braai",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Afrikaans",
+    "native_name": "Afrikaans",
+    "iso639_3": "afr",
+    "family_path": [
+      "Indo-European",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 6.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "braai",
+      "language": "Afrikaans",
+      "era": "unknown",
+      "note": "From braai +‎ vleis (“meat”)."
+    },
+    {
+      "stage": 2,
+      "form": "vleis",
+      "language": "Afrikaans",
+      "era": "unknown",
+      "note": "The second component of the compound, meaning meat."
+    }
+  ],
+  "culture": "Braaivleis is an Afrikaans term denoting braaied or grilled meat, or specifically meat prepared for a braai. Afrikaans is a West Germanic language that emerged in the late 19th century as a fusion of Dutch dialects and creole languages spoken by Khoisan, Nguni, and Coloured peoples in South Africa. It is the third most spoken home language in South Africa among its 12 official languages. While speaker percentages have fluctuated, it was spoken by 10.6% of the population (6.3 million people) in 2022. The language retains a large degree of mutual intelligibility with Dutch, particularly in written form, and its vocabulary is predominantly of Dutch origin.",
+  "facts": [
+    {
+      "text": "Braaivleis is defined as braaied meat, grilled meat, or meat prepared for a braai.",
+      "source_url": "https://en.wiktionary.org/wiki/braaivleis#Afrikaans"
+    },
+    {
+      "text": "Afrikaans is a West Germanic language spoken in South Africa, Namibia, and to a lesser extent Botswana, Zambia, Zimbabwe, and Argentina.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    },
+    {
+      "text": "By 2022, Afrikaans was spoken by 10.6% of the population in South Africa, an estimated 6.3 million people.",
+      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+    }
+  ],
+  "related_english": [
+    "grilled meat",
+    "barbecue meat"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — braaivleis",
+      "url": "https://en.wiktionary.org/wiki/braaivleis#Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 93681727
+    },
+    {
+      "title": "Wikipedia — Afrikaans",
+      "url": "https://en.wikipedia.org/wiki/Afrikaans",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387606588
+    }
+  ],
+  "review": {
+    "status": "checked",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": null,
+    "flags": []
+  }
+}

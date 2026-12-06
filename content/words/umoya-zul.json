@@ -1,0 +1,92 @@
+{
+  "id": "umoya-zul",
+  "word": "umoya",
+  "transliteration": "umoya",
+  "ipa": "/úmôːja/",
+  "part_of_speech": "noun",
+  "meaning": "Spirit or soul; the same word also means air or wind.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Zulu",
+    "native_name": "isiZulu",
+    "iso639_3": "zul",
+    "family_path": [
+      "Niger-Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 13.56 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "ZA",
+      "name": "South Africa",
+      "lat": -28.9,
+      "lon": 25.0
+    }
+  ],
+  "continent": "Africa",
+  "category": "philosophy",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*mʊ̀jòjò",
+      "language": "Proto-Bantu",
+      "era": "unknown",
+      "note": "Proto-Bantu word meaning 'life, spirit'."
+    },
+    {
+      "stage": 2,
+      "form": "*mʊ̀jòjà",
+      "language": "Proto-Bantu",
+      "era": "unknown",
+      "note": "A variant of *mʊ̀jòjò."
+    },
+    {
+      "stage": 3,
+      "form": "umoya",
+      "language": "Zulu",
+      "era": "unknown",
+      "note": "Modern Zulu form."
+    }
+  ],
+  "culture": "Umoya is the Zulu word for air and wind, and also for the spirit or soul. It comes from Proto-Bantu *mʊ̀jòjà, a variant of *mʊ̀jòjò, which meant 'life, spirit'. Zulu, or isiZulu, is a Southern Bantu language of the Nguni branch. Most of its about 13.56 million native speakers live in the province of KwaZulu-Natal in South Africa, and it is understood by over half of the country's population. According to Ethnologue, it is the second-most widely spoken Bantu language, after Swahili, and like many other Bantu languages it is written with the Latin alphabet.",
+  "facts": [
+    {
+      "text": "The Zulu word umoya derives from Proto-Bantu *mʊ̀jòjà, a variant of Proto-Bantu *mʊ̀jòjò meaning “life, spirit”.",
+      "source_url": "https://en.wiktionary.org/wiki/umoya#Zulu"
+    },
+    {
+      "text": "Zulu is the most widely spoken home language in South Africa (24% of the population) and became one of South Africa's 12 official languages in 1994.",
+      "source_url": "https://en.wikipedia.org/wiki/Zulu language"
+    }
+  ],
+  "related_english": [
+    "air",
+    "wind",
+    "spirit",
+    "soul"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — umoya",
+      "url": "https://en.wiktionary.org/wiki/umoya#Zulu",
+      "license": "CC BY-SA 4.0",
+      "revid": 71712711
+    },
+    {
+      "title": "Wikipedia — Zulu language",
+      "url": "https://en.wikipedia.org/wiki/Zulu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1388379739
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

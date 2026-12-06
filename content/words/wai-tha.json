@@ -1,0 +1,78 @@
+{
+  "id": "wai-tha",
+  "word": "ไหว้",
+  "transliteration": "wâi",
+  "ipa": "/waːj˥˩/",
+  "part_of_speech": "verb",
+  "meaning": "To perform a wai: to press the palms together as a sign of respect.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Thai",
+    "native_name": "ภาษาไทย",
+    "iso639_3": "tha",
+    "family_path": [
+      "Kra–Dai",
+      "Tai"
+    ],
+    "script": "Thai",
+    "speakers_approx": "about 27 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TH",
+      "name": "Thailand",
+      "lat": 15.0,
+      "lon": 101.0
+    }
+  ],
+  "continent": "Asia",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "ไหว้",
+      "language": "Thai",
+      "era": "unknown",
+      "note": "Compare Lao ໄຫວ້, Shan ဝႆႈ (wāi), Vietnamese vái and Middle Chinese 拜 ('worship, bow, pray')."
+    }
+  ],
+  "culture": "The wai is a gesture of respect or reverence made by pressing the palms together; when it is offered to a person of higher status or to a sacred figure or object, it is accompanied by a bow. The Thai verb ไหว้ (wâi) means to perform a wai, and more broadly to pay respect, to have respect or reverence for someone, to make an earnest entreaty, or to worship. Thai is the sole official language of Thailand and the most spoken of the more than 60 languages of Thailand. Over half of its vocabulary is derived from or borrowed from Pali, Sanskrit, Mon and Old Khmer.",
+  "facts": [
+    {
+      "text": "Thai is the sole official language of Thailand and is spoken by over 70 million people in the country as of 2024.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
+    },
+    {
+      "text": "Thai ไหว้ is compared with Lao ໄຫວ້, Shan ဝႆႈ (wāi), Vietnamese vái and Middle Chinese 拜, meaning 'worship, bow, pray'.",
+      "source_url": "https://en.wiktionary.org/wiki/ไหว้#Thai"
+    }
+  ],
+  "related_english": [
+    "wai",
+    "bow",
+    "pay respect",
+    "worship"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — ไหว้",
+      "url": "https://en.wiktionary.org/wiki/ไหว้#Thai",
+      "license": "CC BY-SA 4.0",
+      "revid": 91481254
+    },
+    {
+      "title": "Wikipedia — Thai language",
+      "url": "https://en.wikipedia.org/wiki/Thai language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386888127
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

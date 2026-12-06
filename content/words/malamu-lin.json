@@ -1,0 +1,81 @@
+{
+  "id": "malamu-lin",
+  "word": "malamu",
+  "transliteration": "malamu",
+  "ipa": null,
+  "part_of_speech": "adjective",
+  "meaning": "Good (in Lingala).",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Lingala",
+    "native_name": "Lingála",
+    "iso639_3": "lin",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 21 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "CD",
+      "name": "Democratic Republic of the Congo",
+      "lat": -2.9,
+      "lon": 23.6
+    },
+    {
+      "country_iso2": "CG",
+      "name": "Republic of the Congo",
+      "lat": -0.8,
+      "lon": 15.1
+    }
+  ],
+  "continent": "Africa",
+  "category": "emotion",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "lamu",
+      "language": "Lingala",
+      "era": "unknown",
+      "note": "Wiktionary points to Lingala lamu for the origin of malamu."
+    }
+  ],
+  "culture": "Malamu is the Lingala word for good; for its origin, Wiktionary points to the Lingala word lamu. Lingala is a Bantu language spoken in the northwest of the Democratic Republic of the Congo and the northern half of the Republic of the Congo, including the two capitals, Kinshasa and Brazzaville. Because of emigration it is also used as a trade language in neighbouring Angola and the Central African Republic, and much of the Congolese diaspora speaks it in countries such as Belgium, France and the United States.",
+  "facts": [
+    {
+      "text": "In Lingala, malamu means 'good'.",
+      "source_url": "https://en.wiktionary.org/wiki/malamu#Lingala"
+    },
+    {
+      "text": "Lingala has 20 million native speakers and is used by another 20 million as a second language, for an approximate total of 40 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Lingala"
+    }
+  ],
+  "related_english": [
+    "good"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — malamu",
+      "url": "https://en.wiktionary.org/wiki/malamu#Lingala",
+      "license": "CC BY-SA 4.0",
+      "revid": 89758202
+    },
+    {
+      "title": "Wikipedia — Lingala",
+      "url": "https://en.wikipedia.org/wiki/Lingala",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382787277
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": []
+  }
+}

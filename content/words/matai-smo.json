@@ -1,0 +1,88 @@
+{
+  "id": "matai-smo",
+  "word": "matai",
+  "transliteration": "matai",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "headman; chief",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Samoan",
+    "native_name": "Gagana faʻa Sāmoa",
+    "iso639_3": "smo",
+    "family_path": [
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Oceanic",
+      "Polynesian"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 510,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "WS",
+      "name": "Samoa",
+      "lat": -13.76,
+      "lon": -172.1
+    }
+  ],
+  "continent": "Oceania",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*maatai",
+      "language": "Proto-Polynesian",
+      "era": "unknown",
+      "note": "Meaning 'skilled, expert'."
+    },
+    {
+      "stage": 2,
+      "form": "matai",
+      "language": "Samoan",
+      "era": "unknown",
+      "note": "Modern form meaning 'headman; chief'."
+    }
+  ],
+  "culture": "In Samoan society, the term matai refers to a family chief or headman, a role deeply connected to traditional governance and social structure. The word originates from a Proto-Polynesian root meaning skilled or expert, reflecting the value placed on competence and leadership. Samoan is a Polynesian language spoken primarily in the Samoan Islands, which are divided between the sovereign nation of Samoa and the US territory of American Samoa. It is an official language in both jurisdictions alongside English. The language is notable for its phonological differences between formal and informal speech, as well as a ceremonial form used in oratory. With approximately 510,000 speakers worldwide, including significant diaspora communities in New Zealand, Australia, and the United States, Samoan remains the most widely spoken Polynesian language by native speaker count.",
+  "facts": [
+    {
+      "text": "The word matai is defined in Samoan as a headman or chief.",
+      "source_url": "https://en.wiktionary.org/wiki/matai#Samoan"
+    },
+    {
+      "text": "The etymology of matai traces back to the Proto-Polynesian word *maatai, which meant skilled or expert.",
+      "source_url": "https://en.wiktionary.org/wiki/matai#Samoan"
+    }
+  ],
+  "related_english": [
+    "chief",
+    "headman",
+    "family leader"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — matai",
+      "url": "https://en.wiktionary.org/wiki/matai#Samoan",
+      "license": "CC BY-SA 4.0",
+      "revid": 96144161
+    },
+    {
+      "title": "Wikipedia — Samoan language",
+      "url": "https://en.wikipedia.org/wiki/Samoan language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1386871224
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

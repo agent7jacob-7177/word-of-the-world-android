@@ -1,0 +1,83 @@
+{
+  "id": "jazz-eng",
+  "word": "jazz",
+  "transliteration": "jazz",
+  "ipa": "/d͡ʒæz/",
+  "part_of_speech": "noun",
+  "meaning": "A musical art form rooted in West African cultural and musical expression and in the African American blues tradition.",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "English",
+    "native_name": "English",
+    "iso639_3": "eng",
+    "family_path": [
+      "Indo-European",
+      "Germanic",
+      "West Germanic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 380 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "US",
+      "name": "United States",
+      "lat": 45.7,
+      "lon": -112.6
+    }
+  ],
+  "continent": "North America",
+  "category": "music",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "jazz",
+      "language": "English",
+      "era": "unknown",
+      "note": "First attested around 1912 in a discussion of baseball; attested in reference to music around 1915. The origin is unknown, though numerous references suggest a connection to jasm and jism."
+    }
+  ],
+  "culture": "Jazz is a music genre that originated in the African-American communities of New Orleans, Louisiana, in the late 19th and early 20th centuries. Its roots are in blues, ragtime, European harmony, African rhythmic rituals, spirituals, hymns, marches, vaudeville song, and dance music. Since the 1920s Jazz Age, it has been recognized as a major form of musical expression in both traditional and popular music. Jazz is characterized by swing and blue notes, complex chords, call and response vocals, polyrhythms and improvisation.",
+  "facts": [
+    {
+      "text": "Jazz is a music genre that originated in the African-American communities of New Orleans, Louisiana, in the late 19th and early 20th centuries.",
+      "source_url": "https://en.wikipedia.org/wiki/Jazz"
+    },
+    {
+      "text": "The term jazz was first attested around 1912 in a discussion of baseball and in reference to music around 1915.",
+      "source_url": "https://en.wiktionary.org/wiki/jazz#English"
+    }
+  ],
+  "related_english": [
+    "jazz music",
+    "jazz age"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — jazz",
+      "url": "https://en.wiktionary.org/wiki/jazz#English",
+      "license": "CC BY-SA 4.0",
+      "revid": 95854793
+    },
+    {
+      "title": "Wikipedia — English language",
+      "url": "https://en.wikipedia.org/wiki/English language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389764151
+    },
+    {
+      "title": "Wikipedia — Jazz",
+      "url": "https://en.wikipedia.org/wiki/Jazz",
+      "license": "CC BY-SA 4.0",
+      "revid": 1389826494
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

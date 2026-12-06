@@ -1,0 +1,89 @@
+{
+  "id": "kashi-guc",
+  "word": "kashi",
+  "transliteration": "kashi",
+  "ipa": null,
+  "part_of_speech": "noun",
+  "meaning": "The moon (in the sky).",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Wayuu",
+    "native_name": "Wayuunaiki",
+    "iso639_3": "guc",
+    "family_path": [
+      "Arawakan"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 400,000"
+  },
+  "regions": [
+    {
+      "country_iso2": "CO",
+      "name": "Colombia",
+      "lat": 3.9,
+      "lon": -73.1
+    },
+    {
+      "country_iso2": "VE",
+      "name": "Venezuela",
+      "lat": 7.2,
+      "lon": -66.2
+    }
+  ],
+  "continent": "South America",
+  "category": "time",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "*kahɨtʰi",
+      "language": "Proto-Arawak",
+      "era": "unknown",
+      "note": "The reconstructed ancestor form from which the modern word is derived."
+    },
+    {
+      "form": "kashi",
+      "language": "Wayuu",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Kashi is the Wayuu word for the moon. It comes from Proto-Arawak *kahɨtʰi. Wayuu, called Wayuunaiki by its speakers and also known as Guajiro, is the most widely spoken Arawakan language. It is spoken by Indigenous Wayuu people in northwestern Venezuela and northeastern Colombia, on the Guajira Peninsula and around Lake Maracaibo. The Wayuu ethnic population numbers about 400,000 in Venezuela (2011 census) and 400,000 in Colombia (2018 census).",
+  "facts": [
+    {
+      "text": "Kashi is derived from the Proto-Arawak form *kahɨtʰi.",
+      "source_url": "https://en.wiktionary.org/wiki/kashi#Wayuu"
+    },
+    {
+      "text": "There were an estimated 300,000 speakers of Wayuunaiki in Venezuela in 2012 and another 120,000 in Colombia in 2008.",
+      "source_url": "https://en.wikipedia.org/wiki/Wayuu language"
+    }
+  ],
+  "related_english": [
+    "moon"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — kashi",
+      "url": "https://en.wiktionary.org/wiki/kashi#Wayuu",
+      "license": "CC BY-SA 4.0",
+      "revid": 93023712
+    },
+    {
+      "title": "Wikipedia — Wayuu language",
+      "url": "https://en.wikipedia.org/wiki/Wayuu language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1382582229
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}

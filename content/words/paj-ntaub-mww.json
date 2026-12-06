@@ -1,0 +1,98 @@
+{
+  "id": "paj-ntaub-mww",
+  "word": "paj ntaub",
+  "transliteration": "paj ntaub",
+  "ipa": "/pa˥˧.ⁿdau̯˥/",
+  "part_of_speech": "noun",
+  "meaning": "embroidery",
+  "literal_meaning": "flower cloth",
+  "example": null,
+  "language": {
+    "name": "White Hmong",
+    "native_name": "Hmoob",
+    "iso639_3": "mww",
+    "family_path": [
+      "Hmong-Mien",
+      "Hmongic"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 4.5 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "LA",
+      "name": "Laos",
+      "lat": 18.4,
+      "lon": 103.8
+    }
+  ],
+  "continent": "Asia",
+  "category": "craft",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "paj",
+      "language": "White Hmong",
+      "era": "unknown",
+      "note": "Meaning 'flower'."
+    },
+    {
+      "stage": 2,
+      "form": "ntaub",
+      "language": "White Hmong",
+      "era": "unknown",
+      "note": "Meaning 'cloth'."
+    }
+  ],
+  "culture": "Paj Ntaub, literally translating to 'flower cloth', is a unique form of embroidery that holds significant cultural weight for the Hmong people. It is not merely decorative but serves as a vital medium for expressing religious beliefs, gender roles, economic status, and ethnic identity within daily life. The tradition encompasses hand-spun hemp cloth production, basket weaving, and batik dyeing alongside the embroidery itself. In modern times, a style derived from Paj Ntaub known as the 'story cloth' has emerged, providing historical and cultural context that scholars and educators use to engage with Hmong culture. This art form allows the community to preserve and share their history through visual narrative.",
+  "facts": [
+    {
+      "text": "Paj Ntaub is a unique form of embroidery known in the Hmong language, literally translating to 'flower cloth'.",
+      "source_url": "https://en.wikipedia.org/wiki/Hmong textile art"
+    },
+    {
+      "text": "Traditional Hmong textiles like Paj Ntaub play a significant role in Hmong daily life and are directly associated with larger cultural concerns such as religion, gender, economics, and ethnic identity.",
+      "source_url": "https://en.wikipedia.org/wiki/Hmong textile art"
+    },
+    {
+      "text": "Hmong or Mong is a dialect continuum of the West Hmongic branch of the Hmongic languages spoken by the Hmong people of Southwestern China, northern Vietnam, Thailand, and Laos.",
+      "source_url": "https://en.wikipedia.org/wiki/Hmong language"
+    },
+    {
+      "text": "There are an estimated 4.5 million speakers of Hmong varieties that are largely mutually intelligible.",
+      "source_url": "https://en.wikipedia.org/wiki/Hmong language"
+    }
+  ],
+  "related_english": [
+    "embroidery",
+    "flower cloth",
+    "story cloth"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — paj ntaub",
+      "url": "https://en.wiktionary.org/wiki/paj ntaub#White Hmong",
+      "license": "CC BY-SA 4.0",
+      "revid": 78417437
+    },
+    {
+      "title": "Wikipedia — Hmong language",
+      "url": "https://en.wikipedia.org/wiki/Hmong language",
+      "license": "CC BY-SA 4.0",
+      "revid": 1371846669
+    },
+    {
+      "title": "Wikipedia — Hmong textile art",
+      "url": "https://en.wikipedia.org/wiki/Hmong textile art",
+      "license": "CC BY-SA 4.0",
+      "revid": 1342817421
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "flags": []
+  }
+}

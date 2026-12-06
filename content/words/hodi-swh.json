@@ -1,0 +1,97 @@
+{
+  "id": "hodi-swh",
+  "word": "hodi",
+  "transliteration": "hodi",
+  "ipa": null,
+  "part_of_speech": "interjection",
+  "meaning": "may I come in? (said to request entrance, as a verbal form of knocking on a door)",
+  "literal_meaning": null,
+  "example": null,
+  "language": {
+    "name": "Swahili",
+    "native_name": "Kiswahili",
+    "iso639_3": "swh",
+    "family_path": [
+      "Atlantic–Congo",
+      "Bantu"
+    ],
+    "script": "Latin",
+    "speakers_approx": "about 5.3 million"
+  },
+  "regions": [
+    {
+      "country_iso2": "TZ",
+      "name": "Tanzania",
+      "lat": -6.3,
+      "lon": 34.8
+    },
+    {
+      "country_iso2": "KE",
+      "name": "Kenya",
+      "lat": 0.6,
+      "lon": 37.8
+    },
+    {
+      "country_iso2": "MZ",
+      "name": "Mozambique",
+      "lat": -17.2,
+      "lon": 35.5
+    }
+  ],
+  "continent": "Africa",
+  "category": "social",
+  "etymology": [
+    {
+      "stage": 1,
+      "form": "hūd",
+      "language": "Omani Arabic",
+      "era": "unknown",
+      "note": "Borrowed from Omani Arabic هود (hūd ~ hōd)."
+    },
+    {
+      "form": "hodi",
+      "language": "Swahili",
+      "era": "unknown",
+      "note": "",
+      "stage": 2
+    }
+  ],
+  "culture": "Hodi is what a Swahili speaker says to ask for entrance at someone's door: it means 'may I come in?' and works as a spoken form of knocking. The word was borrowed from Omani Arabic هود (hūd ~ hōd). It is one of many Arabic loans in Swahili, where about 40% of the vocabulary comes from Arabic, including the name of the language itself. Swahili is a Bantu language originally spoken by the Swahili people of Tanzania, Kenya and Mozambique, and it is a lingua franca across the African Great Lakes region and East and Southern Africa.",
+  "facts": [
+    {
+      "text": "The word hodi is borrowed from Omani Arabic and is used to request entrance, functioning as a verbal form of knocking on a door.",
+      "source_url": "https://en.wiktionary.org/wiki/hodi#Swahili"
+    },
+    {
+      "text": "Swahili is one of three official languages of the East African Community, alongside English and French.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+    }
+  ],
+  "related_english": [
+    "may I come in",
+    "knock"
+  ],
+  "sources": [
+    {
+      "title": "Wiktionary — hodi",
+      "url": "https://en.wiktionary.org/wiki/hodi#Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 92999737
+    },
+    {
+      "title": "Wikipedia — Swahili",
+      "url": "https://en.wikipedia.org/wiki/Swahili",
+      "license": "CC BY-SA 4.0",
+      "revid": 1387179866
+    }
+  ],
+  "review": {
+    "status": "approved",
+    "drafted_by": "draft:qwen3.6-35b-a3b",
+    "checked_by": "factcheck:qwen3.6-35b-a3b",
+    "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
+    "flags": [
+      "etymology-order-verified"
+    ]
+  }
+}
