@@ -136,6 +136,11 @@ def _country_name(iso2: str) -> str | None:
     return _SMALL_COUNTRIES.get(iso2, (0, 0, None))[2]
 
 
+def _url_key(url: str) -> str:
+    """Spelling-insensitive key for a wiki URL: percent-decoded, underscores as spaces."""
+    return urllib.parse.unquote(url.strip()).replace("_", " ")
+
+
 def build_sources(raw: dict, row: dict) -> list[dict]:
     """Sources come from the raw file only (Wiktionary entry + Wikipedia language and word articles)."""
     sources, seen = [], set()
@@ -175,9 +180,16 @@ def force_fields(word_data: dict, raw: dict, row: dict, model: str = "unknown") 
     word_data["sources"] = sources
     # Facts may only cite these sources; drop facts that cite anything else (validation then
     # enforces the 2-4 count, so a draft with too few grounded facts is retried or skipped).
-    urls = {s["url"] for s in sources}
+    # The model often writes a source URL in its canonical form ("Spanish_language" for "Spanish language",
+    # or percent-encoded); map those spellings back to the exact source URL instead of dropping the fact.
+    urls = {_url_key(s["url"]): s["url"] for s in sources}
     facts = word_data.get("facts") if isinstance(word_data.get("facts"), list) else []
-    word_data["facts"] = [f for f in facts if isinstance(f, dict) and f.get("source_url") in urls]
+    kept = []
+    for f in facts:
+        if isinstance(f, dict) and isinstance(f.get("source_url"), str) and _url_key(f["source_url"]) in urls:
+            f["source_url"] = urls[_url_key(f["source_url"])]
+            kept.append(f)
+    word_data["facts"] = kept
 
     # Regions: coordinates come from the bundled map (country centroid), never the model.
     regions = word_data.get("regions") if isinstance(word_data.get("regions"), list) else []
