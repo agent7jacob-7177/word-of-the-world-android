@@ -27,7 +27,7 @@ from html.parser import HTMLParser
 
 API = "https://en.wiktionary.org/w/api.php"
 WIKI_API = "https://en.wikipedia.org/w/api.php"
-UA = "WordOfTheWorldContentBot/0.1 (https://github.com/agent7jacob-77/word-of-the-world-android)"
+UA = "WordOfTheWorldContentBot/0.1 (https://github.com/agent7jacob-7177/word-of-the-world-android)"
 MAX_TEXT_LEN = 4000
 
 
@@ -161,7 +161,8 @@ def _get_page(url: str, title: str, params: dict, attempt: int = 0) -> dict | No
         return None
     pages = data.get("query", {}).get("pages", {})
     first = next(iter(pages.values()), None)
-    if first is None or first.get("missing") or first.get("title") is None:
+    # The API marks a missing page with "missing": "" (an empty string), so test the key, not its value.
+    if first is None or "missing" in first or "invalid" in first or first.get("title") is None:
         return None
     return first
 

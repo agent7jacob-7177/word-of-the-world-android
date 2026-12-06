@@ -205,7 +205,8 @@
             "minLength": 1
           },
           "revid": {
-            "type": "integer"
+            "type": "integer",
+            "minimum": 1
           }
         },
         "required": ["title", "url", "license", "revid"]
