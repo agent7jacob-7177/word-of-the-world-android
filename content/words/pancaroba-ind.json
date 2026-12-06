@@ -16,7 +16,7 @@
       "Malay"
     ],
     "script": "Latin",
-    "speakers_approx": "about 290 million"
+    "speakers_approx": "about 80 million"
   },
   "regions": [
     {
@@ -31,41 +31,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "pañca",
+      "form": "pañca + rava",
       "language": "Sanskrit",
       "era": "unknown",
-      "note": "Meaning \"spread out\"."
+      "note": "From pañca (\"spread out\") + rava (\"roar, thunder\")."
     },
     {
       "stage": 2,
-      "form": "rava",
-      "language": "Sanskrit",
-      "era": "unknown",
-      "note": "Meaning \"roar, thunder\"."
-    },
-    {
-      "stage": 3,
       "form": "pancaroba",
       "language": "Indonesian",
       "era": "unknown",
-      "note": "A compound of Sanskrit pañca and rava."
+      "note": ""
     }
   ],
-  "culture": "The word pancaroba refers to the transitional period between the dry and wet seasons in Indonesia. This time is characterized by unsettled weather patterns, which the CSV data describes as \"the unsettled weeks between dry and wet seasons.\" In Indonesian culture, this period is significant as it marks the shift in climate that affects agriculture and daily life. The term also carries figurative meanings, describing uncertainty, and was historically used to refer to revolution, reflecting the dynamic nature of the season. Indonesian is the official language of Indonesia, spoken by the majority of the population, and has absorbed vocabulary from various regional and foreign languages, including Sanskrit, which is the origin of pancaroba.",
+  "culture": "Pancaroba is the Indonesian word for the transitional season between the dry season and the wet season. It also has a figurative sense, \"uncertain\", and in dated use it meant \"revolution\". The word is built from two Sanskrit words: pañca, glossed \"spread out\", and rava, \"roar, thunder\". Indonesian is the official and national language of Indonesia, a standardized variety of Malay. Its vocabulary has been shaped by regional languages, most notably Javanese, and by foreign languages including Arabic, Dutch, Chinese, Portuguese and English.",
   "facts": [
     {
-      "text": "Pancaroba is defined as the transitional season between the dry season and the wet season.",
+      "text": "Pancaroba comes from Sanskrit pañca (\"spread out\") and rava (\"roar, thunder\").",
       "source_url": "https://en.wiktionary.org/wiki/pancaroba#Indonesian"
     },
     {
-      "text": "The word pancaroba also has a figurative meaning of \"uncertain\" and a dated meaning of \"revolution\".",
+      "text": "Besides the season between dry and wet, pancaroba has a figurative meaning, \"uncertain\", and a dated meaning, \"revolution\".",
       "source_url": "https://en.wiktionary.org/wiki/pancaroba#Indonesian"
+    },
+    {
+      "text": "According to Indonesia's 2025 Intercensal Population Survey, 98.12% of Indonesians are fluent in Indonesian.",
+      "source_url": "https://en.wikipedia.org/wiki/Indonesian language"
     }
   ],
   "related_english": [
-    "transitional season",
-    "uncertain",
-    "revolution"
+    "transitional season"
   ],
   "sources": [
     {
@@ -85,7 +80,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

@@ -4,15 +4,15 @@
   "transliteration": "billabong",
   "ipa": "/ˈbɪləˌbɒŋ/",
   "part_of_speech": "noun",
-  "meaning": "A small body of water, usually a permanent one created by a change in course or the flooding of a river",
-  "literal_meaning": "river dead",
+  "meaning": "A small body of water, usually a permanent one created by a change in course or the flooding of a river.",
+  "literal_meaning": "river + dead (likely)",
   "example": null,
   "language": {
     "name": "Wiradjuri",
-    "native_name": "Wiradjuri",
+    "native_name": "Wiradhuray",
     "iso639_3": "wrh",
     "family_path": [
-      "Pama-Nyungan",
+      "Pama–Nyungan",
       "Wiradhuric"
     ],
     "script": "Latin",
@@ -31,45 +31,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "bila",
+      "form": "bilabang",
       "language": "Wiradjuri",
       "era": "unknown",
-      "note": "Meaning 'river'."
+      "note": "Likely a compound of bila (“river”) and bong or bung (“dead”)."
     },
     {
       "stage": 2,
-      "form": "bong",
-      "language": "Wiradjuri",
-      "era": "unknown",
-      "note": "Meaning 'dead', likely forming a compound with bila."
-    },
-    {
-      "stage": 3,
       "form": "billabong",
       "language": "English",
       "era": "unknown",
-      "note": "Borrowed from Wiradjuri bilabang."
+      "note": "Borrowed into Australian English from Wiradjuri bilabang."
     }
   ],
-  "culture": "The word billabong entered Australian English from Wiradjuri, an Aboriginal Australian language spoken in New South Wales. It describes a specific hydrological feature: a cut-off river pool or oxbow lake that remains filled with water even when the main river channel dries up or shifts course. This term is central to understanding the landscape terminology of the region, reflecting the close relationship between the language of the Wiradjuri people and the physical geography of their traditional lands. The language itself is part of the Pama-Nyungan family and is currently undergoing revival efforts in schools and universities.",
+  "culture": "Billabong, from Wiradjuri bilabang, is the Australian English word for a small body of water, usually a permanent one created by a change in course or the flooding of a river. The Wiradjuri word is likely a compound of bila (“river”) and bong or bung (“dead”). Billabong is variously used for oxbow lakes, for dry creek beds that fill after heavy rainfall, and for river channels that lead to dead ends or backwaters. Wiradjuri is a Pama–Nyungan language, the traditional language of the Wiradjuri people of New South Wales, and a revival is under way, with the language taught in schools, TAFE college and at Charles Sturt University.",
   "facts": [
     {
-      "text": "In Australian English, a billabong is a small body of water, usually permanent, created by a change in course or flooding of a river.",
-      "source_url": "https://en.wikipedia.org/wiki/Billabong"
-    },
-    {
-      "text": "The term is likely borrowed from Wiradjuri, an Aboriginal Australian language of New South Wales.",
-      "source_url": "https://en.wikipedia.org/wiki/Billabong"
-    },
-    {
-      "text": "The English word billabong comes from Wiradjuri bilabang, a compound of bila (river) and bong or bung (dead).",
+      "text": "The English word billabong comes from Wiradjuri bilabang, likely a compound of bila (“river”) and bong or bung (“dead”).",
       "source_url": "https://en.wiktionary.org/wiki/billabong#English"
+    },
+    {
+      "text": "In Australian English, billabong is variously used to refer to oxbow lakes, dry creek beds that fill after heavy rainfall, and channels of rivers that lead to dead-ends or backwaters.",
+      "source_url": "https://en.wikipedia.org/wiki/Billabong"
+    },
+    {
+      "text": "A revival of Wiradjuri is under way, with the language being taught in schools, TAFE college and at Charles Sturt University.",
+      "source_url": "https://en.wikipedia.org/wiki/Wiradjuri language"
     }
   ],
   "related_english": [
-    "oxbow lake",
-    "creek bed",
-    "backwater"
+    "oxbow lake"
   ],
   "sources": [
     {
@@ -95,8 +86,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "billabong",

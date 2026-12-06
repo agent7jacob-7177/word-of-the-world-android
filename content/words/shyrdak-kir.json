@@ -4,12 +4,12 @@
   "transliteration": "shyrdak",
   "ipa": "[ʃɯrˈdɑq]",
   "part_of_speech": "noun",
-  "meaning": "shyrdak, a colourful stitched felt rug, traditionally hand-made in Central Asia.",
+  "meaning": "A colourful stitched felt rug, traditionally hand-made in Central Asia.",
   "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Kyrgyz",
-    "native_name": "Кыргызча",
+    "native_name": "Кыргыз тили",
     "iso639_3": "kir",
     "family_path": [
       "Turkic",
@@ -37,11 +37,11 @@
       "note": "Cognate with Kazakh сырмақ (sırmaq), Southern Altai ширдек (širdek, “felt rug”), and Mongolian ширдэг (širdeg)."
     }
   ],
-  "culture": "The shyrdak is a traditional stitched felt floor and wallcovering, usually handmade in Central Asia. Kazakhs and Kyrgyz people alike traditionally make these items, with the tradition kept alive especially in Kyrgyzstan, where products are also sold to tourists. In 2012, Kyrgyz felt carpets ala-kiyiz and shyrdak were inscribed into the UNESCO List of Intangible Cultural Heritage of Humanity in need of urgent protection, highlighting their cultural significance.",
+  "culture": "Shyrdak (шырдак) is the Kyrgyz name for a stitched, and often colourful, felt floor and wallcovering, usually handmade in Central Asia. The same thing is called syrmak (сырмақ) in Kazakh, and Wiktionary links the word with Southern Altai ширдек (\"felt rug\") and Mongolian ширдэг. Kazakhs and Kyrgyz people alike traditionally make shyrdaks, and the tradition is kept alive most especially in Kyrgyzstan, where they are also sold to tourists. In 2012, the Kyrgyz felt carpets ala-kiyiz and shyrdak were inscribed on UNESCO's list of intangible cultural heritage in need of urgent protection. Kyrgyz is a Turkic language of the Kipchak branch and the official language of Kyrgyzstan.",
   "facts": [
     {
-      "text": "A shyrdak is a stitched, and often colourful felt floor and wallcovering, usually handmade in Central Asia.",
-      "source_url": "https://en.wikipedia.org/wiki/Shyrdak"
+      "text": "A shyrdak is called syrmak (сырмақ) in Kazakh; Wiktionary also gives Southern Altai ширдек (širdek, \"felt rug\") and Mongolian ширдэг (širdeg) as cognates.",
+      "source_url": "https://en.wiktionary.org/wiki/шырдак#Kyrgyz"
     },
     {
       "text": "Kazakhs and Kyrgyz people alike traditionally make shyrdaks, and most especially in Kyrgyzstan the tradition is kept alive, with products also sold to tourists.",
@@ -50,11 +50,14 @@
     {
       "text": "In 2012, Kyrgyz felt carpets ala-kiyiz and shyrdak were inscribed into the UNESCO List of Intangible Cultural Heritage of Humanity in need of urgent protection.",
       "source_url": "https://en.wikipedia.org/wiki/Shyrdak"
+    },
+    {
+      "text": "Kyrgyz has been written in Göktürk script, the Perso-Arabic alphabet, a Latin alphabet (1928–1940) and, since 1940, Cyrillic.",
+      "source_url": "https://en.wikipedia.org/wiki/Kyrgyz language"
     }
   ],
   "related_english": [
-    "felt rug",
-    "stitched felt"
+    "shyrdak"
   ],
   "sources": [
     {
@@ -80,7 +83,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

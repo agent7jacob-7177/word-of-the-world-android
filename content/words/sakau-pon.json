@@ -4,12 +4,12 @@
   "transliteration": "sakau",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "Kava (Piper methysticum), an alcoholic beverage made from this plant, or any alcoholic beverage.",
-  "literal_meaning": "the kava",
+  "meaning": "Kava, an alcoholic beverage made from the kava plant (Piper methysticum).",
+  "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Pohnpeian",
-    "native_name": "Pohnpeian",
+    "native_name": "Lokaiahn Pohnpei",
     "iso639_3": "pon",
     "family_path": [
       "Austronesian",
@@ -36,31 +36,33 @@
       "form": "*te kawa",
       "language": "Proto-Polynesian",
       "era": "unknown",
-      "note": "Literally meaning “the kava”."
+      "note": "Literally “the kava”."
     },
     {
+      "stage": 2,
       "form": "sakau",
       "language": "Pohnpeian",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": ""
     }
   ],
-  "culture": "Sakau refers to kava, a plant species that holds significant cultural importance in Pohnpeian society. The term originally denoted the plant itself, derived from a Proto-Polynesian word for kava. In contemporary usage, sakau can refer to the traditional alcoholic beverage prepared from the plant or, more loosely, to any alcoholic drink. The language of Pohnpei, where this word is used, is the second-most widely spoken native language in the Federated States of Micronesia. It is spoken by an estimated 30,000 native speakers on the island of Pohnpei and its outlying atolls, as well as by communities living off-island in the US mainland, Hawaii, and Guam. Pohnpeian also features a specialized high language register known as Meing or Mahsen en Meing, used when speaking to or about people of high rank.",
+  "culture": "Sakau is the Pohnpeian word for kava (Piper methysticum), a plant species very important in Pohnpeian culture, and for the alcoholic beverage made from it; loosely it can mean any alcoholic drink. As a verb it means to drink kava, or to be intoxicated. The word is derived from Proto-Polynesian *te kawa, literally “the kava”. Pohnpeian is a Micronesian language, the indigenous language of the island of Pohnpei in the Caroline Islands, with about 30,000 native speakers there and another 10,000–15,000 living in parts of the US mainland, Hawaii and Guam. It is the second most widely spoken native language of the Federated States of Micronesia, after Chuukese.",
   "facts": [
     {
-      "text": "Sakau is a species of plant very important in Pohnpeian culture, and the term also refers to the alcoholic beverage made from it or any alcoholic beverage.",
+      "text": "Sakau is derived from Proto-Polynesian *te kawa, literally “the kava”.",
       "source_url": "https://en.wiktionary.org/wiki/sakau#Pohnpeian"
     },
     {
-      "text": "The word sakau is derived from Proto-Polynesian *te kawa, literally meaning “the kava”.",
+      "text": "Used as a verb, sakau means “to drink kava” or “to be intoxicated”.",
       "source_url": "https://en.wiktionary.org/wiki/sakau#Pohnpeian"
+    },
+    {
+      "text": "Pohnpeian has a “high language”, Meing or Mahsen en Meing, with special vocabulary for speaking to or about people of high rank.",
+      "source_url": "https://en.wikipedia.org/wiki/Pohnpeian language"
     }
   ],
   "related_english": [
-    "kava",
-    "Pohnpeian",
-    "Micronesian"
+    "kava"
   ],
   "sources": [
     {
@@ -80,7 +82,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]
@@ -89,7 +91,7 @@
     "word": "sakau",
     "url": "https://en.wiktionary.org/wiki/sakau#English",
     "revid": 96149997,
-    "example": "She sipped the bitter sakau slowly, letting the warm flavor settle in her quiet kitchen.",
-    "example_from": "draft:qwen3.6-35b-a3b"
+    "example": "We shared a bowl of sakau with our neighbours after the meeting.",
+    "example_from": "written"
   }
 }

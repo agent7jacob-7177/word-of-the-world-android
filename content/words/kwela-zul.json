@@ -3,9 +3,9 @@
   "word": "kwela",
   "transliteration": "kwela",
   "ipa": null,
-  "part_of_speech": "verb",
-  "meaning": "to get up or arise",
-  "literal_meaning": null,
+  "part_of_speech": "noun",
+  "meaning": "A style of music, first played in the South African townships, whose principal instrument is the penny whistle.",
+  "literal_meaning": "get up",
   "example": null,
   "language": {
     "name": "Zulu",
@@ -36,29 +36,37 @@
       "form": "-khwéla",
       "language": "Zulu",
       "era": "unknown",
-      "note": "A verb meaning 'get up'."
+      "note": "Meaning 'get up'."
     },
     {
+      "stage": 2,
       "form": "kwela",
-      "language": "Zulu",
+      "language": "English",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": "South African English; Wiktionary lists the word under English, from the Zulu verb."
     }
   ],
-  "culture": "The term kwela originates from the Zulu word for 'get up'. In the context of South African township culture, it also referred to police vans, known as 'kwela-kwela'. This dual meaning created a layered significance: it served as an invitation to join the dance while simultaneously acting as a warning. Young men playing pennywhistles on street corners often acted as lookouts, using the term to alert those in illegal drinking dens to the arrival of police. This musical genre, characterized by the pennywhistle and jazz-inspired rhythms, brought South African music to international prominence in the 1950s, influencing Western music and modern South African jazz.",
+  "culture": "Kwela is a genre of street music from southern Africa, first played in the townships, whose principal instrument is the pennywhistle. The name comes from the Zulu -khwéla, 'get up', but in township slang it also referred to the police vans, the 'kwela-kwela', so it could be an invitation to join the dance as well as a warning. It is said that the young pennywhistle players on street corners also acted as lookouts, warning people in illegal drinking dens that the police were coming. Kwela evolved from the marabi sound, adds jazz-inspired elements and a skiffle-like rhythm, and brought South African music to international prominence in the 1950s.",
   "facts": [
     {
-      "text": "The term kwela is derived from the Zulu word for 'get up'.",
+      "text": "The term kwela is derived from the Zulu for 'get up', though in township slang it also referred to the police vans, the 'kwela-kwela'.",
       "source_url": "https://en.wiktionary.org/wiki/kwela#English"
     },
     {
-      "text": "In township slang, kwela also referred to police vans, known as 'kwela-kwela'.",
-      "source_url": "https://en.wiktionary.org/wiki/kwela#English"
+      "text": "Kwela evolved from the marabi sound and brought South African music to international prominence in the 1950s.",
+      "source_url": "https://en.wikipedia.org/wiki/Kwela"
+    },
+    {
+      "text": "The Piranhas' 1980 UK Top Ten hit 'Tom Hark' was based on an earlier 1950s kwela hit song.",
+      "source_url": "https://en.wikipedia.org/wiki/Kwela"
+    },
+    {
+      "text": "One reason for the use of the pennywhistle in kwela is its affordability and portability.",
+      "source_url": "https://en.wikipedia.org/wiki/Kwela"
     }
   ],
   "related_english": [
-    "get up"
+    "kwela"
   ],
   "sources": [
     {
@@ -84,7 +92,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

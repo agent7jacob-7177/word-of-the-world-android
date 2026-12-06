@@ -4,7 +4,7 @@
   "transliteration": "tuque",
   "ipa": "/tyk/",
   "part_of_speech": "noun",
-  "meaning": "A knit cap",
+  "meaning": "In North American French, a toque: a knit cap.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -17,7 +17,7 @@
       "Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 310 million"
+    "speakers_approx": "about 74 million"
   },
   "regions": [
     {
@@ -35,24 +35,35 @@
       "form": "toque",
       "language": "French",
       "era": "unknown",
-      "note": "A variation of the word toque."
+      "note": ""
+    },
+    {
+      "stage": 2,
+      "form": "tuque",
+      "language": "French",
+      "era": "unknown",
+      "note": "A variation of toque."
     }
   ],
-  "culture": "In Canadian English, a knit cap is known as a toque, touk, or tuque. The term tuque is specifically used in Canadian English to refer to this type of headwear, which is designed to provide warmth in cold weather. While the word is of French origin, its usage in North America reflects the local adaptation of the term for a common winter accessory. The knit cap itself is a practical item found globally where cold weather demands warm clothing, often made of wool or synthetic fibers.",
+  "culture": "Tuque is the North American French word for a toque, a knit cap; Wiktionary gives it as a variation of toque, and in Quebec it is pronounced [tsʏk]. A knit cap is a piece of knitted headwear designed to provide warmth in cold weather, usually with a simple tapered shape; it was historically made of wool and is now often made of synthetic fibres. In Canadian English, a knit cap is known as a toque, touk or tuque. French is spoken as a first language in France, Canada (Quebec), Belgium, western Switzerland, Luxembourg and Monaco, by about 74 million native speakers.",
   "facts": [
     {
-      "text": "In Canadian English, a knit cap is known as a toque, touk, or tuque.",
+      "text": "In Canadian English, a knit cap is known as a toque, touk, or tuque, while in American English it may be called a beanie or a watch cap.",
       "source_url": "https://en.wikipedia.org/wiki/Knit cap"
     },
     {
-      "text": "French is estimated to have about 310 million speakers, of which about 74 million are native speakers.",
+      "text": "Knit caps were historically made of wool but are now often made of synthetic fibers.",
+      "source_url": "https://en.wikipedia.org/wiki/Knit cap"
+    },
+    {
+      "text": "French has about 74 million native speakers; after France, the country with the most first-language speakers is Canada (Quebec).",
       "source_url": "https://en.wikipedia.org/wiki/French language"
     }
   ],
   "related_english": [
+    "tuque",
     "toque",
-    "knit cap",
-    "beanie"
+    "knit cap"
   ],
   "sources": [
     {
@@ -78,8 +89,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "tuque",

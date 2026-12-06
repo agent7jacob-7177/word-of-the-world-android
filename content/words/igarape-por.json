@@ -4,8 +4,8 @@
   "transliteration": "igarapé",
   "ipa": "/i.ɡa.ɾaˈpɛ/",
   "part_of_speech": "noun",
-  "meaning": "a watercourse in the Amazon rainforest; brook, stream (small river)",
-  "literal_meaning": "canoe path",
+  "meaning": "(Brazil) A watercourse in the Amazon rainforest.",
+  "literal_meaning": "canoe route",
   "example": null,
   "language": {
     "name": "Portuguese",
@@ -32,47 +32,42 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "ygara",
+      "form": "ygara + pé",
       "language": "Old Tupi",
       "era": "unknown",
-      "note": "Meaning 'canoe'."
+      "note": "ygara (“canoe”) + pé (“route”)."
     },
     {
       "stage": 2,
-      "form": "pé",
-      "language": "Old Tupi",
-      "era": "unknown",
-      "note": "Meaning 'route'."
-    },
-    {
-      "stage": 3,
       "form": "ygarapé",
       "language": "Old Tupi",
       "era": "unknown",
-      "note": "A compound of ygara and pé, meaning 'canoe route'."
+      "note": ""
     },
     {
-      "stage": 4,
+      "stage": 3,
       "form": "igarapé",
       "language": "Portuguese",
       "era": "unknown",
-      "note": "Borrowed from Old Tupi ygarapé."
+      "note": ""
     }
   ],
-  "culture": "The word igarapé is a loanword from the Old Tupi language, reflecting the deep historical contact between Portuguese colonizers and Indigenous peoples in Brazil. It specifically denotes a watercourse in the Amazon rainforest, highlighting the importance of these small rivers and streams in the geography and daily life of the region. As Portuguese expanded across the Southern Hemisphere, it absorbed numerous loanwords from Amerindian languages, particularly in Brazil, to describe local flora, fauna, and geographical features. This linguistic borrowing underscores the significant cultural and environmental influence of Indigenous communities on the Portuguese language in South America.",
+  "culture": "Igarapé is a Brazilian Portuguese word for a watercourse in the Amazon rainforest; in North Brazil it also means a brook or stream. It comes from Old Tupi ygarapé, a compound of ygara, \"canoe\", and pé, \"route\", so the word is literally a canoe route. Portuguese vocabulary comes largely from Latin but includes many loanwords from other languages, among them Amerindian ones, through historical contact. Portuguese is a Western Romance language with about 267 million native speakers, the official language of Brazil, Portugal and six other countries, with Brazilian and European Portuguese as its two main standardized varieties.",
   "facts": [
     {
-      "text": "Igarapé is a watercourse in the Amazon rainforest, literally meaning 'canoe path' derived from Old Tupi.",
+      "text": "Igarapé comes from Old Tupi ygarapé, from ygara (“canoe”) + pé (“route”).",
       "source_url": "https://en.wiktionary.org/wiki/igarapé#Portuguese"
     },
     {
-      "text": "The word is used in North Brazil to refer to a brook or stream.",
+      "text": "In North Brazil, igarapé is also used for a brook or stream.",
       "source_url": "https://en.wiktionary.org/wiki/igarapé#Portuguese"
+    },
+    {
+      "text": "Portuguese vocabulary is derived largely from Latin but includes numerous loanwords from Celtic, Germanic, Arabic, African, Amerindian and Asian languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
     }
   ],
   "related_english": [
-    "brook",
-    "stream",
     "watercourse"
   ],
   "sources": [
@@ -93,7 +88,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

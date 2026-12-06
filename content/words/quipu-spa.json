@@ -4,7 +4,7 @@
   "transliteration": "quipu",
   "ipa": "/ˈkipu/",
   "part_of_speech": "noun",
-  "meaning": "A record-keeping device fashioned from knotted cords, historically used by the Inca Empire.",
+  "meaning": "A record-keeping device fashioned from knotted cords, used in the central Andes, most prominently by the Inca Empire.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -18,15 +18,9 @@
       "Ibero-Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 520 million"
+    "speakers_approx": "over 520 million"
   },
   "regions": [
-    {
-      "country_iso2": "ES",
-      "name": "Spain",
-      "lat": 40.3,
-      "lon": -3.6
-    },
     {
       "country_iso2": "PE",
       "name": "Peru",
@@ -40,15 +34,22 @@
     {
       "stage": 1,
       "form": "khipu",
-      "language": "Quechua",
+      "language": "Cusco-Collao Quechua",
       "era": "unknown",
-      "note": "From Cusco-Collao Quechua khipu meaning 'knot'."
+      "note": "Meaning “knot”."
+    },
+    {
+      "stage": 2,
+      "form": "quipu",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": ""
     }
   ],
-  "culture": "The word quipu entered Spanish from Quechua, reflecting the deep historical influence of Andean cultures on the Spanish language, particularly in regions like Peru. Quipus were sophisticated record-keeping devices used by the Inca Empire to store numerical and categorical data using knotted cords. After the Spanish conquest, these indigenous systems were largely replaced by European writing, though some were adapted for colonial administration or ecclesiastical use. Today, quipus remain significant cultural artifacts in Andean villages, representing a unique pre-Columbian technology for information storage that contrasts with alphabetic writing systems.",
+  "culture": "Quipu is the Spanish word, from Cusco-Collao Quechua khipu (\"knot\"), for record-keeping devices fashioned from knotted cords. They were used by various cultures in the central Andes of South America, most prominently by the Inca Empire. A quipu usually consists of cotton or camelid fiber cords, and holds information through color, order, and number; the Inca tied knots in a decimal positional system to store numbers. Inca administration used quipus to monitor tax obligations, collect census records and keep calendrical information. After the Spanish conquest, quipus were slowly replaced by European writing and numeral systems, and many were destroyed as idolatrous. Today, quipus continue to serve as important items in several modern Andean villages.",
   "facts": [
     {
-      "text": "Quipu is a record-keeping device fashioned from knotted cords, historically used by various cultures in the central Andes of South America, most prominently by the Inca Empire.",
+      "text": "Depending on use and the amount of information stored, quipus can have anywhere from a few to several thousand cords.",
       "source_url": "https://en.wikipedia.org/wiki/Quipu"
     },
     {
@@ -56,14 +57,17 @@
       "source_url": "https://en.wikipedia.org/wiki/Quipu"
     },
     {
-      "text": "The Spanish word quipu is derived from the Cusco-Collao Quechua word khipu, which means 'knot'.",
+      "text": "A recent survey of museum and private collection inventories places the total number of known extant pre-Columbian quipus at just under 1,400.",
+      "source_url": "https://en.wikipedia.org/wiki/Quipu"
+    },
+    {
+      "text": "The Spanish word quipu comes from the Cusco-Collao Quechua word khipu, which means \"knot\".",
       "source_url": "https://en.wiktionary.org/wiki/quipu#Spanish"
     }
   ],
   "related_english": [
-    "khipu",
-    "knotted cord",
-    "record-keeping device"
+    "quipu",
+    "khipu"
   ],
   "sources": [
     {
@@ -89,7 +93,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

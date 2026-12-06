@@ -4,7 +4,7 @@
   "transliteration": "wau",
   "ipa": "/wau̯/",
   "part_of_speech": "noun",
-  "meaning": "kite (flying toy on string)",
+  "meaning": "A kite (the flying toy on a string).",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -12,7 +12,9 @@
     "native_name": "Bahasa Melayu",
     "iso639_3": "zsm",
     "family_path": [
-      "Austronesian"
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Malayic"
     ],
     "script": "Latin, Jawi",
     "speakers_approx": "about 80 million"
@@ -21,8 +23,8 @@
     {
       "country_iso2": "MY",
       "name": "Malaysia",
-      "lat": 3.7,
-      "lon": 109.7
+      "lat": 5.3,
+      "lon": 102.0
     },
     {
       "country_iso2": "BN",
@@ -42,38 +44,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "ว่าว",
+      "form": "ว่าว (wâao)",
       "language": "Thai",
       "era": "unknown",
-      "note": "The Malay word wau is derived from the Thai word ว่าw (wâao)."
+      "note": "The Thai word for kite."
     },
     {
       "stage": 2,
-      "form": "وَاو",
-      "language": "Arabic",
+      "form": "wau",
+      "language": "Malay",
       "era": "unknown",
-      "note": "The word is also used as the name of the twenty-seventh letter of the Arabic alphabet (و) and the thirtieth letter of the Malay alphabet written in Arabic script."
+      "note": "From Thai; cognate with Pattani Malay وا (wa). A separate wau, the letter و, comes from Arabic wāw."
     }
   ],
-  "culture": "The wau is a significant cultural symbol in Malaysia, particularly in the state of Kelantan. The wau bulan, or moon kite, is an intricately designed kite traditionally flown in Kelantan and is considered one of Malaysia's national symbols. Its image appears on the reverse side of the fifty-cent coin from the 1989 series. The wau kucing, or cat kite, inspired the logo of Malaysia Airlines. Various types of wau exist, each with its own specialty, such as the wau merak (peacock kite). The wau bulan is also the subject of a popular dikir barat song, widely associated with Kelantanese culture.",
+  "culture": "Wau is the Malay word for a kite, from Thai wâao. The best known is the wau bulan (“moon kite”), an intricately designed Malaysian kite, normally with floral motifs, that is traditionally flown in the state of Kelantan. It is one of Malaysia's national symbols, and a decorated wau bulan appears on the reverse of the Malaysian fifty-cent coin of the 1989 series. There are many types of wau in Malaysia, each with its own specialty, such as the wau kucing (“cat kite”), on which the Malaysia Airlines logo is based, and the wau merak (“peacock kite”). The wau bulan is also the subject of a popular dikir barat song widely associated with Kelantan.",
   "facts": [
     {
-      "text": "Wau bulan is an intricately designed Malaysian kite, normally with floral motifs, that is traditionally flown in the Malaysian state of Kelantan.",
-      "source_url": "https://en.wikipedia.org/wiki/Wau_bulan"
+      "text": "The Malay word wau comes from Thai ว่าว (wâao) and is cognate with Pattani Malay وا (wa).",
+      "source_url": "https://en.wiktionary.org/wiki/wau#Malay"
     },
     {
       "text": "The wau bulan is one of Malaysia's national symbols, and its image appears on the reverse side of the fifty-cent coin of Malaysia (1989 series).",
       "source_url": "https://en.wikipedia.org/wiki/Wau_bulan"
     },
     {
-      "text": "The logo of Malaysia Airlines (MAS) is based on the wau kucing, which translates to 'cat kite'.",
+      "text": "The logo of Malaysia Airlines (MAS) is based on the wau kucing, literally “cat kite”.",
       "source_url": "https://en.wikipedia.org/wiki/Wau_bulan"
     }
   ],
   "related_english": [
-    "kite",
-    "moon kite",
-    "cat kite"
+    "kite"
   ],
   "sources": [
     {
@@ -99,7 +99,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

@@ -4,20 +4,21 @@
   "transliteration": "posidelki",
   "ipa": "[pəsʲɪˈdʲeɫkʲɪ]",
   "part_of_speech": "noun",
-  "meaning": "village gathering, sit-round gathering",
+  "meaning": "A (village) gathering; a sit-round gathering. Colloquial.",
   "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Russian",
-    "native_name": "русский язык",
+    "native_name": "русский",
     "iso639_3": "rus",
     "family_path": [
       "Indo-European",
       "Balto-Slavic",
+      "Slavic",
       "East Slavic"
     ],
     "script": "Cyrillic",
-    "speakers_approx": "about 210 million"
+    "speakers_approx": "about 145 million"
   },
   "regions": [
     {
@@ -32,30 +33,37 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "посидеть",
+      "form": "посидеть (posidetʹ)",
       "language": "Russian",
       "era": "unknown",
-      "note": "The word derives from the verb посидеть (posidetʹ)."
+      "note": "Compare Polish posiadówka."
+    },
+    {
+      "stage": 2,
+      "form": "посиделки",
+      "language": "Russian",
+      "era": "unknown",
+      "note": ""
     }
   ],
-  "culture": "The term posidelki refers to a traditional village gathering or sit-round, reflecting the communal social structures of rural Russian life. These gatherings were essential for social interaction, mutual aid, and the preservation of local customs in agrarian communities. The word highlights the importance of prolonged, informal social interaction in Russian culture, where staying for a long time to converse and share company is a valued practice. Such gatherings served as a mechanism for maintaining community bonds and transmitting oral traditions among villagers.",
+  "culture": "Посиделки (posidelki) is a colloquial Russian word for a gathering, especially a village gathering: a sit-round gathering. It comes from the verb посидеть (posidetʹ), and Wiktionary compares Polish posiadówka. Building words like this is typical of Russian, which actively uses prefixes and suffixes for word formation, more so than most other Slavic languages. Russian is an East Slavic language and the native language of the Russian people. It is the most spoken native language in Europe and the most spoken Slavic language, and it is an official language of Russia, Belarus, Kazakhstan and Kyrgyzstan.",
   "facts": [
     {
-      "text": "Posidelki is a colloquial term for a village gathering or sit-round gathering.",
+      "text": "Посиделки comes from the verb посидеть (posidetʹ); Wiktionary compares Polish posiadówka.",
       "source_url": "https://en.wiktionary.org/wiki/посиделки#Russian"
     },
     {
-      "text": "Russian is an East Slavic language belonging to the Balto-Slavic branch of the Indo-European language family and is the native language of the Russian people.",
+      "text": "Russian actively uses prefixes and suffixes for word formation, more so than most other Slavic languages.",
       "source_url": "https://en.wikipedia.org/wiki/Russian language"
     },
     {
-      "text": "Russian has over 210 million total speakers worldwide and is the most spoken native language in Europe.",
+      "text": "Russian is the most spoken native language in Europe and the most spoken Slavic language.",
       "source_url": "https://en.wikipedia.org/wiki/Russian language"
     }
   ],
   "related_english": [
-    "sit-round",
-    "gathering"
+    "gathering",
+    "sit-round gathering"
   ],
   "sources": [
     {
@@ -75,7 +83,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

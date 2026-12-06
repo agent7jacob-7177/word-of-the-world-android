@@ -4,7 +4,7 @@
   "transliteration": "moqueca",
   "ipa": "/moˈkɛ.kɐ/",
   "part_of_speech": "noun",
-  "meaning": "A Brazilian seafood stew",
+  "meaning": "A Brazilian seafood stew.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -35,34 +35,33 @@
       "form": "mukeka",
       "language": "Kimbundu",
       "era": "unknown",
-      "note": "The source of the Portuguese word."
+      "note": ""
     },
     {
       "stage": 2,
       "form": "moqueca",
       "language": "Portuguese",
       "era": "unknown",
-      "note": "Borrowed from Kimbundu mukeka."
+      "note": "Borrowed from Kimbundu."
     }
   ],
-  "culture": "Moqueca is a Brazilian seafood stew that competes for the position of national culinary symbol. In a 2013 survey by the Ministry of Tourism, it was chosen as the archetypical recipe that could not be missed on a tourist's table, displacing feijoada. The dish varies by region: in Bahia, African influence makes coconut milk and palm oil mandatory, while the Espírito Santo version is seen as a purer aspect of Portuguese stews. Cooking in a ceramic pan is considered essential to retain heat. In Espírito Santo, the craft of making these pans, known as Ofício das Paneleiras de Goiabeiras, was registered as a cultural asset by the National Historical and Artistic Heritage Institute in 2002. The clay used reduces the acidity of tomatoes and peppers, preventing heartburn.",
+  "culture": "Moqueca (also spelled muqueca) is a Brazilian seafood stew, typically made with shrimp or fish in a base of tomatoes, onions, garlic, lime and coriander; some recipes add annatto, palm oil and coconut milk. Its many regional versions compete to be Brazil's national culinary symbol, and in a 2013 Ministry of Tourism survey it was chosen as the recipe a tourist must not miss, ahead of feijoada. In Bahia, where African influence prevailed, coconut milk and palm oil are mandatory. Cooking in a ceramic pan is often seen as essential, since it keeps the broth hot for longer, and in Espírito Santo the pan makers of Goiabeiras were registered as a cultural asset in 2002.",
   "facts": [
     {
-      "text": "Moqueca is a Brazilian seafood stew typically made with shrimp or fish in a base of tomatoes, onions, garlic, lime, and coriander.",
-      "source_url": "https://en.wikipedia.org/wiki/Moqueca"
-    },
-    {
-      "text": "The word moqueca is borrowed from the Kimbundu word mukeka.",
+      "text": "The Portuguese word moqueca is borrowed from Kimbundu mukeka.",
       "source_url": "https://en.wiktionary.org/wiki/moqueca#Portuguese"
     },
     {
-      "text": "In Espírito Santo, the craft of making ceramic pans for moqueca was registered as a cultural asset by the National Historical and Artistic Heritage Institute in 2002.",
+      "text": "According to food historian Luís da Câmara Cascudo, the fish that Indigenous people baked wrapped in leaves was called pokeka.",
+      "source_url": "https://en.wikipedia.org/wiki/Moqueca"
+    },
+    {
+      "text": "The clay pans of Goiabeiras, in Vitória, are still often shaped by hand, coloured with dye from red mangrove bark and fired in the open air, following an Indigenous technique.",
       "source_url": "https://en.wikipedia.org/wiki/Moqueca"
     }
   ],
   "related_english": [
-    "seafood stew",
-    "Brazilian cuisine"
+    "moqueca"
   ],
   "sources": [
     {
@@ -88,7 +87,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]
@@ -97,7 +96,7 @@
     "word": "moqueca",
     "url": "https://en.wiktionary.org/wiki/moqueca#English",
     "revid": 91230577,
-    "example": "She stirred the thick moqueca, savoring the rich, savory seafood stew bubbling in the pot.",
-    "example_from": "draft:qwen3.6-35b-a3b"
+    "example": "She stirred the moqueca slowly while her friends set the table.",
+    "example_from": "written"
   }
 }

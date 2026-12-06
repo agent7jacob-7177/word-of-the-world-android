@@ -4,12 +4,12 @@
   "transliteration": "kookaburra",
   "ipa": "/ˈkʊkəˌbʌɹə/",
   "part_of_speech": "noun",
-  "meaning": "laughing kookaburra",
+  "meaning": "Any of several species of kingfishers in the genus Dacelo; the name comes from the laughing kookaburra.",
   "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Wiradjuri",
-    "native_name": "Wiradjuri",
+    "native_name": "Wiradhuray",
     "iso639_3": "wrh",
     "family_path": [
       "Pama–Nyungan",
@@ -21,9 +21,9 @@
   "regions": [
     {
       "country_iso2": "AU",
-      "name": "Australia",
-      "lat": -25.7,
-      "lon": 134.5
+      "name": "New South Wales",
+      "lat": -32.2,
+      "lon": 147.0
     }
   ],
   "continent": "Oceania",
@@ -34,31 +34,38 @@
       "form": "guuguubarra",
       "language": "Wiradjuri",
       "era": "unknown",
-      "note": "An onomatopoeic term imitating the bird's call, borrowed into English as 'kookaburra'."
+      "note": "Meaning 'laughing kookaburra'; onomatopoeic of the bird's call."
     },
     {
+      "stage": 2,
       "form": "kookaburra",
-      "language": "Wiradjuri",
+      "language": "English",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": "Borrowed from Wiradjuri guuguubarra."
     }
   ],
-  "culture": "The word guuguubarra originates from the Wiradjuri language, the traditional language of the Wiradjuri people of New South Wales, Australia. The term is onomatopoeic, directly imitating the loud and distinctive call of the laughing kookaburra. This bird, a terrestrial tree kingfisher native to Australia and New Guinea, is well-known for its call, which is frequently used as a stock sound effect in older movies to signify an Australian bush setting or tropical jungle. The Wiradjuri language is part of the Pama–Nyungan family and is currently undergoing a revival, with instruction available in schools, TAFE colleges, and at Charles Sturt University.",
+  "culture": "Kookaburra comes from Wiradjuri guuguubarra, the name of the laughing kookaburra, which imitates the bird's call. Kookaburras are terrestrial tree kingfishers of the genus Dacelo, native to Australia and New Guinea. They grow to between 28 and 47 cm long and live in habitats from humid forest to arid savannah, and in suburbs with tall trees; though they are kingfishers, they are not closely associated with water. The loud call of the laughing kookaburra is widely used as a stock sound effect for an Australian bush setting or tropical jungle, especially in older movies. Wiradjuri is the traditional language of the Wiradjuri people of New South Wales, and a revival is under way.",
   "facts": [
     {
-      "text": "The English word 'kookaburra' is borrowed from the Wiradjuri word guuguubarra, meaning 'laughing kookaburra'.",
+      "text": "The English word kookaburra is borrowed from Wiradjuri guuguubarra, “laughing kookaburra”.",
       "source_url": "https://en.wiktionary.org/wiki/kookaburra#English"
     },
     {
-      "text": "The name guuguubarra is onomatopoeic, imitating the distinctive call of the laughing kookaburra.",
+      "text": "The name guuguubarra is onomatopoeic of the bird's call.",
       "source_url": "https://en.wikipedia.org/wiki/Kookaburra"
+    },
+    {
+      "text": "The loud, distinctive call of the laughing kookaburra is widely used as a stock sound effect for an Australian bush setting or tropical jungle, especially in older movies.",
+      "source_url": "https://en.wikipedia.org/wiki/Kookaburra"
+    },
+    {
+      "text": "A Wiradjuri revival is under way, with the language taught in schools, TAFE college and at Charles Sturt University.",
+      "source_url": "https://en.wikipedia.org/wiki/Wiradjuri language"
     }
   ],
   "related_english": [
     "kookaburra",
-    "laughing kookaburra",
-    "kingfisher"
+    "laughing kookaburra"
   ],
   "sources": [
     {
@@ -84,10 +91,8 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": [
-      "etymology-order-verified"
-    ]
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": []
   },
   "english": {
     "word": "kookaburra",

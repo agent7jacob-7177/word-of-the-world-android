@@ -4,20 +4,21 @@
   "transliteration": "pwè",
   "ipa": "/pwɛ́/",
   "part_of_speech": "noun",
-  "meaning": "public function; communal event; mass celebration; festival",
+  "meaning": "A public function, communal event, mass celebration or festival.",
   "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Burmese",
-    "native_name": "မြန်မာဘာသာ",
+    "native_name": "မြန်မာဘာသာစကား",
     "iso639_3": "mya",
     "family_path": [
       "Sino-Tibetan",
       "Tibeto-Burman",
-      "Lolo-Burmese"
+      "Lolo-Burmese",
+      "Burmish"
     ],
     "script": "Myanmar",
-    "speakers_approx": "about 42.9 million"
+    "speakers_approx": "about 32.9 million"
   },
   "regions": [
     {
@@ -35,29 +36,26 @@
       "form": "ပွဲ",
       "language": "Burmese",
       "era": "unknown",
-      "note": "Uncertain etymology; suggested by Benedict to be a Pali borrowing, though no source word is given."
+      "note": "Uncertain; Benedict suggested a Pali borrowing, but no source word is given. ဖွဲ (hpwai:) is a variant form."
     }
   ],
-  "culture": "In Myanmar, the word ပွဲ (pwè) refers to a broad range of public occasions, from communal festivals and mass celebrations to public performances and even specific dishes in a meal. Burmese is the official language and lingua franca of the country, spoken by the majority of the population as a first or second language. It is a tonal, pitch-register, and syllable-timed language belonging to the Lolo-Burmese grouping of the Sino-Tibetan family. The language uses the Burmese script, which descends from a Brahmic script, and is one of only four Tibeto-Burman languages with an old written tradition. Public events described by this term are central to social life, reflecting the communal nature of Burmese culture.",
+  "culture": "Pwè (ပွဲ) is the Burmese word for a public function, a communal event, a mass celebration or a festival. The same word also covers a public entertainment or show open to all, a fair, a meet or contest, an offertory, and even a course or dish in a meal. Its origin is uncertain: the linguist Benedict suggested it was borrowed from Pali, but no source word is known. Burmese is the official language and lingua franca of Myanmar and the native language of the Bamar, the country's largest ethnic group; in 2019 it had 32.9 million first-language speakers. It is a tonal language of the Lolo-Burmese group of the Sino-Tibetan family.",
   "facts": [
     {
-      "text": "Burmese is a tonal, pitch-register, and syllable-timed language, largely monosyllabic and agglutinative with a subject–object–verb word order.",
-      "source_url": "https://en.wikipedia.org/wiki/Burmese language"
-    },
-    {
-      "text": "Burmese is one of four Tibeto-Burman languages with an old written tradition, the other three being Tibetan, Meitei, and Newar.",
-      "source_url": "https://en.wikipedia.org/wiki/Burmese language"
-    },
-    {
-      "text": "The word ပွဲ means public function, communal event, mass celebration, festival, or public entertainment.",
+      "text": "Besides a festival, ပွဲ can mean a show open to all, a fair, a contest, an offertory, or a course in a meal.",
       "source_url": "https://en.wiktionary.org/wiki/ပွဲ#Burmese"
+    },
+    {
+      "text": "A 2023 World Bank survey found that 80% of Myanmar's population speaks Burmese.",
+      "source_url": "https://en.wikipedia.org/wiki/Burmese language"
+    },
+    {
+      "text": "Burmese is one of four Tibeto-Burman languages with an old written tradition, the others being Tibetan, Meitei and Newar.",
+      "source_url": "https://en.wikipedia.org/wiki/Burmese language"
     }
   ],
   "related_english": [
-    "festival",
-    "celebration",
-    "public function",
-    "fair"
+    "festival"
   ],
   "sources": [
     {
@@ -77,7 +75,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

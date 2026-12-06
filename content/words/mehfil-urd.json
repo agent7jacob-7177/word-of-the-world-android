@@ -4,7 +4,7 @@
   "transliteration": "mehfil",
   "ipa": "/məɦ.fɪl/",
   "part_of_speech": "noun",
-  "meaning": "assembly, congregation, gathering",
+  "meaning": "A gathering or assembly; a congregation.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -44,10 +44,10 @@
       "stage": 2
     }
   ],
-  "culture": "Mehfil refers to a formal venue for indoor recreational activities such as poetic symposiums, singing, music, and dance in parts of the Indian subcontinent. Historically, these gatherings were presented in the homes or palaces of Muslim royalty or noblemen who acted as patrons for artists. The tradition is part of the Ganga-Jamuni tehzeeb culture and remains an integral part of the Hyderabadi Muslim community, serving as a way of unity among them worldwide. Today, mehfils are generally held in the homes of avid music lovers or poetry enthusiasts. Ghazals are a common genre performed at these events, and gatherings focused on ghazal recitation are specifically called 'Mehfil-e-Mushaira' in Urdu.",
+  "culture": "Mehfil (also mahfil, or bazm) is Urdu for an assembly or gathering, borrowed from Arabic maḥfil. It also names a formal venue where poetic symposiums (mushaira), singing, music and dance are entertained in parts of the Indian subcontinent, and it is part of Ganga-Jamuni tehzeeb culture. Historically, mehfils were presented in the homes or palaces of Muslim royalty or noblemen, who acted as the artists' patrons. Today they are generally held in the homes of avid music lovers or lovers of poetry recitation. Ghazals are a common genre performed at mehfils, and ghazal recitation gatherings are called Mehfil-e-Mushaira in Urdu.",
   "facts": [
     {
-      "text": "Mehfil is a formal venue where indoor recreational activities such as poetic symposiums, singing, music, and dance are entertained in parts of the Indian subcontinent.",
+      "text": "A mehfil, alternatively known as bazm, is a formal venue for poetic symposiums (mushaira), singing, music and dance in parts of the Indian subcontinent.",
       "source_url": "https://en.wikipedia.org/wiki/Mehfil"
     },
     {
@@ -59,15 +59,14 @@
       "source_url": "https://en.wikipedia.org/wiki/Mehfil"
     },
     {
-      "text": "Urdu is the national language and lingua franca of Pakistan and is spoken primarily in South Asia.",
-      "source_url": "https://en.wikipedia.org/wiki/Urdu"
+      "text": "Mehfils are an integral part of the Hyderabadi Muslim community, and are used as a way of unity among them all around the world.",
+      "source_url": "https://en.wikipedia.org/wiki/Mehfil"
     }
   ],
   "related_english": [
     "assembly",
     "congregation",
-    "gathering",
-    "poetic symposium"
+    "gathering"
   ],
   "sources": [
     {
@@ -93,7 +92,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]
@@ -102,7 +101,7 @@
     "word": "mehfil",
     "url": "https://en.wiktionary.org/wiki/mehfil#English",
     "revid": 93707093,
-    "example": "The small mehfil gathered in the living room, sharing quiet stories over tea.",
-    "example_from": "draft:qwen3.6-35b-a3b"
+    "example": "Friends gathered at her home for an evening mehfil of poetry and music.",
+    "example_from": "written"
   }
 }

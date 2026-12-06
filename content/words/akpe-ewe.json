@@ -4,7 +4,7 @@
   "transliteration": "akpe",
   "ipa": "/à.k͡pé/",
   "part_of_speech": "noun",
-  "meaning": "thanks; thousand",
+  "meaning": "Thanks; thank you.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -40,34 +40,33 @@
       "form": "*-kpɛ́",
       "language": "Proto-Gbe",
       "era": "unknown",
-      "note": "The word derives from the Proto-Gbe root *-kpɛ́, which is cognate with Fon akpɛ́, Gun akpɛ́, Saxwe Gbe akpɛ́, Gen akpé, and Aja akpé."
+      "note": "Cognates include Fon akpɛ́, Gun akpɛ́, Saxwe Gbe akpɛ́, Gen akpé, Aja akpé and Yoruba dúpẹ."
     },
     {
+      "stage": 2,
       "form": "akpe",
       "language": "Ewe",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": ""
     }
   ],
-  "culture": "The Ewe word akpe demonstrates a fascinating semantic shift where a term for gratitude also serves as a number. In Ewe, akpe means both \"thanks\" and \"thousand.\" This dual meaning likely originates from a metaphorical link between gratitude and magnitude, where expressing thanks is associated with a large amount. Similar numerical words for \"thousand\" appear in related languages such as Akan apem and Ga akpei, suggesting a broader regional pattern. Ewe itself is a tonal language spoken by approximately five million people, primarily in Ghana and Togo, and belongs to the Gbe language group, which also includes Fon spoken in Benin.",
+  "culture": "Akpe is the Ewe word for 'thanks' or 'thank you', and the same word also means 'thousand'. Wiktionary says the shift in meaning from 'thanks' to 'thousand' likely stems from gratitude being metaphorically linked to magnitude, and notes similar words for 'thousand' in Akan apem and Ga akpei. The word comes from Proto-Gbe *-kpɛ́, with cognates such as Fon akpɛ́ and Gun akpɛ́. Ewe, Eʋegbe in the language itself, is a tonal language spoken by approximately 5 million people in West Africa, mainly in Ghana and Togo. It belongs to the Gbe languages, whose other major member is Fon, spoken mainly in Benin.",
   "facts": [
     {
-      "text": "Akpe is an Ewe word that means both \"thanks\" and \"thousand,\" with the meaning shift likely stemming from gratitude being metaphorically linked to magnitude.",
+      "text": "Akpe also means 'thousand'; the shift in meaning from 'thanks' to 'thousand' likely stems from gratitude being metaphorically linked to magnitude.",
       "source_url": "https://en.wiktionary.org/wiki/akpe#Ewe"
     },
     {
-      "text": "Ewe is a tonal language spoken by approximately 5 million people in West Africa, mainly in Ghana and Togo, and is part of the Gbe language group.",
+      "text": "Similar words for 'thousand' are found in Akan apem and Ga akpei.",
+      "source_url": "https://en.wiktionary.org/wiki/akpe#Ewe"
+    },
+    {
+      "text": "The German Africanist Diedrich Hermann Westermann published many dictionaries and grammars of Ewe and several other Gbe languages.",
       "source_url": "https://en.wikipedia.org/wiki/Ewe language"
-    },
-    {
-      "text": "The word akpe is derived from Proto-Gbe *-kpɛ́, with cognates including Fon akpɛ́, Gun akpɛ́, Saxwe Gbe akpɛ́, Gen akpé, and Aja akpé.",
-      "source_url": "https://en.wiktionary.org/wiki/akpe#Ewe"
     }
   ],
   "related_english": [
     "thanks",
-    "thousand",
     "thank you"
   ],
   "sources": [
@@ -88,7 +87,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

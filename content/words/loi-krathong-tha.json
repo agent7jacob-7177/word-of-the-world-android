@@ -4,8 +4,8 @@
   "transliteration": "loi krathong",
   "ipa": "/lɔːj˧.kra˨˩.tʰoŋ˧/",
   "part_of_speech": "noun",
-  "meaning": "Loi Krathong (annual festival in Tai cultures, held on a full moon day in the 12th month in the Thai lunar calendar)",
-  "literal_meaning": "to float a small fruit tray",
+  "meaning": "An annual festival in Tai cultures, held on a full moon day in the 12th month of the Thai lunar calendar.",
+  "literal_meaning": "float + small fruit tray",
   "example": null,
   "language": {
     "name": "Thai",
@@ -31,45 +31,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "กระทง",
+      "form": "ลอย + กระทง",
       "language": "Thai",
       "era": "unknown",
-      "note": "A small fruit tray made of banana leaves, paper, etc."
+      "note": "ลอย (lɔɔi, “to float”) + กระทง (grà-tong, “small fruit tray made of banana leaves, paper, etc.”)."
     },
     {
       "stage": 2,
-      "form": "ลอย",
-      "language": "Thai",
-      "era": "unknown",
-      "note": "To float."
-    },
-    {
-      "stage": 3,
       "form": "ลอยกระทง",
       "language": "Thai",
       "era": "unknown",
-      "note": "A compound of floating (ลอย) and a small fruit tray (กระทง)."
+      "note": ""
     }
   ],
-  "culture": "The termloi krathong refers to an annual festival in Tai cultures, held on a full moon day in the 12th month of the Thai lunar calendar. The festival involves floating little leaf boats of light on rivers, a practice described as visually striking. Thai is the sole official language of Thailand and is spoken by over 70 million people. It is a tonal and analytic language with a complex orthography. The vocabulary includes many borrowings from Pali, Sanskrit, Mon, and Old Khmer. Central Thai serves as the language of television, education, and media, making it widely understood across different regional dialects in the country.",
+  "culture": "Loi Krathong (ลอยกระทง) is the Thai name of an annual festival in Tai cultures, held on the full moon day of the 12th month of the Thai lunar calendar. The name joins ลอย, “to float”, and กระทง, a small fruit tray made of banana leaves, paper and similar materials. Thai, or Central Thai, is a Tai language of the Kra–Dai family and the sole official language of Thailand, where it is spoken by over 70 million people. Central Thai is the language of television, education and the news, so most Thais in the north, south and northeast speak it alongside their regional dialects.",
   "facts": [
     {
-      "text": "Thai is the sole official language of Thailand and is spoken by over 70 million people as of 2024.",
+      "text": "A krathong (กระทง), the second half of the festival's name, is a small fruit tray made of banana leaves, paper and similar materials.",
+      "source_url": "https://en.wiktionary.org/wiki/ลอยกระทง#Thai"
+    },
+    {
+      "text": "Thai is the most spoken of over 60 languages of Thailand, both by native and by overall speakers.",
       "source_url": "https://en.wikipedia.org/wiki/Thai language"
     },
     {
       "text": "Over half of Thai vocabulary is derived from or borrowed from Pali, Sanskrit, Mon and Old Khmer.",
       "source_url": "https://en.wikipedia.org/wiki/Thai language"
-    },
-    {
-      "text": "Loi Krathong is an annual festival in Tai cultures, held on a full moon day in the 12th month in the Thai lunar calendar.",
-      "source_url": "https://en.wiktionary.org/wiki/ลอยกระทง#Thai"
     }
   ],
   "related_english": [
-    "Loi Krathong",
-    "floating festival",
-    "full moon"
+    "Loi Krathong"
   ],
   "sources": [
     {
@@ -89,7 +80,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

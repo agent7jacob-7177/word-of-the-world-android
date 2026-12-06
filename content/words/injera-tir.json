@@ -31,28 +31,28 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "እንጀራ",
+      "form": "እንጀራ (ʾənǧära)",
       "language": "Tigrinya",
       "era": "unknown",
-      "note": "The English word is borrowed from Tigrinya (or Amharic), where it refers to the flatbread."
+      "note": "English injera is borrowed from Tigrinya or Amharic እንጀራ (ʾənǧära)."
     }
   ],
-  "culture": "Injera is a staple food in Ethiopia and is central to the dining process in Amhara society, serving a role similar to bread or rice in other parts of the world. It is a sour fermented flatbread with a slightly spongy texture, traditionally made from teff flour. In Ethiopian culture, injera is not only food but also serves as the plate itself, with various stews and dishes placed on top. It is typically stored in a traditional basket called a mesob. The word 'injera' is also known as 'taita' in Tigrinya.",
+  "culture": "Injera is a sour fermented pancake-like flatbread with a slightly spongy texture, traditionally made of teff flour. It is also known as taita, from Tigrinya ጣይታ (ṭayta). In Ethiopia injera is a staple, and it is central to the dining process in Amhara society, like bread or rice is elsewhere in the world; it is usually stored in a mesob. English borrowed the word from Tigrinya or Amharic እንጀራ (ʾənǧära). Tigrinya is an Ethio-Semitic language of the Afroasiatic family, spoken mainly by the Tigrinya and Tigrayan peoples, native to Eritrea and to the Tigray Region of Ethiopia.",
   "facts": [
     {
-      "text": "Injera is a sour fermented pancake-like flatbread with a slightly spongy texture, traditionally made of teff flour.",
+      "text": "English injera is borrowed from Tigrinya or Amharic እንጀራ (ʾənǧära).",
+      "source_url": "https://en.wiktionary.org/wiki/injera#English"
+    },
+    {
+      "text": "Injera is also known as taita, from Tigrinya ጣይታ (ṭayta).",
       "source_url": "https://en.wikipedia.org/wiki/Injera"
     },
     {
-      "text": "Injera is central to the dining process in Amhara society, like bread or rice is elsewhere in parts of the world, and is usually stored in a mesob.",
+      "text": "Injera is central to the dining process in Amhara society, like bread or rice is elsewhere in the world, and is usually stored in a mesob.",
       "source_url": "https://en.wikipedia.org/wiki/Injera"
     }
   ],
-  "related_english": [
-    "flatbread",
-    "teff",
-    "mesob"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — injera",
@@ -77,7 +77,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

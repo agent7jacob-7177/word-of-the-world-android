@@ -12,7 +12,8 @@
     "native_name": "日本語",
     "iso639_3": "jpn",
     "family_path": [
-      "Japonic"
+      "Japonic",
+      "Insular"
     ],
     "script": "Kanji, Hiragana, Katakana",
     "speakers_approx": "about 123 million"
@@ -30,27 +31,31 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "生きる (ikiru)",
+      "form": "生きる + 甲斐",
       "language": "Japanese",
       "era": "unknown",
-      "note": "Meaning 'to live, to exist'."
+      "note": "ikiru ('to live, to exist') + kai ('worth, value')."
     },
     {
       "stage": 2,
-      "form": "甲斐 (kai)",
+      "form": "生き甲斐",
       "language": "Japanese",
       "era": "unknown",
-      "note": "Meaning 'worth, value'. The kai changes to gai as an instance of rendaku (連濁)."
+      "note": "The kai changes to gai as an instance of rendaku (連濁)."
     }
   ],
-  "culture": "Ikigai is a Japanese concept defining the meaning of an individual's life, often described as a reason for being or a source of motivation. It is characterized by a sense of accomplishment and fulfillment derived from pursuing one's passions. These activities are perceived as spontaneous and undertaken willingly, making them personal and dependent on one's inner self rather than imposed externally. Psychologist Katsuya Inoue classifies ikigai into social forms accepted by society, non-social aspects like faith, and anti-social motivations arising from dark emotions. The concept emphasizes personal value and meaning in life.",
+  "culture": "生き甲斐 (ikigai), literally 'a reason for being', is a Japanese word for a reason for living or one's purpose, and a Japanese concept of an individual's definition of the meaning of their life. It joins ikiru, 'to live', and kai, 'worth', which becomes gai in the compound. Ikigai can be a sense of purpose in life as well as a source of motivation. According to a study by Michiko Kumano, feeling ikigai is usually the sense of accomplishment and fulfillment that follows when people pursue their passions. Psychologist Katsuya Inoue describes two aspects: the sources or objects that bring value or meaning to life, and the feeling that one's life has value because of them.",
   "facts": [
     {
-      "text": "Ikigai is a Japanese concept of an individual's definition of the meaning of their life.",
+      "text": "生き甲斐 combines 生きる (ikiru, 'to live, to exist') and 甲斐 (kai, 'worth, value'); kai becomes gai by rendaku.",
+      "source_url": "https://en.wiktionary.org/wiki/生き甲斐#Japanese"
+    },
+    {
+      "text": "Activities that generate the feeling of ikigai are not imposed on a person; they are perceived as spontaneous and undertaken willingly.",
       "source_url": "https://en.wikipedia.org/wiki/Ikigai"
     },
     {
-      "text": "Feeling ikigai is usually the sense of accomplishment and fulfillment that follows when people pursue their passions.",
+      "text": "Psychologist Katsuya Inoue classifies ikigai as social (such as volunteer and community activities), non-social (such as faith or self-discipline) and anti-social.",
       "source_url": "https://en.wikipedia.org/wiki/Ikigai"
     }
   ],
@@ -83,8 +88,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "ikigai",

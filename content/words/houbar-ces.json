@@ -4,7 +4,7 @@
   "transliteration": "houbař",
   "ipa": "[ˈɦou̯bar̝̊]",
   "part_of_speech": "noun",
-  "meaning": "mushroom picker, mushroomer",
+  "meaning": "A mushroom picker; a mushroomer.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -12,11 +12,13 @@
     "native_name": "čeština",
     "iso639_3": "ces",
     "family_path": [
+      "Indo-European",
+      "Slavic",
       "West Slavic",
       "Czech–Slovak"
     ],
     "script": "Latin",
-    "speakers_approx": "over 12 million"
+    "speakers_approx": "about 9.8 million"
   },
   "regions": [
     {
@@ -31,35 +33,32 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "houba",
+      "form": "houba + -ař",
       "language": "Czech",
       "era": "unknown",
-      "note": "Derived from the noun 'houba' (mushroom) combined with the agent suffix '-ař'."
+      "note": ""
     },
     {
       "stage": 2,
-      "form": "-ař",
-      "language": "Czech",
-      "era": "unknown",
-      "note": "The suffix '-ař' indicates a person associated with the root noun."
-    },
-    {
-      "stage": 3,
       "form": "houbař",
       "language": "Czech",
       "era": "unknown",
-      "note": "The modern compound word formed from the root and the suffix."
+      "note": ""
     }
   ],
-  "culture": "The term houbař belongs to the Czech language, a West Slavic language spoken by over 12 million people and serving as the official language of the Czech Republic. Czech is closely related to Slovak, with which it shares high mutual intelligibility. The language features a rich morphological system and flexible word order, with vocabulary influenced by Latin and German. The word houbař is constructed using standard Czech morphological processes, combining a noun root with a suffix to denote an agent or profession.",
+  "culture": "Houbař is the Czech word for a mushroom picker, or mushroomer. It is formed from houba and the suffix -ař. Its last letter, ř, stands for Czech's raised alveolar trill, a sound known to occur as a phoneme in only a few other languages. Czech is a West Slavic language of the Czech–Slovak group, written in Latin script, and the official language of the Czech Republic. It is closely related to Slovak, to the point of high mutual intelligibility, and its vocabulary has been extensively influenced by Latin and German.",
   "facts": [
     {
-      "text": "The word houbař means mushroom picker or mushroomer in Czech.",
+      "text": "Houbař is formed from houba plus the suffix -ař.",
       "source_url": "https://en.wiktionary.org/wiki/houbař#Czech"
     },
     {
-      "text": "The etymology of houbař is from houba plus the suffix -ař.",
-      "source_url": "https://en.wiktionary.org/wiki/houbař#Czech"
+      "text": "The letter ř in houbař represents Czech's raised alveolar trill, which is known to occur as a phoneme in only a few other languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Czech language"
+    },
+    {
+      "text": "Czech is closely related to Slovak, to the point of high mutual intelligibility, and to Polish to a lesser degree.",
+      "source_url": "https://en.wikipedia.org/wiki/Czech language"
     }
   ],
   "related_english": [
@@ -84,7 +83,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

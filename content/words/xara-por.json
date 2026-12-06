@@ -4,7 +4,7 @@
   "transliteration": "xará",
   "ipa": "/ʃaˈɾa/",
   "part_of_speech": "noun",
-  "meaning": "namesake (person with the same name as another); an informal term of address meaning bro, pal, or mate; a country ballet; something that has curly hair",
+  "meaning": "Namesake (a person with the same name as another).",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -35,36 +35,33 @@
       "form": "xe rera",
       "language": "Old Tupi",
       "era": "unknown",
-      "note": "Meaning 'my name'."
+      "note": "Meaning “my name”. The etymology is uncertain: the source may instead be Old Tupi xe rapixara (“my colleague”)."
     },
     {
       "stage": 2,
-      "form": "xe rapixara",
-      "language": "Old Tupi",
+      "form": "xará",
+      "language": "Portuguese",
       "era": "unknown",
-      "note": "Meaning 'my colleague'."
+      "note": ""
     }
   ],
-  "culture": "The word xará is used in Brazilian Portuguese to refer to a namesake, someone who shares the same name as another person. It also functions as a slang term of address for a friend, similar to 'bro' or 'mate'. The term is believed to have been borrowed from Old Tupi, either from 'xe rera' meaning 'my name' or 'xe rapixara' meaning 'my colleague'. Portuguese is a Western Romance language with approximately 267 million native speakers and is the official language of eight countries, including Brazil, Portugal, Angola, and Mozambique. It is the most widely spoken language in the Southern Hemisphere and retains some Celtic phonology while incorporating loanwords from various languages including Amerindian sources.",
+  "culture": "Xará is a Brazilian Portuguese word for a namesake, a person with the same name as another. In Brazilian slang it is also an informal term of address, like \"bro\", \"pal\" or \"mate\". Its origin is uncertain: it was borrowed from Old Tupi, either from xe rera, \"my name\", or from xe rapixara, \"my colleague\". Portuguese is a Western Romance language with approximately 267 million native speakers, the most widely spoken language in the Southern Hemisphere. Its vocabulary is derived largely from Latin, but also includes numerous loanwords from Celtic, Germanic, Arabic, African, Amerindian, and Asian languages.",
   "facts": [
     {
-      "text": "Portuguese is a Western Romance language from the Indo-European language family with approximately 267 million native speakers.",
-      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
-    },
-    {
-      "text": "It is the official language of eight countries: Portugal, Brazil, Angola, Mozambique, Cape Verde, Guinea-Bissau, São Tomé and Príncipe, and Timor-Leste.",
-      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
-    },
-    {
-      "text": "The etymology of xará is uncertain, either borrowed from Old Tupi xe rera ('my name') or xe rapixara ('my colleague').",
+      "text": "The etymology of xará is uncertain: it was borrowed from Old Tupi, either from xe rera (\"my name\") or from xe rapixara (\"my colleague\").",
       "source_url": "https://en.wiktionary.org/wiki/xará#Portuguese"
+    },
+    {
+      "text": "In Brazilian slang, xará is also an informal term of address, like \"bro\", \"pal\" or \"mate\".",
+      "source_url": "https://en.wiktionary.org/wiki/xará#Portuguese"
+    },
+    {
+      "text": "Portuguese vocabulary is derived largely from Latin, but also includes numerous loanwords from Celtic, Germanic, Arabic, African, Amerindian, and Asian languages.",
+      "source_url": "https://en.wikipedia.org/wiki/Portuguese language"
     }
   ],
   "related_english": [
-    "namesake",
-    "bro",
-    "pal",
-    "mate"
+    "namesake"
   ],
   "sources": [
     {
@@ -84,7 +81,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

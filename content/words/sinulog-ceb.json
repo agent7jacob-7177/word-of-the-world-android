@@ -9,10 +9,13 @@
   "example": null,
   "language": {
     "name": "Cebuano",
-    "native_name": "Bisayâ",
+    "native_name": "Sinugboanon",
     "iso639_3": "ceb",
     "family_path": [
-      "Austronesian"
+      "Austronesian",
+      "Malayo-Polynesian",
+      "Philippine",
+      "Bisayan"
     ],
     "script": "Latin",
     "speakers_approx": "about 20 million"
@@ -33,36 +36,32 @@
       "form": "sulog",
       "language": "Cebuano",
       "era": "unknown",
-      "note": "The root word meaning current or stream."
+      "note": ""
     },
     {
       "stage": 2,
       "form": "sinulog",
       "language": "Cebuano",
       "era": "unknown",
-      "note": "Formed by adding the suffix -in- to sulog, indicating the action of mimicking the current."
+      "note": "From sulog + -in-. The dance's footwork is said to be a mimicry of sea currents."
     }
   ],
-  "culture": "The word sinulog refers to a dance whose footwork mimics sea currents, performed during the Sinulog Festival in Cebu. This annual event, held on the third Sunday of January, is a major cultural and religious celebration honoring the Santo Niño. It is considered one of the largest festivals in the Philippines, attracting millions of attendees to Cebu City for street parties and religious processions. The dance itself is often performed by candle vendors who brandish candles while reciting prayers, linking the movement of the dance to the flow of water and spiritual devotion.",
+  "culture": "Sinulog is a Cebuano word for a dance, often performed by candle vendors in Cebu, in which the dancers brandish candles in the air while dancing and reciting a prayer. The word is formed from sulog with the infix -in-, and the dance's footwork is said to mimic sea currents. As a verb it means to perform this dance, or to have a candle blessed this way. The name is also that of the Sinulog Festival, held every third Sunday of January in Cebu province with Cebu City at its centre. It is the core of the country's Santo Niño Christian celebrations and one of the largest cultural and religious celebrations in the Philippines; the 2026 festival drew over 5.2 million attendees.",
   "facts": [
     {
-      "text": "The Sinulog Festival is an annual Filipino cultural and religious festival held on the third Sunday of January in Cebu province, with the center of activities being in Cebu City.",
+      "text": "The sinulog dance's footwork is said to be a mimicry of sea currents.",
+      "source_url": "https://en.wiktionary.org/wiki/sinulog#Cebuano"
+    },
+    {
+      "text": "The Sinulog Festival is held on the third Sunday of January in Cebu province, with Cebu City at the centre of activities, and is the core of Santo Niño Christian celebrations in the Philippines.",
       "source_url": "https://en.wikipedia.org/wiki/Sinulog"
     },
     {
-      "text": "Cebuano is an Austronesian language spoken in the southern Philippines by the Visayan people, and other ethnic groups as a secondary language.",
-      "source_url": "https://en.wikipedia.org/wiki/Cebuano language"
-    },
-    {
-      "text": "The dance's footwork is said to be a mimicry of sea currents.",
-      "source_url": "https://en.wiktionary.org/wiki/sinulog#Cebuano"
+      "text": "The 2026 Sinulog Festival attracted over 5.2 million attendees.",
+      "source_url": "https://en.wikipedia.org/wiki/Sinulog"
     }
   ],
-  "related_english": [
-    "sinulog dance",
-    "Santo Niño festival",
-    "Cebuano language"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — sinulog",
@@ -87,7 +86,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

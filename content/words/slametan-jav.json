@@ -12,7 +12,8 @@
     "native_name": "Basa Jawa",
     "iso639_3": "jav",
     "family_path": [
-      "Austronesian"
+      "Austronesian",
+      "Malayo-Polynesian"
     ],
     "script": "Javanese",
     "speakers_approx": "over 68 million"
@@ -33,36 +34,39 @@
       "form": "salam",
       "language": "Arabic",
       "era": "unknown",
-      "note": "Refers to a peaceful state of equanimity, in which nothing will happen."
+      "note": ""
     },
     {
       "stage": 2,
       "form": "slamet",
       "language": "Javanese",
       "era": "unknown",
-      "note": "Derived from the Arabic word salam."
+      "note": "From Arabic salam; refers to a peaceful state of equanimity, in which nothing will happen."
     },
     {
       "stage": 3,
       "form": "ꦱ꧀ꦭꦩꦼꦠꦤ꧀",
       "language": "Javanese",
       "era": "unknown",
-      "note": "Formed by affixing -n to slamet."
+      "note": "Formed from slamet with the affix -n."
     }
   ],
-  "culture": "The slametan is a communal feast from Java that symbolizes the social unity of those participating in it. Clifford Geertz identified it as the core ritual in Javanese religion, particularly within the abangan variant. The feast is common among the Javanese, Sundanese, and Madurese people. It can be held to celebrate almost any occurrence, including birth, marriage, death, moving to a new house, or healing from illnesses. The ceremony takes its name from the Javanese word slamet, which refers to a peaceful state of equanimity. The host intends this peace for both himself and his guests by experiencing the egalitarian structure of the feast and receiving petitions of supernatural protection from spirits.",
+  "culture": "The slametan (also selametan, slamatan or selamatan) is a communal feast from Java that symbolises the social unity of those taking part. It is common among the closely related Javanese, Sundanese and Madurese peoples, and Clifford Geertz considered it the core ritual of Javanese religion, in particular its abangan variant. A slametan can be held for almost any occasion: birth, circumcision, marriage, death, moving house, a long journey or healing from illness. It takes its name from the Javanese word slamet, from Arabic salam, a peaceful state of equanimity in which nothing will happen, which the host wishes for himself and his guests.",
   "facts": [
     {
-      "text": "The slametan is a communal feast from Java that symbolizes the social unity of those participating in it.",
+      "text": "Geertz sorted slametans into four types: life crises, events of the Islamic calendar, the bersih désa (“cleaning of the village”), and irregular occasions such as a long trip or a change of name.",
       "source_url": "https://en.wikipedia.org/wiki/Slametan"
     },
     {
-      "text": "Clifford Geertz considered the slametan the core ritual in Javanese religion, in particular the abangan variant.",
+      "text": "In Geertz's fieldwork in Mojokuto in the 1950s, a slametan cost from 3 to 5,000 Indonesian rupiahs, depending on the type and the host's relative wealth.",
       "source_url": "https://en.wikipedia.org/wiki/Slametan"
+    },
+    {
+      "text": "Javanese is the largest of the Austronesian languages by number of native speakers, with more than 68 million.",
+      "source_url": "https://en.wikipedia.org/wiki/Javanese language"
     }
   ],
   "related_english": [
-    "communal feast",
     "slametan"
   ],
   "sources": [
@@ -89,7 +93,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "Moien",
   "ipa": "[ˈmoɪ̯.ən]",
   "part_of_speech": "interjection",
-  "meaning": "hi, hello, good morning, good day",
+  "meaning": "A greeting: hi, hello, good morning, good day.",
   "literal_meaning": "morning",
   "example": null,
   "language": {
@@ -12,7 +12,10 @@
     "native_name": "Lëtzebuergesch",
     "iso639_3": "ltz",
     "family_path": [
+      "Indo-European",
+      "Germanic",
       "West Germanic",
+      "Central German",
       "Moselle Franconian"
     ],
     "script": "Latin",
@@ -34,41 +37,42 @@
       "form": "morgan",
       "language": "Old High German",
       "era": "unknown",
-      "note": "The source traces the word back to Old High German morgan, meaning 'morning'."
+      "note": "Meaning 'morning'."
     },
     {
       "stage": 2,
       "form": "Muerjen",
       "language": "Luxembourgish",
-      "era": "dated",
-      "note": "The modern word is a contraction of the dated Luxembourgish form Muerjen."
+      "era": "unknown",
+      "note": "A form now dated; Moien is a contraction of it."
     },
     {
       "stage": 3,
       "form": "Moien",
       "language": "Luxembourgish",
-      "era": "modern",
-      "note": "The current form is the only native word in Luxembourgish containing the diphthong [oɪ̯], which is otherwise restricted to loanwords."
+      "era": "unknown",
+      "note": "Akin to German Morgen, Dutch morgen and English morn."
     }
   ],
-  "culture": "Moien serves as a versatile greeting in Luxembourg, functioning as both a specific reference to the morning and a general salutation usable throughout the day. This dual usage reflects the practical nature of daily interaction in the Grand Duchy of Luxembourg, where the language holds the status of the national language alongside French and German. The word is linguistically distinctive because it is the only native Luxembourgish word to contain the diphthong [oɪ̯], a sound otherwise found primarily in loanwords from German or English. This unique phonetic feature highlights the specific evolution of Luxembourgish within the West Germanic language group, distinguishing it from its neighbors while maintaining its identity as a standardized national language.",
+  "culture": "Moien is the everyday Luxembourgish greeting, used to say hi, hello, good morning or good day; on its own it also means morning. It is a contraction of the dated word Muerjen, from Old High German morgan, “morning”, and is akin to German Morgen, Dutch morgen and English morn. It is the only native Luxembourgish word with the diphthong [oɪ̯], which otherwise appears only in loanwords from German or English. Luxembourgish is a West Germanic language spoken mainly in Luxembourg, where it is the national language and one of three official languages along with German and French. About 400,000 people speak it worldwide.",
   "facts": [
     {
-      "text": "Moien is a contraction of the dated Luxembourgish word Muerjen, which comes from the Old High German word morgan meaning 'morning'.",
+      "text": "Moien is a contraction of the dated Luxembourgish word Muerjen, from Old High German morgan, “morning”; it is akin to German Morgen, Dutch morgen and English morn.",
       "source_url": "https://en.wiktionary.org/wiki/Moien#Luxembourgish"
     },
     {
-      "text": "Moien is the only native word in Luxembourgish that contains the diphthong [oɪ̯], a sound otherwise restricted to loanwords from German or English.",
+      "text": "Moien is the only native Luxembourgish word containing the diphthong [oɪ̯], which is otherwise restricted to loanwords from German or English.",
       "source_url": "https://en.wiktionary.org/wiki/Moien#Luxembourgish"
     },
     {
-      "text": "Luxembourgish is spoken mainly in Luxembourg, where it is the national language, and has approximately 400,000 speakers worldwide.",
+      "text": "Luxembourgish, German and French are the three official languages of Luxembourg; Luxembourgish is the national language.",
       "source_url": "https://en.wikipedia.org/wiki/Luxembourgish"
     }
   ],
   "related_english": [
-    "morning",
+    "hi",
     "hello",
+    "good morning",
     "good day"
   ],
   "sources": [
@@ -89,7 +93,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

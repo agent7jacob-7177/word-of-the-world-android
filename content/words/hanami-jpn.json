@@ -30,33 +30,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "花",
+      "form": "花 + 見",
       "language": "Japanese",
       "era": "unknown",
-      "note": "The word for flower."
+      "note": "Compound of 花 (hana, 'flower') + 見 (mi, 'seeing, viewing')."
     },
     {
       "stage": 2,
-      "form": "見",
+      "form": "花見",
       "language": "Japanese",
       "era": "unknown",
-      "note": "The word for seeing or viewing."
+      "note": ""
     }
   ],
-  "culture": "Hanami is a traditional Japanese custom centered on the enjoyment of the transient beauty of flowers, particularly the cherry blossoms (sakura). This practice involves gathering in parks for outdoor parties beneath the trees, both during the day and at night, a nighttime variation known as yozakura. The blossoms appear across Japan from late March to early May, with an earlier bloom in Okinawa, and their short lifespan of one to two weeks is tracked by the Japan Meteorological Agency's blossom forecast. While modern hanami often features lively gatherings, an older form called umemi focuses on plum blossoms and is popular among older generations for its calmer atmosphere. The term can also be replaced by the Sino-Japanese kan'ō in festival contexts.",
+  "culture": "花見 (hanami), 'flower viewing', is a compound of 花 (hana, 'flower') and 見 (mi, 'seeing, viewing'). It is the Japanese traditional custom of enjoying the transient beauty of flowers, which almost always means cherry blossoms (sakura) or, less often, plum blossoms. In modern Japan, hanami mostly means an outdoor party beneath the cherry trees, by day or at night; hanami at night is called yozakura. Cherry trees bloom all over Japan from the end of March to early May, and on Okinawa around the second week of January, and the blossom forecast announced each year by the Japan Meteorological Agency is watched carefully because the blossoms only last a week or two. An older form, umemi, is the viewing of plum blossoms.",
   "facts": [
     {
-      "text": "Hanami is the Japanese traditional custom of enjoying the transient beauty of flowers, which almost always means those of the cherry or, less frequently, plum trees.",
+      "text": "Hanami at night is called yozakura, 'night cherry blossom'; in places such as Ueno Park temporary paper lanterns are hung for it.",
       "source_url": "https://en.wikipedia.org/wiki/Hanami"
     },
     {
       "text": "The blossom forecast is announced each year by the Japan Meteorological Agency and watched carefully by those planning hanami, as the blossoms only last a week or two.",
       "source_url": "https://en.wikipedia.org/wiki/Hanami"
+    },
+    {
+      "text": "Umemi, plum-blossom viewing, is popular among older people because it is calmer than the sakura parties, which can be very crowded and noisy.",
+      "source_url": "https://en.wikipedia.org/wiki/Hanami"
     }
   ],
   "related_english": [
-    "flower viewing",
-    "cherry blossom viewing"
+    "flower viewing"
   ],
   "sources": [
     {
@@ -82,7 +85,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

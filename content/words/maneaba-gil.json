@@ -4,20 +4,21 @@
   "transliteration": "maneaba",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "traditional meeting house",
+  "meaning": "A traditional meeting house.",
   "literal_meaning": "meeting house",
   "example": null,
   "language": {
     "name": "Gilbertese",
-    "native_name": "te taetae ni Kiribati",
+    "native_name": "taetae ni Kiribati",
     "iso639_3": "gil",
     "family_path": [
       "Austronesian",
+      "Malayo-Polynesian",
       "Oceanic",
       "Micronesian"
     ],
     "script": "Latin",
-    "speakers_approx": "unknown"
+    "speakers_approx": "about 120,000"
   },
   "regions": [
     {
@@ -32,30 +33,29 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "maneapa",
-      "language": "Tuvaluan",
+      "form": "maneaba",
+      "language": "Gilbertese",
       "era": "unknown",
-      "note": "A cognate form found in the related Tuvaluan language."
+      "note": "Compare Tuvaluan maneapa."
     }
   ],
-  "culture": "A maneaba is a traditional centre of tribal and national governance in Kiribati, serving as the heart of village life. These structures are typically built with a high coconut wood roof supported by coral, held together with coconut string, and thatched with pandanus leaves. The entire community participates in the construction, and every aspect of the building holds both symbolic and practical significance. The maneaba fulfills a cultural role similar to that of a Polynesian marae. In the neighboring islands of Tuvalu, the equivalent structure is called a maneapa or ahiga, a shared name resulting from the historical union of Kiribati and Tuvalu as the British crown colony of the Gilbert and Ellice Islands. The national parliament of Kiribati is known as the Maneaba ni Maungatabu, or 'Maneaba of the Sacred Mountain'.",
+  "culture": "A maneaba, literally 'meeting house', is a traditional centre of tribal and national governance in Kiribati. It is typically a structure with a high coconut wood roof supported by coral, held together with coconut string and thatched with pandanus leaves. The whole community is involved in its construction, and every aspect of the maneaba has a symbolic as well as a practical function. It serves a similar cultural role to a Polynesian marae. In neighbouring Tuvalu, once the Ellice Islands, the meeting house is called the maneapa or ahiga, a shared name that comes from the two countries having been the British crown colony of the Gilbert and Ellice Islands. The House of Assembly of Kiribati is called the Maneaba ni Maungatabu, 'Maneaba of the Sacred Mountain'.",
   "facts": [
     {
-      "text": "A maneaba is a traditional centre of tribal and national governance in Kiribati.",
+      "text": "The House of Assembly or Government of Kiribati is referred to as the Maneaba ni Maungatabu, literally 'Maneaba of the Sacred Mountain'.",
       "source_url": "https://en.wikipedia.org/wiki/Maneaba"
     },
     {
-      "text": "The Kiribati language, also known as Gilbertese, is an Austronesian language spoken mainly in Kiribati and belongs to the Micronesian branch of the Oceanic languages.",
-      "source_url": "https://en.wikipedia.org/wiki/Kiribati language"
+      "text": "A maneaba typically has a high coconut wood roof supported by coral, held together with coconut string and thatched with pandanus leaves.",
+      "source_url": "https://en.wikipedia.org/wiki/Maneaba"
     },
     {
-      "text": "The word Kiribati is the local adaptation of the European name 'Gilberts' to Gilbertese phonology.",
+      "text": "The official name of the language is te taetae ni Kiribati, 'the Gilbertese language', but its common name is te taetae n aomata, 'the language of the people'.",
       "source_url": "https://en.wikipedia.org/wiki/Kiribati language"
     }
   ],
   "related_english": [
-    "meeting house",
-    "community hall"
+    "meeting house"
   ],
   "sources": [
     {
@@ -81,7 +81,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

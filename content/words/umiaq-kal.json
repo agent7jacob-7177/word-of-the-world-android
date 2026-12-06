@@ -4,16 +4,17 @@
   "transliteration": "umiaq",
   "ipa": "/umiaq/",
   "part_of_speech": "noun",
-  "meaning": "a woman's boat",
+  "meaning": "A woman's boat: the umiak, a type of open skin boat.",
   "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Greenlandic",
-    "native_name": "Kalaallisut",
+    "native_name": "kalaallisut",
     "iso639_3": "kal",
     "family_path": [
+      "Eskimo-Aleut",
       "Eskimoan",
-      "Eskaleut"
+      "Inuit"
     ],
     "script": "Latin",
     "speakers_approx": "about 57,000"
@@ -51,25 +52,28 @@
       "note": "Modern form meaning 'a woman's boat'."
     }
   ],
-  "culture": "The umiaq is a traditional open skin boat used by Inuit and Yupik peoples across coastal regions from Siberia to Greenland. Historically, it was essential for summer activities, facilitating the transport of people and possessions to seasonal hunting grounds and aiding in the hunting of whales and walrus. While often propelled by oars or paddles, the vessel could also utilize sails, sometimes crafted from seal intestines, or later, outboard motors. Its design, lacking a keel, meant it could not be used for tacking with sails. In Greenlandic, the term specifically denotes a woman's boat, reflecting the linguistic precision of the language regarding this cultural artifact.",
+  "culture": "Umiaq is the Greenlandic word for 'a woman's boat', the umiak: a type of open skin boat used by the Yupik and Inuit and originally found in all coastal areas from Siberia to Greenland. First used in Thule times, it was traditionally used in summer to move people and possessions to seasonal hunting grounds and to hunt whales and walrus. It was usually propelled by oars (women) or paddles (men), but sails, sometimes made from seal intestines, were also used, and in the 20th century outboard motors. Because the umiak has no keel, its sails cannot be used for tacking. The word goes back to Proto-Eskimo *umi(r)a-, 'large skin-boat'.",
   "facts": [
     {
-      "text": "The umiaq is a type of open skin boat used by the Yupik and Inuit, originally found in all coastal areas from Siberia to Greenland.",
+      "text": "The umiak, or umiaq, is a type of open skin boat used by the Yupik and Inuit, and was originally found in all coastal areas from Siberia to Greenland.",
       "source_url": "https://en.wikipedia.org/wiki/Umiak"
+    },
+    {
+      "text": "The umiak was usually propelled by oars (women) or paddles (men); sails, sometimes made from seal intestines, were also used.",
+      "source_url": "https://en.wikipedia.org/wiki/Umiak"
+    },
+    {
+      "text": "Umiaq comes from Proto-Inuit *umia- ('large skin-boat, owner of big boat'), from Proto-Eskimo *umi(r)a- ('large skin-boat').",
+      "source_url": "https://en.wiktionary.org/wiki/umiaq#Greenlandic"
     },
     {
       "text": "Greenlandic is the sole official language of Greenland, with about 57,000 native speakers as of 2025.",
       "source_url": "https://en.wikipedia.org/wiki/Greenlandic language"
-    },
-    {
-      "text": "In Greenlandic, umiaq is defined as a woman's boat.",
-      "source_url": "https://en.wiktionary.org/wiki/umiaq#Greenlandic"
     }
   ],
   "related_english": [
     "umiak",
-    "skin boat",
-    "open boat"
+    "skin boat"
   ],
   "sources": [
     {
@@ -95,7 +99,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

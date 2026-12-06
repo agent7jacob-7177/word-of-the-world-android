@@ -4,15 +4,17 @@
   "transliteration": "kathakaḷi",
   "ipa": "/kɐt̪(ʰ)ɐɡɐɭi/",
   "part_of_speech": "noun",
-  "meaning": "Kathakali, a major form of Indian classical dance that originated in Kerala",
-  "literal_meaning": "Story play",
+  "meaning": "A major form of Indian classical dance that originated in Kerala.",
+  "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Malayalam",
     "native_name": "മലയാളം",
     "iso639_3": "mal",
     "family_path": [
-      "Dravidian"
+      "Dravidian",
+      "Southern",
+      "Tamil–Malayalam"
     ],
     "script": "Malayalam",
     "speakers_approx": "about 37 million"
@@ -30,20 +32,20 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "കഥ",
+      "form": "കഥ (katha) + കളി (kaḷi)",
       "language": "Malayalam",
       "era": "unknown",
-      "note": "The first component of the compound, meaning 'story' or 'play'."
+      "note": ""
     },
     {
       "stage": 2,
-      "form": "കളി",
+      "form": "കഥകളി",
       "language": "Malayalam",
       "era": "unknown",
-      "note": "The second component of the compound, meaning 'play' or 'performance'."
+      "note": ""
     }
   ],
-  "culture": "Kathakali is a traditional form of Indian Classical Dance native to the Malayalam-speaking state of Kerala. It is considered one of the most complex forms of Indian theatre, historically performed in royal courts and during festivals in temples. The performance utilizes the navarasas from the Natya Shastra text, authored by sage Bharata, and features unique makeup and costumes. It is closely related to Koodiyattam, an ancient Sanskrit theatre artform recognized by UNESCO. The art form is almost entirely practiced by the Malayali people, who are native to Kerala and the union territories of Lakshadweep and Puducherry.",
+  "culture": "Kathakali (കഥകളി), a compound of katha and kaḷi, is a traditional form of Indian classical dance and one of the most complex forms of Indian theatre. It is native to the Malayalam-speaking state of Kerala and is almost entirely practised by the Malayali people. It is a play of verses, called Kathakali literature or Attakatha, and was historically performed mainly in royal courts and during temple festivals. Performances use the navarasas from the Natya Shastra, and the makeup and costumes are unique and large. Kathakali is closely related to Koodiyattam, an older theatre artform of Kerala recognised by UNESCO.",
   "facts": [
     {
       "text": "Kathakali is a traditional form of Indian Classical Dance, and one of the most complex forms of Indian theatre.",
@@ -63,9 +65,7 @@
     }
   ],
   "related_english": [
-    "Kathakali",
-    "Indian classical dance",
-    "story play"
+    "Kathakali"
   ],
   "sources": [
     {
@@ -91,7 +91,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

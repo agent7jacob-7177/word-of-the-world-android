@@ -4,14 +4,15 @@
   "transliteration": "ujamaa",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "brotherhood; socialism",
-  "literal_meaning": null,
+  "meaning": "Socialism; in particular the socialist ideology behind Julius Nyerere's development policies in Tanzania.",
+  "literal_meaning": "fraternity; from u- '-ness' + jamaa 'family'",
   "example": null,
   "language": {
     "name": "Swahili",
     "native_name": "Kiswahili",
     "iso639_3": "swh",
     "family_path": [
+      "Niger–Congo",
       "Atlantic–Congo",
       "Bantu"
     ],
@@ -37,49 +38,42 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "jamaa",
+      "form": "u- + jamaa",
       "language": "Swahili",
       "era": "unknown",
-      "note": "From u- (“-ness”) + jamaa (“family”)."
+      "note": "u- '-ness' + jamaa 'family'."
     },
     {
       "stage": 2,
-      "form": "u-",
-      "language": "Swahili",
-      "era": "unknown",
-      "note": "The prefix indicating '-ness' or a state of being."
-    },
-    {
-      "stage": 3,
       "form": "ujamaa",
       "language": "Swahili",
       "era": "unknown",
-      "note": "The modern word formed by combining the prefix and root, meaning brotherhood or familyhood."
+      "note": ""
     }
   ],
-  "culture": "Ujamaa is a socialist ideology that formed the basis of Julius Nyerere's social and economic development policies in Tanzania after it gained independence from the United Kingdom in 1961. More broadly, the term may mean cooperative economics, defined as local people cooperating with each other to provide for the essentials of living, or building and maintaining businesses to profit from them together. In 1965, activist Maulana Karenga adopted the idea of ujamaa as one of seven principles (Nguzo Saba), which became the focus of the new holiday Kwanzaa a year later. Swahili, the language in which this term originates, is a Bantu language originally spoken by the Swahili people primarily in Tanzania, Kenya, and Mozambique. It serves as a lingua franca in the East African region and is one of the working languages of the African Union.",
+  "culture": "Ujamaa is a Swahili word for brotherhood and for socialism, formed from u-, '-ness', and jamaa, 'family'; Wikipedia renders it literally as 'fraternity'. It is the name of the socialist ideology that formed the basis of Julius Nyerere's social and economic development policies in Tanzania after independence from the United Kingdom in 1961. More broadly, ujamaa may mean cooperative economics: local people cooperating to provide for the essentials of living. In 1965 activist Maulana Karenga adopted ujamaa as one of the seven principles (Nguzo Saba) that became the focus of the new holiday Kwanzaa a year later.",
   "facts": [
     {
       "text": "Ujamaa is a socialist ideology that formed the basis of Julius Nyerere's social and economic development policies in Tanzania after it gained independence from the United Kingdom in 1961.",
       "source_url": "https://en.wikipedia.org/wiki/Ujamaa"
     },
     {
-      "text": "Swahili is a Bantu language originally spoken by the Swahili people, who are found primarily in Tanzania, Kenya, and Mozambique along the East African coast.",
-      "source_url": "https://en.wikipedia.org/wiki/Swahili"
-    },
-    {
-      "text": "Estimates of the number of Swahili speakers, including both native and second-language speakers, generally range from 40 million to 200 million.",
-      "source_url": "https://en.wikipedia.org/wiki/Swahili"
+      "text": "Ujamaa is formed from the Swahili prefix u- ('-ness') and jamaa ('family').",
+      "source_url": "https://en.wiktionary.org/wiki/ujamaa#Swahili"
     },
     {
       "text": "Activist Maulana Karenga adopted the idea of ujamaa as one of seven principles (Nguzo Saba) in 1965, which formed the focus of the new holiday Kwanzaa a year later.",
       "source_url": "https://en.wikipedia.org/wiki/Ujamaa"
+    },
+    {
+      "text": "The United Nations declared 7 July Swahili Language Day, the date Julius Nyerere adopted Swahili as a unifying language for Tanganyikan independence struggles.",
+      "source_url": "https://en.wikipedia.org/wiki/Swahili"
     }
   ],
   "related_english": [
-    "brotherhood",
     "socialism",
-    "cooperative economics"
+    "brotherhood",
+    "fraternity"
   ],
   "sources": [
     {
@@ -105,8 +99,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "ujamaa",

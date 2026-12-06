@@ -4,7 +4,7 @@
   "transliteration": "anansi",
   "ipa": "/aˈnansi/",
   "part_of_speech": "noun",
-  "meaning": "spider; (idiomatic, figuratively) pins and needles, state of being asleep (said of limbs)",
+  "meaning": "A spider (the animal).",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -12,8 +12,9 @@
     "native_name": "Sranantongo",
     "iso639_3": "srn",
     "family_path": [
-      "Creole",
-      "English-based"
+      "English Creole",
+      "Atlantic",
+      "Suriname"
     ],
     "script": "Latin",
     "speakers_approx": "about 519,600"
@@ -31,45 +32,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "anse",
+      "form": "ananse",
       "language": "Akan",
       "era": "unknown",
-      "note": "From Akan, Twi Akan, and Awutu ananse meaning spider."
+      "note": "Meaning 'spider'; the same form is given for Twi Akan and Awutu, alongside Abron ànãnzi ('spider')."
     },
     {
       "stage": 2,
-      "form": "ànãnzi",
-      "language": "Abron",
-      "era": "unknown",
-      "note": "From Abron ànãnzi meaning spider."
-    },
-    {
-      "stage": 3,
       "form": "anansi",
       "language": "Sranan Tongo",
       "era": "unknown",
-      "note": "Adopted into Sranan Tongo, with comparison to Maroon Spirit Language nãsi."
+      "note": "Compare Maroon Spirit Language nãsi ('spider')."
     }
   ],
-  "culture": "Anansi is a prominent figure in Akan religion and folklore, originating from the Akan people of present-day southern Ghana. He is a trickster character associated with stories, wisdom, knowledge, wit, and cunning, often depicted as a spider. His tales were spread to the Americas via the Atlantic slave trade, influencing West African, African-American, and Caribbean folklore. In Sranan Tongo, the word retains this connection to the trickster, reflecting the cultural heritage of Afro-Surinamese speakers who developed the language among enslaved Africans from Central and West Africa. The term is used both literally for the animal and idiomatically to describe the sensation of pins and needles or being asleep.",
+  "culture": "Anansi is the Sranan Tongo word for a spider, and it also appears in the idiom for pins and needles, when a limb has fallen asleep. It comes from Akan ananse, meaning 'spider'. Anansi is also a character in Akan religion and folklore, associated with stories, wisdom, knowledge, wit, cunning and trickery, and most commonly depicted as a spider. As a trickster he is one of the most important characters of West African, African-American and Caribbean folklore, and the spider tales were spread to the Americas via the Atlantic slave trade. Sranan Tongo itself developed among Afro-Surinamese, enslaved Africans from Central and West Africa, after contact with English planters from 1651 to 1667.",
   "facts": [
     {
-      "text": "Sranan Tongo is an English-based creole language from Suriname, spoken by 519,600 people as a first or second language.",
-      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
+      "text": "In Sranan Tongo, anansi is also used idiomatically for pins and needles, the state of a limb being asleep.",
+      "source_url": "https://en.wiktionary.org/wiki/anansi#Sranan Tongo"
     },
     {
-      "text": "Anansi is a character in Akan folklore associated with stories, wisdom, knowledge, wit, and trickery, most commonly depicted as a spider.",
+      "text": "Anansi is best known in folklore for outsmarting and triumphing over more powerful opponents through cunning, creativity and wit.",
       "source_url": "https://en.wikipedia.org/wiki/Anansi"
     },
     {
-      "text": "The word anansi in Sranan Tongo comes from Akan, Twi Akan, Awutu ananse, and Abron ànãnzi, all meaning spider.",
-      "source_url": "https://en.wiktionary.org/wiki/anansi#Sranan Tongo"
+      "text": "Sranan Tongo is an English-based creole from Suriname, where it is the first or second language for 519,600 people; it is considered both an unofficial national language and a lingua franca.",
+      "source_url": "https://en.wikipedia.org/wiki/Sranan Tongo"
     }
   ],
   "related_english": [
-    "spider",
-    "pins and needles",
-    "Anansi"
+    "spider"
   ],
   "sources": [
     {
@@ -95,7 +87,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

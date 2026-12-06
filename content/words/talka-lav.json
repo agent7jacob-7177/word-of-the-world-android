@@ -4,7 +4,7 @@
   "transliteration": "talka",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "joint work, help, assistance",
+  "meaning": "Joint work.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -35,7 +35,7 @@
       "form": "*tolkaʔ",
       "language": "Proto-Balto-Slavic",
       "era": "unknown",
-      "note": "The word is derived from the Proto-Balto-Slavic root *tolkaʔ, with cognates in Lithuanian and Polish."
+      "note": "Cognate with Lithuanian talkà and Polish tłoka."
     },
     {
       "form": "talka",
@@ -45,21 +45,23 @@
       "stage": 2
     }
   ],
-  "culture": "In Latvia, the concept of talka refers to traditional joint work or communal assistance, reflecting a strong cultural value of cooperation and mutual support within communities. This practice has historical roots in rural life, where neighbors would gather to help each other with tasks such as harvesting crops or building structures. The term underscores the importance of collective effort and social solidarity in Latvian society. Latvian is an East Baltic language spoken primarily in Latvia, where it serves as the official language. It is also recognized as one of the official languages of the European Union. The language has a rich literary tradition, with its first printed appearance in the mid-16th century. Today, it is spoken by approximately 1.5 million native speakers in Latvia, with smaller communities abroad.",
+  "culture": "Talka is a Latvian noun meaning joint work; Wiktionary also gives the senses help and assistance. It comes from Proto-Balto-Slavic *tolkaʔ and has cognates in neighbouring languages: Lithuanian talkà and Polish tłoka. Latvian, also known as Lettish, is an East Baltic language of the Indo-European family, the official language of Latvia and one of the official languages of the European Union. There are about 1.5 million native Latvian speakers in Latvia and 100,000 abroad. As a Baltic language, Latvian is most closely related to Lithuanian.",
   "facts": [
     {
-      "text": "Talka is a Latvian word meaning joint work, help, or assistance.",
+      "text": "Talka comes from Proto-Balto-Slavic *tolkaʔ and is cognate with Lithuanian talkà and Polish tłoka.",
       "source_url": "https://en.wiktionary.org/wiki/talka#Latvian"
     },
     {
-      "text": "The word talka is derived from the Proto-Balto-Slavic *tolkaʔ and is cognate with Lithuanian talkà and Polish tłoka.",
+      "text": "Besides joint work, Wiktionary gives talka the senses help and assistance.",
       "source_url": "https://en.wiktionary.org/wiki/talka#Latvian"
+    },
+    {
+      "text": "Latvian first appeared in print in 1544, with the Lord's Prayer in Sebastian Münster's Cosmographia universalis, in the Latin script.",
+      "source_url": "https://en.wikipedia.org/wiki/Latvian language"
     }
   ],
   "related_english": [
-    "joint work",
-    "communal labor",
-    "mutual aid"
+    "joint work"
   ],
   "sources": [
     {
@@ -79,7 +81,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

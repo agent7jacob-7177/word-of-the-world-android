@@ -2,9 +2,9 @@
   "id": "bwij-mah",
   "word": "bwij",
   "transliteration": "bwij",
-  "ipa": "[pˠitʲ]",
+  "ipa": "/pˠitʲ/",
   "part_of_speech": "noun",
-  "meaning": "lineage, genealogical line, bloodline; clan, tribe, extended family; crowd, group of people",
+  "meaning": "Lineage; genealogical line, bloodline.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -33,30 +33,31 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "bwije-",
+      "form": "bwij",
       "language": "Marshallese",
       "era": "unknown",
-      "note": "Possibly related to bwije- (“navel, bellybutton”), reflecting the connection between lineage and birth."
+      "note": "Possibly related to bwije- ('navel, bellybutton'), reflecting the connection between lineage and birth."
     }
   ],
-  "culture": "In Marshallese, bwij denotes the traditional concept of extended family and lineage, which is organized matrilineally. This contrasts with baam̧le, which refers specifically to the introduced concept of a nuclear family. The term covers lineage, genealogical lines, bloodlines, clans, tribes, extended families, and crowds or groups of people. Marshallese is a Micronesian language spoken in the Marshall Islands by nearly all of the country's population of 59,000, making it the principal language.",
+  "culture": "Bwij is the Marshallese word for a lineage or bloodline; it can also mean a clan, tribe or extended family, and a crowd or group of people. Unlike baam̧le, 'family', which refers specifically to the introduced concept of a nuclear family, bwij refers to the traditional Marshallese concept of extended family and lineage, organised matrilineally. The word is possibly related to bwije-, 'navel, bellybutton'. Marshallese is a Micronesian language spoken by nearly all of the Marshall Islands' population of 59,000, and also by roughly 27,000 Marshallese citizens living in the United States.",
   "facts": [
     {
       "text": "Unlike baam̧le (“family”), which refers specifically to the introduced concept of a nuclear family, bwij refers to the traditional Marshallese concept of extended family and lineage, organised matrilineally.",
       "source_url": "https://en.wiktionary.org/wiki/bwij#Marshallese"
     },
     {
-      "text": "The word bwij is possibly related to bwije- (“navel, bellybutton”), reflecting the connection between lineage and birth.",
+      "text": "The word bwij is possibly related to bwije- ('navel, bellybutton'), reflecting the connection between lineage and birth.",
       "source_url": "https://en.wiktionary.org/wiki/bwij#Marshallese"
+    },
+    {
+      "text": "Marshallese, also known as Ebon, has two major dialects: the western Rālik and the eastern Ratak.",
+      "source_url": "https://en.wikipedia.org/wiki/Marshallese language"
     }
   ],
   "related_english": [
     "lineage",
-    "genealogical line",
     "bloodline",
-    "clan",
-    "tribe",
-    "extended family"
+    "genealogical line"
   ],
   "sources": [
     {
@@ -76,7 +77,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

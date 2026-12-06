@@ -4,7 +4,7 @@
   "transliteration": "đàn bầu",
   "ipa": "[ʔɗaːn˨˩ ʔɓəw˨˩]",
   "part_of_speech": "noun",
-  "meaning": "A Vietnamese stringed instrument, specifically a monochord zither; also known as độc huyền cầm",
+  "meaning": "A Vietnamese stringed instrument in the form of a monochord (one-string) zither.",
   "literal_meaning": "gourd zither",
   "example": null,
   "language": {
@@ -16,7 +16,7 @@
       "Vietic"
     ],
     "script": "Latin (chữ Quốc ngữ)",
-    "speakers_approx": "about 97 million"
+    "speakers_approx": "about 86 million"
   },
   "regions": [
     {
@@ -31,38 +31,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "đàn",
+      "form": "đàn + bầu",
       "language": "Vietnamese",
       "era": "unknown",
-      "note": "A classifier designating string instruments."
+      "note": "đàn (a classifier for string instruments) + bầu (“gourd”); the instrument formerly had a resonator made from a dried gourd."
     },
     {
       "stage": 2,
-      "form": "bầu",
+      "form": "đàn bầu",
       "language": "Vietnamese",
       "era": "unknown",
-      "note": "Gourd; the instrument formerly had a resonator made from a dried gourd."
+      "note": ""
     }
   ],
-  "culture": "The đàn bầu is a distinctive Vietnamese musical instrument characterized by its unique monochord design. Historically, it utilized a dried gourd as a resonator, which directly influenced its name, translating to 'gourd zither'. It is also referred to as độc huyền cầm, meaning 'one-string zither'. While primarily associated with Vietnamese culture, the name độc huyền cầm is specifically used by the Jing ethnicity in China to refer to the instrument. The instrument's structure and sound are integral to Vietnamese musical heritage, reflecting the country's tradition of stringed instruments.",
+  "culture": "The đàn bầu is a Vietnamese stringed instrument in the form of a monochord, a one-string zither. Its name means “gourd zither”: đàn is a classifier for string instruments and bầu means “gourd”, because the instrument formerly had a resonator made from a dried gourd. It is also called độc huyền cầm, “one-string zither”, a name used only by the Jing ethnicity in China. Vietnamese is an Austroasiatic language of the Vietic subgroup, spoken natively by around 86 million people, mainly in Vietnam, where it is the official language. It is written in a Latin-based alphabet, chữ Quốc ngữ.",
   "facts": [
     {
-      "text": "The đàn bầu is a Vietnamese stringed instrument in the form of a monochord (one-string) zither.",
+      "text": "In Chữ Nôm, the older Vietnamese script built from Chinese characters, đàn bầu is written 彈匏.",
       "source_url": "https://en.wikipedia.org/wiki/Đàn bầu"
     },
     {
-      "text": "The name đàn bầu literally means 'gourd zither', referencing the instrument's former use of a dried gourd as a resonator.",
+      "text": "The name đàn bầu comes from bầu, “gourd”, because the instrument formerly had a resonator made from a dried gourd.",
       "source_url": "https://en.wiktionary.org/wiki/đàn bầu#Vietnamese"
     },
     {
-      "text": "Vietnamese is an Austroasiatic language primarily spoken throughout Vietnam, where it is the official language.",
+      "text": "Vietnamese is spoken natively by around 86 million people, several times as many as the rest of the Austroasiatic family combined.",
       "source_url": "https://en.wikipedia.org/wiki/Vietnamese language"
     }
   ],
   "related_english": [
-    "monochord",
-    "zither",
-    "gourd zither"
+    "dan bau"
   ],
   "sources": [
     {
@@ -88,7 +86,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

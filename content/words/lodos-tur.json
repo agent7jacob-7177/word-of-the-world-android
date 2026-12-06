@@ -4,7 +4,7 @@
   "transliteration": "lodos",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "wind from the Southwest",
+  "meaning": "A wind from the southwest.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -15,7 +15,7 @@
       "Turkic"
     ],
     "script": "Latin",
-    "speakers_approx": "about 90 million"
+    "speakers_approx": "about 85 million"
   },
   "regions": [
     {
@@ -37,33 +37,36 @@
     },
     {
       "stage": 2,
-      "form": "lodos",
+      "form": "لودوس (lodos)",
       "language": "Ottoman Turkish",
       "era": "unknown",
-      "note": "Borrowed from Ancient Greek."
+      "note": ""
     },
     {
       "stage": 3,
       "form": "lodos",
       "language": "Turkish",
-      "era": "modern",
-      "note": "Modern Turkish form."
+      "era": "unknown",
+      "note": ""
     }
   ],
-  "culture": "The word lodos refers to a strong south-westerly wind that can predominate episodically in the Aegean Sea, Marmara Sea, and the Mediterranean coast of Turkey throughout the year. This wind is known for frequently raising high seas and potentially causing violent westerly squalls. The term originates from the Greek word 'Notus', which originally meant 'southern wind'. In Turkish culture, the lodos is a significant meteorological phenomenon, often associated with dramatic weather changes in coastal regions.",
+  "culture": "Lodos is the Turkish word for a wind from the southwest. It names the strong south-westerly wind that may blow episodically in the Aegean Sea and the Sea of Marmara, as well as on the Mediterranean coast of Turkey, at any time of year; it frequently raises high seas and may bring violent westerly squalls. The word came into Turkish through Ottoman Turkish لودوس (lodos) from Ancient Greek νότος (nótos), 'wind from the South'. Turkish is the most widely spoken of the Turkic languages and the national language of Turkey; in 1928 its Perso-Arabic Ottoman alphabet was replaced with the Latin-based Turkish alphabet.",
   "facts": [
     {
-      "text": "The lodos is a strong south-westerly wind that may predominate episodically in the Aegean Sea and Marmara Sea as well as the Mediterranean coast of Turkey all year round.",
+      "text": "The lodos frequently raises high seas and may give violent westerly squalls.",
       "source_url": "https://en.wikipedia.org/wiki/Lodos"
     },
     {
-      "text": "The word lodos comes from the Greek word 'Notus' and originally means 'southern wind'.",
+      "text": "Lodos comes from Ottoman Turkish لودوس (lodos), from Ancient Greek νότος (nótos), 'wind from the South'.",
+      "source_url": "https://en.wiktionary.org/wiki/lodos#Turkish"
+    },
+    {
+      "text": "The lodos may predominate episodically in the Aegean Sea and Marmara Sea as well as the Mediterranean coast of Turkey all the year round.",
       "source_url": "https://en.wikipedia.org/wiki/Lodos"
     }
   ],
   "related_english": [
-    "southwest wind",
-    "southern wind"
+    "southwest wind"
   ],
   "sources": [
     {
@@ -89,7 +92,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

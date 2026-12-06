@@ -4,12 +4,12 @@
   "transliteration": "yam",
   "ipa": "/jæm/",
   "part_of_speech": "noun",
-  "meaning": "Any climbing vine of the genus Dioscorea; the edible, starchy, tuberous root of that plant; a sweet potato; a potato.",
+  "meaning": "The edible, starchy, tuberous root of a Dioscorea vine, a tropical staple food.",
   "literal_meaning": null,
   "example": null,
   "language": {
-    "name": "English",
-    "native_name": "English",
+    "name": "Wolof",
+    "native_name": "Wolof làkk",
     "iso639_3": "wol",
     "family_path": [
       "Niger-Congo",
@@ -47,54 +47,39 @@
       "form": "ñàmbi",
       "language": "Wolof",
       "era": "unknown",
-      "note": "A Wolof word meaning 'cassava', likely the ultimate source of the term."
+      "note": "Means 'cassava'. Wiktionary gives it, or a related word, as the likely source."
     },
     {
       "stage": 2,
       "form": "inhame",
       "language": "Portuguese",
       "era": "unknown",
-      "note": "The Portuguese borrowing of the Wolof term."
+      "note": "English borrowed the word from Portuguese inhame and Spanish ñame."
     },
     {
       "stage": 3,
-      "form": "ñame",
-      "language": "Spanish",
-      "era": "unknown",
-      "note": "The Spanish borrowing of the Wolof term."
-    },
-    {
-      "stage": 4,
       "form": "yam",
       "language": "English",
       "era": "unknown",
-      "note": "The English adoption of the term, spelled as early as 1657."
+      "note": "Spelled yam as early as 1657."
     }
   ],
-  "culture": "The word 'yam' in English has a complex history involving West African languages and European colonial trade routes. It entered English via Portuguese and Spanish, which borrowed it from Wolof, a Niger–Congo language spoken in Senegal, The Gambia, and Mauritania. In Wolof, the original term 'ñàmbi' referred to cassava, but in English, it came to denote the starchy tubers of the Dioscorea genus. This etymology highlights how food terminology traveled across continents, adapting to local agricultural contexts and linguistic shifts. The Wolof language itself is significant in Senegal, where it serves as a lingua franca and is spoken natively by a large portion of the population, often mixing with French and Arabic in urban areas like Dakar.",
+  "culture": "Yam is an English word, and its likely source is the Wolof ñàmbi, 'cassava', or a related word. English borrowed it from Portuguese inhame and Spanish ñame, and it was spelled yam as early as 1657. It names the edible, starchy tubers of some plants of the genus Dioscorea, perennial vines native to Africa, Asia and the Americas. Wolof is a Niger–Congo language of Senegambia, spoken in Senegal, the Gambia and Mauritania, and it is the most widely spoken language in Senegal. English is believed to have taken other Wolof loanwords through Spanish or Portuguese, such as banana.",
   "facts": [
     {
-      "text": "The English word 'yam' was borrowed from Portuguese 'inhame' and Spanish 'ñame', likely originating from the Wolof word 'ñàmbi' meaning cassava.",
+      "text": "English yam was borrowed from Portuguese inhame and Spanish ñame, likely from Wolof ñàmbi ('cassava') or a related word.",
       "source_url": "https://en.wiktionary.org/wiki/yam#English"
     },
     {
-      "text": "Wolof is a Niger–Congo language spoken by the Wolof people in Senegal, The Gambia, and Mauritania, and is the most widely spoken language in Senegal.",
-      "source_url": "https://en.wikipedia.org/wiki/Wolof language"
-    },
-    {
-      "text": "Yams are perennial herbaceous vines native to Africa, Asia, and the Americas, cultivated for their edible, starchy tubers.",
+      "text": "Yams are perennial herbaceous vines native to Africa, Asia and the Americas, cultivated for their starchy tubers; some other species in the genus are toxic.",
       "source_url": "https://en.wikipedia.org/wiki/Yam_(vegetable)"
     },
     {
-      "text": "The term 'yam' was spelled as early as 1657 in English texts.",
-      "source_url": "https://en.wiktionary.org/wiki/yam#English"
+      "text": "English is believed to have adopted some Wolof loanwords, such as banana, via Spanish or Portuguese.",
+      "source_url": "https://en.wikipedia.org/wiki/Wolof language"
     }
   ],
-  "related_english": [
-    "cassava",
-    "sweet potato",
-    "tuber"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — yam",
@@ -119,7 +104,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

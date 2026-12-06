@@ -16,7 +16,7 @@
       "Eastern Polynesian"
     ],
     "script": "Latin",
-    "speakers_approx": "about 190,000"
+    "speakers_approx": "about 50,000"
   },
   "regions": [
     {
@@ -31,35 +31,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "papa",
+      "form": "whaka- + papa",
       "language": "Māori",
       "era": "unknown",
-      "note": "Meaning 'flat and broad; a layer'."
+      "note": "whaka- (causative prefix) + papa (“flat and broad; a layer”)."
     },
     {
       "stage": 2,
-      "form": "whaka-",
-      "language": "Māori",
-      "era": "unknown",
-      "note": "Causative prefix."
-    },
-    {
-      "stage": 3,
       "form": "whakapapa",
       "language": "Māori",
       "era": "unknown",
-      "note": "Compound meaning 'to lay one upon another, to layer', later broadened to genealogy."
+      "note": "Compare Malay lapisan, “layer, stratum (of society)”, for similar semantic broadening."
     }
   ],
-  "culture": "In Māori culture, whakapapa is a foundational concept that links individuals to their ancestors, the land, and their tribal groupings. It is considered one of the greatest taonga, or cultural treasures, of the Māori people. The recitation of whakapapa is not merely a linear tracing of generations but also involves lateral connections, allowing experts to place oneself in a wider context and affirm one's identity and mana. This practice is integral to Māori performing arts and oral traditions, including karakia, whaikōrero, and waiata, serving as a vital means of preserving history and social structure.",
+  "culture": "Whakapapa is the Māori word for genealogy, a genealogical table, descent or lineage. It is built from the causative prefix whaka- and papa, \"flat and broad; a layer\", and its literal sense is \"layering\": as a verb it also means to lay one thing upon another, and to recite genealogies or legends in order. Whakapapa is a form of genealogy in Māori culture in and around New Zealand. Reciting one's whakapapa proclaims one's identity, places oneself in a wider context, and links oneself to land and tribal groupings and their mana. Experts in whakapapa can trace and recite a lineage through many generations, and also between generations in a lateral sense.",
   "facts": [
     {
-      "text": "Whakapapa is a form of genealogy in Māori culture that links individuals to land and tribal groupings, proclaiming identity and mana.",
+      "text": "Reciting one's whakapapa proclaims one's identity among the Māori, places oneself in a wider context, and links oneself to land and tribal groupings and their mana.",
       "source_url": "https://en.wikipedia.org/wiki/Whakapapa"
     },
     {
-      "text": "Whakapapa is derived from the causative prefix whaka- and papa, meaning 'flat and broad; a layer', with a semantic broadening similar to the Malay word lapisan.",
+      "text": "Whakapapa is derived from the causative prefix whaka- and papa (\"flat and broad; a layer\"); Wiktionary compares the semantic broadening of Malay lapisan, \"layer, stratum (of society)\".",
       "source_url": "https://en.wiktionary.org/wiki/whakapapa#Māori"
+    },
+    {
+      "text": "Experts in whakapapa can trace and recite a lineage not only through many generations in a linear sense, but also between such generations in a lateral sense.",
+      "source_url": "https://en.wikipedia.org/wiki/Whakapapa"
+    },
+    {
+      "text": "Māori is known for its metaphorical poetry and prose, often in the form of karakia, whaikōrero, whakapapa and karanga.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
     }
   ],
   "related_english": [
@@ -91,7 +92,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

@@ -4,14 +4,15 @@
   "transliteration": "dūstsceawung",
   "ipa": "/ˈduːstˌʃæ͜ɑː.wunɡ/",
   "part_of_speech": "noun",
-  "meaning": "viewing or contemplation of dust",
-  "literal_meaning": "viewing or contemplation of dust",
+  "meaning": "Viewing or contemplation of dust.",
+  "literal_meaning": "dust + inspection, contemplation",
   "example": null,
   "language": {
     "name": "Old English",
     "native_name": "Englisċ",
     "iso639_3": "ang",
     "family_path": [
+      "Indo-European",
       "Germanic",
       "West Germanic"
     ],
@@ -31,46 +32,35 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "dūst",
+      "form": "dūst + sċēawung",
       "language": "Old English",
       "era": "unknown",
-      "note": "From dūst (“dust”)."
+      "note": "dūst (“dust”) + sċēawung (“inspection, contemplation”)."
     },
     {
       "stage": 2,
-      "form": "sċēawung",
-      "language": "Old English",
-      "era": "unknown",
-      "note": "From sċēawung (“inspection, contemplation”)."
-    },
-    {
-      "stage": 3,
       "form": "dustsceawung",
       "language": "Old English",
       "era": "unknown",
-      "note": "Compound of dūst and sċēawung."
+      "note": ""
     }
   ],
-  "culture": "Dustsceawung is an Old English noun defined as the viewing or contemplation of dust. Old English, also known as Anglo-Saxon, is the earliest attested form of the English language. It was spoken in England and southern and eastern Scotland during the Early Middle Ages, specifically from the mid-5th century until the Norman Conquest of 1066. The language developed from Anglo-Frisian dialects brought by Germanic tribes such as the Angles, Saxons, and Jutes. It replaced the languages of Roman Britain, including Common Brittonic and Latin. Old English featured four main dialects: Kentish, Mercian, Northumbrian, and West Saxon. West Saxon formed the basis for the literary standard, although Middle English developed mainly from Mercian. The language utilized a runic system for its oldest inscriptions but adopted the Latin alphabet from the 7th century onward.",
+  "culture": "Dustsceawung is an Old English noun meaning the viewing or contemplation of dust. It joins dūst, “dust”, and sċēawung, “inspection, contemplation”. Old English, also called Anglo-Saxon, is the earliest attested form of the English language, spoken in England and southern and eastern Scotland in the Early Middle Ages. It developed from the languages brought to Great Britain by Anglo-Saxon settlers in the mid-5th century, and its first literature dates from the mid-7th century. The Norman Conquest of 1066 is regarded as the end of the Old English era. Its oldest inscriptions were written in runes, replaced from the 7th century by a version of the Latin alphabet.",
   "facts": [
     {
-      "text": "Dustsceawung is defined as the viewing or contemplation of dust.",
+      "text": "Dustsceawung is built from dūst (“dust”) and sċēawung (“inspection, contemplation”).",
       "source_url": "https://en.wiktionary.org/wiki/dustsceawung#Old English"
     },
     {
-      "text": "Old English is the earliest attested form of the English language, spoken in England and southern and eastern Scotland in the Early Middle Ages.",
+      "text": "Old English had four main dialects: Kentish, Mercian, Northumbrian and West Saxon. West Saxon was the basis of the later literary standard, but Modern English developed mainly from Mercian.",
       "source_url": "https://en.wikipedia.org/wiki/Old English"
     },
     {
-      "text": "Old English developed from Anglo-Frisian dialects spoken by Germanic tribes known as the Angles, Saxons, and Jutes.",
+      "text": "Old English is largely incomprehensible to speakers of Modern English without study.",
       "source_url": "https://en.wikipedia.org/wiki/Old English"
     }
   ],
-  "related_english": [
-    "contemplation",
-    "dust",
-    "viewing"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — dustsceawung",
@@ -89,7 +79,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

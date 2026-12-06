@@ -4,7 +4,7 @@
   "transliteration": "ruai",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "balcony or veranda of a longhouse",
+  "meaning": "The balcony or veranda of a longhouse.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -17,14 +17,14 @@
       "Malayic"
     ],
     "script": "Latin",
-    "speakers_approx": "unknown"
+    "speakers_approx": "about 2.45 million"
   },
   "regions": [
     {
       "country_iso2": "MY",
       "name": "Malaysia",
-      "lat": 3.7,
-      "lon": 109.7
+      "lat": 2.5,
+      "lon": 113.0
     },
     {
       "country_iso2": "BN",
@@ -47,39 +47,34 @@
       "form": "*ʀuqaŋ",
       "language": "Proto-Malayo-Polynesian",
       "era": "unknown",
-      "note": "The reconstructed ancestor form from which the modern word derives."
+      "note": ""
     },
     {
       "stage": 2,
       "form": "ruai",
       "language": "Iban",
       "era": "unknown",
-      "note": "The modern Iban word, cognate with Malay ruang."
+      "note": "Cognate with Malay ruang."
     }
   ],
-  "culture": "The word ruai refers to the balcony or veranda of a longhouse, a traditional communal dwelling of the Iban people. The Iban are one of the Dayak ethnic groups primarily residing in the Malaysian state of Sarawak, as well as in Brunei and the Indonesian province of West Kalimantan. The Iban language, known locally as jaku Iban, belongs to the Malayic subgroup of the Austronesian language family. Due to contact with other related Ibanic languages in Sarawak, the language has developed into a koiné, facilitating communication across different groups. It is considered a safe language on the Expanded Graded Intergenerational Disruption Scale and has been included in Google Translate for the Malaysia domain since 2024.",
+  "culture": "Ruai is the Iban word for the balcony or veranda of a longhouse. It comes from Proto-Malayo-Polynesian *ʀuqaŋ and is cognate with Malay ruang. Iban (jaku Iban) is spoken by the Iban, one of the Dayak ethnic groups, who live in Brunei, the Indonesian province of West Kalimantan and the Malaysian state of Sarawak. It belongs to the Malayic subgroup of the Austronesian family. Through contact with speakers of related Ibanic languages, Iban has become a koiné language in Sarawak, and it is rated 'safe' on the EGIDS endangerment scale.",
   "facts": [
+    {
+      "text": "Ruai comes from Proto-Malayo-Polynesian *ʀuqaŋ and is cognate with Malay ruang.",
+      "source_url": "https://en.wiktionary.org/wiki/ruai#Iban"
+    },
     {
       "text": "The Iban language is spoken by the Iban, one of the Dayak ethnic groups who live in Brunei, the Indonesian province of West Kalimantan and in the Malaysian state of Sarawak.",
       "source_url": "https://en.wikipedia.org/wiki/Iban language"
     },
     {
-      "text": "Iban has reached a stage of becoming a koiné language in Sarawak due to contact with groups speaking other related Ibanic languages within the state.",
+      "text": "Since 2024, the Iban language is included in Google Translate under the Malaysia domain.",
       "source_url": "https://en.wikipedia.org/wiki/Iban language"
-    },
-    {
-      "text": "Since 2024, the Iban language is included in Google Translate under Malaysia domain.",
-      "source_url": "https://en.wikipedia.org/wiki/Iban language"
-    },
-    {
-      "text": "The word ruai means balcony or veranda of a longhouse.",
-      "source_url": "https://en.wiktionary.org/wiki/ruai#Iban"
     }
   ],
   "related_english": [
-    "veranda",
     "balcony",
-    "longhouse"
+    "veranda"
   ],
   "sources": [
     {
@@ -99,7 +94,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

@@ -4,7 +4,7 @@
   "transliteration": "gali",
   "ipa": "/ɡali/",
   "part_of_speech": "noun",
-  "meaning": "water, rain, tear",
+  "meaning": "The word for water.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -34,7 +34,7 @@
       "form": "*galing",
       "language": "Proto-Central New South Wales",
       "era": "unknown",
-      "note": "The Gamilaraay word gali derives from the reconstructed Proto-Central New South Wales form *galing."
+      "note": ""
     },
     {
       "form": "gali",
@@ -44,21 +44,23 @@
       "stage": 2
     }
   ],
-  "culture": "The Gamilaraay language, also known as Kamilaroi, is a Pama-Nyungan language of the Wiradhuric subgroup. It is the traditional language of the Gamilaraay people, an Aboriginal Australian group found mostly in south-eastern Australia. Although the language has been noted as endangered, the number of speakers increased from 87 in the 2011 Australian Census to 105 in the 2016 Australian Census. Thousands of Australians identify as Gamilaraay, and the language is taught in some schools. Dialects include Wirray Wirray, Guyinbaraay, Yuwaalayaay, Waalaraay, and Gawambaraay, while Yuwaalaraay/Euahlayi is a closely related language. The word gali illustrates the semantic connection between water, rain, and tears in the language.",
+  "culture": "Gali is the Gamilaraay word for water. Wiktionary gives it two more senses as well, rain and tear, so the same word covers all three. It comes from the reconstructed Proto-Central New South Wales form *galing. Gamilaraay, also called Kamilaroi, is a Pama–Nyungan language of the Wiradhuric subgroup, found mostly in south-eastern Australia, and the traditional language of the Gamilaraay, an Aboriginal Australian people. It has been noted as endangered, but the number of speakers grew from 87 in the 2011 Australian Census to 105 in 2016; thousands of Australians identify as Gamilaraay, and the language is taught in some schools.",
   "facts": [
     {
-      "text": "The word gali in Gamilaraay means water, rain, and tear.",
+      "text": "Wiktionary lists three senses for the Gamilaraay word gali: water, rain and tear.",
       "source_url": "https://en.wiktionary.org/wiki/gali#Gamilaraay"
     },
     {
       "text": "The Gamilaraay word gali comes from the Proto-Central New South Wales form *galing.",
       "source_url": "https://en.wiktionary.org/wiki/gali#Gamilaraay"
+    },
+    {
+      "text": "Wirray Wirray, Guyinbaraay, Yuwaalayaay, Waalaraay and Gawambaraay are dialects of Gamilaraay; Yuwaalaraay/Euahlayi is a closely related language.",
+      "source_url": "https://en.wikipedia.org/wiki/Gamilaraay language"
     }
   ],
   "related_english": [
-    "water",
-    "rain",
-    "tear"
+    "water"
   ],
   "sources": [
     {
@@ -78,7 +80,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

@@ -4,7 +4,7 @@
   "transliteration": "fome",
   "ipa": "/ˈfome/",
   "part_of_speech": "adjective",
-  "meaning": "boring, unfunny, lame, uncool, dull, stale",
+  "meaning": "Boring, unfunny, lame, uncool, dull or stale (Chile, colloquial).",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -18,7 +18,7 @@
       "Ibero-Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 640 million"
+    "speakers_approx": "over 520 million"
   },
   "regions": [
     {
@@ -36,17 +36,20 @@
       "form": "fuma",
       "language": "Quechua",
       "era": "unknown",
-      "note": "Meaning 'slow, heavy'."
-    }
-  ],
-  "culture": "The word fome is used in Chilean Spanish to describe something that is boring, unfunny, or uncool. It is considered a colloquial term within the country. The term is believed to have been borrowed from the Quechua language, where the source word fuma means slow or heavy. Spanish is a global language with over 520 million native speakers, primarily in the Americas and Spain, and is the official language of 21 countries. It evolved from Vulgar Latin in the Kingdom of Castile in north-central Spain.",
-  "facts": [
-    {
-      "text": "In Chilean Spanish, fome is a colloquial adjective meaning boring, unfunny, lame, uncool, dull, or stale.",
-      "source_url": "https://en.wiktionary.org/wiki/fome#Spanish"
+      "note": "Meaning 'slow, heavy'; the borrowing is only possible, per the source."
     },
     {
-      "text": "The word is possibly borrowed from Quechua fuma, which means slow or heavy.",
+      "stage": 2,
+      "form": "fome",
+      "language": "Spanish",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Fome is a colloquial Chilean Spanish adjective for something boring, unfunny, lame, uncool, dull or stale. Wiktionary says it was possibly borrowed from Quechua fuma, meaning 'slow, heavy'. Spanish, also known as Castilian, is a Romance language that evolved from the Vulgar Latin spoken on the Iberian Peninsula, originating in the Kingdom of Castile in what is now north-central Spain. Today it has more than 520 million native speakers, mainly in the Americas and Spain, and is the official language of 21 countries. Spanish colonialism in the early modern period brought the language to the Americas.",
+  "facts": [
+    {
+      "text": "Fome is possibly borrowed from Quechua fuma, which means 'slow, heavy'.",
       "source_url": "https://en.wiktionary.org/wiki/fome#Spanish"
     },
     {
@@ -54,7 +57,7 @@
       "source_url": "https://en.wikipedia.org/wiki/Spanish language"
     },
     {
-      "text": "Spanish is the world's second-most spoken native language after Mandarin Chinese and has more than 640 million speakers total.",
+      "text": "Spanish is the world's second-most spoken native language after Mandarin Chinese.",
       "source_url": "https://en.wikipedia.org/wiki/Spanish language"
     }
   ],
@@ -83,7 +86,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

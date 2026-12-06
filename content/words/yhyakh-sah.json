@@ -9,11 +9,12 @@
   "example": null,
   "language": {
     "name": "Yakut",
-    "native_name": "Sakha",
+    "native_name": "саха тыла",
     "iso639_3": "sah",
     "family_path": [
       "Turkic",
-      "Siberian"
+      "Common Turkic",
+      "Siberian Turkic"
     ],
     "script": "Cyrillic",
     "speakers_approx": "about 450,000"
@@ -34,38 +35,40 @@
       "form": "*sač-",
       "language": "Proto-Turkic",
       "era": "unknown",
-      "note": "The root from which the word is derived."
+      "note": ""
     },
     {
       "stage": 2,
-      "form": "ыс (ïs)",
+      "form": "ыс (ïs) + -ыах (-ïaq)",
       "language": "Yakut",
       "era": "unknown",
-      "note": "An intermediate form in the development of the word."
+      "note": ""
     },
     {
       "stage": 3,
       "form": "ыһыах",
       "language": "Yakut",
-      "era": "modern",
-      "note": "The modern word formed from ыс (ïs) + -ыах (-ïaq)."
+      "era": "unknown",
+      "note": ""
     }
   ],
-  "culture": "Yhyakh is the traditional New Year festival of the Sakha people, celebrated on the summer solstice, typically on June 21st. It marks the rebirth of nature after the harsh Siberian winter and symbolizes the triumph of life. The celebration is a significant cultural event in the Sakha Republic, involving kumis and circle dances, reflecting the community's connection to the seasonal cycle and the renewal of the natural world.",
+  "culture": "Ыһыах (yhyakh) is the Yakut name for the Yhyakh, the Yakut or Sakha New Year, celebrated at the summer solstice. The festival celebrates the rebirth of nature after a hard winter, the triumph of life and the beginning of a new year in the Sakha Republic, and its historic date is 21 June, the day of the solstice. The word is formed from ыс (ïs) and the suffix -ыах (-ïaq), going back to Proto-Turkic *sač-. Yakut, also called Sakha, is a Siberian Turkic language with around 450,000 native speakers, mainly ethnic Yakuts but also Evenki, Even, Yukaghir and Starozhily people, and it is one of the official languages of the Sakha Republic in Russia.",
   "facts": [
     {
-      "text": "Yhyakh is the festival that celebrates the rebirth of nature after a hard winter, the triumph of life, and the beginning of a new year in the Sakha Republic.",
+      "text": "Yhyakh celebrates the rebirth of nature after a hard winter, the triumph of life, and the beginning of a new year in the Sakha Republic.",
       "source_url": "https://en.wikipedia.org/wiki/Yhyakh"
     },
     {
-      "text": "The historic celebration of Yhyakh is observed on the 21st June, the day of the summer solstice.",
+      "text": "The historic celebration of Yhyakh is observed on 21 June, the day of the summer solstice.",
       "source_url": "https://en.wikipedia.org/wiki/Yhyakh"
+    },
+    {
+      "text": "The Yakut language has a large number of loanwords of Mongolic origin, a layer of vocabulary of unclear origin, and many recent borrowings from Russian.",
+      "source_url": "https://en.wikipedia.org/wiki/Yakut language"
     }
   ],
   "related_english": [
-    "Yhyakh",
-    "Sakha New Year",
-    "summer solstice festival"
+    "Yhyakh"
   ],
   "sources": [
     {
@@ -91,7 +94,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "Föhn",
   "ipa": "/føːn/",
   "part_of_speech": "noun",
-  "meaning": "A warm, dry downslope wind in the lee of a mountain range; a hair dryer",
+  "meaning": "A foehn: a warm wind that appears on the leeward side of mountains, for example on the northern side of the Alps in south Germany.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -47,14 +47,14 @@
       "form": "Favōnius",
       "language": "Latin",
       "era": "unknown",
-      "note": "A Roman wind god, also meaning 'west wind'."
+      "note": "Favonius, a Roman wind god."
     },
     {
       "stage": 2,
       "form": "favōnius",
       "language": "Latin",
       "era": "unknown",
-      "note": "Meaning 'west wind', from which Vulgar Latin faōnius was an alteration."
+      "note": "Meaning 'west wind'."
     },
     {
       "stage": 3,
@@ -68,39 +68,37 @@
       "form": "phonno",
       "language": "Old High German",
       "era": "unknown",
-      "note": "The Old High German ancestor of the modern word."
+      "note": ""
     },
     {
       "stage": 5,
       "form": "Föhn",
       "language": "German",
-      "era": "modern",
-      "note": "The modern German word for the warm wind or a hair dryer."
+      "era": "unknown",
+      "note": ""
     }
   ],
-  "culture": "The word Föhn refers to a specific meteorological phenomenon: a warm, dry downslope wind that occurs on the leeward side of mountains. In regions like Switzerland, southern Germany, and Austria, this wind significantly influences the local climate, raising temperatures by up to 14 °C in just a few hours. This effect allows for a warmer climate in these areas despite their latitude, as moist winds from the Mediterranean blow over the Alps. The term is deeply embedded in the daily lives of people in these Alpine regions, where the arrival of the Föhn is a notable weather event. Additionally, the word has acquired a secondary meaning in modern German for a hair dryer, a usage that has been influenced by the trademark Fön, which remains in use as an alternative spelling for this household appliance.",
+  "culture": "Föhn is the German name for a dry, relatively warm downslope wind in the lee of a mountain range, known in English as foehn. It is a rain shadow wind: air drops most of its moisture on the windward slopes and then warms as it descends. Foehn winds can raise temperatures by as much as 14 °C in a few hours, and Switzerland, southern Germany and Austria have a warmer climate because of them, as moist winds off the Mediterranean blow over the Alps. The word goes back through Old High German phonno and Vulgar Latin faōnius to Latin favōnius, “west wind”, named after Favonius, a Roman wind god. In German, Föhn also means a hair dryer.",
   "facts": [
     {
-      "text": "A Foehn is a type of dry, relatively warm downslope wind in the lee of a mountain range, resulting from the adiabatic warming of air that has dropped most of its moisture on windward slopes.",
+      "text": "Föhn comes from Old High German phonno, from Vulgar Latin faōnius, an alteration of Latin favōnius, “west wind”, from Favonius, a Roman wind god.",
+      "source_url": "https://en.wiktionary.org/wiki/Föhn#German"
+    },
+    {
+      "text": "Foehn winds can raise temperatures by as much as 14 °C (25 °F) in just a matter of hours.",
       "source_url": "https://en.wikipedia.org/wiki/Foehn wind"
     },
     {
-      "text": "Foehn winds can raise temperatures by as much as 14 °C (25 °F) in just a matter of hours, contributing to a warmer climate in Switzerland, southern Germany, and Austria.",
+      "text": "Switzerland, southern Germany and Austria have a warmer climate due to the Foehn, as moist winds off the Mediterranean Sea blow over the Alps.",
       "source_url": "https://en.wikipedia.org/wiki/Foehn wind"
     },
     {
-      "text": "German is a West Germanic language from the Indo-European language family, mainly spoken in Western and Central Europe, with over 130 million total speakers as of 2024.",
-      "source_url": "https://en.wikipedia.org/wiki/German language"
-    },
-    {
-      "text": "The normal plural of Föhn is Föhne, though the plural Föhns is quite often heard in the vernacular.",
+      "text": "The normal plural of Föhn is Föhne, though Föhns is quite often heard in the vernacular.",
       "source_url": "https://en.wiktionary.org/wiki/Föhn#German"
     }
   ],
   "related_english": [
-    "foehn",
-    "chinook",
-    "hair dryer"
+    "foehn"
   ],
   "sources": [
     {
@@ -126,14 +124,16 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "föhn",
     "url": "https://en.wiktionary.org/wiki/f%C3%B6hn#English",
     "revid": 95994307,
-    "example": "The strong föhn dried my hair instantly after a quick wash.",
-    "example_from": "draft:qwen3.6-35b-a3b"
+    "example": "A warm föhn swept down the valley and melted the snow overnight.",
+    "example_from": "written"
   }
 }

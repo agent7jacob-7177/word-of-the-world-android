@@ -4,16 +4,18 @@
   "transliteration": "jai yen",
   "ipa": "/t͡ɕaj˧.jen˧/",
   "part_of_speech": "adjective",
-  "meaning": "calm; serene; unruffled; composed; cool; patient; unhurried",
-  "literal_meaning": "cool heart",
+  "meaning": "Calm; serene; unruffled; composed; cool.",
+  "literal_meaning": "cool heart (or cool mind)",
   "example": null,
   "language": {
     "name": "Thai",
     "native_name": "ภาษาไทย",
     "iso639_3": "tha",
     "family_path": [
-      "Kra–Dai",
-      "Tai"
+      "Kra-Dai",
+      "Kam–Tai",
+      "Tai",
+      "Southwestern"
     ],
     "script": "Thai",
     "speakers_approx": "about 27 million"
@@ -31,35 +33,40 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "ใจ",
+      "form": "ใจ + เย็น",
       "language": "Thai",
       "era": "unknown",
-      "note": "The word for 'heart' or 'mind'."
+      "note": "ใจ (jai, 'heart; mind') + เย็น (yen, 'cool')."
     },
     {
       "stage": 2,
-      "form": "เย็น",
+      "form": "ใจเย็น",
       "language": "Thai",
       "era": "unknown",
-      "note": "The word for 'cool'."
+      "note": ""
     }
   ],
-  "culture": "In Thai culture, the concept of 'jai yen' (cool heart) reflects a valued state of emotional stability and composure. The literal combination of 'heart' (jai) and 'cool' (yen) suggests that maintaining a calm demeanor is akin to keeping one's inner self at a comfortable, non-agitated temperature. This expression is central to social interactions, encouraging patience and unhurried behavior. It is used to advise others to remain composed during stressful situations or to describe someone who is naturally serene and unruffled. The term highlights the cultural importance of emotional regulation and harmony in daily life.",
+  "culture": "ใจเย็น (jai yen) is a Thai word meaning calm, serene, unruffled or composed. It is built from ใจ (jai), 'heart' or 'mind', and เย็น (yen), 'cool', so it literally describes a cool heart. It can also mean patient or unhurried, and it is used as a verb meaning to calm down, keep cool, slow down or be patient. Thai, or Central Thai, is a Tai language of the Kra–Dai family and the sole official language of Thailand. It is a tonal and analytic language, and it is the most spoken of over 60 languages of Thailand, by both native and overall speakers. Over half of its vocabulary is derived from or borrowed from Pali, Sanskrit, Mon and Old Khmer.",
   "facts": [
     {
-      "text": "The Thai word ใจเย็น (jai yen) is a compound of ใจ (jai, meaning 'heart' or 'mind') and เย็น (yen, meaning 'cool'), literally translating to 'cool heart'.",
+      "text": "ใจเย็น is a compound of ใจ (jai, 'heart; mind') and เย็น (yen, 'cool').",
       "source_url": "https://en.wiktionary.org/wiki/ใจเย็น#Thai"
     },
     {
-      "text": "The term is used to describe someone who is calm, serene, unruffled, composed, patient, or unhurried.",
+      "text": "Besides calm, ใจเย็น can mean patient or unhurried, and as a verb it means to calm down, keep cool, slow down or be patient.",
       "source_url": "https://en.wiktionary.org/wiki/ใจเย็น#Thai"
+    },
+    {
+      "text": "Over half of Thai vocabulary is derived from or borrowed from Pali, Sanskrit, Mon and Old Khmer.",
+      "source_url": "https://en.wikipedia.org/wiki/Thai language"
     }
   ],
   "related_english": [
     "calm",
     "serene",
-    "patient",
-    "cool down"
+    "unruffled",
+    "composed",
+    "cool"
   ],
   "sources": [
     {
@@ -79,7 +86,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

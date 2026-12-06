@@ -4,8 +4,8 @@
   "transliteration": "tūrangawaewae",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "The place where one belongs or has a right to live; one's own land; also, the sense of freedom, identity, and spiritual connection associated with this place",
-  "literal_meaning": "place to stand",
+  "meaning": "The place where one belongs or has a right to live; one's own land.",
+  "literal_meaning": "place to stand + foot",
   "example": null,
   "language": {
     "name": "Māori",
@@ -16,7 +16,7 @@
       "Eastern Polynesian"
     ],
     "script": "Latin",
-    "speakers_approx": "about 190,000"
+    "speakers_approx": "about 50,000"
   },
   "regions": [
     {
@@ -31,49 +31,42 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "tū",
+      "form": "tū + -ranga",
       "language": "Māori",
       "era": "unknown",
-      "note": "To stand"
+      "note": "tū (“to stand”) + -ranga (suffix forming nouns from verbs), giving tūranga."
     },
     {
       "stage": 2,
-      "form": "tūranga",
+      "form": "tūranga + waewae",
       "language": "Māori",
       "era": "unknown",
-      "note": "Place to stand, position, site, situation, or foundation (formed from tū + -ranga)"
+      "note": "tūranga (“place to stand, position, site, situation; foundation”) + waewae (“foot; leg; footprint”)."
     },
     {
       "stage": 3,
-      "form": "waewae",
-      "language": "Māori",
-      "era": "unknown",
-      "note": "Foot, leg, or footprint"
-    },
-    {
-      "stage": 4,
       "form": "tūrangawaewae",
       "language": "Māori",
       "era": "unknown",
-      "note": "Compound of tūranga and waewae, meaning the place where one has a right to stand"
+      "note": ""
     }
   ],
-  "culture": "Tūrangawaewae refers to the place where one belongs and has a right to live, embodying a sense of freedom, identity, and spiritual connection. The term also names a marae and royal residence in Ngāruawāhia, Waikato, New Zealand, which serves as the official residence of the Māori monarch and the administrative headquarters of the Kīngitanga movement. The site features the Māhinārangi meeting house and Tūrongo House, buildings adorned with complex carvings and painted in burgundy and cream, representing a synthesis of classical Māori and Edwardian architecture. The Māori language, known as te reo Māori, is an Eastern Polynesian language and one of New Zealand's official languages. It is considered a taonga, or cultural treasure, and is known for its metaphorical poetry and prose, often expressed through forms such as karakia, whaikōrero, and haka.",
+  "culture": "Tūrangawaewae is the Māori word for the place where one belongs or has a right to live, one's own land. Wiktionary adds that it also means the sense of freedom, identity, and spiritual connection associated with this place. The word joins tūranga, \"place to stand, position, site; foundation\" (itself from tū, \"to stand\"), with waewae, \"foot; leg; footprint\". Māori, te reo Māori, is an Eastern Polynesian language, the language of the indigenous people of mainland New Zealand, and one of New Zealand's official languages since the Māori Language Act 1987. After a sharp fall in speakers after 1945, a revival movement in the late 20th century slowed its decline.",
   "facts": [
     {
-      "text": "Tūrangawaewae is defined as the place where one belongs or has a right to live, and the sense of freedom, identity, and spiritual connection associated with this place.",
+      "text": "Tūrangawaewae also means the sense of freedom, identity, and spiritual connection associated with the place where one belongs.",
       "source_url": "https://en.wiktionary.org/wiki/tūrangawaewae#Māori"
     },
     {
-      "text": "Tūrangawaewae is a marae and royal residence in Ngāruawāhia, Waikato, New Zealand, serving as the official residence of the Māori monarch.",
-      "source_url": "https://en.wikipedia.org/wiki/Tūrangawaewae"
+      "text": "The word is built from tūranga (\"place to stand, position, site, situation; foundation\"), from tū (\"to stand\"), and waewae (\"foot; leg; footprint\").",
+      "source_url": "https://en.wiktionary.org/wiki/tūrangawaewae#Māori"
+    },
+    {
+      "text": "In Māori culture, the Māori language is considered to be among the greatest of all taonga, or cultural treasures.",
+      "source_url": "https://en.wikipedia.org/wiki/Māori language"
     }
   ],
-  "related_english": [
-    "home",
-    "homeland",
-    "sense of belonging"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — tūrangawaewae",
@@ -86,19 +79,15 @@
       "url": "https://en.wikipedia.org/wiki/Māori language",
       "license": "CC BY-SA 4.0",
       "revid": 1389305506
-    },
-    {
-      "title": "Wikipedia — Tūrangawaewae",
-      "url": "https://en.wikipedia.org/wiki/Tūrangawaewae",
-      "license": "CC BY-SA 4.0",
-      "revid": 1368624368
     }
   ],
   "review": {
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

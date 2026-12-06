@@ -4,12 +4,12 @@
   "transliteration": "toi",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "feast, festival",
+  "meaning": "A feast or festival.",
   "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Kazakh",
-    "native_name": "Қазақша",
+    "native_name": "қазақша",
     "iso639_3": "kaz",
     "family_path": [
       "Turkic",
@@ -40,33 +40,28 @@
       "form": "той",
       "language": "Kazakh",
       "era": "unknown",
-      "note": "",
+      "note": "Inherited from Proto-Common Turkic.",
       "stage": 2
     }
   ],
-  "culture": "The word той refers to a feast or festival, often marking significant life events such as weddings and milestones. In Kazakh culture, these gatherings are important social occasions that bring communities together to celebrate and reinforce social bonds. The language itself is an official language of Kazakhstan and holds official status in the Altai Republic of Russia, while also being spoken by ethnic Kazakhs in China, Mongolia, and other parts of the former Soviet Union. Kazakh is an agglutinative language that employs vowel harmony, building words by adding suffixes to a stem. The writing system is currently transitioning from Cyrillic to a Latin script, a process scheduled to be completed by 2031.",
+  "culture": "Той (toi) is the Kazakh word for a feast or festival. It comes from Proto-Common Turkic *toy, 'feast, banquet'. Kazakh is a Turkic language of the Kipchak branch, spoken in Central Asia by the Kazakhs and closely related to Nogai, Kyrgyz and Karakalpak. It is the official language of Kazakhstan and has official status in the Altai Republic of Russia; it is also a minority language in Xinjiang, China, and in western Mongolia. Kazakh is written in Cyrillic, and a change to a Latin alphabet is scheduled to be phased in from 2023 to 2031.",
   "facts": [
     {
-      "text": "The Kazakh word той means feast or festival.",
+      "text": "The Kazakh word той comes from Proto-Common Turkic *toy, meaning 'feast, banquet'.",
       "source_url": "https://en.wiktionary.org/wiki/той#Kazakh"
     },
     {
-      "text": "The great feast for weddings and milestones is a significant social occasion.",
-      "source_url": "https://en.wiktionary.org/wiki/той#Kazakh"
-    },
-    {
-      "text": "Kazakh is a Turkic language of the Kipchak branch, spoken in Central Asia by the Kazakhs.",
+      "text": "Kazakh is a Turkic language of the Kipchak branch, closely related to Nogai, Kyrgyz, and Karakalpak.",
       "source_url": "https://en.wikipedia.org/wiki/Kazakh language"
     },
     {
-      "text": "It is the official language of Kazakhstan and has official status in the Altai Republic of Russia.",
+      "text": "Kazakh's new Latin alphabet is scheduled to be phased in from 2023 to 2031; over one million Kazakh speakers in Xinjiang write it in a modified Perso-Arabic script.",
       "source_url": "https://en.wikipedia.org/wiki/Kazakh language"
     }
   ],
   "related_english": [
     "feast",
-    "festival",
-    "banquet"
+    "festival"
   ],
   "sources": [
     {
@@ -86,7 +81,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

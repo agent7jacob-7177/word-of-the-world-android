@@ -4,16 +4,18 @@
   "transliteration": "yōllōtl",
   "ipa": "/joːˈlːoːt͡ɬ/",
   "part_of_speech": "noun",
-  "meaning": "The heart, often conceptualized as the seat of life or vitality",
-  "literal_meaning": null,
+  "meaning": "Heart, in Classical Nahuatl.",
+  "literal_meaning": "life + abstract-noun suffix",
   "example": null,
   "language": {
     "name": "Classical Nahuatl",
-    "native_name": "Classical Nahuatl",
+    "native_name": "Nāhuatlāhtōlli",
     "iso639_3": "nci",
     "family_path": [
       "Uto-Aztecan",
-      "Nahuan"
+      "Nahuan",
+      "Nahuatl",
+      "Central Nahuatl"
     ],
     "script": "Latin",
     "speakers_approx": "unknown"
@@ -22,8 +24,8 @@
     {
       "country_iso2": "MX",
       "name": "Mexico",
-      "lat": 23.9,
-      "lon": -102.6
+      "lat": 19.4,
+      "lon": -99.1
     }
   ],
   "continent": "North America",
@@ -31,41 +33,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "yōli",
+      "form": "yōli + -yotl",
       "language": "Classical Nahuatl",
       "era": "unknown",
-      "note": "Meaning 'life'."
+      "note": "yōli ('life') + -yotl (abstract noun suffix)."
     },
     {
       "stage": 2,
       "form": "yōllōtl",
       "language": "Classical Nahuatl",
       "era": "unknown",
-      "note": "Formed by adding the abstract noun suffix -yotl to yōli."
+      "note": ""
     }
   ],
-  "culture": "In Classical Nahuatl, the word yōllōtl refers to the heart. The etymology reveals a conceptual link between the physical organ and the concept of life, as the word is built from yōli, meaning life, combined with the suffix -yotl. This linguistic structure suggests that the heart was viewed not just as a biological pump, but as the essential seat of vitality or existence within the language's framework. Classical Nahuatl was spoken in the Valley of Mexico and central Mexico, serving as a lingua franca during the Aztec Empire before the 16th-century Spanish conquest. The language survived through written sources transcribed by Nahua peoples and Spaniards in the Latin script, preserving these cultural concepts for modern study.",
+  "culture": "Yōllōtl is the Classical Nahuatl word for heart. Wiktionary analyses it as yōli, 'life', combined with -yotl, a suffix that forms abstract nouns. Classical Nahuatl, also known simply as Aztec or Nahuatl, is a set of variants of Nahuatl spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire. Indigenous languages, including Classical Nahuatl, remained dominant until Mexico became independent in 1821, but over the following centuries it was largely displaced by Spanish and evolved into some of the modern Nahuan languages. Although classified as extinct, it survives through many written sources transcribed by Nahua peoples and Spaniards in the Latin script.",
   "facts": [
     {
-      "text": "Yōllōtl means 'heart' in Classical Nahuatl.",
+      "text": "Yōllōtl is formed from yōli, 'life', and -yotl, a suffix that forms abstract nouns.",
       "source_url": "https://en.wiktionary.org/wiki/yollotl#Classical Nahuatl"
     },
     {
-      "text": "The word is derived from yōli, meaning 'life', combined with the abstract noun suffix -yotl.",
-      "source_url": "https://en.wiktionary.org/wiki/yollotl#Classical Nahuatl"
+      "text": "Classical Nahuatl is called Codical Nahuatl when written in the Mesoamerican codices in the Aztec script, and Colonial Nahuatl in post-conquest documents in the Latin alphabet.",
+      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
     },
     {
       "text": "Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire.",
       "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
-    },
-    {
-      "text": "Classical Nahuatl has survived through a multitude of written sources transcribed by Nahua peoples and Spaniards in the Latin script.",
-      "source_url": "https://en.wikipedia.org/wiki/Classical Nahuatl"
     }
   ],
   "related_english": [
-    "heart",
-    "life"
+    "heart"
   ],
   "sources": [
     {
@@ -85,7 +82,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

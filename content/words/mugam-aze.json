@@ -4,7 +4,7 @@
   "transliteration": "muğam",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "A variant spelling of mugham",
+  "meaning": "A classical Azerbaijani art form that joins classical poetry with musical improvisation in set modes.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -13,6 +13,7 @@
     "iso639_3": "aze",
     "family_path": [
       "Turkic",
+      "Common Turkic",
       "Oghuz"
     ],
     "script": "Latin",
@@ -31,32 +32,32 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "maqām",
+      "form": "مَقَام (maqām)",
       "language": "Arabic",
       "era": "unknown",
-      "note": "Borrowed from Arabic مَقَام (maqām)."
+      "note": "The Arabic word Azerbaijani borrowed."
     },
     {
+      "stage": 2,
       "form": "muğam",
       "language": "Azerbaijani",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": "Borrowed from Arabic maqām."
     }
   ],
-  "culture": "The term muğam appears in the Azerbaijani language, which is a Turkic language from the Oghuz sub-branch. It is spoken primarily by the Azerbaijani people, who are native to the Azerbaijan region of Iran and the Republic of Azerbaijan. The language has two main varieties: North Azerbaijani, spoken in the Republic of Azerbaijan and Russia, and South Azerbaijani, spoken in Iran. These varieties share a high degree of mutual intelligibility but differ in phonology, lexicon, and script usage, with Northern Azerbaijani using the Latin script and Southern Azerbaijani using the Perso-Arabic script. The language is also spoken in communities in Georgia, Turkey, and diaspora populations in Europe and North America.",
+  "culture": "Muğam, written mugham in English, names one of the classical forms of Azerbaijani music, and the word was borrowed from Arabic مَقَام (maqām). It weds classical poetry and musical improvisation in specific local modes: each mugham is not only a scale but an orally passed-down set of melodies and fragments that performers draw on as they improvise. A performance usually grows in intensity and rises in pitch. From the late 19th century there were three main schools, in Karabakh, Shirvan and Baku, and the town of Shusha in Karabakh was noted for the art.",
   "facts": [
     {
-      "text": "Muğam is defined as a variant spelling of mugham in Azerbaijani.",
+      "text": "A short piece of Azerbaijani mugham, played on the balaban, a wind instrument, is on the Voyager Golden Record carried by the Voyager spacecraft.",
+      "source_url": "https://en.wikipedia.org/wiki/Mugham"
+    },
+    {
+      "text": "UNESCO proclaimed Azerbaijani Mugham a Masterpiece of the Oral and Intangible Heritage of Humanity in 2003, and added it to its Intangible Cultural Heritage Lists in 2008.",
+      "source_url": "https://en.wikipedia.org/wiki/Mugham"
+    },
+    {
+      "text": "Azerbaijani muğam was borrowed from Arabic مَقَام (maqām).",
       "source_url": "https://en.wiktionary.org/wiki/muğam#Azerbaijani"
-    },
-    {
-      "text": "Azerbaijani is a Turkic language from the Oghuz sub-branch spoken by the Azerbaijani people in Iran and the Republic of Azerbaijan.",
-      "source_url": "https://en.wikipedia.org/wiki/Azerbaijani language"
-    },
-    {
-      "text": "Northern Azerbaijani uses the Latin script, while South Azerbaijani uses the Perso-Arabic script.",
-      "source_url": "https://en.wikipedia.org/wiki/Azerbaijani language"
     }
   ],
   "related_english": [
@@ -74,13 +75,19 @@
       "url": "https://en.wikipedia.org/wiki/Azerbaijani language",
       "license": "CC BY-SA 4.0",
       "revid": 1389250749
+    },
+    {
+      "title": "Wikipedia — Mugham",
+      "url": "https://en.wikipedia.org/wiki/Mugham",
+      "license": "CC BY-SA 4.0",
+      "revid": 1376244896
     }
   ],
   "review": {
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

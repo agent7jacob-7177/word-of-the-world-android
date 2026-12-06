@@ -9,21 +9,22 @@
   "example": null,
   "language": {
     "name": "Toba Batak",
-    "native_name": "Batak Toba",
+    "native_name": "Hata Batak Toba",
     "iso639_3": "bbc",
     "family_path": [
       "Austronesian",
+      "Malayo-Polynesian",
       "Batak"
     ],
     "script": "Latin",
-    "speakers_approx": "about 1,610,000"
+    "speakers_approx": "about 1.6 million"
   },
   "regions": [
     {
       "country_iso2": "ID",
       "name": "Indonesia",
-      "lat": -2.2,
-      "lon": 117.4
+      "lat": 2.6,
+      "lon": 98.9
     }
   ],
   "continent": "Asia",
@@ -32,31 +33,27 @@
     {
       "stage": 1,
       "form": "ulos",
-      "language": "Proto-Batak",
+      "language": "Toba Batak",
       "era": "unknown",
-      "note": "Derived from Proto-Batak."
+      "note": "From Proto-Batak; the source does not give the Proto-Batak form."
     }
   ],
-  "culture": "Ulos is the traditional tenun fabric of the Batak people of North Sumatra in Indonesia. It is traditionally hand-woven and normally worn draped over the shoulder or shoulders. In weddings, the ulos is used to ceremonially bind the bride and groom together. In traditional marriage ceremonies, the ulos is given by the bride's parents to the groom's mother as ulos pargomgom. With increasing modernization, the ulos has lost some of its significance, but it remains a key element of Batak cultural identity and ceremonial practice.",
+  "culture": "Ulos is the traditional tenun fabric of the Batak people of North Sumatra in Indonesia, and in Toba Batak the word names this woven textile, commonly used in indigenous ceremonies such as marriages and funerals. Ulos are traditionally hand-woven and normally worn draped over the shoulder or shoulders. In weddings the ulos is used to ceremonially bind the bride and groom together, and in the traditional marriage ceremony the bride's parents give an ulos to the groom's mother as ulos pargomgom. With increasing modernization, ulos lost its significance. Toba Batak has approximately 1,610,000 speakers, living to the east, west and south of Lake Toba.",
   "facts": [
     {
-      "text": "Ulos is the traditional tenun fabric of the Batak people of North Sumatra in Indonesia.",
+      "text": "In weddings, the ulos is used to ceremonially bind the bride and groom together.",
       "source_url": "https://en.wikipedia.org/wiki/Ulos"
     },
     {
-      "text": "In traditional marriage ceremony, the ulos is given by the bride's parents to the groom's mother as ulos pargomgom.",
+      "text": "In the traditional marriage ceremony, the ulos is given by the bride's parents to the groom's mother as ulos pargomgom.",
       "source_url": "https://en.wikipedia.org/wiki/Ulos"
     },
     {
-      "text": "Toba Batak is an Austronesian language spoken in North Sumatra province in Indonesia.",
+      "text": "Toba Batak was historically written using the Batak script, but the Latin script is now used for most writing.",
       "source_url": "https://en.wikipedia.org/wiki/Toba Batak language"
     }
   ],
-  "related_english": [
-    "woven textile",
-    "tenun fabric",
-    "ceremonial cloth"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — ulos",
@@ -81,7 +78,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

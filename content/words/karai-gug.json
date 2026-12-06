@@ -4,7 +4,7 @@
   "transliteration": "karai",
   "ipa": "/kaɾaˈi/",
   "part_of_speech": "noun",
-  "meaning": "master, boss, lord; non-indigenous; holy, blessed",
+  "meaning": "Master, boss, lord.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -13,7 +13,8 @@
     "iso639_3": "gug",
     "family_path": [
       "Tupian",
-      "Tupi–Guarani"
+      "Tupi–Guarani",
+      "Guarani (I)"
     ],
     "script": "Latin",
     "speakers_approx": "about 6.5 million"
@@ -34,42 +35,42 @@
       "form": "*karaiβ",
       "language": "Proto-Tupi-Guarani",
       "era": "unknown",
-      "note": "The immediate ancestor of the word in Classical Guarani."
+      "note": "Possibly from Proto-Cariban *karipona ('Carib person')."
     },
     {
       "stage": 2,
       "form": "carai",
       "language": "Classical Guarani",
       "era": "unknown",
-      "note": "The inherited form from which the modern word developed."
+      "note": ""
     },
     {
       "stage": 3,
       "form": "karai",
       "language": "Paraguayan Guarani",
-      "era": "modern",
-      "note": "The current form, possibly derived from Proto-Cariban *karipona meaning 'Carib person'."
+      "era": "unknown",
+      "note": ""
     }
   ],
-  "culture": "Guarani, also known as avañe'ẽ, is a Tupian language and one of the two official languages of Paraguay alongside Spanish. It is spoken by the majority of the population, with half of the rural population being monolingual speakers. This linguistic situation is unique in the Western Hemisphere, where language shift towards European colonial languages is nearly universal. Paraguayans have maintained their traditional language while adopting Spanish, making Guarani the most widely spoken indigenous language among non-indigenous communities in South America. The word karai reflects this complex social history, carrying meanings ranging from 'master' or 'lord' to 'non-indigenous' and 'holy', illustrating the intersection of indigenous concepts and colonial influences.",
+  "culture": "Karai is a Paraguayan Guarani word for a master, boss or lord. The same word also means non-indigenous, and holy or blessed. It was inherited from Classical Guarani carai, from Proto-Tupi-Guarani *karaiβ, which may come from a Proto-Cariban word for a Carib person. Guarani, called avañe'ẽ by its speakers, is a Tupian language of the Tupi–Guarani branch and one of the two official languages of Paraguay, along with Spanish. It is spoken by the majority of the population, and half of the rural population speak only Guarani. In South America it is the indigenous language most widely spoken among non-indigenous communities.",
   "facts": [
     {
-      "text": "Guarani is one of the two official languages of Paraguay, spoken by the majority of the population.",
-      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
-    },
-    {
-      "text": "Paraguay is unique in the Western Hemisphere because its people have maintained their traditional indigenous language while also adopting Spanish, rather than shifting entirely to the colonial language.",
-      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
-    },
-    {
-      "text": "The word karai in Paraguayan Guarani means master, boss, lord, non-indigenous, or holy, blessed.",
+      "text": "Besides master or lord, karai can mean non-indigenous, and holy or blessed.",
       "source_url": "https://en.wiktionary.org/wiki/karai#Paraguayan Guarani"
+    },
+    {
+      "text": "Karai goes back through Classical Guarani carai to Proto-Tupi-Guarani *karaiβ, possibly from Proto-Cariban *karipona, 'Carib person'.",
+      "source_url": "https://en.wiktionary.org/wiki/karai#Paraguayan Guarani"
+    },
+    {
+      "text": "Language shift towards European colonial languages has been nearly universal in the Western Hemisphere, but Paraguayans have kept Guarani while also adopting Spanish.",
+      "source_url": "https://en.wikipedia.org/wiki/Guarani language"
     }
   ],
   "related_english": [
     "master",
-    "lord",
-    "non-indigenous"
+    "boss",
+    "lord"
   ],
   "sources": [
     {
@@ -89,7 +90,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

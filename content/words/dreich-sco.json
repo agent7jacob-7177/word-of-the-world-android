@@ -4,7 +4,7 @@
   "transliteration": "dreich",
   "ipa": "/driːx/",
   "part_of_speech": "adjective",
-  "meaning": "persistent, continuous, relentless; slow, tardy; dismal, dowie, dreary, bleak; tedious, wearisome, drawn-out; reluctant, tight-fisted, driving a hard bargain",
+  "meaning": "Dismal, dreary, bleak.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -12,11 +12,13 @@
     "native_name": "Scots",
     "iso639_3": "sco",
     "family_path": [
+      "Indo-European",
+      "Germanic",
       "West Germanic",
       "Anglic"
     ],
     "script": "Latin",
-    "speakers_approx": "about 1.5 million"
+    "speakers_approx": "unknown"
   },
   "regions": [
     {
@@ -40,60 +42,60 @@
       "form": "*dreugaz",
       "language": "Proto-Germanic",
       "era": "unknown",
-      "note": "The ultimate ancestor form from which later Germanic terms derive."
+      "note": ""
     },
     {
       "stage": 2,
       "form": "*dreug",
       "language": "Proto-West Germanic",
       "era": "unknown",
-      "note": "A development from the Proto-Germanic root."
+      "note": ""
     },
     {
       "stage": 3,
       "form": "ġedrēog",
       "language": "Old English",
       "era": "unknown",
-      "note": "An Old English form related to *drēog."
+      "note": "Also *drēog."
     },
     {
       "stage": 4,
       "form": "dregh",
       "language": "Middle English",
       "era": "unknown",
-      "note": "The Middle English predecessor of the modern Scots word."
+      "note": ""
     },
     {
       "stage": 5,
       "form": "dreich",
       "language": "Scots",
       "era": "unknown",
-      "note": "The modern Scots word, possibly influenced by Brythonic terms such as Welsh drycin."
+      "note": "Possibly influenced by Brythonic, e.g. Welsh drycin ('bad weather'), from drwg ('bad') + hin ('weather')."
     }
   ],
-  "culture": "The word dreich is a distinctive feature of the Scots language, which is spoken primarily in the Scottish Lowlands, the Northern Isles, and northern Ulster in Ireland. Classified as a regional or minority language of Europe and a vulnerable language by UNESCO, Scots has over 1.5 million speakers in Scotland. The term captures the specific quality of grey, wet, and relentlessly dreary weather common in the region, reflecting the local environment. While scholars sometimes debate whether Scots is a dialect of English or a separate language, it is recognized as an official language of Scotland and a sister language to Modern English, descended from Early Middle English.",
+  "culture": "Dreich is a Scots adjective meaning dismal, dreary or bleak; it can also mean persistent and relentless, slow, or tedious and drawn-out. It comes from Middle English dregh, from Old English ġedrēog, and goes back to Proto-Germanic *dreugaz. It may have been influenced by Brythonic words such as Welsh drycin, “bad weather”, from drwg, “bad”, and hin, “weather”. It is distantly cognate with English drudge and dree and German trügen. Scots is an Anglic language descended from Early Middle English, a sister language of Modern English, and an official language of Scotland. It is most commonly spoken in the Scottish Lowlands, the Northern Isles and northern Ulster.",
   "facts": [
     {
-      "text": "In a Scottish census from 2022, over 1.5 million people in Scotland reported being able to speak Scots.",
-      "source_url": "https://en.wikipedia.org/wiki/Scots language"
-    },
-    {
-      "text": "Scots is an Anglic language variety of West Germanic origin descended from Early Middle English and is classified as an official language of Scotland.",
-      "source_url": "https://en.wikipedia.org/wiki/Scots language"
-    },
-    {
-      "text": "The Scots word dreich means persistent, continuous, relentless, dismal, dreary, bleak, tedious, wearisome, or reluctant.",
+      "text": "Dreich may have been influenced by Brythonic words such as Welsh drycin, “bad weather”, from drwg, “bad”, and hin, “weather”.",
       "source_url": "https://en.wiktionary.org/wiki/dreich#Scots"
     },
     {
-      "text": "Dreich is derived from Middle English dregh, which comes from Old English ġedrēog, ultimately from Proto-West Germanic *dreug and Proto-Germanic *dreugaz.",
+      "text": "Dreich is distantly cognate with English drudge and dree and with German trügen.",
       "source_url": "https://en.wiktionary.org/wiki/dreich#Scots"
+    },
+    {
+      "text": "In Scotland's 2022 census, over 1.5 million people (of a population of 5.4 million) reported being able to speak Scots.",
+      "source_url": "https://en.wikipedia.org/wiki/Scots language"
+    },
+    {
+      "text": "Scots is classified as an official language of Scotland, a regional or minority language of Europe, and a vulnerable language by UNESCO.",
+      "source_url": "https://en.wikipedia.org/wiki/Scots language"
     }
   ],
   "related_english": [
-    "drudge",
-    "dree",
-    "trügen"
+    "dismal",
+    "dreary",
+    "bleak"
   ],
   "sources": [
     {
@@ -113,7 +115,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, targeted fixes by Claude Opus, not fully spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

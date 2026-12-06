@@ -4,7 +4,7 @@
   "transliteration": "godhūli",
   "ipa": "/ɡoː.d̪ʱuː.liː/",
   "part_of_speech": "noun",
-  "meaning": "dusk; twilight, evening twilight",
+  "meaning": "Dusk; evening twilight.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -13,7 +13,9 @@
     "iso639_3": "hin",
     "family_path": [
       "Indo-European",
-      "Indo-Aryan"
+      "Indo-Iranian",
+      "Indo-Aryan",
+      "Central Indo-Aryan"
     ],
     "script": "Devanagari",
     "speakers_approx": "about 345 million"
@@ -34,35 +36,34 @@
       "form": "गोधूलि",
       "language": "Sanskrit",
       "era": "unknown",
-      "note": "Borrowed from Sanskrit गोधूलि (godhūli)."
+      "note": "Transliterated godhūli."
     },
     {
+      "stage": 2,
       "form": "गोधूलि",
       "language": "Hindi",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": "Borrowed from Sanskrit."
     }
   ],
-  "culture": "The word godhūli belongs to Modern Standard Hindi, an Indo-Aryan language of the Indo-European family written in the Devanagari script. It serves as a lingua franca across much of North, Central, East, Western, and Northeast India, excluding South India. Hindi is an official language in ten states and six union territories, and is one of the 22 scheduled languages of the Republic of India. It is mutually intelligible with standard Urdu, forming the common base known as Hindi–Urdu or Hindustani. Hindi is the fourth-most-spoken first language globally and the fastest-growing language in India.",
+  "culture": "गोधूलि (godhūli) is a Hindi word for dusk or evening twilight. It was borrowed unchanged from Sanskrit godhūli. Hindi, in its modern standard form, is an Indo-Aryan language of the Indo-European family, written in the Devanagari script. It is an official language of India and, alongside English, serves as a lingua franca across much of North, Central, East, Western and Northeast India. Apart from the script and formal vocabulary, Modern Standard Hindi is mutually intelligible with standard Urdu, and Hindi is considered the more Sanskritised of the two registers. Hindi is the fourth-most-spoken first language in the world, after Mandarin, Spanish and English.",
   "facts": [
     {
-      "text": "The Hindi word godhūli means dusk or evening twilight.",
+      "text": "Hindi borrowed गोधूलि (godhūli) from Sanskrit, keeping the same spelling.",
       "source_url": "https://en.wiktionary.org/wiki/गोधूलि#Hindi"
     },
     {
-      "text": "Hindi is an Indo-Aryan language written in the Devanagari script and is an official language of India.",
+      "text": "Hindi and Urdu share a common base called Hindi–Urdu or Hindustani, with Hindi considered the more Sanskritised register.",
       "source_url": "https://en.wikipedia.org/wiki/Hindi"
     },
     {
-      "text": "Hindi is the fourth-most-spoken first language in the world and the fastest-growing language of India.",
+      "text": "Hindi is the fourth-most-spoken first language in the world, after Mandarin, Spanish and English.",
       "source_url": "https://en.wikipedia.org/wiki/Hindi"
     }
   ],
   "related_english": [
     "dusk",
-    "twilight",
-    "evening twilight"
+    "twilight"
   ],
   "sources": [
     {
@@ -82,7 +83,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

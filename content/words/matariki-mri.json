@@ -4,7 +4,7 @@
   "transliteration": "Matariki",
   "ipa": "/ˈmatariki/ [ˈmɐtɐɾiki]",
   "part_of_speech": "noun",
-  "meaning": "The Pleiades star cluster; the season in late May or early June when this cluster first rises, treated as the beginning of the new year by the Māori.",
+  "meaning": "The season, in late May or early June, when the Pleiades star cluster first rises, treated as the beginning of the new year by the Māori.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -16,7 +16,7 @@
       "Eastern Polynesian"
     ],
     "script": "Latin",
-    "speakers_approx": "about 190,000"
+    "speakers_approx": "about 50,000"
   },
   "regions": [
     {
@@ -34,38 +34,40 @@
       "form": "*mataliki",
       "language": "Proto-Eastern Oceanic",
       "era": "unknown",
-      "note": "From Proto-Eastern Polynesian *mataliki."
+      "note": ""
     },
     {
       "stage": 2,
       "form": "*mataliki",
       "language": "Proto-Eastern Polynesian",
       "era": "unknown",
-      "note": "One folk etymology claims it represents ngā mata o te ariki o Tāwhirimātea, meaning \"the eyes of the [wind] god Tāwhirimātea\"."
+      "note": ""
     },
     {
       "stage": 3,
       "form": "Matariki",
       "language": "Māori",
       "era": "unknown",
-      "note": "Cognate with Hawaiian makahiki."
+      "note": "A Māori folk etymology reads it as ngā mata o te ariki o Tāwhirimātea, \"the eyes of the [wind] god Tāwhirimātea\". Cognate with Hawaiian makahiki."
     }
   ],
-  "culture": "In Māori culture, Matariki refers to the Pleiades star cluster and marks the beginning of the new year in the Māori lunar calendar. Historically, the celebration occurred during the last quarter of the moon in the lunar month of Pipiri, around June. Ceremonies involved viewing the stars to forecast the coming year, mourning the deceased from the past year, and offering food to replenish the stars. While celebration declined in the 20th century, it revived in the early 1990s. In 2022, Matariki was first celebrated as an official public holiday in New Zealand.",
+  "culture": "Matariki is the Māori name for the Pleiades star cluster and for the season of its first rising, treated as the beginning of the new year in the Māori lunar calendar. In Māori legend the cluster came from the plucked eyes of Tāwhirimātea, god of the wind. Historically Matariki was celebrated for several days during the last quarter of the moon of the lunar month Pipiri, around June. The ceremony involved viewing the individual stars for forecasts of the year to come, mourning those who had died in the past year, and offering food to replenish the stars. Some Māori use the rise of Puanga (Rigel) or other stars to mark the new year instead. Celebration declined during the 20th century but revived from the early 1990s.",
   "facts": [
-    {
-      "text": "Matariki is the Pleiades star cluster and a celebration of its first rising in late June or early July, marking the beginning of the new year in the Māori lunar calendar.",
-      "source_url": "https://en.wikipedia.org/wiki/Matariki"
-    },
     {
       "text": "Matariki was first celebrated as an official public holiday in New Zealand on 24 June 2022.",
       "source_url": "https://en.wikipedia.org/wiki/Matariki"
+    },
+    {
+      "text": "The traditional ceremony involved viewing the individual stars for forecasts of the year to come, mourning the deceased of the past year, and offering food to replenish the stars.",
+      "source_url": "https://en.wikipedia.org/wiki/Matariki"
+    },
+    {
+      "text": "In Māori legend, the Pleiades star cluster that Matariki names came from the plucked eyes of the wind god Tāwhirimātea.",
+      "source_url": "https://en.wiktionary.org/wiki/Matariki#Māori"
     }
   ],
   "related_english": [
-    "Pleiades",
-    "star cluster",
-    "Māori new year"
+    "Pleiades"
   ],
   "sources": [
     {
@@ -91,7 +93,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

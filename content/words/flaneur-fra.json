@@ -4,7 +4,7 @@
   "transliteration": "flâneur",
   "ipa": "/fla.nœʁ/",
   "part_of_speech": "noun",
-  "meaning": "loafer, idler, dawdler, loiterer",
+  "meaning": "A loafer, idler, dawdler or loiterer.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -17,14 +17,14 @@
       "Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 310 million"
+    "speakers_approx": "about 74 million"
   },
   "regions": [
     {
       "country_iso2": "FR",
       "name": "France",
-      "lat": 42.5,
-      "lon": -2.9
+      "lat": 48.86,
+      "lon": 2.35
     }
   ],
   "continent": "Europe",
@@ -32,35 +32,32 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "flâner",
-      "language": "French",
-      "era": "unknown",
-      "note": "From flâner +‎ -eur."
-    },
-    {
-      "stage": 2,
-      "form": "-eur",
+      "form": "flâner + -eur",
       "language": "French",
       "era": "unknown",
       "note": ""
     },
     {
-      "stage": 3,
+      "stage": 2,
       "form": "flâneur",
       "language": "French",
       "era": "unknown",
       "note": ""
     }
   ],
-  "culture": "The term flâneur originates from 19th-century France and describes an urban walker who wanders while observing society. Popularized by Charles Baudelaire and later Walter Benjamin, the figure represents an ambivalent symbol of urban affluence and modernity. Traditionally depicted as male, the flâneur is characterized by a detached ability to wander for entertainment through the observation of urban life. The concept has influenced scholars, artists, and writers, becoming an emblematic archetype of modern experience. A near-synonym in French is boulevardier, and the act itself is known as flânerie.",
+  "culture": "A flâneur, translated as “saunterer” or “loafer”, is an urban walker who wanders while observing the society around them. The word is formed from the verb flâner with the suffix -eur. It was popularised in 19th-century France, where the flâneur was a literary type essential to any picture of the streets of Paris, carrying associations of the man of leisure, the idler, the urban explorer and the connoisseur of the street. Charles Baudelaire described the flâneur in his poetry and in his 1863 essay “The Painter of Modern Life”, and Walter Benjamin later made the figure an emblematic archetype of modern urban experience. The act of strolling is flânerie, and a near-synonym is boulevardier.",
   "facts": [
     {
-      "text": "A flâneur is a type of urban walker who wanders while observing society around them.",
+      "text": "The classic French female counterpart of the flâneur is the passante, dating to the works of Marcel Proust; flâneuse is a 21st-century academic coinage.",
       "source_url": "https://en.wikipedia.org/wiki/Flâneur"
     },
     {
-      "text": "The word flâneur was popularized in the 19th century and carries associations of the man of leisure, the idler, and the urban explorer.",
+      "text": "In architecture and urban planning, flâneur also refers to passers-by who feel psychological effects from the design of a structure.",
       "source_url": "https://en.wikipedia.org/wiki/Flâneur"
+    },
+    {
+      "text": "French flâneur is formed from the verb flâner and the suffix -eur.",
+      "source_url": "https://en.wiktionary.org/wiki/flâneur#French"
     }
   ],
   "related_english": [
@@ -94,7 +91,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

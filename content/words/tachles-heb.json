@@ -4,16 +4,16 @@
   "transliteration": "tachles",
   "ipa": null,
   "part_of_speech": "adverb",
-  "meaning": "unexpectedly true, actually; directly, straight to the point; actually!, true that!",
+  "meaning": "(Colloquial) Actually; unexpectedly true.",
   "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Hebrew",
-    "native_name": "עברית",
+    "native_name": "עִבְרִית",
     "iso639_3": "heb",
     "family_path": [
       "Afroasiatic",
-      "Northwest Semitic",
+      "Semitic",
       "Canaanite"
     ],
     "script": "Hebrew",
@@ -32,41 +32,43 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "תַּכְלִית",
+      "form": "תַּכְלִית (takhlít)",
       "language": "Hebrew",
       "era": "unknown",
-      "note": "Meaning 'purpose, aim', this is the original Hebrew form from which the Yiddish word was borrowed."
+      "note": "The original Hebrew word, meaning “purpose, aim”; a doublet of the modern word."
     },
     {
       "stage": 2,
-      "form": "תּכלית",
+      "form": "תּכלית (takhles)",
       "language": "Yiddish",
       "era": "unknown",
-      "note": "Meaning 'goal', this form was borrowed from Hebrew and later re-borrowed into modern Hebrew as תכלס."
+      "note": "Borrowed from Hebrew, meaning “goal”."
     },
     {
       "stage": 3,
       "form": "תכלס",
       "language": "Hebrew",
       "era": "unknown",
-      "note": "The modern colloquial form, borrowed back from Yiddish."
+      "note": "Borrowed back into Hebrew from Yiddish."
     }
   ],
-  "culture": "The word תכלס (tachles) is a staple of modern Israeli colloquial speech, reflecting a cultural value placed on directness and efficiency. Its etymology reveals a complex linguistic history: it originated in Biblical Hebrew as תַּכְלִית (takhlít), meaning 'purpose' or 'aim', before being borrowed into Yiddish as תּכלית (takhles), meaning 'goal'. In the 19th and 20th centuries, Hebrew underwent a massive revival, transforming from a primarily liturgical language into the spoken tongue of the Yishuv and later the State of Israel. During this process, many words were re-borrowed from European languages, including Yiddish, often with slight phonological shifts. תכלס exemplifies this dynamic layering of ancient roots and modern influences, serving as a linguistic bridge between ancient Semitic roots and contemporary Jewish diaspora speech.",
+  "culture": "Tachles (תכלס) is a colloquial Hebrew word meaning “actually” or “unexpectedly true”; it is also used for “directly, straight to the point”, and as an exclamation, “actually!, true that!”. It came into Hebrew from Yiddish takhles, “goal”, which Yiddish had itself borrowed from the original Hebrew takhlít, “purpose, aim”, so the two Hebrew words are doublets. Hebrew is a Northwest Semitic language that ceased to be a regular spoken language between 200 and 400 CE and was revived as a spoken language in the 19th century; Modern Hebrew became the official language of the State of Israel.",
   "facts": [
     {
-      "text": "The Hebrew word תכלס is a colloquial term used to mean 'actually', 'directly', or 'straight to the point'.",
+      "text": "Hebrew תכלס was borrowed from Yiddish takhles (“goal”), which had been borrowed from the original Hebrew takhlít (“purpose, aim”); the two Hebrew words are doublets.",
       "source_url": "https://en.wiktionary.org/wiki/תכלס#Hebrew"
     },
     {
-      "text": "The word תכלס was borrowed from Yiddish תּכלית, which itself had been borrowed from the original Hebrew תַּכְלִית.",
+      "text": "Besides “actually”, colloquial תכלס can mean “directly, straight to the point”, or be an exclamation: “actually!, true that!”.",
       "source_url": "https://en.wiktionary.org/wiki/תכלס#Hebrew"
+    },
+    {
+      "text": "Hebrew is the only successful large-scale example of linguistic revival.",
+      "source_url": "https://en.wikipedia.org/wiki/Hebrew language"
     }
   ],
   "related_english": [
-    "actually",
-    "to the point",
-    "goal"
+    "actually"
   ],
   "sources": [
     {
@@ -86,7 +88,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

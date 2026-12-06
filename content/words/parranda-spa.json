@@ -4,7 +4,7 @@
   "transliteration": "parranda",
   "ipa": "/paˈranda/",
   "part_of_speech": "noun",
-  "meaning": "(loud) party, shindig, jamboree, blast; binge, spree; (music) parranda",
+  "meaning": "A Puerto Rican Christmas-season music tradition in which people go from home to home singing, eating and drinking.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -18,21 +18,9 @@
       "Ibero-Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 640 million"
+    "speakers_approx": "over 520 million"
   },
   "regions": [
-    {
-      "country_iso2": "ES",
-      "name": "Spain",
-      "lat": 40.3,
-      "lon": -3.6
-    },
-    {
-      "country_iso2": "MX",
-      "name": "Mexico",
-      "lat": 23.9,
-      "lon": -102.6
-    },
     {
       "country_iso2": "PR",
       "name": "Puerto Rico",
@@ -45,33 +33,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "farra",
+      "form": "farra, parra",
       "language": "Basque",
       "era": "unknown",
-      "note": "Possibly derived from Basque farra, parra (“laugh, laughter”)."
+      "note": "Meaning “laugh, laughter”. Probable source, whence also Spanish farra and (Brazilian) Portuguese farra."
     },
     {
       "stage": 2,
       "form": "parranda",
       "language": "Spanish",
       "era": "unknown",
-      "note": "Modern Spanish word derived from the Basque source."
+      "note": ""
     }
   ],
-  "culture": "In Puerto Rico, a parranda is a festive music tradition that takes place during the Christmas holiday season. These social events feature traditional Puerto Rican music, food, and drinks, and are often likened to Christmas caroling, though the songs are secular rather than religious. Participants typically travel from home to home in the evening or night, singing aguinaldos, eating pasteles and arroz con dulce, and sipping coquito. As they pick up people along the way, the group grows, creating a roving night of festive singing that can continue into the early morning hours.",
+  "culture": "Parranda is a Spanish word for a (loud) party or a spree, and in Puerto Rico it names a music tradition of the Christmas holiday season. Parrandas are social events with traditional Puerto Rican music, food and drinks. They have been likened to Christmas caroling, but the songs, almost exclusively aguinaldos, are secular rather than religious. People go to their friends' or relatives' homes singing, eating pasteles and arroz con dulce and sipping coquito, picking up people along the way who join in for the next home. Parrandas most traditionally happen at night, even into the wee hours of the morning. The word is probably derived from Basque farra, parra, \"laugh, laughter\".",
   "facts": [
     {
       "text": "A parranda is a Puerto Rican music tradition that takes place during the Christmas holiday season, featuring traditional music, food, and drinks.",
       "source_url": "https://en.wikipedia.org/wiki/Parranda"
     },
     {
-      "text": "The word parranda is probably derived from Basque farra, parra, meaning “laugh, laughter”.",
+      "text": "The songs sung at a parranda are almost exclusively aguinaldos, and their contents are secular rather than religious.",
+      "source_url": "https://en.wikipedia.org/wiki/Parranda"
+    },
+    {
+      "text": "The word parranda is probably derived from Basque farra, parra, meaning \"laugh, laughter\", which is also the source of Spanish and (Brazilian) Portuguese farra.",
       "source_url": "https://en.wiktionary.org/wiki/parranda#Spanish"
     }
   ],
   "related_english": [
     "party",
-    "shindig",
     "spree"
   ],
   "sources": [
@@ -98,16 +89,14 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": [
-      "etymology-order-verified"
-    ]
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": []
   },
   "english": {
     "word": "parranda",
     "url": "https://en.wiktionary.org/wiki/parranda#English",
     "revid": 95668850,
-    "example": "We ended the evening with a loud parranda in the backyard.",
-    "example_from": "draft:qwen3.6-35b-a3b"
+    "example": "Our neighbours arrived singing at midnight, and the parranda moved on to the next house.",
+    "example_from": "written"
   }
 }

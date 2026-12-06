@@ -44,42 +44,37 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "geborgen",
+      "form": "geborgen + -heit",
       "language": "German",
       "era": "unknown",
-      "note": "Derived from the root adjective 'geborgen' combined with the suffix '-heit'."
+      "note": ""
     },
     {
       "stage": 2,
-      "form": "heit",
+      "form": "Geborgenheit",
       "language": "German",
       "era": "unknown",
-      "note": "The suffix forming abstract nouns."
+      "note": ""
     }
   ],
-  "culture": "Geborgenheit is a German term belonging to the West Germanic language family, which is part of the Indo-European languages. German is mainly spoken in Western and Central Europe and serves as the majority or official language in Germany, Austria, Switzerland, and Liechtenstein. It is also an official language in Luxembourg and Belgium, and recognized in Namibia. With nearly 100 million native speakers and over 130 million total speakers as of 2024, German is the most spoken native language in the European Union. The language has been influential in philosophy, theology, science, and technology, ranking second in scientific usage and third on websites. German-speaking countries rank fifth in annual book publications, accounting for one-tenth of all global books.",
+  "culture": "Geborgenheit is a German noun for the state of having a sense of security and well-being. It is built from geborgen and the suffix -heit, and it is usually uncountable. German is a West Germanic language of the Indo-European family, mainly spoken in Western and Central Europe. It is the majority and official (or co-official) language in Germany, Austria, Switzerland and Liechtenstein, and with nearly 100 million native speakers it is the most spoken native language within the European Union.",
   "facts": [
     {
-      "text": "Geborgenheit is defined as the state of having a sense of security and well-being.",
+      "text": "Geborgenheit is formed from geborgen plus the suffix -heit.",
       "source_url": "https://en.wiktionary.org/wiki/Geborgenheit#German"
-    },
-    {
-      "text": "German is a West Germanic language from the Indo-European language family, mainly spoken in Western and Central Europe.",
-      "source_url": "https://en.wikipedia.org/wiki/German language"
     },
     {
       "text": "German is the majority and official (or co-official) language in Germany, Austria, Switzerland, and Liechtenstein.",
       "source_url": "https://en.wikipedia.org/wiki/German language"
     },
     {
-      "text": "There are nearly 100 million native speakers and over 130 million total speakers of German as of 2024.",
+      "text": "German is the most spoken native language within the European Union, with nearly 100 million native speakers as of 2024.",
       "source_url": "https://en.wikipedia.org/wiki/German language"
     }
   ],
   "related_english": [
     "security",
-    "well-being",
-    "safety"
+    "well-being"
   ],
   "sources": [
     {
@@ -99,7 +94,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

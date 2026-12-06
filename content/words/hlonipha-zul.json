@@ -4,7 +4,7 @@
   "transliteration": "hlonipha",
   "ipa": "/ɬoníːpʰa/",
   "part_of_speech": "verb",
-  "meaning": "to respect, to honour; to act respectfully; to use avoidance speech",
+  "meaning": "To respect, to honour.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -34,45 +34,37 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "amahloni",
+      "form": "amahloni + -pha",
       "language": "Zulu",
       "era": "unknown",
-      "note": "The root noun meaning respect or shame."
+      "note": ""
     },
     {
       "stage": 2,
-      "form": "-pha",
-      "language": "Zulu",
-      "era": "unknown",
-      "note": "A verbal suffix."
-    },
-    {
-      "stage": 3,
       "form": "hlonipha",
       "language": "Zulu",
       "era": "unknown",
-      "note": "The modern verb formed by combining the root and the suffix."
+      "note": ""
     }
   ],
-  "culture": "Hlonipha is a central concept in Zulu culture, referring to a system of respect and avoidance speech. It involves speaking respectfully and avoiding certain words, particularly those that might be considered disrespectful or taboo. This practice is deeply embedded in social interactions, reflecting the value placed on respect within Zulu society. The term encompasses not just verbal avoidance but also respectful behavior and honor. It is a key aspect of Zulu identity and social cohesion.",
+  "culture": "Hlonipha is a Zulu verb. Used with an object it means to respect or to honour someone; used without one it can mean to act respectfully, or to use avoidance speech. It is formed from amahloni with the suffix -pha. Zulu, known by its endonym isiZulu, is a Southern Bantu language of the Nguni branch with about 13.56 million native speakers, who live mainly in the province of KwaZulu-Natal in South Africa. It is the most widely spoken home language in South Africa and became one of the country's 12 official languages in 1994.",
   "facts": [
     {
-      "text": "Hlonipha is a Zulu word meaning to respect, to honour, to act respectfully, or to use avoidance speech.",
+      "text": "Besides “to respect, to honour”, hlonipha can mean “to use avoidance speech” when used without an object.",
       "source_url": "https://en.wiktionary.org/wiki/hlonipha#Zulu"
     },
     {
-      "text": "Zulu, also known by its endonym isiZulu, is a Southern Bantu language of the Nguni branch spoken in Southern Africa with about 13.56 million native speakers.",
+      "text": "Zulu is the most widely spoken home language in South Africa (24% of the population) and is understood by over 50% of its population.",
       "source_url": "https://en.wikipedia.org/wiki/Zulu language"
     },
     {
-      "text": "Zulu is the most widely spoken home language in South Africa, understood by over 50% of the population, and became one of South Africa's 12 official languages in 1994.",
+      "text": "According to Ethnologue, Zulu is the second-most widely spoken of the Bantu languages, after Swahili.",
       "source_url": "https://en.wikipedia.org/wiki/Zulu language"
     }
   ],
   "related_english": [
     "respect",
-    "honour",
-    "avoidance speech"
+    "honour"
   ],
   "sources": [
     {
@@ -92,7 +84,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

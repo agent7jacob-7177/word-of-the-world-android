@@ -4,12 +4,12 @@
   "transliteration": "ehēcatl",
   "ipa": "[eʔˈeː.kat͡ɬ]",
   "part_of_speech": "noun",
-  "meaning": "air, wind, The second day sign of the Aztec tonalpohualli",
+  "meaning": "Wind, or air.",
   "literal_meaning": null,
   "example": null,
   "language": {
     "name": "Classical Nahuatl",
-    "native_name": "Classical Nahuatl",
+    "native_name": "Nāhuatlāhtōlli",
     "iso639_3": "nci",
     "family_path": [
       "Uto-Aztecan",
@@ -31,17 +31,24 @@
   "etymology": [
     {
       "stage": 1,
+      "form": "ehcatl",
+      "language": "Classical Nahuatl",
+      "era": "unknown",
+      "note": "Meaning “wind”."
+    },
+    {
+      "stage": 2,
       "form": "ehēcatl",
       "language": "Classical Nahuatl",
       "era": "unknown",
-      "note": "A frequentative reduplication of ehcatl (“wind”)."
+      "note": "A frequentative reduplication of ehcatl."
     }
   ],
-  "culture": "In Aztec mythology, Ehecatl is a pre-Columbian deity associated with the wind and is interpreted as an aspect of the Feathered Serpent deity, Quetzalcoatl. He is also recognized as a creator god and culture hero in mythical creation accounts from central Mexico. Because the wind blows in all directions, Ehecatl was associated with all cardinal directions. His temples were constructed as cylinders to reduce air resistance, and he was sometimes portrayed with two protruding masks through which the wind blew. The Aztec death whistle was discovered at such a temple, although interpretations of its ritual use remain disputed.",
+  "culture": "Ehecatl (ehēcatl) is the Classical Nahuatl word for wind and air, and also the second day sign of the Aztec tonalpohualli. It is a frequentative reduplication of ehcatl, \"wind\". Ehecatl is also the name of a pre-Columbian deity associated with the wind in Aztec mythology and other cultures of central Mexico, most usually interpreted as the wind aspect of the Feathered Serpent, Quetzalcoatl. Since the wind blows in all directions, Ehecatl was associated with all the cardinal directions, and his temple was built as a cylinder to reduce the air resistance. Classical Nahuatl was spoken in the Valley of Mexico and central Mexico as a lingua franca at the time of the 16th-century Spanish conquest of the Aztec Empire.",
   "facts": [
     {
-      "text": "Ehecatl is a pre-Columbian deity associated with the wind, featuring in Aztec mythology and the mythologies of other cultures from the central Mexico region of Mesoamerica.",
-      "source_url": "https://en.wikipedia.org/wiki/Ehecatl"
+      "text": "Besides air and wind, ehecatl names the second day sign of the Aztec tonalpohualli.",
+      "source_url": "https://en.wiktionary.org/wiki/ehecatl#Classical Nahuatl"
     },
     {
       "text": "He is most usually interpreted as the aspect of the Feathered Serpent deity (Quetzalcoatl) as a god of wind, and is therefore also known as Ehecatl-Quetzalcoatl.",
@@ -50,12 +57,15 @@
     {
       "text": "His temple was built as a cylinder in order to reduce the air resistance, and was sometimes portrayed with two protruding masks through which the wind blew.",
       "source_url": "https://en.wikipedia.org/wiki/Ehecatl"
+    },
+    {
+      "text": "Since the wind blows in all directions, the wind deity Ehecatl was associated with all the cardinal directions.",
+      "source_url": "https://en.wikipedia.org/wiki/Ehecatl"
     }
   ],
   "related_english": [
     "wind",
-    "air",
-    "Ehecatl-Quetzalcoatl"
+    "air"
   ],
   "sources": [
     {
@@ -81,7 +91,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

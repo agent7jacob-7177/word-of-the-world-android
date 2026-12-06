@@ -4,7 +4,7 @@
   "transliteration": "vyshyvanka",
   "ipa": "[ʋeʃeˈʋankɐ]",
   "part_of_speech": "noun",
-  "meaning": "an embroidered shirt in Ukrainian and Belarusian national costumes",
+  "meaning": "An embroidered shirt of the Ukrainian and Belarusian national costumes.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -32,20 +32,20 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "вишива́ти",
+      "form": "вишива́ти + -нка",
       "language": "Ukrainian",
       "era": "unknown",
-      "note": "From the verb 'to embroider' plus the suffix '-nka'."
+      "note": "vyšyváty 'to embroider' + the suffix -nka."
     },
     {
       "stage": 2,
-      "form": "-нка",
+      "form": "вишиванка",
       "language": "Ukrainian",
       "era": "unknown",
-      "note": "Compare Belarusian 'vyšyvánka' and Polish 'wyszywanka'."
+      "note": "Compare Belarusian vyšyvánka and Polish wyszywanka."
     }
   ],
-  "culture": "The vyshyvanka is a casual name for the embroidered shirt found in Ukrainian and Belarusian national costumes. Ukrainian versions are distinguished by embroidery features that are specific to Ukrainian embroidery traditions. The word itself is derived from the verb 'to embroider', highlighting the central role of needlework in the garment's creation.",
+  "culture": "Vyshyvanka (вишиванка) is a casual name for the embroidered shirt in the Ukrainian and Belarusian national costumes. Ukrainian vyshyvankas are distinguished by embroidery features specific to Ukrainian embroidery. The word comes from the verb вишивати (vyšyváty), 'to embroider', with the suffix -нка; Belarusian has вышыванка and Polish wyszywanka. Ukrainian is an East Slavic language, spoken primarily in Ukraine and written in a variant of the Cyrillic script. It is the native language of a large majority of Ukrainians and has more mutual intelligibility with Belarusian than with Russian.",
   "facts": [
     {
       "text": "Vyshyvanka is a casual name for the embroidered shirt in Ukrainian and Belarusian national costumes.",
@@ -56,13 +56,13 @@
       "source_url": "https://en.wikipedia.org/wiki/Vyshyvanka"
     },
     {
-      "text": "The word вишиванка comes from the verb вишива́ти (to embroider) plus the suffix -нка.",
+      "text": "The word вишиванка comes from the verb вишивати (vyšyváty, 'to embroider') plus the suffix -нка; compare Belarusian вышыванка and Polish wyszywanka.",
       "source_url": "https://en.wiktionary.org/wiki/вишиванка#Ukrainian"
     }
   ],
   "related_english": [
-    "embroidered shirt",
-    "national costume"
+    "vyshyvanka",
+    "embroidered shirt"
   ],
   "sources": [
     {
@@ -88,8 +88,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "vyshyvanka",

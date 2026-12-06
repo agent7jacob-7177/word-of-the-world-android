@@ -12,10 +12,11 @@
     "native_name": "Nyunga",
     "iso639_3": "nys",
     "family_path": [
-      "Pama-Nyungan"
+      "Pama–Nyungan",
+      "Nyungic"
     ],
     "script": "Latin",
-    "speakers_approx": "unknown"
+    "speakers_approx": "under 240"
   },
   "regions": [
     {
@@ -33,32 +34,36 @@
       "form": "kwaka",
       "language": "Nyunga",
       "era": "unknown",
-      "note": "The English word is borrowed from the Nyunga word kwaka."
+      "note": "The Noongar (Nyunga) name of the animal."
     },
     {
+      "stage": 2,
       "form": "quokka",
-      "language": "Nyunga",
+      "language": "English",
       "era": "unknown",
-      "note": "",
-      "stage": 2
+      "note": "Borrowed into English from Nyunga kwaka."
     }
   ],
-  "culture": "The word quokka originates from the Nyunga language, spoken by the Noongar people in the southwest corner of Western Australia. Noongar is an Australian Aboriginal language or dialect continuum that is actively taught in schools, universities, and through public broadcasting. Within the Noongar region, many words from the language have been adopted into Australian English, particularly names of plants and animals. The quokka itself is a macropod native to this specific area, inhabiting smaller islands off the coast like Rottnest Island and Bald Island, as well as coastal heath between Perth and Albany. It is the only member of the genus Setonix and is known for being about the size of a domestic cat.",
+  "culture": "Quokka is the English name, from Nyunga (Noongar) kwaka, for a cat-sized wallaby, Setonix brachyurus, of southwestern Australia. The quokka is a macropod and the only member of the genus Setonix; like kangaroos and wallabies it is herbivorous and mainly nocturnal. Its range is a small area of southwestern Australia, particularly Rottnest Island just off Perth and Bald Island near Albany. Noongar is an Australian Aboriginal language or dialect continuum of the southwest corner of Western Australia, the country of the Noongar people, and many Noongar words, particularly names of plants and animals, have been adopted into Australian English.",
   "facts": [
     {
-      "text": "The quokka (Setonix brachyurus) is a cat-sized wallaby native to southwestern Australia and is the only member of the genus Setonix.",
+      "text": "The English word quokka comes from Nyunga kwaka.",
+      "source_url": "https://en.wiktionary.org/wiki/quokka#English"
+    },
+    {
+      "text": "Quokkas inhabit some smaller islands off the coast of Western Australia, particularly Rottnest Island just off Perth and Bald Island near Albany.",
       "source_url": "https://en.wikipedia.org/wiki/Quokka"
     },
     {
-      "text": "The English word quokka is derived from the Nyunga word kwaka.",
-      "source_url": "https://en.wiktionary.org/wiki/quokka#English"
+      "text": "Within the Noongar region, many Noongar words have been adopted into Australian English, particularly names of plants and animals.",
+      "source_url": "https://en.wikipedia.org/wiki/Noongar language"
+    },
+    {
+      "text": "Noongar was first recorded in 1801 by Matthew Flinders, who made a number of word lists.",
+      "source_url": "https://en.wikipedia.org/wiki/Noongar language"
     }
   ],
-  "related_english": [
-    "wallaby",
-    "macropod",
-    "marsupial"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — quokka",
@@ -83,7 +88,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

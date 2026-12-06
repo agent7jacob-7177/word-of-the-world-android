@@ -15,7 +15,7 @@
       "Indo-European"
     ],
     "script": "Armenian",
-    "speakers_approx": "about 6 million"
+    "speakers_approx": "about 5.3 million"
   },
   "regions": [
     {
@@ -30,39 +30,32 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "խաչ",
+      "form": "խաչ + քար",
       "language": "Armenian",
       "era": "unknown",
-      "note": "Meaning 'cross'."
+      "note": "From խաչ (xačʻ, 'cross') + քար (kʻar, 'stone')."
     },
     {
       "stage": 2,
-      "form": "քար",
-      "language": "Armenian",
-      "era": "unknown",
-      "note": "Meaning 'stone'."
-    },
-    {
-      "stage": 3,
       "form": "խաչքար",
       "language": "Armenian",
       "era": "unknown",
-      "note": "A compound of 'cross' and 'stone', referring to the carved memorial stele."
+      "note": ""
     }
   ],
-  "culture": "The word խաչքար (khachkar) refers to a carved memorial stele that is a distinctive feature of medieval Christian Armenian art. These stones typically bear a cross and often include additional decorative motifs such as rosettes, interlaces, and botanical designs. The craftsmanship and symbolism of khachkars are so significant to Armenian cultural heritage that they were inscribed on the UNESCO list of Intangible Cultural Heritage in 2010. This recognition highlights the enduring importance of these artistic monuments in Armenian history and identity.",
+  "culture": "Խաչքար (khachkar), also called an Armenian cross-stone, is built from խաչ (xačʻ, 'cross') and քար (kʻar, 'stone'). It names a carved memorial stele bearing a cross, often with additional motifs such as rosettes, interlaces and botanical designs. Khachkars are characteristic of medieval Christian Armenian art, and since 2010 khachkars, their symbolism and craftsmanship have been inscribed on the UNESCO list of Intangible Cultural Heritage. Armenian is the sole member of an independent branch of the Indo-European family and is written in its own alphabet, introduced around 405 AD by Mesrop Mashtots.",
   "facts": [
     {
       "text": "A khachkar is a carved, memorial stele bearing a cross, and often with additional motifs such as rosettes, interlaces, and botanical motifs.",
       "source_url": "https://en.wikipedia.org/wiki/Khachkar"
     },
     {
-      "text": "Khachkars are characteristic of medieval Christian Armenian art.",
+      "text": "Since 2010, khachkars, their symbolism and craftsmanship are inscribed in the UNESCO list of Intangible Cultural Heritage.",
       "source_url": "https://en.wikipedia.org/wiki/Khachkar"
     },
     {
-      "text": "Since 2010, khachkars, their symbolism and craftsmanship are inscribed in the UNESCO list of Intangible Cultural Heritage.",
-      "source_url": "https://en.wikipedia.org/wiki/Khachkar"
+      "text": "Armenian is written in its own writing system, the Armenian alphabet, introduced c. 405 AD by Mesrop Mashtots.",
+      "source_url": "https://en.wikipedia.org/wiki/Armenian language"
     }
   ],
   "related_english": [
@@ -93,7 +86,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

@@ -12,10 +12,12 @@
     "native_name": "Türkçe",
     "iso639_3": "tur",
     "family_path": [
-      "Turkic"
+      "Turkic",
+      "Common Turkic",
+      "Oghuz"
     ],
     "script": "Latin",
-    "speakers_approx": "about 90 million"
+    "speakers_approx": "about 85 million"
   },
   "regions": [
     {
@@ -30,47 +32,36 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "kahve altı",
+      "form": "قهوه آلتی (ḳahve altı)",
       "language": "Ottoman Turkish",
       "era": "unknown",
-      "note": "Food taken before coffee; especially breakfast or lunch"
+      "note": "Meaning “food taken before coffee; especially breakfast or lunch”."
     },
     {
       "stage": 2,
-      "form": "kahve",
-      "language": "Turkish",
-      "era": "unknown",
-      "note": "Coffee"
-    },
-    {
-      "stage": 3,
-      "form": "alt",
-      "language": "Turkish",
-      "era": "unknown",
-      "note": "Under, lower, below"
-    },
-    {
-      "stage": 4,
       "form": "kahvaltı",
       "language": "Turkish",
       "era": "unknown",
-      "note": "Modern form with possessive suffix"
+      "note": "Equivalent to kahve (“coffee”) + alt (“under, lower, below”) + -ı (possessive suffix)."
     }
   ],
-  "culture": "Kahvaltı refers to the traditional breakfast of Turkey, characterized by a wide variety of small dishes served together. The table typically includes cheeses, olives, vegetables, local breads, eggs, börek, and sweet pastries like baklava, accompanied by hot Turkish tea. This meal is considered one of the most elaborate and social breakfast traditions in the world, celebrated for its diversity and abundance. It is often a social event that brings individuals together, frequently extending for several hours during weekends and holidays. In the 21st century, Turkish breakfast has gained widespread global popularity through tourism, social media, and the Turkish diaspora.",
+  "culture": "Kahvaltı is the Turkish word for breakfast, the first meal of the day. It is inherited from Ottoman Turkish ḳahve altı, \"food taken before coffee\", and is built from kahve, \"coffee\", and alt, \"under\", so it literally means \"under coffee\". The traditional Turkish breakfast is a wide variety of small dishes served together: cheeses, olives, vegetables, local breads, eggs, börek, baklava or other sweet pastries, with hot drinks such as Turkish tea (çay). It is considered one of the most elaborate and social breakfast traditions in the world and often extends for several hours at weekends and on holidays. In the 21st century it has gained wide popularity abroad through tourism, social media, the Turkish diaspora and international restaurants.",
   "facts": [
     {
-      "text": "Turkish breakfast is considered one of the most elaborate and social breakfast traditions in the world, celebrated for its diversity, abundance, and the act of bringing individuals together.",
+      "text": "Kahvaltı is inherited from Ottoman Turkish ḳahve altı, \"food taken before coffee; especially breakfast or lunch\", and literally means \"under coffee\".",
+      "source_url": "https://en.wiktionary.org/wiki/kahvaltı#Turkish"
+    },
+    {
+      "text": "Turkish breakfast is considered one of the most elaborate and social breakfast traditions in the world, often extending for several hours during weekends and holidays.",
       "source_url": "https://en.wikipedia.org/wiki/Turkish_breakfast"
     },
     {
-      "text": "The word kahvaltı literally means 'under coffee' or 'before coffee'.",
-      "source_url": "https://en.wiktionary.org/wiki/kahvaltı#Turkish"
+      "text": "A Turkish breakfast table spans cheeses, olives, vegetables, local breads, eggs, börek, baklava or other sweet pastries, accompanied by hot drinks such as Turkish tea (çay).",
+      "source_url": "https://en.wikipedia.org/wiki/Turkish_breakfast"
     }
   ],
   "related_english": [
-    "breakfast",
-    "before coffee"
+    "breakfast"
   ],
   "sources": [
     {
@@ -96,7 +87,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

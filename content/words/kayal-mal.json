@@ -4,7 +4,7 @@
   "transliteration": "kāyal",
   "ipa": "/kaːjɐl/",
   "part_of_speech": "noun",
-  "meaning": "lake, lagoon, backwaters",
+  "meaning": "A lagoon or backwaters; also a lake.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -30,38 +30,38 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "khāa",
-      "language": "Prakrit",
+      "form": "खात (khāta)",
+      "language": "Sanskrit",
       "era": "unknown",
-      "note": "The Prakrit form khāa is the source of the Malayalam word."
+      "note": "The Sanskrit source of the Prakrit form."
     },
     {
       "stage": 2,
-      "form": "khāta",
-      "language": "Sanskrit",
+      "form": "khāa",
+      "language": "Prakrit",
       "era": "unknown",
-      "note": "The Prakrit form is borrowed from the Sanskrit word khāta."
+      "note": "Malayalam borrowed the word from this Prakrit form."
     },
     {
       "stage": 3,
-      "form": "കായുക",
+      "form": "കായൽ",
       "language": "Malayalam",
       "era": "unknown",
-      "note": "The word is also derived from the Malayalam verb kāyuka."
+      "note": "A separate etymology, from കായുക (kāyuka), belongs to the sense “warming up, heating”."
     }
   ],
-  "culture": "The word kayal refers to the distinctive lagoons and backwaters found in the Indian state of Kerala. These water bodies are a defining geographical feature of the region, where Malayalam is the primary language. The language is spoken by the Malayali people, who are native to Kerala and the union territories of Lakshadweep and Puducherry. Malayalam holds official status in these regions and is classified as one of India's classical languages. The backwaters associated with the term kayal are significant to the local landscape and are noted as an interesting aspect of travel in the region.",
+  "culture": "Kāyal (കായൽ) is the Malayalam word for a lake, a lagoon or backwaters. Wiktionary traces it to Prakrit khāa, from Sanskrit khāta; a same-spelled kāyal meaning “warming up, heating” comes instead from the verb kāyuka. Malayalam is a Dravidian language, primarily spoken by the Malayali people, native to the Indian state of Kerala and the union territories of Lakshadweep and Puducherry, and it is the majority language of Kerala. It is one of 22 scheduled languages and one of 11 classical languages of India, and it is also spoken by the Malayali diaspora, especially in the Persian Gulf countries.",
   "facts": [
     {
-      "text": "Malayalam is a Dravidian language primarily spoken by the Malayali people, native to the Indian state of Kerala and the union territories of Lakshadweep and Puducherry.",
-      "source_url": "https://en.wikipedia.org/wiki/Malayalam"
-    },
-    {
-      "text": "The word kayal means lake, lagoon, or backwaters in Malayalam.",
+      "text": "The Malayalam word kāyal, “lake, lagoon, backwaters”, was borrowed from Prakrit khāa, which comes from Sanskrit khāta.",
       "source_url": "https://en.wiktionary.org/wiki/കായൽ#Malayalam"
     },
     {
-      "text": "Malayalam is one of 22 scheduled languages and one of 11 classical languages of India, with official status in Kerala, Lakshadweep, and Puducherry.",
+      "text": "Malayalam is one of 22 scheduled languages and one of 11 classical languages of India, with official status in Kerala, Lakshadweep and Puducherry (Mahé).",
+      "source_url": "https://en.wikipedia.org/wiki/Malayalam"
+    },
+    {
+      "text": "The first travelogue in any Indian language is the Malayalam Varthamanappusthakam, written by Paremmakkal Thoma Kathanar in 1785.",
       "source_url": "https://en.wikipedia.org/wiki/Malayalam"
     }
   ],
@@ -88,7 +88,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }

@@ -4,7 +4,7 @@
   "transliteration": "fado",
   "ipa": "/ˈfa.du/",
   "part_of_speech": "noun",
-  "meaning": "fate; a Portuguese music genre",
+  "meaning": "A music genre from Portugal that can be traced to the 1820s in Lisbon.",
   "literal_meaning": "destiny, fate",
   "example": null,
   "language": {
@@ -25,12 +25,6 @@
       "name": "Portugal",
       "lat": 39.6,
       "lon": -8.1
-    },
-    {
-      "country_iso2": "BR",
-      "name": "Brazil",
-      "lat": -10.8,
-      "lon": -53.1
     }
   ],
   "continent": "Europe",
@@ -38,16 +32,23 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "fatum",
+      "form": "fātum",
       "language": "Latin",
       "era": "unknown",
-      "note": "Inherited from Latin fātum, meaning 'destiny' or 'fate'."
+      "note": "Meaning 'destiny, fate'."
+    },
+    {
+      "stage": 2,
+      "form": "fado",
+      "language": "Portuguese",
+      "era": "unknown",
+      "note": "Inherited from Latin."
     }
   ],
-  "culture": "Fado is a music genre with origins in the 1820s in Lisbon, Portugal, though its roots may be older. It is characterized by mournful tunes and lyrics, often dealing with the sea, the life of the poor, and a sense of resignation, fate, and melancholy. The concept is closely linked to the Portuguese word saudade, which signifies a feeling of longing or loss. Historically associated with the urban and maritime proletariat, including sailors and dock workers, fado was added to the UNESCO Intangible Cultural Heritage Lists in 2011. It remains a popular and renowned musical tradition in Portugal.",
+  "culture": "Fado means 'destiny, fate' in Portuguese, and it is also the name of a music genre that can be traced to the 1820s in Lisbon, though it probably has much earlier origins. In popular belief it is characterised by mournful tunes and lyrics, often about the sea or the life of the poor, infused with a sense of resignation, fate and melancholy, loosely captured by the Portuguese word saudade, or longing. It is connected to the music of Portugal's historic urban and maritime working class, such as sailors and dock workers. Famous fado singers include Amália Rodrigues, Carlos do Carmo and Mariza. On 27 November 2011 fado was added to the UNESCO Intangible Cultural Heritage Lists.",
   "facts": [
     {
-      "text": "Fado is a music genre that can be traced to the 1820s in Lisbon, Portugal, and is characterized by mournful tunes and lyrics often about the sea or the life of the poor.",
+      "text": "Fado is a music genre that can be traced to the 1820s in Lisbon; in popular belief it is characterized by mournful tunes and lyrics, often about the sea or the life of the poor.",
       "source_url": "https://en.wikipedia.org/wiki/Fado"
     },
     {
@@ -60,9 +61,7 @@
     }
   ],
   "related_english": [
-    "fate",
-    "destiny",
-    "saudade"
+    "fado"
   ],
   "sources": [
     {
@@ -88,8 +87,10 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   },
   "english": {
     "word": "fado",

@@ -4,7 +4,7 @@
   "transliteration": "joropo",
   "ipa": "/xoˈɾopo/",
   "part_of_speech": "noun",
-  "meaning": "A musical style and dance originating in the Llanos of Colombia and Venezuela; formerly meant 'a party'",
+  "meaning": "A musical style resembling the fandango, and its accompanying dance, from the Llanos (plains) of Colombia and Venezuela.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -18,7 +18,7 @@
       "Ibero-Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 640 million"
+    "speakers_approx": "over 520 million"
   },
   "regions": [
     {
@@ -36,29 +36,29 @@
       "form": "joropo",
       "language": "Spanish",
       "era": "unknown",
-      "note": "The Wiktionary entry states that the etymology is missing or incomplete."
+      "note": "Formerly meant 'a party'."
     }
   ],
-  "culture": "The joropo is a fundamental genre of Venezuelan música criolla and represents the most popular folk rhythm in the country. It originated 300 years ago in the Llanos (plains) of Colombia and Venezuela, blending African, European, and Native South American influences. In 1882, it was officially recognized as Venezuela's national dance and music. The term historically referred to a party, but in the 18th century, llaneros began using it to describe the dance itself, replacing the word 'fandango'. A well-known song, 'Alma Llanera' by Pedro Elias Gutierrez, is considered the unofficial national anthem of Venezuela. In 2025, UNESCO inscribed Venezuelan joropo on the Representative List of the Intangible Cultural Heritage of Humanity.",
+  "culture": "Joropo, also called música llanera, is a musical style resembling the fandango, with an accompanying dance. It originated in the Llanos of Colombia and Venezuela 300 years ago and has African, European and Native South American influences. Its variants include tuyero, oriental and llanero. The Spanish word joropo formerly meant 'a party'; in the 18th century the llaneros started using it instead of fandango, the word then used for a party and dance. In 1882 joropo became Venezuela's national dance and music, and the joropo 'Alma Llanera' by Pedro Elias Gutierrez is considered the unofficial national anthem of Venezuela. In 2025, UNESCO inscribed Venezuelan joropo on its Representative List of the Intangible Cultural Heritage of Humanity.",
   "facts": [
     {
-      "text": "The joropo is a musical style and dance that originated in the Llanos of Colombia and Venezuela 300 years ago, featuring African, European, and Native South American influences.",
+      "text": "The joropo 'Alma Llanera' by Pedro Elias Gutierrez is considered the unofficial national anthem of Venezuela, and 'Ay Mi Llanura' by Arnulfo Briceño the most representative song of Colombia.",
       "source_url": "https://en.wikipedia.org/wiki/Joropo"
     },
     {
-      "text": "In 1882, the joropo became Venezuela's national dance and music, and it is considered the most popular folk rhythm in the country.",
+      "text": "In 1882 the joropo became Venezuela's national dance and music.",
       "source_url": "https://en.wikipedia.org/wiki/Joropo"
     },
     {
-      "text": "In the 18th century, llaneros started using the word joropo instead of fandango to refer to the party and dance.",
+      "text": "In the 18th century, llaneros started using the word joropo instead of fandango, which was then used for a party and dance.",
+      "source_url": "https://en.wikipedia.org/wiki/Joropo"
+    },
+    {
+      "text": "In 2025, UNESCO inscribed Venezuelan joropo on the Representative List of the Intangible Cultural Heritage of Humanity.",
       "source_url": "https://en.wikipedia.org/wiki/Joropo"
     }
   ],
-  "related_english": [
-    "folk dance",
-    "plains music",
-    "Venezuelan culture"
-  ],
+  "related_english": [],
   "sources": [
     {
       "title": "Wiktionary — joropo",
@@ -83,7 +83,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

@@ -16,7 +16,7 @@
       "Eastern Polynesian"
     ],
     "script": "Latin",
-    "speakers_approx": "about 190,000"
+    "speakers_approx": "about 50,000"
   },
   "regions": [
     {
@@ -34,17 +34,17 @@
       "form": "*malaqe",
       "language": "Proto-Oceanic",
       "era": "unknown",
-      "note": "An ancient Oceanic word meaning 'cleared space'."
+      "note": "Meaning “cleared space”."
     },
     {
       "stage": 2,
       "form": "marae",
       "language": "Māori",
       "era": "unknown",
-      "note": "The modern Māori word, cognate with Rapa Nui marae, Tahitian marae, Samoan malae, and Tongan malaʻe."
+      "note": "Cognate with Rapa Nui marae, Tahitian marae, Samoan malae and Tongan malaʻe."
     }
   ],
-  "culture": "In Māori culture, the marae is a central communal and sacred place serving religious and social purposes. It typically consists of a cleared rectangular area bordered by stones or wooden posts, often featuring terraces used for ceremonial gatherings. The Māori language, known as te reo Māori, is an Eastern Polynesian language and one of New Zealand's official languages. It is considered a taonga (cultural treasure) and is known for its metaphorical poetry and prose, often performed through karakia, whaikōrero, and haka. Despite historical decline, a revival movement in the late 20th century has strengthened its use, with many schools now teaching in Māori.",
+  "culture": "Marae is the Māori word for the courtyard of a wharenui, or meeting-house, and the buildings around it. It comes from Proto-Oceanic *malaqe, \"cleared space\", and related words such as Tahitian marae, Tongan malaʻe and Samoan malae name a communal or sacred place with religious and social purposes across Polynesian societies. A marae is generally an area of cleared land, roughly rectangular, bordered with stones or wooden posts. In some modern Polynesian societies, notably that of the Māori of New Zealand, the marae is still a vital part of everyday life. As is usual with Māori nouns, the same word serves as the singular and plural. Māori, te reo Māori, is an Eastern Polynesian language and an official language of New Zealand.",
   "facts": [
     {
       "text": "A marae is a communal or sacred place that serves religious and social purposes in Polynesian societies, generally consisting of an area of cleared land bordered with stones or wooden posts.",
@@ -53,12 +53,18 @@
     {
       "text": "In some modern Polynesian societies, notably that of the Māori of New Zealand, the marae is still a vital part of everyday life.",
       "source_url": "https://en.wikipedia.org/wiki/Marae"
+    },
+    {
+      "text": "In tropical Polynesia, most marae were destroyed or abandoned with the arrival of Christianity in the 19th century, but the places where they were built are still considered tapu in most of these cultures.",
+      "source_url": "https://en.wikipedia.org/wiki/Marae"
+    },
+    {
+      "text": "Marae comes from Proto-Oceanic *malaqe (\"cleared space\") and is cognate with Rapa Nui marae, Tahitian marae, Samoan malae and Tongan malaʻe.",
+      "source_url": "https://en.wiktionary.org/wiki/marae#Māori"
     }
   ],
   "related_english": [
-    "courtyard",
-    "meeting house",
-    "communal space"
+    "courtyard"
   ],
   "sources": [
     {
@@ -84,7 +90,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

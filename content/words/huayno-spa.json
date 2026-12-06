@@ -4,7 +4,7 @@
   "transliteration": "huayno",
   "ipa": null,
   "part_of_speech": "noun",
-  "meaning": "A genre of popular Andean music and dance",
+  "meaning": "A genre of popular Andean music and dance.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -18,7 +18,7 @@
       "Ibero-Romance"
     ],
     "script": "Latin",
-    "speakers_approx": "about 640 million"
+    "speakers_approx": "over 520 million"
   },
   "regions": [
     {
@@ -36,17 +36,17 @@
       "form": "wayñu",
       "language": "Quechua",
       "era": "unknown",
-      "note": "The source word from which Spanish borrowed the term."
+      "note": "Borrowed into Spanish from Quechua wayñu."
     },
     {
       "stage": 2,
       "form": "huayno",
       "language": "Spanish",
       "era": "unknown",
-      "note": "The modern Spanish borrowing of the Quechua word."
+      "note": ""
     }
   ],
-  "culture": "Huayno is a genre of popular Andean music and dance, particularly common in Peru, western Bolivia, northwest Argentina, and northern Chile. It is especially popular among indigenous peoples, such as the Quechua people. The genre's history dates back to colonial Peru, emerging as a combination of traditional rural folk music and popular urban dance music. Some elements originate from the music of the pre-Columbian Andes, particularly within the territory of the former Inca Empire. The style features high-pitched vocals accompanied by instruments like the quena (flute), harp, siku (panpipe), accordion, and charango. A distinctive characteristic of huayno is its rhythm, where the first beat is stressed and followed by two short beats.",
+  "culture": "Huayno is the Spanish name, borrowed from Quechua wayñu, for a genre of popular Andean music and dance. It is especially common in Peru, western Bolivia, northwest Argentina and northern Chile, and is popular among the indigenous peoples, especially the Quechua people. Its history dates back to colonial Peru, as a combination of traditional rural folk music and popular urban dance music, and some of its elements originate in the music of the pre-Columbian Andes, especially the territory of the former Inca Empire. High-pitched vocals are accompanied by instruments such as the quena (flute), harp, siku (panpipe), accordion and charango. Its distinctive rhythm stresses the first beat, followed by two short beats.",
   "facts": [
     {
       "text": "Huayno is a genre of popular Andean music and dance, especially common in Peru, western Bolivia, northwest Argentina, and northern Chile.",
@@ -55,6 +55,14 @@
     {
       "text": "The history of Huayno dates back to colonial Peru as a combination of traditional rural folk music and popular urban dance music.",
       "source_url": "https://en.wikipedia.org/wiki/Huayno"
+    },
+    {
+      "text": "Huayno uses a distinctive rhythm in which the first beat is stressed and followed by two short beats.",
+      "source_url": "https://en.wikipedia.org/wiki/Huayno"
+    },
+    {
+      "text": "The Spanish word huayno is borrowed from Quechua wayñu.",
+      "source_url": "https://en.wiktionary.org/wiki/huayno#Spanish"
     }
   ],
   "related_english": [
@@ -84,7 +92,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": [
       "etymology-order-verified"
     ]

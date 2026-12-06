@@ -4,7 +4,7 @@
   "transliteration": "kvevri",
   "ipa": "[kʰʷe̞vɾi]",
   "part_of_speech": "noun",
-  "meaning": "large earthenware vessel used for the fermentation and storage of wine, often buried below ground level or set into the floors of large wine cellars",
+  "meaning": "A large earthenware vessel used for the fermentation and storage of wine, often buried below ground level or set into the floors of large wine cellars.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -30,37 +30,48 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "*ქვეური (*kveuri)",
+      "form": "ქვე (kve) + -ური (-uri)",
       "language": "Georgian",
       "era": "unknown",
-      "note": "A reconstructed form from which the modern word is derived by surface analysis."
+      "note": "By surface analysis, ქვე (kve, “downwards”) + -ური (-uri)."
     },
     {
       "stage": 2,
-      "form": "ქვე (kve, “downwards”) +‎ -ური (-uri)",
+      "form": "*ქვეური (*kveuri)",
       "language": "Georgian",
       "era": "unknown",
-      "note": "The modern word is analyzed as a compound of the root for 'downwards' and the suffix -uri."
-    }
-  ],
-  "culture": "The kvevri is a large earthenware vessel central to traditional Georgian wine production. These vessels, which can hold between 20 and 10,000 liters with 800 liters being typical, are egg-shaped amphorae without handles. They are used for the fermentation, storage, and aging of wine. In practice, kvevris are either buried below ground level or set into the floors of large wine cellars. In Western Georgia, these vessels are also known as ch'uri. This method represents a distinct approach to winemaking that utilizes the earth's natural temperature regulation.",
-  "facts": [
-    {
-      "text": "Kvevri are large earthenware vessels used for the fermentation, storage and aging of traditional Georgian wine.",
-      "source_url": "https://en.wikipedia.org/wiki/Kvevri"
+      "note": "Reconstructed form, according to Xaxiašvili."
     },
     {
-      "text": "Georgian is the most widely spoken Kartvelian language and the official language of Georgia, with approximately 3.8 million speakers.",
-      "source_url": "https://en.wikipedia.org/wiki/Georgian language"
+      "stage": 3,
+      "form": "ქვევრი",
+      "language": "Georgian",
+      "era": "unknown",
+      "note": ""
+    }
+  ],
+  "culture": "Kvevri (ქვევრი), also spelled qvevri, is the Georgian word for the large earthenware vessels used for the fermentation, storage and aging of traditional Georgian wine. In Western Georgia they are also known as ch'uri (ჭური). Resembling large, egg-shaped amphorae without handles, kvevris are either buried below ground or set into the floors of large wine cellars. They vary in size from 20 to 10,000 liters, with 800 liters being typical. According to Xaxiašvili, the word comes from *kveuri, built from ქვე (kve, \"downwards\") and the suffix -ური. Georgian, the most widely spoken Kartvelian language, is the official language of Georgia.",
+  "facts": [
+    {
+      "text": "In Western Georgia, kvevri are also known as ch'uri (ჭური).",
+      "source_url": "https://en.wikipedia.org/wiki/Kvevri"
     },
     {
       "text": "Kvevris vary in size, with volumes ranging from 20 to 10,000 liters, and are typically either buried below ground or set into the floors of large wine cellars.",
       "source_url": "https://en.wikipedia.org/wiki/Kvevri"
+    },
+    {
+      "text": "According to Xaxiašvili, ქვევრი comes from *ქვეური (*kveuri), which by surface analysis is ქვე (kve, \"downwards\") + -ური (-uri).",
+      "source_url": "https://en.wiktionary.org/wiki/ქვევრი#Georgian"
+    },
+    {
+      "text": "Georgian is the most widely spoken Kartvelian language and the official language of Georgia, with approximately 3.8 million speakers.",
+      "source_url": "https://en.wikipedia.org/wiki/Georgian language"
     }
   ],
   "related_english": [
-    "qvevri",
-    "ch'uri"
+    "kvevri",
+    "qvevri"
   ],
   "sources": [
     {
@@ -86,7 +97,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {

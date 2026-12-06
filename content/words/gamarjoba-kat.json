@@ -4,7 +4,7 @@
   "transliteration": "gamarjoba",
   "ipa": "[ɡ̊ämäɾd͡ʒo̞bä]",
   "part_of_speech": "interjection",
-  "meaning": "hello, how do you do, good afternoon",
+  "meaning": "Hello; how do you do; good afternoon.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -30,28 +30,35 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "გამარჯვება",
+      "form": "გამარჯვება (gamarǯveba)",
       "language": "Georgian",
       "era": "unknown",
-      "note": "The word გამარჯობა is ultimately derived from გამარჯვება, meaning “victory, triumph”."
+      "note": "Meaning 'victory, triumph'."
+    },
+    {
+      "stage": 2,
+      "form": "გამარჯობა",
+      "language": "Georgian",
+      "era": "unknown",
+      "note": "Ultimately from gamarǯveba."
     }
   ],
-  "culture": "The Georgian greeting გამარჯობა (gamarjoba) literally translates to “victory” or “triumph,” reflecting a cultural emphasis on success and positive outcomes in social interactions. It is the standard way to say hello, how do you do, or good afternoon. Georgian is the most widely spoken Kartvelian language and serves as the official language of Georgia, where it is the native or primary language for 88% of the population. The language is unique, with no known relation to major language families outside the region, and is most closely connected to Mingrelian and Svan. Its writing system uses the Mkhedruli script, which evolved from ancient scripts and corresponds closely to the language's phonemes. Georgian is an agglutinative language with a complex verb structure and a vigesimal numeric system based on 20.",
+  "culture": "გამარჯობა (gamarjoba) is the Georgian word for 'hello', 'how do you do' or 'good afternoon'. It comes ultimately from გამარჯვება (gamarǯveba), 'victory, triumph'. Wiktionary compares the opposite development of წარმატებები (c̣armaṭebebi), 'successes', which is used for 'goodbye'. The word can also mean 'there you go', said when a conclusion turns out as was suggested before. Georgian is the most widely spoken Kartvelian language and the official language of Georgia, where it is the native or primary language of 88% of the population. It is not related to any of the world's major language families found outside Georgia, and is written in its own Georgian scripts.",
   "facts": [
     {
-      "text": "გამარჯობა is ultimately derived from გამარჯვება, which means “victory, triumph”.",
+      "text": "გამარჯობა comes ultimately from გამარჯვება (gamarǯveba), which means 'victory, triumph'.",
       "source_url": "https://en.wiktionary.org/wiki/გამარჯობა#Georgian"
     },
     {
-      "text": "Georgian is the most widely spoken Kartvelian language and the official language of Georgia, with approximately 3.8 million speakers.",
-      "source_url": "https://en.wikipedia.org/wiki/Georgian language"
+      "text": "Georgian წარმატებები (c̣armaṭebebi, 'successes') is used for 'goodbye', a similar development to გამარჯობა.",
+      "source_url": "https://en.wiktionary.org/wiki/გამარჯობა#Georgian"
     },
     {
       "text": "Georgian is not related to any of the world's major language families found outside of Georgia and is most closely connected to other regional languages such as Mingrelian and Svan.",
       "source_url": "https://en.wikipedia.org/wiki/Georgian language"
     },
     {
-      "text": "The Mkhedruli script is dominant in modern Georgian usage and corresponds closely to Georgian phonemes without case distinction.",
+      "text": "Georgian's numeric system is vigesimal, based on 20, as opposed to a base 10 (decimal) system.",
       "source_url": "https://en.wikipedia.org/wiki/Georgian language"
     }
   ],
@@ -78,7 +85,7 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   }
 }

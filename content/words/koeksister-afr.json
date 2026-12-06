@@ -4,7 +4,7 @@
   "transliteration": "koeksister",
   "ipa": "/ˈkukˌsəs.tər/",
   "part_of_speech": "noun",
-  "meaning": "A traditional Afrikaner confectionery made of fried dough infused in syrup or honey.",
+  "meaning": "A deep-fried doughnut dipped in syrup, a traditional Afrikaner confectionery.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -12,11 +12,14 @@
     "native_name": "Afrikaans",
     "iso639_3": "afr",
     "family_path": [
+      "Indo-European",
+      "Germanic",
       "West Germanic",
+      "Low Franconian",
       "Dutch"
     ],
     "script": "Latin",
-    "speakers_approx": "about 6.3 million"
+    "speakers_approx": "about 7.2 million"
   },
   "regions": [
     {
@@ -31,30 +34,23 @@
   "etymology": [
     {
       "stage": 1,
-      "form": "koek",
+      "form": "koek + sis + -er",
       "language": "Afrikaans",
       "era": "unknown",
-      "note": "The word for a wheat flour confectionery."
+      "note": "Koek generally means a wheat flour confectionery."
     },
     {
       "stage": 2,
-      "form": "sis",
+      "form": "koeksister",
       "language": "Afrikaans",
       "era": "unknown",
-      "note": "A component of the compound."
-    },
-    {
-      "stage": 3,
-      "form": "-er",
-      "language": "Afrikaans",
-      "era": "unknown",
-      "note": "A suffix forming the complete word."
+      "note": ""
     }
   ],
-  "culture": "The koeksister is a traditional Afrikaner confectionery consisting of plaited dough strips that are fried and then submerged in ice-cold sugar syrup, resulting in a golden crunchy crust with a liquid syrup centre. The name derives from the Dutch and Afrikaans word \"koek,\" meaning a wheat flour confectionery. This sweet treat holds cultural significance in Afrikaner communities, notably in Orania, where a monument of a koeksister alludes to the tradition of baking them to raise funds for the building of churches and schools. While the standard koeksister is dipped in syrup, a Cape Malay version known as a koesister exists, which is a fried ball of dough rolled in desiccated coconut.",
+  "culture": "A koeksister is a traditional Afrikaner confectionery made of fried dough infused in syrup or honey. The word is formed from koek + sis + -er; koek, in Dutch and Afrikaans, generally means a wheat flour confectionery. Koeksisters are prepared by frying plaited dough strips in oil, then submersing the hot fried dough into ice-cold sugar syrup, which gives them a golden crunchy crust and a liquid syrup centre. A monument of a koeksister in the Afrikaner community of Orania alludes to the tradition of baking them to raise funds for building churches and schools. The Cape Malay koesister is a different dish: a fried ball of dough rolled in desiccated coconut.",
   "facts": [
     {
-      "text": "Koeksisters are prepared by frying plaited dough strips in oil, then submersing the hot fried dough into ice cold sugar syrup.",
+      "text": "Koeksisters are prepared by frying plaited dough strips in oil, then submersing the hot fried dough into ice-cold sugar syrup.",
       "source_url": "https://en.wikipedia.org/wiki/Koeksister"
     },
     {
@@ -62,17 +58,16 @@
       "source_url": "https://en.wikipedia.org/wiki/Koeksister"
     },
     {
-      "text": "In 1996, Afrikaans was spoken by 14.5% of the population of South Africa, an estimated 5.9 million people.",
-      "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
+      "text": "The Cape Malay version, called a koesister, is a fried ball of dough rolled in desiccated coconut.",
+      "source_url": "https://en.wikipedia.org/wiki/Koeksister"
     },
     {
-      "text": "By 2022, the number of Afrikaans speakers in South Africa had risen to 6.3 million people, representing 10.6% of the population.",
+      "text": "Afrikaans is the third most spoken home language in South Africa, out of the country's 12 official languages.",
       "source_url": "https://en.wikipedia.org/wiki/Afrikaans"
     }
   ],
   "related_english": [
-    "koeksister",
-    "koesister"
+    "koeksister"
   ],
   "sources": [
     {
@@ -98,14 +93,14 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
     "flags": []
   },
   "english": {
     "word": "koeksister",
     "url": "https://en.wiktionary.org/wiki/koeksister#English",
     "revid": 82328838,
-    "example": "She bit into the sticky koeksister, savoring the sweet honey glaze on her fingers.",
-    "example_from": "draft:qwen3.6-35b-a3b"
+    "example": "She bit into the sticky koeksister and licked the syrup from her fingers.",
+    "example_from": "written"
   }
 }

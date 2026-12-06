@@ -4,7 +4,7 @@
   "transliteration": "jamu",
   "ipa": "/ˈd͡ʒamu/",
   "part_of_speech": "noun",
-  "meaning": "herbal remedies; guest",
+  "meaning": "Herbal remedies; traditional herbal medicine.",
   "literal_meaning": null,
   "example": null,
   "language": {
@@ -13,10 +13,12 @@
     "iso639_3": "ind",
     "family_path": [
       "Austronesian",
+      "Malayo-Polynesian",
+      "Malayic",
       "Malay"
     ],
     "script": "Latin",
-    "speakers_approx": "about 290 million"
+    "speakers_approx": "about 80 million"
   },
   "regions": [
     {
@@ -34,31 +36,38 @@
       "form": "jamu",
       "language": "Javanese",
       "era": "unknown",
-      "note": "From Javanese jamu."
+      "note": "The Javanese source of the Indonesian word."
     },
     {
       "stage": 2,
       "form": "jamu",
-      "language": "Malay",
+      "language": "Indonesian",
       "era": "unknown",
-      "note": "Inherited from Malay jamu."
+      "note": "The herbal-remedy sense comes from Javanese; a separate jamu, “guest”, is inherited from Malay."
     }
   ],
-  "culture": "Jamu is a traditional herbal medicine from Indonesia, predominantly made from natural materials like roots, bark, flowers, seeds, leaves, and fruits, as well as animal products such as honey and eggs. It is most prevalent in Java, where traditional sellers known as Mbok Jamu travel through villages and towns carrying bamboo baskets filled with bottles of jamu on their backs. In modern times, jamu is also produced by large companies and sold in sachets, tablets, or capsules, contributing significantly to the local economy. The term also carries the meaning of 'guest' in Indonesian.",
+  "culture": "Jamu is the Indonesian word for herbal remedies, taken from Javanese. It names a traditional medicine from Indonesia, mostly made from roots, bark, flowers, seeds, leaves and fruits, often with honey, milk or native chicken eggs. Jamu is found throughout Indonesia but is most prevalent in Java, where the Mbok Jamu, a Javanese woman in kain kebaya, carries a bamboo basket of jamu bottles on her back through villages and town alleys. In large cities, street hawkers sell it as a refreshing drink, usually bitter but sweetened with honey or palm sugar. Companies also make jamu in factories and sell it in sachets, tablets, caplets and capsules.",
   "facts": [
     {
-      "text": "Jamu is a traditional herbal medicine from Indonesia made from natural materials such as roots, bark, flowers, seeds, leaves, and fruits.",
+      "text": "In 2019, jamu was officially recognized as one of Indonesia's intangible cultural heritage by the Indonesian Ministry of Education and Culture.",
       "source_url": "https://en.wikipedia.org/wiki/Jamu"
     },
     {
-      "text": "In 2019, Jamu was officially recognized as one of Indonesia's intangible cultural heritage by the Indonesian Ministry of Education and Culture.",
+      "text": "In December 2023, jamu wellness culture was officially recognized as UNESCO Intangible Cultural Heritage of Indonesia.",
       "source_url": "https://en.wikipedia.org/wiki/Jamu"
+    },
+    {
+      "text": "In 2014, jamu contributed Rp 3 trillion (US$73.29 million) to overall sales.",
+      "source_url": "https://en.wikipedia.org/wiki/Jamu"
+    },
+    {
+      "text": "The Indonesian word jamu, “herbal remedies”, comes from Javanese jamu.",
+      "source_url": "https://en.wiktionary.org/wiki/jamu#Indonesian"
     }
   ],
   "related_english": [
     "herbal remedy",
-    "traditional medicine",
-    "guest"
+    "traditional medicine"
   ],
   "sources": [
     {
@@ -84,7 +93,9 @@
     "status": "approved",
     "drafted_by": "draft:qwen3.6-35b-a3b",
     "checked_by": "factcheck:qwen3.6-35b-a3b",
-    "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
-    "flags": []
+    "approved_by": "Jacob (year 2 word list); Opus pass by Claude Opus (task 547)",
+    "flags": [
+      "etymology-order-verified"
+    ]
   }
 }
