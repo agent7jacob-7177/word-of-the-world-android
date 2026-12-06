@@ -114,16 +114,16 @@ class SmallScreenLayoutTest {
     }
 
     @Test
-    fun beforeLaunchTheNextUnlockRowSaysTodaysWordIsAPreview() {
+    fun beforeLaunchTheNextUnlockRowSaysTheUnlockedWordsAreAPreview() {
         val viewModel = exploreViewModel(PRE_LAUNCH)
         val next = viewModel.uiState.value.nextUnlock!!
         assertTrue(next.beforeLaunch)
-        // Today's word is unlocked (PLAN.md section 10, decision 6), and the next unlock is launch day.
-        assertEquals(1, viewModel.uiState.value.unlockedCount)
-        assertEquals(LAUNCH, next.unlockDate)
+        // Task 551: every word up to today's (day 702 on 3 Dec 2026) is unlocked, and the next one is tomorrow's.
+        assertEquals(702, viewModel.uiState.value.unlockedCount)
+        assertEquals(PRE_LAUNCH.plusDays(1), next.unlockDate)
 
         rule.setContent { WordOfTheWorldTheme { ExploreScreen(onOpen = {}, viewModel = viewModel, settings = null) } }
-        rule.onNodeWithText("Until launch, only today's word is unlocked", substring = true).assertExists()
+        rule.onNodeWithText("Preview until launch", substring = true).assertExists()
     }
 
     @Test
@@ -225,7 +225,6 @@ class SmallScreenLayoutTest {
         val STATUS_BAR = 40.dp
         const val TOP_APP_BAR_HEIGHT = 64f
         const val ATLAS_BAR_HEIGHT = 56f
-        val LAUNCH: LocalDate = LocalDate.of(2027, 1, 1)
         val PRE_LAUNCH: LocalDate = LocalDate.of(2026, 12, 3)
     }
 }

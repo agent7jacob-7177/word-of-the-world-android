@@ -53,54 +53,33 @@ object DailyWordSelector {
     }
 
     /**
-     * Returns the past words from [today] back to [launch], newest first.
+     * Returns the unlocked words, newest (today's) first: the same set [calendar] marks unlocked.
      *
-     * Capped at [size] entries.  If [today] is before [launch] only
-     * today's word is returned (the schedule entry for that day).
+     * At most the schedule size. Before launch the schedule wraps, so this is today's word back to day 1.
      */
     fun pastWords(
         pack: Pack,
         today: LocalDate,
     ): List<Word> {
-        val launch = pack.launchLocalDate
         val size = pack.schedule.size
-        val todayIdx = indexFor(launch, today, size)
-
-        // Build the schedule-to-word map once
-        val scheduleMap =
-            pack.schedule
-                .mapIndexed { idx, id ->
-                    idx to (
-                        pack.words.find { it.id == id }
-                            ?: throw IllegalArgumentException("schedule id '$id' not found in words")
-                    )
-                }.toMap()
-
-        if (today.isBefore(launch)) {
-            // Before launch: only today's scheduled word
-            return listOf(scheduleMap[todayIdx]!!)
-        }
-
-        val daysSinceLaunch = ChronoUnit.DAYS.between(launch, today).toInt()
-        val count = minOf(daysSinceLaunch + 1, size)
-
-        val result = mutableListOf<Word>()
-        for (i in 0 until count) {
-            val dayIdx = (todayIdx - i % size + size) % size
-            result.add(scheduleMap[dayIdx]!!)
-        }
-
-        return result
+        val todayIdx = indexFor(pack.launchLocalDate, today, size)
+        val byDay = calendar(pack, today)
+        val count = if (byDay.all { it.unlocked }) size else todayIdx + 1
+        return (0 until count).map { i -> byDay[(todayIdx - i + size) % size].word }
     }
 
     /**
-     * Returns the full explore calendar for [pack] as of [today].
+     * Returns the full explore calendar for [pack] as of [today], in calendar order (index 0 first).
      *
-     * Each entry contains the word, its day index, the unlock date
-     * (launchDate + dayIndex), and whether it is unlocked.
-     *
-     * After the last scheduled day (the schedule size: 730 with two years) all words are unlocked.
-     * Words are returned in calendar order (index 0 first).
+     * The rule (task 551): every word from day 1 up to and including today's word is unlocked, where today's word is
+     * the one Today shows, `schedule[indexFor(launch, today, size)]`. Unlocking depends only on the pack's launch date
+     * and the calendar date; there is no install or first-run date, so reinstalling changes nothing.
+     * - From launch: day index d unlocks on launch + d. After the last scheduled day (730 with two years) all are
+     *   unlocked.
+     * - Before launch the schedule wraps (negative days count from the end), so today's word sits near the end and
+     *   every word up to it is unlocked as a preview. A locked word's [ScheduledWord.unlockDate] is then the day
+     *   Today will show it (today + its distance from today's word). Unlocked words keep launch + d, which is still
+     *   in the future, so the UI shows no date for them. On launch day the calendar starts again from day 1.
      */
     fun calendar(
         pack: Pack,
@@ -108,30 +87,21 @@ object DailyWordSelector {
     ): List<ScheduledWord> {
         val launch = pack.launchLocalDate
         val size = pack.schedule.size
+        val byId = pack.words.associateBy { it.id }
+        val daysSinceLaunch = ChronoUnit.DAYS.between(launch, today)
+        val todayIdx = indexFor(launch, today, size)
+        val beforeLaunch = daysSinceLaunch < 0
 
-        // Build the schedule-to-word map once
-        val scheduleMap =
-            pack.schedule
-                .mapIndexed { idx, id ->
-                    idx to (
-                        pack.words.find { it.id == id }
-                            ?: throw IllegalArgumentException("schedule id '$id' not found in words")
-                    )
-                }.toMap()
-
-        val daysSinceLaunch = ChronoUnit.DAYS.between(launch, today).toInt()
-        val allUnlocked = daysSinceLaunch >= size
-        // Before launch only today's word is unlocked (PLAN.md section 10, decision 6; agent07 review fix).
-        val preLaunchToday = if (today.isBefore(launch)) indexFor(launch, today, size) else null
-
-        val result = mutableListOf<ScheduledWord>()
-        for (dayIndex in 0 until size) {
-            val word = scheduleMap[dayIndex]!!
-            val unlockDate = launch.plusDays(dayIndex.toLong())
-            val unlocked = allUnlocked || today >= unlockDate || dayIndex == preLaunchToday
-            result.add(ScheduledWord(word, dayIndex, unlockDate, unlocked))
+        return pack.schedule.mapIndexed { dayIndex, id ->
+            val word = byId[id] ?: throw IllegalArgumentException("schedule id '$id' not found in words")
+            val unlocked = daysSinceLaunch >= size || dayIndex <= todayIdx
+            val unlockDate =
+                if (beforeLaunch && !unlocked) {
+                    today.plusDays((dayIndex - todayIdx).toLong())
+                } else {
+                    launch.plusDays(dayIndex.toLong())
+                }
+            ScheduledWord(word, dayIndex, unlockDate, unlocked)
         }
-
-        return result
     }
 }

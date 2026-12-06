@@ -510,17 +510,28 @@ class ExploreViewModelTest {
     // ── Pre-launch behavior ──────────────────────────────────────────────────
 
     @Test
-    fun preLaunchOnlyTodaysWordUnlocked() =
+    fun preLaunchUnlocksDayOneUpToTodaysWord() =
         runTest {
-            // Before launch date (2027-01-01)
-            // On Dec 31, indexFor returns floorMod(-1, 3) = 2 → saudade-por
+            // Before launch date (2027-01-01), task 551: every word up to today's word is unlocked.
+            // On Dec 31, indexFor returns floorMod(-1, 3) = 2 → saudade-por, so all three are unlocked.
             val vm = createViewModel(LocalDate.of(2026, 12, 31))
             testDispatcher.scheduler.advanceUntilIdle()
 
             val state = vm.uiState.value
-            assertEquals("Should have 1 unlocked (today's word)", 1, state.unlockedCount)
-            assertEquals("Should have 2 locked", 2, state.lockedWords.size)
-            assertEquals("Today's word should be saudade (index 2)", "saudade-por", state.unlockedWords[0].word.id)
+            assertEquals("Should have 3 unlocked (day 1 to today's word)", 3, state.unlockedCount)
+            assertEquals("Should have 0 locked", 0, state.lockedWords.size)
+            assertEquals("Today's word comes first: saudade (index 2)", "saudade-por", state.unlockedWords[0].word.id)
+
+            // On Dec 30, floorMod(-2, 3) = 1: days 0 and 1 are unlocked, day 2 unlocks tomorrow.
+            val earlier = createViewModel(LocalDate.of(2026, 12, 30))
+            testDispatcher.scheduler.advanceUntilIdle()
+            assertEquals(2, earlier.uiState.value.unlockedCount)
+            assertEquals(
+                1,
+                earlier.uiState.value.lockedWords
+                    .single()
+                    .daysUntilUnlock,
+            )
         }
 
     // ── Category filter ──────────────────────────────────────────────────────
@@ -723,14 +734,17 @@ class ExploreViewModelTest {
         }
 
     @Test
-    fun todayIsoBeforeLaunchIsTheOnlyUnlockedCountry() =
+    fun beforeLaunchTheUnlockedCountriesRunFromDayOneToTodaysWord() =
         runTest {
+            // 3 Dec 2026: floorMod(-29, 3) = 1, so day 1 (Japan) and today's word (South Africa) are unlocked
+            // (task 551).
             val vm = createViewModel(LocalDate.of(2026, 12, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
             val state = vm.uiState.value
             val unlocked = state.countryClusters.filter { it.unlockedWords > 0 }.map { it.iso }
-            assertEquals(listOf(state.todayIso), unlocked)
+            assertEquals("ZA", state.todayIso)
+            assertEquals(setOf("JP", "ZA"), unlocked.toSet())
         }
 
     @Test

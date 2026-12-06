@@ -118,8 +118,8 @@ data class ContinentProgress(
 /**
  * The next word to unlock.
  *
- * @property beforeLaunch true before the launch date: today's word is already unlocked as a preview
- *   (PLAN.md section 10, decision 6), and this is the first word of the calendar, on launch day.
+ * @property beforeLaunch true before the launch date: the schedule wraps, so every word up to today's is unlocked as
+ *   a preview (task 551) and this is the word Today shows next; on launch day the calendar restarts from day 1.
  */
 data class NextUnlock(
     val word: Word,
@@ -257,7 +257,7 @@ class ExploreViewModel(
                     lockedList
                 }
 
-            // Before launch today's word is unlocked ahead of its calendar date; it has no unlock date to show.
+            // Before launch the unlocked words are a preview ahead of their dates, so they show no unlock date.
             val pastUnlockDates =
                 calendar.filter { !it.unlockDate.isAfter(today) }.associate { it.word.id to it.unlockDate }
 
