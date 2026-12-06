@@ -210,8 +210,9 @@ def force_fields(word_data: dict, raw: dict, row: dict, model: str = "unknown") 
     regions = [r for r in regions if isinstance(r, dict) and _centroid(r["country_iso2"])]
     # The list row's country is the editor's choice: it is always present, and first.
     home = row["country_iso2"].upper()
-    if _centroid(home) and not any(r["country_iso2"] == home for r in regions):
-        lon, lat = _centroid(home)
+    home_c = _centroid(home)
+    if home_c and not any(r["country_iso2"] == home for r in regions):
+        lon, lat = home_c
         regions.insert(0, {"country_iso2": home, "name": _country_name(home) or home, "lat": lat, "lon": lon})
     word_data["regions"] = regions
 
