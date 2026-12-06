@@ -15,7 +15,8 @@ Every content tool and the app follow this file. Change it first, then the code.
 | 6 | `tools/content/build_pack.py` | wordlist + approved words | `app/src/main/assets/content/pack.json` |
 | 7 | `tools/content/audio.py` | pack + Wikimedia Commons | `app/src/main/assets/audio/<id>.ogg`; `audio` in `content/words/<id>.json`, then step 6 again |
 
-`content/wordlist.csv` has the candidate CSV columns plus a leading `day` column (1..365, the schedule order).
+`content/wordlist.csv` has the candidate CSV columns plus a leading `day` column (the schedule order: 1..365 is year 1, 366..730 year 2, appended from
+`content/candidates/year2.csv`). Reserves that were not used stay out of the word list and the pack.
 All tools are Python 3.12 stdlib + `jsonschema` (+ `pytest` for tests). Network calls send
 `User-Agent: WordOfTheWorldContentBot/0.1 (https://github.com/agent7jacob-7177/word-of-the-world-android)`.
 

@@ -160,7 +160,7 @@ New compared with today's app: locked words, per-country clusters, pan/zoom, the
 2. **Teaser fields.** I recommend country, continent and unlock date only. The language would give the word away for most countries; the category is a possible extra hint.
 3. **Search vs locked words.** I recommend excluding locked words *and* not counting them, because a count like "2 locked matches for *rain*" leaks the meanings. The continent filter keeps locked cards greyed.
 4. **List order.** I recommend unlocked newest first, then locked soonest first. The alternative is one calendar-ordered list.
-5. **After day 365** (the schedule wraps): everything stays unlocked and the atlas shows "365 of 365 · complete", with no re-locking. Words added later by a pack update become locked pins by their schedule position.
+5. **After the last scheduled day** (the schedule wraps): everything stays unlocked and the atlas shows "N of N · complete", with no re-locking. Words added later by a pack update become locked pins by their schedule position. Year 2 (task 165) is such an update: the pack schedules 730 words, so day 366 (1 Jan 2028) shows the first year-2 word, the year-1 words stay unlocked, and "complete" moves to day 730. During year 1 the progress line therefore reads "N of 730".
 6. **Before launch** (now until 1 Jan 2027): Explore uses the same rule as Today. The unlocked set is `pastWords()` (today's word only), so it looks like screen 8.
 7. **Map fit.** I recommend 2.5× width with pan and pinch. Fitting the whole world in the card (332×133dp) makes 103 pins untappable.
 8. **What progress counts.** Explore counts *unlocked* (calendar). Passport keeps *stamped* (quiz). Learned marks keep their badge. I recommend not merging these.

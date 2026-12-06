@@ -99,7 +99,7 @@ object DailyWordSelector {
      * Each entry contains the word, its day index, the unlock date
      * (launchDate + dayIndex), and whether it is unlocked.
      *
-     * After day 365 (the schedule size) all words are unlocked.
+     * After the last scheduled day (the schedule size: 730 with two years) all words are unlocked.
      * Words are returned in calendar order (index 0 first).
      */
     fun calendar(

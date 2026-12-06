@@ -28,7 +28,7 @@ import org.robolectric.annotation.Config
 import java.io.File
 import java.time.LocalDate
 
-/** Progress line, next-unlock row and atlas (task 384), on the bundled 365-word pack. */
+/** Progress line, next-unlock row and atlas (task 384), on the bundled two-year (730-word) pack. */
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35], qualifiers = "w411dp-h891dp")
 class AtlasScreenTest {
@@ -98,8 +98,9 @@ class AtlasScreenTest {
                 .uiState.value.nextMilestone
                 ?.words,
         )
-        assertEquals(Milestone(365, LAUNCH.plusDays(364)), viewModel(day = 360).uiState.value.nextMilestone)
-        assertNull(viewModel(day = 365).uiState.value.nextMilestone)
+        assertEquals(Milestone(400, LAUNCH.plusDays(399)), viewModel(day = 365).uiState.value.nextMilestone)
+        assertEquals(Milestone(730, LAUNCH.plusDays(729)), viewModel(day = 720).uiState.value.nextMilestone)
+        assertNull(viewModel(day = 730).uiState.value.nextMilestone)
     }
 
     @Test
@@ -107,7 +108,7 @@ class AtlasScreenTest {
         var back = false
         showAtlas(viewModel(day = 42).uiState.value) { back = true }
 
-        rule.onNodeWithText("of 365 words", useUnmergedTree = true).assertExists()
+        rule.onNodeWithText("of 730 words", useUnmergedTree = true).assertExists()
         rule.onNodeWithText("Coming this week", ignoreCase = true).assertExists()
         rule.onNodeWithText("Next milestone: 50 words on", substring = true).assertExists()
         rule.onNodeWithContentDescription("Back").performClick()
@@ -156,9 +157,9 @@ class AtlasScreenTest {
 
     @Test
     fun afterTheLastDayTheAtlasSaysComplete() {
-        showAtlas(viewModel(day = 400).uiState.value)
+        showAtlas(viewModel(day = 800).uiState.value)
 
-        rule.onNodeWithText("365 of 365 · complete").assertExists()
+        rule.onNodeWithText("730 of 730 · complete").assertExists()
         rule.onNodeWithText("Coming this week", ignoreCase = true).assertDoesNotExist()
         rule.onNodeWithText("Next milestone", substring = true).assertDoesNotExist()
     }
@@ -177,16 +178,16 @@ class AtlasScreenTest {
         }
 
         rule.onNodeWithText("Unlocks tomorrow · ", substring = true).assertExists()
-        rule.onNodeWithText("42 of 365 unlocked").performClick()
+        rule.onNodeWithText("42 of 730 unlocked").performClick()
         assertEquals(true, opened)
     }
 
     @Test
     fun progressLineSaysCompleteAndHasNoNextUnlock() {
-        val viewModel = viewModel(day = 366)
+        val viewModel = viewModel(day = 731)
         rule.setContent { WordOfTheWorldTheme { ExploreScreen(onOpen = {}, viewModel = viewModel, settings = null) } }
 
-        rule.onNodeWithText("365 of 365 · complete").assertExists()
+        rule.onNodeWithText("730 of 730 · complete").assertExists()
         rule.onNodeWithText("Unlocks", substring = true).assertDoesNotExist()
     }
 

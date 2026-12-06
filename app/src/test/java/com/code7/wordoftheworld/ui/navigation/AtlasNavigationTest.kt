@@ -30,7 +30,7 @@ class AtlasNavigationTest {
         compose.onNode(hasSetTextAction()).performTextInput("a")
         compose.onNodeWithText("Asia").performClick()
         compose.onNodeWithText("Asia").assertIsSelected()
-        compose.onNodeWithText(" of 365 unlocked", substring = true).performClick()
+        compose.onNodeWithText(" of 730 unlocked", substring = true).performClick()
         waitForText("Your atlas")
     }
 
