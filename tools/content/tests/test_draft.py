@@ -337,3 +337,15 @@ def test_fact_url_spelling_mapped_to_source():
     assert [(f["text"], f["source_url"]) for f in out["facts"]] == [
         ("a", "https://en.wikipedia.org/wiki/Spanish language"),
         ("b", "https://en.wiktionary.org/wiki/chamuyar#Spanish")]
+
+
+def test_row_country_always_in_regions():
+    """Model regions in other countries never replace the list row's country (e.g. FM for Pohnpeian)."""
+    import tools.content.draft as draft_mod
+    raw = {"wiktionary": {"url": "https://en.wiktionary.org/wiki/sakau#Pohnpeian", "revid": 1},
+           "wikipedia_language": None, "wikipedia_word": None}
+    row = {"id": "sakau-pon", "word": "sakau", "transliteration": "sakau", "language": "Pohnpeian",
+           "iso639_3": "pon", "country_iso2": "FM", "continent": "Oceania", "category": "food"}
+    out = draft_mod.force_fields({"regions": [{"country_iso2": "US", "name": "Hawaii"}]}, raw, row, "m")
+    assert [r["country_iso2"] for r in out["regions"]] == ["FM", "US"]
+    assert out["regions"][0]["name"] == "Micronesia"

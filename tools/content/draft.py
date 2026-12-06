@@ -105,6 +105,8 @@ _SMALL_COUNTRIES = {
     "CW": (-68.99, 12.17, "Curaçao"), "HK": (114.17, 22.32, "Hong Kong"), "MT": (14.38, 35.94, "Malta"),
     "MU": (57.55, -20.28, "Mauritius"), "MV": (73.22, 3.20, "Maldives"), "SC": (55.49, -4.68, "Seychelles"),
     "TO": (-175.20, -21.18, "Tonga"), "WS": (-172.10, -13.76, "Samoa"), "SG": (103.82, 1.35, "Singapore"),
+    "FM": (158.16, 6.92, "Micronesia"), "KI": (173.00, 1.42, "Kiribati"), "MH": (171.38, 7.09, "Marshall Islands"),
+    "NU": (-169.87, -19.05, "Niue"), "PF": (-149.43, -17.65, "French Polynesia"), "PW": (134.58, 7.51, "Palau"),
 }
 _MAP_CACHE: dict | None = None
 
@@ -205,7 +207,13 @@ def force_fields(word_data: dict, raw: dict, row: dict, model: str = "unknown") 
             reg["lon"], reg["lat"] = lonlat
         if not reg.get("name"):
             reg["name"] = _country_name(iso2) or iso2
-    word_data["regions"] = [r for r in regions if isinstance(r, dict) and _centroid(r["country_iso2"])]
+    regions = [r for r in regions if isinstance(r, dict) and _centroid(r["country_iso2"])]
+    # The list row's country is the editor's choice: it is always present, and first.
+    home = row["country_iso2"].upper()
+    if _centroid(home) and not any(r["country_iso2"] == home for r in regions):
+        lon, lat = _centroid(home)
+        regions.insert(0, {"country_iso2": home, "name": _country_name(home) or home, "lat": lat, "lon": lon})
+    word_data["regions"] = regions
 
     # Review
     word_data["review"] = {
