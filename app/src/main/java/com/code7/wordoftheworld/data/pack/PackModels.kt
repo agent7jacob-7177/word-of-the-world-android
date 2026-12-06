@@ -169,6 +169,23 @@ data class Source(
     val revid: Int,
 )
 
+/** The word as it is used in English (`english` in docs/CONTENT_FORMAT.md). */
+@Serializable
+data class EnglishUsage(
+    /** The English headword, e.g. `komorebi` for 木漏れ日; spoken with the English voice. */
+    val word: String,
+    /** Its en.wiktionary page, `#English`. */
+    val url: String,
+    val revid: Long,
+    /** One English sentence that uses [word], shown under "Use in a sentence". */
+    val example: String,
+    /** `wiktionary` (credited to [url]), `written` or `draft:<model>`. */
+    @SerialName("example_from")
+    val exampleFrom: String,
+) {
+    val exampleFromWiktionary: Boolean get() = exampleFrom == "wiktionary"
+}
+
 /** A bundled pronunciation clip and its credit (`audio` in docs/CONTENT_FORMAT.md). */
 @Serializable
 data class Audio(
@@ -209,6 +226,8 @@ data class Word(
     val review: Review,
     /** Null when the word has no bundled clip. */
     val audio: Audio? = null,
+    /** Null when the word is not used in English (tasks 552, 553). */
+    val english: EnglishUsage? = null,
 )
 
 @Serializable

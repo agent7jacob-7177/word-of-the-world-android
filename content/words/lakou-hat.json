@@ -97,5 +97,12 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "modified": true
+  },
+  "english": {
+    "word": "lakou",
+    "url": "https://en.wiktionary.org/wiki/lakou#English",
+    "revid": 93704160,
+    "example": "She sat on a worn wooden chair in the center of the lakou, watching the leaves fall.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

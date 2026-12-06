@@ -83,5 +83,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "dundun",
+    "url": "https://en.wiktionary.org/wiki/dundun#English",
+    "revid": 91206435,
+    "example": "He tapped the dundun, letting its pitch bend like a whispered secret in the quiet room.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

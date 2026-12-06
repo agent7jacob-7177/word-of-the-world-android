@@ -270,6 +270,37 @@
         }
       },
       "required": ["file", "source_url", "author", "licence", "licence_url", "modified"]
+    },
+    "english": {
+      "description": "Optional. Present only when en.wiktionary has an English section about this word (it is used in English). The app shows example under 'Use in a sentence' and speaks word with the English voice. Omit the field otherwise.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "word": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60,
+          "pattern": "^[A-Za-zÀ-ɏ'’ -]+$"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://en\\.wiktionary\\.org/wiki/\\S+#English$"
+        },
+        "revid": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "example": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 160
+        },
+        "example_from": {
+          "type": "string",
+          "pattern": "^(wiktionary|written|draft:\\S+)$"
+        }
+      },
+      "required": ["word", "url", "revid", "example", "example_from"]
     }
   },
   "required": [

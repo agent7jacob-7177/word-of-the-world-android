@@ -96,5 +96,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "haka",
+    "url": "https://en.wiktionary.org/wiki/haka#English",
+    "revid": 96129653,
+    "example": "He performed a brief haka before stepping onto the field to start the game.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

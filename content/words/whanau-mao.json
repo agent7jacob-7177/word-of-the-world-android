@@ -104,5 +104,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "whānau",
+    "url": "https://en.wiktionary.org/wiki/wh%C4%81nau#English",
+    "revid": 94577955,
+    "example": "The whānau gathered around the table for a quiet dinner together.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

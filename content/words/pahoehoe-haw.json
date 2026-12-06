@@ -80,5 +80,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "pahoehoe",
+    "url": "https://en.wiktionary.org/wiki/pahoehoe#English",
+    "revid": 93712906,
+    "example": "The pahoehoe cooled slowly on the ground, forming smooth, rope-like textures under the afternoon sun.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

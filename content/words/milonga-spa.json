@@ -105,5 +105,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "milonga",
+    "url": "https://en.wiktionary.org/wiki/milonga#English",
+    "revid": 94562595,
+    "example": "They danced the milonga under the streetlights, swaying gently to the rhythm.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

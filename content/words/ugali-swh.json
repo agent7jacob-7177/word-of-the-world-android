@@ -97,5 +97,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "ugali",
+    "url": "https://en.wiktionary.org/wiki/ugali#English",
+    "revid": 93496837,
+    "example": "He scooped the warm ugali from the bowl, savoring its dense texture.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

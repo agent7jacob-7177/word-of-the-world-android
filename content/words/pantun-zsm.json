@@ -94,5 +94,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "pantun",
+    "url": "https://en.wiktionary.org/wiki/pantun#English",
+    "revid": 95735909,
+    "example": "She recited a pantun while stirring her tea, the words echoing softly in the quiet kitchen.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

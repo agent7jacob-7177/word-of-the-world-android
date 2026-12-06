@@ -82,5 +82,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "kintsugi",
+    "url": "https://en.wiktionary.org/wiki/kintsugi#English",
+    "revid": 94560224,
+    "example": "She practiced kintsugi on a chipped mug, filling the cracks with gold dust.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

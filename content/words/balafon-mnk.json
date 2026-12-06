@@ -110,5 +110,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "balafon",
+    "url": "https://en.wiktionary.org/wiki/balafon#English",
+    "revid": 94547248,
+    "example": "He struck the balafon with two padded sticks to create a soft melody.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

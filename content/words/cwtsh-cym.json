@@ -87,5 +87,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "cwtsh",
+    "url": "https://en.wiktionary.org/wiki/cwtsh#English",
+    "revid": 93455224,
+    "example": "She offered a gentle cwtsh to comfort her friend after the difficult conversation.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

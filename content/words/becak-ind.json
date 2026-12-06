@@ -102,5 +102,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "becak",
+    "url": "https://en.wiktionary.org/wiki/becak#English",
+    "revid": 88025222,
+    "example": "The driver pushed his becak down the quiet street to find another passenger.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

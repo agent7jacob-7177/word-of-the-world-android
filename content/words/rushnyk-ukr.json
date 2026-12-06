@@ -98,5 +98,12 @@
     "licence": "CC BY 3.0 us",
     "licence_url": "https://creativecommons.org/licenses/by/3.0/us/",
     "modified": true
+  },
+  "english": {
+    "word": "rushnyk",
+    "url": "https://en.wiktionary.org/wiki/rushnyk#English",
+    "revid": 93565958,
+    "example": "She wiped her hands on the embroidered rushnyk hanging by the kitchen sink.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

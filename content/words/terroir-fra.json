@@ -116,5 +116,12 @@
     "licence": "CC0",
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "modified": true
+  },
+  "english": {
+    "word": "terroir",
+    "url": "https://en.wiktionary.org/wiki/terroir#English",
+    "revid": 90816532,
+    "example": "She looked at the rich soil, appreciating the unique terroir of her small garden patch.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

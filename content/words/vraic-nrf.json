@@ -81,5 +81,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "vraic",
+    "url": "https://en.wiktionary.org/wiki/vraic#English",
+    "revid": 93733581,
+    "example": "She gathered the damp vraic from the rocks, smelling the salt air.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

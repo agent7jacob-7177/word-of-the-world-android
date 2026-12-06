@@ -13,6 +13,9 @@
     <string name="map_content_description">Map highlighting %1$s</string>
     <string name="language_section_title">Language</string>
     <string name="culture_section_title">Culture</string>
+    <!-- Task 552: one English sentence using the word, for words also used in English. -->
+    <string name="english_usage_title">Use in a sentence</string>
+    <string name="english_usage_credit">Example from Wiktionary, CC BY-SA 4.0</string>
     <string name="facts_section_title">Facts</string>
     <string name="sources_section_title">Sources</string>
     <string name="source">Source</string>

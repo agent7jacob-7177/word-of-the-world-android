@@ -103,5 +103,12 @@
     "licence": "CC0",
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "modified": true
+  },
+  "english": {
+    "word": "poncho",
+    "url": "https://en.wiktionary.org/wiki/poncho#English",
+    "revid": 95558338,
+    "example": "She pulled her gray poncho tight around her shoulders to block the chilly morning breeze.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

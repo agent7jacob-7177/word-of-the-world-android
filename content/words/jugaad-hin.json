@@ -101,5 +101,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "jugaad",
+    "url": "https://en.wiktionary.org/wiki/jugaad#English",
+    "revid": 93774364,
+    "example": "He crafted a makeshift scooter, a true jugaad, using scrap metal and an old bicycle wheel.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

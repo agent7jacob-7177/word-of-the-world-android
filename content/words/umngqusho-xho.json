@@ -94,5 +94,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "umngqusho",
+    "url": "https://en.wiktionary.org/wiki/umngqusho#English",
+    "revid": 93730057,
+    "example": "She stirred the bubbling pot of umngqusho, letting the savory aroma fill the quiet kitchen.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

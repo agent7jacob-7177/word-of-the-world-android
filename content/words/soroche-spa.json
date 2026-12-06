@@ -90,5 +90,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "soroche",
+    "url": "https://en.wiktionary.org/wiki/soroche#English",
+    "revid": 83296367,
+    "example": "He felt the familiar soroche creeping in as the air grew thin and the path steepened upward.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

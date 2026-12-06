@@ -101,5 +101,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "duodji",
+    "url": "https://en.wiktionary.org/wiki/duodji#English",
+    "revid": 87679178,
+    "example": "She admired the intricate duodji patterns carved into the wooden handle of her daily knife.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

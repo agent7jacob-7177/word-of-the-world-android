@@ -79,5 +79,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "toboggan",
+    "url": "https://en.wiktionary.org/wiki/toboggan#English",
+    "revid": 93728401,
+    "example": "The child pulled the wooden toboggan across the yard, ready to slide down the small hill.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

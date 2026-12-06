@@ -81,5 +81,12 @@
     "checked_by": "factcheck:gemma4-e4b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "tanoa",
+    "url": "https://en.wiktionary.org/wiki/tanoa#English",
+    "revid": 92289129,
+    "example": "He lifted the heavy tanoa and placed it gently on the rough wooden table.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

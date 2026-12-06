@@ -102,5 +102,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "parranda",
+    "url": "https://en.wiktionary.org/wiki/parranda#English",
+    "revid": 95668850,
+    "example": "We ended the evening with a loud parranda in the backyard.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

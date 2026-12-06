@@ -87,5 +87,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "langar",
+    "url": "https://en.wiktionary.org/wiki/langar#English",
+    "revid": 93704251,
+    "example": "She served hot dal from the langar, smiling as strangers shared the simple meal.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

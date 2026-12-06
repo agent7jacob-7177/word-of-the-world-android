@@ -96,5 +96,12 @@
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
     "modified": true
+  },
+  "english": {
+    "word": "kolam",
+    "url": "https://en.wiktionary.org/wiki/kolam#English",
+    "revid": 93467037,
+    "example": "She drew a simple kolam on the porch step using a pinch of white rice flour.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

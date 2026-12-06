@@ -95,5 +95,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "khachkar",
+    "url": "https://en.wiktionary.org/wiki/khachkar#English",
+    "revid": 91620578,
+    "example": "The visitor touched the smooth stone of the khachkar, noting the intricate carvings under the warm afternoon sun.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

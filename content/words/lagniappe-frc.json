@@ -109,5 +109,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "lagniappe",
+    "url": "https://en.wiktionary.org/wiki/lagniappe#English",
+    "revid": 93738738,
+    "example": "The baker added a warm cookie to my bag as a lagniappe for my patience.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

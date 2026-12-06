@@ -78,5 +78,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "labrish",
+    "url": "https://en.wiktionary.org/wiki/labrish#English",
+    "revid": 93526833,
+    "example": "She avoided the kitchen to escape the constant labrish about neighborhood secrets.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

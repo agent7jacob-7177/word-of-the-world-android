@@ -83,5 +83,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "cumbia",
+    "url": "https://en.wiktionary.org/wiki/cumbia#English",
+    "revid": 94551750,
+    "example": "She tapped her foot to the cumbia rhythm while stirring the soup.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

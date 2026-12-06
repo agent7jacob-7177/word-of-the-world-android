@@ -93,5 +93,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "firgun",
+    "url": "https://en.wiktionary.org/wiki/firgun#English",
+    "revid": 92258568,
+    "example": "She felt real firgun when her friend shared the exciting news.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

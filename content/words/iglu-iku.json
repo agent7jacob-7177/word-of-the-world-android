@@ -101,5 +101,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "iglu",
+    "url": "https://en.wiktionary.org/wiki/iglu#English",
+    "revid": 95640202,
+    "example": "The child stepped inside the iglu and shivered, pulling a blanket close around his shoulders.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

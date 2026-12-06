@@ -92,5 +92,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "pachanga",
+    "url": "https://en.wiktionary.org/wiki/pachanga#English",
+    "revid": 90629525,
+    "example": "We started a lively pachanga in the park, laughing as we played a spontaneous game of tag.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

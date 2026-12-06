@@ -88,5 +88,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "marae",
+    "url": "https://en.wiktionary.org/wiki/marae#English",
+    "revid": 91560522,
+    "example": "We sat on the marae, enjoying the quiet afternoon sun.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

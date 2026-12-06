@@ -97,5 +97,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "cooee",
+    "url": "https://en.wiktionary.org/wiki/cooee#English",
+    "revid": 93686405,
+    "example": "I sent a sharp cooee across the yard to get his attention.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

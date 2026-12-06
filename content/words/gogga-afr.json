@@ -83,5 +83,12 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "modified": true
+  },
+  "english": {
+    "word": "gogga",
+    "url": "https://en.wiktionary.org/wiki/gogga#English",
+    "revid": 82863024,
+    "example": "I swatted the tiny gogga away from the kitchen counter while making morning coffee.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

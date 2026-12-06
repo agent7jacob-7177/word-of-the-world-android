@@ -87,5 +87,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "pounamu",
+    "url": "https://en.wiktionary.org/wiki/pounamu#English",
+    "revid": 94567622,
+    "example": "She admired the pounamu pendant resting gently against her chest.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

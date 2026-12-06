@@ -94,5 +94,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "vallenato",
+    "url": "https://en.wiktionary.org/wiki/vallenato#English",
+    "revid": 94577049,
+    "example": "He listened to the vallenato music while drinking his morning coffee.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

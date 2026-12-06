@@ -92,5 +92,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "ubuntu",
+    "url": "https://en.wiktionary.org/wiki/ubuntu#English",
+    "revid": 94575675,
+    "example": "Sharing her umbrella with a stranger was a small act of ubuntu.",
+    "example_from": "written"
   }
 }

@@ -88,5 +88,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "manaakitanga",
+    "url": "https://en.wiktionary.org/wiki/manaakitanga#English",
+    "revid": 93584289,
+    "example": "She showed manaakitanga by offering her neighbor a warm cup of tea during the cold winter evening.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

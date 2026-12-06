@@ -87,5 +87,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "injera",
+    "url": "https://en.wiktionary.org/wiki/injera#English",
+    "revid": 94559331,
+    "example": "She folded the warm injera over the stew, preparing to take her first bite.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -84,5 +84,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "nunchi",
+    "url": "https://en.wiktionary.org/wiki/nunchi#English",
+    "revid": 87732141,
+    "example": "She used her nunchi to decide when to leave the noisy room.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

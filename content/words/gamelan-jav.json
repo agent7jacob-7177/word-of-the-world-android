@@ -84,5 +84,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "gamelan",
+    "url": "https://en.wiktionary.org/wiki/gamelan#English",
+    "revid": 91383646,
+    "example": "The musician struck the bronze gamelan, producing a bright sound that filled the quiet room.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

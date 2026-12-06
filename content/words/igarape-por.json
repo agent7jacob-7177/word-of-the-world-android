@@ -95,5 +95,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "igarapé",
+    "url": "https://en.wiktionary.org/wiki/igarap%C3%A9#English",
+    "revid": 93364692,
+    "example": "The igarapé flows gently past the wooden dock where we sat fishing.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

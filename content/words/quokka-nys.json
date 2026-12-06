@@ -87,5 +87,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "quokka",
+    "url": "https://en.wiktionary.org/wiki/quokka#English",
+    "revid": 89168931,
+    "example": "The quokka nibbled a leaf while I watched in silence.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

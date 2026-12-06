@@ -82,5 +82,12 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "modified": true
+  },
+  "english": {
+    "word": "dépanneur",
+    "url": "https://en.wiktionary.org/wiki/d%C3%A9panneur#English",
+    "revid": 93691224,
+    "example": "She bought milk at the local dépanneur on her way home from work.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

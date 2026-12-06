@@ -14,6 +14,7 @@ Every content tool and the app follow this file. Change it first, then the code.
 | 5 | `tools/content/validate.py` | `content/words/*.json` | exit 0/1 |
 | 6 | `tools/content/build_pack.py` | wordlist + approved words | `app/src/main/assets/content/pack.json` |
 | 7 | `tools/content/audio.py` | pack + Wikimedia Commons | `app/src/main/assets/audio/<id>.ogg`; `audio` in `content/words/<id>.json`, then step 6 again |
+| 8 | `tools/content/english.py` | wordlist + words + en.wiktionary | `english` in `content/words/<id>.json` (see English usage), then step 6 again |
 
 `content/wordlist.csv` has the candidate CSV columns plus a leading `day` column (the schedule order: 1..365 is year 1, 366..730 year 2, appended from
 `content/candidates/year2.csv`). Reserves that were not used stay out of the word list and the pack.
@@ -64,6 +65,7 @@ Text is plain (templates expanded, HTML stripped), each field at most 4000 chara
 | `sources` | array ≥ 1 | `{ "title", "url", "license": "CC BY-SA 4.0", "revid": int }` |
 | `review` | object | `status` enum draft, checked, approved; `drafted_by`, `checked_by`, `approved_by` (string or null); `flags` (array of string; fact-check findings, plus `etymology-order-verified`) |
 | `audio` | object, optional | bundled pronunciation clip; omitted when the word has none. See Pronunciation audio |
+| `english` | object, optional | the word is also used in English; omitted when it is not. See English usage |
 
 No other fields (`additionalProperties: false` everywhere).
 
@@ -99,7 +101,46 @@ word itself, not a phrase containing it; licences rank CC0/public domain, then C
 first on ties. It peak-normalises to −1 dBFS, trims leading and trailing silence below −45 dB, and encodes Ogg Opus
 32 kbps mono 48 kHz. `docs/audio/NOTICE.md` lists every clip with its credit and the change made; the CC BY-SA clips
 are offered under the same licence. The app plays the clip when the word has one and the file is in the APK,
-otherwise device TTS (labelled as a synthetic voice); it never downloads audio.
+otherwise, for a word with an `english` block, the English TTS voice saying `english.word` (labelled "English
+pronunciation · synthetic voice"); otherwise it has no Listen button (task 553). It never downloads audio or voices.
+
+### English usage (`english`)
+
+```json
+"english": {
+  "word": "hygge",
+  "url": "https://en.wiktionary.org/wiki/hygge#English",
+  "revid": 94558524,
+  "example": "We lit candles and wrapped ourselves in blankets, enjoying the hygge of a quiet evening.",
+  "example_from": "draft:qwen3.6-35b-a3b"
+}
+```
+
+| Field | Rules |
+|---|---|
+| `word` | the English headword as en.wiktionary spells it (the word itself or its transliteration, Latin letters); the app's Listen button speaks this with the English voice |
+| `url` | that headword's en.wiktionary page, `#English` |
+| `revid` | the page revision that was checked |
+| `example` | one natural English sentence that uses `word` (plural or possessive endings allowed), 10–160 characters, capital first, end punctuation, no markup. It makes no factual claim |
+| `example_from` | `wiktionary` when it is the entry's own usage example (Wiktionary text, CC BY-SA 4.0, credited through `url`); `written` when a person wrote it; `draft:<model>` when a model drafted it and a reviewer kept it |
+
+A word has the block only when en.wiktionary has an `==English==` section **about this word**: its etymology names
+the word's language as a source (`{{bor|en|ja|…}}`, `{{ety|en|:bor|pt:saudade}}`, regional codes such as `pt-BR`
+count as their base), or quotes the word's own native-script form (`{{lbor|en|sa|नमस्ते}}`) or its form in its own
+language (`{{m+|ga|craic}}`), or names the language in plain text ("in Uzbek cuisine"); the word's language is English;
+or the section only says "alternative form of" a headword whose English section passes. When a headword has several
+etymologies, only the related one is used. A same-spelled English word from elsewhere (English "may" for Tigrinya
+ˈmay) does not count, nor does a translation table entry. `english.py fetch` checks this with 50 pages per request,
+one request a second.
+
+Usage examples are taken only from the English section's own `{{ux|en|…}}` lines, and only when the entry has one sense
+(so the example can't be about another sense). Book, journal and newspaper quotations are never copied: they are the
+quoted authors' text, not Wiktionary's CC BY-SA text. Otherwise `english.py draft` asks the local model for one plain
+sentence in the word's sense; a reviewer reads every one and rewrites what is wrong.
+
+The app shows "Use in a sentence" and the Listen button only for words with the block (or, for Listen, a bundled
+clip). Apps older than pack 5 ignore the field (`ignoreUnknownKeys`). `validate.py` and `build_pack.py` FAIL an
+example that breaks the rules above.
 
 ## Content rules
 

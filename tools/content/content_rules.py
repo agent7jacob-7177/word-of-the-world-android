@@ -474,9 +474,47 @@ def audio_problems(word: dict) -> list[str]:
     return out
 
 
+ENGLISH_EXAMPLE_MAX = 160
+_WORD_CHARS = r"[\w'’-]"
+
+
+def uses_word(sentence: str, word: str) -> bool:
+    """[sentence] uses [word] as a word (plural/possessive endings allowed), ignoring case."""
+    pattern = rf"(?<!{_WORD_CHARS}){re.escape(word)}(?:s|es|'s|’s)?(?!{_WORD_CHARS})"
+    return re.search(pattern, sentence, re.I) is not None
+
+
+def sentence_problems(sentence: str, word: str) -> list[str]:
+    """Why [sentence] can't be the `english.example` for [word]; empty when it can."""
+    out = []
+    if not uses_word(sentence, word):
+        out.append(f"english.example does not use '{word}'")
+    if len(sentence) > ENGLISH_EXAMPLE_MAX:
+        out.append(f"english.example longer than {ENGLISH_EXAMPLE_MAX} characters")
+    if not re.match(r"^[\"“A-Z0-9]", sentence) or not re.search(r"[.!?][\"”]?$", sentence):
+        out.append("english.example is not one sentence (capital first, end punctuation)")
+    if re.search(r"[.!?]\s*[A-Z]", sentence.rstrip(".!?\"”")):
+        out.append("english.example has more than one sentence")
+    if re.search(r"https?://|\[\[|\{\{|''", sentence):
+        out.append("english.example contains markup or a link")
+    return out
+
+
+def english_problems(word: dict) -> list[str]:
+    """The optional `english` block: the example uses the English headword; the link is that headword's page."""
+    english = word.get("english")
+    if not isinstance(english, dict) or not isinstance(english.get("word"), str):
+        return []
+    out = sentence_problems(str(english.get("example", "")), english["word"])
+    url = str(english.get("url", ""))
+    if not url.startswith("https://en.wiktionary.org/wiki/") or not url.endswith("#English"):
+        out.append("english.url is not an en.wiktionary page's #English section")
+    return out
+
+
 def problems(word: dict) -> list[str]:
     """Rule breaches that make a word invalid. Expects the fields the schema requires; skips broken ones."""
-    out = speakers_problems(word) + audio_problems(word)
+    out = speakers_problems(word) + audio_problems(word) + english_problems(word)
     if _well_formed(word.get("etymology")):
         status, reason = order_status(word)
         if status == "wrong":

@@ -82,5 +82,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "kinilaw",
+    "url": "https://en.wiktionary.org/wiki/kinilaw#English",
+    "revid": 93489959,
+    "example": "She added fresh ginger and onions to the kinilaw before serving it for lunch.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

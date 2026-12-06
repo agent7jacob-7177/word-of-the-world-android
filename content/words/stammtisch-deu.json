@@ -93,5 +93,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "stammtisch",
+    "url": "https://en.wiktionary.org/wiki/stammtisch#English",
+    "revid": 83108342,
+    "example": "The regulars gathered at the familiar stammtisch, sharing quiet jokes over their evening drinks.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

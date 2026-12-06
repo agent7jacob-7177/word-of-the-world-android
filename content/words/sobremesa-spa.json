@@ -84,5 +84,12 @@
     "checked_by": "factcheck:gemma4-e4b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "sobremesa",
+    "url": "https://en.wiktionary.org/wiki/sobremesa#English",
+    "revid": 94572327,
+    "example": "We lingered at the table after dinner, enjoying the quiet sobremesa before heading home.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

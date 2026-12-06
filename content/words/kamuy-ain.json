@@ -96,5 +96,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "kamuy",
+    "url": "https://en.wiktionary.org/wiki/kamuy#English",
+    "revid": 91719548,
+    "example": "In the story, the old man left a small offering for the kamuy of the river.",
+    "example_from": "written"
   }
 }

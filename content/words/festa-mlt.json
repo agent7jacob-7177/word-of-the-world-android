@@ -83,5 +83,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "festa",
+    "url": "https://en.wiktionary.org/wiki/festa#English",
+    "revid": 93023324,
+    "example": "The family gathered for a small festa after the children finished their homework for the week.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -91,5 +91,12 @@
     "checked_by": "factcheck:gemma4-e4b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "lahpet",
+    "url": "https://en.wiktionary.org/wiki/lahpet#English",
+    "revid": 93704140,
+    "example": "She scooped a spoonful of savory lahpet onto her plate and took a careful bite.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

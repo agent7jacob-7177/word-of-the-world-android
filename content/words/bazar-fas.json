@@ -114,5 +114,12 @@
     "licence": "CC0",
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "modified": true
+  },
+  "english": {
+    "word": "bazar",
+    "url": "https://en.wiktionary.org/wiki/bazar#English",
+    "revid": 96017596,
+    "example": "The children ran through the crowded bazar, their laughter echoing among the colorful stalls.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

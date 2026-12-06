@@ -108,5 +108,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "kanga",
+    "url": "https://en.wiktionary.org/wiki/kanga#English",
+    "revid": 93769440,
+    "example": "She smoothed the kanga fabric and tucked it neatly into her bag before heading to the market.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }
