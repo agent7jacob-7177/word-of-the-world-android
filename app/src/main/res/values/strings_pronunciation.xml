@@ -6,4 +6,6 @@
     <string name="voice_credit">Recorded by %1$s · %2$s</string>
     <string name="voice_credit_open">Open the recording on Wikimedia Commons</string>
     <string name="voice_synthetic">Synthetic voice</string>
+    <!-- Under the Listen button when the word is spoken as English says it, by the phone's English voice (task 553). -->
+    <string name="voice_english">English pronunciation · synthetic voice</string>
 </resources>

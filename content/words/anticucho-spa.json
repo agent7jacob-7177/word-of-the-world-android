@@ -95,5 +95,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "anticucho",
+    "url": "https://en.wiktionary.org/wiki/anticucho#English",
+    "revid": 91263477,
+    "example": "He bought an anticucho from the street vendor and ate it while walking home.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

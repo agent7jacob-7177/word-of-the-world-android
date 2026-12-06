@@ -92,5 +92,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "dhaba",
+    "url": "https://en.wiktionary.org/wiki/dhaba#English",
+    "revid": 92476841,
+    "example": "We stopped at the dusty dhaba for a quick snack and a glass of cold water.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

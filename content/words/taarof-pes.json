@@ -110,5 +110,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "taarof",
+    "url": "https://en.wiktionary.org/wiki/taarof#English",
+    "revid": 81993244,
+    "example": "He practiced taarof by insisting she take the last seat at the crowded dinner table.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

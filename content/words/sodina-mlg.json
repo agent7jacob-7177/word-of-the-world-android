@@ -89,5 +89,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "sodina",
+    "url": "https://en.wiktionary.org/wiki/sodina#English",
+    "revid": 92249804,
+    "example": "He played the sodina softly while watching the rain fall outside his window.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

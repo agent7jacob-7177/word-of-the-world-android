@@ -88,5 +88,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "kookaburra",
+    "url": "https://en.wiktionary.org/wiki/kookaburra#English",
+    "revid": 89272648,
+    "example": "The kookaburra sat on a branch and let out its characteristic loud, raucous call.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

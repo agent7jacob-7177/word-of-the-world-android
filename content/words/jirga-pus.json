@@ -103,5 +103,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "jirga",
+    "url": "https://en.wiktionary.org/wiki/jirga#English",
+    "revid": 94559903,
+    "example": "The neighborhood jirga gathered to decide on the community garden layout.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

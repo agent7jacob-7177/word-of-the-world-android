@@ -94,5 +94,12 @@
     "checked_by": "factcheck:gemma4-e4b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "irie",
+    "url": "https://en.wiktionary.org/wiki/irie#English",
+    "revid": 93526832,
+    "example": "She felt irie after finding a crisp five-dollar bill in her winter coat pocket.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

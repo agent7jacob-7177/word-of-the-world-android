@@ -88,5 +88,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "huayno",
+    "url": "https://en.wiktionary.org/wiki/huayno#English",
+    "revid": 92712940,
+    "example": "She swayed to the huayno, humming the tune while stirring the pot.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -87,5 +87,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "gotong royong",
+    "url": "https://en.wiktionary.org/wiki/gotong_royong#English",
+    "revid": 94636952,
+    "example": "We practiced gotong royong by lifting the heavy box together.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

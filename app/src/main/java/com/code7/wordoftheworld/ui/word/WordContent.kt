@@ -43,6 +43,9 @@ internal object WordPageKeys {
 
     /** Test tag of the page's scrolling list. */
     const val PAGE_TAG = "word_page"
+
+    /** Test tag of the "Use in a sentence" card (task 552). */
+    const val ENGLISH_USAGE_TAG = "english_usage"
 }
 
 /** What differs between Today and the word page around the shared tabs and sections. */

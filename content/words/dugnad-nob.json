@@ -87,5 +87,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "dugnad",
+    "url": "https://en.wiktionary.org/wiki/dugnad#English",
+    "revid": 88536075,
+    "example": "We gathered for a community dugnad to clean the local park together.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

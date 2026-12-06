@@ -85,5 +85,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "tikanga",
+    "url": "https://en.wiktionary.org/wiki/tikanga#English",
+    "revid": 90816848,
+    "example": "Before the meeting began, the host explained the tikanga for welcoming guests.",
+    "example_from": "written"
   }
 }

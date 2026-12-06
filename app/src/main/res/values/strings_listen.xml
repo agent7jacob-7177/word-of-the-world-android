@@ -1,8 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <!-- Shown under the "Say it" pill when it is tapped and the phone has no recording or voice for the word.
-         %1$s: the language's English name, e.g. "Japanese". -->
-    <string name="listen_no_voice">No voice for %1$s on this phone.</string>
-    <!-- Opens Android's text-to-speech settings, where a voice can be downloaded. -->
-    <string name="listen_install_voice">Install a voice</string>
-</resources>

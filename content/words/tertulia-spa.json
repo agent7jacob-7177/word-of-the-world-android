@@ -81,5 +81,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "tertulia",
+    "url": "https://en.wiktionary.org/wiki/tertulia#English",
+    "revid": 93739277,
+    "example": "They gathered for their weekly tertulia, sharing coffee and lively conversation about the latest book.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

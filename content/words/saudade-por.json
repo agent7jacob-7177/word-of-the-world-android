@@ -108,5 +108,12 @@
     "licence": "CC0",
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "modified": true
+  },
+  "english": {
+    "word": "saudade",
+    "url": "https://en.wiktionary.org/wiki/saudade#English",
+    "revid": 95863481,
+    "example": "A quiet saudade washed over her as she watched the empty chair by the window.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

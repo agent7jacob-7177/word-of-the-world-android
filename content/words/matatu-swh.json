@@ -102,5 +102,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "matatu",
+    "url": "https://en.wiktionary.org/wiki/matatu#English",
+    "revid": 95636911,
+    "example": "The driver hopped out of the matatu to check a flat tire on the busy street.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

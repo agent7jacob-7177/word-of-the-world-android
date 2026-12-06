@@ -87,5 +87,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "garba",
+    "url": "https://en.wiktionary.org/wiki/garba#English",
+    "revid": 95711390,
+    "example": "She practiced the garba steps in her living room, clapping her hands to the rhythm.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

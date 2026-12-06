@@ -94,5 +94,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "koshari",
+    "url": "https://en.wiktionary.org/wiki/koshari#English",
+    "revid": 85335598,
+    "example": "She scooped a spoonful of koshari, savoring the tangy tomato sauce on her quiet lunch break.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

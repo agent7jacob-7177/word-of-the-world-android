@@ -96,5 +96,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "guru",
+    "url": "https://en.wiktionary.org/wiki/guru#English",
+    "revid": 95538950,
+    "example": "My yoga guru smiled as I finally held the pose without wobbling.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

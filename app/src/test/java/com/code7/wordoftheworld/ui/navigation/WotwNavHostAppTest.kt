@@ -1,7 +1,7 @@
 package com.code7.wordoftheworld.ui.navigation
 
 import androidx.compose.ui.test.junit4.createComposeRule
-import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Assert.assertTrue
 import org.junit.Rule
@@ -17,9 +17,14 @@ class WotwNavHostAppTest {
     @Test
     fun today_tab_builds_its_viewmodel_from_the_app_container() {
         compose.setContent { WotwNavHost() }
-        compose.waitUntil(timeoutMillis = 5_000) {
-            compose.onAllNodesWithText("Word #", substring = true).fetchSemanticsNodes().isNotEmpty()
-        }
-        assertTrue(compose.onAllNodesWithText("Word #", substring = true).fetchSemanticsNodes().isNotEmpty())
+
+        fun headerShown() =
+            compose
+                .onAllNodesWithContentDescription("Streak in days", substring = true)
+                .fetchSemanticsNodes()
+                .isNotEmpty()
+
+        compose.waitUntil(timeoutMillis = 5_000) { headerShown() }
+        assertTrue(headerShown())
     }
 }

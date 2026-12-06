@@ -83,5 +83,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "maneaba",
+    "url": "https://en.wiktionary.org/wiki/maneaba#English",
+    "revid": 92058611,
+    "example": "The children gathered inside the old maneaba to share stories before sunset.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

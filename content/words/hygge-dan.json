@@ -106,5 +106,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "hygge",
+    "url": "https://en.wiktionary.org/wiki/hygge#English",
+    "revid": 94558524,
+    "example": "We created hygge by sharing hot cocoa and soft blankets in the quiet room.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

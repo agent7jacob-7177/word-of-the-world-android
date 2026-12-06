@@ -98,5 +98,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "scirocco",
+    "url": "https://en.wiktionary.org/wiki/scirocco#English",
+    "revid": 96098595,
+    "example": "A sudden scirocco swept through the open window, rustling the pages of my morning newspaper.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

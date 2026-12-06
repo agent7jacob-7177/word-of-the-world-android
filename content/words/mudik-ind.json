@@ -98,5 +98,12 @@
     "licence": "CC0",
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "modified": true
+  },
+  "english": {
+    "word": "mudik",
+    "url": "https://en.wiktionary.org/wiki/mudik#English",
+    "revid": 89973890,
+    "example": "She plans to mudik home for Eid, carrying gifts for her elderly relatives waiting in the quiet village.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

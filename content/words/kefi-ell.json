@@ -113,5 +113,12 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "modified": true
+  },
+  "english": {
+    "word": "kefi",
+    "url": "https://en.wiktionary.org/wiki/kefi#English",
+    "revid": 93703353,
+    "example": "The children danced with pure kefi, spinning in circles until they collapsed laughing on the soft grass.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

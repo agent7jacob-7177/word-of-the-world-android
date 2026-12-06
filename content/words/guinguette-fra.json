@@ -83,5 +83,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "guinguette",
+    "url": "https://en.wiktionary.org/wiki/guinguette#English",
+    "revid": 86480843,
+    "example": "She sat at the guinguette, sipping wine under the fading afternoon light.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

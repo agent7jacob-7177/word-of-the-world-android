@@ -85,5 +85,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "japa",
+    "url": "https://en.wiktionary.org/wiki/japa#English",
+    "revid": 95540783,
+    "example": "She decided to japa to a quieter town after the noise became too overwhelming for her.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

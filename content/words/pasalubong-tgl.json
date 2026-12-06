@@ -78,5 +78,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "pasalubong",
+    "url": "https://en.wiktionary.org/wiki/pasalubong#English",
+    "revid": 93568924,
+    "example": "She placed the small pasalubong on the table for everyone to see.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

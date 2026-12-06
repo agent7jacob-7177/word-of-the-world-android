@@ -103,5 +103,12 @@
     "licence": "CC0",
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "modified": true
+  },
+  "english": {
+    "word": "tsunami",
+    "url": "https://en.wiktionary.org/wiki/tsunami#English",
+    "revid": 95986555,
+    "example": "The massive tsunami crashed into the shore, sweeping away the wooden dock.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

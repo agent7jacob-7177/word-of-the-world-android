@@ -106,5 +106,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "lekker",
+    "url": "https://en.wiktionary.org/wiki/lekker#English",
+    "revid": 93704712,
+    "example": "The warm pie tasted absolutely lekker, making the quiet afternoon feel wonderfully cozy and delightful.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

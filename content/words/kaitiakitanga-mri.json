@@ -87,5 +87,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "kaitiakitanga",
+    "url": "https://en.wiktionary.org/wiki/kaitiakitanga#English",
+    "revid": 91800942,
+    "example": "She practiced kaitiakitanga by carefully tending the small herb garden in her backyard.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

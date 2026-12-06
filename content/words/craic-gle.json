@@ -105,5 +105,12 @@
     "licence": "CC0",
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "modified": true
+  },
+  "english": {
+    "word": "craic",
+    "url": "https://en.wiktionary.org/wiki/craic#English",
+    "revid": 95801295,
+    "example": "The simple craic of sharing tea and laughter filled the quiet afternoon.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

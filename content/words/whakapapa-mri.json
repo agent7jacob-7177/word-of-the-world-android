@@ -93,5 +93,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "whakapapa",
+    "url": "https://en.wiktionary.org/wiki/whakapapa#English",
+    "revid": 93589920,
+    "example": "She traced her finger along the whakapapa chart, noting her direct descent from her grandfather.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

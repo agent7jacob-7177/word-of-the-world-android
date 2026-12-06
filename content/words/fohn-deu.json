@@ -128,5 +128,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "föhn",
+    "url": "https://en.wiktionary.org/wiki/f%C3%B6hn#English",
+    "revid": 95994307,
+    "example": "The strong föhn dried my hair instantly after a quick wash.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

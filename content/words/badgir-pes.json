@@ -84,5 +84,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "badgir",
+    "url": "https://en.wiktionary.org/wiki/badgir#English",
+    "revid": 81275173,
+    "example": "The ancient badgir stood tall, catching the breeze to cool the room naturally.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -84,5 +84,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "matai",
+    "url": "https://en.wiktionary.org/wiki/matai#English",
+    "revid": 96144161,
+    "example": "The local matai presided over the quiet village meeting with a calm and dignified demeanor.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

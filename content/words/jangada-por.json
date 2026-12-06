@@ -83,5 +83,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "jangada",
+    "url": "https://en.wiktionary.org/wiki/jangada#English",
+    "revid": 92180167,
+    "example": "The old wooden jangada drifted slowly across the calm pond.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

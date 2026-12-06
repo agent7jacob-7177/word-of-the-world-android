@@ -106,5 +106,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "milpa",
+    "url": "https://en.wiktionary.org/wiki/milpa#English",
+    "revid": 95859488,
+    "example": "She checked the milpa for weeds before heading inside.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

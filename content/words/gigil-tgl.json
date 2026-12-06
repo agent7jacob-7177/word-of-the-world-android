@@ -87,5 +87,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "gigil",
+    "url": "https://en.wiktionary.org/wiki/gigil#English",
+    "revid": 93782972,
+    "example": "She felt gigil when seeing the puppy, her hands trembling as she fought the urge to squeeze its cheeks.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

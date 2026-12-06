@@ -17,18 +17,19 @@ never new hex colours in screens.
 
 ## Screens
 - **Today** (#126):
-  - Header row: date + "Word #N" on the left, 🔥 streak and ⚡ XP pills on the right (from `ProgressRepository`).
+  - Header row: the date on the left (no word counter: one word per day, task 550), 🔥 streak and ⚡ XP pills on the right (from `ProgressRepository`).
   - `GradientHero` with these parts:
     - kicker "🇯🇵 Japanese · noun";
     - the native word at 54sp black, letters revealed one by one;
     - romanisation and IPA;
     - meaning at 18sp semibold;
     - italic "literally …";
-    - action row: a "Say it" pill with an animated sound wave while speaking (hidden when the word has no bundled clip and TTS is unavailable), plus heart (beats once when favourited) and share. Under the pill, `VoiceLabel` names the voice: "Native speaker recording" with "Recorded by <author> · <licence>" (opens the Commons file page), or "Synthetic voice".
+    - action row: a "Say it" pill with an animated sound wave while speaking (shown only when the word has a bundled clip or is used in English, task 553), plus heart (beats once when favourited) and share. Under the pill, `VoiceLabel` names the voice: "Native speaker recording" with "Recorded by <author> · <licence>" (opens the Commons file page), or "English pronunciation · synthetic voice".
   - Sticky section tabs (Origin · Map · Culture · Facts · Sources) that scroll the list to each section and highlight the visible one.
   - Origin: etymology forms as tinted tiles that pop in, joined with "+", over the existing timeline.
   - Map card: the map pans to the country, with a pulsing pin and stat tiles (speakers, family, scripts).
   - Culture: a quote with a tertiary left bar.
+  - Use in a sentence (task 552): for words used in English only, a card under Culture with one English sentence, the English headword in bold; a sentence from Wiktionary carries a "Example from Wiktionary, CC BY-SA 4.0" link.
   - Facts: a horizontal pager of gradient "Did you know?" cards with a source chip, plus page dots.
   - Sources: rows with an open-link icon.
   - Quiz unlock banner: shine sweep, "Play →".

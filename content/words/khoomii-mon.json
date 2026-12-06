@@ -100,5 +100,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "khoomii",
+    "url": "https://en.wiktionary.org/wiki/khoomii#English",
+    "revid": 89327500,
+    "example": "My brother practiced khoomii while I tuned my horsehead fiddle in the quiet kitchen.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

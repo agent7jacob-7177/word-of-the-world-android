@@ -192,13 +192,15 @@ class AtlasScreenTest {
     }
 
     @Test
-    fun beforeLaunchTheNextUnlockCountsDaysAndNoWeekIsShown() {
+    fun beforeLaunchTheNextUnlockIsTomorrowsWordAndTheWeekIsShown() {
+        // 3 Dec 2026: today's word is day 702 (the schedule wraps), so days 1-702 are unlocked (task 551).
         val viewModel = viewModel(day = -28)
-        assertEquals(emptyList<ComingDay>(), viewModel.uiState.value.comingWeek)
+        assertEquals(702, viewModel.uiState.value.unlockedCount)
+        assertEquals(7, viewModel.uiState.value.comingWeek.size)
         val next = viewModel.uiState.value.nextUnlock!!
         rule.setContent { WordOfTheWorldTheme { NextUnlockRow(next) } }
 
-        rule.onNodeWithText("Unlocks in 29 days · ", substring = true).assertExists()
+        rule.onNodeWithText("Unlocks tomorrow · ", substring = true).assertExists()
     }
 
     private companion object {

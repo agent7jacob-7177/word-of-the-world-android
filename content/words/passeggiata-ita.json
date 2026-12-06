@@ -92,5 +92,12 @@
     "licence": "CC BY 4.0",
     "licence_url": "https://creativecommons.org/licenses/by/4.0/",
     "modified": true
+  },
+  "english": {
+    "word": "passeggiata",
+    "url": "https://en.wiktionary.org/wiki/passeggiata#English",
+    "revid": 90608352,
+    "example": "The evening passeggiata along the quiet street felt peaceful and relaxing.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -86,5 +86,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "sega",
+    "url": "https://en.wiktionary.org/wiki/sega#English",
+    "revid": 96150390,
+    "example": "We danced the sega together in the living room, swaying to the rhythm of the song.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -10,28 +10,29 @@ sealed interface Voice {
         val audio: Audio,
     ) : Voice
 
-    /** The device's text-to-speech engine. */
-    data object Synthetic : Voice
-
-    /** Nothing on this phone can say the word; the Listen button explains how to add a voice. */
-    data object Missing : Voice
+    /**
+     * The device's English text-to-speech voice saying [text], the word as English spells it (task 553). The English
+     * voice comes with every phone, so nothing needs downloading.
+     */
+    data class English(
+        val text: String,
+    ) : Voice
 }
 
 object PronunciationChooser {
     /**
-     * The bundled recording when the word names one and the APK contains it ([hasClip]); otherwise the device voice
-     * when [ttsAvailable]; otherwise [Voice.Missing]. A recording never depends on the speech engine.
+     * The bundled recording when the word names one and the APK contains it ([hasClip]); otherwise the English voice
+     * when the word is used in English; otherwise null, and the word has no Listen button (task 553).
      */
     fun choose(
         word: Word,
         hasClip: (String) -> Boolean,
-        ttsAvailable: () -> Boolean,
-    ): Voice {
+    ): Voice? {
         val clip = word.audio?.takeIf { hasClip(it.file) }
         return when {
             clip != null -> Voice.Recording(clip)
-            ttsAvailable() -> Voice.Synthetic
-            else -> Voice.Missing
+            word.english != null -> Voice.English(word.english.word)
+            else -> null
         }
     }
 }

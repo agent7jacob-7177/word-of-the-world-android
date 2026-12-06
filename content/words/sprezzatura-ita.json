@@ -98,5 +98,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "sprezzatura",
+    "url": "https://en.wiktionary.org/wiki/sprezzatura#English",
+    "revid": 94572775,
+    "example": "He poured coffee with sprezzatura, making the hot liquid flow without a single splash.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

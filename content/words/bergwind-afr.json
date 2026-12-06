@@ -92,5 +92,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "bergwind",
+    "url": "https://en.wiktionary.org/wiki/bergwind#English",
+    "revid": 89424108,
+    "example": "The cold bergwind swept through the open window, chilling my tea.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

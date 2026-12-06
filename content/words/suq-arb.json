@@ -112,5 +112,12 @@
     "licence": "CC BY 3.0 us",
     "licence_url": "https://creativecommons.org/licenses/by/3.0/us/",
     "modified": true
+  },
+  "english": {
+    "word": "suq",
+    "url": "https://en.wiktionary.org/wiki/suq#English",
+    "revid": 92559504,
+    "example": "She browsed the quiet suq, choosing fresh fruit for her evening meal.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -76,5 +76,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "shinrinyoku",
+    "url": "https://en.wiktionary.org/wiki/shinrinyoku#English",
+    "revid": 87344392,
+    "example": "I practiced shinrinyoku by simply sitting quietly among the tall trees in my backyard.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

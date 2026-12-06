@@ -96,5 +96,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "stoep",
+    "url": "https://en.wiktionary.org/wiki/stoep#English",
+    "revid": 93724954,
+    "example": "She sat on the wooden stoep, watching the raindrops fall into the garden below.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -102,5 +102,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "ikebana",
+    "url": "https://en.wiktionary.org/wiki/ikebana#English",
+    "revid": 95540050,
+    "example": "She practiced ikebana by placing a single stem in a narrow ceramic vase.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

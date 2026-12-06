@@ -105,5 +105,12 @@
     "licence": "CC0",
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "modified": true
+  },
+  "english": {
+    "word": "adda",
+    "url": "https://en.wiktionary.org/wiki/adda#English",
+    "revid": 93497601,
+    "example": "The old bench became their favorite adda, where they sat and watched the sunset together.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

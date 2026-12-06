@@ -111,5 +111,12 @@
     "licence": "CC0",
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "modified": true
+  },
+  "english": {
+    "word": "schadenfreude",
+    "url": "https://en.wiktionary.org/wiki/schadenfreude#English",
+    "revid": 94570786,
+    "example": "She felt a pang of schadenfreude watching her rival spill coffee on their shirt.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

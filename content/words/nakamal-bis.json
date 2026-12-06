@@ -87,5 +87,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "nakamal",
+    "url": "https://en.wiktionary.org/wiki/nakamal#English",
+    "revid": 91702060,
+    "example": "He settled into the quiet nakamal, sipping his drink while watching the rain fall.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

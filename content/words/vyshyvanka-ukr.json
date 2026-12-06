@@ -90,5 +90,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "vyshyvanka",
+    "url": "https://en.wiktionary.org/wiki/vyshyvanka#English",
+    "revid": 91569848,
+    "example": "She adjusted the collar of her white vyshyvanka before stepping out into the cool morning air.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

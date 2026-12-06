@@ -103,5 +103,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "shamisen",
+    "url": "https://en.wiktionary.org/wiki/shamisen#English",
+    "revid": 93466732,
+    "example": "She plucked the shamisen strings gently while watching the rain fall outside the window.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

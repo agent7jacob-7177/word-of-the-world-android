@@ -72,5 +72,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "lepak",
+    "url": "https://en.wiktionary.org/wiki/lepak#English",
+    "revid": 85845569,
+    "example": "I watched him lepak on the couch while the movie played in the background.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

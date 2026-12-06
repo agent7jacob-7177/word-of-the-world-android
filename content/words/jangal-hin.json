@@ -98,5 +98,12 @@
     "licence": "CC0",
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "modified": true
+  },
+  "english": {
+    "word": "jangal",
+    "url": "https://en.wiktionary.org/wiki/jangal#English",
+    "revid": 93702690,
+    "example": "She stepped into the dense jangal, listening to the birds singing among the ancient trees.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

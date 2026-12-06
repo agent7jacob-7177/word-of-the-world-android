@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="today_date_pattern" translatable="false">EEEE d MMM</string>
-    <string name="today_word_number">Word #%1$d</string>
     <string name="today_streak_pill" translatable="false">🔥 %1$d</string>
     <string name="today_xp_pill" translatable="false">⚡ %1$d</string>
     <string name="today_streak_description">Streak in days: %1$d</string>

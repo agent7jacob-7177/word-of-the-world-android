@@ -86,5 +86,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "bayanihan",
+    "url": "https://en.wiktionary.org/wiki/bayanihan#English",
+    "revid": 90912089,
+    "example": "Neighbors practiced bayanihan to assemble the community garden fence on a sunny Saturday afternoon.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

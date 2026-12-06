@@ -80,5 +80,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "yak",
+    "url": "https://en.wiktionary.org/wiki/yak#English",
+    "revid": 96083602,
+    "example": "The fluffy white yak calf nuzzled its mother’s side while they grazed near the stream.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -97,5 +97,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "qajaq",
+    "url": "https://en.wiktionary.org/wiki/qajaq#English",
+    "revid": 92684222,
+    "example": "He paddled the qajaq slowly across the calm water, enjoying the quiet solitude of the morning.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -3,7 +3,6 @@ package com.code7.wordoftheworld.ui.today
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.code7.wordoftheworld.data.pack.PackRepository
-import com.code7.wordoftheworld.data.pack.launchLocalDate
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.domain.DailyWordSelector
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -11,7 +10,6 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import java.time.LocalDate
-import java.time.temporal.ChronoUnit
 
 class TodayViewModel(
     private val packRepository: PackRepository,
@@ -29,8 +27,6 @@ class TodayViewModel(
             val word: com.code7.wordoftheworld.data.pack.Word,
             val isFavorite: Boolean,
             val date: LocalDate = LocalDate.now(),
-            /** 1 on the pack's launch day, then one more every day. */
-            val wordNumber: Int = 1,
         ) : TodayUiState
     }
 
@@ -49,9 +45,7 @@ class TodayViewModel(
             if (pack != null) {
                 val today = clock()
                 val word = DailyWordSelector.wordFor(pack, today)
-                val daysSinceLaunch = ChronoUnit.DAYS.between(pack.launchLocalDate, today).toInt()
-                _uiState.value =
-                    TodayUiState.Ready(word, false, today, daysSinceLaunch.coerceAtLeast(0) + 1)
+                _uiState.value = TodayUiState.Ready(word, false, today)
             }
         }
 

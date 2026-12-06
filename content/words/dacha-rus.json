@@ -95,5 +95,12 @@
     "licence": "CC BY 3.0 us",
     "licence_url": "https://creativecommons.org/licenses/by/3.0/us/",
     "modified": true
+  },
+  "english": {
+    "word": "dacha",
+    "url": "https://en.wiktionary.org/wiki/dacha#English",
+    "revid": 94551944,
+    "example": "She spent the morning weeding the dacha, enjoying the quiet rhythm of her small garden.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

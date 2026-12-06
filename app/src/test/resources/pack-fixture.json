@@ -150,6 +150,13 @@
         "checked_by": "jacob",
         "approved_by": "jacob",
         "flags": []
+      },
+      "english": {
+        "word": "ubuntu",
+        "url": "https://en.wiktionary.org/wiki/ubuntu#English",
+        "revid": 1,
+        "example": "She shared her umbrella with a stranger, a small act of ubuntu.",
+        "example_from": "written"
       }
     },
     {
@@ -231,6 +238,13 @@
         "licence": "CC0",
         "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "modified": true
+      },
+      "english": {
+        "word": "saudade",
+        "url": "https://en.wiktionary.org/wiki/saudade#English",
+        "revid": 2,
+        "example": "A song on the radio filled her with saudade for her old street.",
+        "example_from": "wiktionary"
       }
     }
   ]

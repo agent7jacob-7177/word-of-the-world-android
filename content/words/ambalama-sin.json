@@ -95,5 +95,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "ambalama",
+    "url": "https://en.wiktionary.org/wiki/ambalama#English",
+    "revid": 87746122,
+    "example": "The weary traveler rested under the ambalama, enjoying the cool shade while waiting for the rain to stop.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -178,7 +178,7 @@ internal fun NextUnlockRow(next: NextUnlock) {
     }
 }
 
-/** Today's word is already unlocked before launch (PLAN.md section 10, decision 6); this says why. */
+/** Before launch the unlocked words are a preview (task 551); this says the calendar restarts on launch day. */
 @Composable
 private fun PreviewNote() {
     Text(

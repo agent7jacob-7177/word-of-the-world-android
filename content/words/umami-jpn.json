@@ -96,5 +96,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "umami",
+    "url": "https://en.wiktionary.org/wiki/umami#English",
+    "revid": 95574253,
+    "example": "The chef added a dash of soy sauce to the broth, ensuring the umami was perfectly balanced.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

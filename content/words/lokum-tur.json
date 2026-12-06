@@ -96,5 +96,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "lokum",
+    "url": "https://en.wiktionary.org/wiki/lokum#English",
+    "revid": 95546174,
+    "example": "She unwrapped a single piece of lokum and ate it slowly while watching the rain fall.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

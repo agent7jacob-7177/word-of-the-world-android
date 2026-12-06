@@ -99,5 +99,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "mela",
+    "url": "https://en.wiktionary.org/wiki/mela#English",
+    "revid": 96136496,
+    "example": "The children ran through the crowded mela, chasing each other around the colorful stalls.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

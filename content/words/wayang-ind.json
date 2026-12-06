@@ -114,5 +114,12 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "modified": true
+  },
+  "english": {
+    "word": "wayang",
+    "url": "https://en.wiktionary.org/wiki/wayang#English",
+    "revid": 95831916,
+    "example": "We watched the wayang puppet dance across the wall, casting long, shifting shadows in the dim room.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

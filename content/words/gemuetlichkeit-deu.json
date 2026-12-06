@@ -113,5 +113,12 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "modified": true
+  },
+  "english": {
+    "word": "Gemütlichkeit",
+    "url": "https://en.wiktionary.org/wiki/Gem%C3%BCtlichkeit#English",
+    "revid": 94539581,
+    "example": "The Gemütlichkeit of the cozy room made everyone feel warm and welcomed by the crackling fireplace.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

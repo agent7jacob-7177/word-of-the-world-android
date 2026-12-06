@@ -153,16 +153,15 @@ class DailyWordSelectorTest {
     }
 
     @Test
-    fun `pastWords before launch returns only today's word`() {
+    fun `pastWords before launch returns today's word back to day 1`() {
         val words = listOf(makeWord("a"), makeWord("b"), makeWord("c"))
         val pack = makePack(listOf("a", "b", "c"), words)
         val launch = LocalDate.of(2027, 1, 1)
-        val dayBefore = launch.minusDays(1)
 
-        val past = DailyWordSelector.pastWords(pack, dayBefore)
-        assertEquals(1, past.size)
-        // dayBefore launch: floorMod(-1, 3) = 2 → schedule[2] = "c"
-        assertEquals("c", past[0].id)
+        // Two days before launch: floorMod(-2, 3) = 1 → today's word is "b"
+        assertEquals(listOf("b", "a"), DailyWordSelector.pastWords(pack, launch.minusDays(2)).map { it.id })
+        // The day before launch: floorMod(-1, 3) = 2 → "c", so all three are unlocked
+        assertEquals(listOf("c", "b", "a"), DailyWordSelector.pastWords(pack, launch.minusDays(1)).map { it.id })
     }
 
     @Test
@@ -270,19 +269,64 @@ class DailyWordSelectorTest {
     }
 
     @Test
-    fun `calendar pre-launch unlocks only today's word`() {
-        val words = listOf(makeWord("a"), makeWord("b"), makeWord("c"))
-        val pack = makePack(listOf("a", "b", "c"), words)
+    fun `calendar pre-launch unlocks day 1 up to today's word`() {
+        val words = (0 until 10).map { makeWord("w$it") }
+        val pack = makePack(words.map { it.id }, words)
         val launch = LocalDate.of(2027, 1, 1)
-        val preLaunch = launch.minusDays(7)
+        val preLaunch = launch.minusDays(4)
 
         val cal = DailyWordSelector.calendar(pack, preLaunch)
-        assertEquals(3, cal.size)
 
-        // Decision 6: before launch only today's word (the one Today shows) is unlocked.
-        val todayIdx = DailyWordSelector.indexFor(launch, preLaunch, 3)
-        assertEquals(listOf(todayIdx), cal.filter { it.unlocked }.map { it.dayIndex })
-        assertEquals(DailyWordSelector.wordFor(pack, preLaunch), cal.single { it.unlocked }.word)
+        // Task 551: floorMod(-4, 10) = 6, so days 0..6 are unlocked and today's word (the one Today shows) is the last.
+        val todayIdx = DailyWordSelector.indexFor(launch, preLaunch, 10)
+        assertEquals(6, todayIdx)
+        assertEquals((0..6).toList(), cal.filter { it.unlocked }.map { it.dayIndex })
+        assertEquals(DailyWordSelector.wordFor(pack, preLaunch), cal.last { it.unlocked }.word)
+        // A locked word unlocks the day Today shows it: day 7 tomorrow, day 9 in three days.
+        assertEquals(preLaunch.plusDays(1), cal[7].unlockDate)
+        assertEquals(preLaunch.plusDays(3), cal[9].unlockDate)
+    }
+
+    @Test
+    fun `calendar unlock range follows today's word on every day`() {
+        val words = (0 until 10).map { makeWord("w$it") }
+        val pack = makePack(words.map { it.id }, words)
+        val launch = LocalDate.of(2027, 1, 1)
+
+        for (offset in -25L..25L) {
+            val today = launch.plusDays(offset)
+            val cal = DailyWordSelector.calendar(pack, today)
+            val todayWord = DailyWordSelector.wordFor(pack, today)
+            val todayIdx = cal.single { it.word == todayWord }.dayIndex
+            val expected = if (offset >= 10) (0 until 10).toList() else (0..todayIdx).toList()
+            assertEquals("offset $offset", expected, cal.filter { it.unlocked }.map { it.dayIndex })
+            assertEquals("offset $offset", expected.size, DailyWordSelector.pastWords(pack, today).size)
+            assertEquals("offset $offset", todayWord, DailyWordSelector.pastWords(pack, today).first())
+        }
+    }
+
+    @Test
+    fun `calendar day 365 to 366 boundary in a two-year pack`() {
+        val words = (0 until 730).map { makeWord("w${it.toString().padStart(3, '0')}") }
+        val pack = makePack(words.map { it.id }, words)
+        val launch = LocalDate.of(2027, 1, 1)
+        val day365 = launch.plusDays(364) // 31 Dec 2027, the last year-1 word
+        val day366 = launch.plusDays(365) // 1 Jan 2028, the first year-2 word
+
+        val cal365 = DailyWordSelector.calendar(pack, day365)
+        assertEquals((0 until 365).toList(), cal365.filter { it.unlocked }.map { it.dayIndex })
+        assertEquals(LocalDate.of(2028, 1, 1), cal365[365].unlockDate)
+        assertEquals("w364", DailyWordSelector.wordFor(pack, day365).id)
+
+        val cal366 = DailyWordSelector.calendar(pack, day366)
+        assertEquals((0 until 366).toList(), cal366.filter { it.unlocked }.map { it.dayIndex })
+        assertEquals("w365", DailyWordSelector.wordFor(pack, day366).id)
+        assertEquals("w365", DailyWordSelector.pastWords(pack, day366).first().id)
+        assertEquals(366, DailyWordSelector.pastWords(pack, day366).size)
+
+        // Day 730 unlocks the last word; afterwards every word stays unlocked.
+        assertTrue(DailyWordSelector.calendar(pack, launch.plusDays(729)).all { it.unlocked })
+        assertTrue(DailyWordSelector.calendar(pack, launch.plusDays(800)).all { it.unlocked })
     }
 
     @Test
@@ -359,7 +403,7 @@ class DailyWordSelectorTest {
         val pack = makePack(listOf("x"), words)
         val launch = LocalDate.of(2027, 1, 1)
 
-        // Pre-launch: the only word is today's word, so it is unlocked (decision 6)
+        // Pre-launch: the only word is today's word, so it is unlocked (task 551)
         val calPre = DailyWordSelector.calendar(pack, launch.minusDays(1))
         assertTrue("single word pre-launch is today's word", calPre[0].unlocked)
 

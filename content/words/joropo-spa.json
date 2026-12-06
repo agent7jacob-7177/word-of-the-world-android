@@ -85,5 +85,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "joropo",
+    "url": "https://en.wiktionary.org/wiki/joropo#English",
+    "revid": 94559925,
+    "example": "She danced the joropo while the band played softly in the living room.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

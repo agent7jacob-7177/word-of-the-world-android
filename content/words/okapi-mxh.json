@@ -83,5 +83,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b; metadata changed by Claude Opus: language Mbuba -> Mvuba, family Niger-Congo -> Nilo-Saharan > Central Sudanic > Mangbutu-Lese, speakers about 6,000: the first fetch used the missing page \"Mbuba language\"; refetched \"Mvuba language\" (revid 1207058513), whose intro and infobox give these; Wiktionary also says \"Borrowed from Mvuba okapi\"; metadata changed by Claude Opus: language Mbuba -> Mvuba, family Niger-Congo -> Nilo-Saharan > Central Sudanic > Mangbutu-Lese, speakers about 6,000: the first fetch used the missing page \"Mbuba language\"; refetched \"Mvuba language\" (",
     "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "okapi",
+    "url": "https://en.wiktionary.org/wiki/okapi#English",
+    "revid": 95553558,
+    "example": "The child traced the okapi's striped legs on the colorful picture book cover.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

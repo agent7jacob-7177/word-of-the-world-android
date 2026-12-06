@@ -17,6 +17,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
+import com.code7.wordoftheworld.data.pack.Word
 import com.code7.wordoftheworld.domain.Voice
 
 private object Label {
@@ -25,7 +26,8 @@ private object Label {
 
 /**
  * Says which voice the "Say it" pill uses, on the continent gradient. A recording shows its credit
- * ("Recorded by <author> · <licence>") and opens its Wikimedia Commons page; the device voice is labelled synthetic.
+ * ("Recorded by <author> · <licence>") and opens its Wikimedia Commons page; the English voice is labelled as an
+ * English, synthetic pronunciation.
  */
 @Composable
 internal fun VoiceLabel(
@@ -34,14 +36,9 @@ internal fun VoiceLabel(
 ) {
     val dim = Color.White.copy(alpha = Label.ALPHA)
     when (voice) {
-        // Nothing to credit; ListenNote explains the missing voice once the button is tapped.
-        Voice.Missing -> {
-            Unit
-        }
-
-        Voice.Synthetic -> {
+        is Voice.English -> {
             Text(
-                stringResource(R.string.voice_synthetic),
+                stringResource(R.string.voice_english),
                 modifier,
                 color = dim,
                 style = MaterialTheme.typography.labelMedium,
@@ -73,3 +70,10 @@ internal fun VoiceLabel(
         }
     }
 }
+
+/** What the voice says: the English spelling for the English voice, else the word itself (for the wave's timing). */
+internal fun Voice.spokenText(word: Word): String =
+    when (this) {
+        is Voice.English -> text
+        is Voice.Recording -> word.word
+    }

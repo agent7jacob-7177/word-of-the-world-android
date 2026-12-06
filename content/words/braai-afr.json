@@ -119,5 +119,12 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "modified": true
+  },
+  "english": {
+    "word": "braai",
+    "url": "https://en.wiktionary.org/wiki/braai#English",
+    "revid": 91213173,
+    "example": "We gather for a braai, grilling meat over the open flame while friends chat.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

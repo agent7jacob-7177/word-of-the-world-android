@@ -97,5 +97,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "morin khuur",
+    "url": "https://en.wiktionary.org/wiki/morin_khuur#English",
+    "revid": 91545882,
+    "example": "He adjusted the morin khuur before playing a soft melody for his cat.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -326,15 +326,15 @@ class ExploreListTest {
     }
 
     @Test
-    fun beforeLaunchTodaysWordHasNoUnlockDate() {
+    fun beforeLaunchTheUnlockedPreviewWordsHaveNoUnlockDate() {
         val state = viewModel(LocalDate.of(2026, 12, 3)).uiState.value
 
-        assertNull(state.unlockedWords.single().unlockDate)
-        assertNull(
+        assertEquals(702, state.unlockedWords.size)
+        assertTrue(state.unlockedWords.all { it.unlockDate == null })
+        assertTrue(
             state.countryWords.values
                 .flatMap { it.unlocked }
-                .single()
-                .unlockDate,
+                .all { it.unlockDate == null },
         )
     }
 

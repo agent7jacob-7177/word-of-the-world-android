@@ -96,5 +96,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "waka",
+    "url": "https://en.wiktionary.org/wiki/waka#English",
+    "revid": 95736385,
+    "example": "He pushed the small waka into the shallow water and paddled away.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

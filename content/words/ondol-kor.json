@@ -84,5 +84,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "ondol",
+    "url": "https://en.wiktionary.org/wiki/ondol#English",
+    "revid": 89245629,
+    "example": "The warm ondol beneath my bare feet made the chilly morning feel suddenly cozy and inviting.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

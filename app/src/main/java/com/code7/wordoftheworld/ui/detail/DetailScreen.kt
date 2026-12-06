@@ -25,7 +25,6 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
-import com.code7.wordoftheworld.domain.Voice
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.share.rememberShareAction
 import com.code7.wordoftheworld.ui.detailViewModel
@@ -114,7 +113,7 @@ private fun ReadyContent(
             onPronounce = viewModel::pronounce,
             onShare = { share(word) },
             onPractice = onPractice,
-            voice = voice ?: Voice.Missing,
+            voice = voice,
         )
     val listState = rememberLazyListState()
     val heroOnTop by remember(listState) { derivedStateOf { listState.firstVisibleItemIndex == 0 } }

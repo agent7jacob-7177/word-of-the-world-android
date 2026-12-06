@@ -90,5 +90,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "bahala na",
+    "url": "https://en.wiktionary.org/wiki/bahala_na#English",
+    "revid": 93427694,
+    "example": "She sighed at the rain and said bahala na, deciding to enjoy the storm anyway.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

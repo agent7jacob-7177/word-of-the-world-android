@@ -90,5 +90,12 @@
     "licence": "CC BY-SA 4.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
     "modified": true
+  },
+  "english": {
+    "word": "chai",
+    "url": "https://en.wiktionary.org/wiki/chai#English",
+    "revid": 96169246,
+    "example": "She sipped her warm chai while watching the rain fall against the windowpane.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

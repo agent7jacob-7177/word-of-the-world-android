@@ -72,5 +72,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "palov",
+    "url": "https://en.wiktionary.org/wiki/palov#English",
+    "revid": 93122270,
+    "example": "She served a steaming plate of palov, savoring the savory blend of rice and meat.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

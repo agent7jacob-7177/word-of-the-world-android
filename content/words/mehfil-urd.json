@@ -97,5 +97,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "mehfil",
+    "url": "https://en.wiktionary.org/wiki/mehfil#English",
+    "revid": 93707093,
+    "example": "The small mehfil gathered in the living room, sharing quiet stories over tea.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -89,5 +89,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (word list, 2026-12-01); meanings reviewed by Claude Opus",
     "flags": []
+  },
+  "english": {
+    "word": "phulkari",
+    "url": "https://en.wiktionary.org/wiki/phulkari#English",
+    "revid": 81989212,
+    "example": "She stitched a tiny red flower onto the corner of her grandmother’s faded phulkari shawl.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

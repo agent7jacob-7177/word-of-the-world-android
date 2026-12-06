@@ -92,5 +92,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "potlatch",
+    "url": "https://en.wiktionary.org/wiki/potlatch#English",
+    "revid": 95672724,
+    "example": "She hosted a small potlatch for her friends, sharing food and handmade gifts with great joy.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

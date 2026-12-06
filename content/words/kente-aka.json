@@ -84,5 +84,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); spot-checked by Claude Opus (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "kente",
+    "url": "https://en.wiktionary.org/wiki/kente#English",
+    "revid": 94560118,
+    "example": "She wrapped the colorful kente cloth around her shoulders for warmth.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -108,5 +108,12 @@
     "flags": [
       "etymology-order-verified"
     ]
+  },
+  "english": {
+    "word": "taarab",
+    "url": "https://en.wiktionary.org/wiki/taarab#English",
+    "revid": 91162533,
+    "example": "She listened to taarab music while stirring her coffee.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

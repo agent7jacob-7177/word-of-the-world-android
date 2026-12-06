@@ -155,7 +155,6 @@ class ScreensScreenshotTest {
                 word = fixtureWord("komorebi-jpn"),
                 isFavorite = false,
                 date = LocalDate.of(2027, 2, 3),
-                wordNumber = 34,
             )
         composeRule.setScreenshotContent(darkTheme) {
             TodayScreen(

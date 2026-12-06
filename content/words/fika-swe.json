@@ -104,5 +104,12 @@
     "licence": "CC BY-SA 3.0",
     "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
     "modified": true
+  },
+  "english": {
+    "word": "fika",
+    "url": "https://en.wiktionary.org/wiki/fika#English",
+    "revid": 95801050,
+    "example": "We stopped for a quick fika with fresh pastries and steaming coffee before continuing our walk.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

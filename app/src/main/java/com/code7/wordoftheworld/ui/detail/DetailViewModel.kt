@@ -10,6 +10,7 @@ import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.domain.PronunciationChooser
 import com.code7.wordoftheworld.domain.Voice
 import com.code7.wordoftheworld.speech.ClipPlayer
+import com.code7.wordoftheworld.speech.LanguageTags
 import com.code7.wordoftheworld.speech.Pronouncer
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -81,27 +82,23 @@ class DetailViewModel(
     val pronouncerReady: StateFlow<Boolean> = pronouncer.ready
 
     /**
-     * The bundled recording, else the device voice once it can speak the language, else [Voice.Missing] (the button
-     * then explains how to add a voice). Null only until the word has loaded.
+     * The bundled recording, else the English voice for a word used in English, else null: no Listen button
+     * (task 553). Also null until the word has loaded.
      */
     val voice: StateFlow<Voice?> =
-        combine(word, pronouncer.ready) { w, ready ->
-            w?.let { word ->
-                val iso = word.language.iso6393
-                PronunciationChooser.choose(word, clips::has) { ready && pronouncer.isAvailable(iso) }
-            }
-        }.stateIn(
-            scope = viewModelScope,
-            started = SharingStarted.Eagerly,
-            initialValue = null,
-        )
+        word
+            .map { w -> w?.let { PronunciationChooser.choose(it, clips::has) } }
+            .stateIn(
+                scope = viewModelScope,
+                started = SharingStarted.Eagerly,
+                initialValue = null,
+            )
 
     fun pronounce() {
-        val w = word.value ?: return
         when (val v = voice.value) {
             is Voice.Recording -> clips.play(v.audio.file)
-            Voice.Synthetic -> pronouncer.speak(w.word, w.language.iso6393)
-            Voice.Missing, null -> Unit
+            is Voice.English -> pronouncer.speak(v.text, LanguageTags.ENGLISH)
+            null -> Unit
         }
     }
 

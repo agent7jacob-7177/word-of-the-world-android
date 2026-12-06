@@ -88,5 +88,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "origami",
+    "url": "https://en.wiktionary.org/wiki/origami#English",
+    "revid": 95554283,
+    "example": "She folded the paper into an origami crane before placing it on the windowsill.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }

@@ -94,5 +94,12 @@
     "checked_by": "factcheck:qwen3.6-35b-a3b",
     "approved_by": "Jacob (year 2 word list); fact-checked by Qwen, not spot-checked (task 165)",
     "flags": []
+  },
+  "english": {
+    "word": "biltong",
+    "url": "https://en.wiktionary.org/wiki/biltong#English",
+    "revid": 94547904,
+    "example": "She sliced the biltong for lunch.",
+    "example_from": "draft:qwen3.6-35b-a3b"
   }
 }
