@@ -14,6 +14,9 @@ import com.code7.wordoftheworld.ui.explore.Milestone
 import com.code7.wordoftheworld.ui.today.TodayViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.plus
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -26,7 +29,6 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import java.io.File
-import java.time.LocalDate
 
 /**
  * Year 1 users continue into year 2 (task 165): the bundled pack schedules 730 words, so day 366
@@ -68,13 +70,13 @@ class YearTwoTransitionTest {
     private val pack get() = packRepository.pack.value!!
 
     /** Day 1 is the launch date. */
-    private fun day(n: Long): LocalDate = pack.launchLocalDate.plusDays(n - 1)
+    private fun day(n: Long): LocalDate = pack.launchLocalDate.plus(n - 1, DateTimeUnit.DAY)
 
     @Test
     fun theBundledScheduleHasTwoYears() {
         assertEquals(730, pack.schedule.size)
-        assertEquals(LocalDate.of(2027, 12, 31), day(365))
-        assertEquals(LocalDate.of(2028, 1, 1), day(366))
+        assertEquals(LocalDate(2027, 12, 31), day(365))
+        assertEquals(LocalDate(2028, 1, 1), day(366))
     }
 
     @Test

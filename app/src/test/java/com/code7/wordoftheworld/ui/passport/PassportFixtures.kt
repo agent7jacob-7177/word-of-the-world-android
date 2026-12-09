@@ -4,7 +4,7 @@ import com.code7.wordoftheworld.data.pack.Continent
 import com.code7.wordoftheworld.data.pack.Region
 import com.code7.wordoftheworld.domain.quiz.Progress
 import com.code7.wordoftheworld.domain.quiz.Stamp
-import java.time.LocalDate
+import kotlinx.datetime.LocalDate
 
 private fun stamp(
     title: String,

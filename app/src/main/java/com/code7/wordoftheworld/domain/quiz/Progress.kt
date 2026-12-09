@@ -3,7 +3,9 @@ package com.code7.wordoftheworld.domain.quiz
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.map
-import java.time.LocalDate
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.minus
 
 /** A passport stamp: earned once per word, by its DAILY quiz. */
 data class Stamp(
@@ -84,11 +86,11 @@ class InMemoryProgressRepository : ProgressRepository {
         today: LocalDate,
     ): Progress {
         val dailyDays = list.filter { it.outcome.mode == QuizMode.DAILY }.map { it.outcome.date }.toSet()
-        var day = if (today in dailyDays) today else today.minusDays(1)
+        var day = if (today in dailyDays) today else today.minus(1, DateTimeUnit.DAY)
         var streak = 0
         while (day in dailyDays) {
             streak++
-            day = day.minusDays(1)
+            day = day.minus(1, DateTimeUnit.DAY)
         }
         val stamps =
             list

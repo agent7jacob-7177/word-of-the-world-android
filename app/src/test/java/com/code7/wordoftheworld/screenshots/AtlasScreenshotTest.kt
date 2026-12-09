@@ -12,6 +12,7 @@ import com.code7.wordoftheworld.ui.explore.AtlasScreen
 import com.code7.wordoftheworld.ui.explore.ExploreViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
+import kotlinx.datetime.LocalDate
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Before
@@ -22,7 +23,6 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 import java.io.File
-import java.time.LocalDate
 
 /** Goldens of "Your atlas" (task 384) from the bundled pack on the mockups' day 42. */
 @RunWith(RobolectricTestRunner::class)
@@ -81,6 +81,6 @@ class AtlasScreenshotTest {
     }
 
     private companion object {
-        val DAY_42: LocalDate = LocalDate.of(2027, 2, 11)
+        val DAY_42: LocalDate = LocalDate(2027, 2, 11)
     }
 }

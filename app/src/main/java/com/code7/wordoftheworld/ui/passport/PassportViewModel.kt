@@ -22,8 +22,11 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import java.time.LocalDate
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.todayIn
 import java.util.Locale
+import kotlin.time.Clock
 
 /** One collected stamp, ready to draw. */
 data class StampItem(
@@ -57,7 +60,7 @@ sealed interface PassportUiState {
 class PassportViewModel(
     private val packRepository: PackRepository,
     private val progressRepository: ProgressRepository,
-    private val today: () -> LocalDate = { LocalDate.now() },
+    private val today: () -> LocalDate = { Clock.System.todayIn(TimeZone.currentSystemDefault()) },
 ) : ViewModel() {
     private val date = MutableStateFlow(today())
     private val packLoaded = MutableStateFlow(packRepository.pack.value != null)

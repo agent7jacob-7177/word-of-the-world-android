@@ -73,12 +73,12 @@ import com.code7.wordoftheworld.data.pack.Continent
 import com.code7.wordoftheworld.data.pack.Word
 import com.code7.wordoftheworld.ui.components.fitScale
 import com.code7.wordoftheworld.ui.components.flagEmoji
+import com.code7.wordoftheworld.ui.formatLocalized
 import com.code7.wordoftheworld.ui.quiz.rememberReduceMotion
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import com.code7.wordoftheworld.ui.word.wordSharedBounds
-import java.time.LocalDate
-import java.time.format.DateTimeFormatter
-import java.time.temporal.ChronoUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.daysUntil
 
 private object Sheet {
     const val SCRIM_ALPHA = 0.32f
@@ -118,7 +118,7 @@ fun countdownFraction(
     unlockDate: LocalDate,
     daysUntil: Int,
 ): Float {
-    val unlockDayNumber = ChronoUnit.DAYS.between(launch, unlockDate) + 1
+    val unlockDayNumber = launch.daysUntil(unlockDate) + 1
     if (unlockDayNumber <= 0) return 0f
     return (1f - daysUntil.toFloat() / unlockDayNumber).coerceIn(0f, 1f)
 }
@@ -564,6 +564,6 @@ private fun UnlockedCard(
 internal fun shortDate(date: LocalDate): String {
     val locale = LocalConfiguration.current.locales[0]
     return remember(date, locale) {
-        DateTimeFormatter.ofPattern(DateFormat.getBestDateTimePattern(locale, "EEEdMMM"), locale).format(date)
+        formatLocalized(date, DateFormat.getBestDateTimePattern(locale, "EEEdMMM"), locale)
     }
 }

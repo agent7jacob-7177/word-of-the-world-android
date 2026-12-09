@@ -12,6 +12,10 @@ import com.code7.wordoftheworld.domain.quiz.Stamp
 import com.code7.wordoftheworld.domain.quiz.XpRules
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.minus
+import kotlinx.datetime.plus
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
@@ -22,7 +26,6 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
-import java.time.LocalDate
 
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [35])
@@ -75,8 +78,8 @@ class RoomProgressRepositoryTest {
     @Test
     fun dailyStampsAndStreakReplayDoesNot() =
         runTest {
-            val day = LocalDate.of(2026, 12, 1)
-            val first = repository.record(outcome("a", day.minusDays(1)))
+            val day = LocalDate(2026, 12, 1)
+            val first = repository.record(outcome("a", day.minus(1, DateTimeUnit.DAY)))
             assertNotNull(first.newStamp)
             val second = repository.record(outcome("b", day))
             assertTrue(second.streakIncreased)
@@ -100,11 +103,11 @@ class RoomProgressRepositoryTest {
     @Test
     fun secondDailySameDayEarnsNothingAndMissedDayBreaksStreak() =
         runTest {
-            val day = LocalDate.of(2026, 12, 1)
+            val day = LocalDate(2026, 12, 1)
             repository.record(outcome("a", day))
             assertEquals(0, repository.record(outcome("a", day)).xpGained)
-            assertEquals(1, repository.progress(day.plusDays(1)).first().streak)
-            assertEquals(0, repository.progress(day.plusDays(2)).first().streak)
+            assertEquals(1, repository.progress(day.plus(1, DateTimeUnit.DAY)).first().streak)
+            assertEquals(0, repository.progress(day.plus(2, DateTimeUnit.DAY)).first().streak)
         }
 
     // ── Streak across DST change ─────────────────────────────────────
@@ -119,9 +122,9 @@ class RoomProgressRepositoryTest {
                     dao = database.progressDao(),
                     clock = { 0L },
                 )
-            val d1 = LocalDate.of(2026, 3, 7)
-            val d2 = LocalDate.of(2026, 3, 8)
-            val d3 = LocalDate.of(2026, 3, 9)
+            val d1 = LocalDate(2026, 3, 7)
+            val d2 = LocalDate(2026, 3, 8)
+            val d3 = LocalDate(2026, 3, 9)
             repo.record(outcome("a", d1))
             repo.record(outcome("b", d2))
             val r3 = repo.record(outcome("c", d3))
@@ -133,9 +136,9 @@ class RoomProgressRepositoryTest {
     @Test
     fun replayNeverStamps() =
         runTest {
-            val day = LocalDate.of(2026, 12, 1)
+            val day = LocalDate(2026, 12, 1)
             repository.record(outcome("a", day, QuizMode.REPLAY, correct = 4))
-            val day2 = day.plusDays(1)
+            val day2 = day.plus(1, DateTimeUnit.DAY)
             repository.record(outcome("b", day2, QuizMode.REPLAY, correct = 4))
             val p = repository.progress(day2).first()
             assertEquals(0, p.streak)
@@ -148,11 +151,11 @@ class RoomProgressRepositoryTest {
     @Test
     fun stampsNewestFirst() =
         runTest {
-            val day = LocalDate.of(2026, 12, 1)
+            val day = LocalDate(2026, 12, 1)
             repository.record(outcome("z", day))
-            repository.record(outcome("a", day.plusDays(1)))
-            repository.record(outcome("m", day.plusDays(2)))
-            val p = repository.progress(day.plusDays(2)).first()
+            repository.record(outcome("a", day.plus(1, DateTimeUnit.DAY)))
+            repository.record(outcome("m", day.plus(2, DateTimeUnit.DAY)))
+            val p = repository.progress(day.plus(2, DateTimeUnit.DAY)).first()
             assertEquals(listOf("m", "a", "z"), p.stamps.map { it.wordId })
         }
 
@@ -256,8 +259,38 @@ class RoomProgressRepositoryTest {
                     completedAt = 0,
                 ),
             )
-            val p = repository.progress(LocalDate.of(2026, 1, 1)).first()
+            val p = repository.progress(LocalDate(2026, 1, 1)).first()
             assertEquals(50, p.xp)
             assertEquals(1, p.streak)
+        }
+
+    /**
+     * `quiz_results.date` is a `yyyy-MM-dd` string. Rows written by the java.time version (ISO_LOCAL_DATE) must still
+     * be read, and new rows must be written in exactly the same form.
+     */
+    @Test
+    fun storedDateFormatUnchanged() =
+        runTest {
+            val dao = database.progressDao()
+            dao.insert(
+                QuizResultEntity(
+                    wordId = "old",
+                    countryIso2 = "JP",
+                    date = "2028-02-29",
+                    mode = "DAILY",
+                    correct = 4,
+                    total = 4,
+                    xp = 50,
+                    completedAt = 0,
+                ),
+            )
+            assertTrue(repository.dailyDone(LocalDate(2028, 2, 29)).first())
+            val old = repository.progress(LocalDate(2028, 3, 1)).first()
+            assertEquals(LocalDate(2028, 2, 29), old.stamps.single().date)
+            assertEquals(1, old.streak)
+
+            repository.record(outcome("new", LocalDate(2028, 3, 1)))
+            assertEquals(listOf("2028-02-29", "2028-03-01"), dao.allResults().first().map { it.date })
+            assertEquals(2, repository.progress(LocalDate(2028, 3, 1)).first().streak)
         }
 }

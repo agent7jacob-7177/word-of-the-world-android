@@ -9,12 +9,15 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import java.time.LocalDate
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.todayIn
+import kotlin.time.Clock
 
 class TodayViewModel(
     private val packRepository: PackRepository,
     private val userRepository: UserRepository,
-    private val clock: () -> LocalDate = { LocalDate.now() },
+    private val clock: () -> LocalDate = { Clock.System.todayIn(TimeZone.currentSystemDefault()) },
 ) : ViewModel() {
     sealed interface TodayUiState {
         object Loading : TodayUiState
@@ -26,7 +29,7 @@ class TodayViewModel(
         data class Ready(
             val word: com.code7.wordoftheworld.data.pack.Word,
             val isFavorite: Boolean,
-            val date: LocalDate = LocalDate.now(),
+            val date: LocalDate = Clock.System.todayIn(TimeZone.currentSystemDefault()),
         ) : TodayUiState
     }
 

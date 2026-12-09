@@ -45,6 +45,7 @@ import com.code7.wordoftheworld.testing.ViewModelClearingRule
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
+import kotlinx.datetime.LocalDate
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -59,7 +60,6 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 import java.io.File
-import java.time.LocalDate
 
 /** List mode and the wiring of the sheets (task 382), on the bundled pack, day 42 (Thu 11 Feb 2027). */
 @RunWith(RobolectricTestRunner::class)
@@ -327,7 +327,7 @@ class ExploreListTest {
 
     @Test
     fun beforeLaunchTheUnlockedPreviewWordsHaveNoUnlockDate() {
-        val state = viewModel(LocalDate.of(2026, 12, 3)).uiState.value
+        val state = viewModel(LocalDate(2026, 12, 3)).uiState.value
 
         assertEquals(702, state.unlockedWords.size)
         assertTrue(state.unlockedWords.all { it.unlockDate == null })
@@ -357,7 +357,7 @@ class ExploreListTest {
     @Config(qualifiers = "w320dp-h640dp-mdpi", fontScale = 2f)
     fun atLargeFontALockedCardGrowsAndKeepsItsWaitInside() {
         val teaser =
-            LockedTeaser("BR", "Brazil", Continent.SOUTH_AMERICA, LocalDate.of(2027, 2, 13), 2)
+            LockedTeaser("BR", "Brazil", Continent.SOUTH_AMERICA, LocalDate(2027, 2, 13), 2)
         rule.setScreenshotContent { LockedWordCard(teaser, {}, Modifier.width(CARD_WIDTH.dp)) }
 
         val card = rule.onNodeWithContentDescription("Brazil", substring = true).fetchSemanticsNode()
@@ -411,7 +411,7 @@ class ExploreListTest {
         assertFalse(rendered, rendered.contains(locked.meaning))
     }
 
-    private fun viewModel(today: LocalDate = LocalDate.of(2027, 2, 11)): ExploreViewModel {
+    private fun viewModel(today: LocalDate = LocalDate(2027, 2, 11)): ExploreViewModel {
         val pack =
             PackRepository(
                 bundled = AssetPackSource(context, "content/pack.json"),

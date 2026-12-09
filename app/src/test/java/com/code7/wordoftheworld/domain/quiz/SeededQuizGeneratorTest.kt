@@ -13,13 +13,15 @@ import com.code7.wordoftheworld.data.pack.Review
 import com.code7.wordoftheworld.data.pack.ReviewStatus
 import com.code7.wordoftheworld.data.pack.Source
 import com.code7.wordoftheworld.data.pack.Word
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.plus
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue
 import org.junit.Before
 import org.junit.Test
-import java.time.LocalDate
 
 /**
  * Tests for SeededQuizGenerator covering all generator rules.
@@ -27,7 +29,7 @@ import java.time.LocalDate
 class SeededQuizGeneratorTest {
     private lateinit var generator: SeededQuizGenerator
     private lateinit var pack: Pack
-    private val testDate = LocalDate.of(2027, 1, 15)
+    private val testDate = LocalDate(2027, 1, 15)
 
     @Before
     fun setUp() {
@@ -324,7 +326,7 @@ class SeededQuizGeneratorTest {
     @Test
     fun `different date produces different option order`() {
         val q1 = generator.generate(pack.words[0], pack, testDate, QuizMode.DAILY)
-        val q2 = generator.generate(pack.words[0], pack, testDate.plusDays(1), QuizMode.DAILY)
+        val q2 = generator.generate(pack.words[0], pack, testDate.plus(1, DateTimeUnit.DAY), QuizMode.DAILY)
         var different = false
         for (i in q1.rounds.indices) {
             when (val r1 = q1.rounds[i]) {
@@ -456,7 +458,7 @@ class SeededQuizGeneratorTest {
     fun `no false statement accidentally true`() {
         val word = pack.words[2]
         for (i in 0 until 50) {
-            val quiz = generator.generate(word, pack, testDate.plusDays(i.toLong()), QuizMode.DAILY)
+            val quiz = generator.generate(word, pack, testDate.plus(i, DateTimeUnit.DAY), QuizMode.DAILY)
             val fact = quiz.rounds[2] as QuizRound.FactOrFiction
             if (!fact.isTrue) {
                 assertFalseIsAccidentallyTrue(fact.statement, word)
@@ -517,7 +519,14 @@ class SeededQuizGeneratorTest {
     fun `family distractors are never on the word's own family path`() {
         for (word in pack.words) {
             for (day in 0L..30L) {
-                val round = generator.generate(word, pack, testDate.plusDays(day), QuizMode.DAILY).rounds[3]
+                val round =
+                    generator
+                        .generate(
+                            word,
+                            pack,
+                            testDate.plus(day, DateTimeUnit.DAY),
+                            QuizMode.DAILY,
+                        ).rounds[3]
                 if (round is QuizRound.LanguageFamily) {
                     val wrong = round.options.filterIndexed { i, _ -> i != round.correctIndex }
                     assertTrue(wrong.none { it in word.language.familyPath })
@@ -531,7 +540,13 @@ class SeededQuizGeneratorTest {
         val single = pack.copy(words = listOf(pack.words[0]))
         for (day in 0L..30L) {
             val round =
-                generator.generate(single.words[0], single, testDate.plusDays(day), QuizMode.DAILY).rounds[2]
+                generator
+                    .generate(
+                        single.words[0],
+                        single,
+                        testDate.plus(day, DateTimeUnit.DAY),
+                        QuizMode.DAILY,
+                    ).rounds[2]
                     as QuizRound.FactOrFiction
             assertTrue(round.isTrue)
         }
@@ -666,7 +681,7 @@ class SeededQuizGeneratorTest {
         val noFactPack = pack.copy(words = pack.words + noFactWord)
         var foundSpokenIn = false
         for (i in 0 until 100) {
-            val quiz = generator.generate(noFactWord, noFactPack, testDate.plusDays(i.toLong()), QuizMode.DAILY)
+            val quiz = generator.generate(noFactWord, noFactPack, testDate.plus(i, DateTimeUnit.DAY), QuizMode.DAILY)
             val fact = quiz.rounds[2] as QuizRound.FactOrFiction
             if (fact.isTrue && fact.statement is Statement.SpokenIn) {
                 foundSpokenIn = true

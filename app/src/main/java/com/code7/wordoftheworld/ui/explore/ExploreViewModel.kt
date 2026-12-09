@@ -18,10 +18,15 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.daysUntil
+import kotlinx.datetime.plus
+import kotlinx.datetime.todayIn
 import java.text.Normalizer
-import java.time.LocalDate
-import java.time.format.DateTimeFormatter
 import java.util.Locale
+import kotlin.time.Clock
 
 /**
  * Aggregated UI state for the Explore screen.
@@ -133,7 +138,7 @@ data class NextUnlock(
 class ExploreViewModel(
     private val packRepository: PackRepository,
     private val userRepository: UserRepository,
-    private val clock: () -> LocalDate = { LocalDate.now() },
+    private val clock: () -> LocalDate = { Clock.System.todayIn(TimeZone.currentSystemDefault()) },
 ) : ViewModel() {
     private val _query = MutableStateFlow("")
     val query: StateFlow<String> = _query
@@ -259,7 +264,7 @@ class ExploreViewModel(
 
             // Before launch the unlocked words are a preview ahead of their dates, so they show no unlock date.
             val pastUnlockDates =
-                calendar.filter { !it.unlockDate.isAfter(today) }.associate { it.word.id to it.unlockDate }
+                calendar.filter { it.unlockDate <= today }.associate { it.word.id to it.unlockDate }
 
             // Build unlocked entries (newest first = reverse calendar order)
             val unlockedEntries =
@@ -273,9 +278,7 @@ class ExploreViewModel(
                     .sortedBy { it.unlockDate }
                     .map { sw ->
                         val daysUntil =
-                            java.time.temporal.ChronoUnit.DAYS
-                                .between(today, sw.unlockDate)
-                                .toInt()
+                            today.daysUntil(sw.unlockDate)
                         LockedWordEntry(sw.word, sw.unlockDate, daysUntil)
                     }
 
@@ -326,9 +329,7 @@ class ExploreViewModel(
                                     .filter { !it.unlocked }
                                     .map { sw ->
                                         val days =
-                                            java.time.temporal.ChronoUnit.DAYS
-                                                .between(today, sw.unlockDate)
-                                                .toInt()
+                                            today.daysUntil(sw.unlockDate)
                                         LockedWordEntry(sw.word, sw.unlockDate, days).toTeaser()
                                     },
                         )
@@ -360,9 +361,7 @@ class ExploreViewModel(
                     .minByOrNull { it.unlockDate }
                     ?.let { sw ->
                         val daysUntil =
-                            java.time.temporal.ChronoUnit.DAYS
-                                .between(today, sw.unlockDate)
-                                .toInt()
+                            today.daysUntil(sw.unlockDate)
                         NextUnlock(
                             word = sw.word,
                             unlockDate = sw.unlockDate,
@@ -372,7 +371,7 @@ class ExploreViewModel(
                                     .firstOrNull()
                                     ?.name ?: "",
                             continent = sw.word.continent,
-                            beforeLaunch = today.isBefore(packValue.launchLocalDate),
+                            beforeLaunch = today < packValue.launchLocalDate,
                         )
                     }
 
@@ -391,7 +390,7 @@ class ExploreViewModel(
 
             val comingWeek =
                 calendar
-                    .filter { !it.unlocked && !it.unlockDate.isAfter(today.plusDays(DAYS_AHEAD)) }
+                    .filter { !it.unlocked && it.unlockDate <= today.plus(DAYS_AHEAD, DateTimeUnit.DAY) }
                     .map { sw ->
                         val region =
                             sw.word.regions

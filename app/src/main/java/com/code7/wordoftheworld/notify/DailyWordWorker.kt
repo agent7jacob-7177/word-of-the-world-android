@@ -14,7 +14,10 @@ import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.WotwApp
 import com.code7.wordoftheworld.data.pack.Word
 import com.code7.wordoftheworld.domain.DailyWordSelector
-import java.time.LocalDate
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.todayIn
+import kotlin.time.Clock
 
 class DailyWordWorker(
     context: Context,
@@ -28,7 +31,7 @@ class DailyWordWorker(
             Log.w(TAG, "No word pack available; skipping notification")
             return Result.success()
         }
-        runCatching { DailyWordSelector.wordFor(pack, LocalDate.now()) }
+        runCatching { DailyWordSelector.wordFor(pack, Clock.System.todayIn(TimeZone.currentSystemDefault())) }
             .onSuccess { post(it) }
             .onFailure { Log.w(TAG, "No word for today; skipping notification", it) }
         return Result.success()

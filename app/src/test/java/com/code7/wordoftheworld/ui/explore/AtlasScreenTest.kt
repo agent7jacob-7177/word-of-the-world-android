@@ -15,6 +15,9 @@ import com.code7.wordoftheworld.testing.MainDispatcherRule
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.plus
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -26,7 +29,6 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import java.io.File
-import java.time.LocalDate
 
 /** Progress line, next-unlock row and atlas (task 384), on the bundled two-year (730-word) pack. */
 @RunWith(RobolectricTestRunner::class)
@@ -67,7 +69,7 @@ class AtlasScreenTest {
 
     private fun viewModel(day: Long) =
         ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined)) {
-            LAUNCH.plusDays(day - 1)
+            LAUNCH.plus(day - 1, DateTimeUnit.DAY)
         }.let(main::track)
 
     private fun showAtlas(
@@ -83,8 +85,8 @@ class AtlasScreenTest {
         viewModel.setContinent("Europe")
         val after = viewModel.uiState.value
 
-        assertEquals((1L..7L).map { LAUNCH.plusDays(41 + it) }, before.comingWeek.map { it.date })
-        assertEquals(Milestone(50, LocalDate.of(2027, 2, 19)), before.nextMilestone)
+        assertEquals((1L..7L).map { LAUNCH.plus(41 + it, DateTimeUnit.DAY) }, before.comingWeek.map { it.date })
+        assertEquals(Milestone(50, LocalDate(2027, 2, 19)), before.nextMilestone)
         assertEquals(before.comingWeek, after.comingWeek)
         assertEquals(before.nextMilestone, after.nextMilestone)
         assertEquals(before.totalCountries, after.totalCountries)
@@ -98,8 +100,14 @@ class AtlasScreenTest {
                 .uiState.value.nextMilestone
                 ?.words,
         )
-        assertEquals(Milestone(400, LAUNCH.plusDays(399)), viewModel(day = 365).uiState.value.nextMilestone)
-        assertEquals(Milestone(730, LAUNCH.plusDays(729)), viewModel(day = 720).uiState.value.nextMilestone)
+        assertEquals(
+            Milestone(400, LAUNCH.plus(399, DateTimeUnit.DAY)),
+            viewModel(day = 365).uiState.value.nextMilestone,
+        )
+        assertEquals(
+            Milestone(730, LAUNCH.plus(729, DateTimeUnit.DAY)),
+            viewModel(day = 720).uiState.value.nextMilestone,
+        )
         assertNull(viewModel(day = 730).uiState.value.nextMilestone)
     }
 
@@ -204,6 +212,6 @@ class AtlasScreenTest {
     }
 
     private companion object {
-        val LAUNCH: LocalDate = LocalDate.of(2027, 1, 1)
+        val LAUNCH: LocalDate = LocalDate(2027, 1, 1)
     }
 }

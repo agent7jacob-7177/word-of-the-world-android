@@ -63,8 +63,11 @@ import com.code7.wordoftheworld.ui.today.TodayScreen
 import com.code7.wordoftheworld.ui.today.TodayViewModel
 import com.code7.wordoftheworld.ui.word.LocalSharedTransitionScope
 import com.code7.wordoftheworld.ui.word.ProvideWordTransitionScope
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.todayIn
 import kotlinx.serialization.Serializable
-import java.time.LocalDate
+import kotlin.time.Clock
 
 @Serializable
 object TodayRoute
@@ -120,7 +123,8 @@ private fun TodayDestination(
         viewModel ?: viewModel<TodayViewModel>(factory = appViewModelFactory())
     val state by vm.uiState.collectAsState(TodayViewModel.TodayUiState.Loading)
     // Streak, XP and "done" are judged against the day of the word on screen.
-    val date = (state as? TodayViewModel.TodayUiState.Ready)?.date ?: LocalDate.now()
+    val date =
+        (state as? TodayViewModel.TodayUiState.Ready)?.date ?: Clock.System.todayIn(TimeZone.currentSystemDefault())
     val progress by remember(date) { container.progressRepository.progress(date) }.collectAsState(Progress())
     val dailyDone by remember(date) { container.progressRepository.dailyDone(date) }.collectAsState(false)
     TodayScreen(

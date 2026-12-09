@@ -14,12 +14,12 @@ import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.screenshots.fixtureWord
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import com.code7.wordoftheworld.ui.word.WordPageKeys
+import kotlinx.datetime.LocalDate
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
-import java.time.LocalDate
 
 private const val PLAY = "Play today's quiz"
 private const val DONE = "Quiz done ✓ — come back tomorrow"
@@ -34,7 +34,7 @@ class TodayQuizTest {
         TodayViewModel.TodayUiState.Ready(
             word = fixtureWord("komorebi-jpn"),
             isFavorite = false,
-            date = LocalDate.of(2027, 2, 3),
+            date = LocalDate(2027, 2, 3),
         )
 
     private val played = mutableListOf<Pair<String, QuizMode>>()

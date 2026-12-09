@@ -24,12 +24,15 @@ import com.code7.wordoftheworld.ui.passport.StampsPageKeys
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.todayIn
 import org.junit.Assert.fail
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
-import java.time.LocalDate
+import kotlin.time.Clock
 
 /**
  * End-to-end smoke tests on a real device/emulator against the bundled pack (no network).
@@ -198,7 +201,9 @@ class SmokeTest {
         composeRule.onNode(hasText(str(R.string.results_see_passport))).performClick()
 
         val stamped =
-            runBlocking { container.progressRepository.progress(LocalDate.now()).first() }.stamps.single()
+            runBlocking {
+                container.progressRepository.progress(Clock.System.todayIn(TimeZone.currentSystemDefault())).first()
+            }.stamps.single()
         val word = checkNotNull(container.packRepository.pack.value).words.first { it.id == stamped.wordId }
         val title = word.transliteration.ifBlank { word.word }
         val stamp = hasContentDescription("$title, ", substring = true) and hasClickLabel(R.string.passport_open_word)

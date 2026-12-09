@@ -2,16 +2,19 @@ package com.code7.wordoftheworld.domain.quiz
 
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.minus
+import kotlinx.datetime.plus
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import java.time.LocalDate
 
 class ProgressContractTest {
-    private val day = LocalDate.of(2026, 12, 1)
+    private val day = LocalDate(2026, 12, 1)
 
     private fun outcome(
         id: String,
@@ -33,7 +36,7 @@ class ProgressContractTest {
     fun dailyStampsAndStreakReplayDoesNot() =
         runTest {
             val repo = InMemoryProgressRepository()
-            val first = repo.record(outcome("a", day.minusDays(1)))
+            val first = repo.record(outcome("a", day.minus(1, DateTimeUnit.DAY)))
             assertNotNull(first.newStamp)
             val second = repo.record(outcome("b", day))
             assertTrue(second.streakIncreased)
@@ -59,7 +62,7 @@ class ProgressContractTest {
             val repo = InMemoryProgressRepository()
             repo.record(outcome("a", day))
             assertEquals(0, repo.record(outcome("a", day)).xpGained)
-            assertEquals(1, repo.progress(day.plusDays(1)).first().streak)
-            assertEquals(0, repo.progress(day.plusDays(2)).first().streak)
+            assertEquals(1, repo.progress(day.plus(1, DateTimeUnit.DAY)).first().streak)
+            assertEquals(0, repo.progress(day.plus(2, DateTimeUnit.DAY)).first().streak)
         }
 }

@@ -5,6 +5,7 @@ import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.datastore.preferences.core.Preferences
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
+import kotlinx.datetime.LocalTime
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
@@ -41,7 +42,7 @@ class SettingsRepositoryTest {
     fun defaults_notificationTime() =
         runTest {
             val repository = SettingsRepository(createDataStore("settings2"))
-            assertEquals(java.time.LocalTime.of(8, 0), repository.notificationTime.first())
+            assertEquals(LocalTime(8, 0), repository.notificationTime.first())
         }
 
     @Test
@@ -73,11 +74,11 @@ class SettingsRepositoryTest {
     fun setNotificationTime() =
         runTest {
             val repository = SettingsRepository(createDataStore("settings6"))
-            assertEquals(java.time.LocalTime.of(8, 0), repository.notificationTime.first())
-            repository.setNotificationTime(java.time.LocalTime.of(23, 59))
-            assertEquals(java.time.LocalTime.of(23, 59), repository.notificationTime.first())
-            repository.setNotificationTime(java.time.LocalTime.of(12, 30))
-            assertEquals(java.time.LocalTime.of(12, 30), repository.notificationTime.first())
+            assertEquals(LocalTime(8, 0), repository.notificationTime.first())
+            repository.setNotificationTime(LocalTime(23, 59))
+            assertEquals(LocalTime(23, 59), repository.notificationTime.first())
+            repository.setNotificationTime(LocalTime(12, 30))
+            assertEquals(LocalTime(12, 30), repository.notificationTime.first())
         }
 
     @Test
@@ -119,7 +120,7 @@ class SettingsRepositoryTest {
     fun timeRoundtrip_23_59() =
         runTest {
             val repository = SettingsRepository(createDataStore("settings9"))
-            val expected = java.time.LocalTime.of(23, 59)
+            val expected = LocalTime(23, 59)
             repository.setNotificationTime(expected)
             assertEquals(expected, repository.notificationTime.first())
         }

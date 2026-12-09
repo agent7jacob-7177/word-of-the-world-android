@@ -3,8 +3,10 @@ package com.code7.wordoftheworld.domain
 import com.code7.wordoftheworld.data.pack.Pack
 import com.code7.wordoftheworld.data.pack.Word
 import com.code7.wordoftheworld.data.pack.launchLocalDate
-import java.time.LocalDate
-import java.time.temporal.ChronoUnit
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.daysUntil
+import kotlinx.datetime.plus
 
 /**
  * A scheduled entry in the explore calendar.
@@ -30,14 +32,14 @@ object DailyWordSelector {
     /**
      * Returns the schedule index for [today] given [launch] date and [size].
      *
-     * Uses [ChronoUnit.DAYS.between] and [floorMod] so the index wraps
+     * Uses [daysUntil] and [floorMod] so the index wraps
      * correctly into negative offsets (days before launch).
      */
     fun indexFor(
         launch: LocalDate,
         today: LocalDate,
         size: Int,
-    ): Int = floorMod(ChronoUnit.DAYS.between(launch, today).toInt(), size)
+    ): Int = floorMod(launch.daysUntil(today), size)
 
     /**
      * Returns the [Word] that should be shown on [today] for [pack].
@@ -88,7 +90,7 @@ object DailyWordSelector {
         val launch = pack.launchLocalDate
         val size = pack.schedule.size
         val byId = pack.words.associateBy { it.id }
-        val daysSinceLaunch = ChronoUnit.DAYS.between(launch, today)
+        val daysSinceLaunch = launch.daysUntil(today)
         val todayIdx = indexFor(launch, today, size)
         val beforeLaunch = daysSinceLaunch < 0
 
@@ -97,9 +99,9 @@ object DailyWordSelector {
             val unlocked = daysSinceLaunch >= size || dayIndex <= todayIdx
             val unlockDate =
                 if (beforeLaunch && !unlocked) {
-                    today.plusDays((dayIndex - todayIdx).toLong())
+                    today.plus(dayIndex - todayIdx, DateTimeUnit.DAY)
                 } else {
-                    launch.plusDays(dayIndex.toLong())
+                    launch.plus(dayIndex, DateTimeUnit.DAY)
                 }
             ScheduledWord(word, dayIndex, unlockDate, unlocked)
         }

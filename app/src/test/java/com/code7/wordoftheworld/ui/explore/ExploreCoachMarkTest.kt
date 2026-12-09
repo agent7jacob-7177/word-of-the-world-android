@@ -23,6 +23,7 @@ import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import kotlinx.datetime.LocalDate
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertTrue
@@ -33,7 +34,6 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import java.io.File
-import java.time.LocalDate
 
 @RunWith(RobolectricTestRunner::class)
 @Config(qualifiers = "w320dp-h640dp-mdpi")
@@ -74,7 +74,7 @@ class ExploreCoachMarkTest {
         runBlocking { pack.load() }
         viewModels.track(
             ExploreViewModel(pack, UserRepository(database.userDao(), Dispatchers.Unconfined)) {
-                LocalDate.of(2027, 1, 1)
+                LocalDate(2027, 1, 1)
             },
         )
     }

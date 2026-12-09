@@ -21,9 +21,9 @@ import com.code7.wordoftheworld.domain.quiz.WordPiece
 import com.code7.wordoftheworld.domain.quiz.XpRules
 import com.code7.wordoftheworld.ui.word.SampleKomorebi
 import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.datetime.LocalDate
 import kotlinx.serialization.json.Json
 import java.io.File
-import java.time.LocalDate
 
 internal object FixtureIds {
     const val WORD_ID = "komorebi-jpn"

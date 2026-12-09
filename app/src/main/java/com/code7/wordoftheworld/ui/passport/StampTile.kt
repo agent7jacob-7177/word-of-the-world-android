@@ -38,12 +38,12 @@ import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.data.pack.Continent
 import com.code7.wordoftheworld.ui.components.fitScale
 import com.code7.wordoftheworld.ui.components.flagEmoji
+import com.code7.wordoftheworld.ui.formatLocalized
 import com.code7.wordoftheworld.ui.quiz.QuizMotion
 import com.code7.wordoftheworld.ui.quiz.rememberReduceMotion
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import kotlinx.coroutines.delay
-import java.time.LocalDate
-import java.time.format.DateTimeFormatter
+import kotlinx.datetime.LocalDate
 
 private object TileStyle {
     const val POP_FROM = 0.4f
@@ -181,7 +181,7 @@ internal fun LockedTile(modifier: Modifier = Modifier) {
 private fun formatDate(date: LocalDate): String {
     val locale = LocalConfiguration.current.locales[0]
     val pattern = stringResource(R.string.passport_date_pattern)
-    return remember(date, locale, pattern) { DateTimeFormatter.ofPattern(pattern, locale).format(date) }
+    return remember(date, locale, pattern) { formatLocalized(date, pattern, locale) }
 }
 
 private object StampTitle {

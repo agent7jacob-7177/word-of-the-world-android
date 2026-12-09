@@ -9,7 +9,7 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.flow.launchIn
 import kotlinx.coroutines.flow.onEach
-import java.time.LocalTime
+import kotlinx.datetime.LocalTime
 
 /** Keeps the scheduled notification in line with the user's settings. */
 class NotificationSync(
