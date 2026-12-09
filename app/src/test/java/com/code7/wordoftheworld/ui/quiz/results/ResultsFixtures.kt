@@ -6,7 +6,7 @@ import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.domain.quiz.RecordResult
 import com.code7.wordoftheworld.domain.quiz.Stamp
 import com.code7.wordoftheworld.ui.word.SampleKomorebi
-import java.time.LocalDate
+import kotlinx.datetime.LocalDate
 
 internal fun resultsState(
     word: Word = SampleKomorebi,

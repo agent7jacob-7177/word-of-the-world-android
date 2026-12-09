@@ -22,6 +22,7 @@ import com.code7.wordoftheworld.ui.today.TodayScreen
 import com.code7.wordoftheworld.ui.today.TodayViewModel
 import com.code7.wordoftheworld.ui.word.WordPageKeys
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.datetime.LocalDate
 import org.junit.After
 import org.junit.Rule
 import org.junit.Test
@@ -31,7 +32,6 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
-import java.time.LocalDate
 
 private const val PHONE = "w411dp-h891dp-xxhdpi"
 private const val TABLET = "w1280dp-h800dp-xhdpi"
@@ -154,7 +154,7 @@ class ScreensScreenshotTest {
             TodayViewModel.TodayUiState.Ready(
                 word = fixtureWord("komorebi-jpn"),
                 isFavorite = false,
-                date = LocalDate.of(2027, 2, 3),
+                date = LocalDate(2027, 2, 3),
             )
         composeRule.setScreenshotContent(darkTheme) {
             TodayScreen(

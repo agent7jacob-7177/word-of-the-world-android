@@ -10,14 +10,18 @@ import com.code7.wordoftheworld.domain.quiz.XpRules
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
-import java.time.LocalDate
-import java.time.format.DateTimeFormatter
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.format
+import kotlinx.datetime.format.DateTimeFormat
+import kotlinx.datetime.minus
 
 class RoomProgressRepository(
     private val dao: ProgressDao,
     private val clock: () -> Long = { System.currentTimeMillis() },
 ) : ProgressRepository {
-    private val isoDate: DateTimeFormatter = java.time.format.DateTimeFormatter.ISO_LOCAL_DATE
+    /** Stored `quiz_results.date` format, `yyyy-MM-dd` (the same bytes earlier versions wrote). */
+    private val isoDate: DateTimeFormat<LocalDate> = LocalDate.Formats.ISO
 
     override fun progress(today: LocalDate): Flow<Progress> =
         dao.allResults().map { rows ->
@@ -69,11 +73,11 @@ class RoomProgressRepository(
                 .filter { it.mode == QuizMode.DAILY.name }
                 .map { it.date }
                 .toSet()
-        var day = if (today.format(isoDate) in dailyDays) today else today.minusDays(1)
+        var day = if (today.format(isoDate) in dailyDays) today else today.minus(1, DateTimeUnit.DAY)
         var streak = 0
         while (day.format(isoDate) in dailyDays) {
             streak++
-            day = day.minusDays(1)
+            day = day.minus(1, DateTimeUnit.DAY)
         }
         val stamps =
             rows

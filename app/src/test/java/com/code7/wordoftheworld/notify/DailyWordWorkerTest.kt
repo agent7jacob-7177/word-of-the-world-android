@@ -14,6 +14,9 @@ import com.code7.wordoftheworld.data.pack.Pack
 import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.domain.DailyWordSelector
 import kotlinx.coroutines.runBlocking
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.todayIn
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -23,7 +26,7 @@ import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import java.io.File
 import java.io.IOException
-import java.time.LocalDate
+import kotlin.time.Clock
 
 @RunWith(AndroidJUnit4::class)
 @Config(sdk = [35])
@@ -58,7 +61,7 @@ class DailyWordWorkerTest {
         // Expected word from the fixture itself: the container's pack can be swapped by the app's own
         // start-up load in a full test run, which made this test fail in CI (task 377).
         val pack = fixtureJson.decodeFromString(Pack.serializer(), fixtureText())
-        val word = DailyWordSelector.wordFor(pack, LocalDate.now())
+        val word = DailyWordSelector.wordFor(pack, Clock.System.todayIn(TimeZone.currentSystemDefault()))
         val notification = shadowOf(manager).allNotifications.single()
         assertEquals("Today's word: ${word.word}", notification.extras.getString("android.title"))
         assertEquals("${word.meaning} · ${word.language.name}", notification.extras.getString("android.text"))

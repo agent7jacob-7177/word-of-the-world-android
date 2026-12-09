@@ -5,9 +5,9 @@ import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.test.UnconfinedTestDispatcher
 import kotlinx.coroutines.test.runTest
+import kotlinx.datetime.LocalTime
 import org.junit.Assert.assertEquals
 import org.junit.Test
-import java.time.LocalTime
 
 @OptIn(ExperimentalCoroutinesApi::class)
 class NotificationSyncTest {
@@ -15,15 +15,15 @@ class NotificationSyncTest {
     fun followsSettingsAndSkipsRepeats() =
         runTest {
             val enabled = MutableStateFlow(false)
-            val time = MutableStateFlow(LocalTime.of(8, 0))
+            val time = MutableStateFlow(LocalTime(8, 0))
             val calls = mutableListOf<String>()
             val job =
                 NotificationSync(enabled, time, { calls += "schedule $it" }, { calls += "cancel" })
                     .start(CoroutineScope(UnconfinedTestDispatcher(testScheduler)))
 
-            time.value = LocalTime.of(9, 0) // still disabled: no second cancel
+            time.value = LocalTime(9, 0) // still disabled: no second cancel
             enabled.value = true
-            time.value = LocalTime.of(10, 30)
+            time.value = LocalTime(10, 30)
             enabled.value = false
             job.cancel()
 

@@ -8,6 +8,10 @@ import com.code7.wordoftheworld.domain.quiz.QuizOutcome
 import com.code7.wordoftheworld.testing.MainDispatcherRule
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.test.runTest
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.minus
+import kotlinx.datetime.plus
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -17,7 +21,6 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.rules.TemporaryFolder
 import java.io.File
-import java.time.LocalDate
 
 class PassportViewModelTest {
     @get:Rule
@@ -66,7 +69,7 @@ class PassportViewModelTest {
     @Test
     fun `stamps carry word and country, newest first`() =
         runTest {
-            daily("komorebi-jpn", "JP", day.minusDays(1))
+            daily("komorebi-jpn", "JP", day.minus(1, DateTimeUnit.DAY))
             daily("ubuntu-zul", "ZA", day)
 
             val state = viewModel().ready()
@@ -75,7 +78,7 @@ class PassportViewModelTest {
             val komorebi = state.stamps.last()
             assertEquals("komorebi", komorebi.title)
             assertEquals("Japan", komorebi.country)
-            assertEquals(day.minusDays(1), komorebi.date)
+            assertEquals(day.minus(1, DateTimeUnit.DAY), komorebi.date)
             assertEquals(setOf("JP", "ZA"), state.countries)
             assertEquals(1, state.remaining)
             assertEquals(2, state.progress.streak)
@@ -133,7 +136,7 @@ class PassportViewModelTest {
             val vm = viewModel { now }
             assertEquals(1, vm.ready().progress.streak)
 
-            now = day.plusDays(2)
+            now = day.plus(2, DateTimeUnit.DAY)
             vm.refresh()
 
             assertEquals(0, vm.ready().progress.streak)

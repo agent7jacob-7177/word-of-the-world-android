@@ -12,6 +12,10 @@ import com.code7.wordoftheworld.data.pack.Continent
 import com.code7.wordoftheworld.screenshots.capture
 import com.code7.wordoftheworld.screenshots.fixtureWord
 import com.code7.wordoftheworld.screenshots.setScreenshotContent
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.minus
+import kotlinx.datetime.plus
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
@@ -21,7 +25,6 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
-import java.time.LocalDate
 
 /** Goldens and behaviour of the Explore sheets (task 381). */
 @RunWith(RobolectricTestRunner::class)
@@ -32,8 +35,8 @@ class ExploreSheetsTest {
     val rule = createComposeRule()
 
     private val word = fixtureWord("ubuntu-zul")
-    private val unlockDate = LocalDate.of(2027, 1, 10)
-    private val teaser = LockedTeaser("ZW", "Zimbabwe", Continent.AFRICA, LocalDate.of(2027, 2, 23), 12)
+    private val unlockDate = LocalDate(2027, 1, 10)
+    private val teaser = LockedTeaser("ZW", "Zimbabwe", Continent.AFRICA, LocalDate(2027, 2, 23), 12)
 
     @Test
     fun peekGolden() {
@@ -80,7 +83,7 @@ class ExploreSheetsTest {
                 literalMeaning = "SECRETLITERAL",
                 language = word.language.copy(name = "SECRETLANGUAGE", nativeName = "SECRETNATIVE"),
             )
-        val locked = LockedWordEntry(secret, LocalDate.of(2027, 2, 23), 12).toTeaser()
+        val locked = LockedWordEntry(secret, LocalDate(2027, 2, 23), 12).toTeaser()
         rule.setScreenshotContent {
             ExploreSheet(onDismiss = {}) {
                 LockedTeaserContent(locked, RING)
@@ -140,11 +143,11 @@ class ExploreSheetsTest {
 
     @Test
     fun ringShowsTheShareOfTheWaitThatIsOver() {
-        val launch = LocalDate.of(2027, 1, 1)
+        val launch = LocalDate(2027, 1, 1)
         // Day 42 of the pack, unlocking on day 54 (the design's example).
-        assertEquals(42f / 54f, countdownFraction(launch, LocalDate.of(2027, 2, 23), 12), TOLERANCE)
-        assertEquals(0f, countdownFraction(launch, launch.plusDays(1), 40), TOLERANCE)
-        assertEquals(0f, countdownFraction(launch, launch.minusDays(1), 3), TOLERANCE)
+        assertEquals(42f / 54f, countdownFraction(launch, LocalDate(2027, 2, 23), 12), TOLERANCE)
+        assertEquals(0f, countdownFraction(launch, launch.plus(1, DateTimeUnit.DAY), 40), TOLERANCE)
+        assertEquals(0f, countdownFraction(launch, launch.minus(1, DateTimeUnit.DAY), 3), TOLERANCE)
     }
 
     private fun country(
@@ -170,7 +173,7 @@ class ExploreSheetsTest {
         locked =
             List(locked) {
                 val days = FIRST_WAIT + it * WAIT_STEP
-                LockedTeaser("IN", "India", Continent.ASIA, LocalDate.of(2027, 2, 11).plusDays(days.toLong()), days)
+                LockedTeaser("IN", "India", Continent.ASIA, LocalDate(2027, 2, 11).plus(days, DateTimeUnit.DAY), days)
             },
     )
 

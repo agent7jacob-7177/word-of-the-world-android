@@ -14,8 +14,11 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
-import java.time.LocalDate
-import java.time.LocalTime
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.LocalTime
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.todayIn
+import kotlin.time.Clock
 
 class SettingsViewModel(
     private val repository: SettingsRepository,
@@ -32,12 +35,15 @@ class SettingsViewModel(
         repository.notificationTime.stateIn(viewModelScope, SharingStarted.Eagerly, DEFAULT_TIME)
 
     val progress: StateFlow<Progress> =
-        progressRepository.progress(LocalDate.now()).stateIn(viewModelScope, SharingStarted.Eagerly, Progress())
+        progressRepository
+            .progress(
+                Clock.System.todayIn(TimeZone.currentSystemDefault()),
+            ).stateIn(viewModelScope, SharingStarted.Eagerly, Progress())
 
     val todayWord: StateFlow<Word?> =
         packRepository.pack
             .map { pack ->
-                pack?.let { DailyWordSelector.wordFor(it, LocalDate.now()) }
+                pack?.let { DailyWordSelector.wordFor(it, Clock.System.todayIn(TimeZone.currentSystemDefault())) }
             }.stateIn(viewModelScope, SharingStarted.Eagerly, null)
 
     fun setThemeMode(mode: ThemeMode) {
@@ -53,6 +59,6 @@ class SettingsViewModel(
     }
 
     private companion object {
-        val DEFAULT_TIME: LocalTime = LocalTime.of(8, 0)
+        val DEFAULT_TIME: LocalTime = LocalTime(8, 0)
     }
 }

@@ -18,6 +18,7 @@ import com.code7.wordoftheworld.ui.map.MapRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import kotlinx.datetime.LocalDate
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Rule
@@ -28,7 +29,6 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 import java.io.File
-import java.time.LocalDate
 
 /**
  * Goldens for the Explore map (E3, PLAN.md section 10) drawn from the bundled pack, on the mockups'
@@ -131,8 +131,8 @@ class ExploreMapScreenshotTest {
     }
 
     private companion object {
-        val DAY_42: LocalDate = LocalDate.of(2027, 2, 11)
-        val FIRST_DAY: LocalDate = LocalDate.of(2027, 1, 1)
+        val DAY_42: LocalDate = LocalDate(2027, 2, 11)
+        val FIRST_DAY: LocalDate = LocalDate(2027, 1, 1)
         const val ENTRANCE_MS = 3_000L
         const val SETTLE_FRAMES = 3
     }

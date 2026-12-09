@@ -101,7 +101,7 @@ import com.code7.wordoftheworld.ui.components.staggeredEntrance
 import com.code7.wordoftheworld.ui.quiz.rememberReduceMotion
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import kotlinx.coroutines.launch
-import java.time.LocalTime
+import kotlinx.datetime.LocalTime
 import java.util.Locale
 
 private object Profile {
@@ -859,7 +859,7 @@ private fun TimePickerDialog(
                 style = MaterialTheme.typography.headlineMedium,
             )
         }
-        TextButton(onClick = { onTimeSelected(LocalTime.of(hour, minute)) }) {
+        TextButton(onClick = { onTimeSelected(LocalTime(hour, minute)) }) {
             Text(stringResource(R.string.settings_done))
         }
     }

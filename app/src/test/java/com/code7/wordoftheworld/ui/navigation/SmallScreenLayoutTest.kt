@@ -37,6 +37,9 @@ import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import com.code7.wordoftheworld.ui.today.TodayViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.plus
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -50,7 +53,6 @@ import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 import java.io.File
-import java.time.LocalDate
 
 /** Small-screen and large-font checks on a 320x640dp phone (task 413). */
 @RunWith(RobolectricTestRunner::class)
@@ -106,7 +108,7 @@ class SmallScreenLayoutTest {
 
     @Test
     fun atlasPadsForTheStatusBarOnce() {
-        val viewModel = exploreViewModel(LocalDate.of(2027, 2, 11))
+        val viewModel = exploreViewModel(LocalDate(2027, 2, 11))
         val state = viewModel.uiState.value
         inAppScaffold { AtlasScreen(uiState = state, onBack = {}) }
 
@@ -120,7 +122,7 @@ class SmallScreenLayoutTest {
         assertTrue(next.beforeLaunch)
         // Task 551: every word up to today's (day 702 on 3 Dec 2026) is unlocked, and the next one is tomorrow's.
         assertEquals(702, viewModel.uiState.value.unlockedCount)
-        assertEquals(PRE_LAUNCH.plusDays(1), next.unlockDate)
+        assertEquals(PRE_LAUNCH.plus(1, DateTimeUnit.DAY), next.unlockDate)
 
         rule.setContent { WordOfTheWorldTheme { ExploreScreen(onOpen = {}, viewModel = viewModel, settings = null) } }
         rule.onNodeWithText("Preview until launch", substring = true).assertExists()
@@ -128,7 +130,7 @@ class SmallScreenLayoutTest {
 
     @Test
     fun afterLaunchTheNextUnlockRowHasNoPreviewNote() {
-        val viewModel = exploreViewModel(LocalDate.of(2027, 2, 11))
+        val viewModel = exploreViewModel(LocalDate(2027, 2, 11))
         assertFalse(
             viewModel.uiState.value.nextUnlock!!
                 .beforeLaunch,
@@ -225,6 +227,6 @@ class SmallScreenLayoutTest {
         val STATUS_BAR = 40.dp
         const val TOP_APP_BAR_HEIGHT = 64f
         const val ATLAS_BAR_HEIGHT = 56f
-        val PRE_LAUNCH: LocalDate = LocalDate.of(2026, 12, 3)
+        val PRE_LAUNCH: LocalDate = LocalDate(2026, 12, 3)
     }
 }

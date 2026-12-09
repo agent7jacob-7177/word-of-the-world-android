@@ -11,7 +11,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
-import java.time.LocalTime
+import kotlinx.datetime.LocalTime
 
 private val Context.settingsDataStore: DataStore<Preferences> by preferencesDataStore(name = "settings")
 
@@ -41,8 +41,8 @@ class SettingsRepository(
     val notificationTime: Flow<LocalTime> =
         dataStore.data.map { prefs ->
             prefs[NOTIFICATION_TIME_KEY]?.let { minutes ->
-                LocalTime.of(minutes / MINUTES_PER_HOUR, minutes % MINUTES_PER_HOUR)
-            } ?: LocalTime.of(HOUR_DEFAULT, 0)
+                LocalTime(minutes / MINUTES_PER_HOUR, minutes % MINUTES_PER_HOUR)
+            } ?: LocalTime(HOUR_DEFAULT, 0)
         }
 
     val themeMode: Flow<ThemeMode> =

@@ -15,6 +15,10 @@ import com.code7.wordoftheworld.domain.quiz.Progress
 import com.code7.wordoftheworld.testing.MainDispatcherRule
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
+import kotlinx.datetime.LocalDate
+import kotlinx.datetime.LocalTime
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.todayIn
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
@@ -23,8 +27,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.rules.TemporaryFolder
 import java.io.File
-import java.time.LocalDate
-import java.time.LocalTime
+import kotlin.time.Clock
 
 class SettingsViewModelTest {
     @get:Rule
@@ -70,10 +73,10 @@ class SettingsViewModelTest {
         runBlocking {
             viewModel.setThemeMode(ThemeMode.DARK)
             viewModel.setNotificationsEnabled(true)
-            viewModel.setNotificationTime(LocalTime.of(7, 30))
+            viewModel.setNotificationTime(LocalTime(7, 30))
             assertEquals(ThemeMode.DARK, settingsRepository.themeMode.first { it == ThemeMode.DARK })
             assertTrue(settingsRepository.notificationsEnabled.first { it })
-            assertEquals(LocalTime.of(7, 30), settingsRepository.notificationTime.first { it == LocalTime.of(7, 30) })
+            assertEquals(LocalTime(7, 30), settingsRepository.notificationTime.first { it == LocalTime(7, 30) })
         }
 
     @Test
@@ -120,7 +123,7 @@ class SettingsViewModelTest {
             val expected =
                 DailyWordSelector.wordFor(
                     packRepository.pack.value!!,
-                    LocalDate.now(),
+                    Clock.System.todayIn(TimeZone.currentSystemDefault()),
                 )
             assertEquals(expected.id, word!!.id)
         }

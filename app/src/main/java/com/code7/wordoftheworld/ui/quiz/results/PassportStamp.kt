@@ -34,8 +34,8 @@ import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.data.pack.Word
 import com.code7.wordoftheworld.domain.quiz.Stamp
 import com.code7.wordoftheworld.ui.components.flagEmoji
-import java.time.LocalDate
-import java.time.format.DateTimeFormatter
+import com.code7.wordoftheworld.ui.formatLocalized
+import kotlinx.datetime.LocalDate
 import java.util.Locale
 
 private object StampSpec {
@@ -128,7 +128,7 @@ private fun Word.countryName(iso2: String): String =
 private fun stampDate(
     date: LocalDate,
     locale: Locale,
-): String = date.format(DateTimeFormatter.ofPattern(DateFormat.getBestDateTimePattern(locale, "dMMM"), locale))
+): String = formatLocalized(date, DateFormat.getBestDateTimePattern(locale, "dMMM"), locale)
 
 private fun Modifier.thump(timeMs: () -> Float): Modifier =
     graphicsLayer {

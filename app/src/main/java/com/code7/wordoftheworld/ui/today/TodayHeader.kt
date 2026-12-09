@@ -21,8 +21,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.domain.quiz.Progress
-import java.time.LocalDate
-import java.time.format.DateTimeFormatter
+import com.code7.wordoftheworld.ui.formatLocalized
+import kotlinx.datetime.LocalDate
 
 /**
  * The date on the left, the streak and XP pills on the right. There is one word per day, so the date alone says which
@@ -42,7 +42,7 @@ internal fun TodayHeader(
         verticalAlignment = Alignment.CenterVertically,
     ) {
         Text(
-            DateTimeFormatter.ofPattern(pattern, locale).format(date),
+            formatLocalized(date, pattern, locale),
             Modifier.weight(1f).semantics { heading() },
             style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Black),
         )

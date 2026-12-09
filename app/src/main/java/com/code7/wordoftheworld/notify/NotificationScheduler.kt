@@ -5,15 +5,23 @@ import androidx.annotation.WorkerThread
 import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
-import java.time.Duration
-import java.time.LocalTime
-import java.time.ZonedDateTime
+import kotlinx.datetime.DateTimeUnit
+import kotlinx.datetime.LocalDateTime
+import kotlinx.datetime.LocalTime
+import kotlinx.datetime.TimeZone
+import kotlinx.datetime.plus
+import kotlinx.datetime.toInstant
+import kotlinx.datetime.toLocalDateTime
 import java.util.concurrent.TimeUnit
+import kotlin.time.Clock
+import kotlin.time.Duration
+import kotlin.time.Instant
 
 class NotificationScheduler(
     context: Context,
     private val workManager: WorkManager = WorkManager.getInstance(context),
-    private val clock: () -> ZonedDateTime = { ZonedDateTime.now() },
+    private val zone: () -> TimeZone = { TimeZone.currentSystemDefault() },
+    private val clock: () -> Instant = { Clock.System.now() },
 ) {
     /**
      * Schedules the daily notification at [time]. Does nothing if it is already scheduled for the same time and zone.
@@ -26,7 +34,8 @@ class NotificationScheduler(
     @WorkerThread
     fun schedule(time: LocalTime) {
         val now = clock()
-        val scheduleTag = "$UNIQUE_WORK_NAME@$time@${now.zone.id}"
+        val zone = zone()
+        val scheduleTag = "$UNIQUE_WORK_NAME@$time@${zone.id}"
         val alreadyScheduled =
             workManager
                 .getWorkInfosForUniqueWork(UNIQUE_WORK_NAME)
@@ -34,11 +43,11 @@ class NotificationScheduler(
                 .any { !it.state.isFinished && scheduleTag in it.tags }
         if (alreadyScheduled) return
 
-        val delay = initialDelay(now, time)
+        val delay = initialDelay(now, zone, time)
         val request =
             PeriodicWorkRequestBuilder<DailyWordWorker>(PERIOD_HOURS, TimeUnit.HOURS)
-                .setInitialDelay(delay)
-                .setNextScheduleTimeOverride(now.toInstant().plus(delay).toEpochMilli())
+                .setInitialDelay(delay.inWholeMilliseconds, TimeUnit.MILLISECONDS)
+                .setNextScheduleTimeOverride((now + delay).toEpochMilliseconds())
                 .addTag(scheduleTag)
                 .build()
         workManager.enqueueUniquePeriodicWork(UNIQUE_WORK_NAME, ExistingPeriodicWorkPolicy.UPDATE, request)
@@ -52,19 +61,21 @@ class NotificationScheduler(
         const val UNIQUE_WORK_NAME = "daily-word"
         private const val PERIOD_HOURS = 24L
 
-        /** Time from [now] until the next occurrence of [time] in the zone of [now]; never zero. */
+        /** Time from [now] until the next occurrence of [time] in [zone]; never zero. */
         fun initialDelay(
-            now: ZonedDateTime,
+            now: Instant,
+            zone: TimeZone,
             time: LocalTime,
         ): Duration {
-            val today = ZonedDateTime.of(now.toLocalDate(), time, now.zone)
+            val date = now.toLocalDateTime(zone).date
+            val today = LocalDateTime(date, time).toInstant(zone)
             val next =
-                if (today.isAfter(now)) {
+                if (today > now) {
                     today
                 } else {
-                    ZonedDateTime.of(now.toLocalDate().plusDays(1), time, now.zone)
+                    LocalDateTime(date.plus(1, DateTimeUnit.DAY), time).toInstant(zone)
                 }
-            return Duration.between(now, next)
+            return next - now
         }
     }
 }

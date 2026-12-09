@@ -2,7 +2,7 @@ package com.code7.wordoftheworld.domain.quiz
 
 import com.code7.wordoftheworld.data.pack.Pack
 import com.code7.wordoftheworld.data.pack.Word
-import java.time.LocalDate
+import kotlinx.datetime.LocalDate
 import kotlin.random.Random
 
 /**
@@ -22,7 +22,7 @@ class SeededQuizGenerator : QuizGenerator {
         mode: QuizMode,
     ): Quiz {
         val others = pack.words.filter { it.id != word.id }
-        val seed = word.id.hashCode() * SEED_MULTIPLIER + date.toEpochDay()
+        val seed = word.id.hashCode() * SEED_MULTIPLIER + date.toEpochDays()
         val rng = Random(seed)
 
         return Quiz(

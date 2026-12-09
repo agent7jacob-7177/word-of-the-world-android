@@ -1,11 +1,11 @@
 package com.code7.wordoftheworld.data.pack
 
+import kotlinx.datetime.LocalDate
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull
 import org.junit.Test
 import java.io.File
-import java.time.LocalDate
 
 class PackModelsTest {
     private val fixture: String by lazy {
@@ -126,6 +126,6 @@ class PackModelsTest {
     fun `launchLocalDate parses correctly`() {
         val pack = json.decodeFromString(Pack.serializer(), fixture)
         val date = pack.launchLocalDate
-        assertEquals(LocalDate.of(2027, 1, 1), date)
+        assertEquals(LocalDate(2027, 1, 1), date)
     }
 }

@@ -2,7 +2,7 @@ package com.code7.wordoftheworld.domain.quiz
 
 import com.code7.wordoftheworld.data.pack.Pack
 import com.code7.wordoftheworld.data.pack.Word
-import java.time.LocalDate
+import kotlinx.datetime.LocalDate
 
 /** DAILY = today's word (earns a stamp + extends the streak); REPLAY = any past word (XP only). */
 enum class QuizMode { DAILY, REPLAY }

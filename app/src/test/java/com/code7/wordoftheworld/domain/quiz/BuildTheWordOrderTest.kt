@@ -4,10 +4,10 @@ import com.code7.wordoftheworld.data.pack.EtymologyStage
 import com.code7.wordoftheworld.data.pack.Pack
 import com.code7.wordoftheworld.data.pack.Word
 import com.code7.wordoftheworld.ui.word.SampleKomorebi
+import kotlinx.datetime.LocalDate
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import java.time.LocalDate
 
 /** "Put the history in order" is only asked when the stage order can be trusted (#150). */
 class BuildTheWordOrderTest {
@@ -34,7 +34,7 @@ class BuildTheWordOrderTest {
     }
 
     private fun fourthRound(word: Word): QuizRound =
-        SeededQuizGenerator().generate(word, pack, LocalDate.of(2027, 1, 15), QuizMode.DAILY).rounds[3]
+        SeededQuizGenerator().generate(word, pack, LocalDate(2027, 1, 15), QuizMode.DAILY).rounds[3]
 
     @Test
     fun `a verified order is asked oldest first`() {

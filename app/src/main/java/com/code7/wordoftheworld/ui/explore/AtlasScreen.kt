@@ -48,9 +48,9 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.ui.components.flagEmoji
+import com.code7.wordoftheworld.ui.formatLocalized
 import com.code7.wordoftheworld.ui.quiz.rememberReduceMotion
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
-import java.time.format.DateTimeFormatter
 
 private object Atlas {
     const val FILL_MS = 1400
@@ -289,7 +289,7 @@ private fun DayTile(
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
             Text(
-                text = DateTimeFormatter.ofPattern("EEE", locale).format(day.date),
+                text = formatLocalized(day.date, "EEE", locale),
                 style = MaterialTheme.typography.labelSmall,
                 fontWeight = FontWeight.Bold,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
