@@ -48,11 +48,12 @@ class SeededQuizGenerator : QuizGenerator {
     ): QuizRound.Meaning {
         val candidates =
             others
-                .sortedBy { w ->
+                .map { w ->
                     val continentScore = if (w.continent != word.continent) 0 else 1
                     val randomScore = rng.nextFloat()
-                    continentScore * 1f + randomScore
-                }
+                    w to (continentScore * 1f + randomScore)
+                }.sortedBy { it.second }
+                .map { it.first }
 
         val options =
             buildList {
