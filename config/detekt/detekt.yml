@@ -14,6 +14,8 @@ naming:
       - '**/androidHostTest/**'
       - '**/jsTest/**'
       - '**/iosTest/**'
+      # The iOS entry point keeps the type-like name Swift calls (`MainViewController()`), as in the KMP templates.
+      - '**/iosMain/**/MainViewController.kt'
     ignoreAnnotated:
       - Composable
   TopLevelPropertyNaming:
