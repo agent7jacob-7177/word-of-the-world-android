@@ -8,6 +8,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
@@ -34,7 +35,10 @@ import com.code7.wordoftheworld.platform.rememberReduceMotion
 import com.code7.wordoftheworld.resources.Res
 import com.code7.wordoftheworld.resources.origin_parts_description
 import com.code7.wordoftheworld.ui.res.stringResource
+import com.code7.wordoftheworld.ui.word.isolateRtlRuns
 import kotlinx.coroutines.delay
+
+private val TileSpacing = 8.dp
 
 private object Pop {
     const val START_DELAY_MS = 500L
@@ -60,20 +64,28 @@ internal fun OriginTiles(
     FlowRow(
         // The timeline below reads the same forms in full, so the tiles are announced as one summary.
         modifier.fillMaxWidth().clearAndSetSemantics { contentDescription = description },
-        horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
-        verticalArrangement = Arrangement.spacedBy(8.dp),
+        horizontalArrangement = Arrangement.spacedBy(TileSpacing, Alignment.CenterHorizontally),
+        verticalArrangement = Arrangement.spacedBy(TileSpacing),
         itemVerticalAlignment = Alignment.CenterVertically,
     ) {
         tiles.forEachIndexed { index, tile ->
-            if (index > 0) {
-                Text(
-                    "+",
-                    Modifier.popIn(index, shown),
-                    style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Black),
-                    color = MaterialTheme.colorScheme.tertiary,
-                )
+            if (index == 0) {
+                Tile(tile, Modifier.popIn(index, shown))
+            } else {
+                // The "+" and the tile after it wrap together, so a line never ends on a dangling "+".
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(TileSpacing),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Text(
+                        "+",
+                        Modifier.popIn(index, shown),
+                        style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Black),
+                        color = MaterialTheme.colorScheme.tertiary,
+                    )
+                    Tile(tile, Modifier.popIn(index, shown))
+                }
             }
-            Tile(tile, Modifier.popIn(index, shown))
         }
     }
     LaunchedEffect(Unit) {
@@ -116,7 +128,7 @@ private fun Tile(
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Text(
-            tile.form,
+            isolateRtlRuns(tile.form),
             style = MaterialTheme.typography.titleLarge.copy(fontSize = 24.sp, fontWeight = FontWeight.ExtraBold),
             color = MaterialTheme.colorScheme.onTertiaryContainer,
             textAlign = TextAlign.Center,

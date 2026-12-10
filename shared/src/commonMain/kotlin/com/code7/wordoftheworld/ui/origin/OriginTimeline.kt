@@ -27,6 +27,7 @@ import com.code7.wordoftheworld.ui.components.SectionCard
 import com.code7.wordoftheworld.ui.res.stringResource
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import com.code7.wordoftheworld.ui.word.formParts
+import com.code7.wordoftheworld.ui.word.isolateRtlRuns
 
 private val DotSize = 12.dp
 private val StageSpacing = 12.dp
@@ -93,7 +94,7 @@ private fun TimelineContent(
                 .semantics(mergeDescendants = true, properties = {}),
     ) {
         Text(
-            text = stage.form,
+            text = isolateRtlRuns(stage.form),
             style = MaterialTheme.typography.titleMedium,
             textDecoration = TextDecoration.Underline,
         )

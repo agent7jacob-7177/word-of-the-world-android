@@ -13,6 +13,18 @@ private val SpeakerCount =
 /** A count without a unit, e.g. "about 150,000" or "350,000–450,000". */
 private val PlainCount =
     Regex("""(?:(?:about|over|at least|almost|up to|under) )?\d[\d.,]*(?:–\d[\d.,]*)?""", RegexOption.IGNORE_CASE)
+
+private object Bidi {
+    /** Right-to-left scripts: Hebrew, Arabic, Syriac, Thaana, N'Ko and their presentation forms. */
+    const val RTL_LETTERS = "\u0590-\u08FF\uFB1D-\uFDFF\uFE70-\uFEFF"
+    const val FIRST_STRONG_ISOLATE = '\u2068'
+    const val POP_DIRECTIONAL_ISOLATE = '\u2069'
+
+    /** A run of right-to-left words, including the spaces and joiners between them. */
+    val RtlRun = Regex("[$RTL_LETTERS]+(?:[\\s\u200C\u200D]+[$RTL_LETTERS]+)*")
+    val RtlLetter = Regex("[$RTL_LETTERS]")
+}
+
 private val ScriptSeparator = Regex("""\s*(?:[,;/+&]|\band\b)\s*""")
 
 /** "about 125 million" -> "125 M"; a plain count is kept; null when there is no usable number to show. */
@@ -43,3 +55,19 @@ internal fun scriptCount(script: String): Int =
 
 /** Splits a compound form such as "木 + 漏れ + 日" into its parts. */
 internal fun formParts(form: String): List<String> = form.split("+").map { it.trim() }.filter { it.isNotEmpty() }
+
+/**
+ * Wraps each right-to-left run of a mixed form such as "قهوه آلتی (ḳahve altı)" in Unicode isolates
+ * (FSI ... PDI). Without them the leading Arabic makes the whole line right-to-left, which moves the Latin
+ * transliteration in front and mirrors its parentheses. Text that is entirely in one direction is unchanged.
+ */
+internal fun isolateRtlRuns(text: String): String {
+    val mixed =
+        Bidi.RtlLetter.containsMatchIn(text) &&
+            text.any { it.isLetter() && !Bidi.RtlLetter.matches(it.toString()) }
+    return if (mixed) {
+        Bidi.RtlRun.replace(text) { "${Bidi.FIRST_STRONG_ISOLATE}${it.value}${Bidi.POP_DIRECTIONAL_ISOLATE}" }
+    } else {
+        text
+    }
+}
