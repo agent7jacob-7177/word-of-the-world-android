@@ -3,7 +3,7 @@
 
 Usage:
     build_pack.py --wordlist content/wordlist.csv --words content/words \\
-        --out app/src/main/assets/content/pack.json --launch-date 2027-01-01 \\
+        --out shared/src/commonMain/composeResources/files/content/pack.json --launch-date 2027-01-01 \\
         [--allow-missing]
 """
 

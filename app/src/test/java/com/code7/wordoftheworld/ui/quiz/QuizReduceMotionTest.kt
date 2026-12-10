@@ -53,7 +53,7 @@ class QuizReduceMotionTest {
 
     @Before
     fun loadMap() {
-        runBlocking { MapRepository().load(ApplicationProvider.getApplicationContext<Context>().assets) }
+        runBlocking { MapRepository().load() }
     }
 
     @Test

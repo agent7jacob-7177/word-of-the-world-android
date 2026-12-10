@@ -22,7 +22,7 @@ class NotificationScheduler(
     private val workManager: WorkManager = WorkManager.getInstance(context),
     private val zone: () -> TimeZone = { TimeZone.currentSystemDefault() },
     private val clock: () -> Instant = { Clock.System.now() },
-) {
+) : DailyReminders {
     /**
      * Schedules the daily notification at [time]. Does nothing if it is already scheduled for the same time and zone.
      *
@@ -32,7 +32,7 @@ class NotificationScheduler(
      * pushed to the next day. Blocks while reading the current work.
      */
     @WorkerThread
-    fun schedule(time: LocalTime) {
+    override fun schedule(time: LocalTime) {
         val now = clock()
         val zone = zone()
         val scheduleTag = "$UNIQUE_WORK_NAME@$time@${zone.id}"
@@ -53,7 +53,7 @@ class NotificationScheduler(
         workManager.enqueueUniquePeriodicWork(UNIQUE_WORK_NAME, ExistingPeriodicWorkPolicy.UPDATE, request)
     }
 
-    fun cancel() {
+    override fun cancel() {
         workManager.cancelUniqueWork(UNIQUE_WORK_NAME)
     }
 

@@ -45,7 +45,7 @@ Accuracy matters more than code here: LLMs invent etymologies easily. So content
 2. `draft.py` — local Qwen (agent07, free) writes culture + facts **using only the fetched text**, each fact tagged with its source URL.
 3. `validate.py` — JSON schema, required fields, every fact has a source, coordinates/ISO codes valid, no duplicate words, script renders (font coverage check).
 4. **Review**: Agent7's Qwen does an independent fact-check pass against the raw sources; Opus spot-checks ~15% plus every item either model flagged; Jacob (optionally with Preeti/kids) reviews a sample for tone and cultural respect.
-5. `build_pack.py` → versioned pack → bundled into `app/src/main/assets/` and published to gh-pages.
+5. `build_pack.py` → versioned pack → bundled into `shared/src/commonMain/composeResources/files/` and published to gh-pages.
 
 **Launch set (decided): 365 words** (a full year), produced in 4 batches of ~90 so the pipeline is proven on batch 1 before scaling. Balanced across all inhabited continents and ~80+ languages, including non-Latin scripts (Devanagari, Arabic, CJK, Cyrillic, Ge'ez, Hangul, Thai…) and RTL. More are added later via pack updates, with no app release needed.
 

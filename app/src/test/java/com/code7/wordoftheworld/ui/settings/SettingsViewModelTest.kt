@@ -5,7 +5,7 @@ package com.code7.wordoftheworld.ui.settings
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
-import com.code7.wordoftheworld.data.pack.InMemoryPackSource
+import com.code7.wordoftheworld.data.pack.FilePackSource
 import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.settings.SettingsRepository
 import com.code7.wordoftheworld.data.settings.ThemeMode
@@ -19,6 +19,7 @@ import kotlinx.datetime.LocalDate
 import kotlinx.datetime.LocalTime
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.todayIn
+import kotlinx.io.files.Path
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
@@ -53,8 +54,8 @@ class SettingsViewModelTest {
         val packFile = File(tmp.root, "pack.json")
         packRepository =
             PackRepository(
-                bundled = InMemoryPackSource(packFile),
-                cacheFile = File(tmp.root, "pack-cache.json"),
+                bundled = FilePackSource(Path(packFile.path)),
+                cacheFile = Path(File(tmp.root, "pack-cache.json").path),
                 json = kotlinx.serialization.json.Json { ignoreUnknownKeys = true },
                 io = kotlinx.coroutines.Dispatchers.IO,
             )

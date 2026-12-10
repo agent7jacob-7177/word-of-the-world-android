@@ -18,6 +18,7 @@ import kotlinx.coroutines.runBlocking
 import kotlinx.datetime.DateTimeUnit
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.plus
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -52,8 +53,13 @@ class AtlasScreenTest {
                 .build()
         pack =
             PackRepository(
-                bundled = PackSource { File("src/main/assets/content/pack.json").readText() },
-                cacheFile = File("build/tmp/atlas-test-no-cache.json"),
+                bundled =
+                    PackSource {
+                        File(
+                            "../shared/src/commonMain/composeResources/files/content/pack.json",
+                        ).readText()
+                    },
+                cacheFile = Path(File("build/tmp/atlas-test-no-cache.json").path),
                 json = Json { ignoreUnknownKeys = true },
                 io = Dispatchers.Unconfined,
             )
@@ -143,7 +149,7 @@ class AtlasScreenTest {
                             secret,
                         )
                     },
-                cacheFile = File("build/tmp/atlas-secret-no-cache.json"),
+                cacheFile = Path(File("build/tmp/atlas-secret-no-cache.json").path),
                 json = Json { ignoreUnknownKeys = true },
                 io = Dispatchers.Unconfined,
             )

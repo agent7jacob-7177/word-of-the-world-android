@@ -14,6 +14,22 @@ versioned JSON content pack: a seed copy is bundled in the APK (works fully
 offline) and newer packs are fetched from GitHub Pages. No backend, no API
 keys, no LLM calls from the phone.
 
+## Modules (Android and iOS)
+
+The app is Kotlin Multiplatform + Compose Multiplatform (ADR 0002 in tech-updates-android):
+
+| Module | Holds |
+|---|---|
+| `:shared` `commonMain` | Data layer (Room KMP, DataStore, Ktor, pack loading), domain, the whole Compose UI, ViewModels, navigation; strings and the bundled pack, map and audio clips as Compose resources (`composeResources/`) |
+| `:shared` `androidMain` | Android actuals: framework SQLite driver, TextToSpeech, MediaPlayer clips, share card (Canvas + share sheet), locale formatting |
+| `:shared` `iosMain` | iOS actuals and `MainViewController()`: bundled SQLite driver, AVSpeechSynthesizer, AVAudioPlayer, local notifications, share card (Skia + UIActivityViewController) |
+| `:app` | Thin Android shell: `WotwApp`, `MainActivity` (calls `App()`), WorkManager notification worker, launcher icon and manifest |
+
+Platform-specific calls go through `expect`/`actual` (mostly in `platform/`); `commonMain` imports no
+`java.*`/`android.*`. The UI uses `ui.res.stringResource`, which formats `%d` with the UI locale like
+Android's resources do. UI tests and Roborazzi goldens stay in `:app` (`:shared` is a friend module of
+its unit tests); data and domain tests live in `:shared` (`commonTest` runs on iOS too).
+
 ## Package layout
 
 | Package | Purpose |
@@ -30,7 +46,7 @@ keys, no LLM calls from the phone.
 
 ## Content pack flow
 
-1. **Bundled asset** — `app/src/main/assets/` contains the initial pack
+1. **Bundled asset** — `shared/src/commonMain/composeResources/files/` contains the initial pack
    (`content/v1/words.json`) shipped with the APK.
 2. **Remote fetch** — On launch the app checks for a newer pack on GitHub Pages
    using an ETag and `pack_version` field. If updated, it downloads and caches.
@@ -57,6 +73,6 @@ the store listing.
 
 ## Testing gate
 
-CI runs `assembleDebug lintDebug ktlintCheck detekt testDebugUnitTest` on
-every push. Unit tests target ≥70 % coverage on data/domain layers.
+CI runs `assembleDebug lintDebug ktlintCheck detekt testDebugUnitTest :shared:testAndroidHostTest
+koverVerifyApp verifyRoborazziDebug` on every push. Unit tests target ≥70 % coverage on data/domain layers.
 Roborazzi screenshot goldens cover RTL and non-Latin scripts.

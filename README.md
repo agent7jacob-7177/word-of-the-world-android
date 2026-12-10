@@ -21,6 +21,17 @@ A native Android app that introduces one new word from a world language each day
 ./gradlew assembleDebug
 ```
 
+### iOS (on a Mac with Xcode and XcodeGen)
+
+```bash
+cd iosApp && xcodegen && open iosApp.xcodeproj   # the project is generated, not committed
+scripts/ios-screenshots.sh                         # simulator build + screenshots of every main screen
+```
+
+The app is the shared Compose Multiplatform UI (`:shared`, `MainViewController()`) in a small UIKit shell (`iosApp/`, scene delegate).
+Launch argument `-wotwScreen today|explore|atlas|passport|settings|word:<id>|quiz:<id>:<MODE>` opens a
+screen directly. Screenshots: [docs/screenshots/ios](docs/screenshots/ios).
+
 ## Acceptance gate
 
 ```bash
@@ -38,4 +49,4 @@ All checks must pass before merging.
 
 - Code: MIT
 - Word content: CC BY-SA 4.0 (derived from Wiktionary / Wikipedia)
-- Pronunciation clips (`app/src/main/assets/audio/`): from Wikimedia Commons, each under its own licence (CC0, CC BY or CC BY-SA), trimmed and re-encoded; credits, licences and the changes made are in [docs/audio/NOTICE.md](docs/audio/NOTICE.md)
+- Pronunciation clips (`shared/src/commonMain/composeResources/files/audio/`): from Wikimedia Commons, each under its own licence (CC0, CC BY or CC BY-SA), trimmed and re-encoded; credits, licences and the changes made are in [docs/audio/NOTICE.md](docs/audio/NOTICE.md)

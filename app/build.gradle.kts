@@ -4,12 +4,9 @@ plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
     alias(libs.plugins.kotlin.serialization)
-    alias(libs.plugins.ksp)
     alias(libs.plugins.ktlint)
     alias(libs.plugins.detekt)
-    alias(libs.plugins.room)
     alias(libs.plugins.roborazzi)
-    alias(libs.plugins.kover)
 }
 
 android {
@@ -65,6 +62,11 @@ android {
     lint {
         abortOnError = true
     }
+
+    sourceSets {
+        // The pack fixture is shared with :shared's host tests.
+        getByName("test").resources.directories.add("../shared/src/androidHostTest/resources")
+    }
 }
 
 kotlin {
@@ -88,11 +90,9 @@ roborazzi {
     outputDir.set(file("src/test/screenshots"))
 }
 
-room {
-    schemaDirectory("$projectDir/schemas")
-}
-
 dependencies {
+    implementation(project(":shared"))
+    implementation(libs.cmp.components.resources)
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.material3)
@@ -106,13 +106,10 @@ dependencies {
     // Navigation
     implementation(libs.androidx.navigation.compose)
 
-    // Room
+    // Room and DataStore types are part of the shared data layer's API
     implementation(libs.androidx.room.runtime)
-    implementation(libs.androidx.room.ktx)
-    ksp(libs.androidx.room.compiler)
-
-    // DataStore
-    implementation(libs.androidx.datastore.preferences)
+    implementation(libs.androidx.datastore.preferences.core)
+    implementation(libs.kotlinx.io.core)
 
     // WorkManager
     implementation(libs.androidx.work.runtime.ktx)
@@ -170,18 +167,16 @@ dependencies {
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
 }
 
-kover {
-    currentProject { createVariant("app") { add("debug") } }
-    reports {
-        filters {
-            includes { packages("com.code7.wordoftheworld.data", "com.code7.wordoftheworld.domain") }
-            excludes {
-                classes("*_Impl", "*_Impl\$*", "*\$\$serializer", "*.BuildConfig", "*Dao_Impl*")
-                annotatedBy("androidx.room.Database")
-            }
-        }
-        variant("app") {
-            verify { rule("data+domain line coverage") { minBound(70) } }
-        }
+// The UI moved to :shared, but its tests (and goldens) stay here and use the same `internal` test tags and
+// content composables as before the move, so :shared counts as a friend module of the test compilations.
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+    val testCompilations =
+        listOf("compileDebugUnitTestKotlin", "compileReleaseUnitTestKotlin", "compileDebugAndroidTestKotlin")
+    if (name in testCompilations) {
+        friendPaths.from(
+            project(":shared").layout.buildDirectory.file(
+                "intermediates/compile_library_classes_jar/androidMain/bundleAndroidMainClassesToCompileJar/classes.jar",
+            ),
+        )
     }
 }

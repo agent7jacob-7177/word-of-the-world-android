@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build app/src/main/assets/map/countries.json from a Natural Earth GeoJSON."""
+"""Build shared/src/commonMain/composeResources/files/map/countries.json from a Natural Earth GeoJSON."""
 
 import json
 import sys

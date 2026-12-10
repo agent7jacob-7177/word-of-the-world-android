@@ -13,6 +13,7 @@ import com.code7.wordoftheworld.ui.explore.ExploreScreen
 import com.code7.wordoftheworld.ui.explore.ExploreViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Rule
@@ -66,7 +67,7 @@ class ExploreScreenshotTest {
         val pack =
             PackRepository(
                 bundled = PackSource { fixture },
-                cacheFile = File(tmp.root, "pack.json"),
+                cacheFile = Path(File(tmp.root, "pack.json").path),
                 json = Json { ignoreUnknownKeys = true },
                 io = Dispatchers.Unconfined,
             )

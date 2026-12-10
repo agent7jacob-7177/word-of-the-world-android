@@ -1,6 +1,6 @@
 # Pronunciation clips: credits and licences
 
-The app bundles the recordings below from Wikimedia Commons, in `app/src/main/assets/audio/`.
+The app bundles the recordings below from Wikimedia Commons, in `shared/src/commonMain/composeResources/files/audio/`.
 Every clip was changed from the Commons file: peak-normalised to −1 dBFS, leading and trailing silence
 below -45 dB trimmed (keeping 100 ms), converted to mono and re-encoded as Ogg Opus 32kbps.
 

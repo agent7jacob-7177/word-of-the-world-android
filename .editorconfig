@@ -13,6 +13,10 @@ max_line_length = 120
 ktlint_code_style = ktlint_official
 ktlint_function_naming_ignore_when_annotated_with = Composable
 
+# The iOS entry point keeps the type-like name Swift calls (`MainViewController()`), as in the KMP templates.
+[**/iosMain/**/MainViewController.kt]
+ktlint_standard_function-naming = disabled
+
 [*.{xml,yml,yaml,toml,json}]
 indent_size = 2
 

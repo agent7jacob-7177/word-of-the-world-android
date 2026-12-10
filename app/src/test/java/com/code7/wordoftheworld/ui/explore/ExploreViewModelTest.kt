@@ -18,6 +18,7 @@ import kotlinx.coroutines.withTimeout
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.todayIn
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -59,7 +60,7 @@ class ExploreViewModelTest {
         packRepository =
             PackRepository(
                 bundled = PackSource { readFixtureJson() },
-                cacheFile = cacheFile,
+                cacheFile = Path(cacheFile.path),
                 json = json,
                 io = Dispatchers.Unconfined,
             )

@@ -5,7 +5,7 @@ on:
     branches:
       - main
     paths:
-      - app/src/main/assets/content/pack.json
+      - shared/src/commonMain/composeResources/files/content/pack.json
       - .github/workflows/pages.yml
   workflow_dispatch:
 
@@ -32,12 +32,12 @@ jobs:
         run: pip install jsonschema
 
       - name: Validate pack
-        run: python3 tools/content/validate.py --require-approved app/src/main/assets/content/pack.json
+        run: python3 tools/content/validate.py --require-approved shared/src/commonMain/composeResources/files/content/pack.json
 
       - name: Build site
         run: |
           mkdir -p site/content/v1
-          cp app/src/main/assets/content/pack.json site/content/v1/pack.json
+          cp shared/src/commonMain/composeResources/files/content/pack.json site/content/v1/pack.json
           touch site/.nojekyll
           echo 'Word of the World content pack — see content/v1/pack.json' > site/index.html
 

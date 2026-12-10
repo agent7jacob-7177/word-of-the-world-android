@@ -26,6 +26,7 @@ import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.withTimeout
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -73,7 +74,7 @@ class DetailScreenTest {
         packRepository =
             PackRepository(
                 bundled = PackSource { readFixtureJson() },
-                cacheFile = cacheFile,
+                cacheFile = Path(cacheFile.path),
                 json = json,
                 io = Dispatchers.Unconfined,
             )

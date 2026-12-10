@@ -3,6 +3,19 @@
 naming:
   FunctionNaming:
     active: true
+    # detekt's default test excludes plus KMP's androidHostTest
+    excludes:
+      - '**/test/**'
+      - '**/androidTest/**'
+      - '**/commonTest/**'
+      - '**/jvmTest/**'
+      - '**/androidUnitTest/**'
+      - '**/androidInstrumentedTest/**'
+      - '**/androidHostTest/**'
+      - '**/jsTest/**'
+      - '**/iosTest/**'
+      # The iOS entry point keeps the type-like name Swift calls (`MainViewController()`), as in the KMP templates.
+      - '**/iosMain/**/MainViewController.kt'
     ignoreAnnotated:
       - Composable
   TopLevelPropertyNaming:
@@ -15,6 +28,9 @@ style:
     excludes:
       - '**/ui/theme/**'
       - '**/test/**'
+      - '**/commonTest/**'
+      - '**/androidHostTest/**'
+      - '**/iosTest/**'
     ignorePropertyDeclaration: true
     ignoreCompanionObjectPropertyDeclaration: true
   UnusedPrivateMember:
@@ -23,6 +39,19 @@ style:
       - Preview
 
 complexity:
+  TooManyFunctions:
+    active: true
+    # detekt's default test excludes plus KMP's androidHostTest
+    excludes:
+      - '**/test/**'
+      - '**/androidTest/**'
+      - '**/commonTest/**'
+      - '**/jvmTest/**'
+      - '**/androidUnitTest/**'
+      - '**/androidInstrumentedTest/**'
+      - '**/androidHostTest/**'
+      - '**/jsTest/**'
+      - '**/iosTest/**'
   LongParameterList:
     active: true
     ignoreDefaultParameters: true

@@ -63,7 +63,7 @@ class QuizScreenshotTest {
     fun settle() {
         turnAnimationsOff()
         // Parsed once up front, so the map is there from the first frame.
-        runBlocking { MapRepository().load(ApplicationProvider.getApplicationContext<Context>().assets) }
+        runBlocking { MapRepository().load() }
     }
 
     @Test

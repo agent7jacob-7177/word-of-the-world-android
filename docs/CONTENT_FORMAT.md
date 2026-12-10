@@ -12,8 +12,8 @@ Every content tool and the app follow this file. Change it first, then the code.
 | 3 | `tools/content/factcheck.py` | raw + words | `content/review/<id>.json`; sets review.status = `checked` or adds flags |
 | 4 | human/Opus review | words + review | review.status = `approved` |
 | 5 | `tools/content/validate.py` | `content/words/*.json` | exit 0/1 |
-| 6 | `tools/content/build_pack.py` | wordlist + approved words | `app/src/main/assets/content/pack.json` |
-| 7 | `tools/content/audio.py` | pack + Wikimedia Commons | `app/src/main/assets/audio/<id>.ogg`; `audio` in `content/words/<id>.json`, then step 6 again |
+| 6 | `tools/content/build_pack.py` | wordlist + approved words | `shared/src/commonMain/composeResources/files/content/pack.json` |
+| 7 | `tools/content/audio.py` | pack + Wikimedia Commons | `shared/src/commonMain/composeResources/files/audio/<id>.ogg`; `audio` in `content/words/<id>.json`, then step 6 again |
 | 8 | `tools/content/english.py` | wordlist + words + en.wiktionary | `english` in `content/words/<id>.json` (see English usage), then step 6 again |
 
 `content/wordlist.csv` has the candidate CSV columns plus a leading `day` column (the schedule order: 1..365 is year 1, 366..730 year 2, appended from
@@ -84,7 +84,7 @@ No other fields (`additionalProperties: false` everywhere).
 
 | Field | Rules |
 |---|---|
-| `file` | `audio/<id>.ogg`, relative to `app/src/main/assets/`; Ogg Opus, mono, 32 kbps |
+| `file` | `audio/<id>.ogg`, relative to `shared/src/commonMain/composeResources/files/`; Ogg Opus, mono, 32 kbps |
 | `source_url` | the Wikimedia Commons file page, `https://commons.wikimedia.org/wiki/File:…` |
 | `author` | the creator to credit (for Lingua Libre files the speaker), not the uploader; not blank |
 | `licence` | `CC0`, `Public domain`, `CC BY x.y` or `CC BY-SA x.y` (optionally with a port, e.g. `CC BY 2.0 fr`); nothing else ships |
@@ -187,7 +187,7 @@ No two stages of a word have the same note (ignoring case and punctuation). The 
 `unknown` unless a source names a period. An unknown era is filled only when the stage's own note dates the form
 ("attested in writing from 1527") with a single date that is also in the raw etymology; notes about a sense do not count.
 
-## Pack `app/src/main/assets/content/pack.json` (schema: `content/schema/pack.schema.json`)
+## Pack `shared/src/commonMain/composeResources/files/content/pack.json` (schema: `content/schema/pack.schema.json`)
 
 ```json
 { "pack_version": 1, "generated_at": "2026-12-01T00:00:00Z", "launch_date": "2027-01-01",
