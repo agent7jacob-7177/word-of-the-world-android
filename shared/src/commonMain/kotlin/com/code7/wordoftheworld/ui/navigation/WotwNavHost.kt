@@ -153,7 +153,10 @@ fun WotwNavHost(
     modifier: Modifier = Modifier,
     todayViewModel: TodayViewModel? = null,
     todayUiState: TodayViewModel.TodayUiState? = null,
+    startScreen: StartScreen? = null,
 ) {
+    // Once per launch; the tab bar follows the destination like for any other navigation.
+    if (startScreen != null) LaunchedEffect(startScreen) { navController.open(startScreen) }
     var selectedItem by rememberSaveable { mutableIntStateOf(0) }
     val items = listOf(TodayRoute, ExploreRoute, PassportRoute, SettingsRoute)
     val labels =

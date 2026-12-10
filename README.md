@@ -21,6 +21,17 @@ A native Android app that introduces one new word from a world language each day
 ./gradlew assembleDebug
 ```
 
+### iOS (on a Mac with Xcode and XcodeGen)
+
+```bash
+cd iosApp && xcodegen && open iosApp.xcodeproj   # the project is generated, not committed
+scripts/ios-screenshots.sh                         # simulator build + screenshots of every main screen
+```
+
+The app is the shared Compose Multiplatform UI (`:shared`, `MainViewController()`) in a SwiftUI shell.
+Launch argument `-wotwScreen today|explore|atlas|passport|settings|word:<id>|quiz:<id>:<MODE>` opens a
+screen directly. Screenshots: [docs/screenshots/ios](docs/screenshots/ios).
+
 ## Acceptance gate
 
 ```bash

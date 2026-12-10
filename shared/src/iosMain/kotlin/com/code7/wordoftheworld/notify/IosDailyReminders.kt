@@ -42,41 +42,37 @@ class IosDailyReminders(
 
     override fun schedule(time: LocalTime) {
         job?.cancel()
-        job =
-            scope.launch {
-                val pack = packRepository.pack.filterNotNull().first()
-                center.removePendingNotificationRequestsWithIdentifiers(identifiers())
-                val zone = TimeZone.currentSystemDefault()
-                val now = Clock.System.now().toLocalDateTime(zone)
-                val today = Clock.System.todayIn(zone)
-                val upcoming =
-                    (0 until DAYS_AHEAD)
-                        .map { offset -> offset to today.plus(offset, DateTimeUnit.DAY) }
-                        .filter { (_, date) -> LocalDateTime(date, time) > now }
-                        .mapNotNull { (offset, date) ->
-                            runCatching { Triple(offset, date, DailyWordSelector.wordFor(pack, date)) }
-                                .onFailure { AppLog.w(TAG, "No word for $date", it) }
-                                .getOrNull()
-                        }
-                for ((offset, date, word) in upcoming) {
-                    val content =
-                        UNMutableNotificationContent().apply {
-                            setTitle(getString(Res.string.notification_daily_word_title, word.word))
-                            setBody(
-                                getString(Res.string.notification_daily_word_text, word.meaning, word.language.name),
-                            )
-                            setSound(UNNotificationSound.defaultSound)
-                        }
-                    val trigger =
-                        UNCalendarNotificationTrigger.triggerWithDateMatchingComponents(
-                            components(date, time),
-                            false,
-                        )
-                    center.addNotificationRequest(
-                        UNNotificationRequest.requestWithIdentifier(identifier(offset), content, trigger),
-                    ) { error -> if (error != null) AppLog.w(TAG, "Could not schedule $date: $error") }
+        job = scope.launch { book(time) }
+    }
+
+    /** Replaces the pending notifications with the next [DAYS_AHEAD] days at [time]; waits for the pack. */
+    suspend fun book(time: LocalTime) {
+        val pack = packRepository.pack.filterNotNull().first()
+        center.removePendingNotificationRequestsWithIdentifiers(identifiers())
+        val zone = TimeZone.currentSystemDefault()
+        val now = Clock.System.now().toLocalDateTime(zone)
+        val today = Clock.System.todayIn(zone)
+        val upcoming =
+            (0 until DAYS_AHEAD)
+                .map { offset -> offset to today.plus(offset, DateTimeUnit.DAY) }
+                .filter { (_, date) -> LocalDateTime(date, time) > now }
+                .mapNotNull { (offset, date) ->
+                    runCatching { Triple(offset, date, DailyWordSelector.wordFor(pack, date)) }
+                        .onFailure { AppLog.w(TAG, "No word for $date", it) }
+                        .getOrNull()
                 }
-            }
+        for ((offset, date, word) in upcoming) {
+            val content =
+                UNMutableNotificationContent().apply {
+                    setTitle(getString(Res.string.notification_daily_word_title, word.word))
+                    setBody(getString(Res.string.notification_daily_word_text, word.meaning, word.language.name))
+                    setSound(UNNotificationSound.defaultSound)
+                }
+            val trigger = UNCalendarNotificationTrigger.triggerWithDateMatchingComponents(components(date, time), false)
+            center.addNotificationRequest(
+                UNNotificationRequest.requestWithIdentifier(identifier(offset), content, trigger),
+            ) { error -> if (error != null) AppLog.w(TAG, "Could not schedule $date: $error") }
+        }
     }
 
     override fun cancel() {

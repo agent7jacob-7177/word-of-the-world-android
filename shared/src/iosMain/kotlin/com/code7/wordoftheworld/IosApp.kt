@@ -5,6 +5,7 @@ import com.code7.wordoftheworld.data.settings.SettingsRepository
 import com.code7.wordoftheworld.data.settings.create
 import com.code7.wordoftheworld.data.user.WotwDatabase
 import com.code7.wordoftheworld.data.user.create
+import com.code7.wordoftheworld.notify.IosBackgroundRefresh
 import com.code7.wordoftheworld.notify.IosDailyReminders
 import com.code7.wordoftheworld.platform.IosPaths
 import com.code7.wordoftheworld.speech.IosClipPlayer
@@ -48,10 +49,16 @@ object IosApp {
         if (started) return
         started = true
         container.notificationSync.start(scope)
+        IosBackgroundRefresh.scheduleNext()
         scope.launch {
             container.packRepository.load()
             container.packUpdater.checkForUpdate()
         }
+    }
+
+    /** For screenshot launches straight into a screen: the welcome counts as seen. */
+    fun skipWelcome() {
+        scope.launch { container.settingsRepository.setWelcomeSeen() }
     }
 }
 
