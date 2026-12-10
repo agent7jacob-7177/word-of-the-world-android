@@ -8,6 +8,7 @@ import com.code7.wordoftheworld.testing.MainDispatcherRule
 import kotlinx.coroutines.test.StandardTestDispatcher
 import kotlinx.coroutines.test.runTest
 import kotlinx.datetime.LocalDate
+import kotlinx.io.files.Path
 import org.junit.Assert.assertEquals
 import org.junit.Before
 import org.junit.Test
@@ -38,7 +39,7 @@ class TodayViewModelTest {
     fun setUp() {
         fakeUserDao = FakeUserDao()
         packRepository =
-            PackRepository(fixtureSource, java.io.File(tmp.root, "pack.json"), json, testDispatcher)
+            PackRepository(fixtureSource, Path(java.io.File(tmp.root, "pack.json").path), json, testDispatcher)
     }
 
     @Test

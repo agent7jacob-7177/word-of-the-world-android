@@ -16,6 +16,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -64,7 +65,7 @@ class FavoritesViewModelTest {
         packRepository =
             PackRepository(
                 bundled = PackSource { readFixtureJson() },
-                cacheFile = cacheFile,
+                cacheFile = Path(cacheFile.path),
                 json = json,
                 io = Dispatchers.Unconfined,
             )

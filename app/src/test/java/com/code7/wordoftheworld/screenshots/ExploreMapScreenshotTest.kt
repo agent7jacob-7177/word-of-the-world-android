@@ -19,6 +19,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.runBlocking
 import kotlinx.datetime.LocalDate
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Rule
@@ -103,7 +104,7 @@ class ExploreMapScreenshotTest {
         val pack =
             PackRepository(
                 bundled = AssetPackSource(context, "content/pack.json"),
-                cacheFile = File(tmp.root, "pack.json"),
+                cacheFile = Path(File(tmp.root, "pack.json").path),
                 json = Json { ignoreUnknownKeys = true },
                 io = Dispatchers.Unconfined,
             )

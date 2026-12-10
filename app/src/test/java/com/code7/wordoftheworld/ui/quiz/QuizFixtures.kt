@@ -22,6 +22,7 @@ import com.code7.wordoftheworld.domain.quiz.XpRules
 import com.code7.wordoftheworld.ui.word.SampleKomorebi
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.datetime.LocalDate
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import java.io.File
 
@@ -120,7 +121,7 @@ internal fun fixturePackRepository(
     val fixture = checkNotNull(RecordingProgress::class.java.classLoader?.getResource("pack-fixture.json"))
     return PackRepository(
         PackSource { fixture.readText() },
-        File(directory, "pack.json"),
+        Path(File(directory, "pack.json").path),
         Json { ignoreUnknownKeys = true },
         io,
     )

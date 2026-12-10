@@ -50,7 +50,7 @@ jobs:
           fi
 
       - name: Build, lint and test
-        run: ./gradlew assembleDebug lintDebug ktlintCheck detekt testDebugUnitTest koverVerifyApp verifyRoborazziDebug --stacktrace
+        run: ./gradlew assembleDebug lintDebug ktlintCheck detekt testDebugUnitTest :shared:testAndroidHostTest koverVerifyApp verifyRoborazziDebug --stacktrace
 
       - name: Upload debug APK
         if: always()

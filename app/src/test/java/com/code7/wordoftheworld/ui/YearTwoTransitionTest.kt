@@ -17,6 +17,7 @@ import kotlinx.coroutines.runBlocking
 import kotlinx.datetime.DateTimeUnit
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.plus
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -54,7 +55,7 @@ class YearTwoTransitionTest {
         packRepository =
             PackRepository(
                 bundled = PackSource { File("src/main/assets/content/pack.json").readText() },
-                cacheFile = File("build/tmp/year-two-no-cache.json"),
+                cacheFile = Path(File("build/tmp/year-two-no-cache.json").path),
                 json = Json { ignoreUnknownKeys = true },
                 io = Dispatchers.Unconfined,
             )

@@ -14,6 +14,7 @@ import com.code7.wordoftheworld.data.user.WotwDatabase
 import com.code7.wordoftheworld.testing.MainDispatcherRule
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import kotlinx.coroutines.Dispatchers
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Before
@@ -58,7 +59,7 @@ class ExploreScreenTest {
         packRepository =
             PackRepository(
                 bundled = PackSource { readFixtureJson() },
-                cacheFile = cacheFile,
+                cacheFile = Path(cacheFile.path),
                 json = json,
                 io = Dispatchers.Unconfined,
             )

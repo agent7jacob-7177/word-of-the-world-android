@@ -12,6 +12,7 @@ import kotlinx.datetime.DateTimeUnit
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.minus
 import kotlinx.datetime.plus
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -39,7 +40,7 @@ class PassportViewModelTest {
         PassportViewModel(
             PackRepository(
                 PackSource { pack },
-                File(tmp.root, "pack.json"),
+                Path(File(tmp.root, "pack.json").path),
                 Json { ignoreUnknownKeys = true },
                 Dispatchers.Unconfined,
             ),

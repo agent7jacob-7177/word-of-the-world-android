@@ -40,6 +40,7 @@ import kotlinx.coroutines.runBlocking
 import kotlinx.datetime.DateTimeUnit
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.plus
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Assert.assertEquals
@@ -213,7 +214,7 @@ class SmallScreenLayoutTest {
         val pack =
             PackRepository(
                 bundled = AssetPackSource(context, "content/pack.json"),
-                cacheFile = File(tmp.root, "pack.json"),
+                cacheFile = Path(File(tmp.root, "pack.json").path),
                 json = Json { ignoreUnknownKeys = true },
                 io = Dispatchers.Unconfined,
             )

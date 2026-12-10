@@ -6,9 +6,11 @@ import com.code7.wordoftheworld.data.pack.PackRepository
 import com.code7.wordoftheworld.data.pack.PackSource
 import com.code7.wordoftheworld.data.progress.RoomProgressRepository
 import com.code7.wordoftheworld.data.settings.SettingsRepository
+import com.code7.wordoftheworld.data.settings.create
 import com.code7.wordoftheworld.data.update.PackUpdater
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
+import com.code7.wordoftheworld.data.user.create
 import com.code7.wordoftheworld.domain.quiz.ProgressRepository
 import com.code7.wordoftheworld.domain.quiz.QuizGenerator
 import com.code7.wordoftheworld.domain.quiz.SeededQuizGenerator
@@ -20,6 +22,7 @@ import com.code7.wordoftheworld.speech.ClipPlayer
 import com.code7.wordoftheworld.speech.Pronouncer
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.okhttp.OkHttp
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import java.io.File
 
@@ -33,7 +36,7 @@ class AppContainer(
         }
 
     val packRepository by lazy {
-        PackRepository(bundledPack, File(context.filesDir, "pack-cache.json"), json)
+        PackRepository(bundledPack, Path(File(context.filesDir, "pack-cache.json").path), json)
     }
     val database by lazy { WotwDatabase.create(context) }
     val userRepository by lazy { UserRepository(database.userDao()) }
@@ -50,7 +53,7 @@ class AppContainer(
             httpClient,
             packRepository,
             settingsRepository,
-            lastCheckFile = File(context.cacheDir, "pack-last-check"),
+            lastCheckFile = Path(File(context.cacheDir, "pack-last-check").path),
         )
     }
     val notificationScheduler by lazy { NotificationScheduler(context) }

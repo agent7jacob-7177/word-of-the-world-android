@@ -22,3 +22,4 @@ dependencyResolutionManagement {
 
 rootProject.name = "word-of-the-world-android"
 include(":app")
+include(":shared")

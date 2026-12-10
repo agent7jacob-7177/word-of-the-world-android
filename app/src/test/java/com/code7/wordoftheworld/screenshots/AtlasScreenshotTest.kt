@@ -13,6 +13,7 @@ import com.code7.wordoftheworld.ui.explore.ExploreViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
 import kotlinx.datetime.LocalDate
+import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import org.junit.After
 import org.junit.Before
@@ -66,7 +67,7 @@ class AtlasScreenshotTest {
         val pack =
             PackRepository(
                 bundled = PackSource { File("src/main/assets/content/pack.json").readText() },
-                cacheFile = File("build/tmp/atlas-no-cache.json"),
+                cacheFile = Path(File("build/tmp/atlas-no-cache.json").path),
                 json = Json { ignoreUnknownKeys = true },
                 io = Dispatchers.Unconfined,
             )
