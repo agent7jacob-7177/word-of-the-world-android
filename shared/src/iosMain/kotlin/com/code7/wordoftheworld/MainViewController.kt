@@ -1,19 +1,21 @@
 package com.code7.wordoftheworld
 
 import androidx.compose.ui.window.ComposeUIViewController
+import com.code7.wordoftheworld.platform.StatusBarHostController
 import com.code7.wordoftheworld.ui.navigation.StartScreen
 import platform.Foundation.NSProcessInfo
 import platform.UIKit.UIViewController
 
 /**
- * Entry point for the iOS app: the Xcode project's SwiftUI shell hosts this controller full-screen.
+ * Entry point for the iOS app: the Xcode project's scene delegate makes this the window's root controller
+ * (so it decides the status bar style).
  * `-wotwScreen <spec>` (see [StartScreen]) opens that screen after launch and skips the welcome.
  */
 fun MainViewController(): UIViewController {
     IosApp.start()
     val startScreen = StartScreen.parse(launchArgument(LaunchArguments.START_SCREEN))
     if (startScreen != null) IosApp.skipWelcome()
-    return ComposeUIViewController { App(startScreen) }
+    return StatusBarHostController(ComposeUIViewController { App(startScreen) })
 }
 
 private object LaunchArguments {

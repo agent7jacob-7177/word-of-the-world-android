@@ -28,7 +28,7 @@ cd iosApp && xcodegen && open iosApp.xcodeproj   # the project is generated, not
 scripts/ios-screenshots.sh                         # simulator build + screenshots of every main screen
 ```
 
-The app is the shared Compose Multiplatform UI (`:shared`, `MainViewController()`) in a SwiftUI shell.
+The app is the shared Compose Multiplatform UI (`:shared`, `MainViewController()`) in a small UIKit shell (`iosApp/`, scene delegate).
 Launch argument `-wotwScreen today|explore|atlas|passport|settings|word:<id>|quiz:<id>:<MODE>` opens a
 screen directly. Screenshots: [docs/screenshots/ios](docs/screenshots/ios).
 

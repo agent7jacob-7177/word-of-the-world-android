@@ -2,6 +2,8 @@ package com.code7.wordoftheworld.platform
 
 import androidx.compose.material3.ColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.SideEffect
 import androidx.compose.runtime.remember
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalWindowInfo
@@ -11,13 +13,19 @@ import platform.UIKit.UIAccessibilityIsReduceMotionEnabled
 @Composable
 actual fun rememberReduceMotion(): Boolean = remember { UIAccessibilityIsReduceMotionEnabled() }
 
-// The status bar style follows the hosting view controller on iOS; Compose Multiplatform's controller
-// already picks light or dark content from the system appearance.
+// The app theme can differ from the system appearance, so the style is set explicitly (see IosStatusBar).
 @Composable
-actual fun SystemBarIcons(darkTheme: Boolean) = Unit
+actual fun SystemBarIcons(darkTheme: Boolean) {
+    SideEffect { IosStatusBar.setDarkTheme(darkTheme) }
+}
 
 @Composable
-actual fun LightStatusBarIcons() = Unit
+actual fun LightStatusBarIcons() {
+    DisposableEffect(Unit) {
+        IosStatusBar.requestLight()
+        onDispose { IosStatusBar.releaseLight() }
+    }
+}
 
 @Composable
 actual fun screenHeightDp(): Int {
