@@ -41,6 +41,8 @@ private object Orbit {
     const val ALPHA = 0.3f
     const val TURN_MS = 20_000
     const val FULL_TURN = 360f
+    const val HALF_TURN = 180f
+    const val QUARTER_TURN = 90f
 }
 
 private data class OrbitChip(
@@ -94,10 +96,25 @@ internal fun IntroOrbit(
                 modifier =
                     Modifier
                         .offset(chip.x, chip.y)
+                        // Turns the chip half a turn when the ring would show its text upside down.
+                        .graphicsLayer { rotationZ = uprightCorrection(angle.value) }
                         .background(Color.White, RoundedCornerShape(12.dp))
                         .padding(horizontal = 9.dp, vertical = 4.dp),
             )
         }
+    }
+}
+
+/**
+ * Extra rotation for a chip on a ring turned by [ringAngle] degrees: 180 when the chip's text would otherwise
+ * be tilted past vertical (outside -90..90 degrees), else 0, so the words never read upside down.
+ */
+internal fun uprightCorrection(ringAngle: Float): Float {
+    val normalized = ((ringAngle % Orbit.FULL_TURN) + Orbit.FULL_TURN) % Orbit.FULL_TURN
+    return if (normalized > Orbit.QUARTER_TURN && normalized < Orbit.FULL_TURN - Orbit.QUARTER_TURN) {
+        Orbit.HALF_TURN
+    } else {
+        0f
     }
 }
 
