@@ -216,7 +216,8 @@ class SmokeTest {
         val container = (composeRule.activity.application as WotwApp).container
         runBlocking(Dispatchers.IO) { container.database.clearAllTables() }
         // The end of the page unlocks the quiz.
-        scrollTo(hasText(str(Res.string.sources_license_fmt).substringBefore("%"), substring = true))
+        // The licence name varies per word, so match the text before it (Compose resources need the argument).
+        scrollTo(hasText(str(Res.string.sources_license_fmt, "\u0000").substringBefore("\u0000"), substring = true))
         val play = hasContentDescription(str(Res.string.today_quiz_play_description))
         waitFor(play)
         composeRule.onNode(play).performClick()
