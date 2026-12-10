@@ -26,7 +26,10 @@ import java.io.File
 class DateParityTest {
     private val pack: Pack =
         Json { ignoreUnknownKeys = true }
-            .decodeFromString(Pack.serializer(), File("../app/src/main/assets/content/pack.json").readText())
+            .decodeFromString(
+                Pack.serializer(),
+                File("src/commonMain/composeResources/files/content/pack.json").readText(),
+            )
 
     private val generator = SeededQuizGenerator()
 

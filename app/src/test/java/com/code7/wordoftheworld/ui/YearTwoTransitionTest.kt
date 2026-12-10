@@ -54,7 +54,12 @@ class YearTwoTransitionTest {
                 .build()
         packRepository =
             PackRepository(
-                bundled = PackSource { File("src/main/assets/content/pack.json").readText() },
+                bundled =
+                    PackSource {
+                        File(
+                            "../shared/src/commonMain/composeResources/files/content/pack.json",
+                        ).readText()
+                    },
                 cacheFile = Path(File("build/tmp/year-two-no-cache.json").path),
                 json = Json { ignoreUnknownKeys = true },
                 io = Dispatchers.Unconfined,

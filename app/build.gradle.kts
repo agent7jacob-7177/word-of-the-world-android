@@ -92,6 +92,7 @@ roborazzi {
 
 dependencies {
     implementation(project(":shared"))
+    implementation(libs.cmp.components.resources)
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.compose.ui)
     implementation(libs.androidx.compose.material3)
@@ -164,4 +165,16 @@ dependencies {
     androidTestImplementation(libs.androidx.test.runner)
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
+}
+
+// The UI moved to :shared, but its tests (and goldens) stay here and use the same `internal` test tags and
+// content composables as before the move, so :shared counts as a friend module of the unit-test compilation.
+tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
+    if (name == "compileDebugUnitTestKotlin" || name == "compileReleaseUnitTestKotlin") {
+        friendPaths.from(
+            project(":shared").layout.buildDirectory.file(
+                "intermediates/compile_library_classes_jar/androidMain/bundleAndroidMainClassesToCompileJar/classes.jar",
+            ),
+        )
+    }
 }

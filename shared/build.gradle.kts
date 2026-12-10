@@ -3,6 +3,8 @@ plugins {
     alias(libs.plugins.android.kotlin.multiplatform.library)
     alias(libs.plugins.android.lint)
     alias(libs.plugins.kotlin.serialization)
+    alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.compose.multiplatform)
     alias(libs.plugins.ksp)
     alias(libs.plugins.room)
     alias(libs.plugins.ktlint)
@@ -28,6 +30,11 @@ kotlin {
             isIncludeAndroidResources = true
         }
 
+        // Compose Multiplatform resources are packaged as Android assets.
+        androidResources {
+            enable = true
+        }
+
         lint {
             abortOnError = true
             warningsAsErrors = false
@@ -50,6 +57,16 @@ kotlin {
 
     sourceSets {
         commonMain.dependencies {
+            implementation(libs.cmp.runtime)
+            implementation(libs.cmp.foundation)
+            implementation(libs.cmp.ui)
+            implementation(libs.cmp.ui.tooling.preview)
+            implementation(libs.cmp.material3)
+            implementation(libs.cmp.material.icons.extended)
+            implementation(libs.cmp.components.resources)
+            implementation(libs.cmp.lifecycle.viewmodel.compose)
+            implementation(libs.cmp.lifecycle.runtime.compose)
+            implementation(libs.cmp.navigation.compose)
             implementation(libs.androidx.room.runtime)
             implementation(libs.androidx.sqlite.bundled)
             implementation(libs.androidx.datastore.preferences.core)
@@ -60,6 +77,8 @@ kotlin {
             implementation(libs.kotlinx.io.core)
         }
         androidMain.dependencies {
+            implementation(libs.androidx.core.ktx)
+            implementation(libs.androidx.activity.compose)
             implementation(libs.androidx.sqlite.framework)
             implementation(libs.ktor.client.okhttp)
             implementation(libs.kotlinx.coroutines.android)
@@ -86,6 +105,12 @@ dependencies {
     add("kspAndroid", libs.androidx.room.compiler)
     add("kspIosArm64", libs.androidx.room.compiler)
     add("kspIosSimulatorArm64", libs.androidx.room.compiler)
+}
+
+compose.resources {
+    packageOfResClass = "com.code7.wordoftheworld.resources"
+    // :app's notification worker reads the shared strings.
+    publicResClass = true
 }
 
 room {

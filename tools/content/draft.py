@@ -99,7 +99,7 @@ def parse_llm_json(text: str) -> dict | None:
         return None
 
 
-_MAP_PATH = os.path.join(os.path.dirname(__file__), "../../app/src/main/assets/map/countries.json")
+_MAP_PATH = os.path.join(os.path.dirname(__file__), "../../shared/src/commonMain/composeResources/files/map/countries.json")
 # Countries too small for the 1:110m map: (lon, lat, name)
 _SMALL_COUNTRIES = {
     "CW": (-68.99, 12.17, "Curaçao"), "HK": (114.17, 22.32, "Hong Kong"), "MT": (14.38, 35.94, "Malta"),

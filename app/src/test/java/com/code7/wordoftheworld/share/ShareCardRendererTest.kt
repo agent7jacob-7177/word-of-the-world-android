@@ -1,13 +1,12 @@
 package com.code7.wordoftheworld.share
 
-import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.Color
 import android.text.Layout
-import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.code7.wordoftheworld.data.pack.EtymologyStage
 import com.code7.wordoftheworld.ui.word.SampleKomorebi
+import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
 import org.junit.Assert.assertTrue
@@ -20,7 +19,7 @@ import org.robolectric.annotation.GraphicsMode
 @Config(sdk = [35])
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 class ShareCardRendererTest {
-    private val renderer = ShareCardRenderer(ApplicationProvider.getApplicationContext<Context>())
+    private val renderer = ShareCardRenderer(runBlocking { ShareCardStrings.load() })
 
     @Test
     fun bitmapHasCardSize() {

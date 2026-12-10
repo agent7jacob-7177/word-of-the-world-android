@@ -4,7 +4,7 @@ naming:
   FunctionNaming:
     active: true
     # detekt's default test excludes plus KMP's androidHostTest
-    excludes: &testSources
+    excludes:
       - '**/test/**'
       - '**/androidTest/**'
       - '**/commonTest/**'
@@ -39,7 +39,17 @@ style:
 complexity:
   TooManyFunctions:
     active: true
-    excludes: *testSources
+    # detekt's default test excludes plus KMP's androidHostTest
+    excludes:
+      - '**/test/**'
+      - '**/androidTest/**'
+      - '**/commonTest/**'
+      - '**/jvmTest/**'
+      - '**/androidUnitTest/**'
+      - '**/androidInstrumentedTest/**'
+      - '**/androidHostTest/**'
+      - '**/jsTest/**'
+      - '**/iosTest/**'
   LongParameterList:
     active: true
     ignoreDefaultParameters: true

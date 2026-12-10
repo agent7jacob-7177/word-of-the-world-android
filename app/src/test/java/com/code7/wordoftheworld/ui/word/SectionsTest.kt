@@ -1,6 +1,5 @@
 package com.code7.wordoftheworld.ui.word
 
-import android.content.Context
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasScrollToIndexAction
 import androidx.compose.ui.test.junit4.createComposeRule
@@ -8,12 +7,14 @@ import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToIndex
-import androidx.test.core.app.ApplicationProvider
-import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.data.pack.Fact
 import com.code7.wordoftheworld.data.pack.Language
 import com.code7.wordoftheworld.data.pack.Region
 import com.code7.wordoftheworld.data.pack.Source
+import com.code7.wordoftheworld.resources.Res
+import com.code7.wordoftheworld.resources.text_under_license
+import kotlinx.coroutines.runBlocking
+import org.jetbrains.compose.resources.getString
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
@@ -165,8 +166,7 @@ class SectionsTest {
 
     @Test
     fun sourcesFooterShowsLicense() {
-        val context: Context = ApplicationProvider.getApplicationContext()
-        val expectedLicenseText = context.getString(R.string.text_under_license)
+        val expectedLicenseText = runBlocking { getString(Res.string.text_under_license) }
 
         composeRule.setContent {
             SourcesFooter(

@@ -15,12 +15,12 @@ curl -sL -o /tmp/ne/countries.geojson \
   https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson
 
 # 2. Run the builder
-python3 tools/map/build_map.py /tmp/ne/countries.geojson app/src/main/assets/map/countries.json
+python3 tools/map/build_map.py /tmp/ne/countries.geojson shared/src/commonMain/composeResources/files/map/countries.json
 ```
 
 ## Output
 
-`app/src/main/assets/map/countries.json` — compact JSON with:
+`shared/src/commonMain/composeResources/files/map/countries.json` — compact JSON with:
 
 | Field        | Description                                  |
 |-------------|----------------------------------------------|

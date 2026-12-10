@@ -14,9 +14,14 @@ import com.code7.wordoftheworld.R
 import com.code7.wordoftheworld.WotwApp
 import com.code7.wordoftheworld.data.pack.Word
 import com.code7.wordoftheworld.domain.DailyWordSelector
+import com.code7.wordoftheworld.resources.Res
+import com.code7.wordoftheworld.resources.notification_channel_daily_word
+import com.code7.wordoftheworld.resources.notification_daily_word_text
+import com.code7.wordoftheworld.resources.notification_daily_word_title
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.todayIn
+import org.jetbrains.compose.resources.getString
 import kotlin.time.Clock
 
 class DailyWordWorker(
@@ -32,12 +37,13 @@ class DailyWordWorker(
             return Result.success()
         }
         runCatching { DailyWordSelector.wordFor(pack, Clock.System.todayIn(TimeZone.currentSystemDefault())) }
-            .onSuccess { post(it) }
             .onFailure { Log.w(TAG, "No word for today; skipping notification", it) }
+            .getOrNull()
+            ?.let { post(it) }
         return Result.success()
     }
 
-    private fun post(word: Word) {
+    private suspend fun post(word: Word) {
         val context = applicationContext
         if (!NotificationPermission.isGranted(context)) return
 
@@ -46,7 +52,7 @@ class DailyWordWorker(
         manager.createNotificationChannel(
             NotificationChannel(
                 CHANNEL_ID,
-                context.getString(R.string.notification_channel_daily_word),
+                getString(Res.string.notification_channel_daily_word),
                 NotificationManager.IMPORTANCE_DEFAULT,
             ),
         )
@@ -62,12 +68,12 @@ class DailyWordWorker(
                 openToday,
                 PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
             )
-        val text = context.getString(R.string.notification_daily_word_text, word.meaning, word.language.name)
+        val text = getString(Res.string.notification_daily_word_text, word.meaning, word.language.name)
         val notification =
             Notification
                 .Builder(context, CHANNEL_ID)
                 .setSmallIcon(R.drawable.ic_notification)
-                .setContentTitle(context.getString(R.string.notification_daily_word_title, word.word))
+                .setContentTitle(getString(Res.string.notification_daily_word_title, word.word))
                 .setContentText(text)
                 .setStyle(Notification.BigTextStyle().bigText(text))
                 .setContentIntent(contentIntent)

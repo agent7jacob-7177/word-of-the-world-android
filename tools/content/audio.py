@@ -13,8 +13,8 @@ Network: one request at a time, 1 s apart, descriptive User-Agent, every API res
 (scripts/analyze.py), with one stricter check: a Lingua Libre name must be exactly `LL-Q… (xxx)-<speaker>-<word>`.
 
 Usage:
-    audio.py --pack app/src/main/assets/content/pack.json --words content/words \\
-        --assets app/src/main/assets --docs docs/audio [--cache build/audio-cache] [--only ID ...]
+    audio.py --pack shared/src/commonMain/composeResources/files/content/pack.json --words content/words \\
+        --assets shared/src/commonMain/composeResources/files --docs docs/audio [--cache build/audio-cache] [--only ID ...]
 """
 from __future__ import annotations
 
@@ -485,7 +485,7 @@ def notice(clips: list[dict]) -> str:
     lines = [
         "# Pronunciation clips: credits and licences",
         "",
-        "The app bundles the recordings below from Wikimedia Commons, in `app/src/main/assets/audio/`.",
+        "The app bundles the recordings below from Wikimedia Commons, in `shared/src/commonMain/composeResources/files/audio/`.",
         "Every clip was changed from the Commons file: peak-normalised to −1 dBFS, leading and trailing silence",
         f"below {SILENCE_DB} dB trimmed (keeping {int(KEEP_SILENCE_S * 1000)} ms), converted to mono and re-encoded "
         f"as Ogg Opus {BITRATE}bps.",
@@ -637,9 +637,9 @@ def run(args: argparse.Namespace, log: Callable[[str], None] = print) -> int:
 
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description="Bundle Commons pronunciation clips for the pack's words.")
-    ap.add_argument("--pack", type=pathlib.Path, default=ROOT / "app/src/main/assets/content/pack.json")
+    ap.add_argument("--pack", type=pathlib.Path, default=ROOT / "shared/src/commonMain/composeResources/files/content/pack.json")
     ap.add_argument("--words", type=pathlib.Path, default=ROOT / "content/words")
-    ap.add_argument("--assets", type=pathlib.Path, default=ROOT / "app/src/main/assets")
+    ap.add_argument("--assets", type=pathlib.Path, default=ROOT / "shared/src/commonMain/composeResources/files")
     ap.add_argument("--docs", type=pathlib.Path, default=ROOT / "docs/audio")
     ap.add_argument("--cache", type=pathlib.Path, default=ROOT / "build/audio-cache")
     ap.add_argument("--offline", action="store_true", help="use the cache only, never the network")

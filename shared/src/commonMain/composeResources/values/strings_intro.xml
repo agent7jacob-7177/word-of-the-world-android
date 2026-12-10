@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="intro_title">Word of the World</string>
+    <string name="intro_tagline">A new word from somewhere in the world, every day</string>
+    <string name="intro_start">Start exploring</string>
+    <string name="intro_chip_sisu">sisu</string>
+    <string name="intro_chip_ubuntu">ubuntu</string>
+    <string name="intro_chip_aloha">aloha</string>
+    <string name="intro_chip_komorebi">komorebi</string>
+</resources>

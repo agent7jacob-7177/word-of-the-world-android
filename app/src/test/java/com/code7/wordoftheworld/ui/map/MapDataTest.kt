@@ -52,7 +52,10 @@ class MapDataTest {
 
     @Test
     fun parsesBundledAsset() {
-        val data = repository.parse(File("src/main/assets/map/countries.json").readText())
+        val data =
+            repository.parse(
+                File("../shared/src/commonMain/composeResources/files/map/countries.json").readText(),
+            )
 
         assertTrue(data.countries.size > 150)
         assertTrue(data.countries.keys.containsAll(listOf("JP", "BR", "ZA")))

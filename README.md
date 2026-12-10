@@ -38,4 +38,4 @@ All checks must pass before merging.
 
 - Code: MIT
 - Word content: CC BY-SA 4.0 (derived from Wiktionary / Wikipedia)
-- Pronunciation clips (`app/src/main/assets/audio/`): from Wikimedia Commons, each under its own licence (CC0, CC BY or CC BY-SA), trimmed and re-encoded; credits, licences and the changes made are in [docs/audio/NOTICE.md](docs/audio/NOTICE.md)
+- Pronunciation clips (`shared/src/commonMain/composeResources/files/audio/`): from Wikimedia Commons, each under its own licence (CC0, CC BY or CC BY-SA), trimmed and re-encoded; credits, licences and the changes made are in [docs/audio/NOTICE.md](docs/audio/NOTICE.md)

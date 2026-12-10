@@ -6,8 +6,9 @@ import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.datastore.preferences.core.PreferenceDataStoreFactory
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
-import com.code7.wordoftheworld.data.pack.AssetPackSource
 import com.code7.wordoftheworld.data.pack.PackRepository
+import com.code7.wordoftheworld.data.pack.PackSource
+import com.code7.wordoftheworld.data.pack.bundled
 import com.code7.wordoftheworld.data.settings.SettingsRepository
 import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.data.user.WotwDatabase
@@ -103,7 +104,7 @@ class ExploreMapScreenshotTest {
     ) {
         val pack =
             PackRepository(
-                bundled = AssetPackSource(context, "content/pack.json"),
+                bundled = PackSource.bundled(),
                 cacheFile = Path(File(tmp.root, "pack.json").path),
                 json = Json { ignoreUnknownKeys = true },
                 io = Dispatchers.Unconfined,
@@ -111,7 +112,7 @@ class ExploreMapScreenshotTest {
         runBlocking {
             pack.load()
             // Parse the outlines up front so the land is there on the first frame.
-            MapRepository().load(context.assets)
+            MapRepository().load()
         }
         val viewModel =
             viewModels.track(

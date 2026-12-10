@@ -151,10 +151,16 @@ def validate_word(path: pathlib.Path, data: dict, require_approved: bool, seen_i
 
 
 def _assets_dir(pack_path: pathlib.Path) -> pathlib.Path | None:
-    """The app assets directory when the pack is the bundled one (`assets/content/pack.json`), else None."""
+    """The bundled files directory when the pack is the bundled one, else None.
+
+    That is `composeResources/files/content/pack.json` in :shared (or an `assets/content/pack.json` layout).
+    """
     pack_path = pack_path.resolve()
-    if pack_path.parent.name == "content" and pack_path.parent.parent.name == "assets":
-        return pack_path.parent.parent
+    root = pack_path.parent.parent
+    if pack_path.parent.name != "content":
+        return None
+    if root.name == "assets" or (root.name == "files" and root.parent.name == "composeResources"):
+        return root
     return None
 
 
