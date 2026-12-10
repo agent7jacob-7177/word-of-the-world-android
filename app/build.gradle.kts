@@ -168,9 +168,11 @@ dependencies {
 }
 
 // The UI moved to :shared, but its tests (and goldens) stay here and use the same `internal` test tags and
-// content composables as before the move, so :shared counts as a friend module of the unit-test compilation.
+// content composables as before the move, so :shared counts as a friend module of the test compilations.
 tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
-    if (name == "compileDebugUnitTestKotlin" || name == "compileReleaseUnitTestKotlin") {
+    val testCompilations =
+        listOf("compileDebugUnitTestKotlin", "compileReleaseUnitTestKotlin", "compileDebugAndroidTestKotlin")
+    if (name in testCompilations) {
         friendPaths.from(
             project(":shared").layout.buildDirectory.file(
                 "intermediates/compile_library_classes_jar/androidMain/bundleAndroidMainClassesToCompileJar/classes.jar",
