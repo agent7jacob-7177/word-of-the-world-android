@@ -230,7 +230,20 @@ class SmokeTest {
 
         waitFor(hasText(str(Res.string.results_kicker_daily), ignoreCase = true))
         // The stamp description has three format args; pass a marker and cut before it.
-        waitFor(hasContentDescription(str(Res.string.results_stamp_description, "\u0000", "\u0000", "\u0000").substringBefore("\u0000"), substring = true))
+        val marker = "\u0000"
+        val stampPrefix =
+            str(
+                Res.string.results_stamp_description,
+                marker,
+                marker,
+                marker,
+            ).substringBefore(marker)
+        waitFor(
+            hasContentDescription(
+                stampPrefix,
+                substring = true,
+            ),
+        )
         composeRule.onNode(hasText(str(Res.string.results_see_passport))).performClick()
 
         val stamped =
