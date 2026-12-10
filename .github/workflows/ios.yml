@@ -35,7 +35,7 @@ permissions:
 
 env:
   # Device type for the throwaway simulator the screenshot script creates.
-  SIMULATOR: iPhone 17 Pro
+  SIMULATOR: iPhone 18 Pro
 
 jobs:
   ios:

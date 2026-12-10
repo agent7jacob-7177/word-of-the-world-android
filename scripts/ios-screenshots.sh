@@ -7,7 +7,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="$(mkdir -p "${1:-$ROOT/mac-build-out}" && cd "${1:-$ROOT/mac-build-out}" && pwd)"
-DEVICE_TYPE="${2:-iPhone 17 Pro}"
+DEVICE_TYPE="${2:-iPhone 18 Pro}"
 BUNDLE_ID="com.code7.wordoftheworld"
 DERIVED="$ROOT/build/dd"
 APP="$DERIVED/Build/Products/Debug-iphonesimulator/iosApp.app"
