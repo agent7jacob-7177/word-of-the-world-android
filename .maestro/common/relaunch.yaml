@@ -1,0 +1,11 @@
+# Force-quit and start again, keeping the data.
+appId: com.code7.wordoftheworld
+---
+- stopApp
+- launchApp
+- extendedWaitUntil:
+    visible:
+      id: tab-today
+    timeout: 30000
+- assertNotVisible:
+    id: welcome-start

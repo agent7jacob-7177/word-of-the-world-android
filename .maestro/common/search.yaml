@@ -1,0 +1,16 @@
+# Types QUERY into the Explore search field and puts the keyboard away.
+appId: com.code7.wordoftheworld
+---
+- tapOn:
+    id: explore-search
+- inputText: ${QUERY}
+- runFlow:
+    when:
+      platform: Android
+    commands:
+      - hideKeyboard
+- runFlow:
+    when:
+      platform: iOS
+    commands:
+      - pressKey: Enter

@@ -73,6 +73,7 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.UriHandler
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
@@ -529,6 +530,7 @@ private fun ThemeSection(
                     modifier =
                         Modifier
                             .weight(1f)
+                            .testTag("settings-theme-${mode.name.lowercase()}")
                             .staggeredEntrance(index),
                 )
             }
@@ -662,6 +664,7 @@ private fun NotificationPreferenceRow(
         modifier =
             Modifier
                 .fillMaxWidth()
+                .testTag("settings-notification-toggle")
                 .clickable(onClick = onToggle)
                 .padding(Profile.BOTTOM_PAD_DP.dp),
         verticalAlignment = Alignment.CenterVertically,
@@ -706,6 +709,7 @@ private fun TimePreferenceRow(
         modifier =
             Modifier
                 .fillMaxWidth()
+                .testTag("settings-notification-time")
                 .clickable(onClick = onOpenPicker)
                 .padding(Profile.BOTTOM_PAD_DP.dp),
         verticalAlignment = Alignment.CenterVertically,

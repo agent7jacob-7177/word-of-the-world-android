@@ -88,7 +88,7 @@ private fun CountryCard(
 ) {
     val description = stringResource(Res.string.quiz_country_description, number, country.name)
     OptionCard(
-        label = OptionLabel(number.toString(), country.name, description),
+        label = OptionLabel(number.toString(), country.name, description, number - 1),
         mark = mark,
         celebrate = celebrate,
         onClick = onClick,

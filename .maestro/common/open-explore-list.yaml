@@ -1,0 +1,14 @@
+# Explore in list mode. The one-off map coach mark is dismissed if it shows.
+appId: com.code7.wordoftheworld
+---
+- tapOn:
+    id: tab-explore
+- runFlow:
+    when:
+      visible:
+        id: explore-coach-dismiss
+    commands:
+      - tapOn:
+          id: explore-coach-dismiss
+- tapOn:
+    id: explore-mode-list

@@ -28,6 +28,7 @@ import androidx.compose.ui.draw.shadow
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.liveRegion
@@ -107,7 +108,11 @@ private fun PlayButton(
     val description = stringResource(Res.string.today_quiz_play_description)
     Button(
         onClick = onPlay,
-        modifier = Modifier.heightIn(min = 48.dp).semantics { contentDescription = description },
+        modifier =
+            Modifier.heightIn(min = 48.dp).testTag("today-quiz-play").semantics {
+                contentDescription =
+                    description
+            },
         shape = CircleShape,
         colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = textColor),
     ) {
@@ -158,7 +163,7 @@ internal fun QuizDoneCard(modifier: Modifier = Modifier) {
     ) {
         Text(
             stringResource(Res.string.today_quiz_done),
-            Modifier.padding(16.dp),
+            Modifier.padding(16.dp).testTag("today-quiz-done"),
             style = MaterialTheme.typography.titleSmall,
             textAlign = TextAlign.Center,
         )

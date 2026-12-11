@@ -9,7 +9,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.outlined.FavoriteBorder
@@ -27,6 +27,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.resources.Res
@@ -93,8 +94,9 @@ fun FavoritesScreen(
                     contentPadding = PaddingValues(8.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
-                    items(favorites, key = { it.word.id }) { entry ->
+                    itemsIndexed(favorites, key = { _, entry -> entry.word.id }) { index, entry ->
                         FavoriteListItem(
+                            index = index,
                             entry = entry,
                             onToggleFavorite = { viewModel.toggleFavorite(entry.word.id) },
                             onOpen = { onOpenWord(entry.word.id) },
@@ -108,6 +110,7 @@ fun FavoritesScreen(
 
 @Composable
 private fun FavoriteListItem(
+    index: Int,
     entry: FavoritesEntry,
     onToggleFavorite: () -> Unit,
     onOpen: () -> Unit,
@@ -116,6 +119,7 @@ private fun FavoriteListItem(
         modifier =
             Modifier
                 .fillMaxWidth()
+                .testTag("favorites-item-$index")
                 .clickable(
                     onClick = onOpen,
                     onClickLabel = stringResource(Res.string.a11y_open_word),
@@ -144,7 +148,7 @@ private fun FavoriteListItem(
                 }
                 IconButton(
                     onClick = onToggleFavorite,
-                    modifier = Modifier.padding(start = 8.dp),
+                    modifier = Modifier.padding(start = 8.dp).testTag("favorites-remove-$index"),
                 ) {
                     Icon(
                         imageVector = Icons.Filled.Favorite,

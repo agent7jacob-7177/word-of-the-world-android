@@ -1,0 +1,46 @@
+# Answers every round by tapping, whatever today's rounds are, until the results show. Right or wrong does not matter.
+appId: com.code7.wordoftheworld
+---
+- extendedWaitUntil:
+    visible:
+      id: quiz-close
+    timeout: 15000
+- repeat:
+    times: 8
+    while:
+      notVisible:
+        id: results-see-passport
+    commands:
+      # Meaning, geography and language family rounds
+      - runFlow:
+          when:
+            visible:
+              id: quiz-option-0
+          commands:
+            - tapOn:
+                id: quiz-option-0
+      # Fact or fiction
+      - runFlow:
+          when:
+            visible:
+              id: quiz-answer-fact
+          commands:
+            - tapOn:
+                id: quiz-answer-fact
+      # Put the history in order: each loose tile once fills every slot
+      - runFlow:
+          when:
+            visible:
+              id: quiz-tile-0
+          file: place-tiles.yaml
+      - runFlow:
+          when:
+            visible:
+              id: quiz-continue
+          commands:
+            - tapOn:
+                id: quiz-continue
+- extendedWaitUntil:
+    visible:
+      id: results-see-passport
+    timeout: 15000

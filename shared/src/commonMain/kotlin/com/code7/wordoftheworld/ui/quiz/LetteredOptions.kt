@@ -27,7 +27,13 @@ internal fun LetteredOptions(
             val letter = ('A' + index).toString()
             val mark = optionMark(index, correctIndex, answered)
             OptionCard(
-                label = OptionLabel(letter, option, stringResource(Res.string.quiz_option_description, letter, option)),
+                label =
+                    OptionLabel(
+                        letter,
+                        option,
+                        stringResource(Res.string.quiz_option_description, letter, option),
+                        index,
+                    ),
                 mark = mark,
                 celebrate = mark == OptionMark.RIGHT && answered?.correct == true,
                 onClick = { onAnswer(Answer.Option(index)) },

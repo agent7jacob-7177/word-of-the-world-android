@@ -1,0 +1,53 @@
+appId: com.code7.wordoftheworld
+name: R4 daily quiz to passport stamp
+tags:
+  - smoke
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- runFlow: common/fresh-start.yaml
+- tapOn:
+    id: section-tab-sources
+- extendedWaitUntil:
+    visible:
+      id: today-quiz-play
+    timeout: 30000
+- tapOn:
+    id: today-quiz-play
+- runFlow: common/play-quiz.yaml
+- assertVisible: Daily challenge complete
+- tapOn:
+    id: results-see-passport
+- assertVisible:
+    id: passport-stamp-0
+- assertVisible: "Streak in days: 1"
+- tapOn:
+    id: tab-today
+- runFlow: common/see-quiz-done.yaml
+- runFlow: common/relaunch.yaml
+- runFlow: common/see-quiz-done.yaml
+- tapOn:
+    id: tab-passport
+- assertVisible:
+    id: passport-stamp-0
+- assertVisible: "Streak in days: 1"
+# Practice quiz from the stamp's word page: no second stamp
+- tapOn:
+    id: passport-stamp-0
+- scrollUntilVisible:
+    element:
+      id: word-practice
+- tapOn:
+    id: word-practice
+- runFlow: common/play-quiz.yaml
+- assertVisible: Practice quiz complete
+- tapOn:
+    id: results-done
+- runFlow: common/word-back.yaml
+- assertVisible:
+    id: passport-stamp-0
+- assertNotVisible:
+    id: passport-stamp-1
+- assertVisible: "Streak in days: 1"

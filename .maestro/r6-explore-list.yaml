@@ -1,0 +1,44 @@
+# Uses komorebi-jpn (day 1 of the schedule), which is unlocked on every date.
+appId: com.code7.wordoftheworld
+name: R6 explore list, search, filter, open a word
+tags:
+  - smoke
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- runFlow: common/fresh-start.yaml
+- runFlow: common/open-explore-list.yaml
+- runFlow:
+    file: common/search.yaml
+    env:
+      QUERY: filtering through trees
+- assertVisible: 1 unlocked match for .+
+- assertVisible:
+    id: explore-word-0
+- tapOn:
+    id: explore-search-clear
+- tapOn:
+    id: explore-chip-asia
+- assertVisible: Asia · \d+ unlocked
+# The selected chip again clears the filter
+- tapOn:
+    id: explore-chip-asia
+- assertVisible: Unlocked · \d+
+- runFlow:
+    file: common/search.yaml
+    env:
+      QUERY: filtering through trees
+- tapOn:
+    id: explore-word-0
+- assertVisible:
+    id: word-back
+- assertVisible: ✓ learned
+- tapOn:
+    id: section-tab-origin
+- assertVisible: Origin story
+- runFlow: common/word-back.yaml
+# Back on the list, search and mode intact, and the word now marked as learned
+- assertVisible: 1 unlocked match for .+
+- assertVisible: .*✓ learned.*
