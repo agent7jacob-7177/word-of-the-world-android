@@ -58,6 +58,8 @@ import com.code7.wordoftheworld.resources.atlas_of_countries
 import com.code7.wordoftheworld.resources.atlas_of_words
 import com.code7.wordoftheworld.resources.atlas_title
 import com.code7.wordoftheworld.resources.explore_progress_complete
+import com.code7.wordoftheworld.ui.components.ContentWidth
+import com.code7.wordoftheworld.ui.components.contentWidth
 import com.code7.wordoftheworld.ui.components.flagEmoji
 import com.code7.wordoftheworld.ui.res.pluralStringResource
 import com.code7.wordoftheworld.ui.res.stringResource
@@ -83,7 +85,7 @@ fun AtlasScreen(
     LaunchedEffect(Unit) { fill.animateTo(1f, tween(Atlas.FILL_MS)) }
 
     Surface(modifier = Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.surface) {
-        Column {
+        Column(Modifier.contentWidth(ContentWidth.Reading)) {
             AtlasBar(onBack)
             // Empty until the pack has loaded.
             if (uiState.totalCount > 0) {

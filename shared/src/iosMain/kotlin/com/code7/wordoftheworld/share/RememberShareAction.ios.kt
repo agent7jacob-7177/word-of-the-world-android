@@ -14,12 +14,14 @@ import com.code7.wordoftheworld.resources.share_text_fmt
 import kotlinx.cinterop.BetaInteropApi
 import kotlinx.cinterop.ExperimentalForeignApi
 import kotlinx.cinterop.addressOf
+import kotlinx.cinterop.useContents
 import kotlinx.cinterop.usePinned
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.jetbrains.compose.resources.getString
+import platform.CoreGraphics.CGRectMake
 import platform.Foundation.NSData
 import platform.Foundation.create
 import platform.UIKit.UIActivityViewController
@@ -77,8 +79,12 @@ private fun present(
     val image = UIImage.imageWithData(data) ?: return
     val presenter = topViewController() ?: return
     val sheet = UIActivityViewController(activityItems = listOf(image, text), applicationActivities = null)
-    // iPad shows the sheet as a popover, which needs an anchor.
-    sheet.popoverPresentationController?.sourceView = presenter.view
+    // iPad shows the sheet as a popover, which needs an anchor: the middle of the screen, without an arrow.
+    sheet.popoverPresentationController?.let { popover ->
+        popover.sourceView = presenter.view
+        popover.sourceRect = presenter.view.bounds.useContents { CGRectMake(size.width / 2, size.height / 2, 0.0, 0.0) }
+        popover.permittedArrowDirections = 0uL
+    }
     presenter.presentViewController(sheet, animated = true, completion = null)
 }
 

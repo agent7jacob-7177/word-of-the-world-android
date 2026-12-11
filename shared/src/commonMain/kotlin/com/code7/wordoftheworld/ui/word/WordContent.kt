@@ -26,10 +26,11 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.data.pack.Word
+import com.code7.wordoftheworld.ui.components.ContentWidth
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
 import kotlinx.coroutines.delay
 
-private val MaxContentWidth = 640.dp
+internal val WordPageMaxWidth = ContentWidth.Reading
 private val SectionSpacing = 6.dp
 private val ScreenMargin = 14.dp
 
@@ -89,7 +90,7 @@ fun WordContent(
                     .testTag(WordPageKeys.PAGE_TAG)
                     .fillMaxSize()
                     .wrapContentWidth(Alignment.CenterHorizontally)
-                    .widthIn(max = MaxContentWidth)
+                    .widthIn(max = WordPageMaxWidth)
                     .fillMaxWidth(),
             contentPadding = PaddingValues(bottom = 12.dp + layout.bottomSpace),
         ) {

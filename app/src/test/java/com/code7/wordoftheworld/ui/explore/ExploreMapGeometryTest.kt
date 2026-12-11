@@ -20,6 +20,12 @@ class ExploreMapGeometryTest {
     }
 
     @Test
+    fun a_card_more_than_twice_as_wide_as_tall_gets_a_map_fitted_to_it() {
+        // Fitting the height needs a map 750 wide; the card is wider, so the width decides.
+        assertEquals(Size(800f, 320f), exploreMapBase(Size(800f, 300f)))
+    }
+
+    @Test
     fun it_opens_centred_on_today() {
         // India (21°N, 78°E) sits well inside the map, so it can be centred exactly.
         val view = ExploreMapView.centredOn(lon = 78.0, lat = 21.0, base = base, viewport = viewport)

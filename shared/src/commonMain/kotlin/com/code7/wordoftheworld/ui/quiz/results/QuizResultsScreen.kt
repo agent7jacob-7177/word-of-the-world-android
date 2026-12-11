@@ -36,6 +36,8 @@ import com.code7.wordoftheworld.resources.results_headline_perfect
 import com.code7.wordoftheworld.resources.results_kicker_daily
 import com.code7.wordoftheworld.resources.results_kicker_replay
 import com.code7.wordoftheworld.resources.results_practice_note
+import com.code7.wordoftheworld.ui.components.ContentWidth
+import com.code7.wordoftheworld.ui.components.contentWidth
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
 import com.code7.wordoftheworld.ui.res.stringResource
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
@@ -66,7 +68,11 @@ fun QuizResultsScreen(
     val timeMs = rememberResultsTime()
     Box(modifier.fillMaxSize().background(colors.background)) {
         Column(
-            Modifier.fillMaxSize().padding(top = topInset).padding(horizontal = 22.dp, vertical = 16.dp),
+            Modifier
+                .fillMaxSize()
+                .padding(top = topInset)
+                .padding(horizontal = 22.dp, vertical = 16.dp)
+                .contentWidth(ContentWidth.Narrow),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(16.dp),
         ) {

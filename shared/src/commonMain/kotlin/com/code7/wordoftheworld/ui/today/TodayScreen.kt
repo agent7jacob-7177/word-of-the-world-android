@@ -30,6 +30,7 @@ import com.code7.wordoftheworld.share.rememberShareAction
 import com.code7.wordoftheworld.speech.ClipPlayer
 import com.code7.wordoftheworld.speech.LanguageTags
 import com.code7.wordoftheworld.speech.Pronouncer
+import com.code7.wordoftheworld.ui.components.ContentWidth
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import com.code7.wordoftheworld.ui.word.HeroCard
 import com.code7.wordoftheworld.ui.word.WordContent
@@ -146,7 +147,7 @@ private fun ReadyState(
                 modifier =
                     Modifier
                         .onSizeChanged { bannerHeight = it.height }
-                        .widthIn(max = 640.dp)
+                        .widthIn(max = ContentWidth.Reading)
                         .padding(horizontal = 14.dp, vertical = 10.dp),
             )
         }

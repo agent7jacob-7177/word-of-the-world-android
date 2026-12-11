@@ -193,10 +193,24 @@ private val ExploreMapViewSaver =
 private val Size.center: Offset get() = Offset(width / 2, height / 2)
 
 /**
- * The size the map is drawn at zoom 1 for a card [viewport] wide: [WorldMapShape.ASPECT_RATIO] times the card width
- * (PLAN.md section 10, decision 7), so pins are far enough apart to tap and the map pans sideways.
+ * The size the map is drawn at zoom 1 in a card of [viewport] size: [WorldMapShape.ASPECT_RATIO] times the card width
+ * (PLAN.md section 10, decision 7), so pins are far enough apart to tap and the map pans sideways. In a card more
+ * than twice as wide as tall it is fitted to the card instead.
  */
-internal fun exploreMapBase(viewport: Size): Size = Size(viewport.width * WorldMapShape.ASPECT_RATIO, viewport.width)
+internal fun exploreMapBase(viewport: Size): Size {
+    // A card much wider than tall (tablets) would show only a band of a world as tall as the card is wide.
+    val height =
+        if (viewport.width > viewport.height * WideCard.RATIO) {
+            maxOf(viewport.height, viewport.width / WorldMapShape.ASPECT_RATIO)
+        } else {
+            viewport.width
+        }
+    return Size(height * WorldMapShape.ASPECT_RATIO, height)
+}
+
+private object WideCard {
+    const val RATIO = 2f
+}
 
 /** The point among [points] nearest to [tap], if it is no further than [radius]; otherwise null. */
 internal fun <T> hitTest(
