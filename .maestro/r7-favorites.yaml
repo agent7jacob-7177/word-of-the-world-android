@@ -1,0 +1,74 @@
+# Favorites today's word and komorebi-jpn (day 1, unlocked on every date). When today's word is komorebi-jpn itself,
+# there is only the one favorite.
+appId: com.code7.wordoftheworld
+name: R7 favorites and learned marks persist
+tags:
+  - smoke
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- runFlow: common/fresh-start.yaml
+- tapOn:
+    id: word-favorite
+- assertVisible: Remove from favorites
+- tapOn:
+    id: tab-passport
+- tapOn:
+    id: passport-tab-favorites
+- assertVisible:
+    id: favorites-item-0
+- runFlow: common/open-explore-list.yaml
+- runFlow:
+    file: common/search.yaml
+    env:
+      QUERY: filtering through trees
+- tapOn:
+    id: explore-word-0
+- evalScript: ${output.two = false}
+- runFlow:
+    when:
+      visible: Add to favorites
+    commands:
+      - tapOn:
+          id: word-favorite
+      - evalScript: ${output.two = true}
+- assertVisible: Remove from favorites
+- runFlow: common/relaunch.yaml
+- tapOn:
+    id: tab-passport
+- tapOn:
+    id: passport-tab-favorites
+- assertVisible:
+    id: favorites-item-0
+- runFlow:
+    when:
+      true: ${output.two}
+    commands:
+      - assertVisible:
+          id: favorites-item-1
+      # Remove one from the list
+      - tapOn:
+          id: favorites-remove-0
+      - assertNotVisible:
+          id: favorites-item-1
+# The learned badge survived the restart too
+- runFlow: common/open-explore-list.yaml
+- runFlow:
+    file: common/search.yaml
+    env:
+      QUERY: filtering through trees
+- assertVisible: .*✓ learned.*
+# Remove the last one from its word page
+- tapOn:
+    id: tab-passport
+- tapOn:
+    id: passport-tab-favorites
+- tapOn:
+    id: favorites-item-0
+- tapOn:
+    id: word-favorite
+- assertVisible: Add to favorites
+- runFlow: common/word-back.yaml
+- assertVisible: No favorites yet.*

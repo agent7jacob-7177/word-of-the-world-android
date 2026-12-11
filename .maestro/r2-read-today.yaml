@@ -1,0 +1,36 @@
+# Today's word changes daily, so this checks the page's structure, never its text.
+# Opening a source link needs the network and is left to the manual run.
+appId: com.code7.wordoftheworld
+name: R2 read today's word
+tags:
+  - smoke
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- runFlow: common/fresh-start.yaml
+- assertVisible: "(Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day \\d{1,2} .+"
+- assertVisible:
+    id: word-share
+- tapOn:
+    id: section-tab-origin
+- assertVisible: Origin story
+- tapOn:
+    id: section-tab-map
+- scrollUntilVisible:
+    element: speakers
+- tapOn:
+    id: section-tab-culture
+- assertVisible:
+    id: section-tab-culture
+- tapOn:
+    id: section-tab-facts
+- assertVisible: Did you know\?
+- tapOn:
+    id: section-tab-sources
+- scrollUntilVisible:
+    element: Text available under .+
+# Reaching Sources unlocks the quiz
+- assertVisible:
+    id: today-quiz-play

@@ -1,0 +1,27 @@
+# A word has at most eight pieces; tiles it does not have are skipped.
+appId: com.code7.wordoftheworld
+---
+- tapOn:
+    id: quiz-tile-0
+    optional: true
+- tapOn:
+    id: quiz-tile-1
+    optional: true
+- tapOn:
+    id: quiz-tile-2
+    optional: true
+- tapOn:
+    id: quiz-tile-3
+    optional: true
+- tapOn:
+    id: quiz-tile-4
+    optional: true
+- tapOn:
+    id: quiz-tile-5
+    optional: true
+- tapOn:
+    id: quiz-tile-6
+    optional: true
+- tapOn:
+    id: quiz-tile-7
+    optional: true

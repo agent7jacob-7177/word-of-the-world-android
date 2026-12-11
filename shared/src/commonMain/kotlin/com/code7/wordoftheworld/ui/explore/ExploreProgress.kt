@@ -29,6 +29,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -98,6 +99,7 @@ internal fun ProgressLine(
         modifier =
             Modifier
                 .fillMaxWidth()
+                .testTag("explore-progress")
                 .clickable(
                     onClickLabel = stringResource(Res.string.explore_progress_open),
                     role = Role.Button,

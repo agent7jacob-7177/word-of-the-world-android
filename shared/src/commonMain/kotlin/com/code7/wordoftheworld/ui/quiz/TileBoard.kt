@@ -28,6 +28,7 @@ import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.layout.LayoutCoordinates
 import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
@@ -120,7 +121,7 @@ private fun BoxScope.TileLayer(
                     val target = places.slotAt(centre)
                     onSlotsChange(moveTile(slots, index, target))
                 },
-                modifier = Modifier.align(Alignment.TopStart),
+                modifier = Modifier.align(Alignment.TopStart).testTag("quiz-tile-$index"),
             )
         }
     }
@@ -219,6 +220,7 @@ private fun EmptySlotBox(
         )
     Box(
         modifier
+            .testTag("quiz-slot-$slot")
             .semantics { contentDescription = description }
             .drawBehind {
                 drawRoundRect(

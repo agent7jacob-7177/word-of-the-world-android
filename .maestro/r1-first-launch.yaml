@@ -1,0 +1,45 @@
+appId: com.code7.wordoftheworld
+name: R1 first launch and welcome
+tags:
+  - smoke
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: welcome-start
+    timeout: 30000
+- assertVisible: Word of the World
+- tapOn:
+    id: welcome-start
+# Today, with a word
+- extendedWaitUntil:
+    visible:
+      id: word-favorite
+    timeout: 30000
+- assertVisible:
+    id: section-tab-origin
+- tapOn:
+    id: tab-explore
+- assertVisible:
+    id: explore-mode-list
+- tapOn:
+    id: tab-passport
+- assertVisible:
+    id: passport-tab-stamps
+- tapOn:
+    id: tab-settings
+- scrollUntilVisible:
+    element:
+      id: settings-theme-system
+- tapOn:
+    id: tab-today
+- assertVisible:
+    id: word-favorite
+- runFlow: common/relaunch.yaml
+- assertVisible:
+    id: word-favorite

@@ -19,6 +19,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.data.pack.Word
 import com.code7.wordoftheworld.domain.quiz.QuizRound
@@ -102,6 +103,7 @@ private fun AnswerButtons(
             tint = MaterialTheme.colorScheme.error,
             enabled = enabled,
             onClick = { onAnswer(false) },
+            modifier = Modifier.testTag("quiz-answer-fiction"),
         )
         RoundButton(
             icon = Icons.Default.Check,
@@ -109,6 +111,7 @@ private fun AnswerButtons(
             tint = QuizSuccess,
             enabled = enabled,
             onClick = { onAnswer(true) },
+            modifier = Modifier.testTag("quiz-answer-fact"),
         )
     }
 }
@@ -120,9 +123,11 @@ private fun RoundButton(
     tint: Color,
     enabled: Boolean,
     onClick: () -> Unit,
+    modifier: Modifier = Modifier,
 ) {
     Surface(
         onClick = onClick,
+        modifier = modifier,
         enabled = enabled,
         shape = CircleShape,
         color = raisedSurface(),

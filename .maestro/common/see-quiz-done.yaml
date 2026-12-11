@@ -1,0 +1,8 @@
+# The "Quiz done" card closes Today's page. The Sources tab jumps most of the way there.
+appId: com.code7.wordoftheworld
+---
+- tapOn:
+    id: section-tab-sources
+- scrollUntilVisible:
+    element:
+      id: today-quiz-done

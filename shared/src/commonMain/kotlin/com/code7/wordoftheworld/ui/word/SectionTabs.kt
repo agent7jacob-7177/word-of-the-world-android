@@ -17,6 +17,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.onPlaced
 import androidx.compose.ui.layout.positionInParent
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.role
@@ -77,7 +78,7 @@ private fun SectionTab(
         selected = selected,
         onClick = onClick,
         modifier =
-            modifier.semantics {
+            modifier.testTag("section-tab-${section.name.lowercase()}").semantics {
                 role = Role.Tab
                 contentDescription = description
             },

@@ -329,6 +329,7 @@ private fun ModeToggle(
             SegmentedButton(
                 selected = listMode == isList,
                 onClick = { onChange(isList) },
+                modifier = Modifier.testTag(if (isList) "explore-mode-list" else "explore-mode-map"),
                 shape = SegmentedButtonDefaults.itemShape(index, modes.size),
                 icon = {},
             ) {
@@ -480,6 +481,7 @@ private fun CoachMark(
         )
         TextButton(
             onClick = onDismiss,
+            modifier = Modifier.testTag("explore-coach-dismiss"),
             colors =
                 ButtonDefaults.textButtonColors(
                     containerColor = onColor.copy(alpha = Coach.BUTTON_ALPHA),
@@ -641,7 +643,10 @@ private fun LazyGridScope.unlockedSection(
                 isToday = entry.id == content.todayId,
                 onOpen = onOpen,
                 // Capped: a card far down the list must not wait for all the ones above it.
-                modifier = Modifier.staggeredEntrance(minOf(index, CardWord.MAX_STAGGER), key = entry.id),
+                modifier =
+                    Modifier
+                        .testTag("explore-word-$index")
+                        .staggeredEntrance(minOf(index, CardWord.MAX_STAGGER), key = entry.id),
             )
         }
     }
@@ -666,8 +671,8 @@ private fun LazyGridScope.lockedSection(
                 ),
             )
         }
-        items(content.locked, key = { it.key }) { teaser ->
-            LockedWordCard(teaser, { onLocked(it.key) })
+        itemsIndexed(content.locked, key = { _, teaser -> teaser.key }) { index, teaser ->
+            LockedWordCard(teaser, { onLocked(it.key) }, Modifier.testTag("explore-locked-$index"))
         }
     }
 }
@@ -765,7 +770,7 @@ private fun ExploreSearch(
     OutlinedTextField(
         value = query,
         onValueChange = onQueryChange,
-        modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp),
+        modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 4.dp).testTag("explore-search"),
         textStyle = MaterialTheme.typography.bodyMedium,
         placeholder = {
             Text(
@@ -780,7 +785,7 @@ private fun ExploreSearch(
                 null
             } else {
                 {
-                    IconButton(onClick = { onQueryChange("") }) {
+                    IconButton(onClick = { onQueryChange("") }, modifier = Modifier.testTag("explore-search-clear")) {
                         Icon(Icons.Default.Clear, stringResource(Res.string.a11y_clear_search))
                     }
                 }
@@ -814,6 +819,7 @@ private fun ContinentChips(
             FilterChip(
                 selected = selectedContinent == null,
                 onClick = { onClick(null) },
+                modifier = Modifier.testTag("explore-chip-all"),
                 label = { ChipText(stringResource(Res.string.explore_chip_all)) },
                 colors = chipColors(),
             )
@@ -830,6 +836,7 @@ private fun ContinentChips(
             FilterChip(
                 selected = selected,
                 onClick = { onClick(name) },
+                modifier = Modifier.testTag("explore-chip-${progress.continent.name.lowercase().replace('_', '-')}"),
                 colors = chipColors(),
                 leadingIcon = {
                     Box(Modifier.size(9.dp).background(ContinentPalette.of(progress.continent).accent, CircleShape))

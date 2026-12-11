@@ -25,6 +25,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.compositeOver
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
@@ -142,7 +143,7 @@ private fun SheetBody(
             }
             Button(
                 onClick = onContinue,
-                modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp),
+                modifier = Modifier.fillMaxWidth().heightIn(min = 54.dp).testTag("quiz-continue"),
                 colors = ButtonDefaults.buttonColors(containerColor = accent, contentColor = surface),
             ) {
                 Text(stringResource(Res.string.quiz_continue), fontWeight = FontWeight.Bold)

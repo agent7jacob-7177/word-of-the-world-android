@@ -20,6 +20,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.code7.wordoftheworld.appContainer
@@ -37,6 +38,7 @@ import kotlinx.coroutines.launch
 private object Tabs {
     const val STAMPS = 0
     val Titles = listOf(Res.string.passport_tab_stamps, Res.string.passport_tab_favorites)
+    val Tags = listOf("passport-tab-stamps", "passport-tab-favorites")
 }
 
 /** Below this height (landscape phones) the header shrinks to the level row. */
@@ -88,6 +90,7 @@ private fun PassportTabs(pager: PagerState) {
         Tabs.Titles.forEachIndexed { index, title ->
             Tab(
                 selected = pager.currentPage == index,
+                modifier = Modifier.testTag(Tabs.Tags[index]),
                 onClick = {
                     scope.launch { if (reduceMotion) pager.scrollToPage(index) else pager.animateScrollToPage(index) }
                 },

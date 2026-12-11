@@ -22,6 +22,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.compositeOver
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
@@ -58,6 +59,8 @@ internal data class OptionLabel(
     val badge: String,
     val text: String,
     val description: String,
+    /** The option's position, for its test id. */
+    val index: Int,
 )
 
 /** One tappable answer. [celebrate] adds the burst and "+10" to the right answer the user picked. */
@@ -92,6 +95,7 @@ internal fun OptionCard(
                     .fillMaxWidth()
                     .fillMaxHeight()
                     .heightIn(min = 56.dp)
+                    .testTag("quiz-option-${label.index}")
                     .alpha(alpha)
                     .semantics {
                         contentDescription = label.description

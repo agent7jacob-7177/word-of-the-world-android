@@ -2,8 +2,8 @@
 
 Twelve journeys to check before a release. The five marked **SMOKE** run on every build.
 
-This document says what to check. It does not add automation, and "covered" below means an existing test exercises part
-of the journey, not all of it.
+This document says what to check. "Covered" below means an existing test exercises part of the journey, not all of it.
+The SMOKE journeys also have [Maestro flows](#running-the-regression-flows), which CI does not run yet.
 
 ## How to run
 
@@ -21,6 +21,38 @@ of the journey, not all of it.
 - **Dates:** words depend on the device date. The pack launches on 2027-01-01 with 730 scheduled days. Do not hard-code
   today's word in a check. Before launch the schedule wraps, and every word up to today's position is an unlocked preview.
 - **Fixed words:** `komorebi-jpn` (day 1, no recording) and `saudade-por` (day 2, has a recording and an English use).
+
+## Running the regression flows
+
+The **SMOKE** journeys are automated as [Maestro](https://maestro.mobile.dev) 2.13 flows in `.maestro/`, one set of YAML
+for Android and iOS. They find elements by visible text or by test id (`Modifier.testTag`, which is the resource id on
+Android and the accessibility identifier on iOS). Every flow starts from cleared app data, so **they erase the app's
+progress on the device**.
+
+Android (one phone emulator or device; the flows switch airplane mode on and off themselves):
+
+```sh
+./gradlew assembleDebug
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+maestro test .maestro/
+```
+
+iOS (a booted iPhone simulator, on a Mac with Xcode and XcodeGen):
+
+```sh
+cd iosApp && xcodegen generate
+xcodebuild -project iosApp.xcodeproj -scheme iosApp -configuration Debug \
+  -destination 'platform=iOS Simulator,name=iPhone 18 Pro' -derivedDataPath build/DerivedData CODE_SIGNING_ALLOWED=NO build
+xcrun simctl install booted build/DerivedData/Build/Products/Debug-iphonesimulator/*.app
+cd .. && maestro test .maestro/
+```
+
+With more than one device attached, name it: `maestro --device <id> test .maestro/`. A single journey:
+`maestro test .maestro/r4-quiz-to-stamp.yaml`.
+
+What the flows leave to a manual run: the source link in R2 (needs the network), swipe and drag in R4, the rotation and
+large-font checks in R6, and anything judged by eye. The iOS simulator has no airplane mode, so there they do not prove
+offline behaviour.
 
 ### What runs automatically today
 

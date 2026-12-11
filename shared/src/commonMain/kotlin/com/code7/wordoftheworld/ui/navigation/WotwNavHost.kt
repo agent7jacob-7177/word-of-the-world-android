@@ -315,6 +315,9 @@ private object BottomBarStyle {
     const val MAX_LABEL_FONT_SCALE = 1.3f
 }
 
+/** Test ids of the tabs, in bar order. */
+private val TAB_TAGS = listOf("tab-today", "tab-explore", "tab-passport", "tab-settings")
+
 @Composable
 private fun BottomBar(
     items: List<NavItem>,
@@ -335,7 +338,7 @@ private fun BottomBar(
                 label = { Text(stringResource(item.label), style = cappedStyle, maxLines = 1) },
                 selected = selectedItem == index,
                 onClick = { onSelect(index, item) },
-                modifier = if (item.index == 3) Modifier.testTag("settings_nav") else Modifier,
+                modifier = Modifier.testTag(TAB_TAGS[item.index]),
             )
         }
     }

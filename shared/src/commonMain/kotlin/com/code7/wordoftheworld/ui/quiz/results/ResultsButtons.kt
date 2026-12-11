@@ -15,6 +15,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -47,14 +48,19 @@ internal fun ResultsButtons(
         verticalArrangement = Arrangement.spacedBy(12.dp),
     ) {
         if (hasStamp) {
-            MainButton(stringResource(Res.string.results_share_stamp), colors, onShareStamp)
+            MainButton(
+                stringResource(Res.string.results_share_stamp),
+                colors,
+                onShareStamp,
+                Modifier.testTag("results-share-stamp"),
+            )
             Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                GhostButton(passport, colors, onOpenPassport, Modifier.weight(1f))
-                GhostButton(done, colors, onDone, Modifier.weight(1f))
+                GhostButton(passport, colors, onOpenPassport, Modifier.weight(1f).testTag("results-see-passport"))
+                GhostButton(done, colors, onDone, Modifier.weight(1f).testTag("results-done"))
             }
         } else {
-            MainButton(done, colors, onDone)
-            GhostButton(passport, colors, onOpenPassport, Modifier.fillMaxWidth())
+            MainButton(done, colors, onDone, Modifier.testTag("results-done"))
+            GhostButton(passport, colors, onOpenPassport, Modifier.fillMaxWidth().testTag("results-see-passport"))
         }
     }
 }
@@ -64,11 +70,12 @@ private fun MainButton(
     text: String,
     colors: ResultsColors,
     onClick: () -> Unit,
+    modifier: Modifier = Modifier,
 ) {
     Button(
         onClick = onClick,
         colors = ButtonDefaults.buttonColors(containerColor = Color.White, contentColor = colors.onWhite),
-        modifier = Modifier.fillMaxWidth().heightIn(min = ButtonSpec.MinHeight),
+        modifier = modifier.fillMaxWidth().heightIn(min = ButtonSpec.MinHeight),
     ) { ButtonText(text) }
 }
 

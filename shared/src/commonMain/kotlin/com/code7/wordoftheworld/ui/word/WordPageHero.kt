@@ -20,6 +20,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -110,6 +111,7 @@ private fun TopButtons(
             Icons.AutoMirrored.Filled.ArrowBack,
             stringResource(Res.string.detail_back),
             actions.onBack,
+            Modifier.testTag("word-back"),
         )
         Spacer(Modifier.weight(1f))
         FavoriteButton(isFavorite, actions.onToggleFavorite)
@@ -178,6 +180,7 @@ private fun PracticeCard(
                         .fillMaxWidth()
                         .padding(top = 12.dp)
                         .heightIn(min = 48.dp)
+                        .testTag("word-practice")
                         .semantics { contentDescription = description },
             ) {
                 Text(stringResource(Res.string.practice_play))

@@ -85,7 +85,7 @@ private fun LazyGridScope.stampTiles(
                 index == 0 -> Modifier.stampPop()
                 else -> Modifier.staggeredEntrance(index)
             }
-        StampTile(stamp, index, onOpenWord, entrance)
+        StampTile(stamp, index, onOpenWord, entrance.testTag("passport-stamp-$index"))
     }
     lockedTiles(minOf(Stamps.MAX_LOCKED, state.remaining))
 }

@@ -1,0 +1,11 @@
+# Leaves the word page. The back arrow is part of the page, so scroll to the very top first: half-scrolled, it sits
+# under the status bar and a tap on it is lost.
+appId: com.code7.wordoftheworld
+---
+- repeat:
+    times: 3
+    commands:
+      - swipe:
+          direction: DOWN
+- tapOn:
+    id: word-back

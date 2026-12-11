@@ -22,6 +22,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.unit.dp
@@ -94,7 +95,7 @@ internal fun FavoriteButton(
         icon = if (isFavorite) Icons.Filled.Favorite else Icons.Outlined.FavoriteBorder,
         description = stringResource(if (isFavorite) Res.string.remove_favorite else Res.string.add_favorite),
         onClick = onToggleFavorite,
-        modifier = Modifier.semantics { stateDescription = state },
+        modifier = Modifier.testTag("word-favorite").semantics { stateDescription = state },
         iconModifier =
             Modifier.graphicsLayer {
                 scaleX = scale.value
@@ -105,5 +106,5 @@ internal fun FavoriteButton(
 
 @Composable
 internal fun ShareButton(onShare: () -> Unit) {
-    HeroIconButton(Icons.Filled.Share, stringResource(Res.string.share), onShare)
+    HeroIconButton(Icons.Filled.Share, stringResource(Res.string.share), onShare, Modifier.testTag("word-share"))
 }

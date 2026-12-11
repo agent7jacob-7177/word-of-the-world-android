@@ -28,6 +28,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.luminance
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -135,7 +136,8 @@ private fun StartButton(
             Modifier
                 .staggeredEntrance(Welcome.BUTTON_ENTRANCE_INDEX)
                 .fillMaxWidth()
-                .heightIn(min = 54.dp),
+                .heightIn(min = 54.dp)
+                .testTag("welcome-start"),
     ) {
         Text(
             text = stringResource(Res.string.intro_start),

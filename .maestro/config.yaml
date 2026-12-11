@@ -1,0 +1,12 @@
+# Smoke journeys of docs/REGRESSION.md, one set of YAML for Android and iOS.
+# Only the flows at this level run; common/ holds the steps they share.
+flows:
+  - "*.yaml"
+executionOrder:
+  continueOnFailure: true
+  flowsOrder:
+    - R1 first launch and welcome
+    - R2 read today's word
+    - R4 daily quiz to passport stamp
+    - R6 explore list, search, filter, open a word
+    - R7 favorites and learned marks persist

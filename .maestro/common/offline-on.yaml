@@ -1,0 +1,9 @@
+# The smoke set must work offline. iOS simulators have no airplane mode: there the flows run on the bundled pack with
+# whatever network the Mac has.
+appId: com.code7.wordoftheworld
+---
+- runFlow:
+    when:
+      platform: Android
+    commands:
+      - setAirplaneMode: enabled

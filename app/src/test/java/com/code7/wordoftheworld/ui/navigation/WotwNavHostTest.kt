@@ -88,11 +88,11 @@ class WotwNavHostTest {
                 WotwNavHost(todayUiState = testUiState)
             }
         }
-        composeTestRule.onNodeWithTag("settings_nav").assertIsDisplayed()
+        composeTestRule.onNodeWithTag("tab-settings").assertIsDisplayed()
         composeTestRule.mainClock.advanceTimeBy(21_000)
         composeTestRule.onNodeWithContentDescription("Play today's quiz").performClick()
         composeTestRule.waitForIdle()
-        composeTestRule.onNodeWithTag("settings_nav").assertDoesNotExist()
+        composeTestRule.onNodeWithTag("tab-settings").assertDoesNotExist()
     }
 
     @Test
@@ -128,7 +128,7 @@ class WotwNavHostTest {
         composeTestRule.runOnUiThread {
             assertFalse(navController.currentDestination?.hasRoute<QuizRoute>() == true)
         }
-        composeTestRule.onNodeWithTag("settings_nav").assertIsDisplayed()
+        composeTestRule.onNodeWithTag("tab-settings").assertIsDisplayed()
     }
 
     @Test
@@ -164,7 +164,7 @@ class WotwNavHostTest {
                 WotwNavHost(todayUiState = testUiState)
             }
         }
-        composeTestRule.onNodeWithTag("settings_nav").performClick()
+        composeTestRule.onNodeWithTag("tab-settings").performClick()
         composeTestRule.waitForIdle()
         composeTestRule.onNodeWithText("Explorer", ignoreCase = false).assertIsDisplayed()
     }

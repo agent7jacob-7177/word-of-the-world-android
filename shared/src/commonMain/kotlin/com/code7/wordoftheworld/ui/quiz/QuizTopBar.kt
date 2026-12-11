@@ -23,6 +23,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.ProgressBarRangeInfo
 import androidx.compose.ui.semantics.clearAndSetSemantics
 import androidx.compose.ui.semantics.contentDescription
@@ -43,7 +44,7 @@ internal fun CloseButton(
     onClose: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    IconButton(onClick = onClose, modifier = modifier.padding(4.dp)) {
+    IconButton(onClick = onClose, modifier = modifier.padding(4.dp).testTag("quiz-close")) {
         Icon(Icons.Default.Close, contentDescription = stringResource(Res.string.quiz_close))
     }
 }

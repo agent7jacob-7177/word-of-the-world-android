@@ -100,7 +100,7 @@ internal fun SayItPill(
             taps++
             onPronounce()
         },
-        modifier = modifier.heightIn(min = 48.dp).semantics { contentDescription = description },
+        modifier = modifier.heightIn(min = 48.dp).testTag("word-say-it").semantics { contentDescription = description },
         shape = CircleShape,
         color = Color.White,
         contentColor = accent,
