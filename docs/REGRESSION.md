@@ -1,0 +1,311 @@
+# Regression suite: critical user journeys
+
+Twelve journeys to check before a release. The five marked **SMOKE** run on every build.
+
+This document says what to check. It does not add automation, and "covered" below means an existing test exercises part
+of the journey, not all of it.
+
+## How to run
+
+| | |
+|---|---|
+| Android phone | API 35 emulator or device. CI's `instrumented` workflow also runs API 26 and 30 |
+| Android tablet | e.g. 1280×800 dp, both orientations |
+| iPhone | current simulator or device (CI uses iPhone 18 Pro) |
+| iPad | 11" portrait and 13" landscape |
+
+- **Smoke:** R1, R2, R4, R6, R7 on one Android phone and one iPhone, in that order, from a fresh install. Run them in
+  airplane mode: the whole smoke set must work offline.
+- **Full (release):** R1–R12 on all four device classes.
+- **A crash, ANR or blank screen fails the journey**, whatever the listed steps say.
+- **Dates:** words depend on the device date. The pack launches on 2027-01-01 with 730 scheduled days. Do not hard-code
+  today's word in a check. Before launch the schedule wraps, and every word up to today's position is an unlocked preview.
+- **Fixed words:** `komorebi-jpn` (day 1, no recording) and `saudade-por` (day 2, has a recording and an English use).
+
+### What runs automatically today
+
+| Check | Where | When |
+|---|---|---|
+| JVM unit, Compose UI and Roborazzi golden tests | `ci.yml` | every PR and push to `main` |
+| Android emulator smoke (`app/src/androidTest/…/SmokeTest.kt`), API 26/30/35 | `instrumented.yml` | every PR and push to `main` |
+| Shared tests, iOS simulator build, launch screenshot of each main screen (`scripts/ios-screenshots.sh`) | `ios.yml` | PRs and pushes that touch the paths it lists |
+
+Gaps that apply to every journey: iOS has **no tap-driven UI test** (the screenshots only prove that screens launch),
+CI runs **no iPad or Android tablet emulator**, and the tablet goldens are Robolectric renders on the JVM.
+
+### Test paths
+
+Short names below are relative to these roots:
+
+- `app:` = `app/src/test/java/com/code7/wordoftheworld/`
+- `shared:` = `shared/src/androidHostTest/kotlin/com/code7/wordoftheworld/`
+- `common:` = `shared/src/commonTest/kotlin/com/code7/wordoftheworld/`
+- `golden:` = `app/src/test/screenshots/` (PNG names)
+- `smoke:` = a method in `SmokeTest.kt`
+
+## Journeys
+
+| id | Journey | Smoke | Network |
+|---|---|---|---|
+| R1 | First launch and welcome | yes | offline |
+| R2 | Read today's word | yes | offline (source links online) |
+| R3 | Hear the word | | offline |
+| R4 | Daily quiz to passport stamp | yes | offline |
+| R5 | Explore map, locked words, atlas | | offline |
+| R6 | Explore list, search, filter, open a word | yes | offline |
+| R7 | Favorites and learned marks persist | yes | offline |
+| R8 | Share a word or stamp | | offline to create; the target app may need network |
+| R9 | Daily notification | | offline |
+| R10 | Settings: theme, about, links | | offline (links online) |
+| R11 | Content update and app upgrade | | online, then offline |
+| R12 | Day rollover and launch day | | offline |
+
+### R1. First launch and welcome — SMOKE
+
+**Data:** clean install; offline.
+
+1. Install, turn on airplane mode, launch.
+2. Wait for the welcome animation, then tap the start button.
+3. Visit all four tabs.
+4. Force-quit and relaunch.
+
+**Expected:** the welcome shows once. Start opens Today with a word. Today, Explore, Passport and Settings all open.
+The relaunch goes straight to Today.
+
+- **Android / iOS:** same shared UI. On iOS, check the native launch screen hands over without a flash and the status bar
+  icons are readable. A `-wotwScreen` launch argument skips the welcome, so do not use it for this journey.
+- **Phone / tablet / iPad:** on tablets the content is centred; nothing is clipped in either orientation.
+- **Covered:** `app:ui/intro/WelcomeScreenTest.kt`, `common:ui/intro/IntroOrbitTest.kt`,
+  `shared:data/settings/SettingsRepositoryTest.kt`, `app:ui/navigation/WotwNavHostTest.kt`; `golden: welcome_phone,
+  welcome_dark, tablet_welcome_*`; `smoke: bottomBarShowsAllTabs` (taps past the welcome).
+- **Not covered:** that the welcome stays dismissed after a relaunch, end to end.
+
+### R2. Read today's word — SMOKE
+
+**Data:** bundled pack; offline. Source links need network.
+
+1. Open Today.
+2. Check the date, word, transliteration, IPA, meaning and example.
+3. Scroll to the end. Use the section tabs to jump between sections.
+4. Check the origin timeline, map, language, culture, facts and sources.
+5. Online only: open one source link and come back.
+
+**Expected:** every section the word has is filled and readable, the map highlights the word's country, native scripts
+render without missing-glyph boxes, and the link opens in the browser. Coming back keeps the app usable.
+
+- **Android / iOS:** fonts are the system's, so check a non-Latin word and a right-to-left word on both.
+- **Phone / tablet / iPad:** the page is capped at 640 dp and centred on wide screens.
+- **Covered:** `app:ui/today/TodayScreenTest.kt`, `TodayViewModelTest.kt`, `app:ui/word/WordPageTest.kt`,
+  `SectionsTest.kt`, `app:ui/origin/OriginTimelineTest.kt`, `app:ui/map/WorldMapTest.kt`,
+  `common:ui/word/BidiIsolationTest.kt`; `golden: today_phone, today_dark, today_map, today_facts*, today_tablet,
+  tablet_today_*, word_*`; `smoke: todayShowsWordWithFavouriteButton`.
+
+### R3. Hear the word
+
+**Data:** recordings are bundled (117 words); offline. The synthetic voice needs an English voice on the device.
+
+1. Open a word with a recording (`saudade-por`) and tap **Say it**.
+2. Open a word used in English but with no recording and tap **Say it**.
+3. Open a word with neither.
+4. On the recorded word, online: open the recording's credit link.
+
+**Expected:** (1) the recording plays, labelled as a native speaker recording with its credit. (2) the device voice says
+the English form, labelled as a synthetic English pronunciation. (3) no button. The sound wave animates while playing.
+
+- **Android:** with no TTS engine or English voice, the app must not crash.
+- **iOS:** repeat with the ring/silent switch on silent and record what happens; the code sets no audio session
+  category. Test on a real device, not only the simulator.
+- **Phone / tablet / iPad:** same.
+- **Covered:** `shared:speech/AssetClipPlayerTest.kt`, `shared:domain/PronunciationChooserTest.kt`,
+  `app:ui/word/ListenTest.kt`, `VoiceLabelTest.kt`, `app:speech/LanguageTagsTest.kt`;
+  `golden: hero_recording_*, word_phone_recording_*, hero_english_voice_small_large_font`.
+- **Not covered:** audible output, and the iOS clip player and pronouncer.
+
+### R4. Daily quiz to passport stamp — SMOKE
+
+**Data:** bundled pack, local database; offline. Needs today's quiz not yet played.
+
+1. On Today, scroll to Sources (or wait with the word on screen) until **Quiz unlocked** appears.
+2. Tap **Play** and answer all four rounds (taps are enough; also try swipe on fact or fiction and drag on the tiles).
+3. On the results, tap **See passport**.
+4. Return to Today.
+5. Force-quit, relaunch, open Passport.
+6. Open the stamp, then play the practice quiz on that word page.
+
+**Expected:** each answer gives right/wrong feedback. Results show score, XP and the new stamp. Passport shows the stamp,
+its country on the map and a 1-day streak. Today says the quiz is done. All of it survives the relaunch. The practice
+quiz adds XP but no stamp and no streak. Closing a quiz part-way records nothing.
+
+- **Android:** system back during a quiz leaves it.
+- **iOS:** there is no system back button; the quiz close button must always be reachable.
+- **Phone / tablet / iPad:** quiz content is capped and centred; drag targets work in both orientations; the passport
+  header shrinks on landscape phones.
+- **Covered:** `app:ui/quiz/QuizScreenTest.kt`, `QuizViewModelTest.kt`, `app:ui/quiz/results/QuizResultsScreenTest.kt`,
+  `app:ui/passport/PassportScreenTest.kt`, `PassportViewModelTest.kt`, `app:ui/today/TodayQuizTest.kt`,
+  `shared:data/progress/RoomProgressRepositoryTest.kt`, `common:domain/quiz/SeededQuizGeneratorTest.kt`;
+  `golden: quiz_*, results_*, passport_*, today_quiz_done, tablet_quiz_*, tablet_results_*, tablet_passport_*`;
+  `smoke: dailyQuizEarnsAStampInThePassport`.
+- **Not covered:** swipe and drag on a real device, persistence across a process restart.
+
+### R5. Explore map, locked words and atlas
+
+**Data:** bundled pack and map; offline.
+
+1. Open Explore (first time shows a one-off coach mark; dismiss it).
+2. Drag and pinch the map.
+3. Tap a country pin, then an unlocked word, then **Open word**. Go back.
+4. Tap a locked (hollow) pin or locked row.
+5. In a country with several words, use **See all**.
+6. Tap the progress line to open the atlas, then go back.
+
+**Expected:** unlocked and locked counts add up to the total. A locked teaser shows country, continent and unlock date
+and **never** the word, language or meaning. The dismissed coach mark does not return. Back from the atlas keeps the
+search and continent filter.
+
+- **Android:** system back closes an open sheet before leaving the screen.
+- **iOS:** sheets close with their own button or a tap outside. Check pinch on a real device.
+- **Phone / tablet / iPad:** on wide screens the whole world fits the map card; content is capped at 840 dp.
+- **Covered:** `app:ui/explore/ExploreMapTest.kt`, `ExploreMapGeometryTest.kt`, `ExploreSheetsTest.kt`,
+  `ExploreCoachMarkTest.kt`, `AtlasScreenTest.kt`, `app:ui/navigation/AtlasNavigationTest.kt`;
+  `golden: explore_map*, explore_peek, explore_locked_teaser, explore_country_dark, explore_first_day, atlas*,
+  tablet_explore_map_*, tablet_atlas_*`.
+- **Not covered:** real multi-touch gestures.
+
+### R6. Explore list, search, filter, open a word — SMOKE
+
+**Data:** bundled pack; offline.
+
+1. Open Explore and switch to **List**.
+2. Search for part of an unlocked word's meaning.
+3. Clear the search, select a continent chip, then tap it again.
+4. Open a word from the list, check the origin section, go back.
+
+**Expected:** search finds unlocked words only (word, transliteration, meaning, language) and says so. The continent
+filter narrows both sections, with locked cards greyed. Back returns to the list with its state, and the opened word
+shows a **learned** badge.
+
+- **Android / iOS:** the keyboard must not hide the results; on iOS use the word page's back arrow.
+- **Phone / tablet / iPad:** rotate with the search filled in; text, filter and mode stay. Check 320 dp width at 2× font.
+- **Covered:** `app:ui/explore/ExploreListTest.kt` (includes state restoration), `ExploreScreenTest.kt`,
+  `ExploreViewModelTest.kt`, `app:ui/detail/DetailScreenTest.kt`; `golden: explore_list*, explore_search,
+  explore_filter_dark, explore_small_large_font, tablet_explore_list_*, tablet_word_*`;
+  `smoke: exploreSearchAndDetailShowsOrigin`.
+
+### R7. Favorites and learned marks persist — SMOKE
+
+**Data:** local database; offline.
+
+1. Tap the heart on Today.
+2. Open Passport → **Favorites**; the word is listed.
+3. Open another word from Explore and favourite it.
+4. Force-quit and relaunch; check Favorites again.
+5. Remove one from the list and one from its word page.
+
+**Expected:** hearts and the list always agree. Favorites and learned badges survive the restart. Removing both shows the
+empty state.
+
+- **Android / iOS:** same behaviour; each uses its own database file location, so check the restart on both.
+- **Phone / tablet / iPad:** same; the list is capped and centred.
+- **Covered:** `app:ui/favorites/FavoritesViewModelTest.kt`, `shared:data/user/UserRepositoryTest.kt`,
+  `WotwDatabaseMigrationTest.kt`; `golden: passport_favorites*`; `smoke: toggleFavoriteAndCheckFavoritesList`.
+- **Not covered:** the process restart, anything on iOS.
+
+### R8. Share a word or stamp
+
+**Data:** offline for the image; sending may need network.
+
+1. Tap share on Today, then on a word page.
+2. Finish a quiz and share the stamp from the results.
+3. Send to an app that shows the image (or save it). Repeat with a long word and a right-to-left word.
+4. Cancel the share sheet.
+
+**Expected:** an image card with the word, meaning, language, country and sources note, plus text. Nothing is cut off.
+Cancelling returns to the same screen.
+
+- **Android:** system chooser with an image preview.
+- **iOS:** activity sheet. **Save Image** must work (photo-library permission prompt). The Android and iOS cards are
+  rendered by different code, so inspect both.
+- **iPad:** the sheet is a popover anchored mid-screen; it must not crash in either orientation.
+- **Covered:** `app:share/ShareCardRendererTest.kt`, `ShareCardSharerTest.kt` (Android only).
+- **Not covered:** the iOS renderer and sheet.
+
+### R9. Daily notification
+
+**Data:** offline. Needs notification permission.
+
+1. Clean install. Settings → turn **Daily notification** on.
+2. Accept the permission prompt.
+3. Set the time a few minutes ahead and save. Leave the app.
+4. Wait, then tap the notification.
+5. Turn the switch off and set another near time.
+
+**Expected:** the system asks for permission, the switch turns on, one notification arrives with that day's word,
+tapping it opens the app, and nothing arrives once off. The time survives a restart.
+
+- **Android 13+:** **expected to fail today at step 2.** The app declares `POST_NOTIFICATIONS` but never requests it
+  (`NotificationAccess.android.kt`), so on a fresh install the switch does nothing. Until fixed, grant it in system
+  settings and continue from step 3. WorkManager may deliver late. Tapping opens Today.
+- **Android 8–12:** no prompt.
+- **iOS:** prompt on first enable. The next 30 days are booked in advance, and the banner also shows with the app open.
+  Tapping opens the app but is not routed to Today. Denying leaves the switch off.
+- **Time picker:** save with the **Done** inside the picker body. The dialog's other **Done** closes without saving.
+- **Phone / tablet / iPad:** same.
+- **Covered:** `app:notify/DailyWordWorkerTest.kt`, `NotificationSchedulerTest.kt`, `InitialDelayTest.kt`,
+  `NotificationSyncTest.kt`, `app:ui/settings/SettingsViewModelTest.kt`.
+- **Not covered:** the permission prompt, the tap, all of iOS.
+
+### R10. Settings: theme, about, links
+
+**Data:** offline; the three links need network.
+
+1. Pick Light, Dark, then System, and change the system appearance while on System.
+2. Relaunch.
+3. Check the explorer card (level, stamps, streak) against Passport.
+4. Open the content licence, code licence and **Report a problem**.
+
+**Expected:** the theme applies at once, including system bars, and persists. The numbers match Passport. The version is
+shown and the links open in the browser.
+
+- **Android:** dynamic colour follows the wallpaper on Android 12+.
+- **iOS:** no dynamic colour; check status bar icons when the app theme differs from the system's.
+- **Phone / tablet / iPad:** content capped at 640 dp.
+- **Covered:** `app:ui/settings/SettingsViewModelTest.kt`, `common:data/settings/ThemeModeTest.kt`,
+  `app:ui/navigation/SmallScreenLayoutTest.kt`; `golden: settings_phone, tablet_settings_*`, and the `*_dark` goldens;
+  `smoke: settingsShowsAboutAndLicences`.
+
+### R11. Content update and app upgrade
+
+**Data:** online for the update, then offline. Needs the previous release installed.
+
+1. On the previous release, favourite a word, finish a quiz and set a theme.
+2. Upgrade in place (do not uninstall) and launch offline.
+3. Go online and relaunch. The pack check runs at launch, at most once every 24 hours.
+4. Go offline and relaunch.
+
+**Expected:** favorites, stamps, XP and settings survive. An offline or failed check is silent. A newer published pack is
+used and still used offline; an older or broken one is ignored.
+
+- **Android:** `adb install -r`. The update URL is fixed, so testing a new pack for real means publishing one; otherwise
+  rely on the unit tests.
+- **iOS:** upgrade through TestFlight. Background refresh also fetches packs, at a time iOS chooses.
+- **Phone / tablet / iPad:** same.
+- **Covered:** `shared:data/update/PackUpdaterTest.kt`, `shared:data/pack/PackRepositoryTest.kt`,
+  `PackModelsTest.kt`, `shared:data/user/WotwDatabaseMigrationTest.kt`.
+- **Not covered:** an in-place upgrade of a built app.
+
+### R12. Day rollover and launch day
+
+**Data:** offline. Change the device date (a throwaway device or emulator).
+
+1. Set the date to 2026-12-31, launch, note Today and Explore.
+2. Force-quit, set 2027-01-01, relaunch.
+3. Repeat for 2027-01-02, then 2028-01-01.
+4. Play the quiz on two consecutive days, then skip a day.
+
+**Expected:** 2027-01-01 shows `komorebi-jpn` with one word unlocked; 2027-01-02 shows `saudade-por` with two. Day 366
+shows the first year-2 word with year 1 still unlocked. The streak reads 2 after consecutive days and 0 after a gap.
+
+- Relaunch after changing the date: this journey does not promise a refresh while the app stays open.
+- **Android / iOS / tablet / iPad:** same rules; one phone per platform is enough.
+- **Covered:** `common:domain/DailyWordSelectorTest.kt`, `shared:domain/DateParityTest.kt`,
+  `app:ui/YearTwoTransitionTest.kt`, `shared:data/progress/RoomProgressRepositoryTest.kt`.
