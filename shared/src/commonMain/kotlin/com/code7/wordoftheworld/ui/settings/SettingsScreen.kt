@@ -115,8 +115,10 @@ import com.code7.wordoftheworld.resources.settings_swatch_system
 import com.code7.wordoftheworld.resources.settings_theme
 import com.code7.wordoftheworld.resources.settings_title
 import com.code7.wordoftheworld.resources.settings_version
+import com.code7.wordoftheworld.ui.components.ContentWidth
 import com.code7.wordoftheworld.ui.components.GradientHero
 import com.code7.wordoftheworld.ui.components.SectionCard
+import com.code7.wordoftheworld.ui.components.contentWidth
 import com.code7.wordoftheworld.ui.components.flagEmoji
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
 import com.code7.wordoftheworld.ui.res.pluralStringResource
@@ -165,7 +167,7 @@ fun SettingsScreen(
     val uriHandler = LocalUriHandler.current
     // The app's own Scaffold already pads for the status bar and the bottom bar.
     Scaffold(
-        modifier = modifier.fillMaxSize(),
+        modifier = modifier.fillMaxSize().contentWidth(ContentWidth.Reading),
         contentWindowInsets = WindowInsets(0),
         topBar = {
             TopAppBar(

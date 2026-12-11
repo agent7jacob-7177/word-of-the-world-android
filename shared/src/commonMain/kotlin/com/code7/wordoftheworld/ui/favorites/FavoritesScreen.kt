@@ -34,6 +34,8 @@ import com.code7.wordoftheworld.resources.a11y_open_word
 import com.code7.wordoftheworld.resources.favorites_empty_state
 import com.code7.wordoftheworld.resources.favorites_title
 import com.code7.wordoftheworld.resources.remove_favorite
+import com.code7.wordoftheworld.ui.components.ContentWidth
+import com.code7.wordoftheworld.ui.components.contentWidth
 import com.code7.wordoftheworld.ui.res.stringResource
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -62,7 +64,8 @@ fun FavoritesScreen(
             modifier =
                 Modifier
                     .fillMaxSize()
-                    .padding(innerPadding),
+                    .padding(innerPadding)
+                    .contentWidth(ContentWidth.Reading),
         ) {
             if (favorites.isEmpty()) {
                 Column(

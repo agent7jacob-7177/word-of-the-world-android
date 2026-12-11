@@ -37,6 +37,8 @@ import com.code7.wordoftheworld.resources.Res
 import com.code7.wordoftheworld.resources.intro_start
 import com.code7.wordoftheworld.resources.intro_tagline
 import com.code7.wordoftheworld.resources.intro_title
+import com.code7.wordoftheworld.ui.components.ContentWidth
+import com.code7.wordoftheworld.ui.components.contentWidth
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
 import com.code7.wordoftheworld.ui.res.stringResource
 
@@ -78,7 +80,8 @@ fun WelcomeScreen(
                 .fillMaxSize()
                 .background(Brush.verticalGradient(listOf(top, bottom)))
                 .safeDrawingPadding()
-                .padding(horizontal = 24.dp, vertical = 16.dp),
+                .padding(horizontal = 24.dp, vertical = 16.dp)
+                .contentWidth(ContentWidth.Narrow),
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         // Scrolls on short screens (landscape, large fonts); the button below always stays in view.

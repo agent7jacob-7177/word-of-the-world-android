@@ -94,6 +94,7 @@ import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -128,6 +129,8 @@ import com.code7.wordoftheworld.resources.explore_section_scope_unlocked
 import com.code7.wordoftheworld.resources.explore_section_soonest
 import com.code7.wordoftheworld.resources.explore_section_unlocked
 import com.code7.wordoftheworld.resources.explore_title
+import com.code7.wordoftheworld.ui.components.ContentWidth
+import com.code7.wordoftheworld.ui.components.contentWidth
 import com.code7.wordoftheworld.ui.components.fitScale
 import com.code7.wordoftheworld.ui.components.flagEmoji
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
@@ -163,7 +166,7 @@ fun ExploreScreen(
         // The header is part of the content, so that it can scroll away; it brings its own status bar inset.
         Scaffold(modifier = Modifier.fillMaxSize(), contentWindowInsets = WindowInsets(0)) { innerPadding ->
             CollapsingHeader(
-                modifier = Modifier.fillMaxSize().padding(innerPadding),
+                modifier = Modifier.fillMaxSize().padding(innerPadding).contentWidth(ContentWidth.Wide),
                 header = {
                     ExploreHeader(uiState, listMode, onOpenAtlas) {
                         listMode = it
@@ -403,18 +406,19 @@ private fun CoachOverMap(
     map: @Composable () -> Unit,
 ) {
     var arrowFits by remember { mutableStateOf(false) }
-    var width by remember { mutableIntStateOf(0) }
+    var left by remember { mutableIntStateOf(0) }
     val inset = with(LocalDensity.current) { Coach.sideInset.roundToPx() }
     Layout(
         contents =
-            listOf(map, { if (coach != null) coach(pin?.takeIf { arrowFits }?.let { it.x - inset }) }),
+            listOf(map, { if (coach != null) coach(pin?.takeIf { arrowFits }?.let { it.x - left }) }),
     ) { (mapParts, coachParts), constraints ->
         val base = mapParts.first().measure(constraints)
-        width = base.width
-        val mark =
-            coachParts.firstOrNull()?.measure(
-                Constraints.fixedWidth((width - inset * 2).coerceAtLeast(0)),
-            )
+        val width = base.width
+        val markWidth = (width - inset * 2).coerceIn(0, Coach.maxWidth.roundToPx())
+        val mark = coachParts.firstOrNull()?.measure(Constraints.fixedWidth(markWidth))
+        // Centred on the pin, within the side insets; a mark as wide as the map allows starts at the inset.
+        val centred = (pin?.x?.roundToInt() ?: (width / 2)) - markWidth / 2
+        left = centred.coerceIn(inset, (width - inset - markWidth).coerceAtLeast(inset))
         val height = mapHeight.roundToPx()
         var top = 0
         if (mark != null) {
@@ -426,7 +430,7 @@ private fun CoachOverMap(
         }
         layout(base.width, maxOf(base.height, top + (mark?.height ?: 0))) {
             base.place(0, 0)
-            mark?.place(inset, top)
+            mark?.place(left, top)
         }
     }
 }
@@ -591,7 +595,7 @@ private fun ExploreList(
         return
     }
     LazyVerticalGrid(
-        columns = GridCells.Fixed(2),
+        columns = WordGridCells,
         modifier = Modifier.fillMaxSize().testTag(EXPLORE_LIST_TAG),
         contentPadding = PaddingValues(start = 14.dp, end = 14.dp, bottom = 12.dp),
         horizontalArrangement = Arrangement.spacedBy(10.dp),
@@ -989,6 +993,19 @@ fun exploreViewModel(): ExploreViewModel =
         factory = ExploreViewModelFactory(appContainer()),
     )
 
+/** Two cards across on phones, as many as fit at [CardWord.MinWideWidth] on wider screens. */
+private object WordGridCells : GridCells {
+    override fun Density.calculateCrossAxisCellSizes(
+        availableSize: Int,
+        spacing: Int,
+    ): List<Int> {
+        val fitting = (availableSize + spacing) / (CardWord.MinWideWidth.roundToPx() + spacing)
+        val columns = if (availableSize < CardWord.WideGrid.roundToPx()) 2 else fitting
+        val cells = availableSize - spacing * (columns - 1)
+        return List(columns) { cells / columns + if (it < cells % columns) 1 else 0 }
+    }
+}
+
 private const val MAX_TITLE_FONT_SCALE = 1f
 private const val MAX_TOGGLE_FONT_SCALE = 1.3f
 
@@ -1009,6 +1026,7 @@ internal const val EXPLORE_COACH_TAG = "exploreCoach"
 
 private object Coach {
     val sideInset = 24.dp
+    val maxWidth = 400.dp
     val pinGap = 15.dp
     val bottomGap = 8.dp
     val arrow = 8.dp
@@ -1018,4 +1036,6 @@ private object Coach {
 private object CardWord {
     const val FIT_CHARS = 11
     const val MAX_STAGGER = 6
+    val WideGrid = 560.dp
+    val MinWideWidth = 180.dp
 }

@@ -26,6 +26,7 @@ import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -87,6 +88,7 @@ import com.code7.wordoftheworld.resources.explore_teaser_unlocks
 import com.code7.wordoftheworld.resources.explore_teaser_unlocks_in
 import com.code7.wordoftheworld.resources.explore_tomorrow
 import com.code7.wordoftheworld.resources.word_kicker
+import com.code7.wordoftheworld.ui.components.ContentWidth
 import com.code7.wordoftheworld.ui.components.fitScale
 import com.code7.wordoftheworld.ui.components.flagEmoji
 import com.code7.wordoftheworld.ui.res.pluralStringResource
@@ -187,6 +189,7 @@ fun ExploreSheet(
         Surface(
             modifier =
                 Modifier
+                    .widthIn(max = ContentWidth.Reading)
                     .fillMaxWidth()
                     .heightIn(max = (screenHeightDp() * 3 / 4).dp)
                     .graphicsLayer { translationY = (1f - enter.value) * size.height }

@@ -27,6 +27,8 @@ import com.code7.wordoftheworld.platform.rememberReduceMotion
 import com.code7.wordoftheworld.resources.Res
 import com.code7.wordoftheworld.resources.passport_tab_favorites
 import com.code7.wordoftheworld.resources.passport_tab_stamps
+import com.code7.wordoftheworld.ui.components.ContentWidth
+import com.code7.wordoftheworld.ui.components.contentWidth
 import com.code7.wordoftheworld.ui.favorites.FavoritesScreen
 import com.code7.wordoftheworld.ui.favoritesViewModel
 import com.code7.wordoftheworld.ui.res.stringResource
@@ -70,7 +72,7 @@ internal fun PassportContent(
     val pager = rememberPagerState { Tabs.Titles.size }
     BoxWithConstraints(modifier.fillMaxSize()) {
         val compact = maxHeight < CompactHeight
-        Column(Modifier.fillMaxSize()) {
+        Column(Modifier.fillMaxSize().contentWidth(ContentWidth.Wide)) {
             if (state is PassportUiState.Ready) PassportHero(state, compact)
             PassportTabs(pager)
             PassportPages(pager, state, onOpenWord, favorites, Modifier.weight(1f))

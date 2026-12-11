@@ -25,6 +25,8 @@ import com.code7.wordoftheworld.data.pack.Word
 import com.code7.wordoftheworld.platform.rememberReduceMotion
 import com.code7.wordoftheworld.resources.Res
 import com.code7.wordoftheworld.resources.quiz_error
+import com.code7.wordoftheworld.ui.components.ContentWidth
+import com.code7.wordoftheworld.ui.components.contentWidth
 import com.code7.wordoftheworld.ui.navigation.extendUnderStatusBar
 import com.code7.wordoftheworld.ui.quiz.results.QuizResultsScreen
 import com.code7.wordoftheworld.ui.res.stringResource
@@ -93,6 +95,7 @@ private fun PlayingContent(
     val reduceMotion = rememberReduceMotion()
     Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(4.dp)) {
         QuizTopBar(
+            modifier = Modifier.contentWidth(ContentWidth.Reading),
             progress = (state.roundIndex + 1f) / state.quiz.rounds.size,
             xp = state.xpSoFar,
             onClose = onClose,

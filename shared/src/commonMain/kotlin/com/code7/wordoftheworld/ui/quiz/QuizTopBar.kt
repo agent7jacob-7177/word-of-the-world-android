@@ -53,9 +53,10 @@ internal fun QuizTopBar(
     progress: Float,
     xp: Int,
     onClose: () -> Unit,
+    modifier: Modifier = Modifier,
 ) {
     Row(
-        modifier = Modifier.fillMaxWidth().padding(start = 8.dp, end = 20.dp),
+        modifier = modifier.fillMaxWidth().padding(start = 8.dp, end = 20.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(8.dp),
     ) {

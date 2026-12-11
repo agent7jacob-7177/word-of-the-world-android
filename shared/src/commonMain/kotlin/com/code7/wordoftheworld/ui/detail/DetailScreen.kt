@@ -20,7 +20,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.platform.LocalWindowInfo
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.domain.quiz.QuizMode
@@ -35,6 +37,7 @@ import com.code7.wordoftheworld.ui.word.WordContent
 import com.code7.wordoftheworld.ui.word.WordPageActions
 import com.code7.wordoftheworld.ui.word.WordPageHero
 import com.code7.wordoftheworld.ui.word.WordPageLayout
+import com.code7.wordoftheworld.ui.word.WordPageMaxWidth
 
 /** The word page. [topInset] is the height of the status bar when the page is drawn under it. */
 @Composable
@@ -120,8 +123,11 @@ private fun ReadyContent(
         )
     val listState = rememberLazyListState()
     val heroOnTop by remember(listState) { derivedStateOf { listState.firstVisibleItemIndex == 0 } }
-    // White status bar icons while the gradient is behind them.
-    if (topInset > 0.dp && heroOnTop) LightStatusBarIcons()
+    // White status bar icons while the gradient is behind them. On wide screens the page is capped, so the ends of
+    // the status bar stay on the page colour.
+    val windowPx = LocalWindowInfo.current.containerSize.width
+    val windowWidth = with(LocalDensity.current) { windowPx.toDp() }
+    if (topInset > 0.dp && heroOnTop && windowWidth <= WordPageMaxWidth) LightStatusBarIcons()
     WordContent(
         word = word,
         listState = listState,
