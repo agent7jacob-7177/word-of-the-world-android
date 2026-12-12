@@ -11,6 +11,9 @@ interface NotificationAccess {
 
     /** Asks the user where the platform allows it; true if notifications are now allowed. */
     suspend fun request(): Boolean
+
+    /** Opens the system page where the user can allow notifications for this app. */
+    fun openSettings() {}
 }
 
 @Composable
