@@ -1,0 +1,17 @@
+Play Store screenshots - word-of-the-world (task 910)
+Rules: PNG, 24-bit RGB no alpha, sides 320-3840 px, long side <= 2x short side; tablet short side >= 1080.
+tablet7/ is an identical copy of tablet10/.
+
+phone/01-today-word.png  1080x1920  mode=RGB  OK  screen: today word
+phone/02-explore-map.png  1080x1920  mode=RGB  OK  screen: explore map
+phone/03-explore-list.png  1080x1920  mode=RGB  OK  screen: explore list
+phone/04-quiz.png  1080x1920  mode=RGB  OK  screen: quiz
+phone/05-did-you-know-quiz.png  1080x1920  mode=RGB  OK  screen: did you know quiz
+tablet10/01-today-word.png  2560x1600  mode=RGB  OK  screen: today word
+tablet10/02-explore-map.png  2560x1600  mode=RGB  OK  screen: explore map
+tablet10/03-explore-list.png  2560x1600  mode=RGB  OK  screen: explore list
+tablet10/04-quiz.png  2560x1600  mode=RGB  OK  screen: quiz
+tablet7/01-today-word.png  2560x1600  mode=RGB  OK  screen: today word
+tablet7/02-explore-map.png  2560x1600  mode=RGB  OK  screen: explore map
+tablet7/03-explore-list.png  2560x1600  mode=RGB  OK  screen: explore list
+tablet7/04-quiz.png  2560x1600  mode=RGB  OK  screen: quiz
