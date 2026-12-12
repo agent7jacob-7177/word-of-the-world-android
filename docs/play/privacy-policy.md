@@ -6,7 +6,7 @@ This policy covers the Android app "Word of the World" (package `com.code7.wordo
 
 ## Who we are
 
-The app is published by Jacob Benny John, trading as agent7jacob ("we", "us").
+The app is published by Jacob Benny John (agent7jacob) ("we", "us").
 Contact: support@agent7jacob.com. Website: https://agent7jacob.com
 
 ## The short version
@@ -25,7 +25,7 @@ None of this is sent to us or to anyone else by the app. You can delete it by cl
 
 ## What leaves your device
 
-Only one thing: a check for a newer word pack. When the app starts, and at most once a day, it requests a file from GitHub Pages (`agent7jacob-7177.github.io`) over HTTPS. The request contains no account, no search terms and no information we add about you. Like any web request, it reveals your device's IP address and the app's network library name to the server that hosts the file. We do not run any server for the app and receive no logs from these requests. UNVERIFIED: confirm in GitHub's documentation that Pages site owners do not receive visitor logs.
+Only one thing: a check for a newer word pack. When the app starts, and at most once a day, it requests a file from GitHub Pages (`agent7jacob-7177.github.io`) over HTTPS. The request contains no account, no search terms and no information we add about you. Like any web request, it reveals your device's IP address and the app's network library name to the server that hosts the file. We do not run any server for the app and receive no logs from these requests.
 
 If you are offline, the check fails quietly and the app uses the words it already has.
 
