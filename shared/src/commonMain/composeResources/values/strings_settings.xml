@@ -8,6 +8,8 @@
     <string name="settings_theme_dark">Dark</string>
     <string name="settings_notifications">Notifications</string>
     <string name="settings_daily_notification">Daily notification</string>
+    <string name="settings_notifications_blocked">Notifications are blocked</string>
+    <string name="settings_open_settings">Open settings</string>
     <string name="settings_notification_time">Notification time</string>
     <string name="settings_select_time">Select time</string>
     <string name="settings_done">Done</string>

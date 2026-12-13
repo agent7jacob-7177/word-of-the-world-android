@@ -50,8 +50,10 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SnackbarDuration
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -61,6 +63,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
@@ -79,6 +82,8 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.compose.LifecycleEventEffect
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.code7.wordoftheworld.appContainer
@@ -86,6 +91,7 @@ import com.code7.wordoftheworld.data.pack.Continent
 import com.code7.wordoftheworld.data.settings.ThemeMode
 import com.code7.wordoftheworld.domain.quiz.Progress
 import com.code7.wordoftheworld.notify.NotificationAccess
+import com.code7.wordoftheworld.notify.NotificationToggle
 import com.code7.wordoftheworld.notify.rememberNotificationAccess
 import com.code7.wordoftheworld.platform.appVersionName
 import com.code7.wordoftheworld.platform.rememberReduceMotion
@@ -105,6 +111,8 @@ import com.code7.wordoftheworld.resources.settings_license_code_desc
 import com.code7.wordoftheworld.resources.settings_license_content
 import com.code7.wordoftheworld.resources.settings_license_content_desc
 import com.code7.wordoftheworld.resources.settings_notification_time
+import com.code7.wordoftheworld.resources.settings_notifications_blocked
+import com.code7.wordoftheworld.resources.settings_open_settings
 import com.code7.wordoftheworld.resources.settings_preview_today_word
 import com.code7.wordoftheworld.resources.settings_report_problem
 import com.code7.wordoftheworld.resources.settings_select_time
@@ -163,6 +171,11 @@ fun SettingsScreen(
     val snackbarHostState = remember { SnackbarHostState() }
     val notificationAccess = rememberNotificationAccess()
     val coroutineScope = rememberCoroutineScope()
+    val blockedMessage = stringResource(Res.string.settings_notifications_blocked)
+    val openSettingsLabel = stringResource(Res.string.settings_open_settings)
+    // Re-read on resume: the user may have changed the permission in system settings.
+    var notificationsAllowed by remember { mutableStateOf(notificationAccess.isGranted()) }
+    LifecycleEventEffect(Lifecycle.Event.ON_RESUME) { notificationsAllowed = notificationAccess.isGranted() }
     var showTimePicker by remember { mutableIntStateOf(0) }
 
     val uriHandler = LocalUriHandler.current
@@ -198,6 +211,18 @@ fun SettingsScreen(
             progress = progress,
             todayWord = todayWord,
             notificationAccess = notificationAccess,
+            notificationsAllowed = notificationsAllowed,
+            onNotificationsDenied = {
+                coroutineScope.launch {
+                    val result =
+                        snackbarHostState.showSnackbar(
+                            message = blockedMessage,
+                            actionLabel = openSettingsLabel,
+                            duration = SnackbarDuration.Long,
+                        )
+                    if (result == SnackbarResult.ActionPerformed) notificationAccess.openSettings()
+                }
+            },
             coroutineScope = coroutineScope,
             viewModel = viewModel,
             innerPadding = innerPadding,
@@ -227,6 +252,8 @@ private fun SettingsScreenContent(
     progress: Progress,
     todayWord: com.code7.wordoftheworld.data.pack.Word?,
     notificationAccess: NotificationAccess,
+    notificationsAllowed: Boolean,
+    onNotificationsDenied: () -> Unit,
     coroutineScope: kotlinx.coroutines.CoroutineScope,
     viewModel: SettingsViewModel,
     innerPadding: PaddingValues,
@@ -254,23 +281,26 @@ private fun SettingsScreenContent(
                 todayWord = todayWord,
                 notificationTime = notificationTime,
                 onOpenPicker = onShowTimePicker,
+                showBlockedHint = NotificationToggle.isBlocked(notificationsEnabled, notificationsAllowed),
+                onOpenNotificationSettings = notificationAccess::openSettings,
                 onToggle = {
-                    if (notificationAccess.isRequired()) {
-                        if (!notificationAccess.isGranted()) {
+                    when (NotificationToggle.decide(notificationsEnabled, notificationsAllowed)) {
+                        NotificationToggle.Decision.TurnOff -> {
+                            coroutineScope.launch { viewModel.setNotificationsEnabled(false) }
+                        }
+
+                        NotificationToggle.Decision.TurnOn -> {
+                            coroutineScope.launch { viewModel.setNotificationsEnabled(true) }
+                        }
+
+                        NotificationToggle.Decision.AskPermission -> {
                             coroutineScope.launch {
-                                val granted = notificationAccess.request()
-                                if (granted) {
-                                    coroutineScope.launch { viewModel.setNotificationsEnabled(true) }
+                                if (notificationAccess.request()) {
+                                    viewModel.setNotificationsEnabled(true)
+                                } else {
+                                    onNotificationsDenied()
                                 }
                             }
-                        } else {
-                            coroutineScope.launch {
-                                viewModel.setNotificationsEnabled(!notificationsEnabled)
-                            }
-                        }
-                    } else {
-                        coroutineScope.launch {
-                            viewModel.setNotificationsEnabled(!notificationsEnabled)
                         }
                     }
                 },
@@ -432,6 +462,8 @@ private fun DailyWordSection(
     notificationTime: LocalTime,
     onOpenPicker: () -> Unit,
     onToggle: () -> Unit,
+    showBlockedHint: Boolean,
+    onOpenNotificationSettings: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     var previewVisible by remember { mutableIntStateOf(if (notificationsEnabled) 1 else 0) }
@@ -449,6 +481,23 @@ private fun DailyWordSection(
             enabled = notificationsEnabled,
             onToggle = onToggle,
         )
+
+        if (showBlockedHint) {
+            Row(
+                modifier = Modifier.fillMaxWidth().testTag("settings-notification-blocked"),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(
+                    text = stringResource(Res.string.settings_notifications_blocked),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.error,
+                    modifier = Modifier.weight(1f),
+                )
+                TextButton(onClick = onOpenNotificationSettings) {
+                    Text(stringResource(Res.string.settings_open_settings))
+                }
+            }
+        }
 
         AnimatedVisibility(
             visible = previewVisible == 1,
