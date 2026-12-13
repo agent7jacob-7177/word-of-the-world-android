@@ -15,6 +15,8 @@ import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.test.StandardTestDispatcher
+import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.runTest
 import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
@@ -59,7 +61,15 @@ class FavoritesViewModelTest {
                 .createTempFile("fav_vm_test_", "")
                 .apply { delete() }
                 .also { it.mkdir() }
-        database = Room.inMemoryDatabaseBuilder(context, WotwDatabase::class.java).allowMainThreadQueries().build()
+        database =
+            Room
+                .inMemoryDatabaseBuilder(context, WotwDatabase::class.java)
+                .allowMainThreadQueries()
+                // Room on the test scheduler, not its own thread pool: a pool thread would resume
+                // viewModelScope on Dispatchers.Main at any time, even while the rule resets it. A standard
+                // dispatcher, because Room confines it with limitedParallelism, which Unconfined rejects.
+                .setQueryCoroutineContext(StandardTestDispatcher(main.dispatcher.scheduler))
+                .build()
         userRepository = UserRepository(database.userDao(), Dispatchers.Unconfined)
         val cacheFile = File(tmpDir, "pack.json")
         packRepository =
@@ -72,22 +82,28 @@ class FavoritesViewModelTest {
         kotlinx.coroutines.runBlocking { packRepository.load() }
     }
 
-    /** Room delivers invalidations on its own executor, so wait in real time (max 5 s). */
-    private fun awaitTrue(condition: () -> Boolean) {
-        val deadline = System.currentTimeMillis() + 5_000
-        while (!condition() && System.currentTimeMillis() < deadline) {
-            Thread.sleep(10)
-        }
+    /** Room runs on the test scheduler, so once it is idle [condition] holds or never will. */
+    private fun TestScope.settled(condition: () -> Boolean) {
+        testScheduler.advanceUntilIdle()
         assertTrue(condition())
     }
 
     @After
     fun tearDown() {
-        // Stop the ViewModels' database collectors before the database closes.
-        main.clearViewModels()
+        // test() has cleared the ViewModels, so no collector outlives the database.
         database.close()
         tmpDir.deleteRecursively()
     }
+
+    /** Runs [block], then clears its ViewModels while still inside runTest, before the database closes. */
+    private fun test(block: suspend TestScope.() -> Unit) =
+        runTest {
+            try {
+                block()
+            } finally {
+                main.clearViewModels()
+            }
+        }
 
     private fun readFixtureJson(): String {
         val stream = javaClass.classLoader.getResourceAsStream("pack-fixture.json")
@@ -108,14 +124,14 @@ class FavoritesViewModelTest {
 
     @Test
     fun `empty when no favorites`() =
-        runTest {
+        test {
             val vm = createViewModel()
             assertTrue(vm.favorites.value.isEmpty())
         }
 
     @Test
     fun `shows favorited word`() =
-        runTest {
+        test {
             val vm = createViewModel()
             val count = database.userDao().isFavorite("komorebi-jpn").first()
             assertFalse("favorite should not exist yet", count)
@@ -125,7 +141,7 @@ class FavoritesViewModelTest {
             val favIds = userRepository.favorites.first()
             assertEquals(1, favIds.size)
             assertTrue(favIds.contains("komorebi-jpn"))
-            awaitTrue { vm.favorites.value.size == 1 }
+            settled { vm.favorites.value.size == 1 }
             assertEquals(
                 "komorebi-jpn",
                 vm.favorites.value[0]
@@ -135,14 +151,14 @@ class FavoritesViewModelTest {
 
     @Test
     fun `multiple favorites sorted newest first by id`() =
-        runTest {
+        test {
             val vm = createViewModel()
             userRepository.toggleFavorite("komorebi-jpn")
             userRepository.toggleFavorite("ubuntu-zul")
             userRepository.toggleFavorite("saudade-por")
             val favIds = userRepository.favorites.first()
             assertEquals(3, favIds.size)
-            awaitTrue { vm.favorites.value.size == 3 }
+            settled { vm.favorites.value.size == 3 }
             val list = vm.favorites.value
             assertEquals("ubuntu-zul", list[0].word.id)
             assertEquals("saudade-por", list[1].word.id)
@@ -151,10 +167,10 @@ class FavoritesViewModelTest {
 
     @Test
     fun `word data is complete`() =
-        runTest {
+        test {
             val vm = createViewModel()
             userRepository.toggleFavorite("komorebi-jpn")
-            awaitTrue { vm.favorites.value.size == 1 }
+            settled { vm.favorites.value.size == 1 }
             val list = vm.favorites.value
             val entry = list[0]
             assertEquals("木漏れ日", entry.word.word)
@@ -170,26 +186,26 @@ class FavoritesViewModelTest {
 
     @Test
     fun `toggleFavorite removes from list`() =
-        runTest {
+        test {
             val vm = createViewModel()
             userRepository.toggleFavorite("komorebi-jpn")
             userRepository.favorites.first()
-            awaitTrue { vm.favorites.value.size == 1 }
+            settled { vm.favorites.value.size == 1 }
             vm.toggleFavorite("komorebi-jpn")
-            awaitTrue { vm.favorites.value.isEmpty() }
+            settled { vm.favorites.value.isEmpty() }
         }
 
     @Test
     fun `unfavorited word does not appear`() =
-        runTest {
+        test {
             val vm = createViewModel()
             userRepository.toggleFavorite("komorebi-jpn")
             userRepository.toggleFavorite("ubuntu-zul")
             val favIds = userRepository.favorites.first()
             assertEquals(2, favIds.size)
-            awaitTrue { vm.favorites.value.size == 2 }
+            settled { vm.favorites.value.size == 2 }
             userRepository.toggleFavorite("komorebi-jpn")
-            awaitTrue { vm.favorites.value.size == 1 }
+            settled { vm.favorites.value.size == 1 }
             assertEquals(
                 "ubuntu-zul",
                 vm.favorites.value[0]
