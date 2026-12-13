@@ -1,0 +1,167 @@
+# App Store listing draft: Word of the World (iOS)
+
+Status: **DRAFT for Jacob's review. Nothing has been entered in or uploaded to App Store Connect.**
+Task #751 (wotw phase "7 iOS App Store"). Bundle ID `com.code7.wordoftheworld`, app record "Word of the World" (SKU `wotw-ios`). Character counts computed with
+Python `len()`; every text field below is ASCII, so Apple's counts match.
+Source copy: `docs/play/listing.md` (Play listing), adapted for iOS (no Android-only features, "iPhone and iPad").
+Shared iOS guide: agent-notes `02_Technical_Guides/iOS_Build_and_Release.md`.
+
+## Text fields
+
+### Name (17/30)
+```
+Word of the World
+```
+
+### Subtitle (27/30)
+```
+A world language word a day
+```
+
+### Promotional text (152/170, can be changed without a new build)
+```
+One word from a world language each day: meaning, native-speaker audio, where it is spoken on a map, and the story of where it came from. Works offline.
+```
+
+### Keywords (94/100, comma-separated, no spaces after commas)
+```
+vocabulary,etymology,dictionary,linguistics,geography,quiz,learn,culture,pronunciation,foreign
+```
+Name and subtitle words (word, world, language, day) are indexed already and not repeated.
+
+### Description (2408/4000)
+```
+Word of the World introduces one word from a world language each day. For every word you see the meaning, an example, where it is spoken on a map, and the story of where it came from.
+
+WHAT YOU GET
+- Today: the word in its native script, with transliteration, IPA pronunciation guide, part of speech, meaning and an example sentence where one is available.
+- Listen: native-speaker recordings from Wikimedia Commons for some words. For the others, Listen uses your device's built-in voice for that language if it has one. IPA is always shown.
+- Origin timeline: the stages a word passed through, from an ancestor language to the language it is spoken in today.
+- World map: highlights where the word is spoken. The map is built into the app and works offline.
+- Explore: browse words, filter by continent or language family, and search.
+- Favorites and learned marks: save words and mark the ones you know, stored on your device.
+- Quiz and passport: short quiz questions about a word, with your results kept in a passport on your device.
+- Share: turn a word into an image card and send it with any app, or save it to Photos.
+- Daily reminder: optional, off until you turn it on, at a time you choose.
+- Light and dark themes, on iPhone and iPad.
+
+WORKS OFFLINE
+The words, pronunciation recordings and map are built into the app, so you can read, listen and quiz yourself without a connection. The app may check, at most once a day, for a newer word pack published on GitHub Pages and download it. The request carries no account or personal information beyond what any web request carries, such as your IP address.
+
+NO ACCOUNT, NO ADS, NO ANALYTICS
+There is no sign-in, no advertising and no analytics or crash-reporting library. Your favorites, learned marks, quiz results and settings stay on your device.
+
+SOURCES AND LICENCES
+Word content is adapted from Wiktionary and Wikipedia contributors and is available under CC BY-SA 4.0; each word page links to its sources. Pronunciation recordings come from Wikimedia Commons, each under its own licence (CC0, CC BY or CC BY-SA), credited next to the Listen button. The world map uses Natural Earth data (public domain). Wikipedia, Wiktionary and Wikimedia Commons are projects of the Wikimedia Foundation; this app is not affiliated with or endorsed by it.
+
+The app's code is open source under the MIT licence.
+
+Questions or problems: support@agent7jacob.com
+```
+
+## URLs
+
+| Field | Value | Checked 2026-12-12 |
+|---|---|---|
+| Support URL (required) | https://github.com/agent7jacob-7177/word-of-the-world-android/issues | Public issue tracker (also linked from the app's Settings); works today |
+| Marketing URL (optional) | https://github.com/agent7jacob-7177/word-of-the-world-android | |
+| Privacy Policy URL (required) | https://agent7jacob.com/privacy/wordoftheworld | HTTP 200 |
+
+Notes:
+- `https://agent7jacob.com/support` is the "coming soon" placeholder, so the issue tracker is used instead.
+- **No in-app privacy link found:** Settings links the repository, the issue tracker and the licence (`shared/src/commonMain/kotlin/com/code7/wordoftheworld/ui/settings/SettingsScreen.kt`), but `grep -ri privacy shared/src/commonMain` finds nothing. Guideline 5.1.1 wants the policy reachable in the app: add a "Privacy policy" row (small code task).
+- The published policy describes the Android app; add an iOS paragraph (iCloud/device backup, notification permission on iOS, saving share cards to Photos).
+
+## Category
+- Primary: **Education**. Secondary: **Reference**.
+- As in the Play listing: vocabulary, etymology and geography with a quiz.
+
+## Copyright and contact
+- Copyright: `2026 Jacob Benny John`
+- App Review contact: Jacob (name, phone, email entered by him in App Store Connect; not stored here).
+- Sign-in required for review: **No** (no accounts).
+
+## Age rating questionnaire (App Store Connect, 2025 questionnaire)
+Question wording UNVERIFIED against the live form. Basis: `docs/play/content-rating.md`.
+
+| Section / item | Answer | Why |
+|---|---|---|
+| In-app controls: parental controls / age assurance | No / No | None |
+| Capabilities: unrestricted web access | **No** | No in-app browser or web view: source links (Wiktionary, Wikipedia, Commons) open in Safari outside the app. If Apple counts links that leave the app, the answer becomes Yes; check the help text in the form |
+| Capabilities: user-generated content | No | All content is the developer's reviewed word pack |
+| Capabilities: messaging and chat | No | |
+| Capabilities: advertising | No | |
+| Profanity or crude humour | None | Word selection is reviewed; "Vulgar Latin" appears only as a linguistic term |
+| Alcohol, tobacco or drug use or references | Infrequent/mild references | Educational mentions only (e.g. kava glossed as an alcoholic beverage); answer None if the form asks only about depiction or promotion |
+| Horror/fear, mature or suggestive themes, medical or wellness | None | |
+| Sexual content or nudity | None | |
+| Violence | None | Only incidental words like "violent windstorm" |
+| Gambling, simulated gambling, contests, loot boxes | None | The quiz awards XP and stamps, no stakes or purchases |
+
+Expected result: **4+**. UNVERIFIED until the form computes it.
+
+## App Privacy ("nutrition label")
+Derived from `docs/play/data-safety.md` (section 3: "No" to collection) and `iosApp/iosApp/PrivacyInfo.xcprivacy`
+(no tracking, no collected data types).
+
+| Question | Answer |
+|---|---|
+| Do you or your third-party partners collect data from this app? | **No, data not collected** |
+| Tracking | No |
+
+Why: favorites, learned marks, quiz results and settings never leave the device. The only network request is a
+daily, anonymous GET of the word pack from GitHub Pages (no identifier, no user data). Reminders are local
+notifications scheduled on the device. Saving a share card to Photos uses add-only access
+(`NSPhotoLibraryAddUsageDescription`); the app never reads the photo library. Pronunciation uses bundled clips or
+the system voice (`AVSpeechSynthesizer`), on device. The manifest's required-reason APIs: UserDefaults `CA92.1`,
+file timestamps `C617.1`, system boot time `35F9.1`.
+
+## Screenshot plan
+Screens the CI job captures (`scripts/ios-screenshots.sh`, throw-away simulator, launch argument `-wotwScreen`):
+`ios-welcome.png`, `ios-today.png`, `ios-explore.png`, `ios-atlas.png`, `ios-passport.png`, `ios-settings.png`,
+`ios-word.png` (word `komorebi-jpn`), `ios-quiz.png`.
+
+Order for the listing:
+1. `today`: the daily word with script, IPA and meaning. Caption idea: "One word from the world, every day".
+2. `word`: origin timeline and map. "Where it comes from, where it is spoken".
+3. `atlas`: the world map. "Explore the map, offline".
+4. `quiz`: "Quiz yourself".
+5. `passport`: "Collect stamps in your passport".
+6. `explore`: "Browse by continent and language family".
+7. `welcome` (optional).
+
+Some committed iPhone shots in `docs/screenshots/ios/` are half size (603 x 1311: atlas, explore, passport, quiz,
+settings) and cannot be uploaded; use the CI artifact or a fresh `mac-build` run instead.
+
+### Required sizes (App Store Connect screenshot specifications, fetched 2026-12-12)
+| Set | Simulator | Pixels | Status |
+|---|---|---|---|
+| iPhone with Dynamic Island, medium (listed as the required iPhone size) | iPhone 18 Pro (what `ios.yml` uses) | 1206 x 2622 | CI artifact `ios-screenshots` on every iOS run |
+| iPhone 6.9" (Dynamic Island, large; the brief's "6.9 inch required") | iPhone 18 Pro Max | 1320 x 2868 | **Not produced yet**: one manual run with `SIMULATOR: iPhone 18 Pro Max` (workflow_dispatch on a branch, or `mac-build`) |
+| iPad 13" (required: the app is universal, `TARGETED_DEVICE_FAMILY "1,2"`) | iPad Pro 13-inch (M5) | 2064 x 2752 | `docs/screenshots/ipad/ipad-13.png` (one screen, task 846); take the listing screens with the same simulator |
+
+Upload both iPhone sets so the listing is complete under either reading of Apple's rules.
+
+**Alpha channel:** every PNG from `xcrun simctl io screenshot` in `docs/screenshots/` is RGBA, and App Store
+Connect refuses screenshots with an alpha channel. Flatten before upload, e.g. on a Mac:
+`for f in *.png; do sips -s format jpeg -s formatOptions 95 "$f" --out "${f%.png}.jpg"; done`
+(or Python Pillow `Image.open(f).convert("RGB").save(...)`).
+Status bar is already 9:41 / full battery (the script overrides it).
+
+## App Review notes (draft for the submission row #752)
+```
+Word of the World shows one word from a world language each day with its meaning, native-speaker audio or the
+system voice, an origin timeline and a world map. All words, recordings and the map are built into the app and work
+offline; a small word-pack update is fetched from GitHub Pages at most once a day. Favorites, quiz results and the
+passport are stored on the device. No account, ads, purchases or analytics. Daily reminders are optional local
+notifications. Word content is adapted from Wiktionary/Wikipedia (CC BY-SA 4.0) with sources linked on each word.
+```
+Guidelines to watch: 4.2 (native features: offline pack, audio, quiz, map), 5.2 (licensed content and attribution).
+Note from the Play listing: the pack's `launch_date` is 2027-01-01 (`content/pack.json`); check what "today" shows
+before the review build.
+
+## Open items before entering this in App Store Connect
+1. Jacob approves or edits the text above.
+2. Add a privacy-policy row in Settings (none found), and the iOS paragraph to the published policy.
+3. Re-take the half-size iPhone shots; produce the 6.9" iPhone and iPad 13" sets; flatten to RGB.
+4. Check the pack's launch date against what the review build shows as "today".
