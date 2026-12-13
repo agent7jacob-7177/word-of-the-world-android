@@ -15,6 +15,9 @@ import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.test.StandardTestDispatcher
+import kotlin.time.toDuration
+import kotlin.time.DurationUnit
 import kotlinx.coroutines.test.runTest
 import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
@@ -44,7 +47,8 @@ class FavoritesViewModelTest {
     private lateinit var context: android.content.Context
 
     @get:Rule
-    val main = MainDispatcherRule()
+    val main = MainDispatcherRule(StandardTestDispatcher())
+    private val testDispatcher = main.dispatcher
 
     @Before
     fun setUp() {
@@ -59,7 +63,11 @@ class FavoritesViewModelTest {
                 .createTempFile("fav_vm_test_", "")
                 .apply { delete() }
                 .also { it.mkdir() }
-        database = Room.inMemoryDatabaseBuilder(context, WotwDatabase::class.java).allowMainThreadQueries().build()
+        database = Room
+            .inMemoryDatabaseBuilder(context, WotwDatabase::class.java)
+            .allowMainThreadQueries()
+            .setQueryCoroutineContext(main.dispatcher)
+            .build()
         userRepository = UserRepository(database.userDao(), Dispatchers.Unconfined)
         val cacheFile = File(tmpDir, "pack.json")
         packRepository =
@@ -72,11 +80,11 @@ class FavoritesViewModelTest {
         kotlinx.coroutines.runBlocking { packRepository.load() }
     }
 
-    /** Room delivers invalidations on its own executor, so wait in real time (max 5 s). */
+    /** Room delivers invalidations on its own executor: advance the test dispatcher until idle. */
     private fun awaitTrue(condition: () -> Boolean) {
         val deadline = System.currentTimeMillis() + 5_000
         while (!condition() && System.currentTimeMillis() < deadline) {
-            Thread.sleep(10)
+            main.dispatcher.scheduler.advanceUntilIdle()
         }
         assertTrue(condition())
     }
@@ -108,15 +116,17 @@ class FavoritesViewModelTest {
 
     @Test
     fun `empty when no favorites`() =
-        runTest {
+        runTest(timeout = 5000L.toDuration(DurationUnit.MILLISECONDS)) {
             val vm = createViewModel()
+            testDispatcher.scheduler.advanceUntilIdle()
             assertTrue(vm.favorites.value.isEmpty())
         }
 
     @Test
     fun `shows favorited word`() =
-        runTest {
+        runTest(timeout = 5000L.toDuration(DurationUnit.MILLISECONDS)) {
             val vm = createViewModel()
+            testDispatcher.scheduler.advanceUntilIdle()
             val count = database.userDao().isFavorite("komorebi-jpn").first()
             assertFalse("favorite should not exist yet", count)
             userRepository.toggleFavorite("komorebi-jpn")
@@ -135,8 +145,9 @@ class FavoritesViewModelTest {
 
     @Test
     fun `multiple favorites sorted newest first by id`() =
-        runTest {
+        runTest(timeout = 5000L.toDuration(DurationUnit.MILLISECONDS)) {
             val vm = createViewModel()
+            testDispatcher.scheduler.advanceUntilIdle()
             userRepository.toggleFavorite("komorebi-jpn")
             userRepository.toggleFavorite("ubuntu-zul")
             userRepository.toggleFavorite("saudade-por")
@@ -151,8 +162,9 @@ class FavoritesViewModelTest {
 
     @Test
     fun `word data is complete`() =
-        runTest {
+        runTest(timeout = 5000L.toDuration(DurationUnit.MILLISECONDS)) {
             val vm = createViewModel()
+            testDispatcher.scheduler.advanceUntilIdle()
             userRepository.toggleFavorite("komorebi-jpn")
             awaitTrue { vm.favorites.value.size == 1 }
             val list = vm.favorites.value
@@ -170,8 +182,9 @@ class FavoritesViewModelTest {
 
     @Test
     fun `toggleFavorite removes from list`() =
-        runTest {
+        runTest(timeout = 5000L.toDuration(DurationUnit.MILLISECONDS)) {
             val vm = createViewModel()
+            testDispatcher.scheduler.advanceUntilIdle()
             userRepository.toggleFavorite("komorebi-jpn")
             userRepository.favorites.first()
             awaitTrue { vm.favorites.value.size == 1 }
@@ -181,8 +194,9 @@ class FavoritesViewModelTest {
 
     @Test
     fun `unfavorited word does not appear`() =
-        runTest {
+        runTest(timeout = 5000L.toDuration(DurationUnit.MILLISECONDS)) {
             val vm = createViewModel()
+            testDispatcher.scheduler.advanceUntilIdle()
             userRepository.toggleFavorite("komorebi-jpn")
             userRepository.toggleFavorite("ubuntu-zul")
             val favIds = userRepository.favorites.first()
