@@ -39,6 +39,7 @@ import androidx.compose.material.icons.filled.Info
 import androidx.compose.material.icons.filled.Notifications
 import androidx.compose.material.icons.filled.NotificationsPaused
 import androidx.compose.material.icons.filled.Palette
+import androidx.compose.material.icons.filled.PrivacyTip
 import androidx.compose.material.icons.filled.Public
 import androidx.compose.material.icons.filled.Schedule
 import androidx.compose.material3.AlertDialog
@@ -114,6 +115,8 @@ import com.code7.wordoftheworld.resources.settings_notification_time
 import com.code7.wordoftheworld.resources.settings_notifications_blocked
 import com.code7.wordoftheworld.resources.settings_open_settings
 import com.code7.wordoftheworld.resources.settings_preview_today_word
+import com.code7.wordoftheworld.resources.settings_privacy
+import com.code7.wordoftheworld.resources.settings_privacy_desc
 import com.code7.wordoftheworld.resources.settings_report_problem
 import com.code7.wordoftheworld.resources.settings_select_time
 import com.code7.wordoftheworld.resources.settings_stamps
@@ -336,9 +339,7 @@ private fun SettingsScreenContent(
                 icon = Icons.Default.BugReport,
                 label = stringResource(Res.string.settings_report_problem),
                 onClick = {
-                    uriHandler.openUri(
-                        "https://github.com/agent7jacob-7177/word-of-the-world-android/issues",
-                    )
+                    uriHandler.openUri(SettingsLinks.ISSUES)
                 },
                 modifier = Modifier.staggeredEntrance(Profile.REPORT_STAGGER_INDEX),
             )
@@ -669,14 +670,21 @@ private fun AboutSection(
             title = Res.string.settings_license_content,
             subtitle = Res.string.settings_license_content_desc,
             uriHandler = uriHandler,
-            uri = "https://creativecommons.org/licenses/by-sa/4.0/",
+            uri = SettingsLinks.CONTENT_LICENSE,
         )
         UriPreferenceRow(
             icon = Icons.Default.Code,
             title = Res.string.settings_license_code,
             subtitle = Res.string.settings_license_code_desc,
             uriHandler = uriHandler,
-            uri = "https://github.com/agent7jacob-7177/word-of-the-world-android",
+            uri = SettingsLinks.SOURCE_REPO,
+        )
+        UriPreferenceRow(
+            icon = Icons.Default.PrivacyTip,
+            title = Res.string.settings_privacy,
+            subtitle = Res.string.settings_privacy_desc,
+            uriHandler = uriHandler,
+            uri = SettingsLinks.PRIVACY_POLICY,
         )
     }
 }
