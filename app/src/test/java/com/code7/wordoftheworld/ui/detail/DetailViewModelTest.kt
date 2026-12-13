@@ -17,7 +17,8 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.first
-import kotlinx.coroutines.runBlocking
+import kotlinx.coroutines.test.StandardTestDispatcher
+import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.runTest
 import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
@@ -62,7 +63,15 @@ class DetailViewModelTest {
                 .createTempFile("detail_vm_test_", "")
                 .apply { delete() }
                 .also { it.mkdir() }
-        database = Room.inMemoryDatabaseBuilder(context, WotwDatabase::class.java).allowMainThreadQueries().build()
+        database =
+            Room
+                .inMemoryDatabaseBuilder(context, WotwDatabase::class.java)
+                .allowMainThreadQueries()
+                // Room on the test scheduler, not its own thread pool: a pool thread would resume
+                // viewModelScope on Dispatchers.Main at any time, even while the rule resets it. A standard
+                // dispatcher, because Room confines it with limitedParallelism, which Unconfined rejects.
+                .setQueryCoroutineContext(StandardTestDispatcher(main.dispatcher.scheduler))
+                .build()
         userRepository = UserRepository(database.userDao(), Dispatchers.Unconfined)
         pronouncer = FakePronouncer()
         val cacheFile = File(tmpDir, "pack.json")
@@ -76,22 +85,28 @@ class DetailViewModelTest {
         kotlinx.coroutines.runBlocking { packRepository.load() }
     }
 
-    /** Room delivers invalidations on its own executor, so wait in real time (max 5 s). */
-    private fun awaitTrue(condition: () -> Boolean) {
-        val deadline = System.currentTimeMillis() + 5_000
-        while (!condition() && System.currentTimeMillis() < deadline) {
-            Thread.sleep(10)
-        }
+    /** Room runs on the test scheduler, so once it is idle [condition] holds or never will. */
+    private fun TestScope.settled(condition: () -> Boolean) {
+        testScheduler.advanceUntilIdle()
         assertTrue(condition())
     }
 
     @After
     fun tearDown() {
-        // Stop the ViewModels' database collectors before the database closes.
-        main.clearViewModels()
+        // test() has cleared the ViewModels, so no collector outlives the database.
         database.close()
         tmpDir.deleteRecursively()
     }
+
+    /** Runs [block], then clears its ViewModels while still inside runTest, before the database closes. */
+    private fun test(block: suspend TestScope.() -> Unit) =
+        runTest {
+            try {
+                block()
+            } finally {
+                main.clearViewModels()
+            }
+        }
 
     private fun readFixtureJson(): String {
         val stream = javaClass.classLoader.getResourceAsStream("pack-fixture.json")
@@ -118,7 +133,7 @@ class DetailViewModelTest {
 
     @Test
     fun `bundled clip is chosen over the English voice`() =
-        runTest {
+        test {
             pronouncer.available = false
             val clips = FakeClipPlayer(setOf("audio/saudade-por.ogg"))
             val vm = createViewModel("saudade-por", clips)
@@ -132,7 +147,7 @@ class DetailViewModelTest {
 
     @Test
     fun `a word used in English is spoken by the English voice`() =
-        runTest {
+        test {
             // Task 553: no clip, but ubuntu is used in English, so the English voice says the English spelling.
             pronouncer.available = false
             val clips = FakeClipPlayer(setOf("audio/saudade-por.ogg"))
@@ -146,14 +161,14 @@ class DetailViewModelTest {
 
     @Test
     fun `the English voice stands in when the clip is not in the APK`() =
-        runTest {
+        test {
             val vm = createViewModel("saudade-por", FakeClipPlayer(emptySet()))
             assertEquals(Voice.English("saudade"), vm.voice.value)
         }
 
     @Test
     fun `no voice and nothing said for a word with no clip that is not used in English`() =
-        runTest {
+        test {
             pronouncer.readyFlow.value = true
             pronouncer.available = true
             val clips = FakeClipPlayer(setOf("audio/saudade-por.ogg"))
@@ -180,7 +195,7 @@ class DetailViewModelTest {
 
     @Test
     fun `loading state when word not found`() =
-        runTest {
+        test {
             val vm = createViewModel("nonexistent-word")
             testScheduler.advanceUntilIdle()
             val state = vm.uiState.value
@@ -189,7 +204,7 @@ class DetailViewModelTest {
 
     @Test
     fun `ready state when word exists`() =
-        runTest {
+        test {
             val pack = packRepository.pack.value
             println("DEBUG: pack = ${pack != null}")
             if (pack != null) {
@@ -216,7 +231,7 @@ class DetailViewModelTest {
 
     @Test
     fun `isFavorite starts false`() =
-        runTest {
+        test {
             val vm = createViewModel("komorebi-jpn")
             testScheduler.advanceUntilIdle()
             assertFalse(vm.isFavorite.value)
@@ -224,27 +239,28 @@ class DetailViewModelTest {
 
     @Test
     fun `toggleFavorite updates isFavorite`() =
-        runTest {
+        test {
             val vm = createViewModel("komorebi-jpn")
             testScheduler.advanceUntilIdle()
             assertFalse(vm.isFavorite.value)
             vm.toggleFavorite()
-            awaitTrue { vm.isFavorite.value }
+            settled { vm.isFavorite.value }
             vm.toggleFavorite()
-            awaitTrue { !vm.isFavorite.value }
+            settled { !vm.isFavorite.value }
         }
 
     @Test
     fun `markLearned records learning`() =
-        runTest {
+        test {
             val vm = createViewModel("komorebi-jpn")
             vm.markLearned()
-            awaitTrue { runBlocking { userRepository.learned.first() }.contains("komorebi-jpn") }
+            testScheduler.advanceUntilIdle()
+            assertTrue(userRepository.learned.first().contains("komorebi-jpn"))
         }
 
     @Test
     fun `pronouncerReady reflects pronouncer state`() =
-        runTest {
+        test {
             val vm = createViewModel("komorebi-jpn")
             assertFalse(vm.pronouncerReady.value)
             (vm.pronouncer as FakePronouncer).readyFlow.value = true
@@ -253,14 +269,14 @@ class DetailViewModelTest {
 
     @Test
     fun `word is null for nonexistent id`() =
-        runTest {
+        test {
             val vm = createViewModel("missing-word")
             assertNull(vm.word.value)
         }
 
     @Test
     fun `shows komorebi word`() =
-        runTest {
+        test {
             val vm = createViewModel("komorebi-jpn")
             testScheduler.advanceUntilIdle()
             val word = vm.word.value

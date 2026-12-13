@@ -12,9 +12,9 @@ import com.code7.wordoftheworld.testing.MainDispatcherRule
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.test.StandardTestDispatcher
+import kotlinx.coroutines.test.TestScope
 import kotlinx.coroutines.test.runTest
-import kotlinx.coroutines.withContext
-import kotlinx.coroutines.withTimeout
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.TimeZone
 import kotlinx.datetime.todayIn
@@ -69,17 +69,34 @@ class ExploreViewModelTest {
         val context =
             androidx.test.core.app.ApplicationProvider
                 .getApplicationContext<android.content.Context>()
-        database = Room.inMemoryDatabaseBuilder(context, WotwDatabase::class.java).allowMainThreadQueries().build()
+        database =
+            Room
+                .inMemoryDatabaseBuilder(context, WotwDatabase::class.java)
+                .allowMainThreadQueries()
+                // Room on the test scheduler, not its own thread pool: a pool thread would resume
+                // viewModelScope on Dispatchers.Main at any time, even while the rule resets it. A standard
+                // dispatcher, because Room confines it with limitedParallelism, which Unconfined rejects.
+                .setQueryCoroutineContext(StandardTestDispatcher(main.dispatcher.scheduler))
+                .build()
         userRepository = UserRepository(database.userDao(), Dispatchers.Unconfined)
     }
 
     @After
     fun tearDown() {
-        // Stop the ViewModels' database collectors before the database closes.
-        main.clearViewModels()
+        // test() has cleared the ViewModels, so no collector outlives the database.
         database.close()
         tmpDir.deleteRecursively()
     }
+
+    /** Runs [block], then clears its ViewModels while still inside runTest, before the database closes. */
+    private fun test(block: suspend TestScope.() -> Unit) =
+        runTest {
+            try {
+                block()
+            } finally {
+                main.clearViewModels()
+            }
+        }
 
     private fun readFixtureJson(): String {
         val stream = javaClass.classLoader.getResourceAsStream("pack-fixture.json")
@@ -98,7 +115,7 @@ class ExploreViewModelTest {
 
     @Test
     fun searchExcludesLockedWords() =
-        runTest {
+        test {
             // Day 1: only komorebi is unlocked, ubuntu and saudade are locked
             val vm = createViewModel(LocalDate(2027, 1, 1))
             testDispatcher.scheduler.advanceUntilIdle()
@@ -116,7 +133,7 @@ class ExploreViewModelTest {
 
     @Test
     fun searchUnlockedWordReturnsResult() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             vm.setQuery("sunlight")
             testDispatcher.scheduler.advanceUntilIdle()
@@ -128,7 +145,7 @@ class ExploreViewModelTest {
 
     @Test
     fun searchPlaceholderReflectsUnlockedOnly() =
-        runTest {
+        test {
             // Day 1: 1 unlocked word
             val vm = createViewModel(LocalDate(2027, 1, 1))
             testDispatcher.scheduler.advanceUntilIdle()
@@ -140,7 +157,7 @@ class ExploreViewModelTest {
 
     @Test
     fun searchOnDayWithAllUnlockedReturnsAllMatches() =
-        runTest {
+        test {
             // Day 3: all 3 words unlocked
             val vm = createViewModel(LocalDate(2027, 1, 3))
             vm.setQuery("compassion")
@@ -155,7 +172,7 @@ class ExploreViewModelTest {
 
     @Test
     fun continentFilterAppliesToUnlockedWords() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             vm.setContinent("Africa")
             testDispatcher.scheduler.advanceUntilIdle()
@@ -167,7 +184,7 @@ class ExploreViewModelTest {
 
     @Test
     fun continentFilterAppliesToLockedWords() =
-        runTest {
+        test {
             // Day 1: komorebi unlocked, ubuntu (Africa) and saudade (Europe) locked
             val vm = createViewModel(LocalDate(2027, 1, 1))
             vm.setContinent("Africa")
@@ -185,7 +202,7 @@ class ExploreViewModelTest {
 
     @Test
     fun continentFilterEurope() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             vm.setContinent("Europe")
             testDispatcher.scheduler.advanceUntilIdle()
@@ -197,7 +214,7 @@ class ExploreViewModelTest {
 
     @Test
     fun clearingContinentFilterRestoresAll() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             vm.setContinent("Africa")
             testDispatcher.scheduler.advanceUntilIdle()
@@ -214,7 +231,7 @@ class ExploreViewModelTest {
 
     @Test
     fun countryClustersGroupByIso() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -228,7 +245,7 @@ class ExploreViewModelTest {
 
     @Test
     fun countryClusterHasLatLonOfFirstWord() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -244,7 +261,7 @@ class ExploreViewModelTest {
 
     @Test
     fun countryClusterUnlockedCount() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -259,7 +276,7 @@ class ExploreViewModelTest {
 
     @Test
     fun countryClusterLockedOnDay1() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 1))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -274,7 +291,7 @@ class ExploreViewModelTest {
 
     @Test
     fun countryClusterProgressCalculation() =
-        runTest {
+        test {
             // Day 3: all unlocked → progress 1.0 for all
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
@@ -304,7 +321,7 @@ class ExploreViewModelTest {
 
     @Test
     fun unlockedCountReflectsCalendar() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 1))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -315,7 +332,7 @@ class ExploreViewModelTest {
 
     @Test
     fun unlockedCountAllOnDay3() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -326,7 +343,7 @@ class ExploreViewModelTest {
 
     @Test
     fun unlockedCountriesCount() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -336,7 +353,7 @@ class ExploreViewModelTest {
 
     @Test
     fun unlockedCountriesPartial() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 1))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -348,7 +365,7 @@ class ExploreViewModelTest {
 
     @Test
     fun continentProgressIncludesAllContinents() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -361,7 +378,7 @@ class ExploreViewModelTest {
 
     @Test
     fun continentProgressCounts() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -381,7 +398,7 @@ class ExploreViewModelTest {
 
     @Test
     fun continentProgressPartialUnlocked() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 1))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -403,7 +420,7 @@ class ExploreViewModelTest {
 
     @Test
     fun nextUnlockOnDay1() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 1))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -418,7 +435,7 @@ class ExploreViewModelTest {
 
     @Test
     fun nextUnlockOnDay2() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 2))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -432,7 +449,7 @@ class ExploreViewModelTest {
 
     @Test
     fun noNextUnlockWhenAllUnlocked() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -446,7 +463,7 @@ class ExploreViewModelTest {
 
     @Test
     fun unlockedWordsNewestFirst() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -460,7 +477,7 @@ class ExploreViewModelTest {
 
     @Test
     fun lockedWordsSoonestFirst() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 1))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -473,7 +490,7 @@ class ExploreViewModelTest {
 
     @Test
     fun lockedWordEntryHasDaysUntil() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 1))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -489,7 +506,7 @@ class ExploreViewModelTest {
 
     @Test
     fun searchAndContinentFilterCombined() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             vm.setContinent("Asia")
             vm.setQuery("sunlight")
@@ -502,7 +519,7 @@ class ExploreViewModelTest {
 
     @Test
     fun searchAndContinentFilterNoMatch() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             vm.setContinent("Africa")
             vm.setQuery("sunlight")
@@ -516,7 +533,7 @@ class ExploreViewModelTest {
 
     @Test
     fun preLaunchUnlocksDayOneUpToTodaysWord() =
-        runTest {
+        test {
             // Before launch date (2027-01-01), task 551: every word up to today's word is unlocked.
             // On Dec 31, indexFor returns floorMod(-1, 3) = 2 → saudade-por, so all three are unlocked.
             val vm = createViewModel(LocalDate(2026, 12, 31))
@@ -543,7 +560,7 @@ class ExploreViewModelTest {
 
     @Test
     fun categoryFilterApplied() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             vm.setCategory("emotion")
             testDispatcher.scheduler.advanceUntilIdle()
@@ -557,16 +574,13 @@ class ExploreViewModelTest {
 
     @Test
     fun learnedIdsUpdateWhenUserMarksLearned() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
             assertEquals(0, vm.learnedIds.value.size)
 
             userRepository.markLearned("komorebi-jpn")
-            val learned =
-                withContext(Dispatchers.Default) {
-                    withTimeout(5_000) { vm.learnedIds.first { "komorebi-jpn" in it } }
-                }
+            val learned = vm.learnedIds.first { "komorebi-jpn" in it }
             assertTrue("komorebi-jpn should be in learned", "komorebi-jpn" in learned)
         }
 
@@ -574,7 +588,7 @@ class ExploreViewModelTest {
 
     @Test
     fun availableContinentsSorted() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             val continents = vm.availableContinents.value
             assertTrue("Expected at least 1 continent", continents.isNotEmpty())
@@ -583,7 +597,7 @@ class ExploreViewModelTest {
 
     @Test
     fun everyContinentChipFilters() =
-        runTest {
+        test {
             // Chips must use the same label the filter matches (multi-word continents broke before).
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
@@ -609,7 +623,7 @@ class ExploreViewModelTest {
 
     @Test
     fun emptyQueryShowsAll() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -621,7 +635,7 @@ class ExploreViewModelTest {
 
     @Test
     fun queryLanguageNameFilters() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             vm.setQuery("portuguese")
             testDispatcher.scheduler.advanceUntilIdle()
@@ -634,7 +648,7 @@ class ExploreViewModelTest {
 
     @Test
     fun countryClusterIncludesAllCountriesFromCalendar() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -648,7 +662,7 @@ class ExploreViewModelTest {
 
     @Test
     fun totalCountEqualsPackSize() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -660,7 +674,7 @@ class ExploreViewModelTest {
 
     @Test
     fun lockedWordTeaserHidesWordDetails() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 1))
             testDispatcher.scheduler.advanceUntilIdle()
 
@@ -682,7 +696,7 @@ class ExploreViewModelTest {
 
     @Test
     fun continentFilterOnLockedWordsExcludesNonMatching() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 1))
             vm.setContinent("Europe")
             testDispatcher.scheduler.advanceUntilIdle()
@@ -710,7 +724,7 @@ class ExploreViewModelTest {
 
     @Test
     fun countryClusterProgressPartial() =
-        runTest {
+        test {
             // Create a scenario with multiple words per country (simulated via fixture)
             val vm = createViewModel(LocalDate(2027, 1, 3))
             testDispatcher.scheduler.advanceUntilIdle()
@@ -729,7 +743,7 @@ class ExploreViewModelTest {
 
     @Test
     fun todayIsoIsTodaysCountryEvenWhenSearchHidesIt() =
-        runTest {
+        test {
             // Day 1 is komorebi (Japan); a search for another word must not move the "Today" pin.
             val vm = createViewModel(LocalDate(2027, 1, 1))
             vm.setQuery("ubuntu")
@@ -740,7 +754,7 @@ class ExploreViewModelTest {
 
     @Test
     fun beforeLaunchTheUnlockedCountriesRunFromDayOneToTodaysWord() =
-        runTest {
+        test {
             // 3 Dec 2026: floorMod(-29, 3) = 1, so day 1 (Japan) and today's word (South Africa) are unlocked
             // (task 551).
             val vm = createViewModel(LocalDate(2026, 12, 3))
@@ -754,7 +768,7 @@ class ExploreViewModelTest {
 
     @Test
     fun clusterCarriesItsContinentForThePinColour() =
-        runTest {
+        test {
             val vm = createViewModel(LocalDate(2027, 1, 1))
             testDispatcher.scheduler.advanceUntilIdle()
 
