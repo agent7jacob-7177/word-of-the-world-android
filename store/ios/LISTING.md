@@ -69,8 +69,8 @@ Questions or problems: support@agent7jacob.com
 
 Notes:
 - `https://agent7jacob.com/support` is the "coming soon" placeholder, so the issue tracker is used instead.
-- **No in-app privacy link found:** Settings links the repository, the issue tracker and the licence (`shared/src/commonMain/kotlin/com/code7/wordoftheworld/ui/settings/SettingsScreen.kt`), but `grep -ri privacy shared/src/commonMain` finds nothing. Guideline 5.1.1 wants the policy reachable in the app: add a "Privacy policy" row (small code task).
-- The published policy describes the Android app; add an iOS paragraph (iCloud/device backup, notification permission on iOS, saving share cards to Photos).
+- Done (task 1004): Settings > About has a "Privacy policy" row (shared code, so Android and iOS) that opens `https://agent7jacob.com/privacy/wordoftheworld` (`SettingsLinks.PRIVACY_POLICY`; `SettingsLinksTest` and `SettingsPrivacyLinkTest` pin it).
+- Done (task 1004): the published policy has an "iPhone and iPad" section (iCloud/device backup, notification permission, saving share cards to Photos, privacy manifest with no tracking).
 
 ## Category
 - Primary: **Education**. Secondary: **Reference**.
@@ -162,6 +162,6 @@ before the review build.
 
 ## Open items before entering this in App Store Connect
 1. Jacob approves or edits the text above.
-2. Add a privacy-policy row in Settings (none found), and the iOS paragraph to the published policy.
+2. ~~Add a privacy-policy row in Settings, and the iOS paragraph to the published policy.~~ Done in task 1004.
 3. Re-take the half-size iPhone shots; produce the 6.9" iPhone and iPad 13" sets; flatten to RGB.
 4. Check the pack's launch date against what the review build shows as "today".

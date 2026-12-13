@@ -2,7 +2,7 @@
 
 Effective date: 2026-12-12
 
-This policy covers the Android app "Word of the World" (package `com.code7.wordoftheworld`).
+This policy covers the app "Word of the World" on Android (package `com.code7.wordoftheworld`) and on iPhone and iPad (App Store, bundle ID `com.code7.wordoftheworld`). It is published at https://agent7jacob.com/privacy/wordoftheworld. Last updated 2026-12-12: added the iPhone and iPad section.
 
 ## Who we are
 
@@ -48,6 +48,18 @@ Searching words in the app happens on your device and sends nothing.
 ## Content and licences
 
 Word content is adapted from Wiktionary and Wikipedia contributors under CC BY-SA 4.0. Pronunciation recordings come from Wikimedia Commons under their own licences, with credits in the app and at https://github.com/agent7jacob-7177/word-of-the-world-android/blob/main/docs/audio/NOTICE.md. The map uses Natural Earth data (public domain).
+
+## iPhone and iPad
+The iOS version (App Store bundle ID `com.code7.wordoftheworld`) works the same way as the Android version and handles your data the same way. Everything above applies to it, with these iOS details:
+- What leaves your device. The same single check for a newer word pack on GitHub Pages, at start-up and when iOS lets the app refresh in the background (iOS decides when). Nothing else is sent.
+- Notifications. The daily word reminder is a local notification scheduled on your device. iOS asks your permission the first time you turn it on. The app does not register for push notifications, so no device token is created or sent anywhere.
+- Listen. Pronunciation uses the recordings bundled in the app or Apple's on-device speech voice.
+- Sharing. Share creates the word card image in memory and hands it to the iOS share sheet. If you choose Save Image, iOS asks for permission to add it to your photo library; the app cannot read your photos.
+- Links. Word-page and Settings links, including this policy, open in your browser when you tap them.
+- No tracking. The app does not use Apple's advertising identifier, does not link anything about you with other companies' data, and does not track you as Apple defines it, so it never shows the "Allow to track" prompt. Its privacy manifest (`PrivacyInfo.xcprivacy`, part of the app) declares that the app does not track and contacts no tracking domains; the only system interfaces it lists are on-device ones that Apple asks apps to declare (reading the app's own settings, file dates inside the app's storage, and the time since the device started, used to measure time inside the app).
+- Backups. The app keeps its data in its private storage on your device. If you use iCloud Backup or back up your device to a computer, iOS may include that data in the backup. That is handled by Apple under your Apple Account, and we cannot see it.
+- Apple. The App Store and TestFlight are run by Apple, and Apple's privacy policy applies to downloading and updating the app: https://www.apple.com/legal/privacy/. If you turn on "Share With App Developers" in your device's privacy settings, Apple may pass us crash reports and usage statistics; that is Apple's feature, controlled by you, and not code in the app.
+- Deleting data. Deleting the app from your iPhone or iPad removes everything it stored on the device.
 
 ## Children
 
