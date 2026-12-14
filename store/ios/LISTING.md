@@ -1,6 +1,6 @@
 # App Store listing draft: Word of the World (iOS)
 
-Status: **DRAFT for Jacob's review. Nothing has been entered in or uploaded to App Store Connect.**
+Status: **Approved by Jacob as drafted (task 1001, note N118, 2026-12-13).** Not yet entered in App Store Connect. App Store version: **1.0.0** (first App Store version, Jacob 2026-12-13; was "1.0" in project.yml).
 Task #751 (wotw phase "7 iOS App Store"). Bundle ID `com.code7.wordoftheworld`, app record "Word of the World" (SKU `wotw-ios`). Character counts computed with
 Python `len()`; every text field below is ASCII, so Apple's counts match.
 Source copy: `docs/play/listing.md` (Play listing), adapted for iOS (no Android-only features, "iPhone and iPad").
@@ -161,7 +161,48 @@ Note from the Play listing: the pack's `launch_date` is 2027-01-01 (`content/pac
 before the review build.
 
 ## Open items before entering this in App Store Connect
-1. Jacob approves or edits the text above.
+1. ~~Jacob approves or edits the text above.~~ Approved as drafted (N118).
 2. ~~Add a privacy-policy row in Settings, and the iOS paragraph to the published policy.~~ Done in task 1004.
-3. Re-take the half-size iPhone shots; produce the 6.9" iPhone and iPad 13" sets; flatten to RGB.
-4. Check the pack's launch date against what the review build shows as "today".
+3. ~~Re-take the half-size iPhone shots; produce the 6.9" iPhone and iPad 13" sets; flatten to RGB.~~ Done in tasks 1005/1089:
+   `ios.yml` artifacts `appstore-iphone-6.3in-1206x2622`, `appstore-iphone-6.9in-1320x2868`, `appstore-ipad-13in-2064x2752`
+   (newest: run 49306022377).
+4. ~~Check the pack's launch date against what the review build shows as "today".~~ Checked (task 751): before the
+   launch date (2027-01-01) `DailyWordSelector.indexFor` wraps the schedule with `floorMod`, so Today always shows a word and
+   Explore shows the countdown with a preview note. Nothing is empty during review.
+5. Upload build 1.0.0 with `ios-release.yml` (`-f version=1.0.0`): a store upload, so only with Jacob's OK.
+6. Jacob enters the listing from the agent's checklist (copy buttons + screenshot zips), attaches a screen recording made on
+   his iPhone (Apple asked Fan Deck for one under guideline 2.1), and submits (#752).
+
+## Answers for App Review (guideline 2.1 "Information Needed", asked of Fan Deck on 2026-12-14)
+Apple's first reply to Fan Deck asked for a screen recording on a physical device plus purpose, setup, services, regions
+and content rights. Pasting these answers into App Review Information > Notes (and attaching the recording) should spare
+Word of the World that round trip. Fill in [MODEL], [VERSION] and the build number first. Keep the text under 4,000 characters.
+```
+1. SCREEN RECORDING
+Attached: recorded on an iPhone [MODEL] running iOS [VERSION], build 1.0.0 ([BUILD]) from TestFlight. It starts at app launch and shows Today's word with Listen, the origin timeline and the map, Explore with its filters and search, a quiz question and the passport, saving a favorite, making a share card, and turning on the daily reminder (iOS asks for notification permission). There is no account registration, login, user-generated content or paid content, so there are no such flows to show.
+
+2. PURPOSE AND AUDIENCE
+Word of the World is a free, educational app for curious readers of any age. It introduces one word from a world language each day, with its meaning, an example, a pronunciation guide and recording, where it is spoken on a map, and the story of where it came from. No ads, purchases or analytics.
+
+3. SETUP AND MAIN FEATURES
+No login, setup or sample data is needed. Everything works offline.
+- Today: the day's word in its native script with transliteration, IPA, meaning and an example; Listen plays a native-speaker recording or the device's built-in voice.
+- Origin timeline and world map (built into the app).
+- Explore: browse, filter by continent or language family, and search. The word pack starts on 2027-01-01; before that date the app previews the schedule, so every screen has content during review.
+- Quiz and passport: short questions about a word, results kept on the device.
+- Favorites and learned marks, stored on the device.
+- Share: a word as an image card, sent with any app or saved to Photos (add-only permission).
+- Settings: optional daily reminder (a local notification), theme, privacy policy and credits.
+
+4. EXTERNAL SERVICES
+GitHub Pages: at most once a day the app checks for a newer word pack and downloads it (an anonymous GET, no identifier). No other network service; recordings, map and words are bundled. The developer receives no user data.
+
+5. REGIONS
+The app works the same in every country or region; nothing is region-specific.
+
+6. CONTENT AND RIGHTS
+Word content is adapted from Wiktionary and Wikipedia (CC BY-SA 4.0) with sources linked on each word. Recordings come from Wikimedia Commons under their own licences (CC0, CC BY or CC BY-SA), credited next to Listen. The map uses Natural Earth data (public domain). Not affiliated with the Wikimedia Foundation.
+
+7. ACCOUNTS, PURCHASES, USER CONTENT
+None: no sign-in, no in-app purchases or subscriptions, and no user-generated content.
+```
