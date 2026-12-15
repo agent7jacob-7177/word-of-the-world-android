@@ -25,3 +25,4 @@ This directory contains three architectural redesign options for Word of the Wor
 - **Why it suits iPad landscape:** Mimics professional iPad productivity apps (such as Mail or Notes), enabling lightning-fast navigation across sections and persistent inspection of word details while browsing lists.
 - **Trade-offs:** Reduces the horizontal width available for the central word list and map components.
 - **App screens affected:** `ui/navigation/WotwNavHost.kt`, `ui/explore/ExploreScreen.kt`, `ui/detail/WordDetailScreen.kt`.
+- **As built:** Jacob picked option C (note N208); it shipped in #203 and #205. Its check against these mockups, with screenshots from iPad, iPhone and Android: [OPTION_C_AS_BUILT.md](OPTION_C_AS_BUILT.md).
