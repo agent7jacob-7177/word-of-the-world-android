@@ -1,8 +1,10 @@
 package com.code7.wordoftheworld.screenshots
 
 import android.content.Context
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performSemanticsAction
@@ -20,10 +22,13 @@ import com.code7.wordoftheworld.data.user.WotwDatabase
 import com.code7.wordoftheworld.domain.quiz.Progress
 import com.code7.wordoftheworld.testing.ViewModelClearingRule
 import com.code7.wordoftheworld.ui.explore.AtlasScreen
+import com.code7.wordoftheworld.ui.explore.ExploreDetailPane
 import com.code7.wordoftheworld.ui.explore.ExploreScreen
 import com.code7.wordoftheworld.ui.explore.ExploreViewModel
+import com.code7.wordoftheworld.ui.explore.explorePaneFor
 import com.code7.wordoftheworld.ui.intro.WelcomeScreen
 import com.code7.wordoftheworld.ui.map.MapRepository
+import com.code7.wordoftheworld.ui.navigation.navLayoutFor
 import com.code7.wordoftheworld.ui.passport.PassportContent
 import com.code7.wordoftheworld.ui.passport.readyState
 import com.code7.wordoftheworld.ui.quiz.MeaningFixture
@@ -47,6 +52,7 @@ import kotlinx.datetime.LocalDate
 import kotlinx.io.files.Path
 import kotlinx.serialization.json.Json
 import org.junit.After
+import org.junit.Assume.assumeTrue
 import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
@@ -145,6 +151,43 @@ abstract class TabletScreenshotTest(
         capture("explore_list")
     }
 
+    /** Task 1243: a word open beside the list (side panel, landscape) or below it (bottom panel, portrait). */
+    @Test
+    fun exploreWithWord() = explorePane("explore_word", selected = "komorebi-jpn")
+
+    /** Task 1243: nothing selected yet; the side panel shows its hint (portrait shows no panel). */
+    @Test
+    fun exploreNoWord() {
+        assumeTrue("the empty panel exists only beside the list", suffix == "landscape")
+        explorePane("explore_no_word", selected = null)
+    }
+
+    private fun explorePane(
+        name: String,
+        selected: String?,
+    ) {
+        val viewModel = exploreViewModel()
+        rule.setScreenshotContent {
+            BoxWithConstraints {
+                ExploreDetailPane(
+                    pane = explorePaneFor(navLayoutFor(maxWidth.value, maxHeight.value)),
+                    selectedWordId = selected,
+                    onClearSelection = {},
+                    onPlayQuiz = { _, _ -> },
+                ) {
+                    ExploreScreen(onOpen = {}, viewModel = viewModel, settings = null, selectedWordId = selected)
+                }
+            }
+        }
+        // The word page loads its word from the app's pack, which loads off the main thread.
+        if (selected != null) {
+            rule.waitUntil(WORD_TIMEOUT_MS) {
+                rule.onAllNodes(hasText("Practice quiz", substring = true)).fetchSemanticsNodes().isNotEmpty()
+            }
+        }
+        capture(name)
+    }
+
     @Test
     fun atlas() {
         val state = exploreViewModel().uiState.value
@@ -212,6 +255,7 @@ abstract class TabletScreenshotTest(
 
     private companion object {
         const val SETTLE_MS = 8_000L
+        const val WORD_TIMEOUT_MS = 10_000L
     }
 }
 
