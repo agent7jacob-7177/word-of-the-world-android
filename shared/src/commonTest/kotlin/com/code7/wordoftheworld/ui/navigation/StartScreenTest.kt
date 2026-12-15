@@ -17,6 +17,7 @@ class StartScreenTest {
 
     @Test
     fun wordAndQuizCarryTheirIds() {
+        assertEquals(StartScreen.ExploreWord("komorebi-jpn"), StartScreen.parse("explore:komorebi-jpn"))
         assertEquals(StartScreen.Word("hygge"), StartScreen.parse("word:hygge"))
         assertEquals(StartScreen.Quiz("hygge", QuizMode.REPLAY), StartScreen.parse("quiz:hygge:REPLAY"))
         assertEquals(StartScreen.Quiz("hygge", QuizMode.DAILY), StartScreen.parse("quiz:hygge"))
@@ -28,6 +29,7 @@ class StartScreenTest {
         assertNull(StartScreen.parse(null))
         assertNull(StartScreen.parse(""))
         assertNull(StartScreen.parse("welcome"))
+        assertNull(StartScreen.parse("explore:"))
         assertNull(StartScreen.parse("word:"))
         assertNull(StartScreen.parse("quiz"))
     }

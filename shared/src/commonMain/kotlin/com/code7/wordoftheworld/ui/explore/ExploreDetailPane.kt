@@ -1,0 +1,150 @@
+package com.code7.wordoftheworld.ui.explore
+
+import androidx.compose.foundation.gestures.detectTapGestures
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.material3.VerticalDivider
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.key
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import com.code7.wordoftheworld.domain.quiz.QuizMode
+import com.code7.wordoftheworld.platform.PlatformBackHandler
+import com.code7.wordoftheworld.resources.Res
+import com.code7.wordoftheworld.resources.explore_pane_empty
+import com.code7.wordoftheworld.ui.detail.DetailScreen
+import com.code7.wordoftheworld.ui.res.stringResource
+import com.code7.wordoftheworld.ui.word.LocalSharedTransitionScope
+import com.code7.wordoftheworld.ui.word.LocalWordTransitionVisibilityScope
+
+private object PaneStyle {
+    val sideWidth = 440.dp
+    val cornerRadius = 28.dp
+    val tonalElevation = 3.dp
+    val shadowElevation = 8.dp
+    val emptyPadding = 24.dp
+    const val BOTTOM_HEIGHT_FRACTION = 0.5f
+}
+
+/**
+ * Wraps [explore] with a side panel ([ExplorePane.SidePanel]) or a non-modal bottom sheet
+ * ([ExplorePane.BottomSheet]) showing [selectedWordId]. On [ExplorePane.Navigate], renders [explore] alone.
+ */
+@Composable
+fun ExploreDetailPane(
+    pane: ExplorePane,
+    selectedWordId: String?,
+    onClearSelection: () -> Unit,
+    onPlayQuiz: (String, QuizMode) -> Unit,
+    explore: @Composable () -> Unit,
+) {
+    if (pane != ExplorePane.Navigate && selectedWordId != null) {
+        PlatformBackHandler(onBack = onClearSelection)
+    }
+
+    when (pane) {
+        ExplorePane.Navigate -> explore()
+        ExplorePane.SidePanel -> SideDetailLayout(selectedWordId, onClearSelection, onPlayQuiz, explore)
+        ExplorePane.BottomSheet -> BottomDetailLayout(selectedWordId, onClearSelection, onPlayQuiz, explore)
+    }
+}
+
+@Composable
+private fun SideDetailLayout(
+    selectedWordId: String?,
+    onClearSelection: () -> Unit,
+    onPlayQuiz: (String, QuizMode) -> Unit,
+    explore: @Composable () -> Unit,
+) {
+    Row(modifier = Modifier.fillMaxSize()) {
+        Box(modifier = Modifier.weight(1f).fillMaxHeight()) {
+            explore()
+        }
+        VerticalDivider(color = MaterialTheme.colorScheme.surfaceVariant)
+        Box(modifier = Modifier.width(PaneStyle.sideWidth).fillMaxHeight()) {
+            if (selectedWordId != null) {
+                PaneWordDetail(selectedWordId, onClearSelection, onPlayQuiz)
+            } else {
+                EmptyPaneHint()
+            }
+        }
+    }
+}
+
+@Composable
+private fun BottomDetailLayout(
+    selectedWordId: String?,
+    onClearSelection: () -> Unit,
+    onPlayQuiz: (String, QuizMode) -> Unit,
+    explore: @Composable () -> Unit,
+) {
+    Box(modifier = Modifier.fillMaxSize()) {
+        explore()
+        if (selectedWordId != null) {
+            Surface(
+                modifier =
+                    Modifier
+                        .align(Alignment.BottomCenter)
+                        .fillMaxWidth()
+                        .fillMaxHeight(PaneStyle.BOTTOM_HEIGHT_FRACTION)
+                        .pointerInput(Unit) { detectTapGestures {} },
+                shape = RoundedCornerShape(topStart = PaneStyle.cornerRadius, topEnd = PaneStyle.cornerRadius),
+                color = MaterialTheme.colorScheme.surfaceContainer,
+                tonalElevation = PaneStyle.tonalElevation,
+                shadowElevation = PaneStyle.shadowElevation,
+            ) {
+                PaneWordDetail(selectedWordId, onClearSelection, onPlayQuiz)
+            }
+        }
+    }
+}
+
+@Composable
+private fun PaneWordDetail(
+    wordId: String,
+    onBack: () -> Unit,
+    onPlayQuiz: (String, QuizMode) -> Unit,
+) {
+    key(wordId) {
+        // DetailScreen inside the panel lives outside a NavHost destination; clear any outer transition scopes.
+        CompositionLocalProvider(
+            LocalSharedTransitionScope provides null,
+            LocalWordTransitionVisibilityScope provides null,
+        ) {
+            DetailScreen(
+                wordId = wordId,
+                onBack = onBack,
+                topInset = 0.dp,
+                onPlayQuiz = onPlayQuiz,
+            )
+        }
+    }
+}
+
+@Composable
+private fun EmptyPaneHint() {
+    Box(
+        modifier = Modifier.fillMaxSize().padding(PaneStyle.emptyPadding),
+        contentAlignment = Alignment.Center,
+    ) {
+        Text(
+            text = stringResource(Res.string.explore_pane_empty),
+            style = MaterialTheme.typography.bodyLarge,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            textAlign = TextAlign.Center,
+        )
+    }
+}

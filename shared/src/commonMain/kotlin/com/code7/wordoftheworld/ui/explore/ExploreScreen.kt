@@ -29,9 +29,11 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyGridScope
+import androidx.compose.foundation.lazy.grid.LazyGridState
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.lazy.grid.itemsIndexed
+import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -60,6 +62,7 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
@@ -79,6 +82,7 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.input.nestedscroll.NestedScrollConnection
 import androidx.compose.ui.input.nestedscroll.NestedScrollSource
 import androidx.compose.ui.input.nestedscroll.nestedScroll
@@ -102,6 +106,7 @@ import com.code7.wordoftheworld.appContainer
 import com.code7.wordoftheworld.appContainerOrNull
 import com.code7.wordoftheworld.data.pack.Continent
 import com.code7.wordoftheworld.data.settings.SettingsRepository
+import com.code7.wordoftheworld.platform.screenHeightDp
 import com.code7.wordoftheworld.resources.Res
 import com.code7.wordoftheworld.resources.a11y_clear_search
 import com.code7.wordoftheworld.resources.a11y_open_word
@@ -134,6 +139,7 @@ import com.code7.wordoftheworld.ui.components.contentWidth
 import com.code7.wordoftheworld.ui.components.fitScale
 import com.code7.wordoftheworld.ui.components.flagEmoji
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
+import com.code7.wordoftheworld.ui.navigation.LocalNavLayout
 import com.code7.wordoftheworld.ui.res.pluralStringResource
 import com.code7.wordoftheworld.ui.res.stringResource
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
@@ -149,6 +155,7 @@ fun ExploreScreen(
     onOpenAtlas: () -> Unit = {},
     // Null leaves the coach mark out.
     settings: SettingsRepository? = appSettings(),
+    selectedWordId: String? = null,
 ) {
     // No initial value of our own: coming back, the first frame already has the words, so saved state fits.
     val uiState by viewModel.uiState.collectAsState()
@@ -156,52 +163,50 @@ fun ExploreScreen(
     val query by viewModel.query.collectAsState()
     val learnedIds by viewModel.learnedIds.collectAsState()
     val dismissCoach = coachDismisser(settings)
-    var listMode by rememberSaveable { mutableStateOf(false) }
+    var listMode by rememberSaveable { mutableStateOf(selectedWordId != null) }
     // Set by "See all" in a country sheet.
     var countryFilter by rememberSaveable { mutableStateOf<String?>(null) }
     var sheetCountry by rememberSaveable { mutableStateOf<String?>(null) }
     var sheetLockedId by rememberSaveable { mutableStateOf<String?>(null) }
+    val pane = explorePaneFor(LocalNavLayout.current)
 
     Box(modifier = Modifier.fillMaxSize()) {
-        // The header is part of the content, so that it can scroll away; it brings its own status bar inset.
-        Scaffold(modifier = Modifier.fillMaxSize(), contentWindowInsets = WindowInsets(0)) { innerPadding ->
-            CollapsingHeader(
-                modifier = Modifier.fillMaxSize().padding(innerPadding).contentWidth(ContentWidth.Wide),
-                header = {
-                    ExploreHeader(uiState, listMode, onOpenAtlas) {
-                        listMode = it
-                        countryFilter = null
-                    }
-                    ExploreSearch(query, uiState.unlockedCount, viewModel::setQuery)
-                    ContinentChips(uiState.continentProgress, selectedContinent) { c ->
-                        countryFilter = null
-                        // Tapping the selected chip again, or "All", clears the filter.
-                        viewModel.setContinent(c.takeUnless { it == selectedContinent })
-                    }
-                },
-            ) {
-                val mapState = rememberSaveableStateHolder()
-                // While searching, results take the map's place: on small phones the map and keyboard left no room.
-                if (!listMode && query.isBlank()) {
-                    mapState.SaveableStateProvider("map") {
-                        ExploreMapSection(uiState, selectedContinent, dismissCoach) { sheetCountry = it }
-                    }
-                } else {
-                    ExploreList(
-                        content = listContent(uiState, query, selectedContinent, countryFilter),
-                        learnedIds = learnedIds,
-                        onOpen = onOpen,
-                        onLocked = { sheetLockedId = it },
-                        onClearCountry = { countryFilter = null },
-                    )
-                }
-            }
-        }
+        ExploreContent(
+            uiState = uiState,
+            selectedContinent = selectedContinent,
+            query = query,
+            learnedIds = learnedIds,
+            listMode = listMode,
+            countryFilter = countryFilter,
+            selectedWordId = selectedWordId,
+            dismissCoach = dismissCoach,
+            onModeChange = {
+                listMode = it
+                countryFilter = null
+            },
+            onQueryChange = viewModel::setQuery,
+            onContinentChange = { c ->
+                countryFilter = null
+                // Tapping the selected chip again, or "All", clears the filter.
+                viewModel.setContinent(c.takeUnless { it == selectedContinent })
+            },
+            onOpenAtlas = onOpenAtlas,
+            onCountry = { sheetCountry = it },
+            onOpen = onOpen,
+            onLocked = { sheetLockedId = it },
+            onClearCountry = { countryFilter = null },
+        )
         ExploreSheetHost(
             uiState = uiState,
             countryIso = sheetCountry,
             lockedId = sheetLockedId,
-            onOpen = onOpen,
+            onOpen = { id ->
+                if (pane != ExplorePane.Navigate) {
+                    sheetLockedId = null
+                    sheetCountry = null
+                }
+                onOpen(id)
+            },
             onLocked = { sheetLockedId = it },
             onSeeAll = { iso ->
                 viewModel.setQuery("")
@@ -213,6 +218,55 @@ fun ExploreScreen(
             // A teaser opened from a country sheet goes back to it.
             onDismiss = { if (sheetLockedId != null) sheetLockedId = null else sheetCountry = null },
         )
+    }
+}
+
+@Composable
+private fun ExploreContent(
+    uiState: ExploreUiState,
+    selectedContinent: String?,
+    query: String,
+    learnedIds: Set<String>,
+    listMode: Boolean,
+    countryFilter: String?,
+    selectedWordId: String?,
+    dismissCoach: (() -> Unit)?,
+    onModeChange: (Boolean) -> Unit,
+    onQueryChange: (String) -> Unit,
+    onContinentChange: (String?) -> Unit,
+    onOpenAtlas: () -> Unit,
+    onCountry: (String) -> Unit,
+    onOpen: (String) -> Unit,
+    onLocked: (String) -> Unit,
+    onClearCountry: () -> Unit,
+) {
+    // The header is part of the content, so that it can scroll away; it brings its own status bar inset.
+    Scaffold(modifier = Modifier.fillMaxSize(), contentWindowInsets = WindowInsets(0)) { innerPadding ->
+        CollapsingHeader(
+            modifier = Modifier.fillMaxSize().padding(innerPadding).contentWidth(ContentWidth.Wide),
+            header = {
+                ExploreHeader(uiState, listMode, onOpenAtlas, onModeChange)
+                ExploreSearch(query, uiState.unlockedCount, onQueryChange)
+                ContinentChips(uiState.continentProgress, selectedContinent, onContinentChange)
+            },
+        ) {
+            val mapState = rememberSaveableStateHolder()
+            // While searching, results take the map's place: on small phones the map and keyboard left no room.
+            if (!listMode && query.isBlank()) {
+                mapState.SaveableStateProvider("map") {
+                    ExploreMapSection(uiState, selectedContinent, dismissCoach, onCountry)
+                }
+            } else {
+                ExploreList(
+                    content = listContent(uiState, query, selectedContinent, countryFilter),
+                    learnedIds = learnedIds,
+                    selectedWordId = selectedWordId,
+                    onOpen = onOpen,
+                    onLocked = onLocked,
+                    onClearCountry = onClearCountry,
+                )
+            }
+        }
     }
 }
 
@@ -587,6 +641,7 @@ private fun listContent(
 private fun ExploreList(
     content: ListContent,
     learnedIds: Set<String>,
+    selectedWordId: String?,
     onOpen: (String) -> Unit,
     onLocked: (String) -> Unit,
     onClearCountry: () -> Unit,
@@ -596,10 +651,16 @@ private fun ExploreList(
         ExploreEmptyState()
         return
     }
+    val gridState = rememberLazyGridState()
+    val hasBottomPanel =
+        explorePaneFor(LocalNavLayout.current) == ExplorePane.BottomSheet && selectedWordId != null
+    val bottomPadding = if (hasBottomPanel) (screenHeightDp() / 2).dp else 12.dp
+    ScrollToSelectedWord(gridState, content, selectedWordId, bottomPadding.takeIf { hasBottomPanel })
     LazyVerticalGrid(
+        state = gridState,
         columns = WordGridCells,
         modifier = Modifier.fillMaxSize().testTag(EXPLORE_LIST_TAG),
-        contentPadding = PaddingValues(start = 14.dp, end = 14.dp, bottom = 12.dp),
+        contentPadding = PaddingValues(start = 14.dp, end = 14.dp, bottom = bottomPadding),
         horizontalArrangement = Arrangement.spacedBy(10.dp),
         verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
@@ -609,7 +670,7 @@ private fun ExploreList(
         content.search?.let { text ->
             item(key = "result", span = { GridItemSpan(maxLineSpan) }) { ResultLine(content.unlocked.size, text) }
         }
-        unlockedSection(content, learnedIds, onOpen)
+        unlockedSection(content, learnedIds, selectedWordId, onOpen)
         lockedSection(content, onLocked)
         if (content.search != null && content.someLocked) {
             item(key = "lockedNote", span = { GridItemSpan(maxLineSpan) }) { LockedNote() }
@@ -617,9 +678,33 @@ private fun ExploreList(
     }
 }
 
+@Composable
+private fun ScrollToSelectedWord(
+    gridState: LazyGridState,
+    content: ListContent,
+    selectedWordId: String?,
+    bottomPanelHeight: Dp?,
+) {
+    val obscuredPx = with(LocalDensity.current) { bottomPanelHeight?.roundToPx() ?: 0 }
+    LaunchedEffect(selectedWordId, content.unlocked, obscuredPx) {
+        val id = selectedWordId ?: return@LaunchedEffect
+        val wordIndex = content.unlocked.indexOfFirst { it.id == id }
+        if (wordIndex < 0) return@LaunchedEffect
+        val headerItems = (if (content.country != null) 1 else 0) + 1
+        val itemIndex = headerItems + wordIndex
+        val visibleLimit = gridState.layoutInfo.viewportSize.height - obscuredPx
+        val visible =
+            gridState.layoutInfo.visibleItemsInfo.any {
+                it.index == itemIndex && it.offset.y >= 0 && it.offset.y + it.size.height <= visibleLimit
+            }
+        if (!visible) gridState.scrollToItem(itemIndex)
+    }
+}
+
 private fun LazyGridScope.unlockedSection(
     content: ListContent,
     learnedIds: Set<String>,
+    selectedWordId: String?,
     onOpen: (String) -> Unit,
 ) {
     if (content.search == null && content.unlocked.isNotEmpty()) {
@@ -640,13 +725,14 @@ private fun LazyGridScope.unlockedSection(
             WordCard(
                 entry = entry,
                 isLearned = entry.id in learnedIds,
-                isToday = entry.id == content.todayId,
                 onOpen = onOpen,
                 // Capped: a card far down the list must not wait for all the ones above it.
                 modifier =
                     Modifier
                         .testTag("explore-word-$index")
                         .staggeredEntrance(minOf(index, CardWord.MAX_STAGGER), key = entry.id),
+                isToday = entry.id == content.todayId,
+                selectedWordId = selectedWordId,
             )
         }
     }
@@ -883,8 +969,15 @@ private fun WordCard(
     onOpen: (String) -> Unit,
     modifier: Modifier = Modifier,
     isToday: Boolean = false,
+    selectedWordId: String? = null,
 ) {
+    val isSelected = entry.id == selectedWordId
     val colors = ContinentPalette.of(entry.word.continent)
+    val containerBrush =
+        if (isSelected) SolidColor(MaterialTheme.colorScheme.secondaryContainer) else colors.brush
+    val titleColor = if (isSelected) MaterialTheme.colorScheme.onSecondaryContainer else Color.White
+    val subtitleColor = titleColor.copy(alpha = CardWord.SUBTITLE_ALPHA)
+    val meaningColor = titleColor.copy(alpha = CardWord.MEANING_ALPHA)
     val countryIso =
         entry.word.regions
             .firstOrNull()
@@ -899,20 +992,20 @@ private fun WordCard(
                 .fillMaxWidth()
                 .heightIn(min = wordCardHeight())
                 .clip(RoundedCornerShape(22.dp))
-                .background(colors.brush)
+                .background(containerBrush)
                 .clickable(
                     onClick = { onOpen(entry.id) },
                     onClickLabel = openLabel,
                 ).padding(14.dp),
     ) {
-        CardBadges(flag, isToday)
+        CardBadges(flag, isToday, isSelected)
         // Word text inline
         Text(
             text = entry.wordText,
             style = MaterialTheme.typography.headlineSmall,
             fontWeight = FontWeight.Black,
             fontSize = 22.sp * fitScale(entry.wordText, CardWord.FIT_CHARS),
-            color = Color.White,
+            color = titleColor,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis,
         )
@@ -920,14 +1013,14 @@ private fun WordCard(
         Text(
             text = entry.languageName,
             style = MaterialTheme.typography.labelSmall,
-            color = Color.White.copy(alpha = 0.85f),
+            color = subtitleColor,
             modifier = Modifier.padding(top = 2.dp),
         )
         // Meaning text inline
         Text(
             text = entry.meaning,
             style = MaterialTheme.typography.labelMedium,
-            color = Color.White.copy(alpha = 0.95f),
+            color = meaningColor,
             minLines = 2,
             maxLines = 2,
             overflow = TextOverflow.Ellipsis,
@@ -959,6 +1052,7 @@ private fun WordCard(
 private fun ColumnScope.CardBadges(
     flag: String,
     isToday: Boolean,
+    isSelected: Boolean = false,
 ) {
     Row(
         modifier = Modifier.align(Alignment.End),
@@ -977,14 +1071,20 @@ private fun ColumnScope.CardBadges(
             )
         }
         if (flag.isNotEmpty()) {
+            val badgeBg =
+                if (isSelected) {
+                    MaterialTheme.colorScheme.onSecondaryContainer.copy(alpha = CardWord.SELECTED_BADGE_ALPHA)
+                } else {
+                    Color.White.copy(alpha = CardWord.BADGE_ALPHA)
+                }
             Text(
                 text = flag,
                 style = MaterialTheme.typography.labelSmall,
                 fontWeight = FontWeight.Bold,
-                color = Color.White,
+                color = if (isSelected) MaterialTheme.colorScheme.onSecondaryContainer else Color.White,
                 modifier =
                     Modifier
-                        .background(Color.White.copy(alpha = 0.22f), RoundedCornerShape(8.dp))
+                        .background(badgeBg, RoundedCornerShape(8.dp))
                         .padding(horizontal = 6.dp, vertical = 2.dp),
             )
         }
@@ -1043,6 +1143,10 @@ private object Coach {
 private object CardWord {
     const val FIT_CHARS = 11
     const val MAX_STAGGER = 6
+    const val SUBTITLE_ALPHA = 0.85f
+    const val MEANING_ALPHA = 0.95f
+    const val BADGE_ALPHA = 0.22f
+    const val SELECTED_BADGE_ALPHA = 0.12f
     val WideGrid = 560.dp
     val MinWideWidth = 180.dp
 }
