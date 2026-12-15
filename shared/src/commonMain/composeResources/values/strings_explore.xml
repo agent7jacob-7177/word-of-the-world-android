@@ -113,4 +113,6 @@
     <string name="explore_section_greyed_soonest">greyed, soonest first</string>
     <string name="explore_clear_country">show all countries</string>
     <string name="explore_pane_empty">Pick a word to see it here</string>
+    <string name="explore_close_word">Close word</string>
+    <string name="explore_sheet_handle">Drag handle</string>
 </resources>
