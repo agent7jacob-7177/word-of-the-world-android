@@ -33,6 +33,7 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.CustomAccessibilityAction
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.customActions
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
@@ -42,6 +43,7 @@ import com.code7.wordoftheworld.platform.PlatformBackHandler
 import com.code7.wordoftheworld.resources.Res
 import com.code7.wordoftheworld.resources.explore_close_word
 import com.code7.wordoftheworld.resources.explore_pane_empty
+import com.code7.wordoftheworld.resources.explore_sheet_handle
 import com.code7.wordoftheworld.ui.detail.DetailScreen
 import com.code7.wordoftheworld.ui.res.stringResource
 import com.code7.wordoftheworld.ui.word.LocalSharedTransitionScope
@@ -140,10 +142,15 @@ private fun BottomDetailLayout(
     }
 }
 
+/**
+ * The bottom panel's handle (task 1291): dragging it down [PaneStyle.closeDragDistance] closes the panel like back
+ * does. Screen readers land on it as one element, "Drag handle", with a "Close word" action.
+ */
 @Composable
 private fun SheetDragHandle(onClose: () -> Unit) {
     var dragged by remember { mutableFloatStateOf(0f) }
     val closePx = with(LocalDensity.current) { PaneStyle.closeDragDistance.toPx() }
+    val handleLabel = stringResource(Res.string.explore_sheet_handle)
     val closeLabel = stringResource(Res.string.explore_close_word)
 
     Box(
@@ -160,7 +167,8 @@ private fun SheetDragHandle(onClose: () -> Unit) {
                         if (shouldCloseSheet(dragged, closePx)) onClose()
                         dragged = 0f
                     },
-                ).semantics {
+                ).semantics(mergeDescendants = true) {
+                    contentDescription = handleLabel
                     customActions =
                         listOf(
                             CustomAccessibilityAction(closeLabel) {
