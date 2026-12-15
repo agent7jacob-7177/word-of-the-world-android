@@ -1,12 +1,15 @@
 package com.code7.wordoftheworld.ui.explore
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
@@ -36,6 +39,11 @@ private object PaneStyle {
     val tonalElevation = 3.dp
     val shadowElevation = 8.dp
     val emptyPadding = 24.dp
+    val handleVerticalPadding = 8.dp
+    val handleWidth = 36.dp
+    val handleHeight = 4.dp
+    val handleCornerRadius = 2.dp
+    const val HANDLE_ALPHA = 0.4f
     const val BOTTOM_HEIGHT_FRACTION = 0.5f
 }
 
@@ -106,9 +114,32 @@ private fun BottomDetailLayout(
                 tonalElevation = PaneStyle.tonalElevation,
                 shadowElevation = PaneStyle.shadowElevation,
             ) {
-                PaneWordDetail(selectedWordId, onClearSelection, onPlayQuiz)
+                Column(modifier = Modifier.fillMaxSize()) {
+                    SheetDragHandle()
+                    Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
+                        PaneWordDetail(selectedWordId, onClearSelection, onPlayQuiz)
+                    }
+                }
             }
         }
+    }
+}
+
+@Composable
+private fun SheetDragHandle() {
+    Box(
+        modifier = Modifier.fillMaxWidth().padding(vertical = PaneStyle.handleVerticalPadding),
+        contentAlignment = Alignment.Center,
+    ) {
+        Box(
+            modifier =
+                Modifier
+                    .size(PaneStyle.handleWidth, PaneStyle.handleHeight)
+                    .background(
+                        color = MaterialTheme.colorScheme.onSurface.copy(alpha = PaneStyle.HANDLE_ALPHA),
+                        shape = RoundedCornerShape(PaneStyle.handleCornerRadius),
+                    ),
+        )
     }
 }
 
