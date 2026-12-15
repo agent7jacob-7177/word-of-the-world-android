@@ -14,7 +14,7 @@ APP="$DERIVED/Build/Products/Debug-iphonesimulator/iosApp.app"
 SIM_NAME="wotw-shots-$$"
 # A word unlocked on every date (day 1 of the schedule) for the word page and the quiz.
 WORD_ID="komorebi-jpn"
-SCREENS=(today explore atlas passport settings "word:$WORD_ID" "quiz:$WORD_ID:REPLAY")
+SCREENS=(today explore "explore:$WORD_ID" atlas passport settings "word:$WORD_ID" "quiz:$WORD_ID:REPLAY")
 
 if [ -z "${IOS_SKIP_BUILD:-}" ]; then
   cd "$ROOT/iosApp"
@@ -70,7 +70,11 @@ shoot() { # <name> [launch args...]
 # First launch shows the welcome; the others skip it through the launch argument.
 shoot welcome
 for screen in "${SCREENS[@]}"; do
-  shoot "${screen%%:*}" -wotwScreen "$screen"
+  case "$screen" in
+    explore:*) name="explore-word" ;;
+    *) name="${screen%%:*}" ;;
+  esac
+  shoot "$name" -wotwScreen "$screen"
 done
 
 collect_logs

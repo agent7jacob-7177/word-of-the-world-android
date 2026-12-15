@@ -4,8 +4,8 @@ import androidx.navigation.NavHostController
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 
 /**
- * A screen to open right after launch, named by a short spec: `today`, `explore`, `atlas`, `passport`,
- * `settings`, `word:<id>` or `quiz:<id>:<QuizMode>`. The iOS app reads it from the `-wotwScreen` launch
+ * A screen to open right after launch, named by a short spec: `today`, `explore`, `explore:<id>`, `atlas`,
+ * `passport`, `settings`, `word:<id>` or `quiz:<id>:<QuizMode>`. The iOS app reads it from the `-wotwScreen` launch
  * argument so the simulator screenshots in CI can reach every main screen without taps.
  */
 sealed interface StartScreen {
@@ -14,6 +14,10 @@ sealed interface StartScreen {
     ) : StartScreen
 
     data object Atlas : StartScreen
+
+    data class ExploreWord(
+        val id: String,
+    ) : StartScreen
 
     data class Word(
         val id: String,
@@ -30,7 +34,7 @@ sealed interface StartScreen {
             val parts = spec?.trim()?.split(':').orEmpty()
             return when (parts.firstOrNull()?.lowercase()) {
                 "today" -> Tab(TodayRoute)
-                "explore" -> Tab(ExploreRoute)
+                "explore" -> explore(parts)
                 "passport" -> Tab(PassportRoute)
                 "settings" -> Tab(SettingsRoute)
                 "atlas" -> Atlas
@@ -39,6 +43,13 @@ sealed interface StartScreen {
                 else -> null
             }
         }
+
+        private fun explore(parts: List<String>): StartScreen? =
+            if (parts.size == 1) {
+                Tab(ExploreRoute)
+            } else {
+                parts[1].takeIf { it.isNotBlank() }?.let(::ExploreWord)
+            }
 
         private fun quiz(parts: List<String>): Quiz? {
             val id = parts.getOrNull(1)?.takeIf { it.isNotBlank() } ?: return null
@@ -63,6 +74,14 @@ internal fun NavHostController.open(screen: StartScreen) {
         StartScreen.Atlas -> {
             navigate(ExploreRoute) { launchSingleTop = true }
             navigate(AtlasRoute) { launchSingleTop = true }
+        }
+
+        is StartScreen.ExploreWord -> {
+            navigate(ExploreRoute) {
+                popUpTo(graph.startDestinationId) { saveState = true }
+                launchSingleTop = true
+            }
+            getBackStackEntry<ExploreRoute>().savedStateHandle[NavKeys.SELECTED_WORD] = screen.id
         }
 
         is StartScreen.Word -> {

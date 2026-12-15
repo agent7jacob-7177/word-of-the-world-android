@@ -29,6 +29,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.VerticalDivider
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -68,6 +69,9 @@ fun navLayoutFor(
 
         else -> NavLayout.BottomBar
     }
+
+/** Current navigation shell layout for the window, provided by [WotwNavHost]. */
+val LocalNavLayout = staticCompositionLocalOf { NavLayout.BottomBar }
 
 internal data class NavItem(
     val route: Any,

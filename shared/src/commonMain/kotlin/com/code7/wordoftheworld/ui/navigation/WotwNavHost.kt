@@ -55,8 +55,11 @@ import com.code7.wordoftheworld.resources.tab_today
 import com.code7.wordoftheworld.ui.appViewModelFactory
 import com.code7.wordoftheworld.ui.detail.DetailScreen
 import com.code7.wordoftheworld.ui.explore.AtlasScreen
+import com.code7.wordoftheworld.ui.explore.ExploreDetailPane
+import com.code7.wordoftheworld.ui.explore.ExplorePane
 import com.code7.wordoftheworld.ui.explore.ExploreScreen
 import com.code7.wordoftheworld.ui.explore.ExploreViewModel
+import com.code7.wordoftheworld.ui.explore.explorePaneFor
 import com.code7.wordoftheworld.ui.exploreViewModel
 import com.code7.wordoftheworld.ui.passport.PassportScreen
 import com.code7.wordoftheworld.ui.quiz.QuizScreen
@@ -76,6 +79,10 @@ object TodayRoute
 
 @Serializable
 object ExploreRoute
+
+internal object NavKeys {
+    const val SELECTED_WORD = "selectedWord"
+}
 
 /** "Your atlas", pushed from Explore's progress line. */
 @Serializable
@@ -243,7 +250,10 @@ private fun AdaptiveNavShell(
             ) { innerPadding ->
                 // The word page transition needs one shared layout around all destinations.
                 SharedTransitionLayout {
-                    CompositionLocalProvider(LocalSharedTransitionScope provides this) {
+                    CompositionLocalProvider(
+                        LocalSharedTransitionScope provides this,
+                        LocalNavLayout provides navLayout,
+                    ) {
                         content(innerPadding.calculateTopPadding(), Modifier.padding(innerPadding))
                     }
                 }
@@ -278,13 +288,9 @@ private fun WotwNavGraph(
                 navController.navigate(QuizRoute(id, mode.name))
             }
         }
-        composable<ExploreRoute> {
+        composable<ExploreRoute> { entry ->
             ProvideWordTransitionScope(this) {
-                ExploreScreen(
-                    onOpen = { navController.navigate(DetailRoute(it)) },
-                    viewModel = exploreViewModel(),
-                    onOpenAtlas = { navController.navigate(AtlasRoute) { launchSingleTop = true } },
-                )
+                ExploreDestination(entry = entry, navController = navController)
             }
         }
         composable<AtlasRoute> { entry ->
@@ -320,6 +326,39 @@ private fun WotwNavGraph(
                 )
             }
         }
+    }
+}
+
+@Composable
+private fun ExploreDestination(
+    entry: androidx.navigation.NavBackStackEntry,
+    navController: NavHostController,
+) {
+    val selectedWord by entry.savedStateHandle.getStateFlow<String?>(NavKeys.SELECTED_WORD, null).collectAsState()
+    val pane = explorePaneFor(LocalNavLayout.current)
+    val setSelection: (String?) -> Unit = { id -> entry.savedStateHandle[NavKeys.SELECTED_WORD] = id }
+    if (pane == ExplorePane.Navigate && selectedWord != null) {
+        LaunchedEffect(selectedWord) {
+            val id = selectedWord ?: return@LaunchedEffect
+            setSelection(null)
+            navController.navigate(DetailRoute(id))
+        }
+    }
+    val onOpen: (String) -> Unit = { id ->
+        if (pane == ExplorePane.Navigate) navController.navigate(DetailRoute(id)) else setSelection(id)
+    }
+    ExploreDetailPane(
+        pane = pane,
+        selectedWordId = selectedWord,
+        onClearSelection = { setSelection(null) },
+        onPlayQuiz = { id, mode -> navController.navigate(QuizRoute(id, mode.name)) },
+    ) {
+        ExploreScreen(
+            onOpen = onOpen,
+            viewModel = exploreViewModel(),
+            onOpenAtlas = { navController.navigate(AtlasRoute) { launchSingleTop = true } },
+            selectedWordId = selectedWord.takeIf { pane != ExplorePane.Navigate },
+        )
     }
 }
 
