@@ -1,6 +1,6 @@
 # App Store listing draft: Word of the World (iOS)
 
-Status: **Approved by Jacob as drafted (task 1001, note N118, 2026-12-13).** Not yet entered in App Store Connect. App Store version: **1.0.0** (first App Store version, Jacob 2026-12-13; was "1.0" in project.yml).
+Status: **Approved by Jacob as drafted (task 1001, note N118, 2026-12-13). Entered in App Store Connect by agent07 on 2026-12-17 (task 751)** with build 1.0.0 (5) attached (`ios-release.yml` run 50052098996, main 9d13ec3). Submitting for review is Jacob's step (task 752). App Store version: **1.0.0** (first App Store version, Jacob 2026-12-13; was "1.0" in project.yml).
 Task #751 (wotw phase "7 iOS App Store"). Bundle ID `com.code7.wordoftheworld`, app record "Word of the World" (SKU `wotw-ios`). Character counts computed with
 Python `len()`; every text field below is ASCII, so Apple's counts match.
 Source copy: `docs/play/listing.md` (Play listing), adapted for iOS (no Android-only features, "iPhone and iPad").
@@ -72,6 +72,11 @@ Notes:
 - Done (task 1004): Settings > About has a "Privacy policy" row (shared code, so Android and iOS) that opens `https://agent7jacob.com/privacy/wordoftheworld` (`SettingsLinks.PRIVACY_POLICY`; `SettingsLinksTest` and `SettingsPrivacyLinkTest` pin it).
 - Done (task 1004): the published policy has an "iPhone and iPad" section (iCloud/device backup, notification permission, saving share cards to Photos, privacy manifest with no tracking).
 
+## Availability (entered 2026-12-17)
+- Price: Free. Available in 174 of 175 regions: **China mainland left out**, because App Store Connect now asks new apps
+  for an AIGC services declaration and a Security Assessment there (App Compliance page). Add it back only with those filed.
+- The account's EU Digital Services Act status is already set (non-trader), so the EU storefronts are included.
+
 ## Category
 - Primary: **Education**. Secondary: **Reference**.
 - As in the Play listing: vocabulary, etymology and geography with a quiz.
@@ -98,7 +103,12 @@ Question wording UNVERIFIED against the live form. Basis: `docs/play/content-rat
 | Violence | None | Only incidental words like "violent windstorm" |
 | Gambling, simulated gambling, contests, loot boxes | None | The quiz awards XP and stamps, no stakes or purchases |
 
-Expected result: **4+**. UNVERIFIED until the form computes it.
+Result (computed by the form on 2026-12-17): **13+** (12+ in Brazil and Vietnam), not the 4+ expected earlier. The
+2025 form defines the alcohol item as "references to or depictions of", so it was answered **Infrequent**: about 15 of the
+730 words mention alcohol, tobacco or drugs (e.g. utepils, tagg, sakau, yaqona, terroir, sobremesa). Its new item "Guns or
+other weapons" (also "references to") was answered Infrequent (maodun's spear-and-shield story, duodji's knives). The other
+new items (social media, shared location, dating and relationships, health or wellness topics) are No/None. Google Play's
+IARC certificate for the same app is Everyone / PEGI 3 / 3+.
 
 ## App Privacy ("nutrition label")
 Derived from `docs/play/data-safety.md` (section 3: "No" to collection) and `iosApp/iosApp/PrivacyInfo.xcprivacy`
@@ -120,6 +130,13 @@ file timestamps `C617.1`, system boot time `35F9.1`.
 Screens the CI job captures (`scripts/ios-screenshots.sh`, the runner's reused simulator, launch argument `-wotwScreen`):
 `ios-welcome.png`, `ios-today.png`, `ios-explore.png`, `ios-atlas.png`, `ios-passport.png`, `ios-settings.png`,
 `ios-word.png` (word `komorebi-jpn`), `ios-quiz.png`.
+
+Uploaded 2026-12-17 from `ios.yml` run 49940588592 (main 9d13ec3, after the iPad option-C layout):
+- **iPhone with Dynamic Island (medium display)**, 1206 x 2622, 7 shots: today, word, atlas, quiz, passport, explore,
+  welcome. App Store Connect uses this set for every iPhone size, so the 6.9" set was not uploaded.
+- **iPad 13"**, 2064 x 2752, 8 shots: the same order plus explore-word (list with the word panel) after explore.
+- Known blemish: the explore shot shows the pre-launch note "Preview until launch" and a dated "Unlocks tomorrow" card;
+  retake it after 2027-01-01 for the next version.
 
 Order for the listing:
 1. `today`: the daily word with script, IPA and meaning. Caption idea: "One word from the world, every day".
@@ -169,9 +186,12 @@ before the review build.
 4. ~~Check the pack's launch date against what the review build shows as "today".~~ Checked (task 751): before the
    launch date (2027-01-01) `DailyWordSelector.indexFor` wraps the schedule with `floorMod`, so Today always shows a word and
    Explore shows the countdown with a preview note. Nothing is empty during review.
-5. Upload build 1.0.0 with `ios-release.yml` (`-f version=1.0.0`): a store upload, so only with Jacob's OK.
-6. Jacob enters the listing from the agent's checklist (copy buttons + screenshot zips), attaches a screen recording made on
-   his iPhone (Apple asked Fan Deck for one under guideline 2.1), and submits (#752).
+5. ~~Upload build 1.0.0 with `ios-release.yml` (`-f version=1.0.0`).~~ Done 2026-12-17 on Jacob's go: build 1.0.0 (5),
+   run 50052098996.
+6. ~~Enter the listing in App Store Connect.~~ Done by agent07 on 2026-12-17 (task 751): App Information, age rating, price and
+   availability, App Privacy (published), version page, screenshots, review notes (the answers below without the
+   recording paragraph), manual release. Left for Jacob (task 752): optionally record the screen on his iPhone from
+   TestFlight build 5 and attach it (then add the recording paragraph to Notes), then Add for Review > Submit.
 
 ## Answers for App Review (guideline 2.1 "Information Needed", asked of Fan Deck on 2026-12-14)
 Apple's first reply to Fan Deck asked for a screen recording on a physical device plus purpose, setup, services, regions
