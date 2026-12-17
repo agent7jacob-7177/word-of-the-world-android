@@ -16,7 +16,7 @@ permissions:
   contents: read
 
 env:
-  # Device type for the throwaway simulator the screenshot script creates.
+  # Device type of the simulator the screenshot script reuses (one per runner, scripts/ios-sim.sh).
   SIMULATOR: iPhone 18 Pro
   # App Store sets (task 1005): 6.9-inch iPhone and 13-inch iPad simulators, made on push to main and Run workflow.
   APPSTORE_IPHONE_LARGE: iPhone 18 Pro Max
@@ -46,7 +46,7 @@ jobs:
           BEFORE: ${{ github.event.before }}
           AFTER: ${{ github.sha }}
           # Same list as the old workflow-level `paths:` filter.
-          PATTERN: '^(shared/|iosApp/|gradle/|[^/]*\.gradle\.kts$|gradle\.properties$|gradlew$|scripts/ios-screenshots\.sh$|scripts/appstore-flatten\.sh$|scripts/flatten-png\.swift$|\.github/workflows/ios\.yml$)'
+          PATTERN: '^(shared/|iosApp/|gradle/|[^/]*\.gradle\.kts$|gradle\.properties$|gradlew$|scripts/ios-screenshots\.sh$|scripts/ios-sim\.sh$|scripts/appstore-flatten\.sh$|scripts/flatten-png\.swift$|\.github/workflows/ios\.yml$)'
           MODE: only-matching
         run: |
           set -euo pipefail

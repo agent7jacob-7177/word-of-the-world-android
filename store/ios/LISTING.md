@@ -117,7 +117,7 @@ the system voice (`AVSpeechSynthesizer`), on device. The manifest's required-rea
 file timestamps `C617.1`, system boot time `35F9.1`.
 
 ## Screenshot plan
-Screens the CI job captures (`scripts/ios-screenshots.sh`, throw-away simulator, launch argument `-wotwScreen`):
+Screens the CI job captures (`scripts/ios-screenshots.sh`, the runner's reused simulator, launch argument `-wotwScreen`):
 `ios-welcome.png`, `ios-today.png`, `ios-explore.png`, `ios-atlas.png`, `ios-passport.png`, `ios-settings.png`,
 `ios-word.png` (word `komorebi-jpn`), `ios-quiz.png`.
 
