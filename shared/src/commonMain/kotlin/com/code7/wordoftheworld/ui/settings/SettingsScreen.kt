@@ -104,6 +104,7 @@ import com.code7.wordoftheworld.resources.a11y_theme_swatch
 import com.code7.wordoftheworld.resources.settings_about
 import com.code7.wordoftheworld.resources.settings_daily_notification
 import com.code7.wordoftheworld.resources.settings_daily_word
+import com.code7.wordoftheworld.resources.settings_dedication
 import com.code7.wordoftheworld.resources.settings_done
 import com.code7.wordoftheworld.resources.settings_explorer_profile
 import com.code7.wordoftheworld.resources.settings_level_fmt
@@ -685,6 +686,11 @@ private fun AboutSection(
             subtitle = Res.string.settings_privacy_desc,
             uriHandler = uriHandler,
             uri = SettingsLinks.PRIVACY_POLICY,
+        )
+        Text(
+            text = stringResource(Res.string.settings_dedication),
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
         )
     }
 }
