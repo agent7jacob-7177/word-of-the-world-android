@@ -42,4 +42,5 @@
     <string name="a11y_explorer_profile">Explorer profile: %1$s, %2$d stamps, %3$d-day streak</string>
     <string name="a11y_theme_swatch">%1$s theme</string>
     <string name="a11y_notification_preview">Notification preview</string>
+    <string name="settings_dedication">For my wife, who loves discovering the world.</string>
 </resources>
