@@ -14,7 +14,9 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.composed
@@ -44,6 +46,8 @@ import com.code7.wordoftheworld.resources.passport_open_word
 import com.code7.wordoftheworld.resources.passport_stamp_description
 import com.code7.wordoftheworld.ui.components.fitScale
 import com.code7.wordoftheworld.ui.components.flagEmoji
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
+import com.code7.wordoftheworld.ui.feedback.LocalTouchFeedback
 import com.code7.wordoftheworld.ui.quiz.QuizMotion
 import com.code7.wordoftheworld.ui.res.stringResource
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
@@ -66,14 +70,18 @@ private val TileShape = RoundedCornerShape(18.dp)
 private val RingShape = RoundedCornerShape(14.dp)
 private val TileMinHeight = 124.dp
 
-/** Scales the newest stamp in with a bounce once the page has settled. */
-internal fun Modifier.stampPop(): Modifier =
+/** Scales the newest stamp in with a bounce once the page has settled; [onPop] is called as that starts. */
+internal fun Modifier.stampPop(onPop: () -> Unit = {}): Modifier =
     composed {
         val reduceMotion = rememberReduceMotion()
         val scale = remember { Animatable(if (reduceMotion) 1f else TileStyle.POP_FROM) }
+        val currentOnPop by rememberUpdatedState(onPop)
         LaunchedEffect(Unit) {
-            if (!reduceMotion) {
+            if (reduceMotion) {
+                currentOnPop()
+            } else {
                 delay(TileStyle.POP_DELAY_MS)
+                currentOnPop()
                 scale.animateTo(1f, QuizMotion.bouncy(reduceMotion = false))
             }
         }
@@ -92,6 +100,7 @@ internal fun StampTile(
     onOpenWord: (String) -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    val feedback = LocalTouchFeedback.current
     val date = formatDate(stamp.date)
     val description = stringResource(Res.string.passport_stamp_description, stamp.title, stamp.country, date)
     val colors = ContinentPalette.of(stamp.continent ?: Continent.ASIA)
@@ -105,8 +114,10 @@ internal fun StampTile(
             .clickable(
                 enabled = stamp.canOpen,
                 onClickLabel = stringResource(Res.string.passport_open_word),
-            ) { onOpenWord(stamp.wordId) }
-            .semantics(mergeDescendants = true) { contentDescription = description }
+            ) {
+                feedback.play(FeedbackEvent.STAMP)
+                onOpenWord(stamp.wordId)
+            }.semantics(mergeDescendants = true) { contentDescription = description }
             .padding(5.dp)
             .border(1.5.dp, Color.White.copy(alpha = TileStyle.RING_ALPHA), RingShape)
             .heightIn(min = TileMinHeight)

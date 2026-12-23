@@ -57,6 +57,34 @@ private fun lean(
     width: Float,
 ): Float = if (width > 0f) (offset / (width * SwipeSpec.SETTLED_OFFSET)).coerceIn(-1f, 1f) else 0f
 
+/**
+ * How visible the TRUE ([isTrue]) or FALSE stamp is (0..1) with the card [lean]ing. While the user drags, a
+ * stamp shows as the card leans its way. Once [saidTrue] is known only that side's stamp can show, and it
+ * stays in full once the card has passed the middle. The answered card settles with a spring from wherever
+ * it was let go, far past its resting place, and overshoots across the middle: the lean of the other side
+ * is then briefly positive, which showed the wrong stamp (task 2022).
+ */
+internal fun stampStrength(
+    isTrue: Boolean,
+    lean: Float,
+    saidTrue: Boolean?,
+): Float =
+    when {
+        saidTrue == null -> {
+            (if (isTrue) lean else -lean).coerceIn(0f, 1f)
+        }
+
+        // Past the middle the stamp has been in full for a while already.
+        saidTrue == isTrue -> {
+            val own = if (isTrue) lean else -lean
+            if (own < 0f) 1f else own.coerceAtMost(1f)
+        }
+
+        else -> {
+            0f
+        }
+    }
+
 /** The statement card: follows the finger, tilts and shows a TRUE or FALSE stamp. */
 @Composable
 internal fun SwipeCard(
@@ -87,8 +115,8 @@ internal fun SwipeCard(
                 }.testTag(SwipeSpec.SWIPE_CARD_TAG),
         ) {
             StatementFace(text, sourceUrl, saidTrue?.let { resultColor(answered.correct) })
-            SwipeStamp(isTrue = true) { lean(offset.value, width) }
-            SwipeStamp(isTrue = false) { -lean(offset.value, width) }
+            SwipeStamp(isTrue = true) { stampStrength(true, lean(offset.value, width), saidTrue) }
+            SwipeStamp(isTrue = false) { stampStrength(false, lean(offset.value, width), saidTrue) }
             if (answered?.correct == true) Celebration()
         }
     }

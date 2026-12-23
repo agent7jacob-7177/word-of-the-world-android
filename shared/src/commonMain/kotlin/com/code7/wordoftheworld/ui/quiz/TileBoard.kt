@@ -37,6 +37,9 @@ import com.code7.wordoftheworld.platform.rememberReduceMotion
 import com.code7.wordoftheworld.resources.Res
 import com.code7.wordoftheworld.resources.quiz_slot_empty_description
 import com.code7.wordoftheworld.resources.quiz_slot_filled_description
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
+import com.code7.wordoftheworld.ui.feedback.LocalTouchFeedback
+import com.code7.wordoftheworld.ui.feedback.TouchFeedback
 import com.code7.wordoftheworld.ui.res.stringResource
 
 private object TileBoardSpec {
@@ -107,6 +110,7 @@ private fun BoxScope.TileLayer(
     places: BoardPlaces,
     onSlotsChange: (List<Int>) -> Unit,
 ) {
+    val feedback = LocalTouchFeedback.current
     pieces.forEachIndexed { index, piece ->
         val slot = slots.indexOf(index).takeIf { it >= 0 }
         val place = if (slot != null) places.slots[slot] else places.pool[index]
@@ -116,15 +120,35 @@ private fun BoxScope.TileLayer(
                 piece = piece,
                 state = TileState(slot, answered?.correct),
                 place = place,
-                onTap = { onSlotsChange(tapTile(slots, index)) },
+                onTap = {
+                    // A placed tile goes back to the pool; a pool tile gets the first empty slot.
+                    if (slot != null) feedback.play(FeedbackEvent.TILE_PICKED)
+                    changeSlots(slots, tapTile(slots, index), feedback, onSlotsChange)
+                },
+                onDragStart = { feedback.play(FeedbackEvent.TILE_PICKED) },
                 onDrop = { centre ->
                     val target = places.slotAt(centre)
-                    onSlotsChange(moveTile(slots, index, target))
+                    changeSlots(slots, moveTile(slots, index, target), feedback, onSlotsChange)
                 },
                 modifier = Modifier.align(Alignment.TopStart).testTag("quiz-tile-$index"),
             )
         }
     }
+}
+
+/** Passes [changed] on and plays TILE_PLACED if a tile got a slot it did not have (by tap or drop). */
+private fun changeSlots(
+    before: List<Int>,
+    changed: List<Int>,
+    feedback: TouchFeedback,
+    onSlotsChange: (List<Int>) -> Unit,
+) {
+    if (changed != before &&
+        changed.indices.any { changed[it] != BoardSlots.EMPTY_SLOT && changed[it] != before[it] }
+    ) {
+        feedback.play(FeedbackEvent.TILE_PLACED)
+    }
+    onSlotsChange(changed)
 }
 
 @Composable

@@ -40,5 +40,8 @@ enum class FeedbackEvent(
     companion object {
         /** The folder of the sound files, as a Compose resource path. */
         const val SOUND_DIR = "files/sounds"
+
+        /** Every distinct sound file. */
+        val soundFiles: List<String> = entries.map { it.soundFile }.distinct()
     }
 }
