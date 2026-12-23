@@ -14,7 +14,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -31,10 +33,12 @@ import com.code7.wordoftheworld.speech.ClipPlayer
 import com.code7.wordoftheworld.speech.LanguageTags
 import com.code7.wordoftheworld.speech.Pronouncer
 import com.code7.wordoftheworld.ui.components.ContentWidth
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import com.code7.wordoftheworld.ui.word.HeroCard
 import com.code7.wordoftheworld.ui.word.WordContent
 import com.code7.wordoftheworld.ui.word.WordPageLayout
+import com.code7.wordoftheworld.ui.word.WordSection
 
 @Composable
 fun TodayScreen(
@@ -122,7 +126,11 @@ private fun ReadyState(
     val word = uiState.word
     val uriHandler = LocalUriHandler.current
     val listState = rememberLazyListState()
-    val unlocked = rememberQuizUnlocked(word.id, listState)
+    // QUIZ_READY is for the scroll that unlocks the quiz: not once the 20 s, a restore or a finished quiz did.
+    var readyPending by rememberSaveable(word.id) { mutableStateOf(!quiz.dailyDone) }
+    val unlocked = rememberQuizUnlocked(word.id, listState) { readyPending = false }
+    val unlockedAtStart = remember(word.id) { unlocked }
+    if (unlockedAtStart && readyPending) readyPending = false
     var bannerHeight by remember { mutableIntStateOf(0) }
     val showBanner = unlocked && !quiz.dailyDone
     Box(modifier.fillMaxSize()) {
@@ -131,6 +139,14 @@ private fun ReadyState(
             onOpenSource = uriHandler::openUri,
             hero = { TodayHero(uiState, onToggleFavorite, speech) },
             listState = listState,
+            sectionEvent = { section ->
+                if (section == WordSection.SOURCES && readyPending && !quiz.dailyDone) {
+                    readyPending = false
+                    FeedbackEvent.QUIZ_READY
+                } else {
+                    FeedbackEvent.TICK
+                }
+            },
             layout =
                 WordPageLayout(
                     // The date and word number scroll away with the word instead of staying pinned.

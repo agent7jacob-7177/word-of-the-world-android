@@ -33,6 +33,7 @@ private val SlideEasing = CubicBezierEasing(0.2f, 0.9f, 0.3f, 1.15f)
 internal fun rememberQuizUnlocked(
     wordId: String,
     listState: LazyListState,
+    onUnlockedByTimer: () -> Unit = {},
 ): Boolean {
     var unlocked by rememberSaveable(wordId) { mutableStateOf(false) }
     val sourcesReached by remember(listState) {
@@ -48,6 +49,7 @@ internal fun rememberQuizUnlocked(
         // Time in the background does not count.
         lifecycle.repeatOnLifecycle(Lifecycle.State.RESUMED) {
             delay(QuizUnlockTiming.DELAY_MS)
+            onUnlockedByTimer()
             unlocked = true
         }
     }

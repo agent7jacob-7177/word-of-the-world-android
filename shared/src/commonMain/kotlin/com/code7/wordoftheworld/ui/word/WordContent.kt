@@ -28,6 +28,7 @@ import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.data.pack.Word
 import com.code7.wordoftheworld.ui.components.ContentWidth
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
 import kotlinx.coroutines.delay
 
 internal val WordPageMaxWidth = ContentWidth.Reading
@@ -72,6 +73,8 @@ fun WordContent(
     modifier: Modifier = Modifier,
     layout: WordPageLayout = WordPageLayout(),
     listState: LazyListState = rememberLazyListState(),
+    /** What the user's scroll into [WordSection] plays. */
+    sectionEvent: (WordSection) -> FeedbackEvent = { FeedbackEvent.TICK },
 ) {
     // Items slide in when the page opens, but not again when they scroll back into view.
     var opening by remember(word.id) { mutableStateOf(true) }
@@ -79,7 +82,7 @@ fun WordContent(
         delay(Entrance.WINDOW_MS)
         opening = false
     }
-    val tabs = rememberSectionTabsState(listState, layout, word.id)
+    val tabs = rememberSectionTabsState(listState, layout, word.id, sectionEvent)
 
     fun entrance(index: Int): Modifier = if (opening) Modifier.staggeredEntrance(index, word.id) else Modifier
     Box(modifier.fillMaxSize().background(pageColor())) {
