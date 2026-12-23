@@ -24,14 +24,18 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.VolumeOff
+import androidx.compose.material.icons.automirrored.filled.VolumeUp
 import androidx.compose.material.icons.filled.BugReport
 import androidx.compose.material.icons.filled.Code
 import androidx.compose.material.icons.filled.Description
@@ -42,6 +46,7 @@ import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.PrivacyTip
 import androidx.compose.material.icons.filled.Public
 import androidx.compose.material.icons.filled.Schedule
+import androidx.compose.material.icons.filled.Vibration
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -78,6 +83,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.UriHandler
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
@@ -120,6 +126,9 @@ import com.code7.wordoftheworld.resources.settings_privacy
 import com.code7.wordoftheworld.resources.settings_privacy_desc
 import com.code7.wordoftheworld.resources.settings_report_problem
 import com.code7.wordoftheworld.resources.settings_select_time
+import com.code7.wordoftheworld.resources.settings_sound_touch
+import com.code7.wordoftheworld.resources.settings_sounds
+import com.code7.wordoftheworld.resources.settings_sounds_desc
 import com.code7.wordoftheworld.resources.settings_stamps
 import com.code7.wordoftheworld.resources.settings_streak_day
 import com.code7.wordoftheworld.resources.settings_swatch_dark
@@ -128,12 +137,18 @@ import com.code7.wordoftheworld.resources.settings_swatch_system
 import com.code7.wordoftheworld.resources.settings_theme
 import com.code7.wordoftheworld.resources.settings_title
 import com.code7.wordoftheworld.resources.settings_version
+import com.code7.wordoftheworld.resources.settings_vibration
+import com.code7.wordoftheworld.resources.settings_vibration_desc
 import com.code7.wordoftheworld.ui.components.ContentWidth
 import com.code7.wordoftheworld.ui.components.GradientHero
 import com.code7.wordoftheworld.ui.components.SectionCard
 import com.code7.wordoftheworld.ui.components.contentWidth
 import com.code7.wordoftheworld.ui.components.flagEmoji
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
+import com.code7.wordoftheworld.ui.feedback.LocalFeedbackSwitches
+import com.code7.wordoftheworld.ui.feedback.LocalTouchFeedback
+import com.code7.wordoftheworld.ui.feedback.deviceHasHaptics
 import com.code7.wordoftheworld.ui.res.pluralStringResource
 import com.code7.wordoftheworld.ui.res.stringResource
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
@@ -149,8 +164,9 @@ private object Profile {
     const val SPACER_MEDIUM_DP = 16
     const val PROGRESS_BAR_HEIGHT_DP = 6
     const val PROGRESS_BAR_RADIUS_DP = 3
-    const val ABOUT_STAGGER_INDEX = 3
-    const val REPORT_STAGGER_INDEX = 4
+    const val SOUND_STAGGER_INDEX = 3
+    const val ABOUT_STAGGER_INDEX = 4
+    const val REPORT_STAGGER_INDEX = 5
     const val BOTTOM_PAD_DP = 16
 }
 
@@ -170,6 +186,8 @@ fun SettingsScreen(
     val themeMode by viewModel.themeMode.collectAsStateWithLifecycle()
     val notificationsEnabled by viewModel.notificationsEnabled.collectAsStateWithLifecycle()
     val notificationTime by viewModel.notificationTime.collectAsStateWithLifecycle()
+    val soundsOn by viewModel.soundsOn.collectAsStateWithLifecycle()
+    val vibrationOn by viewModel.vibrationOn.collectAsStateWithLifecycle()
     val progress by viewModel.progress.collectAsStateWithLifecycle()
     val todayWord by viewModel.todayWord.collectAsStateWithLifecycle()
     val snackbarHostState = remember { SnackbarHostState() }
@@ -232,6 +250,8 @@ fun SettingsScreen(
             innerPadding = innerPadding,
             uriHandler = uriHandler,
             notificationTime = notificationTime,
+            soundsOn = soundsOn,
+            vibrationOn = vibrationOn,
             onShowTimePicker = { showTimePicker = 1 },
         )
     }
@@ -263,6 +283,8 @@ private fun SettingsScreenContent(
     innerPadding: PaddingValues,
     uriHandler: UriHandler,
     notificationTime: LocalTime,
+    soundsOn: Boolean,
+    vibrationOn: Boolean,
     onShowTimePicker: () -> Unit,
 ) {
     val reduceMotion = rememberReduceMotion()
@@ -320,6 +342,17 @@ private fun SettingsScreenContent(
                     viewModel.setThemeMode(mode)
                 },
                 modifier = Modifier.staggeredEntrance(2),
+            )
+        }
+
+        // Sound and touch section
+        item {
+            SoundAndTouchSection(
+                soundsOn = soundsOn,
+                vibrationOn = vibrationOn,
+                onSoundsChange = viewModel::setSoundsOn,
+                onVibrationChange = viewModel::setVibrationOn,
+                modifier = Modifier.staggeredEntrance(Profile.SOUND_STAGGER_INDEX),
             )
         }
 
@@ -716,6 +749,87 @@ private fun TimePickerDialogWrapper(
             }
         },
     )
+}
+
+/** "Sounds" and "Vibration"; switching one ON plays SELECT, switching OFF plays nothing. */
+@Composable
+private fun SoundAndTouchSection(
+    soundsOn: Boolean,
+    vibrationOn: Boolean,
+    onSoundsChange: (Boolean) -> Unit,
+    onVibrationChange: (Boolean) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    val feedback = LocalTouchFeedback.current
+    val switches = LocalFeedbackSwitches.current
+    SectionCard(
+        title = stringResource(Res.string.settings_sound_touch),
+        icon = Icons.AutoMirrored.Filled.VolumeUp,
+        modifier = modifier,
+    ) {
+        SwitchPreferenceRow(
+            icon = if (soundsOn) Icons.AutoMirrored.Filled.VolumeUp else Icons.AutoMirrored.Filled.VolumeOff,
+            title = stringResource(Res.string.settings_sounds),
+            subtitle = stringResource(Res.string.settings_sounds_desc),
+            checked = soundsOn,
+            onCheckedChange = { on ->
+                switches.sounds = on
+                onSoundsChange(on)
+                if (on) feedback.play(FeedbackEvent.SELECT)
+            },
+            modifier = Modifier.testTag("settings-sounds-toggle"),
+        )
+        if (deviceHasHaptics()) {
+            SwitchPreferenceRow(
+                icon = Icons.Default.Vibration,
+                title = stringResource(Res.string.settings_vibration),
+                subtitle = stringResource(Res.string.settings_vibration_desc),
+                checked = vibrationOn,
+                onCheckedChange = { on ->
+                    switches.vibration = on
+                    onVibrationChange(on)
+                    if (on) feedback.play(FeedbackEvent.SELECT)
+                },
+                modifier = Modifier.testTag("settings-vibration-toggle"),
+            )
+        }
+    }
+}
+
+/** Looks like the notification row; the whole row is one 48 dp switch target. */
+@Composable
+private fun SwitchPreferenceRow(
+    icon: androidx.compose.ui.graphics.vector.ImageVector,
+    title: String,
+    subtitle: String,
+    checked: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+    modifier: Modifier = Modifier,
+) {
+    Row(
+        modifier =
+            modifier
+                .fillMaxWidth()
+                .heightIn(min = 48.dp)
+                .toggleable(value = checked, role = Role.Switch, onValueChange = onCheckedChange)
+                .padding(Profile.BOTTOM_PAD_DP.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Icon(
+            imageVector = icon,
+            contentDescription = null,
+            modifier = Modifier.padding(end = 16.dp),
+        )
+        Column(modifier = Modifier.weight(1f)) {
+            Text(text = title, style = MaterialTheme.typography.bodyMedium)
+            Text(
+                text = subtitle,
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+            )
+        }
+        Switch(checked = checked, onCheckedChange = null)
+    }
 }
 
 @Composable

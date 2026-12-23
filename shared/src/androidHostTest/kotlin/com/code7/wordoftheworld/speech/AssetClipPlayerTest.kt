@@ -23,4 +23,13 @@ class AssetClipPlayerTest {
     fun missingClipIsNotBundled() {
         assertFalse(player.has("audio/not-a-word.ogg"))
     }
+
+    @Test
+    fun speakingIsFalseWithoutAClipAndAfterRelease() {
+        assertFalse(player.speaking)
+        player.play("audio/not-a-word.ogg")
+        assertFalse(player.speaking)
+        player.release()
+        assertFalse(player.speaking)
+    }
 }

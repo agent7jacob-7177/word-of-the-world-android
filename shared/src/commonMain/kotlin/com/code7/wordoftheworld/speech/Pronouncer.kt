@@ -5,6 +5,9 @@ interface Pronouncer {
     /** Becomes true once the speech engine has initialised; UI should re-check [isAvailable] when it flips. */
     val ready: kotlinx.coroutines.flow.StateFlow<Boolean>
 
+    /** True while a word is being spoken: touch feedback makes no sound then. */
+    val speaking: Boolean get() = false
+
     /** Starts engine initialisation early (e.g. when a word screen opens). */
     fun warmUp() {}
 

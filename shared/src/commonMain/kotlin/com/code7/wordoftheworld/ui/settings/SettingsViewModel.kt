@@ -31,6 +31,12 @@ class SettingsViewModel(
     val notificationsEnabled: StateFlow<Boolean> =
         repository.notificationsEnabled.stateIn(viewModelScope, SharingStarted.Eagerly, false)
 
+    val soundsOn: StateFlow<Boolean> =
+        repository.soundsOn.stateIn(viewModelScope, SharingStarted.Eagerly, true)
+
+    val vibrationOn: StateFlow<Boolean> =
+        repository.vibrationOn.stateIn(viewModelScope, SharingStarted.Eagerly, true)
+
     val notificationTime: StateFlow<LocalTime> =
         repository.notificationTime.stateIn(viewModelScope, SharingStarted.Eagerly, DEFAULT_TIME)
 
@@ -52,6 +58,14 @@ class SettingsViewModel(
 
     fun setNotificationsEnabled(enabled: Boolean) {
         viewModelScope.launch { repository.setNotificationsEnabled(enabled) }
+    }
+
+    fun setSoundsOn(on: Boolean) {
+        viewModelScope.launch { repository.setSoundsOn(on) }
+    }
+
+    fun setVibrationOn(on: Boolean) {
+        viewModelScope.launch { repository.setVibrationOn(on) }
     }
 
     fun setNotificationTime(time: LocalTime) {
