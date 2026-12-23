@@ -22,6 +22,9 @@ class IosClipPlayer : ClipPlayer {
         player = open(file)?.also { it.play() }
     }
 
+    override val speaking: Boolean
+        get() = player?.isPlaying() == true
+
     override fun release() {
         player?.stop()
         player = null

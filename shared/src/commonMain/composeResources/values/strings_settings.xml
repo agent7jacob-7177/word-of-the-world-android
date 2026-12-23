@@ -22,6 +22,11 @@
     <string name="settings_privacy">Privacy policy</string>
     <string name="settings_privacy_desc">What the app stores and what it sends</string>
     <string name="settings_report_problem">Report a problem</string>
+    <string name="settings_sound_touch">Sound and touch</string>
+    <string name="settings_sounds">Sounds</string>
+    <string name="settings_sounds_desc">Soft sounds as you scroll, play and collect</string>
+    <string name="settings_vibration">Vibration</string>
+    <string name="settings_vibration_desc">Light taps with each step</string>
     <!-- Explorer profile -->
     <string name="settings_explorer_profile">Explorer</string>
     <string name="settings_level_fmt">Level %1$d</string>

@@ -17,6 +17,9 @@ class AndroidPronouncer(
     @Volatile
     private var engineReady = false
 
+    override val speaking: Boolean
+        get() = engine?.takeIf { engineReady }?.isSpeaking == true
+
     override fun isAvailable(iso6393: String): Boolean {
         val locale = localeFor(iso6393)
         val tts = readyEngine()

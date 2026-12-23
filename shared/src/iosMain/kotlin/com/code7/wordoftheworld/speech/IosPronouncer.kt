@@ -13,6 +13,9 @@ class IosPronouncer : Pronouncer {
 
     override val ready: StateFlow<Boolean> = MutableStateFlow(true)
 
+    override val speaking: Boolean
+        get() = synthesizer.isSpeaking()
+
     override fun isAvailable(iso6393: String): Boolean = voiceFor(iso6393) != null
 
     override fun speak(
