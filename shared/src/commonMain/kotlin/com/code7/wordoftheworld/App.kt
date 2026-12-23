@@ -8,6 +8,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.code7.wordoftheworld.data.settings.SettingsRepository
 import com.code7.wordoftheworld.data.settings.ThemeMode
 import com.code7.wordoftheworld.platform.SystemBarIcons
+import com.code7.wordoftheworld.ui.feedback.ProvideTouchFeedback
 import com.code7.wordoftheworld.ui.intro.WelcomeScreen
 import com.code7.wordoftheworld.ui.navigation.StartScreen
 import com.code7.wordoftheworld.ui.navigation.WotwNavHost
@@ -25,7 +26,7 @@ fun App(startScreen: StartScreen? = null) {
     val dark = themeMode.isDark(isSystemInDarkTheme())
     WordOfTheWorldTheme(darkTheme = dark) {
         SystemBarIcons(dark)
-        WelcomeGate(settings, startScreen)
+        ProvideTouchFeedback { WelcomeGate(settings, startScreen) }
     }
 }
 

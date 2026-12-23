@@ -7,6 +7,9 @@ interface ClipPlayer {
 
     fun play(file: String)
 
+    /** True while a clip is playing, and while it is being prepared. */
+    val speaking: Boolean get() = false
+
     fun release()
 
     /** For screens and tests without bundled audio. */
