@@ -1,17 +1,27 @@
 package com.code7.wordoftheworld.ui.today
 
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.junit4.StateRestorationTester
 import androidx.compose.ui.test.junit4.v2.createComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeUp
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.code7.wordoftheworld.domain.quiz.Progress
 import com.code7.wordoftheworld.domain.quiz.QuizMode
 import com.code7.wordoftheworld.screenshots.fixtureWord
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent.QUIZ_READY
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent.TICK
+import com.code7.wordoftheworld.ui.feedback.LocalTouchFeedback
+import com.code7.wordoftheworld.ui.feedback.RecordingTouchFeedback
 import com.code7.wordoftheworld.ui.theme.WordOfTheWorldTheme
 import com.code7.wordoftheworld.ui.word.WordPageKeys
 import kotlinx.datetime.LocalDate
@@ -22,6 +32,7 @@ import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
 
 private const val PLAY = "Play today's quiz"
+private const val SWIPES = 8
 private const val DONE = "Quiz done ✓ — come back tomorrow"
 
 @RunWith(AndroidJUnit4::class)
@@ -39,8 +50,15 @@ class TodayQuizTest {
 
     private val played = mutableListOf<Pair<String, QuizMode>>()
 
+    private val feedback = RecordingTouchFeedback()
+
     private fun showToday(dailyDone: Boolean = false) {
-        composeRule.setContent {
+        composeRule.setContent { Today(dailyDone) }
+    }
+
+    @Composable
+    private fun Today(dailyDone: Boolean) {
+        CompositionLocalProvider(LocalTouchFeedback provides feedback) {
             WordOfTheWorldTheme {
                 TodayScreen(
                     uiState = state,
@@ -51,6 +69,14 @@ class TodayQuizTest {
             }
         }
     }
+
+    private fun swipeToTheEnd() =
+        repeat(SWIPES) {
+            composeRule.onNodeWithTag(WordPageKeys.PAGE_TAG).performTouchInput { swipeUp() }
+            composeRule.waitForIdle()
+        }
+
+    private fun quizReadyCount() = feedback.played.count { it == QUIZ_READY }
 
     private fun play() = composeRule.onNodeWithContentDescription(PLAY)
 
@@ -118,5 +144,53 @@ class TodayQuizTest {
 
         composeRule.onNodeWithText(DONE).assertIsDisplayed()
         play().assertDoesNotExist()
+    }
+
+    @Test
+    fun scrolling_to_sources_plays_quiz_ready_once_with_the_banner_and_no_tick_for_sources() {
+        showToday()
+        swipeToTheEnd()
+        play().assertIsDisplayed()
+        assertEquals(1, quizReadyCount())
+        // Nothing follows it: Sources' own tick is left out.
+        assertEquals(QUIZ_READY, feedback.played.last())
+    }
+
+    @Test
+    fun the_page_scrolling_itself_unlocks_in_silence() {
+        showToday()
+        scrollToSources()
+        play().assertIsDisplayed()
+        assertEquals(emptyList<FeedbackEvent>(), feedback.played)
+    }
+
+    @Test
+    fun the_timer_unlocks_in_silence_and_sources_then_ticks() {
+        showToday()
+        composeRule.mainClock.advanceTimeBy(QuizUnlockTiming.DELAY_MS + 1_000)
+        play().assertIsDisplayed()
+        assertEquals(emptyList<FeedbackEvent>(), feedback.played)
+        swipeToTheEnd()
+        assertEquals(0, quizReadyCount())
+        assertEquals(TICK, feedback.played.last())
+    }
+
+    @Test
+    fun a_finished_daily_quiz_never_plays_quiz_ready() {
+        showToday(dailyDone = true)
+        swipeToTheEnd()
+        assertEquals(0, quizReadyCount())
+        assertEquals(TICK, feedback.played.last())
+    }
+
+    @Test
+    fun quiz_ready_is_not_repeated_after_rotation() {
+        val restoration = StateRestorationTester(composeRule)
+        restoration.setContent { Today(dailyDone = false) }
+        swipeToTheEnd()
+        val before = feedback.played.toList()
+        restoration.emulateSavedInstanceStateRestore()
+        composeRule.waitForIdle()
+        assertEquals(before, feedback.played)
     }
 }

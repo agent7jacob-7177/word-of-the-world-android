@@ -16,7 +16,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -34,11 +33,13 @@ import com.code7.wordoftheworld.speech.LanguageTags
 import com.code7.wordoftheworld.speech.Pronouncer
 import com.code7.wordoftheworld.ui.components.ContentWidth
 import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
+import com.code7.wordoftheworld.ui.feedback.LocalTouchFeedback
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import com.code7.wordoftheworld.ui.word.HeroCard
 import com.code7.wordoftheworld.ui.word.WordContent
 import com.code7.wordoftheworld.ui.word.WordPageLayout
 import com.code7.wordoftheworld.ui.word.WordSection
+import com.code7.wordoftheworld.ui.word.rememberUserScrolling
 
 @Composable
 fun TodayScreen(
@@ -126,11 +127,17 @@ private fun ReadyState(
     val word = uiState.word
     val uriHandler = LocalUriHandler.current
     val listState = rememberLazyListState()
-    // QUIZ_READY is for the scroll that unlocks the quiz: not once the 20 s, a restore or a finished quiz did.
-    var readyPending by rememberSaveable(word.id) { mutableStateOf(!quiz.dailyDone) }
-    val unlocked = rememberQuizUnlocked(word.id, listState) { readyPending = false }
-    val unlockedAtStart = remember(word.id) { unlocked }
-    if (unlockedAtStart && readyPending) readyPending = false
+    val feedback = LocalTouchFeedback.current
+    val userScrolling = rememberUserScrolling(listState)
+    // The banner's QUIZ_READY stands for the tick that Sources would play a little later in the same scroll.
+    var skipSourcesTick by remember(word.id) { mutableStateOf(false) }
+    val unlocked =
+        rememberQuizUnlocked(word.id, listState) {
+            if (userScrolling() && !quiz.dailyDone) {
+                skipSourcesTick = true
+                feedback.play(FeedbackEvent.QUIZ_READY)
+            }
+        }
     var bannerHeight by remember { mutableIntStateOf(0) }
     val showBanner = unlocked && !quiz.dailyDone
     Box(modifier.fillMaxSize()) {
@@ -140,12 +147,9 @@ private fun ReadyState(
             hero = { TodayHero(uiState, onToggleFavorite, speech) },
             listState = listState,
             sectionEvent = { section ->
-                if (section == WordSection.SOURCES && readyPending && !quiz.dailyDone) {
-                    readyPending = false
-                    FeedbackEvent.QUIZ_READY
-                } else {
-                    FeedbackEvent.TICK
-                }
+                val skip = section == WordSection.SOURCES && skipSourcesTick
+                if (skip) skipSourcesTick = false
+                FeedbackEvent.TICK.takeUnless { skip }
             },
             layout =
                 WordPageLayout(

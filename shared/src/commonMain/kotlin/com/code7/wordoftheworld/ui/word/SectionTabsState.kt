@@ -55,8 +55,6 @@ internal class SectionTabsState(
     var reduceMotion: Boolean,
     var feedback: TouchFeedback = TouchFeedback.None,
 ) {
-    /** True from the start of a drag until its fling has stopped: scrolling that is the user's own. */
-    var userScrolling = false
     var tabsHeightPx by mutableIntStateOf(0)
 
     /** The tapped tab stays highlighted until the user scrolls, even if its section cannot reach the top. */
@@ -108,7 +106,7 @@ internal fun rememberSectionTabsState(
     listState: LazyListState,
     layout: WordPageLayout,
     wordId: String,
-    sectionEvent: (WordSection) -> FeedbackEvent = { FeedbackEvent.TICK },
+    sectionEvent: (WordSection) -> FeedbackEvent? = { FeedbackEvent.TICK },
 ): SectionTabsState {
     val scope = rememberCoroutineScope()
     val reduceMotion = rememberReduceMotion()
@@ -122,32 +120,20 @@ internal fun rememberSectionTabsState(
     state.reduceMotion = reduceMotion
     state.feedback = LocalTouchFeedback.current
     val currentSectionEvent by rememberUpdatedState(sectionEvent)
+    val userScrolling = rememberUserScrolling(listState)
     LaunchedEffect(state) {
         // The first section, and one found after a rotation or a restored position, is not the user's doing.
         var last: WordSection? = null
         snapshotFlow { state.inViewSection }.distinctUntilChanged().collect { section ->
-            if (last != null && state.userScrolling && state.tapped == null) {
-                state.feedback.play(currentSectionEvent(section))
+            if (last != null && userScrolling() && state.tapped == null) {
+                currentSectionEvent(section)?.let(state.feedback::play)
             }
             last = section
         }
     }
     LaunchedEffect(state) {
-        var moved = false
-        snapshotFlow { listState.isScrollInProgress }.collect {
-            if (it) {
-                moved = true
-            } else if (moved) {
-                state.userScrolling = false
-            }
-        }
-    }
-    LaunchedEffect(state) {
         listState.interactionSource.interactions.collect {
-            if (it is DragInteraction.Start) {
-                state.tapped = null
-                state.userScrolling = true
-            }
+            if (it is DragInteraction.Start) state.tapped = null
         }
     }
     return state

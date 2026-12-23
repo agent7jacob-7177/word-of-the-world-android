@@ -73,8 +73,8 @@ fun WordContent(
     modifier: Modifier = Modifier,
     layout: WordPageLayout = WordPageLayout(),
     listState: LazyListState = rememberLazyListState(),
-    /** What the user's scroll into [WordSection] plays. */
-    sectionEvent: (WordSection) -> FeedbackEvent = { FeedbackEvent.TICK },
+    /** What the user's scroll into a [WordSection] plays; null for nothing. */
+    sectionEvent: (WordSection) -> FeedbackEvent? = { FeedbackEvent.TICK },
 ) {
     // Items slide in when the page opens, but not again when they scroll back into view.
     var opening by remember(word.id) { mutableStateOf(true) }
