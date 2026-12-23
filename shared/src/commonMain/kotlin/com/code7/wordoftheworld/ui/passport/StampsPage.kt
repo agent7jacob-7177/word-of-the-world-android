@@ -18,6 +18,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
@@ -27,6 +28,8 @@ import com.code7.wordoftheworld.resources.passport_empty
 import com.code7.wordoftheworld.resources.passport_empty_title
 import com.code7.wordoftheworld.ui.components.SectionCard
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
+import com.code7.wordoftheworld.ui.feedback.LocalTouchFeedback
 import com.code7.wordoftheworld.ui.res.stringResource
 import kotlinx.coroutines.delay
 
@@ -46,9 +49,23 @@ internal fun StampsPage(
     state: PassportUiState.Ready,
     onOpenWord: (String) -> Unit,
     modifier: Modifier = Modifier,
+    /** Word id of the newest stamp whose arrival was already felt. */
+    stampFelt: String? = null,
+    /** Called with the newest stamp's word id once its arrival is felt. */
+    onStampFelt: (String) -> Unit = {},
 ) {
+    val feedback = LocalTouchFeedback.current
     val newest = state.stamps.firstOrNull()?.wordId
     var settledFor by remember { mutableStateOf<String?>(null) }
+    val currentFelt by rememberUpdatedState(stampFelt)
+    val currentOnFelt by rememberUpdatedState(onStampFelt)
+    // Read when the pop starts: a stamp felt once (also before a rotation or a restart) stays silent.
+    val feelArrival: (String) -> Unit = { id ->
+        if (id != currentFelt) {
+            feedback.play(FeedbackEvent.STAMP)
+            currentOnFelt(id)
+        }
+    }
     LaunchedEffect(newest) {
         delay(Stamps.INTRO_MS)
         settledFor = newest
@@ -67,7 +84,7 @@ internal fun StampsPage(
             item(key = "empty", span = { GridItemSpan(maxLineSpan) }) { EmptyStamps(Modifier.staggeredEntrance(2)) }
             lockedTiles(minOf(Stamps.EMPTY_LOCKED, state.remaining))
         } else {
-            stampTiles(state, animate = settledFor != newest, onOpenWord)
+            stampTiles(state, animate = settledFor != newest, onOpenWord, feelArrival)
         }
     }
 }
@@ -76,13 +93,14 @@ private fun LazyGridScope.stampTiles(
     state: PassportUiState.Ready,
     animate: Boolean,
     onOpenWord: (String) -> Unit,
+    onPop: (String) -> Unit,
 ) {
     itemsIndexed(state.stamps, key = { _, stamp -> stamp.wordId }) { index, stamp ->
         val animated = remember { animate }
         val entrance =
             when {
                 !animated -> Modifier
-                index == 0 -> Modifier.stampPop()
+                index == 0 -> Modifier.stampPop { onPop(stamp.wordId) }
                 else -> Modifier.staggeredEntrance(index)
             }
         StampTile(stamp, index, onOpenWord, entrance.testTag("passport-stamp-$index"))
