@@ -33,6 +33,10 @@ private object Ring {
     const val FULL_TURN = 360f
 }
 
+/** How much of the ring's fill is done (0..1, eased) at [timeMs] of the celebration. */
+internal fun ringFill(timeMs: Float): Float =
+    Ring.Easing.transform(ResultsTimeline.progress(timeMs, ResultsTimeline.RING_START_MS, ResultsTimeline.RING_MS))
+
 /** Ring that fills to [correct] / [total], with the score inside. */
 @Composable
 internal fun ScoreRing(
@@ -77,10 +81,7 @@ private fun RingArc(
         val stroke = Stroke(width, cap = StrokeCap.Round)
         val topLeft = Offset(width / 2, width / 2)
         val arcSize = Size(size.width - width, size.height - width)
-        val filled =
-            Ring.Easing.transform(
-                ResultsTimeline.progress(timeMs(), ResultsTimeline.RING_START_MS, ResultsTimeline.RING_MS),
-            )
+        val filled = ringFill(timeMs())
         drawArc(colors.faint, 0f, Ring.FULL_TURN, false, topLeft, arcSize, style = stroke)
         val sweep = Ring.FULL_TURN * fraction * filled
         if (sweep > 0f) {
