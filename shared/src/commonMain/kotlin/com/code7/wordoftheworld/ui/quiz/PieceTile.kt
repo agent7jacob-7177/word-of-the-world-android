@@ -66,6 +66,7 @@ internal fun PieceTile(
     onTap: () -> Unit,
     onDrop: (Offset) -> Unit,
     modifier: Modifier = Modifier,
+    onDragStart: () -> Unit = {},
 ) {
     val reduceMotion = rememberReduceMotion()
     val position = remember { Animatable(place.topLeft, Offset.VectorConverter) }
@@ -81,6 +82,7 @@ internal fun PieceTile(
             position = position,
             enabled = enabled,
             onDragging = { dragging = it },
+            onStart = onDragStart,
             onRelease = { moved ->
                 if (moved) onDrop(position.value + Offset(place.width / 2, place.height / 2))
                 drops++
@@ -106,8 +108,10 @@ private fun Modifier.tileDrag(
     position: Animatable<Offset, *>,
     enabled: Boolean,
     onDragging: (Boolean) -> Unit,
+    onStart: () -> Unit,
     onRelease: (Boolean) -> Unit,
 ): Modifier {
+    val start by rememberUpdatedState(onStart)
     val scope = rememberCoroutineScope()
     val release by rememberUpdatedState(onRelease)
     val setDragging by rememberUpdatedState(onDragging)
@@ -124,6 +128,7 @@ private fun Modifier.tileDrag(
             onDragStart = {
                 target = position.value
                 setDragging(true)
+                start()
             },
             onDragEnd = { end(true) },
             onDragCancel = { end(false) },

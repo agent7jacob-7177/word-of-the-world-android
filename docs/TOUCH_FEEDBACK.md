@@ -18,7 +18,7 @@ nothing, so previews and existing tests stay silent. Screen tests provide `Recor
 | Quiz | an answer is graded: option, swipe, true/false button, word order | `RIGHT` / `WRONG` |
 | Build the word | a drag starts, or a tap sends a placed tile back | `TILE_PICKED` |
 | | a tile gets a slot, by tap or drop | `TILE_PLACED` |
-| Results | the ring passes each correct answer (`i / total` of its fill, for i up to `correct`) | `TICK` |
+| Results | while the ring fills: one per correct answer, 320 ms apart, all before the headline | `TICK` |
 | | the headline pops: all correct / otherwise | `PERFECT` / `SCORE_SHOWN` |
 | | a new stamp hits the page (`SHOCK_START_MS`) | `STAMP` |
 | Explore | a continent chip, or clearing the country filter | `SELECT` |

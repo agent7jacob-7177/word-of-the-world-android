@@ -16,6 +16,12 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
@@ -27,6 +33,8 @@ import com.code7.wordoftheworld.resources.Res
 import com.code7.wordoftheworld.resources.quiz_error
 import com.code7.wordoftheworld.ui.components.ContentWidth
 import com.code7.wordoftheworld.ui.components.contentWidth
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
+import com.code7.wordoftheworld.ui.feedback.LocalTouchFeedback
 import com.code7.wordoftheworld.ui.navigation.extendUnderStatusBar
 import com.code7.wordoftheworld.ui.quiz.results.QuizResultsScreen
 import com.code7.wordoftheworld.ui.res.stringResource
@@ -93,6 +101,7 @@ private fun PlayingContent(
     onClose: () -> Unit,
 ) {
     val reduceMotion = rememberReduceMotion()
+    GradeFeedback(state)
     Column(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(4.dp)) {
         QuizTopBar(
             modifier = Modifier.contentWidth(ContentWidth.Reading),
@@ -118,3 +127,27 @@ private fun roundTransition(reduceMotion: Boolean): ContentTransform =
     } else {
         slideInHorizontally { it } togetherWith slideOutHorizontally { -it }
     }
+
+/**
+ * The one place where a round goes from not answered to answered: plays RIGHT or WRONG, once per round.
+ * The last round graded is saved, so rotation and restoring a process stay silent; so does a page that is
+ * already answered when it first appears.
+ */
+@Composable
+private fun GradeFeedback(state: QuizUiState.Playing) {
+    val feedback = LocalTouchFeedback.current
+    var gradedRound by rememberSaveable { mutableIntStateOf(GradeSpec.NO_ROUND) }
+    val answeredOnEntry = remember { if (state.answered != null) state.roundIndex else GradeSpec.NO_ROUND }
+    val grade = state.answered?.correct
+    LaunchedEffect(state.roundIndex, grade) {
+        if (grade == null || gradedRound == state.roundIndex) return@LaunchedEffect
+        gradedRound = state.roundIndex
+        if (answeredOnEntry != state.roundIndex) {
+            feedback.play(if (grade) FeedbackEvent.RIGHT else FeedbackEvent.WRONG)
+        }
+    }
+}
+
+private object GradeSpec {
+    const val NO_ROUND = -1
+}
