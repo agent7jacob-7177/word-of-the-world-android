@@ -9,6 +9,7 @@ import androidx.compose.foundation.gestures.Orientation
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.gestures.rememberScrollableState
 import androidx.compose.foundation.gestures.scrollable
+import androidx.compose.foundation.interaction.DragInteraction
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -71,9 +72,11 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -139,6 +142,8 @@ import com.code7.wordoftheworld.ui.components.contentWidth
 import com.code7.wordoftheworld.ui.components.fitScale
 import com.code7.wordoftheworld.ui.components.flagEmoji
 import com.code7.wordoftheworld.ui.components.staggeredEntrance
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
+import com.code7.wordoftheworld.ui.feedback.LocalTouchFeedback
 import com.code7.wordoftheworld.ui.navigation.LocalNavLayout
 import com.code7.wordoftheworld.ui.res.pluralStringResource
 import com.code7.wordoftheworld.ui.res.stringResource
@@ -148,6 +153,7 @@ import kotlinx.coroutines.flow.emptyFlow
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 
+@Suppress("LongMethod")
 @Composable
 fun ExploreScreen(
     onOpen: (String) -> Unit,
@@ -169,6 +175,15 @@ fun ExploreScreen(
     var sheetCountry by rememberSaveable { mutableStateOf<String?>(null) }
     var sheetLockedId by rememberSaveable { mutableStateOf<String?>(null) }
     val pane = explorePaneFor(LocalNavLayout.current)
+    val feedback = LocalTouchFeedback.current
+    val openWord: (String) -> Unit = {
+        feedback.play(FeedbackEvent.WORD_OPENED)
+        onOpen(it)
+    }
+    val lockedWord: (String) -> Unit = {
+        feedback.play(FeedbackEvent.WORD_LOCKED)
+        sheetLockedId = it
+    }
 
     Box(modifier = Modifier.fillMaxSize()) {
         ExploreContent(
@@ -186,15 +201,24 @@ fun ExploreScreen(
             },
             onQueryChange = viewModel::setQuery,
             onContinentChange = { c ->
+                feedback.play(FeedbackEvent.SELECT)
                 countryFilter = null
                 // Tapping the selected chip again, or "All", clears the filter.
                 viewModel.setContinent(c.takeUnless { it == selectedContinent })
             },
             onOpenAtlas = onOpenAtlas,
-            onCountry = { sheetCountry = it },
-            onOpen = onOpen,
-            onLocked = { sheetLockedId = it },
-            onClearCountry = { countryFilter = null },
+            onCountry = { iso ->
+                // A pin, by touch or by a screen reader's action, counts as a tap on its words.
+                val hasUnlocked = uiState.countryWords[iso]?.unlocked?.isNotEmpty() == true
+                feedback.play(if (hasUnlocked) FeedbackEvent.WORD_OPENED else FeedbackEvent.WORD_LOCKED)
+                sheetCountry = iso
+            },
+            onOpen = openWord,
+            onLocked = lockedWord,
+            onClearCountry = {
+                feedback.play(FeedbackEvent.SELECT)
+                countryFilter = null
+            },
         )
         ExploreSheetHost(
             uiState = uiState,
@@ -205,9 +229,9 @@ fun ExploreScreen(
                     sheetLockedId = null
                     sheetCountry = null
                 }
-                onOpen(id)
+                openWord(id)
             },
-            onLocked = { sheetLockedId = it },
+            onLocked = lockedWord,
             onSeeAll = { iso ->
                 viewModel.setQuery("")
                 viewModel.setContinent(null)
@@ -652,6 +676,7 @@ private fun ExploreList(
         return
     }
     val gridState = rememberLazyGridState()
+    TickWhileDragging(gridState)
     val hasBottomPanel =
         explorePaneFor(LocalNavLayout.current) == ExplorePane.BottomSheet && selectedWordId != null
     val bottomPadding = if (hasBottomPanel) (screenHeightDp() / 2).dp else 12.dp
@@ -674,6 +699,28 @@ private fun ExploreList(
         lockedSection(content, onLocked)
         if (content.search != null && content.someLocked) {
             item(key = "lockedNote", span = { GridItemSpan(maxLineSpan) }) { LockedNote() }
+        }
+    }
+}
+
+/** `TICK` whenever the first visible row changes while the finger drags the list; flings and app scrolls are silent. */
+@Composable
+private fun TickWhileDragging(gridState: LazyGridState) {
+    val feedback by rememberUpdatedState(LocalTouchFeedback.current)
+    LaunchedEffect(gridState) {
+        var dragging = false
+        launch {
+            gridState.interactionSource.interactions.collect {
+                when (it) {
+                    is DragInteraction.Start -> dragging = true
+                    is DragInteraction.Stop, is DragInteraction.Cancel -> dragging = false
+                }
+            }
+        }
+        var last = gridState.firstVisibleItemIndex
+        snapshotFlow { gridState.firstVisibleItemIndex }.collect {
+            if (dragging && it != last) feedback.play(FeedbackEvent.TICK)
+            last = it
         }
     }
 }

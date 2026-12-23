@@ -37,6 +37,8 @@ import com.code7.wordoftheworld.resources.favorites_title
 import com.code7.wordoftheworld.resources.remove_favorite
 import com.code7.wordoftheworld.ui.components.ContentWidth
 import com.code7.wordoftheworld.ui.components.contentWidth
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
+import com.code7.wordoftheworld.ui.feedback.LocalTouchFeedback
 import com.code7.wordoftheworld.ui.res.stringResource
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -56,6 +58,7 @@ fun FavoritesScreen(
     showTitle: Boolean = true,
 ) {
     val favorites by viewModel.favorites.collectAsState()
+    val feedback = LocalTouchFeedback.current
 
     Scaffold(
         modifier = modifier.fillMaxSize(),
@@ -99,7 +102,10 @@ fun FavoritesScreen(
                             index = index,
                             entry = entry,
                             onToggleFavorite = { viewModel.toggleFavorite(entry.word.id) },
-                            onOpen = { onOpenWord(entry.word.id) },
+                            onOpen = {
+                                feedback.play(FeedbackEvent.WORD_OPENED)
+                                onOpenWord(entry.word.id)
+                            },
                         )
                     }
                 }
