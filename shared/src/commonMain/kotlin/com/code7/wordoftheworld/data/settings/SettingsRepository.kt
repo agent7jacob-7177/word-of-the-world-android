@@ -3,6 +3,7 @@ package com.code7.wordoftheworld.data.settings
 import androidx.datastore.core.DataStore
 import androidx.datastore.preferences.core.Preferences
 import androidx.datastore.preferences.core.booleanPreferencesKey
+import androidx.datastore.preferences.core.edit
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
 import kotlinx.coroutines.Dispatchers
@@ -12,6 +13,7 @@ import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 import kotlinx.datetime.LocalTime
 
+@Suppress("TooManyFunctions")
 class SettingsRepository(
     private val dataStore: DataStore<Preferences>,
     private val io: kotlinx.coroutines.CoroutineDispatcher = Dispatchers.IO,
@@ -29,6 +31,9 @@ class SettingsRepository(
         private val PACK_ETAG_KEY = stringPreferencesKey("pack_etag")
         private val WELCOME_SEEN_KEY = booleanPreferencesKey("welcome_seen")
         private val EXPLORE_COACH_SEEN_KEY = booleanPreferencesKey("explore_coach_seen")
+        private val SOUNDS_KEY = booleanPreferencesKey("feedback_sounds")
+        private val VIBRATION_KEY = booleanPreferencesKey("feedback_vibration")
+        private val STAMP_FELT_KEY = stringPreferencesKey("feedback_stamp_felt")
     }
 
     val notificationsEnabled: Flow<Boolean> =
@@ -85,6 +90,27 @@ class SettingsRepository(
                 }
             }
         }
+    }
+
+    /** Whether touch feedback plays sounds (docs/TOUCH_FEEDBACK.md); on by default. */
+    val soundsOn: Flow<Boolean> = dataStore.data.map { prefs -> prefs[SOUNDS_KEY] ?: true }
+
+    suspend fun setSoundsOn(on: Boolean) {
+        withContext(io) { dataStore.edit { it[SOUNDS_KEY] = on } }
+    }
+
+    /** Whether touch feedback vibrates; on by default. */
+    val vibrationOn: Flow<Boolean> = dataStore.data.map { prefs -> prefs[VIBRATION_KEY] ?: true }
+
+    suspend fun setVibrationOn(on: Boolean) {
+        withContext(io) { dataStore.edit { it[VIBRATION_KEY] = on } }
+    }
+
+    /** Word id of the newest passport stamp whose arrival was already felt; null before the first. */
+    val stampFelt: Flow<String?> = dataStore.data.map { prefs -> prefs[STAMP_FELT_KEY] }
+
+    suspend fun setStampFelt(wordId: String) {
+        withContext(io) { dataStore.edit { it[STAMP_FELT_KEY] = wordId } }
     }
 
     suspend fun setNotificationsEnabled(enabled: Boolean) {

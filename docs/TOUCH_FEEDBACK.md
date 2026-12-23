@@ -1,0 +1,55 @@
+# Touch feedback: subtle sound and vibration
+
+Approved by Jacob on 2026-12-23. Demo: `docs/design/touch-feedback/demo.html`. The sounds in
+`shared/src/commonMain/composeResources/files/sounds/` are rendered from it by `render_sounds.py`; use no others and
+change neither pitch nor level (they are quiet on purpose). Android and iOS, code in `shared/`.
+
+Screens call `LocalTouchFeedback.current.play(FeedbackEvent.X)` (`ui/feedback/`). ViewModels never do. The default does
+nothing, so previews and existing tests stay silent. Screen tests provide `RecordingTouchFeedback` (app/src/test).
+
+## Events
+
+| Where | Moment | Event |
+|---|---|---|
+| Tab bar, rail, sidebar | the user picks another tab | `SELECT` |
+| Word page (Today, Detail, Explore's pane) | the user's scroll or fling changes the section in view | `TICK` |
+| | a section tab is tapped (its own scroll is then silent) | `SELECT` |
+| Today | the user's scroll reaches Sources and that unlocks the quiz, instead of the `TICK` | `QUIZ_READY` |
+| Quiz | an answer is graded: option, swipe, true/false button, word order | `RIGHT` / `WRONG` |
+| Build the word | a drag starts, or a tap sends a placed tile back | `TILE_PICKED` |
+| | a tile gets a slot, by tap or drop | `TILE_PLACED` |
+| Results | the ring passes each correct answer (`i / total` of its fill, for i up to `correct`) | `TICK` |
+| | the headline pops: all correct / otherwise | `PERFECT` / `SCORE_SHOWN` |
+| | a new stamp hits the page (`SHOCK_START_MS`) | `STAMP` |
+| Explore | a continent chip, or clearing the country filter | `SELECT` |
+| | an unlocked word, or a country with one, is opened from card, pin or sheet | `WORD_OPENED` |
+| | a locked word or a country with only locked words is tapped | `WORD_LOCKED` |
+| | a row of the word list passes while the finger drags it (silent during a fling) | `TICK` |
+| Passport | Stamps / Favorites is chosen by tap or swipe | `SELECT` |
+| | a stamp is tapped; a favourite is opened: `WORD_OPENED` | `STAMP` |
+| | the newest stamp pops in and `SettingsRepository.stampFelt` is another word (then store it) | `STAMP` |
+
+## Rules
+- One event per action. Only what the user does makes feedback: silent are scrolling by the app, the quiz unlocking after
+  20 s, opening a screen (except the new stamp), Back, closing a sheet, Continue, panning or zooming a map.
+- Nothing repeats after rotation, process restore, coming back to a screen or recomposition: a graded round, a results
+  page and a stamp are answered once.
+- Reduced motion: the results play only the headline's event, once.
+- Limits: `TICK` at most every 60 ms, any other event once per 40 ms. A late or missing sound is dropped, never queued.
+- No sound while the phone is on silent or vibrate, and none while a word is being pronounced (the vibration stays).
+  Other audio is never stopped or lowered. Android: `SoundPool`, `USAGE_ASSISTANCE_SONIFICATION`, no audio focus.
+  iOS: ambient session.
+- Vibration uses the system's effects (`performHapticFeedback`, `UIImpactFeedbackGenerator`), follows the system's touch
+  feedback setting and needs no permission. iPads have none.
+- Settings has two switches, "Sounds" and "Vibration", both on at first (`soundsOn`, `vibrationOn`).
+- A screen reader moving its focus makes no feedback.
+
+## Who changes what
+| Task | Files |
+|---|---|
+| Player and Settings | `ui/feedback/` (all source sets), `speech/`, `ui/settings/`, `App.kt`, `strings_settings*.xml` |
+| Word page and tabs | `ui/word/`, `ui/today/`, `ui/navigation/` |
+| Quiz and results | `ui/quiz/` |
+| Explore and Passport | `ui/explore/`, `ui/passport/`, `ui/favorites/` |
+
+No new dependencies. Goldens change only for Settings.
