@@ -66,6 +66,7 @@ fun QuizResultsScreen(
     val continent = state.word.continent
     val colors = remember(continent, scheme) { resultsColors(ContinentPalette.of(continent), scheme) }
     val timeMs = rememberResultsTime()
+    ResultsFeedback(state, timeMs)
     Box(modifier.fillMaxSize().background(colors.background)) {
         Column(
             Modifier

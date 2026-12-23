@@ -55,6 +55,9 @@ class AssetClipPlayer(
         }
     }
 
+    override val speaking: Boolean
+        @Synchronized get() = player != null
+
     @Synchronized
     private fun finished(mp: MediaPlayer) {
         mp.release()
