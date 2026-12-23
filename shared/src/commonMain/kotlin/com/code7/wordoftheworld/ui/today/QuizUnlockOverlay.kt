@@ -28,11 +28,13 @@ private val SlideEasing = CubicBezierEasing(0.2f, 0.9f, 0.3f, 1.15f)
 /**
  * True once the user has scrolled to the Sources section or has had the word on screen for
  * [QuizUnlockTiming.DELAY_MS], whichever comes first. Stays true for [wordId].
+ * [onSourcesReached] is called when it was the Sources section that unlocked the quiz.
  */
 @Composable
 internal fun rememberQuizUnlocked(
     wordId: String,
     listState: LazyListState,
+    onSourcesReached: () -> Unit = {},
 ): Boolean {
     var unlocked by rememberSaveable(wordId) { mutableStateOf(false) }
     val sourcesReached by remember(listState) {
@@ -41,7 +43,10 @@ internal fun rememberQuizUnlocked(
         }
     }
     LaunchedEffect(sourcesReached) {
-        if (sourcesReached) unlocked = true
+        if (sourcesReached && !unlocked) {
+            unlocked = true
+            onSourcesReached()
+        }
     }
     val lifecycle = LocalLifecycleOwner.current.lifecycle
     LaunchedEffect(wordId, lifecycle) {

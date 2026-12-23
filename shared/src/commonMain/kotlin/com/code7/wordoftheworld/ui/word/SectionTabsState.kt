@@ -15,7 +15,9 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
@@ -26,7 +28,11 @@ import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
 import com.code7.wordoftheworld.platform.rememberReduceMotion
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
+import com.code7.wordoftheworld.ui.feedback.LocalTouchFeedback
+import com.code7.wordoftheworld.ui.feedback.TouchFeedback
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.flow.distinctUntilChanged
 import kotlinx.coroutines.launch
 import kotlin.math.roundToInt
 
@@ -47,6 +53,7 @@ internal class SectionTabsState(
     private val firstSectionIndex: Int,
     val topInsetPx: Int,
     var reduceMotion: Boolean,
+    var feedback: TouchFeedback = TouchFeedback.None,
 ) {
     var tabsHeightPx by mutableIntStateOf(0)
 
@@ -61,9 +68,12 @@ internal class SectionTabsState(
         )
     }
 
+    val inViewSection: WordSection get() = inView
+
     val selected: WordSection get() = tapped ?: inView
 
     fun select(section: WordSection) {
+        if (section != selected) feedback.play(FeedbackEvent.SELECT)
         tapped = section
         val index = firstSectionIndex + section.ordinal
         val offset = -(tabsHeightPx + topInsetPx)
@@ -96,6 +106,7 @@ internal fun rememberSectionTabsState(
     listState: LazyListState,
     layout: WordPageLayout,
     wordId: String,
+    sectionEvent: (WordSection) -> FeedbackEvent? = { FeedbackEvent.TICK },
 ): SectionTabsState {
     val scope = rememberCoroutineScope()
     val reduceMotion = rememberReduceMotion()
@@ -107,6 +118,19 @@ internal fun rememberSectionTabsState(
             SectionTabsState(listState, scope, firstSectionIndex, topInsetPx, reduceMotion)
         }
     state.reduceMotion = reduceMotion
+    state.feedback = LocalTouchFeedback.current
+    val currentSectionEvent by rememberUpdatedState(sectionEvent)
+    val userScrolling = rememberUserScrolling(listState)
+    LaunchedEffect(state) {
+        // The first section, and one found after a rotation or a restored position, is not the user's doing.
+        var last: WordSection? = null
+        snapshotFlow { state.inViewSection }.distinctUntilChanged().collect { section ->
+            if (last != null && userScrolling() && state.tapped == null) {
+                currentSectionEvent(section)?.let(state.feedback::play)
+            }
+            last = section
+        }
+    }
     LaunchedEffect(state) {
         listState.interactionSource.interactions.collect {
             if (it is DragInteraction.Start) state.tapped = null

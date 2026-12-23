@@ -14,7 +14,7 @@ nothing, so previews and existing tests stay silent. Screen tests provide `Recor
 | Tab bar, rail, sidebar | the user picks another tab | `SELECT` |
 | Word page (Today, Detail, Explore's pane) | the user's scroll or fling changes the section in view | `TICK` |
 | | a section tab is tapped (its own scroll is then silent) | `SELECT` |
-| Today | the user's scroll reaches Sources and that unlocks the quiz, instead of the `TICK` | `QUIZ_READY` |
+| Today | the user's scroll brings Sources on screen and that slides in the quiz banner; Sources then has no `TICK` | `QUIZ_READY` |
 | Quiz | an answer is graded: option, swipe, true/false button, word order | `RIGHT` / `WRONG` |
 | Build the word | a drag starts, or a tap sends a placed tile back | `TILE_PICKED` |
 | | a tile gets a slot, by tap or drop | `TILE_PLACED` |

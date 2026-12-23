@@ -61,6 +61,8 @@ import com.code7.wordoftheworld.ui.explore.ExploreScreen
 import com.code7.wordoftheworld.ui.explore.ExploreViewModel
 import com.code7.wordoftheworld.ui.explore.explorePaneFor
 import com.code7.wordoftheworld.ui.exploreViewModel
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
+import com.code7.wordoftheworld.ui.feedback.LocalTouchFeedback
 import com.code7.wordoftheworld.ui.passport.PassportScreen
 import com.code7.wordoftheworld.ui.quiz.QuizScreen
 import com.code7.wordoftheworld.ui.settings.SettingsScreen
@@ -171,7 +173,9 @@ fun WotwNavHost(
     val routeIndex = navBarItems.indexOfFirst { backStackEntry?.destination?.hasRoute(it.route::class) == true }
     LaunchedEffect(routeIndex) { if (routeIndex >= 0) selectedItem = routeIndex }
 
+    val feedback = LocalTouchFeedback.current
     val onSelectNavItem: (Int, NavItem) -> Unit = { index, item ->
+        if (index != selectedItem) feedback.play(FeedbackEvent.SELECT)
         selectedItem = index
         // On the atlas, the Explore tab goes back to Explore; restoring would reopen the atlas.
         if (item.route == ExploreRoute && backStackEntry?.destination?.hasRoute<AtlasRoute>() == true) {

@@ -14,6 +14,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -31,10 +32,14 @@ import com.code7.wordoftheworld.speech.ClipPlayer
 import com.code7.wordoftheworld.speech.LanguageTags
 import com.code7.wordoftheworld.speech.Pronouncer
 import com.code7.wordoftheworld.ui.components.ContentWidth
+import com.code7.wordoftheworld.ui.feedback.FeedbackEvent
+import com.code7.wordoftheworld.ui.feedback.LocalTouchFeedback
 import com.code7.wordoftheworld.ui.theme.ContinentPalette
 import com.code7.wordoftheworld.ui.word.HeroCard
 import com.code7.wordoftheworld.ui.word.WordContent
 import com.code7.wordoftheworld.ui.word.WordPageLayout
+import com.code7.wordoftheworld.ui.word.WordSection
+import com.code7.wordoftheworld.ui.word.rememberUserScrolling
 
 @Composable
 fun TodayScreen(
@@ -122,7 +127,17 @@ private fun ReadyState(
     val word = uiState.word
     val uriHandler = LocalUriHandler.current
     val listState = rememberLazyListState()
-    val unlocked = rememberQuizUnlocked(word.id, listState)
+    val feedback = LocalTouchFeedback.current
+    val userScrolling = rememberUserScrolling(listState)
+    // The banner's QUIZ_READY stands for the tick that Sources would play a little later in the same scroll.
+    var skipSourcesTick by remember(word.id) { mutableStateOf(false) }
+    val unlocked =
+        rememberQuizUnlocked(word.id, listState) {
+            if (userScrolling() && !quiz.dailyDone) {
+                skipSourcesTick = true
+                feedback.play(FeedbackEvent.QUIZ_READY)
+            }
+        }
     var bannerHeight by remember { mutableIntStateOf(0) }
     val showBanner = unlocked && !quiz.dailyDone
     Box(modifier.fillMaxSize()) {
@@ -131,6 +146,11 @@ private fun ReadyState(
             onOpenSource = uriHandler::openUri,
             hero = { TodayHero(uiState, onToggleFavorite, speech) },
             listState = listState,
+            sectionEvent = { section ->
+                val skip = section == WordSection.SOURCES && skipSourcesTick
+                if (skip) skipSourcesTick = false
+                FeedbackEvent.TICK.takeUnless { skip }
+            },
             layout =
                 WordPageLayout(
                     // The date and word number scroll away with the word instead of staying pinned.
