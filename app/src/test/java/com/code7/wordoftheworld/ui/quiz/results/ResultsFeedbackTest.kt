@@ -22,7 +22,7 @@ import org.junit.runner.RunWith
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 
-/** The sound of the celebration follows its clock: ticks with the ring, the headline, the stamp. */
+/** The sound of the celebration follows its clock: even ticks, the headline, the stamp. */
 @RunWith(AndroidJUnit4::class)
 @GraphicsMode(GraphicsMode.Mode.NATIVE)
 @Config(sdk = [35], qualifiers = "w411dp-h891dp")
@@ -59,18 +59,19 @@ class ResultsFeedbackTest {
 
         advanceTo(400)
         assertEquals(emptyList<FeedbackEvent>(), feedback.played)
-        advanceTo(1_900)
-        assertTrue("ticks follow the ring: ${feedback.played}", feedback.played.isNotEmpty())
-        assertEquals(List(feedback.played.size) { TICK }, feedback.played)
-        // The headline pops at 2000 ms; the arc closes at 2100 ms, where the last tick is.
+        // One tick every 320 ms from the ring's start, all of them before the headline at 2000 ms.
+        listOf(1_000L to 1, 1_300L to 2, 1_620L to 3, 1_950L to 4).forEach { (time, ticks) ->
+            advanceTo(time)
+            assertEquals("at $time ms", List(ticks) { TICK }, feedback.played)
+        }
         advanceTo(2_050)
-        assertEquals(listOf(TICK, TICK, TICK, PERFECT), feedback.played)
+        assertEquals(listOf(TICK, TICK, TICK, TICK, PERFECT), feedback.played)
         advanceTo(3_450)
-        assertEquals(listOf(TICK, TICK, TICK, PERFECT, TICK), feedback.played)
+        assertEquals(listOf(TICK, TICK, TICK, TICK, PERFECT), feedback.played)
         advanceTo(3_600)
-        assertEquals(listOf(TICK, TICK, TICK, PERFECT, TICK, STAMP), feedback.played)
+        assertEquals(listOf(TICK, TICK, TICK, TICK, PERFECT, STAMP), feedback.played)
         advanceTo(ResultsTimeline.END_MS.toLong() + 500)
-        assertEquals(listOf(TICK, TICK, TICK, PERFECT, TICK, STAMP), feedback.played)
+        assertEquals(listOf(TICK, TICK, TICK, TICK, PERFECT, STAMP), feedback.played)
     }
 
     @Test
@@ -79,7 +80,14 @@ class ResultsFeedbackTest {
 
         advanceTo(ResultsTimeline.END_MS.toLong() + 500)
 
-        assertEquals(listOf(TICK, TICK, SCORE_SHOWN, TICK), feedback.played)
+        assertEquals(listOf(TICK, TICK, TICK, SCORE_SHOWN), feedback.played)
+    }
+
+    @Test
+    fun `many answers still tick before the headline`() {
+        for (count in 1..10) {
+            assertTrue("$count", scoreTickMs(count, count) < ResultsTimeline.HEADLINE_START_MS)
+        }
     }
 
     @Test
@@ -123,7 +131,7 @@ class ResultsFeedbackTest {
         restoration.setContent { Screen(resultsState()) }
         advanceTo(ResultsTimeline.END_MS.toLong() + 500)
         val all = feedback.played.toList()
-        assertEquals(listOf(TICK, TICK, TICK, PERFECT, TICK, STAMP), all)
+        assertEquals(listOf(TICK, TICK, TICK, TICK, PERFECT, STAMP), all)
 
         restoration.emulateSavedInstanceStateRestore()
         compose.mainClock.advanceTimeBy(ResultsTimeline.END_MS.toLong() + 500)

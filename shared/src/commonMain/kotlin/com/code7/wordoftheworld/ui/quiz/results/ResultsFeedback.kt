@@ -40,9 +40,28 @@ private fun headlineEvent(state: QuizResultsState) =
     if (state.total > 0 && state.correct == state.total) FeedbackEvent.PERFECT else FeedbackEvent.SCORE_SHOWN
 
 /**
- * Plays the events of the celebration as [timeMs] passes them: a TICK each time the ring's eased fill passes
- * a correct answer (the arc reaches `i / total` of the circle), the headline at HEADLINE_START_MS and, with
- * a new stamp, STAMP at SHOCK_START_MS. Returns when the last one is played.
+ * When the [number]th of [count] score ticks plays. Even steps as in the approved demo rather than the ring's own
+ * easing, which would bunch the ticks at its start and leave the last one behind the headline.
+ */
+internal fun scoreTickMs(
+    number: Int,
+    count: Int,
+): Int {
+    val step = minOf(ScoreTicks.STEP_MS, (ScoreTicks.LAST_MS - ResultsTimeline.RING_START_MS) / count)
+    return ResultsTimeline.RING_START_MS + number * step
+}
+
+private object ScoreTicks {
+    const val STEP_MS = 320
+
+    /** The last tick is heard on its own before the headline at HEADLINE_START_MS. */
+    const val LAST_MS = 1_800
+}
+
+/**
+ * Plays the events of the celebration as [timeMs] passes them: evenly paced TICKs, one per correct answer, while
+ * the ring fills, then the headline at HEADLINE_START_MS and, with a new stamp, STAMP at SHOCK_START_MS. Returns
+ * when the last one is played.
  */
 internal suspend fun playResultsFeedback(
     feedback: TouchFeedback,
@@ -53,8 +72,7 @@ internal suspend fun playResultsFeedback(
     var headline = false
     var stamp = state.record.newStamp == null
     snapshotFlow { timeMs() }.first { time ->
-        val fill = ringFill(time)
-        while (ticks < state.correct && fill >= (ticks + 1f) / state.correct) {
+        while (ticks < state.correct && time >= scoreTickMs(ticks + 1, state.correct)) {
             ticks++
             feedback.play(FeedbackEvent.TICK)
         }
