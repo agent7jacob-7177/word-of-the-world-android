@@ -6,6 +6,22 @@ Python `len()`; every text field below is ASCII, so Apple's counts match.
 Source copy: `docs/play/listing.md` (Play listing), adapted for iOS (no Android-only features, "iPhone and iPad").
 Shared iOS guide: agent-notes `02_Technical_Guides/iOS_Build_and_Release.md`.
 
+## Version 1.1.0 (prepared 2026-12-23, task 2284, not submitted)
+Created through the App Store Connect API: build 6 (main f14fcca), manual release, the app preview Jacob approved
+(`wotw-app-preview-886x1920.mp4`, iPhone 6.3" set, poster frame at 5 s). Everything else is carried over from 1.0.0.
+Submitting waits for Jacob's OK and his check of the vibration on a real iPhone.
+
+### What's New (401/4000)
+```
+Word of the World now answers your touch with soft sounds and, on iPhone, very light vibrations: as you scroll a word, play the quiz, earn a stamp, and look around Explore and your Passport.
+
+Prefer it quiet? Turn them off in Settings > Sound and touch.
+
+Also in this version:
+- Listening to a word no longer stops your music.
+- In the true-or-false round, the TRUE stamp no longer flashes by mistake.
+```
+
 ## Text fields
 
 ### Name (17/30)
