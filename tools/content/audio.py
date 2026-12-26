@@ -475,6 +475,14 @@ def encode(src: pathlib.Path, out: pathlib.Path, window: tuple[float, float] | N
                     "-f", "ogg", str(out)], check=True)
 
 
+def encode_ios(src_ogg: pathlib.Path, out_m4a: pathlib.Path) -> None:
+    """Write the iOS-only AAC `.m4a` copy of an `.ogg` clip (AVAudioPlayer cannot prepare Ogg Opus)."""
+    out_m4a.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", str(src_ogg),
+                    "-ac", "1", "-c:a", "aac", "-b:a", BITRATE, "-map_metadata", "-1",
+                    "-fflags", "+bitexact", str(out_m4a)], check=True)
+
+
 # ── Outputs ─────────────────────────────────────────────────────────────────
 
 def write_word(path: pathlib.Path, data: dict) -> None:
@@ -579,20 +587,26 @@ def run(args: argparse.Namespace, log: Callable[[str], None] = print) -> int:
     api = Api(args.cache, offline=args.offline)
     chosen = choose(api, entries)
     audio_dir = args.assets / content_rules.AUDIO_DIR
+    ios_audio_dir = (args.ios_assets / content_rules.AUDIO_DIR) if args.ios_assets else None
     clips, failed = [], []
     for w in entries:
         word_path = args.words / f"{w['id']}.json"
         data = json.loads(word_path.read_text(encoding="utf-8"))
         out = audio_dir / f"{w['id']}.ogg"
+        ios_out = (ios_audio_dir / f"{w['id']}.m4a") if ios_audio_dir else None
         if w["id"] not in chosen:
             if data.pop("audio", None) is not None:
                 write_word(word_path, data)
             out.unlink(missing_ok=True)
+            if ios_out:
+                ios_out.unlink(missing_ok=True)
             continue
         name, meta = chosen[w["id"]]
         try:
             src = api.download(meta["url"], w["id"])
             encode(src, out, SOURCE_WINDOW.get(w["id"]))
+            if ios_out:
+                encode_ios(out, ios_out)
         except (OSError, RuntimeError, subprocess.CalledProcessError) as e:
             failed.append(w["id"])
             log(f"FAIL {w['id']}: {name}: {e}")
@@ -602,6 +616,8 @@ def run(args: argparse.Namespace, log: Callable[[str], None] = print) -> int:
         if problems:
             failed.append(w["id"])
             out.unlink(missing_ok=True)
+            if ios_out:
+                ios_out.unlink(missing_ok=True)
             log(f"FAIL {w['id']}: {name}: {'; '.join(problems)}")
             continue
         data["audio"] = audio
@@ -623,6 +639,9 @@ def run(args: argparse.Namespace, log: Callable[[str], None] = print) -> int:
     if not args.only and audio_dir.is_dir():
         for stale in sorted(set(audio_dir.glob("*.ogg")) - {audio_dir / f"{c['id']}.ogg" for c in clips}):
             stale.unlink()
+    if not args.only and ios_audio_dir and ios_audio_dir.is_dir():
+        for stale in sorted(set(ios_audio_dir.glob("*.m4a")) - {ios_audio_dir / f"{c['id']}.m4a" for c in clips}):
+            stale.unlink()
     if args.docs and not args.only:
         args.docs.mkdir(parents=True, exist_ok=True)
         (args.docs / "NOTICE.md").write_text(notice(clips), encoding="utf-8")
@@ -640,6 +659,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--pack", type=pathlib.Path, default=ROOT / "shared/src/commonMain/composeResources/files/content/pack.json")
     ap.add_argument("--words", type=pathlib.Path, default=ROOT / "content/words")
     ap.add_argument("--assets", type=pathlib.Path, default=ROOT / "shared/src/commonMain/composeResources/files")
+    ap.add_argument("--ios-assets", type=pathlib.Path,
+                    default=ROOT / "shared/src/iosMain/composeResources/files")
     ap.add_argument("--docs", type=pathlib.Path, default=ROOT / "docs/audio")
     ap.add_argument("--cache", type=pathlib.Path, default=ROOT / "build/audio-cache")
     ap.add_argument("--offline", action="store_true", help="use the cache only, never the network")
