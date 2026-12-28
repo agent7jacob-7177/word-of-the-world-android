@@ -1,0 +1,45 @@
+# R10: Settings: theme, about, links.
+# Manual steps: checking by eye that each theme applies and persists, toggling the OS system appearance while on
+# System theme, and opening the external links (Content licence, Code licence, Privacy policy, Report a problem) online.
+appId: com.code7.wordoftheworld
+name: R10 settings theme, about, links
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- runFlow: common/fresh-start.yaml
+- tapOn:
+    id: tab-settings
+
+# Explorer card shows 0 stamps and 0 streak on a fresh install
+- assertVisible: Explorer
+- assertVisible: 0 stamps
+- assertVisible: .*0-day streak
+- scrollUntilVisible:
+    element:
+      id: settings-theme-dark
+
+# Switch theme Light -> Dark and relaunch. The tiles expose no "selected" state, so the screenshot is judged by eye
+- tapOn:
+    id: settings-theme-light
+- tapOn:
+    id: settings-theme-dark
+- runFlow: common/relaunch.yaml
+- tapOn:
+    id: tab-settings
+- scrollUntilVisible:
+    element:
+      id: settings-theme-system
+- takeScreenshot: r10-dark-after-relaunch
+- tapOn:
+    id: settings-theme-system
+
+# About section: version and link rows are present
+- scrollUntilVisible:
+    element: Report a problem
+- assertVisible: Version
+- assertVisible: Content License
+- assertVisible: Code License
+- assertVisible: Privacy policy
+- assertVisible: Report a problem

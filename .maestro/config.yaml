@@ -1,5 +1,6 @@
-# Smoke journeys of docs/REGRESSION.md, one set of YAML for Android and iOS.
+# Regression journeys of docs/REGRESSION.md, one set of YAML for Android and iOS.
 # Only the flows at this level run; common/ holds the steps they share.
+# Run just the smoke set with: maestro test --include-tags=smoke .maestro/
 flows:
   - "*.yaml"
 executionOrder:
@@ -7,6 +8,14 @@ executionOrder:
   flowsOrder:
     - R1 first launch and welcome
     - R2 read today's word
+    - R3 hear the word
     - R4 daily quiz to passport stamp
+    - R5 explore map, locked words, and atlas
     - R6 explore list, search, filter, open a word
     - R7 favorites and learned marks persist
+    - R8 share a word or stamp
+    - R9 daily notification
+    - R10 settings theme, about, links
+    - R11 content update and app upgrade
+    - R12 day rollover and launch day
+    - Tablet and orientation layout checks

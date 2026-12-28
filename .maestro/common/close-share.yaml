@@ -1,0 +1,20 @@
+# Checks that the system share sheet opened, then closes it.
+appId: com.code7.wordoftheworld
+---
+- runFlow:
+    when:
+      platform: Android
+    commands:
+      - extendedWaitUntil:
+          visible: Sharing image
+          timeout: 15000
+      - assertVisible: .*#WordOfTheWorld.*
+      - back
+- runFlow:
+    when:
+      platform: iOS
+    commands:
+      - extendedWaitUntil:
+          visible: Close
+          timeout: 15000
+      - tapOn: Close

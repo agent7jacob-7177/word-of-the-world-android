@@ -1,0 +1,96 @@
+# Tablet and orientation layout checks from docs/REGRESSION.md:
+# - R1/R2/R4/R6/R10: the main controls stay reachable in portrait and landscape.
+# - R8: the share sheet opens and closes in landscape.
+# - R6: rotating with a search query and filter keeps text, filter, and mode intact.
+# - R6/Explore tablet pane: opening and closing a word works in both orientations.
+appId: com.code7.wordoftheworld
+name: Tablet and orientation layout checks
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+  - setOrientation: PORTRAIT
+onFlowComplete:
+  - setOrientation: PORTRAIT
+  - runFlow: common/offline-off.yaml
+---
+# Welcome in landscape
+- setOrientation: LANDSCAPE_LEFT
+- launchApp:
+    clearState: true
+- extendedWaitUntil:
+    visible:
+      id: welcome-start
+    timeout: 30000
+- tapOn:
+    id: welcome-start
+- extendedWaitUntil:
+    visible:
+      id: word-favorite
+    timeout: 30000
+- setOrientation: PORTRAIT
+
+# Today in portrait and landscape
+- assertVisible:
+    id: word-favorite
+- assertVisible:
+    id: section-tab-origin
+- setOrientation: LANDSCAPE_LEFT
+- assertVisible:
+    id: word-favorite
+- scrollUntilVisible:
+    element:
+      id: section-tab-origin
+- setOrientation: PORTRAIT
+
+# Explore list: search + rotate preserves state; open word and return in landscape & portrait
+- runFlow: common/open-explore-list.yaml
+- runFlow:
+    file: common/search.yaml
+    env:
+      QUERY: filtering through trees
+- assertVisible: 1 unlocked match for .+
+- setOrientation: LANDSCAPE_LEFT
+- assertVisible: 1 unlocked match for .+
+- tapOn:
+    id: explore-word-0
+- assertVisible:
+    id: word-back
+- scrollUntilVisible:
+    element:
+      id: section-tab-origin
+- setOrientation: PORTRAIT
+- runFlow: common/word-back.yaml
+- assertVisible: 1 unlocked match for .+
+
+# Share sheet and the daily quiz in landscape
+- setOrientation: LANDSCAPE_LEFT
+- tapOn:
+    id: tab-today
+- tapOn:
+    id: word-share
+- runFlow: common/close-share.yaml
+- tapOn:
+    id: section-tab-sources
+- extendedWaitUntil:
+    visible:
+      id: today-quiz-play
+    timeout: 30000
+- tapOn:
+    id: today-quiz-play
+- runFlow: common/play-quiz.yaml
+- assertVisible:
+    id: results-see-passport
+- tapOn:
+    id: results-see-passport
+
+# Passport and Settings in landscape
+- tapOn:
+    id: tab-passport
+- assertVisible:
+    id: passport-tab-stamps
+- scrollUntilVisible:
+    element:
+      id: passport-stamp-0
+- tapOn:
+    id: tab-settings
+- assertVisible: Explorer
+- setOrientation: PORTRAIT

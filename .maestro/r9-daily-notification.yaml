@@ -1,0 +1,68 @@
+# R9: Daily notification.
+# Grants notification permission at launch because Android 13+ currently lacks a runtime POST_NOTIFICATIONS prompt
+# (see docs/REGRESSION.md). Manual steps: the OS permission prompt, waiting for delivery, and tapping the notification.
+appId: com.code7.wordoftheworld
+name: R9 daily notification
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- launchApp:
+    clearState: true
+    permissions:
+      notifications: allow
+- extendedWaitUntil:
+    visible:
+      id: welcome-start
+    timeout: 30000
+- tapOn:
+    id: welcome-start
+- extendedWaitUntil:
+    visible:
+      id: word-favorite
+    timeout: 30000
+
+- tapOn:
+    id: tab-settings
+- scrollUntilVisible:
+    element:
+      id: settings-notification-toggle
+# The preview of today's word shows only while the notification is on
+- assertNotVisible: "Today's word: .+"
+- tapOn:
+    id: settings-notification-toggle
+- assertVisible: "Today's word: .+"
+
+# Open time picker, increment hour and minute, save with Done
+- scrollUntilVisible:
+    element:
+      id: settings-notification-time
+- assertVisible: "08:00"
+- tapOn:
+    id: settings-notification-time
+- assertVisible: Select time
+- tapOn:
+    text: "▲"
+    index: 0
+- tapOn:
+    text: "Done"
+    index: 0
+- assertVisible: "09:00"
+
+# Relaunch and verify notification toggle and time survived
+- runFlow: common/relaunch.yaml
+- tapOn:
+    id: tab-settings
+- scrollUntilVisible:
+    element:
+      id: settings-notification-time
+- assertNotVisible:
+    id: settings-notification-blocked
+- assertVisible: "09:00"
+- assertVisible: "Today's word: .+"
+
+# Turn the switch off
+- tapOn:
+    id: settings-notification-toggle
+- assertNotVisible: "Today's word: .+"

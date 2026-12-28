@@ -3,7 +3,8 @@
 Twelve journeys to check before a release. The five marked **SMOKE** run on every build.
 
 This document says what to check. "Covered" below means an existing test exercises part of the journey, not all of it.
-The SMOKE journeys also have [Maestro flows](#running-the-regression-flows), which CI does not run yet.
+All twelve journeys and the tablet layout have [Maestro flows](#running-the-regression-flows), which go as far as a tap
+test can. Each journey lists what is left to a manual step. CI does not run the flows.
 
 ## How to run
 
@@ -24,10 +25,11 @@ The SMOKE journeys also have [Maestro flows](#running-the-regression-flows), whi
 
 ## Running the regression flows
 
-The **SMOKE** journeys are automated as [Maestro](https://maestro.mobile.dev) 2.13 flows in `.maestro/`, one set of YAML
-for Android and iOS. They find elements by visible text or by test id (`Modifier.testTag`, which is the resource id on
-Android and the accessibility identifier on iOS). Every flow starts from cleared app data, so **they erase the app's
-progress on the device**.
+The journeys are automated as [Maestro](https://maestro.mobile.dev) 2.13 flows in `.maestro/`, one set of YAML for
+Android and iOS, plus `tablet-orientation.yaml` for the layout in portrait and landscape. They find elements by visible
+text or by test id (`Modifier.testTag`, which is the resource id on Android and the accessibility identifier on iOS).
+Every flow starts from cleared app data, so **they erase the app's progress on the device**. `maestro test .maestro/`
+runs everything; add `--include-tags=smoke` for the five smoke journeys.
 
 Android (one phone emulator or device; the flows switch airplane mode on and off themselves):
 
@@ -50,9 +52,12 @@ cd .. && maestro test .maestro/
 With more than one device attached, name it: `maestro --device <id> test .maestro/`. A single journey:
 `maestro test .maestro/r4-quiz-to-stamp.yaml`.
 
-What the flows leave to a manual run: the source link in R2 (needs the network), swipe and drag in R4, the rotation and
-large-font checks in R6, and anything judged by eye. The iOS simulator has no airplane mode, so there they do not prove
-offline behaviour.
+What a tap test cannot prove is listed as **Manual** under each journey. The iOS simulator has no airplane mode, so
+there the flows do not prove offline behaviour.
+
+So far run: R1, R2, R4, R6 and R7 on an Android phone and tablet, an iPhone and an iPad (2026-12-23); all flows on an
+API 35 phone emulator and a 1280×800 dp API 35 tablet emulator (2026-12-27). R3, R5, R8–R12 and the tablet layout flow
+have not been run on iOS yet.
 
 ### What runs automatically today
 
@@ -62,8 +67,9 @@ offline behaviour.
 | Android emulator smoke (`app/src/androidTest/…/SmokeTest.kt`), API 26/30/35 | `instrumented.yml` | every PR and push to `main` |
 | Shared tests, iOS simulator build, launch screenshot of each main screen (`scripts/ios-screenshots.sh`) | `ios.yml` | PRs and pushes that touch the paths it lists |
 
-Gaps that apply to every journey: iOS has **no tap-driven UI test** (the screenshots only prove that screens launch),
-CI runs **no iPad or Android tablet emulator**, and the tablet goldens are Robolectric renders on the JVM.
+Gaps that apply to every journey: CI runs no tap-driven UI test (the `.maestro/` flows are run by hand, on Android and
+iOS; the iOS screenshots only prove that screens launch), it runs **no iPad or Android tablet emulator**, and the tablet
+goldens are Robolectric renders on the JVM.
 
 ### Test paths
 
@@ -109,8 +115,8 @@ The relaunch goes straight to Today.
 - **Phone / tablet / iPad:** on tablets the content is centred; nothing is clipped in either orientation.
 - **Covered:** `app:ui/intro/WelcomeScreenTest.kt`, `common:ui/intro/IntroOrbitTest.kt`,
   `shared:data/settings/SettingsRepositoryTest.kt`, `app:ui/navigation/WotwNavHostTest.kt`; `golden: welcome_phone,
-  welcome_dark, tablet_welcome_*`; `smoke: bottomBarShowsAllTabs` (taps past the welcome).
-- **Not covered:** that the welcome stays dismissed after a relaunch, end to end.
+  welcome_dark, tablet_welcome_*`; `smoke: bottomBarShowsAllTabs` (taps past the welcome); `.maestro/r1-first-launch.yaml`.
+- **Manual:** the iOS launch-screen handover, status-bar readability, and tablet centring and clipping, all by eye.
 
 ### R2. Read today's word — SMOKE
 
@@ -130,7 +136,9 @@ render without missing-glyph boxes, and the link opens in the browser. Coming ba
 - **Covered:** `app:ui/today/TodayScreenTest.kt`, `TodayViewModelTest.kt`, `app:ui/word/WordPageTest.kt`,
   `SectionsTest.kt`, `app:ui/origin/OriginTimelineTest.kt`, `app:ui/map/WorldMapTest.kt`,
   `common:ui/word/BidiIsolationTest.kt`; `golden: today_phone, today_dark, today_map, today_facts*, today_tablet,
-  tablet_today_*, word_*`; `smoke: todayShowsWordWithFavouriteButton`.
+  tablet_today_*, word_*`; `smoke: todayShowsWordWithFavouriteButton`; `.maestro/r2-read-today.yaml`.
+- **Manual:** opening a source link in the browser (online); missing-glyph boxes, right-to-left layout and 640 dp
+  centring, by eye.
 
 ### R3. Hear the word
 
@@ -150,8 +158,11 @@ the English form, labelled as a synthetic English pronunciation. (3) no button. 
 - **Phone / tablet / iPad:** same.
 - **Covered:** `shared:speech/AssetClipPlayerTest.kt`, `shared:domain/PronunciationChooserTest.kt`,
   `app:ui/word/ListenTest.kt`, `VoiceLabelTest.kt`, `app:speech/LanguageTagsTest.kt`;
-  `golden: hero_recording_*, word_phone_recording_*, hero_english_voice_small_large_font`.
+  `golden: hero_recording_*, word_phone_recording_*, hero_english_voice_small_large_font`; `.maestro/r3-hear-word.yaml`
+  (button and labels for the three kinds of word).
 - **Not covered:** audible output, and the iOS clip player and pronouncer.
+- **Manual:** **sound** (no tap test can hear it) and the sound wave, the credit link (online), a device with no English
+  voice, and the iOS ring/silent switch on a real device.
 
 ### R4. Daily quiz to passport stamp — SMOKE
 
@@ -176,8 +187,8 @@ quiz adds XP but no stamp and no streak. Closing a quiz part-way records nothing
   `app:ui/passport/PassportScreenTest.kt`, `PassportViewModelTest.kt`, `app:ui/today/TodayQuizTest.kt`,
   `shared:data/progress/RoomProgressRepositoryTest.kt`, `common:domain/quiz/SeededQuizGeneratorTest.kt`;
   `golden: quiz_*, results_*, passport_*, today_quiz_done, tablet_quiz_*, tablet_results_*, tablet_passport_*`;
-  `smoke: dailyQuizEarnsAStampInThePassport`.
-- **Not covered:** swipe and drag on a real device, persistence across a process restart.
+  `smoke: dailyQuizEarnsAStampInThePassport`; `.maestro/r4-quiz-to-stamp.yaml`.
+- **Manual:** swipe on fact or fiction, drag on the tiles, closing a quiz part-way, and tablet centring by eye.
 
 ### R5. Explore map, locked words and atlas
 
@@ -200,8 +211,10 @@ search and continent filter.
 - **Covered:** `app:ui/explore/ExploreMapTest.kt`, `ExploreMapGeometryTest.kt`, `ExploreSheetsTest.kt`,
   `ExploreCoachMarkTest.kt`, `AtlasScreenTest.kt`, `app:ui/navigation/AtlasNavigationTest.kt`;
   `golden: explore_map*, explore_peek, explore_locked_teaser, explore_country_dark, explore_first_day, atlas*,
-  tablet_explore_map_*, tablet_atlas_*`.
-- **Not covered:** real multi-touch gestures.
+  tablet_explore_map_*, tablet_atlas_*`;
+  `.maestro/r5-explore-map.yaml` (coach mark, drag, atlas, locked teaser, continent filter kept).
+- **Manual:** pinch (multi-touch), tapping a country pin (pins are drawn on the canvas, with no test id), **See all**,
+  system back on a sheet, and the 840 dp cap by eye.
 
 ### R6. Explore list, search, filter, open a word — SMOKE
 
@@ -221,7 +234,9 @@ shows a **learned** badge.
 - **Covered:** `app:ui/explore/ExploreListTest.kt` (includes state restoration), `ExploreScreenTest.kt`,
   `ExploreViewModelTest.kt`, `app:ui/detail/DetailScreenTest.kt`; `golden: explore_list*, explore_search,
   explore_filter_dark, explore_small_large_font, tablet_explore_list_*, tablet_word_*`;
-  `smoke: exploreSearchAndDetailShowsOrigin`.
+  `smoke: exploreSearchAndDetailShowsOrigin`; `.maestro/r6-explore-list.yaml`, and rotation in
+  `.maestro/tablet-orientation.yaml`.
+- **Manual:** 320 dp width at 2× font, and the keyboard covering results, by eye.
 
 ### R7. Favorites and learned marks persist — SMOKE
 
@@ -239,8 +254,11 @@ empty state.
 - **Android / iOS:** same behaviour; each uses its own database file location, so check the restart on both.
 - **Phone / tablet / iPad:** same; the list is capped and centred.
 - **Covered:** `app:ui/favorites/FavoritesViewModelTest.kt`, `shared:data/user/UserRepositoryTest.kt`,
-  `WotwDatabaseMigrationTest.kt`; `golden: passport_favorites*`; `smoke: toggleFavoriteAndCheckFavoritesList`.
-- **Not covered:** the process restart, anything on iOS.
+  `WotwDatabaseMigrationTest.kt`; `golden: passport_favorites*`; `smoke: toggleFavoriteAndCheckFavoritesList`;
+  `.maestro/r7-favorites.yaml` (includes the restart).
+- **Manual:** tablet centring, by eye.
+- **Known fault:** after a cold launch, Today's heart can show empty for a word that is already a favorite
+  (`TodayViewModel` misses the first favorites value if it arrives before the word). The flow checks Passport instead.
 
 ### R8. Share a word or stamp
 
@@ -258,8 +276,10 @@ Cancelling returns to the same screen.
 - **iOS:** activity sheet. **Save Image** must work (photo-library permission prompt). The Android and iOS cards are
   rendered by different code, so inspect both.
 - **iPad:** the sheet is a popover anchored mid-screen; it must not crash in either orientation.
-- **Covered:** `app:share/ShareCardRendererTest.kt`, `ShareCardSharerTest.kt` (Android only).
+- **Covered:** `app:share/ShareCardRendererTest.kt`, `ShareCardSharerTest.kt` (Android only);
+  `.maestro/r8-share.yaml` (the share sheet opens and closes from Today, a word page and the results).
 - **Not covered:** the iOS renderer and sheet.
+- **Manual:** the image card by eye (long and right-to-left words), sending or saving it, and the iPad popover.
 
 ### R9. Daily notification
 
@@ -283,17 +303,20 @@ tapping it opens the app, and nothing arrives once off. The time survives a rest
 - **Time picker:** save with the **Done** inside the picker body. The dialog's other **Done** closes without saving.
 - **Phone / tablet / iPad:** same.
 - **Covered:** `app:notify/DailyWordWorkerTest.kt`, `NotificationSchedulerTest.kt`, `InitialDelayTest.kt`,
-  `NotificationSyncTest.kt`, `app:ui/settings/SettingsViewModelTest.kt`.
+  `NotificationSyncTest.kt`, `app:ui/settings/SettingsViewModelTest.kt`;
+  `.maestro/r9-daily-notification.yaml` (permission granted at launch; switch on and off, time saved over a restart).
 - **Not covered:** the permission prompt, the tap, all of iOS.
+- **Manual:** the permission prompt, delivery at the set time (needs a real wait), tapping the notification, and that
+  nothing arrives once off.
 
 ### R10. Settings: theme, about, links
 
-**Data:** offline; the three links need network.
+**Data:** offline; the links need network.
 
 1. Pick Light, Dark, then System, and change the system appearance while on System.
 2. Relaunch.
 3. Check the explorer card (level, stamps, streak) against Passport.
-4. Open the content licence, code licence and **Report a problem**.
+4. Open the content licence, code licence, privacy policy and **Report a problem**.
 
 **Expected:** the theme applies at once, including system bars, and persists. The numbers match Passport. The version is
 shown and the links open in the browser.
@@ -303,7 +326,9 @@ shown and the links open in the browser.
 - **Phone / tablet / iPad:** content capped at 640 dp.
 - **Covered:** `app:ui/settings/SettingsViewModelTest.kt`, `common:data/settings/ThemeModeTest.kt`,
   `app:ui/navigation/SmallScreenLayoutTest.kt`; `golden: settings_phone, tablet_settings_*`, and the `*_dark` goldens;
-  `smoke: settingsShowsAboutAndLicences`.
+  `smoke: settingsShowsAboutAndLicences`; `.maestro/r10-settings.yaml`.
+- **Manual:** whether each theme applies and persists (the theme tiles expose no "selected" state to a test or a screen
+  reader; the flow saves a screenshot), the OS appearance on System, the links, dynamic colour, iOS status bar icons.
 
 ### R11. Content update and app upgrade
 
@@ -322,8 +347,11 @@ used and still used offline; an older or broken one is ignored.
 - **iOS:** upgrade through TestFlight. Background refresh also fetches packs, at a time iOS chooses.
 - **Phone / tablet / iPad:** same.
 - **Covered:** `shared:data/update/PackUpdaterTest.kt`, `shared:data/pack/PackRepositoryTest.kt`,
-  `PackModelsTest.kt`, `shared:data/user/WotwDatabaseMigrationTest.kt`.
+  `PackModelsTest.kt`, `shared:data/user/WotwDatabaseMigrationTest.kt`;
+  `.maestro/r11-content-update.yaml` (favorite, stamp and streak survive offline and online relaunches).
 - **Not covered:** an in-place upgrade of a built app.
+- **Manual:** the **store or in-place upgrade** (`adb install -r` over the previous release, or TestFlight), that the
+  theme survived, and picking up a newly published pack.
 
 ### R12. Day rollover and launch day
 
@@ -340,4 +368,6 @@ shows the first year-2 word with year 1 still unlocked. The streak reads 2 after
 - Relaunch after changing the date: this journey does not promise a refresh while the app stays open.
 - **Android / iOS / tablet / iPad:** same rules; one phone per platform is enough.
 - **Covered:** `common:domain/DailyWordSelectorTest.kt`, `shared:domain/DateParityTest.kt`,
-  `app:ui/YearTwoTransitionTest.kt`, `shared:data/progress/RoomProgressRepositoryTest.kt`.
+  `app:ui/YearTwoTransitionTest.kt`, `shared:data/progress/RoomProgressRepositoryTest.kt`;
+  `.maestro/r12-day-rollover.yaml` (same date only: the word page and unlocked count hold over a relaunch).
+- **Manual:** the whole journey above. The flow cannot make a **real day change**, so set the device date by hand.

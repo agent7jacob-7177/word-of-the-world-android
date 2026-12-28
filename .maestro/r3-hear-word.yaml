@@ -1,0 +1,58 @@
+# R3: Hear the word.
+# Uses saudade-por (recording + English use), gamosa-asm (English use, no recording), and komorebi-jpn (neither).
+# Manual steps: audible output, opening the recording's credit link online, and iOS silent-switch behaviour.
+appId: com.code7.wordoftheworld
+name: R3 hear the word
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- runFlow: common/fresh-start.yaml
+- runFlow: common/open-explore-list.yaml
+
+# 1. Word with a native speaker recording (saudade-por)
+- runFlow:
+    file: common/search.yaml
+    env:
+      QUERY: wistful, melancholy longing
+- tapOn:
+    id: explore-word-0
+- assertVisible:
+    id: word-say-it
+- assertVisible: Native speaker recording
+- assertVisible: "Recorded by .+"
+- tapOn:
+    id: word-say-it
+- runFlow: common/word-back.yaml
+
+# 2. Word used in English with no recording (gamosa-asm)
+- tapOn:
+    id: explore-search-clear
+- runFlow:
+    file: common/search.yaml
+    env:
+      QUERY: traditional Assamese gamucha
+- tapOn:
+    id: explore-word-0
+- assertVisible:
+    id: word-say-it
+- assertVisible: "English pronunciation · synthetic voice"
+- tapOn:
+    id: word-say-it
+- runFlow: common/word-back.yaml
+
+# 3. Word with neither a recording nor an English use (komorebi-jpn)
+- tapOn:
+    id: explore-search-clear
+- runFlow:
+    file: common/search.yaml
+    env:
+      QUERY: filtering through trees
+- tapOn:
+    id: explore-word-0
+- assertNotVisible:
+    id: word-say-it
+- assertNotVisible: Native speaker recording
+- assertNotVisible: "English pronunciation · synthetic voice"
+- runFlow: common/word-back.yaml

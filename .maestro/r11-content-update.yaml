@@ -1,0 +1,69 @@
+# R11: Content update and app upgrade (state persistence across offline/online relaunches).
+# Manual steps: upgrading in place from the previous release (adb install -r / TestFlight) and verifying a newly
+# published remote pack.
+appId: com.code7.wordoftheworld
+name: R11 content update and app upgrade
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- runFlow: common/fresh-start.yaml
+
+# 1. Record user state offline: favorite, daily quiz stamp, and Dark theme
+- tapOn:
+    id: word-favorite
+- assertVisible: Remove from favorites
+- tapOn:
+    id: section-tab-sources
+- extendedWaitUntil:
+    visible:
+      id: today-quiz-play
+    timeout: 30000
+- tapOn:
+    id: today-quiz-play
+- runFlow: common/play-quiz.yaml
+- tapOn:
+    id: results-done
+- tapOn:
+    id: tab-settings
+- scrollUntilVisible:
+    element:
+      id: settings-theme-dark
+- tapOn:
+    id: settings-theme-dark
+
+# 2. Relaunch offline and verify state
+- runFlow: common/relaunch.yaml
+- tapOn:
+    id: tab-passport
+- assertVisible:
+    id: passport-stamp-0
+
+# 3. Go online and relaunch (triggers pack check without losing data)
+- runFlow: common/offline-off.yaml
+- runFlow: common/relaunch.yaml
+- tapOn:
+    id: tab-passport
+- assertVisible:
+    id: passport-stamp-0
+
+# 4. Go offline and relaunch: state and app still work offline
+- runFlow: common/offline-on.yaml
+- runFlow: common/relaunch.yaml
+- tapOn:
+    id: tab-passport
+- assertVisible:
+    id: passport-stamp-0
+- assertVisible: "Streak in days: 1"
+- tapOn:
+    id: tab-settings
+- assertVisible: 1 stamp
+- assertVisible: .*1-day streak
+- takeScreenshot: r11-theme-after-relaunches
+- tapOn:
+    id: tab-passport
+- tapOn:
+    id: passport-tab-favorites
+- assertVisible:
+    id: favorites-item-0
