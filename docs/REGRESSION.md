@@ -63,12 +63,12 @@ the tablet layout flow twice each on an API 35 phone emulator and a 1280×800 dp
 |---|---|---|
 | R3 | passed once | not run to the end |
 | R5 | failed (scroll timeout, since raised; not rerun) | not run |
-| R8 | passed once, before the last share-sheet edits | not passed |
-| R9 | passed once | passed twice |
+| R8 | passed once, before the last share-sheet edits | passed once, before the last share-sheet edit |
+| R9 | passed twice | passed twice |
 | R10 | passed twice | passed twice |
 | R11 | passed once | passed once |
 | R12 | passed twice | passed twice |
-| Tablet layout | not run | failed at the share step, since edited; not passed |
+| Tablet layout | not run | failed at the share step; rerun stopped unfinished after that step passed |
 
 The runs were very slow (single steps took up to 90 s), mostly with both simulators running at once.
 
