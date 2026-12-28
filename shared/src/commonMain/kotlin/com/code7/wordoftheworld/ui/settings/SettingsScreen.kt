@@ -29,6 +29,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -603,7 +605,7 @@ private fun ThemeSection(
         modifier = modifier,
     ) {
         Row(
-            modifier = Modifier.fillMaxWidth(),
+            modifier = Modifier.fillMaxWidth().selectableGroup(),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             ThemeMode.entries.forEachIndexed { index, mode ->
@@ -630,21 +632,20 @@ private fun ThemeSwatchTile(
     modifier: Modifier = Modifier,
 ) {
     val interactionSource = remember { MutableInteractionSource() }
-
     val stateDesc = stringResource(Res.string.a11y_theme_swatch, label)
 
     Column(
         modifier =
             modifier
-                .clickable(onClick = onSelect, interactionSource = interactionSource, indication = null)
-                .clip(RoundedCornerShape(12.dp))
-                .then(
-                    if (selected) {
-                        Modifier.padding(1.5.dp)
-                    } else {
-                        Modifier
-                    },
-                ).background(
+                .selectable(
+                    selected = selected,
+                    onClick = onSelect,
+                    role = Role.RadioButton,
+                    interactionSource = interactionSource,
+                    indication = null,
+                ).clip(RoundedCornerShape(12.dp))
+                .then(if (selected) Modifier.padding(1.5.dp) else Modifier)
+                .background(
                     if (selected) {
                         MaterialTheme.colorScheme.primaryContainer
                     } else {

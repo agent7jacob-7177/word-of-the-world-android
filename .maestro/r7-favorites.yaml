@@ -36,6 +36,7 @@ onFlowComplete:
       - evalScript: ${output.two = true}
 - assertVisible: Remove from favorites
 - runFlow: common/relaunch.yaml
+- assertVisible: Remove from favorites
 - tapOn:
     id: tab-passport
 - tapOn:

@@ -121,4 +121,40 @@ class TodayViewModelTest {
                 }
             }
         }
+
+    @Test
+    fun `favorites emitting before pack finishes loading sets isFavorite true`() =
+        runTest {
+            val delayedPackSource =
+                PackSource {
+                    kotlinx.coroutines.delay(100)
+                    fixtureJson
+                }
+            val delayedPackRepo =
+                PackRepository(delayedPackSource, Path(File(tmp.root, "delayed-pack.json").path), json, testDispatcher)
+            val clock = { LocalDate.parse("2027-01-02") }
+            val userRepo = UserRepository(fakeUserDao, testDispatcher)
+
+            // Pre-populate favorites while pack is still loading
+            fakeUserDao.setFavoriteResult(false)
+
+            val vm =
+                main.track(
+                    TodayViewModel(
+                        delayedPackRepo,
+                        userRepo,
+                        clock,
+                    ),
+                )
+            testDispatcher.scheduler.runCurrent()
+            userRepo.toggleFavorite("ubuntu-zul")
+            testDispatcher.scheduler.advanceUntilIdle()
+
+            val state = vm.uiState.value
+            assertEquals(TodayViewModel.TodayUiState.Ready::class, state::class)
+            if (state is TodayViewModel.TodayUiState.Ready) {
+                assertEquals("ubuntu-zul", state.word.id)
+                assertEquals(true, state.isFavorite)
+            }
+        }
 }

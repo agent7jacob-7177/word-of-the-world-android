@@ -7,7 +7,9 @@ import com.code7.wordoftheworld.data.user.UserRepository
 import com.code7.wordoftheworld.domain.DailyWordSelector
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
-import kotlinx.coroutines.flow.update
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.filterNotNull
+import kotlinx.coroutines.flow.onStart
 import kotlinx.coroutines.launch
 import kotlinx.datetime.LocalDate
 import kotlinx.datetime.TimeZone
@@ -35,6 +37,7 @@ class TodayViewModel(
 
     private val _uiState = MutableStateFlow<TodayUiState>(TodayUiState.Loading)
     val uiState: StateFlow<TodayUiState> = _uiState
+    private val loadedWord = MutableStateFlow<Pair<com.code7.wordoftheworld.data.pack.Word, LocalDate>?>(null)
 
     init {
         viewModelScope.launch {
@@ -48,17 +51,23 @@ class TodayViewModel(
             if (pack != null) {
                 val today = clock()
                 val word = DailyWordSelector.wordFor(pack, today)
-                _uiState.value = TodayUiState.Ready(word, false, today)
+                loadedWord.value = word to today
             }
         }
 
-        // Observe favorites changes
+        // Combine loaded word with favorites so emission order does not matter
         viewModelScope.launch {
-            userRepository.favorites.collect { favs ->
-                val current = _uiState.value
-                if (current is TodayUiState.Ready) {
-                    _uiState.value = current.copy(isFavorite = favs.contains(current.word.id))
-                }
+            combine(
+                loadedWord.filterNotNull(),
+                userRepository.favorites.onStart { emit(emptySet()) },
+            ) { (word, today), favs ->
+                TodayUiState.Ready(
+                    word = word,
+                    isFavorite = favs.contains(word.id),
+                    date = today,
+                )
+            }.collect { ready ->
+                _uiState.value = ready
             }
         }
     }
