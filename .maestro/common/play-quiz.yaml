@@ -6,11 +6,22 @@ appId: com.code7.wordoftheworld
       id: quiz-close
     timeout: 15000
 - repeat:
-    times: 8
+    times: 14
     while:
       notVisible:
         id: results-see-passport
     commands:
+      # On a phone in landscape the answers and the results buttons start below the fold: scroll when nothing to tap shows
+      - runFlow:
+          when:
+            notVisible:
+              id: quiz-(option-0|answer-fact|tile-0|continue)
+          commands:
+            - swipe:
+                start: 50%, 75%
+                end: 50%, 30%
+            - waitForAnimationToEnd:
+                timeout: 3000
       # Meaning, geography and language family rounds
       - runFlow:
           when:
