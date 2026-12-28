@@ -257,8 +257,6 @@ empty state.
   `WotwDatabaseMigrationTest.kt`; `golden: passport_favorites*`; `smoke: toggleFavoriteAndCheckFavoritesList`;
   `.maestro/r7-favorites.yaml` (includes the restart).
 - **Manual:** tablet centring, by eye.
-- **Known fault:** after a cold launch, Today's heart can show empty for a word that is already a favorite
-  (`TodayViewModel` misses the first favorites value if it arrives before the word). The flow checks Passport instead.
 
 ### R8. Share a word or stamp
 
@@ -327,8 +325,8 @@ shown and the links open in the browser.
 - **Covered:** `app:ui/settings/SettingsViewModelTest.kt`, `common:data/settings/ThemeModeTest.kt`,
   `app:ui/navigation/SmallScreenLayoutTest.kt`; `golden: settings_phone, tablet_settings_*`, and the `*_dark` goldens;
   `smoke: settingsShowsAboutAndLicences`; `.maestro/r10-settings.yaml`.
-- **Manual:** whether each theme applies and persists (the theme tiles expose no "selected" state to a test or a screen
-  reader; the flow saves a screenshot), the OS appearance on System, the links, dynamic colour, iOS status bar icons.
+- **Manual:** whether each theme applies and persists (the flow saves a screenshot), the OS appearance on System, the
+  links, dynamic colour, iOS status bar icons.
 
 ### R11. Content update and app upgrade
 
