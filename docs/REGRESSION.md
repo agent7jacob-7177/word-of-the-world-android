@@ -55,9 +55,9 @@ With more than one device attached, name it: `maestro --device <id> test .maestr
 What a tap test cannot prove is listed as **Manual** under each journey. The iOS simulator has no airplane mode, so
 there the flows do not prove offline behaviour.
 
-So far run: R1, R2, R4, R6 and R7 on an Android phone and tablet, an iPhone and an iPad (2026-12-23); all flows on an
-API 35 phone emulator and a 1280×800 dp API 35 tablet emulator (2026-12-27). R3, R5, R8–R12 and the tablet layout flow
-have not been run on iOS yet.
+So far run: R1, R2, R4, R6 and R7 on an Android phone and tablet, an iPhone and an iPad (2026-12-23); R3, R5, R8–R12 and
+the tablet layout flow twice each on an API 35 phone emulator and a 1280×800 dp API 35 tablet emulator (2026-12-27 and
+28). Those eight have not been run on iOS yet.
 
 ### What runs automatically today
 
@@ -294,9 +294,9 @@ Cancelling returns to the same screen.
 **Expected:** the system asks for permission, the switch turns on, one notification arrives with that day's word,
 tapping it opens the app, and nothing arrives once off. The time survives a restart.
 
-- **Android 13+:** **expected to fail today at step 2.** The app declares `POST_NOTIFICATIONS` but never requests it
-  (`NotificationAccess.android.kt`), so on a fresh install the switch does nothing. Until fixed, grant it in system
-  settings and continue from step 3. WorkManager may deliver late. Tapping opens Today.
+- **Android 13+:** the prompt shows the first time the switch is turned on (`NotificationAccess.android.kt`). After a
+  denial the switch stays off; once Android no longer shows the prompt, the switch opens the system settings instead.
+  WorkManager may deliver late. Tapping opens Today.
 - **Android 8–12:** no prompt.
 - **iOS:** prompt on first enable. The next 30 days are booked in advance, and the banner also shows with the app open.
   Tapping opens the app but is not routed to Today. Denying leaves the switch off.
@@ -304,10 +304,10 @@ tapping it opens the app, and nothing arrives once off. The time survives a rest
 - **Phone / tablet / iPad:** same.
 - **Covered:** `app:notify/DailyWordWorkerTest.kt`, `NotificationSchedulerTest.kt`, `InitialDelayTest.kt`,
   `NotificationSyncTest.kt`, `app:ui/settings/SettingsViewModelTest.kt`;
-  `.maestro/r9-daily-notification.yaml` (permission granted at launch; switch on and off, time saved over a restart).
-- **Not covered:** the permission prompt, the tap, all of iOS.
-- **Manual:** the permission prompt, delivery at the set time (needs a real wait), tapping the notification, and that
-  nothing arrives once off.
+  `.maestro/r9-daily-notification.yaml` (accepts the Android prompt; switch on and off, time saved over a restart).
+- **Not covered:** denying the prompt, the tap, all of iOS.
+- **Manual:** the iOS prompt, denying it on either platform, delivery at the set time (needs a real wait), tapping the
+  notification, and that nothing arrives once off.
 
 ### R10. Settings: theme, about, links
 
