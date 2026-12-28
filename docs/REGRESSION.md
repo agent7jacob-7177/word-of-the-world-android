@@ -62,15 +62,16 @@ the tablet layout flow twice each on an API 35 phone emulator and a 1280×800 dp
 | Flow | iPhone | iPad |
 |---|---|---|
 | R3 | passed once | not run to the end |
-| R5 | failed (scroll timeout, since raised; not rerun) | not run |
+| R5 | passed twice (about 17 min a run) | not run |
 | R8 | passed once, before the last share-sheet edits | passed once, before the last share-sheet edit |
 | R9 | passed twice | passed twice |
 | R10 | passed twice | passed twice |
 | R11 | passed once | passed once |
 | R12 | passed twice | passed twice |
-| Tablet layout | not run | failed at the share step; rerun stopped unfinished after that step passed |
+| Tablet layout | not run | passed twice (30–32 min a run) |
 
 The runs were very slow (single steps took up to 90 s), mostly with both simulators running at once.
+The R5 and tablet passes come from a later run the same day with one simulator at a time; R5 and iPad runs stayed slow.
 
 ### What runs automatically today
 
