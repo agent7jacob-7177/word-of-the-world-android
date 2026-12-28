@@ -1,0 +1,91 @@
+# R9: Daily notification.
+# Android 13+ starts without the notification permission and answers the system prompt that the switch brings up. Without
+# the prompt the switch stays off and the flow fails. iOS gets the permission at launch.
+# Manual steps: the prompt on iOS, denying it, waiting for delivery, and tapping the notification.
+appId: com.code7.wordoftheworld
+name: R9 daily notification
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- runFlow:
+    when:
+      platform: Android
+    commands:
+      - launchApp:
+          clearState: true
+          permissions:
+            notifications: unset
+- runFlow:
+    when:
+      platform: iOS
+    commands:
+      - launchApp:
+          clearState: true
+          permissions:
+            notifications: allow
+- extendedWaitUntil:
+    visible:
+      id: welcome-start
+    timeout: 30000
+- tapOn:
+    id: welcome-start
+- extendedWaitUntil:
+    visible:
+      id: word-favorite
+    timeout: 30000
+
+- tapOn:
+    id: tab-settings
+- scrollUntilVisible:
+    element:
+      id: settings-notification-toggle
+# The preview of today's word shows only while the notification is on
+- assertNotVisible: "Today's word: .+"
+- tapOn:
+    id: settings-notification-toggle
+# Android 12 and older show no prompt
+- runFlow:
+    when:
+      platform: Android
+      visible:
+        id: com.android.permissioncontroller:id/permission_allow_button
+    commands:
+      - takeScreenshot: r9-permission-prompt
+      - tapOn:
+          id: com.android.permissioncontroller:id/permission_allow_button
+- assertVisible: "Today's word: .+"
+
+# Open time picker, increment hour and minute, save with Done
+- scrollUntilVisible:
+    element:
+      id: settings-notification-time
+- assertVisible: "08:00"
+- tapOn:
+    id: settings-notification-time
+- assertVisible: Select time
+- tapOn:
+    text: "▲"
+    index: 0
+- tapOn:
+    text: "Done"
+    index: 0
+- assertVisible: "09:00"
+
+# Relaunch and verify notification toggle and time survived
+- runFlow: common/relaunch.yaml
+- tapOn:
+    id: tab-settings
+- scrollUntilVisible:
+    element:
+      id: settings-notification-time
+- assertNotVisible:
+    id: settings-notification-blocked
+- assertVisible: "09:00"
+- assertVisible: "Today's word: .+"
+
+# Turn the switch off
+- tapOn:
+    id: settings-notification-toggle
+- assertNotVisible: "Today's word: .+"

@@ -1,0 +1,34 @@
+# R12: Day rollover and launch day (current-day schedule & state check).
+# Manual steps: changing the device date (2026-12-31, 2027-01-01, 2027-01-02, 2028-01-01) and verifying
+# multi-day streak increments (2 after consecutive days, 0 after a gap).
+appId: com.code7.wordoftheworld
+name: R12 day rollover and launch day
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- runFlow: common/fresh-start.yaml
+- assertVisible: "(Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day \\d{1,2} .+"
+- assertVisible:
+    id: word-share
+
+- tapOn:
+    id: tab-explore
+- runFlow:
+    when:
+      visible:
+        id: explore-coach-dismiss
+    commands:
+      - tapOn:
+          id: explore-coach-dismiss
+- assertVisible:
+    id: explore-progress
+- assertVisible: "\\d+ of \\d+ unlocked"
+
+# Relaunch keeps the same day's word and unlocked count
+- runFlow: common/relaunch.yaml
+- assertVisible: "(Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)day \\d{1,2} .+"
+- tapOn:
+    id: tab-explore
+- assertVisible: "\\d+ of \\d+ unlocked"

@@ -1,0 +1,76 @@
+# R5: Explore map, locked words, and atlas.
+# Manual steps: multi-touch pinch zoom on the map.
+# Note: locked-word checks require the device date to have at least one locked word in the schedule.
+appId: com.code7.wordoftheworld
+name: R5 explore map, locked words, and atlas
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- runFlow: common/fresh-start.yaml
+- tapOn:
+    id: tab-explore
+
+# 1. Coach mark shows once and dismisses
+- assertVisible:
+    id: explore-coach-dismiss
+- tapOn:
+    id: explore-coach-dismiss
+- assertNotVisible:
+    id: explore-coach-dismiss
+
+# 2. Map legend and drag
+- assertVisible: "\\d+ unlocked"
+- assertVisible: "\\d+ locked"
+- swipe:
+    start: 50%, 40%
+    end: 30%, 45%
+
+# 3. Open the atlas and return
+- tapOn:
+    id: explore-progress
+- assertVisible: Your atlas
+- assertVisible: By continent
+- tapOn:
+    id: atlas-back
+- assertVisible:
+    id: explore-progress
+
+# 4. Switch to List, filter by Europe, and open a locked teaser
+- tapOn:
+    id: explore-mode-list
+- tapOn:
+    id: explore-chip-europe
+- scrollUntilVisible:
+    element:
+      id: explore-locked-0
+    direction: DOWN
+    speed: 90
+    timeout: 60000
+- tapOn:
+    id: explore-locked-0
+- assertVisible: The word, its language and meaning stay hidden until that day.
+- tapOn: Close sheet
+
+# 5. Reset list scroll via Map -> List, switch to Asia filter, open atlas, and return with filter intact
+- tapOn:
+    id: explore-mode-map
+- tapOn:
+    id: explore-mode-list
+- tapOn:
+    id: explore-chip-asia
+- assertVisible: "Asia · \\d+ unlocked"
+- tapOn:
+    id: explore-progress
+- assertVisible: Your atlas
+- tapOn:
+    id: atlas-back
+- assertVisible: "Asia · \\d+ unlocked"
+
+# 6. Coach mark does not return after relaunch
+- runFlow: common/relaunch.yaml
+- tapOn:
+    id: tab-explore
+- assertNotVisible:
+    id: explore-coach-dismiss

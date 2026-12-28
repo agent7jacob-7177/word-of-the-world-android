@@ -1,0 +1,51 @@
+# R8: Share a word or stamp.
+# Manual steps: inspecting the rendered image card by eye, sending/saving to another app, and iPad popover checks.
+appId: com.code7.wordoftheworld
+name: R8 share a word or stamp
+onFlowStart:
+  - runFlow: common/offline-on.yaml
+onFlowComplete:
+  - runFlow: common/offline-off.yaml
+---
+- runFlow: common/fresh-start.yaml
+
+# 1. Share from Today and cancel the share sheet
+- tapOn:
+    id: word-share
+- runFlow: common/close-share.yaml
+- assertVisible:
+    id: word-share
+
+# 2. Share from a word page (komorebi-jpn) and cancel
+- runFlow: common/open-explore-list.yaml
+- runFlow:
+    file: common/search.yaml
+    env:
+      QUERY: filtering through trees
+- tapOn:
+    id: explore-word-0
+- tapOn:
+    id: word-share
+- runFlow: common/close-share.yaml
+- assertVisible:
+    id: word-share
+- runFlow: common/word-back.yaml
+
+# 3. Finish daily quiz and share the stamp from results
+- tapOn:
+    id: tab-today
+- tapOn:
+    id: section-tab-sources
+- extendedWaitUntil:
+    visible:
+      id: today-quiz-play
+    timeout: 30000
+- tapOn:
+    id: today-quiz-play
+- runFlow: common/play-quiz.yaml
+- assertVisible: Daily challenge complete
+- tapOn:
+    id: results-share-stamp
+- runFlow: common/close-share.yaml
+- assertVisible:
+    id: results-share-stamp
