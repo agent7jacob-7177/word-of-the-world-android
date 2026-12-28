@@ -17,6 +17,7 @@ onFlowComplete:
 - assertVisible: 0 stamps
 - assertVisible: .*0-day streak
 - scrollUntilVisible:
+    timeout: 90000
     element:
       id: settings-theme-dark
 
@@ -29,6 +30,7 @@ onFlowComplete:
 - tapOn:
     id: tab-settings
 - scrollUntilVisible:
+    timeout: 90000
     element:
       id: settings-theme-system
 - takeScreenshot: r10-dark-after-relaunch
@@ -37,6 +39,7 @@ onFlowComplete:
 
 # About section: version and link rows are present
 - scrollUntilVisible:
+    timeout: 90000
     element: Report a problem
 - assertVisible: Version
 - assertVisible: Content License

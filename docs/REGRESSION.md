@@ -57,7 +57,20 @@ there the flows do not prove offline behaviour.
 
 So far run: R1, R2, R4, R6 and R7 on an Android phone and tablet, an iPhone and an iPad (2026-12-23); R3, R5, R8–R12 and
 the tablet layout flow twice each on an API 35 phone emulator and a 1280×800 dp API 35 tablet emulator (2026-12-27 and
-28). Those eight have not been run on iOS yet.
+28). Of those eight, on iOS 27.3 simulators (iPhone 18 Pro and iPad Pro 11-inch, 2026-12-28, app built from `6eebd00`):
+
+| Flow | iPhone | iPad |
+|---|---|---|
+| R3 | passed once | not run to the end |
+| R5 | failed (scroll timeout, since raised; not rerun) | not run |
+| R8 | passed once, before the last share-sheet edits | not passed |
+| R9 | not passed | passed twice |
+| R10 | passed twice | passed twice |
+| R11 | passed once | passed once |
+| R12 | passed twice | passed twice |
+| Tablet layout | not run | failed at the share step, since edited; not passed |
+
+The runs were very slow (single steps took up to 90 s), mostly with both simulators running at once.
 
 ### What runs automatically today
 
