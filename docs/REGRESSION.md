@@ -61,17 +61,21 @@ the tablet layout flow twice each on an API 35 phone emulator and a 1280×800 dp
 
 | Flow | iPhone | iPad |
 |---|---|---|
-| R3 | passed once | not run to the end |
+| R3 | passed twice | not run to the end |
 | R5 | passed twice (about 17 min a run) | not run |
 | R8 | passed once, before the last share-sheet edits | passed once, before the last share-sheet edit |
 | R9 | passed twice | passed twice |
 | R10 | passed twice | passed twice |
 | R11 | passed once | passed once |
 | R12 | passed twice | passed twice |
-| Tablet layout | not run | passed twice (30–32 min a run) |
+| Tablet layout | passed once (36 min) | passed twice (30–32 min a run) |
 
 The runs were very slow (single steps took up to 90 s), mostly with both simulators running at once.
-The R5 and tablet passes come from a later run the same day with one simulator at a time; R5 and iPad runs stayed slow.
+The R5 and iPad tablet passes come from a later run the same day with one simulator at a time; R5 and iPad runs stayed slow.
+A last iPhone-only run that evening added the second R3 pass and the iPhone tablet-layout pass. The tablet flow first
+failed there on a 90 s scroll timeout in landscape, so its scroll timeouts are now 240 s. Its second run, one R8 run and
+one R11 run never started: the Maestro iOS driver was not ready within 180 s. Still open on iPhone: a second pass of the
+tablet layout and R11, and two passes of R8.
 
 ### What runs automatically today
 
