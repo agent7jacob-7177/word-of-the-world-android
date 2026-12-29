@@ -61,9 +61,9 @@ the tablet layout flow twice each on an API 35 phone emulator and a 1280×800 dp
 
 | Flow | iPhone | iPad |
 |---|---|---|
-| R3 | passed twice | not run to the end |
+| R3 | passed twice | passed twice (about 16 min a run) |
 | R5 | passed twice (about 17 min a run) | not run |
-| R8 | passed once, before the last share-sheet edits | passed once, before the last share-sheet edit |
+| R8 | passed once, before the last share-sheet edits | passed once with the current share-sheet step (26 min) |
 | R9 | passed twice | passed twice |
 | R10 | passed twice | passed twice |
 | R11 | passed once | passed once |
@@ -76,6 +76,14 @@ A last iPhone-only run that evening added the second R3 pass and the iPhone tabl
 failed there on a 90 s scroll timeout in landscape, so its scroll timeouts are now 240 s. Its second run, one R8 run and
 one R11 run never started: the Maestro iOS driver was not ready within 180 s. Still open on iPhone: a second pass of the
 tablet layout and R11, and two passes of R8.
+
+An iPad-only run late on 2026-12-28 used a build of `cec0fc6`, which includes #226. The other iOS passes above are from
+the build of `6eebd00`. R3 first failed there: in portrait the word page is a short pane, its section tabs are below the
+fold, and `common/word-back.yaml` swiped from them. It now swipes only when they are visible, and R3 then passed twice.
+The R8 pass used the helper as it was before that change. R3, R4, R6, R7, R8 and the tablet layout flow use the helper;
+apart from R3 on the iPad, none was run again after the change, on iOS or Android. One R3, one R8, one R11 and one R5
+run never started (driver not ready within 180 s, four in a row); after a fresh boot of the simulator R3 ran and passed.
+Still open on iPad: a second pass of R8, a second pass of R11 and two passes of R5.
 
 ### What runs automatically today
 

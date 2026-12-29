@@ -1,14 +1,20 @@
 # Leaves the word page. The back arrow is part of the page, so scroll to the very top first: half-scrolled, it sits
 # under the status bar and a tap on it is lost. The swipe starts on the section tabs, which every word page has: on
-# tablets the page is a pane beside the list, and a swipe from the middle of the screen would move the list instead.
+# tablets the page is a pane beside or below the list, and a swipe from the middle of the screen would move the list
+# instead. In a short pane (iPad portrait) the tabs are below the fold while the page is at the top: nothing to scroll.
 appId: com.code7.wordoftheworld
 ---
 - repeat:
     times: 3
     commands:
-      - swipe:
-          from:
-            id: section-tab-origin
-          direction: DOWN
+      - runFlow:
+          when:
+            visible:
+              id: section-tab-origin
+          commands:
+            - swipe:
+                from:
+                  id: section-tab-origin
+                direction: DOWN
 - tapOn:
     id: word-back
