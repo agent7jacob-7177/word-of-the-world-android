@@ -68,7 +68,7 @@ the tablet layout flow twice each on an API 35 phone emulator and a 1280×800 dp
 | R10 | passed twice | passed twice |
 | R11 | passed twice | passed twice |
 | R12 | passed twice | passed twice |
-| Tablet layout | passed once (36 min) | passed twice (30–32 min a run) |
+| Tablet layout | passed twice (36 min a run) | passed twice (30–32 min a run) |
 
 The runs were very slow (single steps took up to 90 s), mostly with both simulators running at once.
 The R5 and iPad tablet passes come from a later run the same day with one simulator at a time; R5 and iPad runs stayed slow.
@@ -95,6 +95,9 @@ the Europe filter; steps 1–3 and the switch to the filtered list passed, and s
 app: before launch every word up to today's is unlocked, so on 2026-12-29 the only locked words were one South American
 and one North American. The second R5 pass was not run. The same applies to iPhone and Android: the unchanged flow
 cannot pass from 2026-12-29 to 2026-12-31 (on the 31st nothing is locked at all). Run it on iPad twice from 2027-01-01.
+
+A last iPhone-only run on 2026-12-29 (same `cec0fc6` build, fresh boot, one simulator) passed the tablet layout flow with
+the current helpers (36 min). That is its second iPhone pass, so all eight flows now have two passes on iPhone.
 
 ### What runs automatically today
 
