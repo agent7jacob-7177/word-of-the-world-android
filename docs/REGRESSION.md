@@ -62,11 +62,11 @@ the tablet layout flow twice each on an API 35 phone emulator and a 1280×800 dp
 | Flow | iPhone | iPad |
 |---|---|---|
 | R3 | passed twice | passed twice (about 16 min a run) |
-| R5 | passed twice (about 17 min a run) | not run |
-| R8 | passed twice (31–32 min a run) | passed once with the current share-sheet step (26 min) |
+| R5 | passed twice (about 17 min a run) | not passed (failed 2026-12-29 on the date, see below) |
+| R8 | passed twice (31–32 min a run) | passed twice (26 min a run) |
 | R9 | passed twice | passed twice |
 | R10 | passed twice | passed twice |
-| R11 | passed twice | passed once |
+| R11 | passed twice | passed twice |
 | R12 | passed twice | passed twice |
 | Tablet layout | passed once (36 min) | passed twice (30–32 min a run) |
 
@@ -88,6 +88,13 @@ Still open on iPad: a second pass of R8, a second pass of R11 and two passes of 
 An iPhone-only run on 2026-12-29, one simulator at a time after a fresh boot, used the `cec0fc6` build and the current
 helpers: R8 passed twice and R11 passed once more (27 min). Still open on iPhone: a second pass of the tablet layout flow.
 It was started too late to finish within the run and was stopped after about two minutes, so that start is not a result.
+
+A later iPad-only run on 2026-12-29 (same `cec0fc6` build, fresh boot) passed R8 (26 min, current helpers) and R11
+(24 min), so both now have two iPad passes. R5 ran once and failed after 22 min, scrolling for `explore-locked-0` under
+the Europe filter; steps 1–3 and the switch to the filtered list passed, and steps 4–6 did not. This is the date, not the
+app: before launch every word up to today's is unlocked, so on 2026-12-29 the only locked words were one South American
+and one North American. The second R5 pass was not run. The same applies to iPhone and Android: the unchanged flow
+cannot pass from 2026-12-29 to 2026-12-31 (on the 31st nothing is locked at all). Run it on iPad twice from 2027-01-01.
 
 ### What runs automatically today
 
