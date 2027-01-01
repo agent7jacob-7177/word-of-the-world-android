@@ -1,5 +1,6 @@
-Word of the World now has soft sounds and very light vibrations: as you scroll the word of the day, answer the quiz, earn a stamp, and look around Explore and your Passport.
+Two fixes in this version:
 
-Prefer it quiet? Turn either one off in Settings > Sound and touch.
+- The heart on today's word now stays filled for a favorite after you close and reopen the app.
+- In Explore, the list now starts at the top when you change the filter.
 
-Also fixed: in the true-or-false round, the TRUE stamp no longer flashes by mistake.
+Screen readers now also announce which theme is chosen in Settings.
