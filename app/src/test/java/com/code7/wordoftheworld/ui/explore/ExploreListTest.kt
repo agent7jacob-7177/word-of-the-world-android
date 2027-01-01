@@ -136,6 +136,45 @@ class ExploreListTest {
     }
 
     @Test
+    fun aNewFilterOpensTheListAtTheTop() {
+        // Launch day: a single word is unlocked.
+        val viewModel = viewModel(LocalDate(2027, 1, 1))
+        rule.setContent { Screen(viewModel) }
+        rule.onNodeWithText("List").performClick()
+        val word =
+            viewModel.uiState.value.unlockedWords
+                .single()
+        val here = ExploreViewModel.label(word.word.continent)
+        val elsewhere = ExploreViewModel.label(Continent.entries.first { it != word.word.continent })
+
+        viewModel.setContinent(elsewhere)
+        rule.waitForIdle()
+        rule.onNodeWithText("${elsewhere.uppercase()} · ", substring = true).assertIsDisplayed()
+        viewModel.setContinent(here)
+        rule.waitForIdle()
+
+        rule.onNodeWithText("${here.uppercase()} · 1 UNLOCKED").assertIsDisplayed()
+    }
+
+    @Test
+    fun theListKeepsItsPlaceAfterRecreationWithTheSameFilter() {
+        val viewModel = viewModel()
+        val restoration = StateRestorationTester(rule)
+        restoration.setContent { Screen(viewModel) }
+        rule.onNodeWithText("List").performClick()
+        viewModel.setContinent("Africa")
+        rule.waitForIdle()
+        rule.onNodeWithTag(EXPLORE_LIST_TAG).performScrollToIndex(GOLDEN_INDEX)
+        rule.waitForIdle()
+        val place = listPlace()
+        assertTrue(place > 0f)
+
+        restoration.emulateSavedInstanceStateRestore()
+
+        assertEquals(place, listPlace(), 0f)
+    }
+
+    @Test
     fun lockedCardsNeverShowTheirWordOrMeaningAndOpenTheTeaser() {
         val viewModel = viewModel()
         rule.setContent { Screen(viewModel) }
@@ -389,6 +428,13 @@ class ExploreListTest {
     private fun openCountry(name: String) {
         rule.onNodeWithContentDescription("$name, ", substring = true).performSemanticsAction(SemanticsActions.OnClick)
     }
+
+    private fun listPlace(): Float =
+        rule
+            .onNodeWithTag(EXPLORE_LIST_TAG)
+            .fetchSemanticsNode()
+            .config[SemanticsProperties.VerticalScrollAxisRange]
+            .value()
 
     private fun indiaX(): Float =
         rule

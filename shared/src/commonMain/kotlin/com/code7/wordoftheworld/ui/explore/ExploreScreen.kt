@@ -34,7 +34,6 @@ import androidx.compose.foundation.lazy.grid.LazyGridState
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.lazy.grid.itemsIndexed
-import androidx.compose.foundation.lazy.grid.rememberLazyGridState
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -675,7 +674,12 @@ private fun ExploreList(
         ExploreEmptyState()
         return
     }
-    val gridState = rememberLazyGridState()
+    // A new filter starts at the top. A grid keeps its first item by key, and "locked" heads every filter, so a
+    // shared state would open with the unlocked words above the top.
+    val gridState =
+        rememberSaveable(content.scope, content.country, content.search, saver = LazyGridState.Saver) {
+            LazyGridState()
+        }
     TickWhileDragging(gridState)
     val hasBottomPanel =
         explorePaneFor(LocalNavLayout.current) == ExplorePane.BottomSheet && selectedWordId != null
