@@ -43,11 +43,12 @@ onFlowComplete:
 - tapOn:
     id: explore-chip-europe
 - scrollUntilVisible:
+    # Locked cards follow every unlocked one, and an iOS swipe can take 10 s
+    timeout: 900000
     element:
       id: explore-locked-0
     direction: DOWN
     speed: 90
-    timeout: 60000
 - tapOn:
     id: explore-locked-0
 - assertVisible: The word, its language and meaning stay hidden until that day.

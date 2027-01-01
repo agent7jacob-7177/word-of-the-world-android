@@ -28,6 +28,7 @@ onFlowComplete:
 - tapOn:
     id: tab-settings
 - scrollUntilVisible:
+    timeout: 90000
     element:
       id: settings-theme-dark
 - tapOn:

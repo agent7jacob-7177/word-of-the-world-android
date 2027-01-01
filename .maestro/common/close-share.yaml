@@ -15,6 +15,34 @@ appId: com.code7.wordoftheworld
       platform: iOS
     commands:
       - extendedWaitUntil:
-          visible: Close
-          timeout: 15000
-      - tapOn: Close
+          # The iPad popover does not expose its buttons, only the list container
+          visible:
+            id: ActivityListView
+          timeout: 180000
+      # The iPhone sheet has a Close button
+      - runFlow:
+          when:
+            visible: Close
+          commands:
+            - tapOn: Close
+      # iPad popover: tap low on the left edge, which stays empty beside the landscape sidebar too
+      - runFlow:
+          when:
+            visible:
+              id: PopoverDismissRegion
+          commands:
+            - tapOn:
+                point: 2%, 85%
+      # The iPhone sheet on iOS 27 has none: a tap outside closes it.
+      # The left margin is empty; a tap elsewhere can also reach the app behind the sheet.
+      - runFlow:
+          when:
+            visible:
+              id: ActivityListView
+          commands:
+            - tapOn:
+                point: 2%, 30%
+      - extendedWaitUntil:
+          notVisible:
+            id: ActivityListView
+          timeout: 180000

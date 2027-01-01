@@ -37,6 +37,7 @@ onFlowComplete:
 - assertVisible:
     id: word-favorite
 - scrollUntilVisible:
+    timeout: 240000
     element:
       id: section-tab-origin
 - setOrientation: PORTRAIT
@@ -55,6 +56,7 @@ onFlowComplete:
 - assertVisible:
     id: word-back
 - scrollUntilVisible:
+    timeout: 240000
     element:
       id: section-tab-origin
 - setOrientation: PORTRAIT
@@ -88,6 +90,7 @@ onFlowComplete:
 - assertVisible:
     id: passport-tab-stamps
 - scrollUntilVisible:
+    timeout: 240000
     element:
       id: passport-stamp-0
 - tapOn:

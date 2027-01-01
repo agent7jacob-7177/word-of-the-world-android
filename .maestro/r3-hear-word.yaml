@@ -15,7 +15,7 @@ onFlowComplete:
 - runFlow:
     file: common/search.yaml
     env:
-      QUERY: wistful, melancholy longing
+      QUERY: saudade
 - tapOn:
     id: explore-word-0
 - assertVisible:

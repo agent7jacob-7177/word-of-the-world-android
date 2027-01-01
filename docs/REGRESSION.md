@@ -57,7 +57,61 @@ there the flows do not prove offline behaviour.
 
 So far run: R1, R2, R4, R6 and R7 on an Android phone and tablet, an iPhone and an iPad (2026-12-23); R3, R5, R8–R12 and
 the tablet layout flow twice each on an API 35 phone emulator and a 1280×800 dp API 35 tablet emulator (2026-12-27 and
-28). Those eight have not been run on iOS yet.
+28). Of those eight, on iOS 27.3 simulators (iPhone 18 Pro and iPad Pro 11-inch, 2026-12-28 and 29; builds noted below):
+
+| Flow | iPhone | iPad |
+|---|---|---|
+| R3 | passed twice | passed twice (about 16 min a run) |
+| R5 | passed twice (about 17 min a run, before launch) | passed twice (12–13 min a run, 2027-01-01, with the #229 fix) |
+| R8 | passed twice (31–32 min a run) | passed twice (26 min a run) |
+| R9 | passed twice | passed twice |
+| R10 | passed twice | passed twice |
+| R11 | passed twice | passed twice |
+| R12 | passed twice | passed twice |
+| Tablet layout | passed twice (36 min a run) | passed twice (30–32 min a run) |
+
+The runs were very slow (single steps took up to 90 s), mostly with both simulators running at once.
+The R5 and iPad tablet passes come from a later run the same day with one simulator at a time; R5 and iPad runs stayed slow.
+A last iPhone-only run that evening added the second R3 pass and the iPhone tablet-layout pass. The tablet flow first
+failed there on a 90 s scroll timeout in landscape, so its scroll timeouts are now 240 s. Its second run, one R8 run and
+one R11 run never started: the Maestro iOS driver was not ready within 180 s. Still open on iPhone: a second pass of the
+tablet layout and R11, and two passes of R8.
+
+An iPad-only run late on 2026-12-28 used a build of `cec0fc6`, which includes #226. The other iOS passes above are from
+the build of `6eebd00`. R3 first failed there: in portrait the word page is a short pane, its section tabs are below the
+fold, and `common/word-back.yaml` swiped from them. It now swipes only when they are visible, and R3 then passed twice.
+The R8 pass used the helper as it was before that change. R3, R4, R6, R7, R8 and the tablet layout flow use the helper;
+of these, only R3 on the iPad and R8 on the iPhone (below) were run again after the change. None was run on Android. One R3, one R8, one R11 and one R5
+run never started (driver not ready within 180 s, four in a row); after a fresh boot of the simulator R3 ran and passed.
+At the end of that run the iPad still lacked a second pass of R8 and of R11, and both R5 passes; all came later (below).
+
+An iPhone-only run on 2026-12-29, one simulator at a time after a fresh boot, used the `cec0fc6` build and the current
+helpers: R8 passed twice and R11 passed once more (27 min). Still open on iPhone: a second pass of the tablet layout flow.
+It was started too late to finish within the run and was stopped after about two minutes, so that start is not a result.
+
+A later iPad-only run on 2026-12-29 (same `cec0fc6` build, fresh boot) passed R8 (26 min, current helpers) and R11
+(24 min), so both now have two iPad passes. R5 ran once and failed after 22 min, scrolling for `explore-locked-0` under
+the Europe filter; steps 1–3 and the switch to the filtered list passed, and steps 4–6 did not. This is the date, not the
+app: before launch every word up to today's is unlocked, so on 2026-12-29 the only locked words were one South American
+and one North American. The second R5 pass was not run. The same applies to iPhone and Android: the unchanged flow
+cannot pass from 2026-12-29 to 2026-12-31 (on the 31st nothing is locked at all). Run it on iPad twice from 2027-01-01.
+
+A last iPhone-only run on 2026-12-29 (same `cec0fc6` build, fresh boot, one simulator) passed the tablet layout flow with
+the current helpers (36 min). That is its second iPhone pass, so all eight flows now have two passes on iPhone.
+
+An iPad-only run on 2027-01-01 (same `cec0fc6` build, fresh boot, app reinstalled before each pass) ran R5 twice. Both
+runs failed at `Asia · \d+ unlocked` in step 5 (after 11 and 12 min); steps 1–4, including the locked teaser under
+Europe, passed, and step 6 did not run. **This is an app fault.** With 1 of 730 unlocked, choose Europe in the list (no
+unlocked word yet), then Map, List and Asia: the list opens at "ASIA · 254 LOCKED", with the unlocked section and its
+word above the top. The likely cause, from reading `ui/explore/ExploreScreen.kt` and not yet tested: the grid keeps its
+first visible item by key, and the `locked` heading has the same key under every filter, so the unlocked section is
+inserted above it. The flow is unchanged. The code is shared, so iPhone and Android are likely affected too; neither was
+run after launch.
+
+A last iPad-only run on 2027-01-01 used a new build of this branch with `main` merged in, which includes the fix for that
+fault (#229), after a fresh boot with the app reinstalled before each pass. R5 passed twice (12 and 13 min), with the
+check unchanged. All eight flows in the table now have two passes on iPad. R5 was not run again on iPhone or Android after
+the fix.
 
 ### What runs automatically today
 

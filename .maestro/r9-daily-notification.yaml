@@ -39,6 +39,7 @@ onFlowComplete:
 - tapOn:
     id: tab-settings
 - scrollUntilVisible:
+    timeout: 90000
     element:
       id: settings-notification-toggle
 # The preview of today's word shows only while the notification is on
@@ -59,6 +60,7 @@ onFlowComplete:
 
 # Open time picker, increment hour and minute, save with Done
 - scrollUntilVisible:
+    timeout: 90000
     element:
       id: settings-notification-time
 - assertVisible: "08:00"
@@ -78,6 +80,7 @@ onFlowComplete:
 - tapOn:
     id: tab-settings
 - scrollUntilVisible:
+    timeout: 90000
     element:
       id: settings-notification-time
 - assertNotVisible:
