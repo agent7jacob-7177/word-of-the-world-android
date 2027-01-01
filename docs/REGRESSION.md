@@ -62,7 +62,7 @@ the tablet layout flow twice each on an API 35 phone emulator and a 1280×800 dp
 | Flow | iPhone | iPad |
 |---|---|---|
 | R3 | passed twice | passed twice (about 16 min a run) |
-| R5 | passed twice (about 17 min a run, before launch) | **failed twice on 2027-01-01: app fault, see below** |
+| R5 | passed twice (about 17 min a run, before launch) | passed twice (12–13 min a run, 2027-01-01, with the #229 fix) |
 | R8 | passed twice (31–32 min a run) | passed twice (26 min a run) |
 | R9 | passed twice | passed twice |
 | R10 | passed twice | passed twice |
@@ -83,7 +83,7 @@ fold, and `common/word-back.yaml` swiped from them. It now swipes only when they
 The R8 pass used the helper as it was before that change. R3, R4, R6, R7, R8 and the tablet layout flow use the helper;
 of these, only R3 on the iPad and R8 on the iPhone (below) were run again after the change. None was run on Android. One R3, one R8, one R11 and one R5
 run never started (driver not ready within 180 s, four in a row); after a fresh boot of the simulator R3 ran and passed.
-Still open on iPad: a second pass of R8, a second pass of R11 and two passes of R5.
+At the end of that run the iPad still lacked a second pass of R8 and of R11, and both R5 passes; all came later (below).
 
 An iPhone-only run on 2026-12-29, one simulator at a time after a fresh boot, used the `cec0fc6` build and the current
 helpers: R8 passed twice and R11 passed once more (27 min). Still open on iPhone: a second pass of the tablet layout flow.
@@ -106,7 +106,12 @@ unlocked word yet), then Map, List and Asia: the list opens at "ASIA · 254 LOCK
 word above the top. The likely cause, from reading `ui/explore/ExploreScreen.kt` and not yet tested: the grid keeps its
 first visible item by key, and the `locked` heading has the same key under every filter, so the unlocked section is
 inserted above it. The flow is unchanged. The code is shared, so iPhone and Android are likely affected too; neither was
-run after launch. R5 needs two iPad passes once the app is fixed.
+run after launch.
+
+A last iPad-only run on 2027-01-01 used a new build of this branch with `main` merged in, which includes the fix for that
+fault (#229), after a fresh boot with the app reinstalled before each pass. R5 passed twice (12 and 13 min), with the
+check unchanged. All eight flows in the table now have two passes on iPad. R5 was not run again on iPhone or Android after
+the fix.
 
 ### What runs automatically today
 
