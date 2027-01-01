@@ -1,6 +1,7 @@
-Play Store screenshots - word-of-the-world (task 910)
+Play Store screenshots - word-of-the-world (tasks 910 and 1556)
 Rules: PNG, 24-bit RGB no alpha, sides 320-3840 px, long side <= 2x short side; tablet short side >= 1080.
 tablet7/ is an identical copy of tablet10/.
+Tablet set and phone/03: retaken 2027-01-01 from main d9ab726 with the device date set to 2027-01-31 (31 of 730 words unlocked).
 
 phone/01-today-word.png  1080x1920  mode=RGB  OK  screen: today word
 phone/02-word-detail.png  1080x1920  mode=RGB  OK  screen: word detail
