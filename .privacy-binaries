@@ -1,0 +1,11 @@
+# Binary files the pre-push privacy scan lets through, one path per line. Add a file only after looking at it.
+# Play Store pictures from an emulator with the app's own words, no metadata (task 1556).
+docs/play/screenshots/phone/03-explore-list.png
+docs/play/screenshots/tablet10/01-today-word.png
+docs/play/screenshots/tablet10/02-word-detail.png
+docs/play/screenshots/tablet10/03-explore-list.png
+docs/play/screenshots/tablet10/04-quiz.png
+docs/play/screenshots/tablet7/01-today-word.png
+docs/play/screenshots/tablet7/02-word-detail.png
+docs/play/screenshots/tablet7/03-explore-list.png
+docs/play/screenshots/tablet7/04-quiz.png
