@@ -62,7 +62,7 @@ the tablet layout flow twice each on an API 35 phone emulator and a 1280×800 dp
 | Flow | iPhone | iPad |
 |---|---|---|
 | R3 | passed twice | passed twice (about 16 min a run) |
-| R5 | passed twice (about 17 min a run) | not passed (failed 2026-12-29 on the date, see below) |
+| R5 | passed twice (about 17 min a run, before launch) | **failed twice on 2027-01-01: app fault, see below** |
 | R8 | passed twice (31–32 min a run) | passed twice (26 min a run) |
 | R9 | passed twice | passed twice |
 | R10 | passed twice | passed twice |
@@ -98,6 +98,15 @@ cannot pass from 2026-12-29 to 2026-12-31 (on the 31st nothing is locked at all)
 
 A last iPhone-only run on 2026-12-29 (same `cec0fc6` build, fresh boot, one simulator) passed the tablet layout flow with
 the current helpers (36 min). That is its second iPhone pass, so all eight flows now have two passes on iPhone.
+
+An iPad-only run on 2027-01-01 (same `cec0fc6` build, fresh boot, app reinstalled before each pass) ran R5 twice. Both
+runs failed at `Asia · \d+ unlocked` in step 5 (after 11 and 12 min); steps 1–4, including the locked teaser under
+Europe, passed, and step 6 did not run. **This is an app fault.** With 1 of 730 unlocked, choose Europe in the list (no
+unlocked word yet), then Map, List and Asia: the list opens at "ASIA · 254 LOCKED", with the unlocked section and its
+word above the top. The likely cause, from reading `ui/explore/ExploreScreen.kt` and not yet tested: the grid keeps its
+first visible item by key, and the `locked` heading has the same key under every filter, so the unlocked section is
+inserted above it. The flow is unchanged. The code is shared, so iPhone and Android are likely affected too; neither was
+run after launch. R5 needs two iPad passes once the app is fixed.
 
 ### What runs automatically today
 
